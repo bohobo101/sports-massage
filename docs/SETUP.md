@@ -33,7 +33,7 @@ Google shows a public name and a support email. The default is a number, and a p
 
 - Click the gear icon next to **Project Overview**, then **Project settings**
 - Under **Public settings**, click the pencil next to **Public-facing name**, type `Sports Massage Anatomy` and click **Save**
-- Click the dropdown next to **Support email**. If `hello@afterdarkdesigns.co.uk` is listed, choose it and click **Save**. If it isn't, stop and tell Claude: that address must be set up first
+- Click the dropdown next to **Support email**. It only offers Google account addresses. If `hello@afterdarkdesigns.co.uk` isn't listed, leave it as it is and tell Claude
 
 **Create the database**
 
