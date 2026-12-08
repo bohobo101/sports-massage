@@ -4,10 +4,11 @@ import { act, cleanup, fireEvent, render, screen } from '@testing-library/react'
 import App from '../src/App';
 import { explainError } from '../src/errors';
 import { navigate, normalise } from '../src/router';
+import { resetSettingsCache } from '../src/settings';
 
 window.scrollTo = () => {}; // jsdom has no scrolling
 
-afterEach(() => { cleanup(); localStorage.clear(); history.replaceState(null, '', '/'); });
+afterEach(() => { cleanup(); localStorage.clear(); resetSettingsCache(); history.replaceState(null, '', '/'); });
 
 describe('router', () => {
   it('treats a trailing slash as the same page', () => {
