@@ -23,10 +23,13 @@ export function registerServiceWorker(url = '/sw.js'): void {
     if (reg.waiting && navigator.serviceWorker.controller) { waiting = reg.waiting; notify(); }
     reg.addEventListener('updatefound', () => check(reg.installing));
   }).catch(() => { /* offline support is a bonus; the app still works */ });
+  // Reload only after the person tapped 'Update now'. The first install also fires controllerchange
+  // (clients.claim), and reloading then would throw away whatever they had started.
   let reloaded = false;
-  navigator.serviceWorker.addEventListener('controllerchange', () => { if (!reloaded) { reloaded = true; location.reload(); } });
+  navigator.serviceWorker.addEventListener('controllerchange', () => { if (updateRequested && !reloaded) { reloaded = true; location.reload(); } });
 }
 
-export function applyUpdate(): void { waiting?.postMessage('SKIP_WAITING'); }
+let updateRequested = false;
+export function applyUpdate(): void { if (!waiting) return; updateRequested = true; waiting.postMessage('SKIP_WAITING'); }
 export async function install(): Promise<void> { await installEvent?.prompt(); installEvent = null; notify(); }
 export const isIos = (): boolean => /iphone|ipad|ipod/i.test(navigator.userAgent) && !('standalone' in navigator && (navigator as { standalone?: boolean }).standalone);

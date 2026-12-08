@@ -1,16 +1,16 @@
-# After Dark Designs PWA kit
+# Sports Massage Anatomy
 
-The single source of truth for every After Dark Designs PWA (cello, shrunken, mauritiancreole, sports-massage).
+A free, no-ads PWA for learning the anatomy and physiology behind sports massage. Built by Becks (After Dark Designs) from the PWA kit. Live address (once set up): https://sports-massage.afterdarkdesigns.co.uk
 
-- `PLAYBOOK.md`: every rule and decision, in setup order. Read this first.
-- `CLAUDE.md`: what Claude Code must follow in any app built from this kit.
-- `templates/`: files to copy into a new app (Firebase, deploy workflow, service worker, manifest, env example, Firestore rules).
-- `components/` and `lib/`: shared React + TypeScript pieces (cookie bar, analytics, Ko-fi rules and cards, footer, feedback form, password field, update banner, text helper).
-- `assets/becks.jpg`: the photo of Becks used on every Ko-fi card.
-- `tests/`: unit tests for the shared rules. Run `npm ci && npm test && npm run typecheck`.
+- `PLAYBOOK.md` and `CLAUDE.md`: the rules. Read these first.
+- `docs/SETUP.md`: beginner steps for Firebase, DNS, GA4 and GitHub secrets.
+- `docs/HANDOVER.md`: where things are up to.
+- `src/`: the app (Vite, React, TypeScript). `components/`, `lib/`: kit pieces the app uses. `templates/`: kit originals.
 
-## Starting a new app
-Click **Use this template** on GitHub, or copy `templates/` into a new repo, then follow PLAYBOOK section 3.
+## Commands
+- `npm ci` then `npm run dev`: run it locally for testing
+- `npm run typecheck`, `npm test`, `npm run build`
+- `npm run test:a11y`: axe-core WCAG 2.2 AAA check in Chrome via Playwright (set `CHROME_PATH` to use an installed Chrome)
+- `npm run icons`: redraw the icons from `public/favicon.svg`
 
-## Updating an existing app
-Open the app in Claude Code and say: "Update from the kit (bohobo101/add-pwa-kit)". Copy, don't import: each app keeps its own copy of a component, adapted to its styles.
+Deploys run from GitHub Actions (`.github/workflows/deploy.yml`): a 7-day preview link on pull requests, live on merge to `main`. Copy `.env.example` to `.env.local` for local runs.

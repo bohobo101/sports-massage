@@ -60,7 +60,7 @@ export default function FeedbackForm({ send, uid, signInHref = '/account' }:
       {intro}
       {error && (
         <div className="kit-error-summary" ref={summary} tabIndex={-1} role="alert">
-          <h3>There is a problem</h3>
+          <h2>There is a problem</h2>
           <ul><li><a href={`#${id}-message`}>{error}</a></li></ul>
         </div>
       )}
