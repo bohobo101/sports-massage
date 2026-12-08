@@ -7,6 +7,9 @@ Start a fresh chat with: "Read CLAUDE.md and docs/HANDOVER.md, then carry on."
 - Install button and 'Update now' banner, service worker (version stamped on every build), manifest, icons and install screenshots
 - Slim cookie bar with cello wording; GA4 loads only after "Yep, fine with me"; footer with Ko-fi line and "Change cookie settings"
 - Sign-in: Google, email and password (10 characters minimum), email link. Apple not used
+- Settings page (`/settings`, branch claude/accessibility-settings): dyslexia-friendly text (OpenDyslexic, off), read muscle facts aloud (off), patterns on highlights (on), biarticular muscles (off) with optional 'drama queens' nickname. Saved per device in `src/settings.ts`
+- Chinoiserie Clinical palette as CSS tokens in `src/app.css`; contrast results in docs/PALETTE.md
+- Body map preview (`src/anatomy/`): 3 sample muscles, facts sourced but `reviewed: false` until the teacher checks them
 - Checks: typecheck, unit tests, build, axe-core WCAG 2.2 AAA at 390px and 1280px (signed-out and pretend signed-in)
 
 ## Next
@@ -16,6 +19,8 @@ Start a fresh chat with: "Read CLAUDE.md and docs/HANDOVER.md, then carry on."
 4. Claude: lesson structure, spaced repetition, guest progress merged into the account on sign-in, "Report this fact"
 
 ## Open items
+- Sample muscle facts and the biarticular strain note need the teacher's check before lessons use them
+- Icons regenerated in Deep Cobalt; the yellow smile line on the icon is unchanged
 - Privacy page is a draft until B3x checks it
 - Delete account removes `users/{uid}`. When progress is stored in sub-collections, delete those too in `src/auth.tsx`
 - App name "Sports Massage Anatomy" is a placeholder; change it in `src/config.ts`, `index.html` and `public/manifest.webmanifest`

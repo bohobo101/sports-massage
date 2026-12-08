@@ -12,6 +12,7 @@ import Feedback from './pages/Feedback';
 import Home from './pages/Home';
 import NotFound from './pages/NotFound';
 import Privacy from './pages/Privacy';
+import Settings from './pages/Settings';
 
 /** Every page has a unique title (PLAYBOOK section 15). */
 export const ROUTES: Record<string, { title: string; Page: ComponentType }> = {
@@ -19,9 +20,10 @@ export const ROUTES: Record<string, { title: string; Page: ComponentType }> = {
   '/account': { title: `Your account | ${APP_NAME}`, Page: Account },
   '/feedback': { title: `Send feedback | ${APP_NAME}`, Page: Feedback },
   '/privacy': { title: `Privacy notice | ${APP_NAME}`, Page: Privacy },
+  '/settings': { title: `Settings | ${APP_NAME}`, Page: Settings },
 };
 const NOT_FOUND = { title: `Page not found | ${APP_NAME}`, Page: NotFound };
-const NAV = [['/', 'Home'], ['/feedback', 'Feedback'], ['/account', 'Account']] as const;
+const NAV = [['/', 'Home'], ['/settings', 'Settings'], ['/feedback', 'Feedback'], ['/account', 'Account']] as const;
 
 export default function App() {
   const path = normalise(usePath());

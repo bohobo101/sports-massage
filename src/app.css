@@ -1,10 +1,25 @@
 /* Sports massage palette and layout. Every text pair is at least 7:1 (WCAG AAA). */
 :root {
-  --kit-ink: #10201e; --kit-bg: #fbfaf7; --kit-accent: #0b4f47; --kit-line: #6f8a85;
-  --kit-error: #8a1c15; --kit-focus: #ffdd00;
-  --brand: #0b3b36; --panel: #eef3f1;
+  /* "Chinoiserie Clinical" palette. Contrast checked 8 Dec 2026 (see docs/PALETTE.md); axe-core checks every page */
+  --glaze-cream: #FDFBF7; --deep-cobalt: #0A2A5E; --midnight-blue: #1D4E89; --parchment: #EAE3D2;
+  --tissue-artery: #8B1A1A; --tissue-vein: #005F73; --tissue-nerve: #5C4500; --tissue-lymph: #2E4A27; --tissue-bone: #4A453E;
+  --warm-low-glare: #FAF0DC;
+  --kit-ink: var(--deep-cobalt); --kit-bg: var(--glaze-cream); --kit-accent: var(--midnight-blue); --kit-line: #8C8270;
+  --kit-error: var(--tissue-artery); --kit-focus: #ffdd00;
+  --brand: var(--deep-cobalt); --panel: var(--parchment);
+  /* Midnight blue is under 7:1 on parchment, so links on parchment use deep cobalt */
+  --link-on-panel: var(--deep-cobalt);
   color-scheme: light;
 }
+/* Dyslexia-friendly setting: OpenDyslexic, WCAG 1.4.12 spacing, warm low-glare background */
+:root[data-dyslexia=true] {
+  --kit-bg: var(--warm-low-glare);
+  --kit-body: "OpenDyslexic", "Source Sans 3", Arial, sans-serif;
+  --kit-display: "OpenDyslexic", Georgia, serif;
+}
+:root[data-dyslexia=true] body { letter-spacing: 0.12em; word-spacing: 0.16em; line-height: 1.8; }
+:root[data-dyslexia=true] :is(h1, h2, h3) { letter-spacing: 0.06em; line-height: 1.5; }
+:root[data-dyslexia=true] p, :root[data-dyslexia=true] li, :root[data-dyslexia=true] dd { margin-bottom: 1.2em; }
 *, *::before, *::after { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; }
 body {
@@ -40,7 +55,7 @@ main > .kit-card, main > section { margin: 24px 0; }
 .site-name:focus-visible, .site-header nav a:focus-visible { outline: 3px solid var(--kit-focus); outline-offset: 0; box-shadow: 0 0 0 6px var(--kit-ink); }
 
 .kit-footer { background: var(--panel); }
-.kit-footer a, .kit-footer .kit-link-btn { color: var(--kit-accent); }
+.kit-footer a, .kit-footer .kit-link-btn { color: var(--link-on-panel); }
 .kit-footer p { margin: 8px auto; }
 /* Leave room so the fixed cookie bar never hides the footer */
 body:has(.kit-cookie) .kit-footer { padding-bottom: 160px; }
@@ -61,3 +76,48 @@ legend { font-weight: 700; margin-bottom: 8px; }
 .kit-card > :first-child, .kit-card > div > :first-child { margin-top: 0; }
 .kit-card > :last-child { margin-bottom: 0; }
 .kit-row { align-items: center; gap: 8px 24px; }
+
+/* Settings switches: label on the left, state in words on the right */
+.setting { margin: 0 0 24px; }
+.setting .kit-hint { margin-top: 8px; }
+.switch { display: flex; width: 100%; justify-content: space-between; align-items: center; gap: 16px; min-height: 48px; padding: 8px 16px;
+  border: 2px solid var(--kit-ink); border-radius: 12px; background: var(--kit-bg); color: var(--kit-ink); font: inherit; font-weight: 700; text-align: left; cursor: pointer; }
+.switch:focus-visible { outline: 3px solid var(--kit-focus); outline-offset: 0; box-shadow: 0 0 0 6px var(--kit-ink); }
+.switch-state { display: inline-flex; align-items: center; gap: 8px; min-width: 5.5em; justify-content: flex-end; }
+.switch-track { position: relative; width: 44px; height: 24px; border: 2px solid var(--kit-ink); border-radius: 999px; background: var(--kit-bg); flex: none; }
+.switch-track::after { content: ""; position: absolute; top: 2px; left: 2px; width: 16px; height: 16px; border-radius: 50%; background: var(--kit-ink); }
+.switch[aria-checked=true] .switch-track { background: var(--midnight-blue); border-color: var(--midnight-blue); }
+.switch[aria-checked=true] .switch-track::after { left: 22px; background: #fff; }
+
+/* Body map */
+.body-map { display: grid; gap: 24px; }
+@media (min-width: 720px) { .body-map { grid-template-columns: minmax(240px, 360px) 1fr; align-items: start; } }
+.body-map-svg { width: 100%; max-width: 360px; height: auto; display: block; }
+.body-outline circle, .body-outline path { fill: #F3EEE3; stroke: var(--tissue-bone); stroke-width: 1.5; }
+.muscle { fill: var(--parchment); stroke: var(--tissue-bone); stroke-width: 2; cursor: pointer; }
+.muscle:hover { stroke: var(--kit-ink); stroke-width: 3; }
+.muscle.is-flagged { fill: #D8C9A3; stroke: var(--kit-ink); stroke-width: 5; }
+.muscle.is-selected { fill: var(--midnight-blue); stroke: var(--kit-ink); stroke-width: 3; }
+.muscle.is-selected.is-flagged { stroke-width: 5; }
+:root[data-patterns=true] .muscle.is-flagged { fill: url(#pat-dots); }
+:root[data-patterns=true] .muscle.is-selected { fill: url(#pat-stripes); }
+.key-swatch.is-flagged { fill: #D8C9A3; stroke-width: 3; }
+:root[data-patterns=true] .key-swatch.is-flagged { fill: url(#pat-dots); }
+.pat-bg-selected { fill: var(--midnight-blue); } .pat-fg-selected { fill: var(--glaze-cream); }
+.pat-bg-flag { fill: var(--parchment); } .pat-fg-flag { fill: var(--deep-cobalt); }
+.muscle:focus { outline: none; }
+.muscle:focus-visible { outline: 3px solid var(--kit-focus); stroke: #000; stroke-width: 6; }
+.line-artery, .line-vein, .line-nerve { stroke-width: 4; fill: none; }
+.line-artery { stroke: var(--tissue-artery); }
+.line-vein { stroke: var(--tissue-vein); stroke-dasharray: 8 5; }
+.line-nerve { stroke: var(--tissue-nerve); stroke-dasharray: 0.5 7; stroke-linecap: round; }
+.map-key { list-style: none; padding: 0; margin: 16px 0; }
+.map-key li { display: flex; align-items: center; gap: 12px; margin: 0 0 8px; }
+.map-key svg { flex: none; }
+.muscle-facts h3 { margin-top: 0; }
+.muscle-facts dt { font-weight: 700; margin-top: 8px; }
+.muscle-facts dd { margin: 0 0 8px; }
+.flag-tag { display: flex; align-items: center; gap: 8px; }
+.flag-chip { display: inline-block; width: 24px; height: 16px; border: 3px solid var(--kit-ink); border-radius: 4px; background: radial-gradient(var(--deep-cobalt) 30%, transparent 32%) 0 0 / 6px 6px, var(--parchment); }
+.unreviewed { font-style: italic; }
+.sources a { overflow-wrap: anywhere; }

@@ -24,7 +24,7 @@ for (const size of SIZES) {
   test.describe(size.name, () => {
     test.use({ viewport: { width: size.width, height: size.height } });
 
-    for (const [path, name] of [['/', 'home'], ['/privacy', 'privacy'], ['/account', 'sign-in'], ['/feedback', 'feedback-guest'], ['/nowhere', 'not-found']]) {
+    for (const [path, name] of [['/', 'home'], ['/privacy', 'privacy'], ['/account', 'sign-in'], ['/feedback', 'feedback-guest'], ['/settings', 'settings'], ['/nowhere', 'not-found']]) {
       test(`${name} page with the cookie bar`, async ({ page }) => {
         await page.goto(path);
         await expect(page.getByRole('button', { name: 'Yep, fine with me' })).toBeVisible();
@@ -52,6 +52,39 @@ for (const size of SIZES) {
       await page.getByLabel('Your password').fill('a-long-password');
       await page.getByRole('button', { name: 'Delete my account' }).click();
       await expect(page.getByText('Your account and saved progress have been deleted')).toBeVisible();
+    });
+
+    test('accessibility settings and the body map', async ({ page }) => {
+      await page.goto('/'); await acceptCookies(page); await page.goto('/settings');
+      const sw = (name: string) => page.getByRole('switch', { name });
+      await page.getByRole('button', { name: 'Left biceps brachii, anterior view' }).click();
+      await expect(page.getByRole('heading', { name: 'Left biceps brachii, anterior view' })).toBeVisible();
+      await check(page, `${size.name}-settings-default-stripes`);
+
+      await sw('Patterns on highlights').click();
+      await expect(sw('Patterns on highlights')).toHaveAttribute('aria-checked', 'false');
+      await check(page, `${size.name}-settings-patterns-off`);
+      await sw('Patterns on highlights').click();
+
+      await sw('Show biarticular muscles').click();
+      await sw('Call them drama queens').click();
+      await page.getByRole('button', { name: 'Left rectus femoris, anterior view, biarticular (drama queen)' }).click();
+      await expect(page.getByText('crosses the hip and knee')).toBeVisible();
+      await check(page, `${size.name}-settings-biarticular-dots`);
+
+      await sw('Dyslexia-friendly text').click();
+      await expect(page.locator('html')).toHaveAttribute('data-dyslexia', 'true');
+      expect(await page.evaluate(() => getComputedStyle(document.body).fontFamily)).toContain('OpenDyslexic');
+      await page.reload();
+      await expect(sw('Dyslexia-friendly text')).toHaveAttribute('aria-checked', 'true');
+      await check(page, `${size.name}-settings-dyslexia`);
+    });
+
+    test('muscles work with the keyboard', async ({ page }) => {
+      await page.goto('/'); await acceptCookies(page); await page.goto('/settings');
+      await page.getByRole('button', { name: 'Right vastus lateralis, anterior view' }).focus();
+      await page.keyboard.press('Enter');
+      await expect(page.getByRole('heading', { name: 'Right vastus lateralis, anterior view' })).toBeVisible();
     });
 
     test('signed-in feedback form with an error', async ({ page }) => {
