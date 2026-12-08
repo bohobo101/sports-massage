@@ -27,6 +27,14 @@ Keep a note open (for example, Notes on the Mac) to paste values into as you go.
 11. On the **Sign-in method** tab, click **Email/Password**. Turn on **Email/Password** and **Email link (passwordless sign-in)**, then click **Save**
 12. Click **Add new provider**, choose **Google**, turn it on, pick B3x's email as the support email, and click **Save**
 
+**Set the name people see on the Google sign-in screen**
+
+Google shows a public name and a support email. The default is a number, and a personal email. Change both.
+
+- Click the gear icon next to **Project Overview**, then **Project settings**
+- Under **Public settings**, click the pencil next to **Public-facing name**, type `Sports Massage Anatomy` and click **Save**
+- Click the dropdown next to **Support email**. If `hello@afterdarkdesigns.co.uk` is listed, choose it and click **Save**. If it isn't, stop and tell Claude: that address must be set up first
+
 **Create the database**
 
 13. In the left menu, click **Build**, then **Firestore Database**, then **Create database**
