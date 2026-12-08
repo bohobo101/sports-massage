@@ -1,0 +1,17 @@
+{
+  "name": "add-pwa-kit",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Shared playbook, templates and components for After Dark Designs PWAs",
+  "type": "module",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.12",
+    "react": "^18.3.1",
+    "typescript": "^5.6.3",
+    "vitest": "^2.1.8"
+  }
+}

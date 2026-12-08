@@ -1,0 +1,35 @@
+import { describe, expect, it } from 'vitest';
+import { canShowCard, emptyState, kofiUrl, RULES } from '../lib/kofi';
+
+const DAY = 86_400_000;
+const NOW = Date.UTC(2026, 11, 8);
+
+describe('Ko-fi card rules', () => {
+  it('waits for one completed action', () => {
+    expect(canShowCard(emptyState(), 0, false, NOW)).toBe(false);
+    expect(canShowCard(emptyState(), 1, false, NOW)).toBe(true);
+  });
+  it('shows at most once per session', () => {
+    expect(canShowCard(emptyState(), 3, true, NOW)).toBe(false);
+  });
+  it('leaves at least 14 days between shows', () => {
+    const s = { ...emptyState(), shows: 1, lastShownAt: NOW - 13 * DAY };
+    expect(canShowCard(s, 3, false, NOW)).toBe(false);
+    expect(canShowCard({ ...s, lastShownAt: NOW - 14 * DAY }, 3, false, NOW)).toBe(true);
+  });
+  it('stops after 5 shows', () => {
+    expect(canShowCard({ ...emptyState(), shows: RULES.maxShows }, 3, false, NOW)).toBe(false);
+  });
+  it('stays silent for 60 days after a Ko-fi click', () => {
+    const s = { ...emptyState(), lastClickAt: NOW - 59 * DAY };
+    expect(canShowCard(s, 3, false, NOW)).toBe(false);
+    expect(canShowCard({ ...s, lastClickAt: NOW - 60 * DAY }, 3, false, NOW)).toBe(true);
+  });
+  it('never shows again once donated', () => {
+    expect(canShowCard({ ...emptyState(), donated: true }, 99, false, NOW)).toBe(false);
+  });
+  it('tags links with their placement', () => {
+    expect(kofiUrl('footer')).toBe('https://ko-fi.com/afterdarkdesigns?ref=footer');
+    expect(kofiUrl('win', 'https://ko-fi.com/x?a=1')).toBe('https://ko-fi.com/x?a=1&ref=win');
+  });
+});
