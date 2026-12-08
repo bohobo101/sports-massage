@@ -1,4 +1,4 @@
-name: Check the kit
+name: Accessibility check
 on:
   push:
     branches: [main]
@@ -6,7 +6,7 @@ on:
 permissions:
   contents: read
 jobs:
-  check:
+  axe:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -15,5 +15,6 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci
-      - run: npm run typecheck
-      - run: npm test
+      - run: npx playwright install --with-deps chromium
+      # axe-core (WCAG 2.2 AAA + best practice) at phone and wide sizes, signed-out and pretend signed-in
+      - run: npm run test:a11y

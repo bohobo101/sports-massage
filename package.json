@@ -1,17 +1,35 @@
 {
-  "name": "add-pwa-kit",
+  "name": "sports-massage",
   "private": true,
   "version": "1.0.0",
-  "description": "Shared playbook, templates and components for After Dark Designs PWAs",
+  "description": "Sports massage anatomy and physiology learning PWA",
   "type": "module",
   "scripts": {
     "typecheck": "tsc --noEmit",
-    "test": "vitest run"
+    "test": "vitest run",
+    "dev": "vite",
+    "build": "vite build && node scripts/stamp-sw.mjs",
+    "preview": "vite preview --port 4173 --strictPort",
+    "test:a11y": "playwright test",
+    "icons": "node scripts/make-icons.mjs"
   },
   "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@playwright/test": "^1.65.2",
+    "@testing-library/react": "^16.3.3",
+    "@types/node": "^26.6.11",
     "@types/react": "^18.3.12",
-    "react": "^18.3.1",
+    "@types/react-dom": "^18.3.7",
+    "@vitejs/plugin-react": "^6.3.1",
+    "jsdom": "^31.0.1",
     "typescript": "^5.6.3",
-    "vitest": "^2.1.8"
+    "vite": "^8.4.2",
+    "vitest": "^5.1.2"
+  },
+  "dependencies": {
+    "@fontsource/source-sans-3": "^5.3.2",
+    "firebase": "^13.4.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
   }
 }

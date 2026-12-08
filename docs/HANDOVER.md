@@ -1,0 +1,26 @@
+# Handover: Sports Massage Anatomy
+
+Start a fresh chat with: "Read CLAUDE.md and docs/HANDOVER.md, then carry on."
+
+## State of main
+- Kit shell only, no lesson content: home, privacy, account (sign-in, sign-out, delete account), feedback, 404
+- Install button and 'Update now' banner, service worker (version stamped on every build), manifest, icons and install screenshots
+- Slim cookie bar with cello wording; GA4 loads only after "Yep, fine with me"; footer with Ko-fi line and "Change cookie settings"
+- Sign-in: Google, email and password (10 characters minimum), email link. Apple not used
+- Checks: typecheck, unit tests, build, axe-core WCAG 2.2 AAA at 390px and 1280px (signed-out and pretend signed-in)
+
+## Next
+1. B3x: Firebase, DNS, GA4 and GitHub secrets (docs/SETUP.md)
+2. B3x: check the privacy page wording (Claude's draft) and the icon
+3. B3x: on a phone, check sign-in, delete account and the install prompt on Android and iOS
+4. Claude: lesson structure, spaced repetition, guest progress merged into the account on sign-in, "Report this fact"
+
+## Open items
+- Privacy page is a draft until B3x checks it
+- Delete account removes `users/{uid}`. When progress is stored in sub-collections, delete those too in `src/auth.tsx`
+- App name "Sports Massage Anatomy" is a placeholder; change it in `src/config.ts`, `index.html` and `public/manifest.webmanifest`
+
+## Gotchas
+- After a deploy, hard refresh (Cmd+Shift+R). A stale service worker is the first suspect when "it doesn't work".
+- Pasted Terminal commands can land twice on one line: Ctrl+C, `clear`, type it by hand, Enter once.
+- The accessibility test builds into `dist-e2e` with pretend sign-in (`VITE_E2E_FAKE_AUTH=1`). Never set that in a real deploy.

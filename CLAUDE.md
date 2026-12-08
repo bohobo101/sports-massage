@@ -1,5 +1,7 @@
 # Rules for any After Dark Designs PWA
 
+This app: Sports Massage Anatomy (sports-massage.afterdarkdesigns.co.uk). App code in `src/`; kit pieces in `components/` and `lib/`. Status in `docs/HANDOVER.md`. Anatomy facts need sources and B3x's teacher's check before they go live.
+
 Read `PLAYBOOK.md` (in this repo or the kit, bohobo101/add-pwa-kit) before any work. It wins over habit. Where an app's own CLAUDE.md differs, the app's file wins for that app only.
 
 ## Working with B3x

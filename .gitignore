@@ -4,3 +4,8 @@ coverage/
 .env
 .env.local
 *.jks
+test-results/
+playwright-report/
+.firebase/
+dist-e2e/
+screenshots/

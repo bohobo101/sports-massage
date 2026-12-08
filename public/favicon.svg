@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="112" fill="#0b3b36"/>
+  <text x="256" y="290" font-family="Georgia, 'Times New Roman', serif" font-weight="700" font-size="190" fill="#ffffff" text-anchor="middle">SM</text>
+  <path d="M136 350q120 70 240 0" fill="none" stroke="#f4c95d" stroke-width="28" stroke-linecap="round"/>
+</svg>
