@@ -20,7 +20,7 @@ Both can give pain, tenderness, weakness, swelling or bruising, difficulty using
 
 **Picture this.** A tug-of-war rope (strain: muscles pull) next to a twisted door hinge (sprain: the joint gets wrenched).
 
-**Memory aid: Strain has a T for tug.** sTrain: the T is for Tug, the muscle that got pulled too far. Sprain has no T, so think of the joint that got twisted: you sprain a joint, you strain a muscle.
+**Memory aid: T for Tug, P for Pivot.** sTrain has a T for Tug: the muscle got pulled too far. sPrain has a P for Pivot: the joint got wrenched round and its ligament tore. You strain a muscle, you sprain a joint.
 
 **On the couch.** At consultation, ask “What were you doing when it happened?” A sudden sprint points to a muscle strain. A rolled ankle or a twisted knee points to a ligament sprain.
 
@@ -51,7 +51,7 @@ The hamstrings are a classic example. In sprinters, the long head of **biceps fe
    - C. Bone
    - D. Cartilage
 
-   Why: Muscle: strain has a T for tug, the pulled muscle. Ligament is the tempting one, but that’s a sprain. Bone injuries are fractures, and cartilage isn’t what “strain” means.
+   Why: Muscle: sTrain has a T for Tug, the pulled muscle. Ligament is the tempting one, but that’s a sprain. Bone injuries are fractures, and cartilage isn’t what “strain” means.
 
 2. What is a grade 3 strain?
 
@@ -110,7 +110,7 @@ The **anterior talofibular ligament** (**ATFL**) is the most commonly injured li
 
 **Picture this.** A footballer landing on a toe-pointed foot that tips over onto its outer edge. A little ATFL rope at the front of the ankle bone pings first and shouts “Always me!”
 
-**Memory aid: ATFL: Always Tears First.** The ATFL Always Tears First in a rolled ankle. Then the damage moves back: anterior talofibular, calcaneofibular, posterior talofibular.
+**Memory aid: ATFL: Always Tears First.** In a rolled ankle the ATFL almost always goes first, and it is the ankle ligament injured most often. If the roll is worse, the damage moves backwards: anterior talofibular, then calcaneofibular, then posterior talofibular.
 
 **On the couch.** For a rolled ankle, gently feel just in front of and below the lateral malleolus (the bony bump on the outside) for where the client is tender. If it’s recent, hot and swollen, follow PEACE from Module 16. The NHS says to get help if the client can’t put any weight on it.
 
@@ -242,7 +242,7 @@ It usually builds over the first day, peaks between 24 and 72 hours, and fades w
 
 **Picture this.** Someone striding happily down a big hill on Sunday, then on Tuesday walking down the stairs backwards, groaning, holding the banister.
 
-**Memory aid: DOMS: Downhill Only Makes Soreness.** Not literally only, but downhill running and other eccentric work are the big causes. And the soreness is Delayed: worst at 1 to 3 days.
+**Memory aid: DOMS: Delayed, and Downhill.** Two Ds. Delayed: the ache is worst at 1 to 3 days, not during the session. Downhill: running downhill and other eccentric work (muscles lengthening under load) cause the most.
 
 **On the couch.** Ask about recent exercise. Achy, tender muscles a day or two after a new or harder session that are easing day by day sound like DOMS. A sudden sharp pain during exercise sounds like a strain instead.
 
@@ -282,7 +282,7 @@ A 2017 review by Guo and colleagues pooled trials with 504 people. Massage after
    - C. Isometric
    - D. Stretching only
 
-   Why: Eccentric: Downhill Only Makes Soreness. Isometric causes less and concentric very little. Gentle stretching alone isn’t a recognised big cause.
+   Why: Eccentric: remember the two Ds, Delayed and Downhill. Isometric causes less and concentric very little. Gentle stretching alone isn’t a recognised big cause.
 
 3. Why can’t lactic acid be the cause of DOMS?
 

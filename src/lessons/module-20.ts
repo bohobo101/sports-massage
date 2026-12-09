@@ -163,7 +163,8 @@ export const MODULE_20_LESSONS: Lesson[] = [
         paragraphs: [
           'The healing phases from Module 16 are your best guide to what to do.',
           'In the first days (bleeding and **inflammation**, peaking at 1 to 3 days), follow **PEACE**: protect the area, and avoid deep work on it. You can still work on other areas.',
-          'During **proliferation** (from about 24 to 48 hours up to 2 to 3 weeks), new tissue is being laid down. **Remodelling** then carries on for a long time, which is when the tissue is ready for more work, alongside the **LOVE** approach of load and exercise.',
+          'During **proliferation** (from about 24 to 48 hours up to 2 to 3 weeks), new tissue is being laid down. It is still the weaker type III collagen, so work gently around the area.',
+          '**Remodelling** then carries on for a long time. This is when the tissue is ready for more work, alongside the **LOVE** approach of load and exercise.',
         ],
         picture: 'A building site. In the first days, there’s a “keep out” sign round the wet concrete. Later the builders are working and you can help carefully. Months on, the decorators are in and you can get stuck in.',
         memoryAid: { title: 'Wet concrete, keep off', text: 'Days old: keep off the wet concrete (PEACE, no deep work). Weeks to months: help with the LOVE (load, exercise, more hands-on work).' },
