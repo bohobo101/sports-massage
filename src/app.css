@@ -146,3 +146,14 @@ legend { font-weight: 700; margin-bottom: 8px; }
 .answers li { margin-bottom: 20px; }
 .review-list { list-style: none; padding: 0; }
 .review-item { margin: 16px 0; }
+
+/* Front and back figure: view toggle (buttons keep their label, state in aria-pressed) */
+.body-map-figure { display: grid; gap: 12px; justify-items: start; }
+.view-toggle { display: flex; gap: 8px; flex-wrap: wrap; }
+.view-toggle button { min-height: 44px; min-width: 44px; padding: 8px 16px; font: inherit; border: 2px solid var(--kit-ink); border-radius: 12px; background: var(--parchment); color: var(--kit-ink); cursor: pointer; }
+.view-toggle button[aria-pressed=true] { background: var(--midnight-blue); color: #fff; }
+.view-toggle button:focus-visible { outline: 3px solid var(--kit-focus); outline-offset: 2px; }
+.body-detail path, .body-detail circle { fill: none; stroke: var(--tissue-bone); stroke-width: 1.5; stroke-linecap: round; }
+.body-detail .body-dot { fill: var(--kit-ink); stroke: none; }
+.body-detail .body-detail-fill { fill: #E6DCC6; stroke: var(--tissue-bone); stroke-width: 1.5; }
+.body-detail .body-spine { stroke-dasharray: 4 6; }
