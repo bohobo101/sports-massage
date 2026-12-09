@@ -51,6 +51,10 @@ Share this page with the teacher. Status key: done, in progress, next, not start
 | 13.1 | The pelvic girdle | written | in app |
 | 13.2 | The hip joint | written | in app |
 | 13.3 | Muscles of the hip | written | in app |
+| 14 | Knee and ankle (content/lessons/module-14-knee-and-ankle.md) | written, waiting for B3x's review (9 Dec 2026) | not yet taken |
+| 14.1 | The knee joint | written | in app |
+| 14.2 | Muscles that move the knee | written | in app |
+| 14.3 | Ankle and foot | written | in app |
 | 13 to 21 | Phases 3 to 6 (see content/SYLLABUS.md) | not started | not started |
 
 ## Notes for the teacher
