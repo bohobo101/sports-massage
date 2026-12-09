@@ -159,6 +159,12 @@ legend { font-weight: 700; margin-bottom: 8px; }
 .label-disc-memory { background: var(--tert-saffron); }
 .label-disc-couch { background: var(--sec-plum); color: var(--glaze-cream); }
 .vote-row, .understand-row, .actions { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; margin: 12px 0; }
+/* Leave room so the score bar never covers the last buttons */
+.check-result { padding-bottom: 120px; }
+/* Score bar: fixed to the bottom of the screen, cream on deep cobalt (about 14:1 contrast, WCAG AAA) */
+.score-bar { position: fixed; left: 0; right: 0; bottom: 0; z-index: 20; padding: 12px 16px; background: var(--deep-cobalt); color: var(--glaze-cream); border-top: 3px solid var(--glaze-cream); font-size: 1.125rem; }
+.score-bar p { margin: 0; max-width: 40rem; }
+.score-bar:empty { display: none; }
 .vote-btn { min-height: 44px; min-width: 44px; padding: 8px 16px; font: inherit; color: var(--kit-ink); background: var(--glaze-cream); border: 2px solid var(--kit-ink); border-radius: 8px; cursor: pointer; text-decoration: none; display: inline-flex; align-items: center; gap: 6px; }
 .vote-btn[aria-pressed="true"] { background: var(--kit-ink); color: var(--glaze-cream); }
 .vote-btn:focus-visible, .quiz-option input:focus-visible { outline: 3px solid var(--kit-focus); outline-offset: 2px; box-shadow: 0 0 0 1px var(--kit-ink); }
