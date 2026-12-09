@@ -146,6 +146,7 @@ function Check({ lesson }: { lesson: Lesson }) {
     return (
       <div aria-live="polite" className="check-result">
         <h3>Your result</h3>
+        <p className="kit-hint">You can take the test as many times as you need to. The topics you’re a bit wobbly on will keep coming up till you’ve mastered them.</p>
         <p><strong>You got {result.score} out of {total} right.</strong> {didPass ? 'You passed this check.' : `The pass mark is ${Math.round(PASS_MARK * 100)} per cent. Not yet, so revise the questions you missed and try again.`}</p>
         {didPass && <p>Well done, you!</p>}
         <ol className="answers">
