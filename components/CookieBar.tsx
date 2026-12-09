@@ -21,7 +21,7 @@ export default function CookieBar({ appName, gaId, privacyHref = '/privacy', reo
         <section className="kit-cookie" aria-labelledby="kit-cookie-title">
           <p id="kit-cookie-desc">
             <strong id="kit-cookie-title" className="kit-cookie-title">Help make {appName} better</strong>{' '}
-            Your progress is saved either way. Can we also count which parts get used, so we can improve the tricky ones? No adverts, ever.{' '}
+            Your progress is saved either way. Can we also count which lessons get used, so we can improve the tricky ones? No adverts, ever.{' '}
             <a href={privacyHref}>Read the privacy notice</a>
           </p>
           <div className="kit-cookie-actions">

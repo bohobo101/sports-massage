@@ -6,7 +6,7 @@ export default function KofiLink({ placement, label = WORDING.footerLink }: { pl
   return (
     <a className="kit-kofi" href={kofiUrl(placement)} target="_blank" rel="noopener" data-placement={placement}
       onClick={() => { recordClick(); trackEvent('kofi_click', { placement }); }}>
-      <span aria-hidden="true">☕</span> {label}<span className="kit-sr-only">{WORDING.newTab}</span>
+      <span aria-hidden="true">☕</span> {label}<span className="kit-ext" aria-hidden="true"> ↗</span><span className="kit-sr-only">{WORDING.newTab}</span>
     </a>
   );
 }
