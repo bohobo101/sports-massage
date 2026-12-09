@@ -67,8 +67,8 @@ for (const size of SIZES) {
       await sw('Patterns on highlights').click();
 
       await sw('Show biarticular muscles').click();
-      await sw('Call them drama queens').click();
-      await page.getByRole('button', { name: 'Left rectus femoris, anterior view, biarticular (drama queen)' }).click();
+      await sw('Call them attention-seekers').click();
+      await page.getByRole('button', { name: 'Left rectus femoris, anterior view, biarticular (attention-seeker)' }).click();
       await expect(page.getByText('crosses the hip and knee')).toBeVisible();
       await check(page, `${size.name}-settings-biarticular-dots`);
 

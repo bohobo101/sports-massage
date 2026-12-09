@@ -39,7 +39,7 @@ export default function Settings() {
         <Switch id="set-biarticular" setting="biarticular" label="Show biarticular muscles"
           hint="Marks muscles that cross two joints. These are often strained, so they matter in sports massage" />
         {s.biarticular && (
-          <Switch id="set-drama" setting="dramaQueens" label="Call them drama queens"
+          <Switch id="set-drama" setting="dramaQueens" label="Call them attention-seekers"
             hint="Adds a playful nickname to help you remember them. The proper term, biarticular, always stays" />
         )}
         <p>Every muscle in a diagram has a name that screen readers announce, such as ‘Left biceps brachii, anterior view’. This is always on</p>

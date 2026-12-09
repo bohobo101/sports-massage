@@ -13,7 +13,7 @@ export type Settings = {
   readAloud: boolean;
   /** Mark muscles that cross two joints */
   biarticular: boolean;
-  /** Use the playful 'drama queen' name alongside 'biarticular' */
+  /** Use the playful 'attention-seeker' name alongside 'biarticular' */
   dramaQueens: boolean;
 };
 

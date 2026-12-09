@@ -33,7 +33,7 @@ describe('muscle labels', () => {
   it('names every shape with side and view, from the same data the screen shows', () => {
     const left = SHAPES.find((s) => s.id === 'biceps-brachii-left')!;
     expect(shapeLabel(left)).toBe('Left biceps brachii, anterior view');
-    expect(shapeLabel(left, { biarticular: true, dramaQueens: true })).toBe('Left biceps brachii, anterior view, biarticular (drama queen)');
+    expect(shapeLabel(left, { biarticular: true, dramaQueens: true })).toBe('Left biceps brachii, anterior view, biarticular (attention-seeker)');
     const words = speechFor(left);
     for (const part of [MUSCLES['biceps-brachii'].origin, MUSCLES['biceps-brachii'].insertion, MUSCLES['biceps-brachii'].action]) expect(words).toContain(part);
     expect(new Set(SHAPES.map((s) => shapeLabel(s))).size).toBe(SHAPES.length);
@@ -72,8 +72,8 @@ describe('settings page', () => {
     fireEvent.click(dys);
     expect(dys.getAttribute('aria-checked')).toBe('true');
     expect(screen.getByRole('switch', { name: 'Patterns on highlights' }).getAttribute('aria-checked')).toBe('true');
-    expect(screen.queryByRole('switch', { name: 'Call them drama queens' })).toBeNull();
+    expect(screen.queryByRole('switch', { name: 'Call them attention-seekers' })).toBeNull();
     fireEvent.click(screen.getByRole('switch', { name: 'Show biarticular muscles' }));
-    expect(screen.getByRole('switch', { name: 'Call them drama queens' })).toBeTruthy();
+    expect(screen.getByRole('switch', { name: 'Call them attention-seekers' })).toBeTruthy();
   });
 });

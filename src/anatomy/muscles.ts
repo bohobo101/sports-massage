@@ -77,7 +77,7 @@ export function shapeLabel(shape: MuscleShape, opts: { biarticular?: boolean; dr
   return label;
 }
 
-export const biarticularTag = (dramaQueens = false): string => (dramaQueens ? 'biarticular (drama queen)' : 'biarticular');
+export const biarticularTag = (dramaQueens = false): string => (dramaQueens ? 'biarticular (attention-seeker)' : 'biarticular');
 
 /** The words read aloud on tap: the same facts the panel shows. */
 export function speechFor(shape: MuscleShape, opts: { biarticular?: boolean; dramaQueens?: boolean } = {}): string {

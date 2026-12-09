@@ -91,7 +91,7 @@ export default function BodyMap({ title = 'Front of the body, simplified' }: { t
         <ul className="map-key" aria-label="Key">
           <li><svg aria-hidden="true" width="40" height="24"><rect x="2" y="2" width="36" height="20" rx="4" className="muscle is-selected key-swatch" /></svg> Selected muscle{s.patterns ? ' (stripes)' : ''}</li>
           {s.biarticular && (
-            <li><svg aria-hidden="true" width="40" height="24"><rect x="2" y="2" width="36" height="20" rx="4" className="muscle is-flagged key-swatch" /></svg> {s.dramaQueens ? 'Biarticular, the drama queens' : 'Biarticular, crosses two joints'}{s.patterns ? ' (dots)' : ''}</li>
+            <li><svg aria-hidden="true" width="40" height="24"><rect x="2" y="2" width="36" height="20" rx="4" className="muscle is-flagged key-swatch" /></svg> {s.dramaQueens ? 'Biarticular, the Maximum Melodrama' : 'Biarticular, crosses two joints'}{s.patterns ? ' (dots)' : ''}</li>
           )}
           <li><svg aria-hidden="true" width="40" height="24"><line x1="2" y1="12" x2="38" y2="12" className="line-artery" /></svg> Artery: solid line</li>
           <li><svg aria-hidden="true" width="40" height="24"><line x1="2" y1="12" x2="38" y2="12" className="line-vein" /></svg> Vein: dashed line</li>
@@ -99,7 +99,7 @@ export default function BodyMap({ title = 'Front of the body, simplified' }: { t
         </ul>
         {s.biarticular && (
           <p className="flag-note">
-            {s.dramaQueens && <>Why drama queens? </>}{BIARTICULAR_NOTE.text}.{' '}
+            {s.dramaQueens && <>Why Maximum Melodrama? </>}{BIARTICULAR_NOTE.text}.{' '}
             <a href={BIARTICULAR_NOTE.source.url} target="_blank" rel="noopener">Source<span className="kit-sr-only">: {BIARTICULAR_NOTE.source.title} (opens in a new tab)</span></a>
             {!BIARTICULAR_NOTE.reviewed && <> <span className="unreviewed">Not yet checked by a teacher</span></>}
           </p>
