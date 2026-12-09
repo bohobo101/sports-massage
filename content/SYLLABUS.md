@@ -65,7 +65,7 @@ Module 5 became the muscular system map, so the nervous system moved to Module 6
 | Module | Title | Planned lessons | Status |
 |---|---|---|---|
 | 19 | Massage techniques and physiology | The five classic strokes; what massage does; myths and honest claims | Written (app format) |
-| 20 | Treatment planning | Pre, during and post treatment, choosing techniques | Not started |
+| 20 | Treatment planning | Goals with the client; pre-event, post-event and between; matching treatment to healing | Written (app format) |
 
 ## Phase 6: Integration (Module 21)
 
