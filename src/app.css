@@ -121,3 +121,28 @@ legend { font-weight: 700; margin-bottom: 8px; }
 .flag-chip { display: inline-block; width: 24px; height: 16px; border: 3px solid var(--kit-ink); border-radius: 4px; background: radial-gradient(var(--deep-cobalt) 30%, transparent 32%) 0 0 / 6px 6px, var(--parchment); }
 .unreviewed { font-style: italic; }
 .sources a { overflow-wrap: anywhere; }
+
+/* Lessons: votes, simpler explanation, quiz and review (PLAYBOOK section 15). Targets 44px or more. */
+.lesson-list { list-style: none; padding: 0; margin: 0; }
+.lesson-list li { padding: 12px 0; border-top: 1px solid var(--kit-line); }
+.lesson-meta { color: var(--kit-ink); }
+.lesson-section { margin: 32px 0; }
+.memory-aid { border-left: 6px solid var(--kit-accent); }
+.memory-aid h3 { margin-top: 0; }
+.vote-row, .understand-row, .actions { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; margin: 12px 0; }
+.vote-btn { min-height: 44px; min-width: 44px; padding: 8px 16px; font: inherit; color: var(--kit-ink); background: var(--glaze-cream); border: 2px solid var(--kit-ink); border-radius: 8px; cursor: pointer; text-decoration: none; display: inline-flex; align-items: center; gap: 6px; }
+.vote-btn[aria-pressed="true"] { background: var(--kit-ink); color: var(--glaze-cream); }
+.vote-btn:focus-visible, .quiz-option input:focus-visible { outline: 3px solid var(--kit-focus); outline-offset: 2px; box-shadow: 0 0 0 1px var(--kit-ink); }
+.why-note { display: grid; gap: 8px; max-width: 70ch; }
+.why-note textarea { font: inherit; padding: 8px; border: 2px solid var(--kit-ink); border-radius: 8px; }
+.explain-pair { display: grid; gap: 16px; margin-top: 12px; }
+@media (min-width: 900px) { .explain-pair { grid-template-columns: 1fr 1fr; } }
+.explain-pair h4 { margin-top: 0; }
+.simpler { border-left: 6px solid var(--tissue-vein); }
+.quiz-q { border: 0; padding: 0; margin: 0 0 20px; }
+.quiz-q legend, .review-item legend { margin-bottom: 8px; }
+.quiz-option { display: flex; align-items: center; gap: 12px; min-height: 44px; padding: 6px 0; }
+.quiz-option input { width: 24px; height: 24px; flex: none; }
+.answers li { margin-bottom: 20px; }
+.review-list { list-style: none; padding: 0; }
+.review-item { margin: 16px 0; }

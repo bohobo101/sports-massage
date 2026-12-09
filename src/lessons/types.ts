@@ -1,0 +1,38 @@
+/** Lesson content types. Content is written by hand and checked by the teacher before it goes live (reviewed: true). */
+
+export type Section = {
+  /** Stable id, used to store votes and "I don't understand" requests */
+  id: string;
+  heading: string;
+  paragraphs: string[];
+  /** A short rhyme, mnemonic or picture to remember the hard part */
+  memoryAid?: { title: string; text: string };
+  /** Shown beside the original when the learner presses "I don't understand" */
+  simpler: string;
+};
+
+export type Question = {
+  id: string;
+  prompt: string;
+  options: string[];
+  /** Index of the right option in `options` */
+  answer: number;
+  /** Full answer, shown after the quiz whether right or wrong */
+  explanation: string;
+};
+
+export type Lesson = {
+  id: string;
+  module: number;
+  /** Position in the module, for example "1.2" */
+  code: string;
+  title: string;
+  minutes: number;
+  sections: Section[];
+  questions: Question[];
+  sources: { title: string; url: string }[];
+  /** False until the teacher has checked the facts */
+  reviewed: boolean;
+};
+
+export type Module = { number: number; title: string; lessons: string[] };
