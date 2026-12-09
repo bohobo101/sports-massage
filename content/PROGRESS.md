@@ -10,8 +10,8 @@ Share this page with the teacher. Status key: done, in progress, next, not start
 | 4 | Muscles: three muscle types, structure, origin and insertion, roles | done | 3/3 | no |
 | 4 deep dive 1 | Connective tissue layers | done | passed | no |
 | 4 deep dive 2 | Sliding filament detail | done | passed | no |
-| 4 deep dive 3 | Muscle fibre types | draft (content/lessons/module-04-deep-dive-fibre-types.md) | not yet taken | no |
-| 4 deep dive 4 | Contraction types | next | not started | no |
+| 4 deep dive 3 | Muscle fibre types | done, merged (content/lessons/module-04-deep-dive-fibre-types.md) | not yet taken | no |
+| 4 deep dive 4 | Contraction types | draft (content/lessons/module-04-deep-dive-contraction-types.md) | not yet taken | no |
 | 5 onwards | Phase 2: systems that matter for massage | not started | not started | no |
 
 ## Notes for the teacher
