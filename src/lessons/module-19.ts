@@ -39,7 +39,7 @@ export const MODULE_19_LESSONS: Lesson[] = [
         id: 'm19-l1-rub-tap-shake',
         heading: 'Friction, tapotement and vibration',
         paragraphs: [
-          'Friction is a small, firm rubbing movement, often circular or across the grain of the tissue, aimed at deeper structures. Avoid it on injured or inflamed areas.',
+          'Friction is a small, firm rubbing movement, often circular or across the grain of the tissue, aimed at deeper structures. Avoid it on fresh or inflamed injuries.',
           'Tapotement is rhythmic percussion: hacking, clapping, beating or pounding, often with quick alternating hands.',
           'Vibration is a rapid shaking or trembling of a body part, used for a short time.',
         ],
@@ -74,9 +74,9 @@ export const MODULE_19_LESSONS: Lesson[] = [
       {
         id: 'm19-q1-4',
         prompt: 'Where should you avoid friction?',
-        options: ['On a healthy, warmed-up calf', 'On an injured or inflamed area', 'On the back', 'Anywhere after effleurage'],
+        options: ['On a healthy, warmed-up calf', 'On a fresh or inflamed injury', 'On the back', 'Anywhere after effleurage'],
         answer: 1,
-        explanation: 'Avoid friction on injured or inflamed areas, as you learned with PEACE in Module 16. A healthy calf or back can take friction, and following effleurage is the normal order, not a reason to avoid it.',
+        explanation: 'Avoid friction on fresh or inflamed injuries, as you learned with PEACE in Module 16. A healthy calf or back can take friction, and following effleurage is the normal order, not a reason to avoid it.',
       },
     ],
   },
@@ -94,7 +94,10 @@ export const MODULE_19_LESSONS: Lesson[] = [
         heading: 'Four possible ways massage works',
         paragraphs: [
           'A well-known review by Weerapong, Hume and Kolt sorted the proposed effects of massage into four groups.',
-          '**Biomechanical**: pressure may make muscle more compliant (less stiff), increasing **range of motion**. **Physiological**: pressure may increase blood flow, and rubbing may warm the muscle. **Neurological**: depending on the technique, massage may increase or decrease how excitable the nerves to the muscle are. **Psychological**: less anxiety and better mood, which help relaxation.',
+          '**Biomechanical**: pressure may make muscle more compliant (less stiff), increasing **range of motion**.',
+          '**Physiological**: pressure may increase blood flow, and rubbing may warm the muscle.',
+          '**Neurological**: depending on the technique, massage may make the nerves to the muscle more or less excitable.',
+          '**Psychological**: less anxiety and better mood, which help relaxation.',
           'The authors were honest: many of these mechanisms are proposed rather than proven, and there is little scientific data on massage improving performance.',
         ],
         picture: 'Four doors into the same massage room, labelled Body, Blood, Brain and Mood. Some doors have a sign saying “proven”, and others say “we think so”.',

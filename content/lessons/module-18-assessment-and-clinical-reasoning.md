@@ -94,7 +94,7 @@ The idea is that each test stresses different tissues. Contractile tissue means 
 
 **Picture this.** A puppet show. Active: the puppet dances by itself. Passive: you move the puppet’s strings while it goes floppy. Resisted: the puppet pushes against your hand but doesn’t move.
 
-**Memory aid: They do it, you do it, push me.** Active: they do it. Passive: you do it. Resisted: they push, nothing moves. Resisted tests the muscle, because only muscle can push.
+**Memory aid: They move, you move, nobody moves.** Active: they move it. Passive: you move it while they relax. Resisted: they push, you hold, nobody moves. Only muscle can push, so resisted tests the muscle.
 
 **On the couch.** Before massaging a sore shoulder, try the three tests gently and compare with the other side. They help you decide what tissue to focus on, and whether you need to refer.
 
@@ -186,7 +186,7 @@ Never massage a leg you suspect has a DVT.
 
 **Picture this.** A horse’s tail (cauda equina is Latin for horse’s tail) wrapped round a saddle. And a single swollen, red, hot calf glowing like a warning light.
 
-**Memory aid: Saddle, bladder, legs: go now. One hot calf: hands off.** Numb saddle, bladder or bowel changes, or weak legs: send them to A&E now. One hot, swollen, painful calf: don’t touch, get it checked urgently.
+**Memory aid: Saddle, bladder, legs: A&E now. Hot calf: hands off.** Numb saddle, bladder or bowel changes, or weak legs: send them to A&E now. One hot, swollen, painful calf: don’t touch, get it checked urgently.
 
 **On the couch.** If a client with back pain mentions numbness around their bottom or trouble passing urine, stop and tell them to go to A&E today. If one calf is hot, swollen and painful, don’t massage it: send them for urgent medical advice.
 
