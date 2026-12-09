@@ -61,20 +61,13 @@ for (const size of SIZES) {
       await expect(page.getByRole('heading', { name: 'Left biceps brachii, anterior view' })).toBeVisible();
       await check(page, `${size.name}-settings-default-stripes`);
 
-      await sw('Patterns on highlights').click();
-      await expect(sw('Patterns on highlights')).toHaveAttribute('aria-checked', 'false');
-      await check(page, `${size.name}-settings-patterns-off`);
-      await sw('Patterns on highlights').click();
-
-      await sw('Show biarticular muscles').click();
-      await sw('Call them drama queens').click();
-      await page.getByRole('button', { name: 'Left rectus femoris, anterior view, biarticular (drama queen)' }).click();
+      await page.getByRole('button', { name: 'Left rectus femoris, anterior view, biarticular (attention-seeker)' }).click();
       await expect(page.getByText('crosses the hip and knee')).toBeVisible();
       await check(page, `${size.name}-settings-biarticular-dots`);
 
       await sw('Dyslexia-friendly text').click();
       await expect(page.locator('html')).toHaveAttribute('data-dyslexia', 'true');
-      expect(await page.evaluate(() => getComputedStyle(document.body).fontFamily)).toContain('OpenDyslexic');
+      expect(await page.evaluate(() => getComputedStyle(document.body).fontFamily)).toContain('Atkinson Hyperlegible');
       await page.reload();
       await expect(sw('Dyslexia-friendly text')).toHaveAttribute('aria-checked', 'true');
       await check(page, `${size.name}-settings-dyslexia`);

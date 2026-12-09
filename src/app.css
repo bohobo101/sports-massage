@@ -9,13 +9,16 @@
   --brand: var(--deep-cobalt); --panel: var(--parchment);
   /* Midnight blue is under 7:1 on parchment, so links on parchment use deep cobalt */
   --link-on-panel: var(--deep-cobalt);
+  /* Lexend for reading text, Source Serif 4 for headings (both bundled, so the same on every device) */
+  --kit-body: "Lexend", Arial, sans-serif;
+  --kit-display: "Source Serif 4", Georgia, serif;
   color-scheme: light;
 }
-/* Dyslexia-friendly setting: OpenDyslexic, WCAG 1.4.12 spacing, warm low-glare background */
+/* Dyslexia-friendly setting: Atkinson Hyperlegible, WCAG 1.4.12 spacing, warm low-glare background */
 :root[data-dyslexia=true] {
   --kit-bg: var(--warm-low-glare);
-  --kit-body: "OpenDyslexic", "Source Sans 3", Arial, sans-serif;
-  --kit-display: "OpenDyslexic", Georgia, serif;
+  --kit-body: "Atkinson Hyperlegible", "Lexend", Arial, sans-serif;
+  --kit-display: "Atkinson Hyperlegible", Georgia, serif;
 }
 :root[data-dyslexia=true] body { letter-spacing: 0.12em; word-spacing: 0.16em; line-height: 1.8; }
 :root[data-dyslexia=true] :is(h1, h2, h3) { letter-spacing: 0.06em; line-height: 1.5; }
@@ -99,10 +102,10 @@ legend { font-weight: 700; margin-bottom: 8px; }
 .muscle.is-flagged { fill: #D8C9A3; stroke: var(--kit-ink); stroke-width: 5; }
 .muscle.is-selected { fill: var(--midnight-blue); stroke: var(--kit-ink); stroke-width: 3; }
 .muscle.is-selected.is-flagged { stroke-width: 5; }
-:root[data-patterns=true] .muscle.is-flagged { fill: url(#pat-dots); }
-:root[data-patterns=true] .muscle.is-selected { fill: url(#pat-stripes); }
+.muscle.is-flagged { fill: url(#pat-dots); }
+.muscle.is-selected { fill: url(#pat-stripes); }
 .key-swatch.is-flagged { fill: #D8C9A3; stroke-width: 3; }
-:root[data-patterns=true] .key-swatch.is-flagged { fill: url(#pat-dots); }
+.key-swatch.is-flagged { fill: url(#pat-dots); }
 .pat-bg-selected { fill: var(--midnight-blue); } .pat-fg-selected { fill: var(--glaze-cream); }
 .pat-bg-flag { fill: var(--parchment); } .pat-fg-flag { fill: var(--deep-cobalt); }
 .muscle:focus { outline: none; }

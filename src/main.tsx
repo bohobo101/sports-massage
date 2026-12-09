@@ -1,10 +1,13 @@
 import { StrictMode } from 'react';
 import { createRoot } from 'react-dom/client';
-import '@fontsource/source-sans-3/400.css';
-import '@fontsource/source-sans-3/700.css';
-// OpenDyslexic (SIL Open Font License 1.1). Browsers only download it when the dyslexia-friendly setting is on.
-import '@fontsource/opendyslexic/latin-400.css';
-import '@fontsource/opendyslexic/latin-700.css';
+// Body text: Lexend. Headings: Source Serif 4. Both SIL Open Font License 1.1.
+import '@fontsource/lexend/latin-400.css';
+import '@fontsource/lexend/latin-700.css';
+import '@fontsource/source-serif-4/latin-400.css';
+import '@fontsource/source-serif-4/latin-700.css';
+// Atkinson Hyperlegible (SIL OFL 1.1) for the dyslexia-friendly setting. Browsers only download a font when it is used.
+import '@fontsource/atkinson-hyperlegible/latin-400.css';
+import '@fontsource/atkinson-hyperlegible/latin-700.css';
 import '../components/kit.css';
 import './app.css';
 import { loadAnalytics } from '../lib/analytics';
