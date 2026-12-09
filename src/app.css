@@ -79,7 +79,8 @@ body:has(.kit-cookie) .kit-footer { padding-bottom: 160px; }
 fieldset { border: 0; padding: 0; margin: 0 0 24px; }
 legend { font-weight: 700; margin-bottom: 8px; }
 .kit-details { margin: 24px 0; }
-.kit-details summary { cursor: pointer; color: var(--kit-accent); text-decoration: underline; min-height: 44px; display: list-item; padding: 8px 0; }
+/* Disclosure link style (PLAYBOOK section 7): 1px background line under 0.2em padding, clear of descenders. */
+.kit-details summary { cursor: pointer; color: var(--kit-accent); text-decoration: none; background-image: linear-gradient(currentColor, currentColor); background-repeat: no-repeat; background-size: 100% 1px; background-position: 0 100%; min-height: 44px; display: list-item; width: fit-content; padding: 8px 0 calc(8px + 0.2em); }
 .kit-details summary:focus-visible { outline: 3px solid var(--kit-focus); box-shadow: 0 0 0 6px var(--kit-ink); }
 .kit-status:empty { margin: 0; }
 .kit-warning { background: #fff; padding: 12px 16px; }
