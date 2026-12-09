@@ -67,6 +67,20 @@ export const MODULE_1_LESSONS: Lesson[] = [
         options: ['Facing the thighs', 'Backwards, thumbs pointing in', 'Upwards, like holding a tray', 'Forwards, thumbs pointing away from the body'],
         answer: 3,
         explanation: 'Forwards, thumbs pointing away from the body: the ta-da. Facing the thighs is how most people stand when relaxed, which is exactly why it’s the tempting wrong answer. Backwards and tray-style are nowhere near a ta-da.',
+        variants: [
+          {
+            prompt: 'Standing in the anatomical position, which way do your thumbs point?',
+            options: ['Towards your body', 'Away from your body', 'Straight up at the ceiling', 'Behind you'],
+            answer: 1,
+            explanation: 'Away from the body. With the palms facing forwards, the thumbs point outwards, which is why the two forearm bones lie side by side.',
+          },
+          {
+            prompt: 'Which pose is the anatomical position?',
+            options: ['Arms out wide, palms down', 'Arms hanging by the sides, palms facing forwards', 'Arms crossed, palms facing back', 'Arms over the head'],
+            answer: 1,
+            explanation: 'Arms hanging by the sides with the palms facing forwards: the ta-da pose.',
+          },
+        ],
       },
       {
         id: 'm1-q1-2',
@@ -74,6 +88,14 @@ export const MODULE_1_LESSONS: Lesson[] = [
         options: ['The anatomical position', 'Their relaxed lying pose', 'A sitting pose', 'Whatever pose the couch allows'],
         answer: 0,
         explanation: 'Always the anatomical position. However the client is lying, sitting or twisted, we describe them as if they were standing in the ta-da pose. One pose for everyone means nobody argues about what ‘front’ means. The other answers would change from client to client.',
+        variants: [
+          {
+            prompt: 'A client is lying face up on the couch. Which pose do you still use to describe their body?',
+            options: ['Their lying pose', 'The anatomical position', 'Side-lying', 'Whatever pose they chose'],
+            answer: 1,
+            explanation: 'The anatomical position. Describing every body from it keeps the words the same, whatever pose the client is in.',
+          },
+        ],
       },
       {
         id: 'm1-q1-3',
@@ -81,6 +103,14 @@ export const MODULE_1_LESSONS: Lesson[] = [
         options: ['Your left', 'Straight ahead of you', 'Your right', 'It depends which way they are lying'],
         answer: 2,
         explanation: 'Your right. Face to face, the sides swap place. Left and right always belong to the client’s body, so the answer can’t depend on where you stand or how they lie.',
+        variants: [
+          {
+            prompt: 'You face a client. Their right knee is on which side from your point of view?',
+            options: ['Your right', 'Your left', 'Straight ahead of you', 'It depends on their pose'],
+            answer: 1,
+            explanation: 'Your left. Face to face, the sides swap places, so the client’s right knee is on your left.',
+          },
+        ],
       },
       {
         id: 'm1-q1-4',
@@ -88,6 +118,14 @@ export const MODULE_1_LESSONS: Lesson[] = [
         options: ['Prone', 'Supine', 'Side-lying', 'The anatomical position'],
         answer: 1,
         explanation: 'Supine: lying on your spine, holding soup. Prone is face down, flat on your nose. Side-lying is lying on one side. The anatomical position is standing, so it’s not a way of lying on the couch at all.',
+        variants: [
+          {
+            prompt: 'A client lies face down, nose in the face hole. What is this position called?',
+            options: ['Supine', 'Prone', 'The anatomical position', 'Lateral'],
+            answer: 1,
+            explanation: 'Prone: lying face down. Supine is the opposite, lying face up.',
+          },
+        ],
       },
     ],
   },
@@ -147,6 +185,14 @@ export const MODULE_1_LESSONS: Lesson[] = [
         options: ['Anterior', 'Superior', 'Posterior', 'Medial'],
         answer: 2,
         explanation: 'Posterior, as in your posterior, your bum, which is round the back. Anterior is its opposite partner, the front. Superior means towards the head and medial means towards the midline, so neither is about the back.',
+        variants: [
+          {
+            prompt: 'Which term means towards the front of the body?',
+            options: ['Posterior', 'Inferior', 'Anterior', 'Medial'],
+            answer: 2,
+            explanation: 'Anterior, the front. Posterior is its opposite, the back.',
+          },
+        ],
       },
       {
         id: 'm1-q2-2',
@@ -154,6 +200,14 @@ export const MODULE_1_LESSONS: Lesson[] = [
         options: ['Proximal', 'Distal', 'Medial', 'Inferior'],
         answer: 0,
         explanation: 'Proximal. Measure from where the arm joins the trunk, at the shoulder. The elbow is closer to the shoulder than the wrist is, so it’s the close pal. Distal is the wrong way round. Inferior is wrong too, because in the ta-da pose the elbow is above the wrist, and for limbs we use proximal and distal anyway.',
+        variants: [
+          {
+            prompt: 'The wrist is ___ to the elbow.',
+            options: ['Proximal', 'Distal', 'Medial', 'Superficial'],
+            answer: 1,
+            explanation: 'Distal. The arm joins the trunk at the shoulder, so the wrist is further from that point than the elbow is.',
+          },
+        ],
       },
       {
         id: 'm1-q2-3',
@@ -161,6 +215,14 @@ export const MODULE_1_LESSONS: Lesson[] = [
         options: ['Lateral', 'Inferior', 'Superficial', 'Medial'],
         answer: 3,
         explanation: 'Medial. The nose sits on the midline and the ears are out at the sides. So the ears are lateral to the nose, and the nose is medial to the ears. Always check which way round the sentence goes.',
+        variants: [
+          {
+            prompt: 'The ears are ___ to the nose.',
+            options: ['Medial', 'Lateral', 'Superior', 'Deep'],
+            answer: 1,
+            explanation: 'Lateral. The nose sits on the midline and the ears are out at the sides, further from the midline.',
+          },
+        ],
       },
       {
         id: 'm1-q2-4',
@@ -168,6 +230,14 @@ export const MODULE_1_LESSONS: Lesson[] = [
         options: ['Deep', 'Superficial', 'Proximal', 'Contralateral'],
         answer: 1,
         explanation: 'Superficial: the skin is at the surface, the party person who only talks about your hair. The muscles are deep to the skin. Proximal is for limbs and contralateral is about sides, so neither describes depth.',
+        variants: [
+          {
+            prompt: 'The muscles are ___ to the skin.',
+            options: ['Superficial', 'Deep', 'Distal', 'Medial'],
+            answer: 1,
+            explanation: 'Deep. The muscles lie under the skin, further from the surface.',
+          },
+        ],
       },
       {
         id: 'm1-q2-6',
@@ -175,6 +245,14 @@ export const MODULE_1_LESSONS: Lesson[] = [
         options: ['The proximal end', 'The distal end', 'The posterior end', 'The contralateral end'],
         answer: 1,
         explanation: 'The distal end. The lemur’s tail dangles down towards the knee, far from where the leg joins the trunk at the hip. The proximal end is up at the hip, by the lemur’s face. Posterior means the back and contralateral means the other side, and neither names an end of a bone.',
+        variants: [
+          {
+            prompt: 'A client points to a spot on the upper thigh, near the hip. Which end of the femur is that?',
+            options: ['The distal end', 'The proximal end', 'The lateral end', 'The superficial end'],
+            answer: 1,
+            explanation: 'The proximal end. The hip is where the leg joins the trunk, so a spot near the hip is at the proximal end.',
+          },
+        ],
       },
     ],
   },
@@ -237,6 +315,14 @@ export const MODULE_1_LESSONS: Lesson[] = [
         options: ['Frontal', 'Coronal', 'Transverse', 'Sagittal'],
         answer: 3,
         explanation: 'Sagittal: Cupid’s arrow through the nose. Frontal and coronal are two names for the same plane, the glass door, which splits front from back. Transverse is the magician’s saw, top from bottom.',
+        variants: [
+          {
+            prompt: 'Which plane runs from front to back and splits the body into left and right halves?',
+            options: ['Frontal', 'Transverse', 'Sagittal', 'Oblique'],
+            answer: 2,
+            explanation: 'Sagittal, the arrow through the nose. Frontal is the glass door, which splits the body into front and back.',
+          },
+        ],
       },
       {
         id: 'm1-q3-2',
@@ -244,6 +330,14 @@ export const MODULE_1_LESSONS: Lesson[] = [
         options: ['Abduction, frontal', 'Flexion, sagittal', 'Rotation, transverse', 'Adduction, sagittal'],
         answer: 1,
         explanation: 'Flexion in the sagittal plane. The forearm swings forwards and up, down the narrow corridor. Abduction is frontal and rotation is transverse, so neither fits a bend. ‘Adduction, sagittal’ is a mismatch, because adduction lives in the frontal plane.',
+        variants: [
+          {
+            prompt: 'Straightening the knee is which movement, and in which plane?',
+            options: ['Extension, sagittal', 'Abduction, frontal', 'Rotation, transverse', 'Flexion, sagittal'],
+            answer: 0,
+            explanation: 'Extension in the sagittal plane. The lower leg swings forwards and out, down the narrow corridor. Bending the knee is flexion.',
+          },
+        ],
       },
       {
         id: 'm1-q3-3',
@@ -251,6 +345,14 @@ export const MODULE_1_LESSONS: Lesson[] = [
         options: ['Adduction', 'Extension', 'Abduction', 'Rotation'],
         answer: 2,
         explanation: 'Abduction: the arm is taken away from the midline, abducted by aliens. Adduction brings it back in. Extension is a sagittal movement and rotation is a twist, so neither is a lift out to the side.',
+        variants: [
+          {
+            prompt: 'Bringing the arm back in towards the body is called what?',
+            options: ['Abduction', 'Adduction', 'Flexion', 'Rotation'],
+            answer: 1,
+            explanation: 'Adduction, the opposite of abduction. It brings the limb back towards the midline.',
+          },
+        ],
       },
       {
         id: 'm1-q3-4',
@@ -258,6 +360,14 @@ export const MODULE_1_LESSONS: Lesson[] = [
         options: ['Frontal', 'Sagittal', 'Transverse', 'No plane, it is just up and down'],
         answer: 0,
         explanation: 'Frontal. The shoulders slide up and down along the glass door without leaving it. Up and down feels sagittal, but sagittal movements go forwards and backwards. There’s no twist, so it isn’t transverse, and every movement belongs to a plane.',
+        variants: [
+          {
+            prompt: 'A client lifts both shoulders up towards their ears. Which plane is that movement in?',
+            options: ['Sagittal', 'Transverse', 'Frontal', 'Oblique'],
+            answer: 2,
+            explanation: 'Frontal. The shoulders slide up and down along the glass door without leaving it.',
+          },
+        ],
       },
       {
         id: 'm1-q3-5',
@@ -265,6 +375,14 @@ export const MODULE_1_LESSONS: Lesson[] = [
         options: ['Sagittal', 'Transverse', 'It changes halfway round', 'Frontal'],
         answer: 3,
         explanation: 'Frontal. The body wheels sideways, flat along the glass door the whole time. It feels like a spin, which tempts people towards transverse, but transverse means twisting round inside the hula hoop. A forward roll would be sagittal.',
+        variants: [
+          {
+            prompt: 'A client bends sideways, bringing one ear towards the shoulder. Which plane is that in?',
+            options: ['Sagittal', 'Transverse', 'Frontal', 'Oblique'],
+            answer: 2,
+            explanation: 'Frontal. The body bends sideways, flat along the glass door.',
+          },
+        ],
       },
       {
         id: 'm1-q3-6',
@@ -272,6 +390,14 @@ export const MODULE_1_LESSONS: Lesson[] = [
         options: ['Sagittal', 'Transverse', 'Frontal', 'All three at once'],
         answer: 1,
         explanation: 'Transverse: your head twists round inside the hula hoop. Nodding yes is sagittal, and tilting an ear to your shoulder (maybe) is frontal.',
+        variants: [
+          {
+            prompt: 'Nodding your head to say yes happens in which plane?',
+            options: ['Frontal', 'Sagittal', 'Transverse', 'Oblique'],
+            answer: 1,
+            explanation: 'Sagittal: the head nods forwards and back, through the arrow.',
+          },
+        ],
       },
     ],
   },
