@@ -1,8 +1,9 @@
 import { useState, type FormEvent } from 'react';
 import { usePath, normalise } from '../router';
-import { lessonById, passed, PASS_MARK } from '../lessons';
+import { LESSONS, lessonById, passed, PASS_MARK } from '../lessons';
+import { buildRetest } from '../lessons/retest';
 import { recordQuiz, updateExplanation, useLearning, type Vote } from '../lessons/store';
-import type { Lesson, Section } from '../lessons/types';
+import type { Lesson, Question, Section } from '../lessons/types';
 import { APP_NAME } from '../config';
 
 /** Route target for /lessons/<id>. Reads the id from the address so the page stays a plain component. */
@@ -76,6 +77,8 @@ function ExplanationFeedback({ section }: { section: Section }) {
 function Check({ lesson }: { lesson: Lesson }) {
   const { quizzes } = useLearning();
   const saved = quizzes[lesson.id];
+  /** The questions on the screen: the lesson's own check, or a "Test me again" retest */
+  const [active, setActive] = useState<Question[]>(() => lesson.questions);
   const [answers, setAnswers] = useState<(number | undefined)[]>(() => lesson.questions.map(() => undefined));
   const [result, setResult] = useState<{ score: number; checked: boolean[] } | null>(null);
   const [missing, setMissing] = useState(0);
@@ -87,16 +90,33 @@ function Check({ lesson }: { lesson: Lesson }) {
     const unanswered = answers.filter((a) => a === undefined).length;
     setMissing(unanswered);
     if (unanswered > 0) return;
-    const checked = lesson.questions.map((q, i) => answers[i] === q.answer);
+    const checked = active.map((q, i) => answers[i] === q.answer);
     const score = checked.filter(Boolean).length;
-    const total = lesson.questions.length;
+    const total = active.length;
     setResult({ score, checked });
     recordQuiz(lesson.id, { score, total, passed: passed(score, total), at: Date.now() },
-      lesson.questions.map((q, i) => ({ questionId: q.id, correct: checked[i] })));
+      active.map((q, i) => ({ questionId: q.id, correct: checked[i] })));
   };
 
-  const retry = () => { setAnswers(lesson.questions.map(() => undefined)); setResult(null); setMissing(0); };
-  const total = lesson.questions.length;
+  const retry = () => {
+    setActive(lesson.questions);
+    setAnswers(lesson.questions.map(() => undefined));
+    setResult(null);
+    setMissing(0);
+  };
+
+  const testAgain = () => {
+    if (!result) return;
+    const missedIds = active.filter((_, i) => !result.checked[i]).map((q) => q.id);
+    const modulePool = LESSONS.filter((l) => l.module === lesson.module);
+    const next = buildRetest(lesson, missedIds, modulePool);
+    setActive(next);
+    setAnswers(next.map(() => undefined));
+    setResult(null);
+    setMissing(0);
+  };
+
+  const total = active.length;
 
   if (result) {
     const didPass = passed(result.score, total);
@@ -106,7 +126,7 @@ function Check({ lesson }: { lesson: Lesson }) {
         <p><strong>You got {result.score} out of {total} right.</strong> {didPass ? 'You passed this check.' : `The pass mark is ${Math.round(PASS_MARK * 100)} per cent. Not yet, so revise the questions you missed and try again.`}</p>
         {didPass && <p>Well done, you!</p>}
         <ol className="answers">
-          {lesson.questions.map((q, i) => (
+          {active.map((q, i) => (
             <li key={q.id}>
               <p><span aria-hidden="true">{result.checked[i] ? '✓ ' : '✗ '}</span>
                 <strong>{result.checked[i] ? 'Right' : 'Wrong'}:</strong> {q.prompt}</p>
@@ -118,6 +138,7 @@ function Check({ lesson }: { lesson: Lesson }) {
         </ol>
         <div className="actions">
           {!didPass && <a className="vote-btn" href="/review">Revise missed questions</a>}
+          <button type="button" className="vote-btn" onClick={testAgain}>Test me again</button>
           <button type="button" className="vote-btn" onClick={retry}>Try the check again</button>
         </div>
       </div>
@@ -128,7 +149,7 @@ function Check({ lesson }: { lesson: Lesson }) {
     <form onSubmit={submit} noValidate>
       {saved && <p className="kit-hint">Last check: {saved.score} out of {saved.total}, {saved.passed ? 'passed' : 'not passed'}.</p>}
       {missing > 0 && <p role="alert" className="kit-error">Answer every question. {missing} still to answer.</p>}
-      {lesson.questions.map((q, qi) => (
+      {active.map((q, qi) => (
         <fieldset key={q.id} className="quiz-q">
           <legend><strong>{qi + 1}. {q.prompt}</strong></legend>
           {q.options.map((opt, oi) => (
