@@ -43,7 +43,7 @@ export default function BodyMap({ title: frontTitle = 'Front of the body, simpli
         <button type="button" aria-pressed={view === 'front'} onClick={() => showView('front')}>Front view</button>
         <button type="button" aria-pressed={view === 'back'} onClick={() => showView('back')}>Back view</button>
       </div>
-      <svg viewBox="0 0 300 420" role="group" aria-labelledby="body-map-title" className="body-map-svg" data-testid="body-map">
+      <svg viewBox={view === 'front' ? '0 0 640 1115' : '0 0 300 420'} role="group" aria-labelledby="body-map-title" className="body-map-svg" data-testid="body-map">
         <title id="body-map-title">{title}</title>
         <defs>
           <pattern id="pat-stripes" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
@@ -55,7 +55,11 @@ export default function BodyMap({ title: frontTitle = 'Front of the body, simpli
             <circle cx="4" cy="4" r="1.8" className="pat-fg-flag" />
           </pattern>
         </defs>
-        {/* Body outline and details: decoration only */}
+        {view === 'front' && (
+          <image href="/anatomy/muscles-front.png" x="0" y="0" width="640" height="1115" preserveAspectRatio="xMidYMid meet" aria-hidden="true" />
+        )}
+        {/* Body outline and details: decoration only (back view) */}
+        {(view as FigureView) === 'back' && (
         <g aria-hidden="true" className="body-outline">
           <path className="body-detail-fill" d="M138 56 L138 84 Q150 92 162 84 L162 56 Z" />
           <circle cx="150" cy="44" r="28" />
@@ -100,6 +104,7 @@ export default function BodyMap({ title: frontTitle = 'Front of the body, simpli
             </g>
           )}
         </g>
+        )}
         {view === 'front' && SHAPES.map((shape) => {
           const m = MUSCLES[shape.key];
           const isSel = selected?.id === shape.id;
@@ -114,6 +119,11 @@ export default function BodyMap({ title: frontTitle = 'Front of the body, simpli
           );
         })}
       </svg>
+      {view === 'front' && (
+        <p className="image-credit">
+          Figure adapted from <a href="https://commons.wikimedia.org/wiki/File:Muscles_front_and_back.svg" target="_blank" rel="noopener">Muscles front and back, by OpenStax, Tomáš Kebert and umimeto.org<span className="kit-sr-only"> (opens in a new tab)</span></a>, licensed <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0<span className="kit-sr-only"> (opens in a new tab)</span></a>. Cropped to the front view, with tap areas added.
+        </p>
+      )}
       </div>
 
       <div className="body-map-side">
