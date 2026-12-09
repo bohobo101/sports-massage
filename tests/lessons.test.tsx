@@ -3,7 +3,8 @@ import { afterEach, beforeEach, describe, expect, it } from 'vitest';
 import { act, cleanup, fireEvent, render, screen } from '@testing-library/react';
 import App from '../src/App';
 import { navigate } from '../src/router';
-import { gradeCard, isDue, BOX_GAP_DAYS } from '../src/lessons/srs';
+import { gradeCard, isDue, migrateLegacyCard } from '../src/lessons/srs';
+import { State } from 'ts-fsrs';
 import { dueQuestionIds } from '../src/lessons/review';
 import { LESSONS, lessonById, passed } from '../src/lessons';
 import { readLearning, resetLearningCache } from '../src/lessons/store';
@@ -15,19 +16,28 @@ beforeEach(() => { localStorage.clear(); resetLearningCache(); });
 afterEach(() => { cleanup(); localStorage.clear(); resetLearningCache(); history.replaceState(null, '', '/'); });
 
 describe('spaced repetition', () => {
-  it('sends a missed question straight back to box 1', () => {
-    const c = gradeCard({ box: 4, due: 0, missed: false }, false, 1000);
-    expect(c).toEqual({ box: 1, due: 1000, missed: true });
+  it('sends a missed question back to be relearnt the same day', () => {
+    const now = 1_000_000_000_000;
+    const c = gradeCard(migrateLegacyCard({ box: 4, due: now, missed: false }), false, now);
+    expect(c.state).toBe(State.Relearning);
+    expect(c.lapses).toBe(1);
+    expect(c.due).toBeLessThanOrEqual(now + 86_400_000);
   });
-  it('moves a right answer up one box and waits longer each time', () => {
-    const now = 0;
+  it('spaces out right answers more each time', () => {
+    const now = 1_000_000_000_000;
     let c = gradeCard(undefined, true, now);
-    expect(c.box).toBe(2);
-    expect(c.due).toBe(BOX_GAP_DAYS[1] * DAY);
-    c = gradeCard(c, true, now);
-    expect(c.box).toBe(3);
-    for (let i = 0; i < 5; i++) c = gradeCard(c, true, now);
-    expect(c.box).toBe(5);
+    let last = 0;
+    for (let i = 0; i < 4; i++) {
+      c = gradeCard(c, true, c.due);
+      const gap = c.scheduled_days;
+      expect(gap).toBeGreaterThan(last);
+      last = gap;
+    }
+  });
+  it('converts a saved Leitner card to FSRS', () => {
+    const now = 1_000_000_000_000;
+    expect(migrateLegacyCard({ box: 3, due: now, missed: false }).state).toBe(State.Review);
+    expect(migrateLegacyCard({ box: 3, due: now, missed: true }).state).toBe(State.Relearning);
   });
   it('treats a new question as due', () => {
     expect(isDue(undefined, 0)).toBe(true);
@@ -73,7 +83,7 @@ describe('lesson content', () => {
 
 describe('review queue', () => {
   it('includes missed questions and leaves out new ones', () => {
-    const cards = { a: { box: 1, due: 0, missed: true }, b: { box: 2, due: 0, missed: false }, c: { box: 3, due: 9e15, missed: false } };
+    const cards = { a: migrateLegacyCard({ box: 1, due: 0, missed: true }), b: migrateLegacyCard({ box: 2, due: 0, missed: false }), c: migrateLegacyCard({ box: 3, due: 9e15, missed: false }) };
     expect(dueQuestionIds(cards, 1)).toEqual(['a', 'b']);
   });
 });
@@ -120,6 +130,6 @@ describe('lesson pages', () => {
     fireEvent.click(screen.getByRole('button', { name: 'Check my answers' }));
     expect(screen.getByText(/You got 4 out of 5 right/)).toBeTruthy();
     expect(readLearning().quizzes[lesson.id].passed).toBe(true);
-    expect(readLearning().cards[lesson.questions[0].id].missed).toBe(true);
+    expect(readLearning().cards[lesson.questions[0].id].state).toBe(State.Learning);
   });
 });
