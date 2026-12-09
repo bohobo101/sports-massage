@@ -1,13 +1,15 @@
 import { MODULE_1_LESSONS } from './module-01';
 import { MODULE_5_LESSONS } from './module-05';
+import { MODULE_6_LESSONS } from './module-06';
 import type { Lesson, Module, Question } from './types';
 
 /** Every lesson that is written and checked for the app. Other modules are in content/SYLLABUS.md. */
-export const LESSONS: Lesson[] = [...MODULE_1_LESSONS, ...MODULE_5_LESSONS];
+export const LESSONS: Lesson[] = [...MODULE_1_LESSONS, ...MODULE_5_LESSONS, ...MODULE_6_LESSONS];
 
 export const MODULES: Module[] = [
   { number: 1, title: 'Foundations', lessons: MODULE_1_LESSONS.map((l) => l.id) },
   { number: 5, title: 'Muscular system map', lessons: MODULE_5_LESSONS.map((l) => l.id) },
+  { number: 6, title: 'Nervous system', lessons: MODULE_6_LESSONS.map((l) => l.id) },
 ];
 
 export const lessonById = (id: string): Lesson | undefined => LESSONS.find((l) => l.id === id);

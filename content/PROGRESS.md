@@ -20,7 +20,12 @@ Share this page with the teacher. Status key: done, in progress, next, not start
 | 5.2 | The trunk | done | in app |
 | 5.3 | Hips and thighs | done | in app |
 | 5.4 | The lower leg | done | in app |
-| 6 to 20 | Phases 2 to 6 (see content/SYLLABUS.md) | not started | not started |
+| 6 | Nervous system (content/lessons/module-06-nervous-system.md) | written, waiting for B3x's review (9 Dec 2026) | not yet taken |
+| 6.1 | The wiring: nerve cells | written | in app |
+| 6.2 | The spinal cord and spinal nerves | written | in app |
+| 6.3 | Sensation and pain | written | in app |
+| 6.4 | Reflexes and autopilot | written | in app |
+| 7 to 21 | Phases 2 to 6 (see content/SYLLABUS.md) | not started | not started |
 
 ## Notes for the teacher
 
@@ -29,3 +34,4 @@ Share this page with the teacher. Status key: done, in progress, next, not start
 - Memory aids in use: "Cartels transporting large ships of Coke" (spine regions, 7-12-5-5-4).
 - Module 1 rewritten in the teacher voice on 9 Dec 2026: femur and the lemur on your lap (proximal and distal), the glass door test (frontal plane), yes-no-maybe (planes), supine holds soup.
 - Module 5 memory aids: the SCM is a contrary cable, the trapezius kite, deltoid shoulder pad, pecs hug and lats tug, two semis inside (hamstrings), the quad squad, glute med the waiter's spirit level.
+- Module 6 memory aids: sense it, sort it, send it; Dogs Chase Away (dendrites, cell body, axon); Schwann swans and the oligodendrOctopus; Cartels add one in the neck (8 cervical nerves); SAME DAVE (afferent and efferent roots); Noci says no; rub the bump, close the gate; Spindle Steve and Golgi Gail; Sympathetic sprints, Para paddles.
