@@ -8,16 +8,15 @@ source of truth: src/lessons/module-10.ts (the app reads this file). Regenerate 
 # Module 10: Skin and fascia
 
 Three lessons: the layers of the skin; what skin feels and does; fascia and tissue glide. Each idea has a plain explanation, a silly picture, a memory aid and a massage example, then a short check with a "why" for every answer. Pass mark 80 per cent. Every fact was checked against the sources listed under each lesson. Claims that could not be checked were left out. Fascial glide is a young research area, so the lesson says plainly where an idea is still a theory.
-
 ## Lesson 10.1: The layers of the skin (about 15 minutes)
 
 ### Three layers, top to bottom
 
-Skin is the first thing your hands touch on every client, so let’s get to know it. It has two layers of its own: the epidermis on top and the dermis underneath. Below those sits the hypodermis, which isn’t strictly part of the skin but is always taught with it.
+Skin is the first thing your hands touch on every client, so let’s get to know it. It has two layers of its own: the **epidermis** on top and the **dermis** underneath. Below those sits the **hypodermis**, which isn’t strictly part of the skin but is always taught with it.
 
 “Epi” means upon, so the epidermis sits upon the dermis. “Hypo” means under, so the hypodermis sits under it. The dermis is the meat in the sandwich.
 
-The hypodermis (also called the subcutaneous layer) is loose connective tissue and fat. It joins the skin to the fascia around your muscles and bones, and it stores fat, keeps you warm and cushions what’s underneath.
+The hypodermis (also called the **subcutaneous layer**) is loose connective tissue and fat. It joins the skin to the **fascia** around your muscles and bones, and it stores fat, keeps you warm and cushions what’s underneath.
 
 **Picture this.** A Victoria sponge. The thin icing on top is the epidermis. The thick, springy sponge is the dermis. The squishy layer of jam and cream underneath, holding it on the plate, is the hypodermis.
 
@@ -29,11 +28,11 @@ The hypodermis (also called the subcutaneous layer) is loose connective tissue a
 
 ### The epidermis: a brick wall that rebuilds itself
 
-The epidermis has no blood vessels of its own: it is avascular. It gets what it needs from the dermis below.
+The epidermis has no blood vessels of its own: it is **avascular**. It gets what it needs from the dermis below.
 
-New cells are made in the deepest layer, the stratum basale, and get pushed up towards the surface. On the way they fill with keratin, a tough protein, and by the time they reach the top layer, the stratum corneum, they are dead, flat and tightly packed. That top layer is usually 15 to 30 cells thick and is completely replaced in about 4 weeks.
+New cells are made in the deepest layer, the **stratum basale**, and get pushed up towards the surface. On the way they fill with **keratin**, a tough protein, and by the time they reach the top layer, the **stratum corneum**, they are dead, flat and tightly packed. That top layer is usually 15 to 30 cells thick and is completely replaced in about 4 weeks.
 
-Most skin has four layers. Thick skin, found only on the palms, the soles of the feet and the fingers and toes, has a fifth, the stratum lucidum, a clear layer tucked just under the stratum corneum.
+Most skin has four layers. Thick skin, found only on the palms, the soles of the feet and the fingers and toes, has a fifth, the **stratum lucidum**, a clear layer tucked just under the stratum corneum.
 
 From the surface down, the layers are: corneum, lucidum (thick skin only), granulosum, spinosum, basale.
 
@@ -49,9 +48,9 @@ From the surface down, the layers are: corneum, lucidum (thick skin only), granu
 
 The dermis is where the action is. It has two layers.
 
-The papillary layer, just under the epidermis, is loose connective tissue with small blood vessels, lymphatic capillaries, nerve fibres and touch receptors called Meissner corpuscles. It pushes little bumps (dermal papillae) up into the epidermis.
+The **papillary layer**, just under the epidermis, is loose connective tissue with small blood vessels, lymphatic capillaries, nerve fibres and touch receptors called **Meissner corpuscles**. It pushes little bumps (**dermal papillae**) up into the epidermis.
 
-The reticular layer, deeper and much thicker, is dense irregular connective tissue. Its collagen gives skin strength, and its elastin lets skin stretch and spring back. It is well supplied with blood vessels and nerves.
+The **reticular layer**, deeper and much thicker, is dense irregular connective tissue. Its **collagen** gives skin strength, and its **elastin** lets skin stretch and spring back. It is well supplied with blood vessels and nerves.
 
 **Picture this.** A mattress. The papillary layer is the soft topper, full of wires (nerves) and little pipes (vessels). The reticular layer is the firm sprung base below: collagen is the strong fabric, elastin is the springs.
 
@@ -118,9 +117,9 @@ Every stroke you make is read by receptors in your client’s skin. Three to kno
 
 Meissner corpuscles sit in the papillary dermis and detect light touch. They are most concentrated in the fingertips.
 
-Pacinian corpuscles sit in the deeper layers of the skin and detect vibration.
+**Pacinian corpuscles** sit in the deeper layers of the skin and detect vibration.
 
-Merkel cells sit in the stratum basale, the deepest layer of the epidermis, and are touch receptors too. Hair follicles also have nerve endings around their base that sense the hair being moved, and pain and temperature receptors are spread throughout the skin.
+**Merkel cells** sit in the stratum basale, the deepest layer of the epidermis, and are touch receptors too. Hair follicles also have nerve endings around their base that sense the hair being moved, and pain and temperature receptors are spread throughout the skin.
 
 **Picture this.** A three-piece band in your client’s skin. Meissner is the light-fingered harpist near the top who notices the softest brush. Pacinian is the bass player down in the basement who only feels the buzz of vibration. Merkel is the drummer sitting right at the bottom of the epidermis keeping touch time.
 
@@ -134,7 +133,7 @@ Merkel cells sit in the stratum basale, the deepest layer of the epidermis, and 
 
 Skin helps control body temperature, steered by the sympathetic nervous system from Module 6.
 
-When you are hot, small arteries (arterioles) in the dermis widen, so more blood flows near the surface and gives off heat. That’s why people go red when they exercise. Sweat glands also release sweat, which cools you as it evaporates. An active person can sweat roughly 0.7 to 1.5 litres an hour.
+When you are hot, small arteries (**arterioles**) in the dermis widen, so more blood flows near the surface and gives off heat. That’s why people go red when they exercise. Sweat glands also release sweat, which cools you as it evaporates. An active person can sweat roughly 0.7 to 1.5 litres an hour.
 
 When you are cold, those arterioles narrow to keep warm blood in the core, mostly in the fingers, toes and tip of the nose. That’s why cold skin can look pale.
 
@@ -150,7 +149,7 @@ When you are cold, those arterioles narrow to keep warm blood in the core, mostl
 
 Skin protects you from germs, chemicals and the environment, and stops you drying out. Keratin and fatty molecules in the stratum corneum hold water in.
 
-Melanin, made by melanocytes in the stratum basale, protects against UV damage. Sweat even contains dermicidin, a natural antibiotic that helps stop microbes overgrowing on the skin.
+**Melanin**, made by **melanocytes** in the stratum basale, protects against UV damage. Sweat even contains **dermicidin**, a natural antibiotic that helps stop microbes overgrowing on the skin.
 
 Skin also makes vitamin D when UV light hits it.
 
@@ -217,9 +216,9 @@ Sources: [OpenStax Anatomy and Physiology, 5.3 Functions of the Integumentary Sy
 
 Fascia is a general name for sheets and sheaths of connective tissue that wrap, attach and separate the structures under your skin.
 
-Superficial fascia is the layer just under the dermis. It’s the same thing you met as the hypodermis: loose connective tissue and fat.
+**Superficial fascia** is the layer just under the dermis. It’s the same thing you met as the hypodermis: loose connective tissue and fat.
 
-Deep fascia is denser and tougher. It wraps around muscles, and it carries on inwards to join the epimysium, the muscle’s own outer wrapping that you met in Module 4. Well-known examples are the fascia lata around the thigh and the plantar fascia on the sole of the foot.
+**Deep fascia** is denser and tougher. It wraps around muscles, and it carries on inwards to join the **epimysium**, the muscle’s own outer wrapping that you met in Module 4. Well-known examples are the **fascia lata** around the thigh and the **plantar fascia** on the sole of the foot.
 
 Fascia protects and supports deeper structures, reduces friction between muscles, helps transmit movement from muscle to bone, and gives some muscles somewhere to attach.
 
@@ -235,9 +234,9 @@ Fascia protects and supports deeper structures, reduces friction between muscles
 
 Healthy tissues need to slide over each other when you move. Deep fascia is built in 2 to 3 layers of collagen fibres, each layer running at a different angle, with a very thin layer of loose connective tissue between them so they can slide.
 
-A slippery substance called hyaluronan (also called hyaluronic acid) sits between the deep fascia and the muscle, and in the loose tissue between the fascial layers. It acts as a lubricant so the layers can glide.
+A slippery substance called **hyaluronan** (also called hyaluronic acid) sits between the deep fascia and the muscle, and in the loose tissue between the fascial layers. It acts as a lubricant so the layers can glide.
 
-Movement helps the body make and recycle hyaluronan. One theory is that when a body part is kept still for a long time, the hyaluronan gets thicker and stickier and the layers glide less well, which researchers call densification.
+Movement helps the body make and recycle hyaluronan. One theory is that when a body part is kept still for a long time, the hyaluronan gets thicker and stickier and the layers glide less well, which researchers call **densification**.
 
 Researchers have suggested that massage and warmth might help loosen sticky hyaluronan, but this is still a theory. The honest answer for a client is that we don’t know for certain yet.
 

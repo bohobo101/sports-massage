@@ -8,12 +8,11 @@ source of truth: src/lessons/module-20.ts (the app reads this file). Regenerate 
 # Module 20: Treatment planning
 
 Three lessons: setting goals with the client; timing before, after and between events; matching treatment to the healing stage. Each idea has a plain explanation, a silly picture, a memory aid tied to the topic and a massage example, then a short check with a "why" for every answer. Pass mark 80 per cent. Every fact was checked against the sources listed under each lesson. Claims that could not be checked were left out.
-
 ## Lesson 20.1: Setting goals with the client (about 15 minutes)
 
 ### Why goals come first
 
-A treatment plan starts with a goal. Goal setting points treatment towards a specific outcome, and it can lead to better recovery and happier clients.
+A **treatment plan** starts with a goal. Goal setting points treatment towards a specific outcome, and it can lead to better recovery and happier clients.
 
 Goal setting is a negotiation between you and the client (and sometimes their family or coach). It isn’t something you decide for them.
 
@@ -29,7 +28,7 @@ Your assessment from Module 18 feeds straight into this: the client’s story an
 
 ### Making goals SMART
 
-A popular way to write goals is SMART: Specific, Measurable, Achievable, Relevant and Time-bound.
+A popular way to write goals is **SMART**: Specific, Measurable, Achievable, Relevant and Time-bound.
 
 One practical method builds a goal from up to four parts: the activity, any support needed, a measure of performance, and the time to get there.
 
@@ -89,9 +88,9 @@ Sources: [Physiopedia, Goal Setting in Rehabilitation](https://www.physio-pedia.
 
 Sports massage research is usually grouped by timing: before an event, during performance, recovery afterwards, and rehabilitation of injuries.
 
-A 2018 review by Mine and colleagues found no evidence that massage before activity improves maximal strength, sprint or jump performance in young healthy people.
+A 2018 review by Mine and colleagues found no evidence that massage before activity improves **maximal strength**, sprint or jump performance in young healthy people.
 
-Longer pre-event massage (more than about 9 minutes) tended to make strength, sprint and jump results worse. So pre-event massage should be short and should not be relied on to boost performance.
+Longer **pre-event** massage (more than about 9 minutes) tended to make strength, sprint and jump results worse. So pre-event massage should be short and should not be relied on to boost performance.
 
 **Picture this.** A sprinter on the start line, half asleep on a massage couch after a long, slow, relaxing massage, while the others are already off down the track.
 
@@ -163,9 +162,9 @@ Sources: [Brummitt, The role of massage in sports performance and rehabilitation
 
 The healing phases from Module 16 are your best guide to what to do.
 
-In the first days (bleeding and inflammation, peaking at 1 to 3 days), follow PEACE: protect the area, and avoid deep work on it. You can still work on other areas.
+In the first days (bleeding and **inflammation**, peaking at 1 to 3 days), follow **PEACE**: protect the area, and avoid deep work on it. You can still work on other areas.
 
-During proliferation (from about 24 to 48 hours up to 2 to 3 weeks), new tissue is being laid down. Remodelling then carries on for a long time, which is when the tissue is ready for more work, alongside the LOVE approach of load and exercise.
+During **proliferation** (from about 24 to 48 hours up to 2 to 3 weeks), new tissue is being laid down. **Remodelling** then carries on for a long time, which is when the tissue is ready for more work, alongside the **LOVE** approach of load and exercise.
 
 **Picture this.** A building site. In the first days, there’s a “keep out” sign round the wet concrete. Later the builders are working and you can help carefully. Months on, the decorators are in and you can get stuck in.
 

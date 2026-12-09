@@ -8,7 +8,6 @@ source of truth: src/lessons/module-05.ts (the app reads this file). Regenerate 
 # Module 5: Muscular system map
 
 Four lessons, head to toe: neck, shoulders and arms; the trunk; hips and thighs; the lower leg. Each muscle has a plain explanation, a silly picture, a memory aid and a massage example, then a short check with a "why" for every answer. Pass mark 80 per cent. Every fact was checked against the sources listed under each lesson. Claims that could not be checked (for example that sitting tightens the hip flexors) were left out.
-
 ## Lesson 5.1: Neck, shoulders and arms (about 15 minutes)
 
 ### Your body is a city
@@ -29,11 +28,11 @@ We’ll work head to toe. This lesson covers the neck, shoulders and arms.
 
 ### Sternocleidomastoid (SCM): the nosy neighbour
 
-Don’t let the name scare you. Chop it into three: sterno (the breastbone, your sternum), cleido (the collarbone, your clavicle) and mastoid (the bony bump just behind and below your ear). The name is the route: it starts on the breastbone and collarbone and runs up to the mastoid. Everyone calls it the SCM.
+Don’t let the name scare you. Chop it into three: sterno (the breastbone, your **sternum**), cleido (the collarbone, your **clavicle**) and **mastoid** (the bony bump just behind and below your ear). The name is the route: it starts on the breastbone and collarbone and runs up to the mastoid. Everyone calls it the **SCM**.
 
 You have one on each side. One SCM working alone turns your head to the opposite side and tilts it. Both working together bend your head forwards.
 
-Remember contralateral from Module 1? The SCM is your first contralateral muscle. The left one turns your face to the right.
+Remember **contralateral** from Module 1? The SCM is your first contralateral muscle. The left one turns your face to the right.
 
 **Picture this.** Your nosy neighbour hears a noise over the fence on their right. They whip their head round to look, and a thick cable pops out on the left side of their neck. That cable is the left SCM, doing the turning.
 
@@ -45,7 +44,7 @@ Remember contralateral from Module 1? The SCM is your first contralateral muscle
 
 ### Trapezius: the kite on your back
 
-The trapezius is a big, flat muscle covering the back of the neck and the upper back. It starts on the skull and the spine, and fixes onto the shoulder blade and the collarbone.
+The **trapezius** is a big, flat muscle covering the back of the neck and the upper back. It starts on the skull and the spine, and fixes onto the shoulder blade and the collarbone.
 
 It has three main jobs for the shoulder blades: lifting them (the shrug), pulling them together, and lowering them. It also tilts the head backwards.
 
@@ -61,9 +60,9 @@ Remember the shrug from Module 1? A frontal plane movement, and the trapezius is
 
 ### Deltoid: the 80s shoulder pad
 
-The deltoid is the thick muscle that makes the round shape of your shoulder. It’s named after the Greek letter delta (Δ), because it’s shaped like a triangle.
+The **deltoid** is the thick muscle that makes the round shape of your shoulder. It’s named after the Greek letter delta (Δ), because it’s shaped like a triangle.
 
-It’s the main muscle for lifting your arm out to the side (abduction). It has front, middle and back parts: the front part lifts the arm forwards (flexion), the middle part lifts it out to the side, and the back part takes it backwards (extension).
+It’s the main muscle for lifting your arm out to the side (**abduction**). It has front, middle and back parts: the front part lifts the arm forwards (**flexion**), the middle part lifts it out to the side, and the back part takes it backwards (**extension**).
 
 **Picture this.** A triangular shoulder pad from a 1980s power suit, sewn straight onto your shoulder. Strike a power pose, arms out to the side: that’s your deltoids lifting.
 
@@ -75,9 +74,9 @@ It’s the main muscle for lifting your arm out to the side (abduction). It has 
 
 ### Pecs and lats: hug and tug
 
-Pectoralis major (the pecs) is the thick, fan-shaped muscle across the upper chest. It pulls the arm in across the front of the body (adduction), rotates it inwards, and helps lift it forwards. Think of giving someone a big hug.
+**Pectoralis major** (the pecs) is the thick, fan-shaped muscle across the upper chest. It pulls the arm in across the front of the body (**adduction**), rotates it inwards, and helps lift it forwards. Think of giving someone a big hug.
 
-Latissimus dorsi (the lats) is the broad, triangular muscle on the lower back. It pulls the raised arm down and back (extension), brings it in to the side and rotates it inwards. It’s a climbing, rowing and swimming muscle.
+**Latissimus dorsi** (the lats) is the broad, triangular muscle on the lower back. It pulls the raised arm down and back (extension), brings it in to the side and rotates it inwards. It’s a climbing, rowing and swimming muscle.
 
 Pecs work on the front, lats on the back. Both pull the arm in towards the body.
 
@@ -91,9 +90,9 @@ Pecs work on the front, lats on the back. Both pull the arm in towards the body.
 
 ### Biceps and triceps: the pub partners
 
-Biceps brachii sits on the front of the upper arm. Bi means two, because it starts from two points. It bends the elbow, and it also turns the palm up (supination, the soup-holding position from Module 1).
+**Biceps brachii** sits on the front of the upper arm. Bi means two, because it starts from two points. It bends the elbow, and it also turns the palm up (**supination**, the soup-holding position from Module 1).
 
-Triceps brachii sits on the back of the upper arm. Tri means three: it has three heads, called the long, lateral and medial heads. It straightens the elbow. The long head also helps move the arm back at the shoulder.
+**Triceps brachii** sits on the back of the upper arm. Tri means three: it has three heads, called the long, lateral and medial heads. It straightens the elbow. The long head also helps move the arm back at the shoulder.
 
 They’re partners on opposite sides: when one bends the elbow, the other straightens it.
 
@@ -158,9 +157,9 @@ Sources: [OpenStax Anatomy and Physiology, 11.2 Naming Skeletal Muscles](https:/
 
 ### Rectus abdominis: the six-pack
 
-Rectus means straight, and abdominis means it’s in the abdomen. So: the straight belly muscle. It runs straight down the front of the belly, from the pubic bone up to the breastbone and ribs.
+**Rectus** means straight, and abdominis means it’s in the abdomen. So: the straight belly muscle. It runs straight down the front of the belly, from the pubic bone up to the breastbone and ribs.
 
-It’s split into blocks by bands of tough tissue called tendinous intersections. When the blocks bulk up, you get the famous six-pack.
+It’s split into blocks by bands of tough tissue called **tendinous intersections**. When the blocks bulk up, you get the famous six-pack.
 
 Its job is to curl the trunk forwards, as in a sit-up. That’s flexion of the spine.
 
@@ -174,9 +173,9 @@ Its job is to curl the trunk forwards, as in a sit-up. That’s flexion of the s
 
 ### External and internal obliques: hands in pockets
 
-Oblique means at an angle. The obliques are on the sides of the belly, and their fibres run diagonally.
+Oblique means at an angle. The **obliques** are on the sides of the belly, and their fibres run diagonally.
 
-The external oblique is on top. Its fibres run down and in, the same direction as your fingers when you slide your hands into your front pockets. The internal oblique sits underneath, with fibres running at right angles to the external ones, up and in.
+The **external oblique** is on top. Its fibres run down and in, the same direction as your fingers when you slide your hands into your front pockets. The **internal oblique** sits underneath, with fibres running at right angles to the external ones, up and in.
 
 Together they twist the trunk and bend it to the side.
 
@@ -190,7 +189,7 @@ Together they twist the trunk and bend it to the side.
 
 ### Transversus abdominis: the belt
 
-The deepest of the belly muscles. Remember the transverse plane from Module 1, cutting straight across? Transversus abdominis runs straight across too, wrapping round the abdomen like the front of a belt.
+The deepest of the belly muscles. Remember the transverse plane from Module 1, cutting straight across? **Transversus abdominis** runs straight across too, wrapping round the abdomen like the front of a belt.
 
 Its job is to squeeze the abdomen. It works hard whenever you breathe out forcefully, for example in a big cough.
 
@@ -237,7 +236,7 @@ Sources: [OpenStax Anatomy and Physiology, 11.2 Naming Skeletal Muscles](https:/
 
 ### Iliopsoas: the knee lifter
 
-Iliopsoas is two muscles that share one tendon: the psoas major (the P is silent, so say ‘so-az’) and the iliacus. Psoas starts on the lower spine, iliacus on the inside of the pelvis, and both fix onto the top of the femur, on a bump called the lesser trochanter.
+**Iliopsoas** is two muscles that share one tendon: the **psoas major** (the P is silent, so say ‘so-az’) and the **iliacus**. Psoas starts on the lower spine, iliacus on the inside of the pelvis, and both fix onto the top of the **femur**, on a bump called the **lesser trochanter**.
 
 It’s the main hip flexor: it lifts the thigh forwards and raises the knee.
 
@@ -251,9 +250,9 @@ It’s the main hip flexor: it lifts the thigh forwards and raises the knee.
 
 ### Gluteus maximus and medius: the bum and the spirit level
 
-Maximus means largest. Gluteus maximus is the largest of the buttock muscles, and it moves the thigh backwards (hip extension), like the backswing before you kick a ball.
+Maximus means largest. **Gluteus maximus** is the largest of the buttock muscles, and it moves the thigh backwards (hip extension), like the backswing before you kick a ball.
 
-Medius means medium. Gluteus medius sits deeper, on the side of the hip. It’s the main muscle for moving the leg out to the side (hip abduction).
+Medius means medium. **Gluteus medius** sits deeper, on the side of the hip. It’s the main muscle for moving the leg out to the side (hip abduction).
 
 Gluteus medius has a second, very important job: when you stand on one leg, it stops the pelvis dropping on the other side. Every step you take is a moment on one leg, so it’s working all the time you walk or run.
 
@@ -267,7 +266,7 @@ Gluteus medius has a second, very important job: when you stand on one leg, it s
 
 ### Quadriceps: the quad squad
 
-Quad means four. The quadriceps is a team of four muscles on the front of the thigh: rectus femoris, vastus lateralis, vastus medialis and vastus intermedius.
+Quad means four. The **quadriceps** is a team of four muscles on the front of the thigh: **rectus femoris**, **vastus lateralis**, **vastus medialis** and **vastus intermedius**.
 
 Their shared job is to straighten (extend) the knee. Rectus femoris also helps lift the knee at the hip.
 
@@ -283,11 +282,11 @@ Vastus lateralis is on the outside, vastus medialis on the inside, rectus femori
 
 ### Hamstrings: the quads’ opposite partners
 
-Three muscles on the back of the thigh: biceps femoris on the outside (lateral), and semitendinosus and semimembranosus on the inside (medial).
+Three muscles on the back of the thigh: **biceps femoris** on the outside (lateral), and **semitendinosus** and **semimembranosus** on the inside (medial).
 
 They bend (flex) the knee and move the thigh back (hip extension). The short head of biceps femoris only crosses the knee, not the hip.
 
-They’re the quads’ partners on the opposite side: quads straighten the knee, hamstrings bend it. Hamstring strains are common in sports with lots of sprinting, starting and stopping, such as football and basketball.
+They’re the quads’ partners on the opposite side: quads straighten the knee, **hamstrings** bend it. Hamstring strains are common in sports with lots of sprinting, starting and stopping, such as football and basketball.
 
 **Picture this.** Two semi-detached houses on the inside of the street (the two semis) and one detached house on the outside (biceps femoris). All three have bungee cords tied to your knee, pulling your heel up towards your bum.
 
@@ -350,9 +349,9 @@ Sources: [OpenStax Anatomy and Physiology, 11.2 Naming Skeletal Muscles](https:/
 
 ### Tibialis anterior: the toe lifter
 
-Tibialis anterior sits on the front of the lower leg, on the outer side of the tibia (the shin bone). Anterior means front, so the name tells you where it is.
+**Tibialis anterior** sits on the front of the lower leg, on the outer side of the **tibia** (the shin bone). Anterior means front, so the name tells you where it is.
 
-It’s the main muscle that lifts the foot up towards the shin (dorsiflexion). It also turns the sole of the foot inwards (inversion).
+It’s the main muscle that lifts the foot up towards the shin (**dorsiflexion**). It also turns the sole of the foot inwards (**inversion**).
 
 **Picture this.** You’re stuck in a painfully slow queue, tapping your foot impatiently: toes up, toes down, toes up. Every ‘toes up’ is tibialis anterior.
 
@@ -366,9 +365,9 @@ It’s the main muscle that lifts the foot up towards the shin (dorsiflexion). I
 
 Gastrocnemius comes from Greek words meaning ‘belly of the leg’, and it’s the bulky muscle that makes the shape of the calf. It has two heads, inner and outer, which start on the femur. Because it starts above the knee, it crosses the knee and helps bend it.
 
-Soleus is wide and flat and lies deep to gastrocnemius. It starts below the knee, on the tibia and fibula.
+**Soleus** is wide and flat and lies deep to **gastrocnemius**. It starts below the knee, on the tibia and fibula.
 
-Both join the Achilles tendon (also called the calcaneal tendon), which fixes onto the heel bone. Together they point the foot down (plantarflexion), as when you jump or stand on tiptoe.
+Both join the **Achilles tendon** (also called the **calcaneal tendon**), which fixes onto the heel bone. Together they point the foot down (**plantarflexion**), as when you jump or stand on tiptoe.
 
 **Picture this.** Gastrocnemius is a big chicken drumstick on show at the back of your leg. Soleus is the flat plate it’s sitting on. Both pour into one rope, the Achilles tendon, which yanks your heel up so you can reach the top shelf.
 

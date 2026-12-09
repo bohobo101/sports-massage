@@ -8,14 +8,13 @@ source of truth: src/lessons/module-21.ts (the app reads this file). Regenerate 
 # Module 21: Case studies and professional practice
 
 Three lessons: consent and client records; contraindications; professional practice and a worked case that brings the course together. Each idea has a plain explanation, a silly picture, a memory aid tied to the topic and a massage example, then a short check with a "why" for every answer. Pass mark 80 per cent. Every fact was checked against the sources listed under each lesson. Claims that could not be checked were left out. Contraindication lists vary between sources, so the lesson teaches the groups and "if unsure, refer" rather than one fixed list.
-
 ## Lesson 21.1: Consent and client records (about 15 minutes)
 
 ### What makes consent valid
 
-Before you treat anyone, you need their consent. The NHS sets out three things that make consent valid.
+Before you treat anyone, you need their **consent**. The NHS sets out three things that make consent valid.
 
-Voluntary: the decision is the client’s own, without pressure from you, friends or family. Informed: they know what the treatment involves, including its benefits and risks. Capacity: they can understand the information and use it to make a decision.
+**Voluntary**: the decision is the client’s own, without pressure from you, friends or family. **Informed**: they know what the treatment involves, including its benefits and risks. **Capacity**: they can understand the information and use it to make a decision.
 
 An adult with capacity can refuse treatment, and that decision must be respected.
 
@@ -29,9 +28,9 @@ An adult with capacity can refuse treatment, and that decision must be respected
 
 ### Looking after client records
 
-Your consultation and SOAP notes contain information about clients’ health.
+Your consultation and **SOAP** notes contain information about clients’ health.
 
-Under UK GDPR, health data is “special category” data, which needs extra protection. It covers more than diagnoses: anything that reveals something about a person’s health counts.
+Under **UK GDPR**, health data is “**special category**” data, which needs extra protection. It covers more than diagnoses: anything that reveals something about a person’s health counts.
 
 So keep notes secure, only collect what you need, and be clear with clients about how their information is used.
 
@@ -87,11 +86,11 @@ Sources: [NHS, Consent to treatment](https://www.nhs.uk/conditions/consent-to-tr
 
 ### Total, local and “take care”
 
-A contraindication is a reason not to treat, or not to treat in a certain way.
+A **contraindication** is a reason not to treat, or not to treat in a certain way.
 
-Total (absolute) contraindications mean no massage at all. Fever and acute systemic infection are common examples, because massage can spread infection and worsen symptoms. A suspected DVT is another, because working the tissue could dislodge the clot.
+**Total (absolute) contraindications** mean no massage at all. Fever and acute systemic infection are common examples, because massage can spread infection and worsen symptoms. A suspected **DVT** is another, because working the tissue could dislodge the clot.
 
-Local contraindications mean avoid that area but you may treat elsewhere: open wounds, burns, contagious skin conditions, and the site of a fresh injury. Relative contraindications mean you may treat, but modify what you do.
+**Local contraindications** mean avoid that area but you may treat elsewhere: open wounds, burns, contagious skin conditions, and the site of a fresh injury. **Relative contraindications** mean you may treat, but modify what you do.
 
 Different sources sort some conditions into different groups. When you’re unsure, don’t treat and refer.
 
@@ -107,7 +106,7 @@ Different sources sort some conditions into different groups. When you’re unsu
 
 You met DVT in Module 18: throbbing pain, swelling and warm skin, usually in one calf or thigh.
 
-The NHS warns that a clot can travel to the lungs (a pulmonary embolism), which is very serious. That is why a suspected DVT is a total contraindication for massage, and why you refer rather than treat.
+The NHS warns that a clot can travel to the lungs (a **pulmonary embolism**), which is very serious. That is why a suspected DVT is a total contraindication for massage, and why you refer rather than treat.
 
 If a client has a hot, swollen, painful calf, especially after a long journey, surgery or time immobile, don’t massage it. Advise them to get urgent medical advice.
 
@@ -163,11 +162,11 @@ Sources: [Open Exam Prep (MBLEx), Contraindications and medications](https://ope
 
 ### Codes of conduct and your scope
 
-In the UK, the Complementary and Natural Healthcare Council (CNHC) is the voluntary regulator for many complementary therapies. Practitioners who join its register must agree to follow its Code of Conduct, Ethics and Performance.
+In the UK, the **Complementary and Natural Healthcare Council** (**CNHC**) is the voluntary regulator for many complementary therapies. Practitioners who join its register must agree to follow its **Code of Conduct**, Ethics and Performance.
 
 The code covers respecting clients’ dignity, individuality and privacy, keeping information confidential, and getting consent before sharing it. It is also the benchmark used if someone complains.
 
-Part of being professional is knowing your scope: the limits of what you are trained to do. Sports massage therapists don’t diagnose medical conditions. When something is outside your scope, refer.
+Part of being professional is knowing your **scope**: the limits of what you are trained to do. Sports massage therapists don’t diagnose medical conditions. When something is outside your scope, refer.
 
 **Picture this.** A sports massage therapist with a big map of their “scope”, and a signpost at the edge pointing to “GP”, “physio” and “A&E”.
 
@@ -181,9 +180,9 @@ Part of being professional is knowing your scope: the limits of what you are tra
 
 Sam, 28, plays Sunday football. Four days ago they felt a sharp pain in the back of the right thigh while sprinting. It’s bruised and tender, and they can walk, but it hurts to lengthen the stride. No numbness, no fever, and the calf isn’t swollen.
 
-Assessment (Modules 17 and 18): a sudden pain while sprinting fits a hamstring strain. No gap is felt, so it doesn’t look like a grade 3. No red flags, and no signs of DVT.
+Assessment (Modules 17 and 18): a sudden pain while sprinting fits a **hamstring strain**. No gap is felt, so it doesn’t look like a grade 3. No red flags, and no signs of DVT.
 
-Plan (Modules 16 and 20): at four days, Sam is between the inflammation peak and early proliferation, so no deep work on the injury. Get consent, work on other areas, educate about PEACE and LOVE, set a SMART goal with Sam, and refer to a physio for loading exercises. Review next week.
+Plan (Modules 16 and 20): at four days, Sam is between the inflammation peak and early proliferation, so no deep work on the injury. Get consent, work on other areas, educate about **PEACE** and **LOVE**, set a **SMART** goal with Sam, and refer to a physio for loading exercises. Review next week.
 
 **Picture this.** Sam on the couch, with little sticky notes from every module stuck to their leg: “strain?”, “red flags clear”, “day 4: wet concrete”, “SMART goal”, “consent ✓”.
 

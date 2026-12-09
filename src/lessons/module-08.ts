@@ -23,8 +23,8 @@ export const MODULE_8_LESSONS: Lesson[] = [
         heading: 'Lymph: the leftover fluid',
         paragraphs: [
           'Remember the capillaries from Module 7? Fluid leaks out of them into the spaces between your cells. Every day about 20 litres of plasma leaks out. The blood vessels soak about 17 litres back up. The other 3 litres need another way home.',
-          'That’s the job of the lymphatic system: draining fluid from the tissues and returning it to the bloodstream. Once that fluid has entered a lymphatic vessel, it’s called lymph.',
-          'The lymphatic system has two other jobs. It’s closely linked to the immune system, and special lymph vessels in the gut called lacteals carry dietary fats into the blood.',
+          'That’s the job of the **lymphatic system**: draining fluid from the tissues and returning it to the bloodstream. Once that fluid has entered a lymphatic vessel, it’s called **lymph**.',
+          'The lymphatic system has two other jobs. It’s closely linked to the immune system, and special lymph vessels in the gut called **lacteals** carry dietary fats into the blood.',
         ],
         picture: 'You’re mopping up after a bath that overflowed. The plughole (the blood vessels) takes most of the water, but 3 litres are left on the floor. The lymphatic system is the backup crew with mops and buckets.',
         memoryAid: { title: '20, 17, 3', text: '20 litres leak out, 17 go straight back, 3 take the lymph route. Lymph is just tissue fluid that’s found its way into a lymph vessel.' },
@@ -36,7 +36,7 @@ export const MODULE_8_LESSONS: Lesson[] = [
         heading: 'No heart, so who pushes?',
         paragraphs: [
           'Here’s the big difference from blood: lymph isn’t pumped by the heart. It’s pushed along by the movements of the body, including skeletal muscles contracting and breathing.',
-          'Lymph vessels start as tiny, blind-ended lymphatic capillaries. Their walls are one cell thick, with flaps that let fluid in and close to stop it flowing back out. The bigger lymph vessels have one-way valves that keep lymph moving towards the heart.',
+          'Lymph vessels start as tiny, blind-ended **lymphatic capillaries**. Their walls are one cell thick, with flaps that let fluid in and close to stop it flowing back out. The bigger lymph vessels have one-way valves that keep lymph moving towards the heart.',
         ],
         picture: 'A bouncy castle with no blower. The only way air moves through it is when the children jump about. Lymph is the same: no pump, so it moves when you move.',
         memoryAid: { title: 'No pump, so jump', text: 'Lymph has no pump, so you have to jump. Muscles move it, breathing moves it, and valves keep it going one way.' },
@@ -47,8 +47,8 @@ export const MODULE_8_LESSONS: Lesson[] = [
         id: 'm8-l1-ducts',
         heading: 'Where it all ends up',
         paragraphs: [
-          'All lymph drains into two main ducts, which empty into big veins in the neck, near where the jugular and subclavian veins meet.',
-          'The right lymphatic duct drains only the upper right side of the body. The thoracic duct drains everything else, and empties into the left subclavian vein.',
+          'All lymph drains into two main ducts, which empty into big veins in the neck, near where the **jugular** and **subclavian** veins meet.',
+          'The **right lymphatic duct** drains only the upper right side of the body. The **thoracic duct** drains everything else, and empties into the left subclavian vein.',
         ],
         picture: 'Two drains in a car park. A small one in the top right corner catches just one corner of the car park. A huge one takes all the rest. Both empty into the same river (the blood) near the neck.',
         memoryAid: { title: 'Right takes a quarter, thoracic takes the rest', text: 'The right lymphatic duct drains the upper right quarter of the body: right arm, right side of the head and chest. The thoracic duct drains everything else.' },
@@ -100,9 +100,9 @@ export const MODULE_8_LESSONS: Lesson[] = [
         id: 'm8-l2-nodes',
         heading: 'Lymph nodes: the filters',
         paragraphs: [
-          'On its way back to the blood, lymph passes through lymph nodes, sometimes called the "filters of the lymph". They’re part of how the body fights infection.',
+          'On its way back to the blood, lymph passes through **lymph nodes**, sometimes called the "filters of the lymph". They’re part of how the body fights infection.',
           'Lymph nodes are commonly found near the groin, armpits, neck, chest and abdomen.',
-          'The spleen is a bigger relative, sometimes called the "filter of the blood". It removes microbes and worn-out red blood cells from the blood.',
+          'The **spleen** is a bigger relative, sometimes called the "filter of the blood". It removes microbes and worn-out red blood cells from the blood.',
         ],
         picture: 'Airport security checkpoints along the lymph motorway. Every bag of lymph goes through the scanner. Suspicious items (germs) get pulled aside before they reach the blood.',
         memoryAid: { title: 'Neck, pits and bits', text: 'You’ll find nodes at the neck, the armpits and the groin. Nodes filter lymph; the spleen filters blood.' },
@@ -125,7 +125,7 @@ export const MODULE_8_LESSONS: Lesson[] = [
         id: 'm8-l2-lymphoedema',
         heading: 'Lymphoedema',
         paragraphs: [
-          'Lymphoedema is a long-term condition that causes swelling in the body’s tissues, often in all or part of a limb.',
+          '**Lymphoedema** is a long-term condition that causes swelling in the body’s tissues, often in all or part of a limb.',
           'Secondary lymphoedema happens when the lymphatic system is damaged or can’t drain properly. Causes include cancer treatment, infection, injury, inflammation of the limb, or a lack of limb movement.',
           'There’s no cure, but the NHS says symptoms can usually be controlled with compression garments, good skin care, regular movement and specialised massage techniques, often from a specialist lymphoedema service.',
         ],

@@ -8,12 +8,11 @@ source of truth: src/lessons/module-17.ts (the app reads this file). Regenerate 
 # Module 17: Common sports injuries
 
 Four lessons: muscle strains; ligament sprains and the rolled ankle; tendinopathy; muscle soreness after exercise (DOMS). Each idea has a plain explanation, a silly picture, a memory aid tied to the topic and a massage example, then a short check with a "why" for every answer. Pass mark 80 per cent. Every fact was checked against the sources listed under each lesson. Claims that could not be checked were left out.
-
 ## Lesson 17.1: Muscle strains (about 15 minutes)
 
 ### Strain or sprain?
 
-These two words sound almost the same, and people mix them up all the time. A strain is an overstretched or torn muscle (a “pulled muscle”). A sprain is a torn or twisted ligament, the tissue that holds a joint together.
+These two words sound almost the same, and people mix them up all the time. A **strain** is an overstretched or torn muscle (a “pulled muscle”). A **sprain** is a torn or twisted **ligament**, the tissue that holds a joint together.
 
 The NHS says strains are most common in the feet, legs and back. Sprains are most common in the wrists, ankles, thumbs and knees.
 
@@ -31,9 +30,9 @@ Both can give pain, tenderness, weakness, swelling or bruising, difficulty using
 
 Strains are usually graded from 1 to 3. Grade 1: just a few fibres are damaged, and strength is rarely affected. Grade 2: a partial tear. Grade 3: a complete tear, sometimes with a lump of muscle above a dip where the tear is.
 
-Newer systems such as the British Athletics Muscle Injury Classification use MRI scans to grade more precisely. The simple 1 to 3 scale is still what most clients will have heard.
+Newer systems such as the **British Athletics Muscle Injury Classification** use MRI scans to grade more precisely. The simple 1 to 3 scale is still what most clients will have heard.
 
-The hamstrings are a classic example. In sprinters, the long head of biceps femoris is the most commonly injured. Strains often happen when a muscle is overloaded while it is lengthening (an eccentric contraction, from Module 4).
+The hamstrings are a classic example. In sprinters, the long head of **biceps femoris** is the most commonly injured. Strains often happen when a muscle is overloaded while it is lengthening (an **eccentric contraction**, from Module 4).
 
 **Picture this.** A rope with three levels of damage. Grade 1: a few threads frayed. Grade 2: half the rope torn. Grade 3: snapped clean in two, with the ends bunched up.
 
@@ -103,11 +102,11 @@ Sources describe the grades slightly differently, so treat them as a rough guide
 
 ### The rolled ankle
 
-The commonest sprain you’ll meet is the lateral ankle sprain: rolling over on the outside of the ankle.
+The commonest sprain you’ll meet is the **lateral ankle sprain**: rolling over on the outside of the ankle.
 
-It happens when the foot is forcefully inverted (sole turned inwards) while it is plantarflexed (pointed down), for example landing on someone’s foot.
+It happens when the foot is forcefully inverted (sole turned inwards) while it is **plantarflexed** (pointed down), for example landing on someone’s foot.
 
-The anterior talofibular ligament (ATFL) is the most commonly injured ligament in the ankle, and the weakest of the lateral ligaments. It usually goes first, then the calcaneofibular ligament (CFL), then the posterior talofibular ligament.
+The **anterior talofibular ligament** (**ATFL**) is the most commonly injured ligament in the ankle, and the weakest of the lateral ligaments. It usually goes first, then the **calcaneofibular ligament** (CFL), then the **posterior talofibular ligament**.
 
 **Picture this.** A footballer landing on a toe-pointed foot that tips over onto its outer edge. A little ATFL rope at the front of the ankle bone pings first and shouts “Always me!”
 
@@ -161,11 +160,11 @@ Sources: [Physiopedia, Ligament Sprain](https://www.physio-pedia.com/Ligament_Sp
 
 ### Why we say tendinopathy, not tendinitis
 
-Tendinopathy means a painful, poorly working tendon. You’ll often hear “tendinitis”, but “-itis” means inflammation.
+**Tendinopathy** means a painful, poorly working tendon. You’ll often hear “**tendinitis**”, but “-itis” means inflammation.
 
 When researchers looked at overuse tendon problems under the microscope, they rarely found the classic inflammatory cells. They mostly found tissue that had broken down and was failing to heal. So “tendinopathy” became the preferred umbrella term.
 
-Common sites include the Achilles tendon, the patellar tendon (below the kneecap), the rotator cuff, and the forearm extensor tendons at the outside of the elbow (tennis elbow).
+Common sites include the **Achilles tendon**, the **patellar tendon** (below the kneecap), the **rotator cuff**, and the forearm extensor tendons at the outside of the elbow (**tennis elbow**).
 
 **Picture this.** A doctor peering down a microscope at a sore Achilles, looking for a fire (inflammation) and finding a frayed, untidy rope instead.
 
@@ -177,7 +176,7 @@ Common sites include the Achilles tendon, the patellar tendon (below the kneecap
 
 ### The continuum: load is the dial
 
-Jill Cook and Craig Purdam described tendon problems as a continuum with three stages: reactive tendinopathy, tendon disrepair, and degenerative tendinopathy.
+Jill Cook and Craig Purdam described tendon problems as a continuum with three stages: **reactive tendinopathy**, **tendon disrepair**, and **degenerative tendinopathy**.
 
 Load (how much and how often the tendon is worked) is the main thing that moves a tendon along the continuum. Adding too much load too fast pushes it forwards. Reducing load, especially early on, may let it move back.
 
@@ -235,11 +234,11 @@ Sources: [Khan and others, Histopathology of common tendinopathies, Sports Medic
 
 ### What DOMS is
 
-DOMS stands for delayed onset muscle soreness: the stiff, achy muscles you get a day or two after unaccustomed or hard exercise.
+**DOMS** stands for **delayed onset muscle soreness**: the stiff, achy muscles you get a day or two after unaccustomed or hard exercise.
 
 It usually builds over the first day, peaks between 24 and 72 hours, and fades within about a week.
 
-Eccentric work (muscles lengthening under load, like walking or running downhill or lowering a heavy weight) causes the most DOMS. Isometric work causes less, and concentric work little or none.
+**Eccentric** work (muscles lengthening under load, like walking or running downhill or lowering a heavy weight) causes the most DOMS. **Isometric** work causes less, and **concentric** work little or none.
 
 **Picture this.** Someone striding happily down a big hill on Sunday, then on Tuesday walking down the stairs backwards, groaning, holding the banister.
 
@@ -251,7 +250,7 @@ Eccentric work (muscles lengthening under load, like walking or running downhill
 
 ### Not lactic acid, and where massage fits
 
-A popular myth says DOMS is caused by lactic acid. But lactate returns to normal levels well before the soreness peaks, so it can’t be the cause.
+A popular myth says DOMS is caused by **lactic acid**. But **lactate** returns to normal levels well before the soreness peaks, so it can’t be the cause.
 
 The leading explanation is tiny damage to muscle fibres, followed by an inflammatory response. The exact mechanism is still not fully understood.
 

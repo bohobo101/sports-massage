@@ -8,16 +8,15 @@ source of truth: src/lessons/module-13.ts (the app reads this file). Regenerate 
 # Module 13: Hip and pelvis
 
 Three lessons: the pelvic girdle; the hip joint; muscles of the hip. Each idea has a plain explanation, a silly picture, a memory aid tied to the topic and a massage example, then a short check with a "why" for every answer. Pass mark 80 per cent. Every fact was checked against the sources listed under each lesson. Claims that could not be checked were left out.
-
 ## Lesson 13.1: The pelvic girdle (about 15 minutes)
 
 ### Three bones welded into one
 
-Each hip bone starts life as three separate bones, the ilium, the ischium and the pubis, which fuse together in the late teenage years.
+Each hip bone starts life as three separate bones, the **ilium**, the **ischium** and the **pubis**, which fuse together in the late teenage years.
 
 The ilium is the big fan-shaped part at the top. The ischium is at the back and bottom. The pubis is at the front.
 
-All three meet at the acetabulum, a deep cup on the outside of the hip bone. That cup is the socket of the hip joint.
+All three meet at the **acetabulum**, a deep cup on the outside of the hip bone. That cup is the socket of the hip joint.
 
 The whole pelvis is four bones: the two hip bones, plus the sacrum and the coccyx at the back.
 
@@ -31,13 +30,13 @@ The whole pelvis is four bones: the two hip bones, plus the sacrum and the coccy
 
 ### Bumps you can feel
 
-The iliac crest is the curved top edge of the ilium. You can feel it along your waistline.
+The **iliac crest** is the curved top edge of the ilium. You can feel it along your waistline.
 
-At the front end of the crest is the anterior superior iliac spine (ASIS), the bony point at the front of the hip. Thigh muscles attach here.
+At the front end of the crest is the **anterior superior iliac spine** (**ASIS**), the bony point at the front of the hip. Thigh muscles attach here.
 
-At the back end of the crest is the posterior superior iliac spine (PSIS). Muscles and ligaments round it can make a small dimple in the skin of the lower back.
+At the back end of the crest is the **posterior superior iliac spine** (**PSIS**). Muscles and ligaments round it can make a small dimple in the skin of the lower back.
 
-The ischial tuberosity is the rough lump at the bottom of the ischium. It takes your weight when you sit, and the muscles on the back of the thigh attach to it.
+The **ischial tuberosity** is the rough lump at the bottom of the ischium. It takes your weight when you sit, and the muscles on the back of the thigh attach to it.
 
 **Picture this.** A belt. The iliac crest is where the belt sits. The buckle area at the front, on each side, is the ASIS. At the back, two little dimples just below the belt line mark the PSIS.
 
@@ -49,9 +48,9 @@ The ischial tuberosity is the rough lump at the bottom of the ischium. It takes 
 
 ### The joints that lock the ring
 
-At the front, the two hip bones meet in the middle at the pubic symphysis.
+At the front, the two hip bones meet in the middle at the **pubic symphysis**.
 
-At the back, each ilium joins the sacrum at a sacroiliac (SI) joint. It is a synovial joint, but it moves very little, only a few millimetres, and it is held by strong ligaments.
+At the back, each ilium joins the sacrum at a **sacroiliac (SI) joint**. It is a **synovial joint**, but it moves very little, only a few millimetres, and it is held by strong ligaments.
 
 The SI joints pass the load of the upper body from the spine down into the legs and help absorb shock.
 
@@ -109,9 +108,9 @@ Sources: [OpenStax Anatomy and Physiology, 8.3 The Pelvic Girdle and Pelvis](htt
 
 ### A deep socket built for weight
 
-The hip joint is a ball-and-socket joint between the head of the femur and the acetabulum.
+The hip joint is a **ball-and-socket joint** between the head of the **femur** and the acetabulum.
 
-Unlike the shallow shoulder socket, the acetabulum is deep and wraps a large area of the femoral head. It is deepened further by a rim of fibrocartilage called the acetabular labrum.
+Unlike the shallow shoulder socket, the acetabulum is deep and wraps a large area of the **femoral head**. It is deepened further by a rim of fibrocartilage called the **acetabular labrum**.
 
 Because the hip carries body weight, it trades some range of movement for stability. It still moves in every direction, just less far than the shoulder.
 
@@ -125,13 +124,13 @@ Because the hip carries body weight, it trades some range of movement for stabil
 
 ### Ligaments that screw you in
 
-The joint capsule is strong and thickened into three ligaments, the iliofemoral, pubofemoral and ischiofemoral. Each is named after the bone it starts from, and all three run to the femur.
+The joint capsule is strong and thickened into three ligaments, the **iliofemoral**, **pubofemoral** and **ischiofemoral**. Each is named after the bone it starts from, and all three run to the femur.
 
 When you stand up straight (hip extension), these ligaments tighten and pull the head of the femur into the socket. That lets you stand upright with very little muscle effort.
 
 A small ligament of the head of the femur runs inside the joint. It gives little support, but it carries an artery to the femoral head.
 
-A “broken hip” is usually a fracture of the femoral neck, common in older people, especially with osteoporosis. The hip is also prone to osteoarthritis.
+A “broken hip” is usually a fracture of the **femoral neck**, common in older people, especially with osteoporosis. The hip is also prone to **osteoarthritis**.
 
 **Picture this.** A jar lid. As you stand up straight, the three ligaments twist like a lid being screwed on, drawing the ball tight into the socket.
 
@@ -185,7 +184,7 @@ Sources: [OpenStax Anatomy and Physiology, 9.6 Anatomy of Selected Synovial Join
 
 ### Iliopsoas: the knee lifter
 
-Iliopsoas is two muscles, psoas major and iliacus, which join and attach by one tendon to the lesser trochanter of the femur. It is the strongest flexor of the hip.
+**Iliopsoas** is two muscles, **psoas major** and **iliacus**, which join and attach by one tendon to the **lesser trochanter** of the femur. It is the strongest flexor of the hip.
 
 Psoas major starts on the lower thoracic and lumbar vertebrae (T12 to L4). Iliacus starts inside the bowl of the ilium.
 
@@ -201,13 +200,13 @@ Because psoas attaches to the spine, it also helps hold the natural curve of the
 
 ### The glutes: power and balance
 
-Gluteus maximus is the biggest of the three and the main extensor of the hip: it drives the thigh backwards, as in climbing stairs or standing up from a squat.
+**Gluteus maximus** is the biggest of the three and the main extensor of the hip: it drives the thigh backwards, as in climbing stairs or standing up from a squat.
 
-Gluteus medius and gluteus minimus sit underneath, on the side of the pelvis. They abduct the thigh (move it out to the side) and turn it inwards.
+**Gluteus medius** and **gluteus minimus** sit underneath, on the side of the pelvis. They abduct the thigh (move it out to the side) and turn it inwards.
 
-Their most important job is keeping the pelvis level. When you stand on one leg, gluteus medius on that side stops the pelvis dropping on the other side. If it’s weak, the opposite hip drops with each step, called a Trendelenburg gait.
+Their most important job is keeping the pelvis level. When you stand on one leg, gluteus medius on that side stops the pelvis dropping on the other side. If it’s weak, the opposite hip drops with each step, called a **Trendelenburg gait**.
 
-Tensor fasciae latae (TFL) sits at the front of the hip. Together with gluteus maximus it pulls on the iliotibial (IT) band, a long strip of tough fascia down the outside of the thigh to the tibia.
+**Tensor fasciae latae** (**TFL**) sits at the front of the hip. Together with gluteus maximus it pulls on the **iliotibial (IT) band**, a long strip of tough fascia down the outside of the thigh to the tibia.
 
 **Picture this.** A waiter carrying a tray of drinks while walking. Gluteus medius is the waiter’s steady hand, keeping the tray (your pelvis) level with every step. A weak hand and the drinks slide off the far side.
 
@@ -219,11 +218,11 @@ Tensor fasciae latae (TFL) sits at the front of the hip. Together with gluteus m
 
 ### Deep rotators and adductors
 
-Under gluteus maximus are six small deep lateral rotators: piriformis, obturator internus, obturator externus, gemellus superior, gemellus inferior and quadratus femoris. They turn the thigh outwards and help hold the hip joint steady.
+Under gluteus maximus are six small deep lateral rotators: **piriformis**, **obturator internus**, obturator externus, gemellus superior, gemellus inferior and quadratus femoris. They turn the thigh outwards and help hold the hip joint steady.
 
-Piriformis (Latin for “pear-shaped”) runs from the front of the sacrum to the greater trochanter. The sciatic nerve usually leaves the pelvis just below it. In some people the nerve, or part of it, passes through the muscle.
+Piriformis (Latin for “pear-shaped”) runs from the front of the sacrum to the **greater trochanter**. The **sciatic nerve** usually leaves the pelvis just below it. In some people the nerve, or part of it, passes through the muscle.
 
-On the inside of the thigh, the adductors (adductor longus, brevis and magnus) bring the legs back together. Pectineus helps too.
+On the inside of the thigh, the **adductors** (adductor longus, brevis and magnus) bring the legs back together. **Pectineus** helps too.
 
 **Picture this.** A pear sitting on top of a thick rope. The pear is piriformis, the rope is the sciatic nerve. If the pear gets tight and heavy, it can squash the rope underneath.
 

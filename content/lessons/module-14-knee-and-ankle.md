@@ -8,16 +8,15 @@ source of truth: src/lessons/module-14.ts (the app reads this file). Regenerate 
 # Module 14: Knee and ankle
 
 Three lessons: the knee joint; muscles that move the knee; ankle and foot. Each idea has a plain explanation, a silly picture, a memory aid tied to the topic and a massage example, then a short check with a "why" for every answer. Pass mark 80 per cent. Every fact was checked against the sources listed under each lesson. Claims that could not be checked were left out.
-
 ## Lesson 14.1: The knee joint (about 20 minutes)
 
 ### Four bones meet at the knee
 
-The femur is the longest and strongest bone in the body, about a quarter of your height. At the knee it sits on the tibia, the big weight-bearing bone on the medial (inner) side of the leg.
+The **femur** is the longest and strongest bone in the body, about a quarter of your height. At the knee it sits on the **tibia**, the big weight-bearing bone on the medial (inner) side of the leg.
 
-The fibula is the thin bone on the lateral (outer) side. It doesn’t carry weight. Its main job is giving muscles somewhere to attach.
+The **fibula** is the thin bone on the lateral (outer) side. It doesn’t carry weight. Its main job is giving muscles somewhere to attach.
 
-The patella (kneecap) is the largest sesamoid bone in the body: a bone that grows inside a tendon. It sits in the quadriceps tendon and protects it from rubbing.
+The **patella** (kneecap) is the largest **sesamoid bone** in the body: a bone that grows inside a tendon. It sits in the quadriceps tendon and protects it from rubbing.
 
 The knee is the largest joint in the body. It is really three joints sharing one capsule: kneecap on femur, and femur on the tibia on the inner and outer sides.
 
@@ -33,11 +32,11 @@ The knee is the largest joint in the body. It is really three joints sharing one
 
 The knee works mainly as a hinge, bending and straightening. It can only rotate when it is bent.
 
-When you fully straighten the knee, the femur turns slightly inwards and “locks” the joint, so you can stand without much muscle effort. A small muscle at the back, popliteus, turns it back to unlock the knee before you bend it.
+When you fully straighten the knee, the femur turns slightly inwards and “locks” the joint, so you can stand without much muscle effort. A small muscle at the back, **popliteus**, turns it back to unlock the knee before you bend it.
 
-Between femur and tibia sit two C-shaped pads of fibrocartilage, the medial and lateral menisci. They are thick at the outer edge and thin at the inner edge. Parts of them heal poorly when torn.
+Between femur and tibia sit two C-shaped pads of **fibrocartilage**, the medial and lateral **menisci**. They are thick at the outer edge and thin at the inner edge. Parts of them heal poorly when torn.
 
-The medial meniscus is anchored to the capsule and the inner ligament, so it moves less and is injured far more often than the lateral one.
+The **medial meniscus** is anchored to the capsule and the inner ligament, so it moves less and is injured far more often than the lateral one.
 
 **Picture this.** Two orange slices (the menisci) lying on top of a table (the tibia), with the rounded ends of the femur resting in them like two eggs.
 
@@ -49,13 +48,13 @@ The medial meniscus is anchored to the capsule and the inner ligament, so it mov
 
 ### Two crossed ligaments, two side straps
 
-Inside the knee, two cruciate (crossed) ligaments run between femur and tibia. The anterior cruciate ligament (ACL) tightens when the knee straightens and stops it bending backwards too far (hyperextension).
+Inside the knee, two cruciate (crossed) ligaments run between femur and tibia. The **anterior cruciate ligament** (**ACL**) tightens when the knee straightens and stops it bending backwards too far (**hyperextension**).
 
-The posterior cruciate ligament (PCL) is the stronger of the two. It stops the femur sliding forwards off the tibia when the knee is bent and bearing weight.
+The **posterior cruciate ligament** (**PCL**) is the stronger of the two. It stops the femur sliding forwards off the tibia when the knee is bent and bearing weight.
 
-Outside the capsule, the tibial (medial) collateral ligament and the fibular (lateral) collateral ligament stop the straight knee bending sideways or twisting.
+Outside the capsule, the **tibial (medial) collateral ligament** and the **fibular (lateral) collateral ligament** stop the straight knee bending sideways or twisting.
 
-A hard blow to the outside of a straight knee can injure three structures in a row: the tibial collateral ligament, the medial meniscus and the ACL. This is called the “terrible triad”.
+A hard blow to the outside of a straight knee can injure three structures in a row: the tibial collateral ligament, the medial meniscus and the ACL. This is called the “**terrible triad**”.
 
 **Picture this.** Cross your index and middle fingers: those are the cruciates, crossing inside the knee. Now put a strap down each side of the knee like the side straps of a knee brace: those are the collaterals.
 
@@ -118,9 +117,9 @@ Sources: [OpenStax Anatomy and Physiology, 8.4 Bones of the Lower Limb](https://
 
 ### The quadriceps: four on the front
 
-The quadriceps femoris is four muscles that straighten (extend) and steady the knee: rectus femoris, vastus lateralis, vastus medialis and vastus intermedius.
+The **quadriceps femoris** is four muscles that straighten (extend) and steady the knee: rectus femoris, vastus lateralis, vastus medialis and vastus intermedius.
 
-Their shared tendon wraps the patella and carries on below it as the patellar ligament, which attaches to the tibial tuberosity, the bump at the top of the shin.
+Their shared tendon wraps the patella and carries on below it as the **patellar ligament**, which attaches to the **tibial tuberosity**, the bump at the top of the shin.
 
 Rectus femoris is the only one of the four that starts on the pelvis, so it crosses the hip too and helps lift the knee.
 
@@ -134,13 +133,13 @@ Rectus femoris is the only one of the four that starts on the pelvis, so it cros
 
 ### The hamstrings: three on the back
 
-The three hamstrings are biceps femoris, semitendinosus and semimembranosus. They bend (flex) the knee and help extend the hip.
+The three hamstrings are **biceps femoris**, **semitendinosus** and **semimembranosus**. They bend (flex) the knee and help extend the hip.
 
 All three start at the ischial tuberosity, the sit bone from Module 13 (biceps femoris also has a second start point on the femur).
 
 Biceps femoris turns the leg outwards. The two “semi” muscles turn it inwards.
 
-Their tendons frame the popliteal fossa, the diamond-shaped hollow at the back of the knee.
+Their tendons frame the **popliteal fossa**, the diamond-shaped hollow at the back of the knee.
 
 **Picture this.** A three-string hammock hung from the sit bones down to just below the knee. Sit down hard and you tug all three strings at once.
 
@@ -152,9 +151,9 @@ Their tendons frame the popliteal fossa, the diamond-shaped hollow at the back o
 
 ### Two strap muscles: sartorius and gracilis
 
-Sartorius is a long band from the ASIS (Module 13) across the front of the thigh to the inner side of the top of the tibia. It bends the knee and also bends, abducts and turns the hip outwards: the position for sitting cross-legged.
+**Sartorius** is a long band from the ASIS (Module 13) across the front of the thigh to the inner side of the top of the tibia. It bends the knee and also bends, abducts and turns the hip outwards: the position for sitting cross-legged.
 
-Gracilis is a thin strap on the inner thigh. It adducts the thigh and helps bend the knee.
+**Gracilis** is a thin strap on the inner thigh. It adducts the thigh and helps bend the knee.
 
 **Picture this.** A tailor sitting cross-legged on the floor sewing. Every part of that position, hip bent, turned out and knee bent, is sartorius at work.
 
@@ -210,11 +209,11 @@ Sources: [OpenStax Anatomy and Physiology, 11.6 Appendicular Muscles of the Pelv
 
 Each lower limb has 30 bones, the same as the upper limb.
 
-The bumps on either side of your ankle are the medial malleolus (end of the tibia) and the lateral malleolus (end of the fibula).
+The bumps on either side of your ankle are the **medial malleolus** (end of the tibia) and the **lateral malleolus** (end of the fibula).
 
-The foot has 7 tarsals, 5 metatarsals and 14 phalanges. The talus takes the body’s weight from the tibia, and the calcaneus is the heel bone.
+The foot has 7 **tarsals**, 5 **metatarsals** and 14 phalanges. The **talus** takes the body’s weight from the tibia, and the **calcaneus** is the heel bone.
 
-Three arches, the medial and lateral longitudinal arches and the transverse arch, help absorb shock when you stand and move.
+Three arches, the medial and lateral **longitudinal arches** and the transverse arch, help absorb shock when you stand and move.
 
 **Picture this.** Two bookends (the malleoli) holding a block (the talus) between them, so it can tip forwards and back but not slide sideways.
 
@@ -226,13 +225,13 @@ Three arches, the medial and lateral longitudinal arches and the transverse arch
 
 ### Up and down at the ankle, in and out below it
 
-The ankle joint proper (talocrural joint) is where the talus meets the tibia and fibula. It is a hinge, so it only allows dorsiflexion (toes up) and plantar flexion (toes down).
+The ankle joint proper (**talocrural joint**) is where the talus meets the tibia and fibula. It is a hinge, so it only allows **dorsiflexion** (toes up) and **plantar flexion** (toes down).
 
-Turning the sole inwards (inversion) and outwards (eversion) happens mainly at the subtalar joint, between the talus and the calcaneus, just below the ankle.
+Turning the sole inwards (inversion) and outwards (**eversion**) happens mainly at the **subtalar joint**, between the talus and the calcaneus, just below the ankle.
 
-On the inner side, the deltoid ligament resists too much eversion. On the outer side, three ligaments resist too much inversion: the anterior talofibular, posterior talofibular and calcaneofibular ligaments.
+On the inner side, the **deltoid ligament** resists too much eversion. On the outer side, three ligaments resist too much inversion: the anterior talofibular, posterior talofibular and calcaneofibular ligaments.
 
-The most common ankle injury is an inversion sprain, rolling over onto the outside of the foot. The anterior talofibular ligament (ATFL) is the one most often injured, then the calcaneofibular ligament.
+The most common ankle injury is an **inversion sprain**, rolling over onto the outside of the foot. The **anterior talofibular ligament** (**ATFL**) is the one most often injured, then the **calcaneofibular ligament**.
 
 **Picture this.** Stepping off a kerb and rolling your ankle so the sole turns in. All the stretch goes onto the outside of the ankle, and the first rope to snap is the front one, the ATFL.
 
@@ -244,11 +243,11 @@ The most common ankle injury is an inversion sprain, rolling over onto the outsi
 
 ### Three compartments of the lower leg
 
-The front (anterior) compartment, including tibialis anterior, is mainly responsible for dorsiflexion: lifting the toes up.
+The front (anterior) compartment, including **tibialis anterior**, is mainly responsible for dorsiflexion: lifting the toes up.
 
-The outer (lateral) compartment has fibularis longus and fibularis brevis. Both evert the foot, and fibularis longus also helps plantar flex and supports the arches. Their tendons run behind the lateral malleolus.
+The outer (lateral) compartment has **fibularis longus** and **fibularis brevis**. Both evert the foot, and fibularis longus also helps plantar flex and supports the arches. Their tendons run behind the lateral malleolus.
 
-The back (posterior) compartment is mainly responsible for plantar flexion. Its superficial muscles, gastrocnemius and soleus, join into the calcaneal (Achilles) tendon on the heel. Gastrocnemius starts on the femur, so it crosses the knee too. Soleus helps keep your posture while walking.
+The back (posterior) compartment is mainly responsible for plantar flexion. Its superficial muscles, gastrocnemius and soleus, join into the **calcaneal (Achilles) tendon** on the heel. Gastrocnemius starts on the femur, so it crosses the knee too. Soleus helps keep your posture while walking.
 
 **Picture this.** Pressing the accelerator pedal: toes down is the calf (posterior compartment). Lifting your foot off to hover over the brake is tibialis anterior at the front.
 
