@@ -8,6 +8,13 @@ export default function Home() {
   const { user } = useAuth();
   return (
     <>
+      <svg width="0" height="0" style={{ position: 'absolute' }} aria-hidden="true" focusable="false">
+        <defs>
+          <clipPath id="home-drop" clipPathUnits="objectBoundingBox">
+            <path d="M0 0 C0.2 0.2 1 0.45 1 0.65 C1 0.85 0.8 1 0.5 1 C0.2 1 0 0.85 0 0.65 C0 0.4 0.12 0.2 0 0 Z" />
+          </clipPath>
+        </defs>
+      </svg>
       <div className="home-top">
         <h1 className="home-title"><img className="home-logo" src="/logo-white.png" alt="A dancer in a blue floral pattern" width="84" height="112" />{APP_NAME}</h1>
         <p className="lead">Learn the anatomy and physiology behind sports massage, a little at a time.</p>
