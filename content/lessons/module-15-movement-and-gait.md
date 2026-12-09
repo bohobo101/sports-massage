@@ -8,14 +8,13 @@ source of truth: src/lessons/module-15.ts (the app reads this file). Regenerate 
 # Module 15: Movement and gait
 
 Three lessons: posture; the walking cycle; running, and muscle patterns. Each idea has a plain explanation, a silly picture, a memory aid tied to the topic and a massage example, then a short check with a "why" for every answer. Pass mark 80 per cent. Every fact was checked against the sources listed under each lesson. Claims that could not be checked were left out.
-
 ## Lesson 15.1: Posture (about 15 minutes)
 
 ### What posture really is
 
-Posture is the position of your body in space that keeps you balanced, whether you are still or moving. It is mostly automatic: your muscles keep adjusting against gravity without you thinking about it.
+**Posture** is the position of your body in space that keeps you balanced, whether you are still or moving. It is mostly automatic: your muscles keep adjusting against gravity without you thinking about it.
 
-Static posture is holding a still position, like standing in a queue. Dynamic posture is staying balanced while you move, like walking or reaching.
+**Static posture** is holding a still position, like standing in a queue. **Dynamic posture** is staying balanced while you move, like walking or reaching.
 
 **Picture this.** A tightrope walker. Even standing “still” on the rope, they make tiny constant corrections. Your body does the same thing all day, just on solid ground.
 
@@ -27,9 +26,9 @@ Static posture is holding a still position, like standing in a queue. Dynamic po
 
 ### The plumb line
 
-One common way to check standing posture from the side is a plumb line: an imaginary vertical line.
+One common way to check standing posture from the side is a **plumb line**: an imaginary vertical line.
 
-In the standard model, the line passes through the earlobe, the tip of the shoulder (acromion), the greater trochanter of the hip, just past the outer side of the knee, and the lateral malleolus of the ankle.
+In the standard model, the line passes through the earlobe, the tip of the shoulder (**acromion**), the **greater trochanter** of the hip, just past the outer side of the knee, and the **lateral malleolus** of the ankle.
 
 This ideal is a reference point, not a rule. Physiopedia notes that the standard is debated, and almost nobody lines up perfectly.
 
@@ -43,11 +42,11 @@ This ideal is a reference point, not a rule. Physiopedia notes that the standard
 
 ### Common postures, and an honest warning
 
-Forward head posture: the chin juts forward, with the neck bent low down and tipped back at the top.
+**Forward head posture**: the chin juts forward, with the neck bent low down and tipped back at the top.
 
-Kyphosis: an exaggerated rounding of the upper back. Lordosis: an exaggerated inward curve of the lower back, with the pelvis tipped forwards (anterior tilt).
+Kyphosis: an exaggerated rounding of the upper back. Lordosis: an exaggerated inward curve of the lower back, with the pelvis tipped forwards (**anterior tilt**).
 
-Flat back: the lower back curve is flattened and the pelvis tips backwards (posterior tilt). Sway back: the pelvis tips backwards and the hips and knees push back into hyperextension.
+Flat back: the lower back curve is flattened and the pelvis tips backwards (**posterior tilt**). **Sway back**: the pelvis tips backwards and the hips and knees push back into **hyperextension**.
 
 The honest bit: research on whether posture causes pain is unclear and inconsistent. Some weak links exist, such as forward head posture with neck pain, but a posture is not a diagnosis.
 
@@ -103,11 +102,11 @@ Sources: [Physiopedia, Posture](https://www.physio-pedia.com/Posture)
 
 ### Stance and swing
 
-Walking is a repeating cycle with two phases for each leg. In the stance phase some part of the foot is on the ground. In the swing phase the foot is in the air, moving forward.
+Walking is a repeating cycle with two phases for each leg. In the **stance phase** some part of the foot is on the ground. In the **swing phase** the foot is in the air, moving forward.
 
 In normal walking, stance is about 60% of the cycle and swing about 40%.
 
-For about 20% of the cycle both feet are on the ground: 10% at the start of stance and 10% at the end. These are the double-support periods.
+For about 20% of the cycle both feet are on the ground: 10% at the start of stance and 10% at the end. These are the **double-support periods**.
 
 **Picture this.** A bar chart painted on the pavement: a long green bar for stance (60) and a shorter blue bar for swing (40), with two small overlap patches where both footprints are down.
 
@@ -119,9 +118,9 @@ For about 20% of the cycle both feet are on the ground: 10% at the start of stan
 
 ### Five moments on the ground
 
-Physiopedia splits stance into five parts: initial contact (heel strike), loading response (foot flat), mid-stance, terminal stance (heel off) and pre-swing (toe off).
+Physiopedia splits stance into five parts: **initial contact** (heel strike), **loading response** (foot flat), **mid-stance**, **terminal stance** (heel off) and **pre-swing** (toe off).
 
-Swing has three parts: initial swing, mid-swing and late swing.
+Swing has three parts: **initial swing**, **mid-swing** and **late swing**.
 
 At initial contact the ankle’s dorsiflexors work eccentrically, lengthening under control so the foot lowers gently instead of slapping down.
 
@@ -137,9 +136,9 @@ In pre-swing the plantar flexors (calf) push off, and the hamstrings start to be
 
 ### Keeping the pelvis level
 
-When one foot leaves the ground, you are briefly standing on one leg. Gluteus medius on the standing leg stops the pelvis dropping on the other side.
+When one foot leaves the ground, you are briefly standing on one leg. **Gluteus medius** on the standing leg stops the pelvis dropping on the other side.
 
-This is the waiter’s tray from Module 13. If gluteus medius is weak, the opposite side of the pelvis drops each step: a Trendelenburg gait.
+This is the waiter’s tray from Module 13. If gluteus medius is weak, the opposite side of the pelvis drops each step: a **Trendelenburg gait**.
 
 **Picture this.** The waiter again, now walking briskly. Every time one foot lifts, the hand on the standing side keeps the tray of drinks level.
 
@@ -193,13 +192,13 @@ Sources: [Physiopedia, The Gait Cycle](https://www.physio-pedia.com/The_Gait_Cyc
 
 ### Running flips the ratio
 
-Running has no double support. Instead it has float phases, when both feet are off the ground.
+Running has no double support. Instead it has **float phases**, when both feet are off the ground.
 
 In running, swing takes about 62% of the cycle and stance only about 38%. Walking was the other way round, 60% stance.
 
-The forces are bigger too. Ground reaction force in running can reach about 250% of body weight.
+The forces are bigger too. **Ground reaction force** in running can reach about 250% of body weight.
 
-Running needs more balance, strength and joint range than walking. As speed goes up, the trunk leans forward and the centre of mass drops.
+Running needs more balance, strength and joint range than walking. As speed goes up, the trunk leans forward and the **centre of mass** drops.
 
 **Picture this.** A kangaroo bouncing past a person strolling with a pram. The kangaroo spends most of its time in the air, with both feet off the ground between bounces. The stroller always has a foot down.
 
@@ -211,11 +210,11 @@ Running needs more balance, strength and joint range than walking. As speed goes
 
 ### Crossed patterns: a useful idea, used with care
 
-Janda described two common muscle patterns in 1987, known as upper crossed and lower crossed syndrome.
+**Janda** described two common muscle patterns in 1987, known as upper crossed and lower crossed syndrome.
 
-Upper crossed: tight upper trapezius, levator scapulae, pectorals and suboccipitals, with weak deep neck flexors and lower trapezius.
+**Upper crossed**: tight upper trapezius, **levator scapulae**, pectorals and **suboccipitals**, with weak deep neck flexors and lower trapezius.
 
-Lower crossed: tight hip flexors and lower back extensors, with weak deep abdominals and glutes. This pattern goes with an anterior pelvic tilt.
+**Lower crossed**: tight hip flexors and lower back extensors, with weak deep abdominals and glutes. This pattern goes with an **anterior pelvic tilt**.
 
 These are not medical diagnoses, and the research does not fully support them. Treat them as a way of organising what you feel, not as proof of what is wrong.
 

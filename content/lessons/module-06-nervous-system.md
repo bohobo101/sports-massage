@@ -8,16 +8,15 @@ source of truth: src/lessons/module-06.ts (the app reads this file). Regenerate 
 # Module 6: Nervous system
 
 Four lessons: the wiring (nerve cells); the spinal cord and spinal nerves; sensation and pain; reflexes and autopilot. Each idea has a plain explanation, a silly picture, a memory aid and a massage example, then a short check with a "why" for every answer. Pass mark 80 per cent. Every fact was checked against the sources listed under each lesson. Claims that could not be checked were left out.
-
 ## Lesson 6.1: The wiring: nerve cells (about 15 minutes)
 
 ### Head office and the cables
 
-Every muscle you learnt in Module 5 does nothing until a nerve tells it to. So meet the boss. The nervous system has two parts. The central nervous system (CNS) is the brain and the spinal cord. The peripheral nervous system (PNS) is everything else: all the nerves branching out to your skin, muscles and organs.
+Every muscle you learnt in Module 5 does nothing until a nerve tells it to. So meet the boss. The nervous system has two parts. The **central nervous system** (**CNS**) is the brain and the spinal cord. The **peripheral nervous system** (**PNS**) is everything else: all the nerves branching out to your skin, muscles and organs.
 
 It has three basic jobs. Sensation: noticing what’s going on, inside and out. Integration: making sense of it. Response: doing something about it, such as moving a muscle.
 
-Responses come in two flavours. The somatic nervous system runs voluntary responses, the things you choose to do, like lifting a cup. The autonomic nervous system runs involuntary ones, like your heartbeat. More on autopilot in Lesson 6.4.
+Responses come in two flavours. The **somatic nervous system** runs voluntary responses, the things you choose to do, like lifting a cup. The **autonomic nervous system** runs involuntary ones, like your heartbeat. More on autopilot in Lesson 6.4.
 
 **Picture this.** Head office (the CNS) sits in a tall tower: the brain on the top floors, the spinal cord as the lift shaft running down the middle. From the lift shaft, phone cables (the PNS) run out to every shop in town: the skin, the muscles, the organs.
 
@@ -29,9 +28,9 @@ Responses come in two flavours. The somatic nervous system runs voluntary respon
 
 ### The neuron: a tree with a very long tail
 
-A nerve cell is called a neuron. It has three main parts. Dendrites are short, branching arms that receive messages from other neurons. The cell body (also called the soma) holds the nucleus, the cell’s control centre. The axon is a long fibre that carries the message away from the cell body to the next cell.
+A nerve cell is called a **neuron**. It has three main parts. **Dendrites** are short, branching arms that receive messages from other neurons. The **cell body** (also called the soma) holds the nucleus, the cell’s control centre. The **axon** is a long fibre that carries the message away from the cell body to the next cell.
 
-At the end of the axon are the axon terminals. Where they meet the next cell is a junction called a synapse.
+At the end of the axon are the **axon terminals**. Where they meet the next cell is a junction called a **synapse**.
 
 Messages only travel one way: in through the dendrites, across the cell body, and down the axon.
 
@@ -45,11 +44,11 @@ Messages only travel one way: in through the dendrites, across the cell body, an
 
 ### Myelin: the insulation
 
-Many axons are wrapped in a fatty coat called myelin. It works like the plastic coating on an electrical wire: it insulates the axon and helps signals travel along it.
+Many axons are wrapped in a fatty coat called **myelin**. It works like the plastic coating on an electrical wire: it insulates the axon and helps signals travel along it.
 
-Myelin is made by helper cells called glial cells. In the PNS, a Schwann cell wraps around one section of one axon. In the CNS, an oligodendrocyte gives myelin to several axon sections at once.
+Myelin is made by helper cells called **glial cells**. In the PNS, a **Schwann cell** wraps around one section of one axon. In the CNS, an **oligodendrocyte** gives myelin to several axon sections at once.
 
-The myelin has small gaps along it, called nodes of Ranvier, which matter for how the signal moves.
+The myelin has small gaps along it, called **nodes of Ranvier**, which matter for how the signal moves.
 
 **Picture this.** Your phone charger cable, with its plastic coating. Now imagine a tiny Schwann swan wrapping itself round and round one bit of the cable, like a feathery scarf. In the brain, an octopus (the oligodendrocyte) wraps several cables at once with its many arms.
 
@@ -103,9 +102,9 @@ Sources: [OpenStax Anatomy and Physiology, 12.1 Basic Structure and Function of 
 
 ### 31 pairs of cables
 
-Thirty-one pairs of spinal nerves leave the spinal cord, one of each pair on the left and one on the right. Each is named after the level of the cord it comes out of.
+Thirty-one pairs of **spinal nerves** leave the spinal cord, one of each pair on the left and one on the right. Each is named after the level of the cord it comes out of.
 
-There are 8 cervical pairs (C1 to C8), 12 thoracic (T1 to T12), 5 lumbar (L1 to L5), 5 sacral (S1 to S5) and 1 coccygeal pair.
+There are 8 **cervical** pairs (C1 to C8), 12 **thoracic** (T1 to T12), 5 **lumbar** (L1 to L5), 5 **sacral** (S1 to S5) and 1 **coccygeal** pair.
 
 Spot the sneaky one? You learnt 7 cervical vertebrae in Module 2, but there are 8 cervical nerves. The rest of the numbers match your spine.
 
@@ -119,11 +118,11 @@ Spot the sneaky one? You learnt 7 cervical vertebrae in Module 2, but there are 
 
 ### Back door in, front door out
 
-Every spinal nerve is a mixed nerve: it carries sensory fibres (messages coming in) and motor fibres (orders going out).
+Every spinal nerve is a **mixed nerve**: it carries sensory fibres (messages coming in) and motor fibres (orders going out).
 
-Close to the cord, each nerve splits into two roots. Sensory fibres enter through the back, called the dorsal root. Motor fibres leave through the front, called the ventral root.
+Close to the cord, each nerve splits into two roots. Sensory fibres enter through the back, called the **dorsal root**. Motor fibres leave through the front, called the **ventral root**.
 
-Messages heading in towards the CNS are called afferent. Orders heading out to the muscles are called efferent.
+Messages heading in towards the CNS are called **afferent**. Orders heading out to the muscles are called **efferent**.
 
 **Picture this.** A busy pub. Gossip (sensory news) comes in the back door, the dorsal door, where the bins are. Orders (motor commands) march out the front door, the ventral door, onto the high street.
 
@@ -135,11 +134,11 @@ Messages heading in towards the CNS are called afferent. Orders heading out to t
 
 ### The sciatic nerve: the motorway
 
-Nerves from the neck, lower back and sacrum meet and mix in networks called plexuses. The brachial plexus (C4 to T1) supplies the arm. The sacral plexus (L4, L5 and S1 to S4) gives rise to the star of the show: the sciatic nerve.
+Nerves from the neck, lower back and sacrum meet and mix in networks called plexuses. The **brachial plexus** (C4 to T1) supplies the arm. The **sacral plexus** (L4, L5 and S1 to S4) gives rise to the star of the show: the **sciatic nerve**.
 
-The sciatic nerve is the largest nerve in the human body. It leaves the pelvis, passes beneath the piriformis muscle (a deep muscle of the buttock), and runs down the back of the thigh. Just above the back of the knee it splits into two branches: the tibial nerve and the common fibular nerve.
+The sciatic nerve is the largest nerve in the human body. It leaves the pelvis, passes beneath the **piriformis** muscle (a deep muscle of the buttock), and runs down the back of the thigh. Just above the back of the knee it splits into two branches: the tibial nerve and the common fibular nerve.
 
-Sciatica is the name for symptoms when this nerve is irritated or compressed. The NHS describes pain, tingling, numbness or weakness, usually in the buttock and the back of one leg, often down to the foot.
+**Sciatica** is the name for symptoms when this nerve is irritated or compressed. The NHS describes pain, tingling, numbness or weakness, usually in the buttock and the back of one leg, often down to the foot.
 
 **Picture this.** A six-lane motorway leaving the city through a tunnel under the buttock (the piriformis bridge), heading south down the back of the thigh, then splitting at the junction behind the knee into two A-roads.
 
@@ -151,7 +150,7 @@ Sciatica is the name for symptoms when this nerve is irritated or compressed. Th
 
 ### Dermatomes: the skin map
 
-A dermatome is an area of skin supplied by the sensory fibres of a single spinal nerve. Put them all together and you get a map of the body in stripes.
+A **dermatome** is an area of skin supplied by the sensory fibres of a single spinal nerve. Put them all together and you get a map of the body in stripes.
 
 Therapists use this map to ask: does this patch of numbness match one spinal nerve? If it does, the problem may be at that nerve’s root, where it leaves the spine, rather than in the muscle you’re looking at.
 
@@ -207,9 +206,9 @@ Sources: [OpenStax Anatomy and Physiology, 13.4 The Peripheral Nervous System](h
 
 ### The body’s spies
 
-Sensory receptors are the spies that report back to head office. Each kind listens for something different.
+**Sensory receptors** are the spies that report back to head office. Each kind listens for something different.
 
-Mechanoreceptors pick up physical stimuli such as pressure and vibration. Thermoreceptors notice heat and cold. Chemoreceptors detect chemicals, which is how you taste and smell. Nociceptors detect potentially damaging stimuli, which we feel as pain.
+**Mechanoreceptors** pick up physical stimuli such as pressure and vibration. **Thermoreceptors** notice heat and cold. **Chemoreceptors** detect chemicals, which is how you taste and smell. **Nociceptors** detect potentially damaging stimuli, which we feel as pain.
 
 **Picture this.** A spy agency. Agent Mechano feels every press and buzz. Agent Thermo carries a thermometer. Agent Chemo sniffs everything. Agent Noci is the jumpy one who hits the alarm button whenever something might cause harm.
 
@@ -221,11 +220,11 @@ Mechanoreceptors pick up physical stimuli such as pressure and vibration. Thermo
 
 ### Proprioception: the sixth sense
 
-Close your eyes and touch your nose. How did your hand find it? Proprioceptors.
+Close your eyes and touch your nose. How did your hand find it? **Proprioceptors**.
 
 A proprioceptor is a receptor near a moving part of the body that reports where the tissues are as they move. They’re found in muscles, tendons, joint capsules and ligaments.
 
-Two important ones live in and next to your muscles: muscle spindles, which sit in line with the muscle fibres, and Golgi tendon organs, which sit in the tendons. You’ll see what they do in Lesson 6.4.
+Two important ones live in and next to your muscles: **muscle spindles**, which sit in line with the muscle fibres, and **Golgi tendon organs**, which sit in the tendons. You’ll see what they do in Lesson 6.4.
 
 **Picture this.** Your body has a built-in sat nav. Even in a pitch-black room, it knows exactly where your elbow is, because thousands of tiny proprioceptors keep shouting their position back to base.
 
@@ -239,7 +238,7 @@ Two important ones live in and next to your muscles: muscle spindles, which sit 
 
 You bang your elbow and, without thinking, you rub it. And it helps. Why?
 
-In 1965, Ronald Melzack and Patrick Wall proposed the gate control theory of pain. Large nerve fibres carry touch and pressure. Small nerve fibres carry pain and temperature. Touch and pressure stimulate the large fibres, and that activity helps "close the gate" on pain signals, so less pain gets through.
+In 1965, Ronald Melzack and Patrick Wall proposed the **gate control theory** of pain. Large nerve fibres carry touch and pressure. Small nerve fibres carry pain and temperature. Touch and pressure stimulate the large fibres, and that activity helps "close the gate" on pain signals, so less pain gets through.
 
 **Picture this.** A nightclub with one door. A crowd of loud touch-and-pressure signals (big bouncers) rushes the door and fills the doorway. The small, whiny pain signals behind them can’t squeeze through as easily.
 
@@ -284,11 +283,11 @@ Sources: [OpenStax Anatomy and Physiology, 14.1 Sensory Perception](https://open
 
 ### Reflexes: the spinal cord’s shortcut
 
-Touch a hot pan and your hand is off it before you’ve had time to say a rude word. That’s a reflex: an automatic response.
+Touch a hot pan and your hand is off it before you’ve had time to say a rude word. That’s a **reflex**: an automatic response.
 
 Receptors in the skin sense the heat and early signs of tissue damage. The signal runs to the spinal cord, where it directly activates a motor neuron. That neuron tells the biceps to contract, and your arm pulls away.
 
-This path (receptor, sensory nerve, spinal cord, motor nerve, muscle) is called a reflex arc. The spinal cord handles it without waiting for orders from the brain’s top floors.
+This path (receptor, sensory nerve, spinal cord, motor nerve, muscle) is called a **reflex arc**. The spinal cord handles it without waiting for orders from the brain’s top floors.
 
 **Picture this.** A security guard on the ground floor of head office. He sees smoke and pulls the fire alarm himself. He doesn’t wait for the lift to the boss’s office on the top floor.
 
@@ -300,7 +299,7 @@ This path (receptor, sensory nerve, spinal cord, motor nerve, muscle) is called 
 
 ### Spindles and Golgi: the stretch guards
 
-Muscle spindles sense how much a muscle is stretched and how fast. If it’s stretched suddenly, they trigger the stretch reflex: the muscle contracts, which helps protect it from being overstretched. They can also inhibit the opposite muscle, the antagonist, so it doesn’t add to the stretch. That’s called reciprocal inhibition.
+Muscle spindles sense how much a muscle is stretched and how fast. If it’s stretched suddenly, they trigger the **stretch reflex**: the muscle contracts, which helps protect it from being overstretched. They can also inhibit the opposite muscle, the antagonist, so it doesn’t add to the stretch. That’s called **reciprocal inhibition**.
 
 The knee jerk is the famous example. Tap the patellar tendon below the kneecap, the quads are stretched slightly, the spindles fire, and the lower leg kicks.
 
@@ -318,9 +317,9 @@ Golgi tendon organs sit in the tendon, next to where it meets the muscle. They s
 
 The autonomic nervous system runs involuntary jobs. It has two main divisions that work in opposite directions.
 
-The sympathetic division is linked to the fight-or-flight response. Heart rate goes up, blood flow to skeletal muscles increases, and blood flow to the digestive system decreases, so digestion shuts down.
+The **sympathetic** division is linked to the fight-or-flight response. Heart rate goes up, blood flow to skeletal muscles increases, and blood flow to the digestive system decreases, so digestion shuts down.
 
-The parasympathetic division is known as "rest and digest". It slows the heart rate and looks after digestion: the stomach, liver, pancreas, gall bladder and small intestine.
+The **parasympathetic** division is known as "rest and digest". It slows the heart rate and looks after digestion: the stomach, liver, pancreas, gall bladder and small intestine.
 
 **Picture this.** Sympathetic: a meerkat on full alert, heart pounding, ready to bolt. Parasympathetic: a sloth after Sunday lunch, slow heartbeat, tummy gently gurgling.
 

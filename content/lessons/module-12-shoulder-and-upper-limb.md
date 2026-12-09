@@ -8,14 +8,13 @@ source of truth: src/lessons/module-12.ts (the app reads this file). Regenerate 
 # Module 12: Shoulder and upper limb
 
 Three lessons: the shoulder girdle; the shoulder joint and rotator cuff; elbow, forearm, wrist and hand. Each idea has a plain explanation, a silly picture, a memory aid tied to the topic and a massage example, then a short check with a "why" for every answer. Pass mark 80 per cent. Every fact was checked against the sources listed under each lesson. Claims that could not be checked were left out.
-
 ## Lesson 12.1: The shoulder girdle (about 15 minutes)
 
 ### Two bones and a floating blade
 
-The pectoral (shoulder) girdle is two bones on each side: the clavicle (collarbone) and the scapula (shoulder blade). The left and right girdles aren’t joined to each other, so each side moves on its own.
+The **pectoral (shoulder) girdle** is two bones on each side: the **clavicle** (collarbone) and the **scapula** (shoulder blade). The left and right girdles aren’t joined to each other, so each side moves on its own.
 
-The only bony joint between the whole arm and the trunk is the sternoclavicular joint, where the inner end of the clavicle meets the top of the sternum. At the outer end, the clavicle meets the acromion of the scapula at the acromioclavicular (AC) joint.
+The only bony joint between the whole arm and the trunk is the **sternoclavicular joint**, where the inner end of the clavicle meets the top of the **sternum**. At the outer end, the clavicle meets the **acromion** of the scapula at the **acromioclavicular (AC) joint**.
 
 The scapula isn’t attached to the ribs by a joint at all. It is held in place by muscles, which is why it can slide around so much.
 
@@ -31,9 +30,9 @@ The clavicle is the most commonly broken bone in the body, usually from a fall o
 
 ### Landmarks on the shoulder blade
 
-Across the back of the scapula runs a ridge called the spine of the scapula. The hollow above it is the supraspinous fossa and the hollow below it is the infraspinous fossa. The front surface, against the ribs, is the subscapular fossa.
+Across the back of the scapula runs a ridge called the **spine of the scapula**. The hollow above it is the **supraspinous fossa** and the hollow below it is the **infraspinous fossa**. The front surface, against the ribs, is the **subscapular fossa**.
 
-The spine ends at the acromion, the bony tip of the shoulder. The coracoid process is a hook at the front where chest and arm muscles attach. The glenoid cavity is the shallow socket where the humerus sits.
+The spine ends at the acromion, the bony tip of the shoulder. The **coracoid process** is a hook at the front where chest and arm muscles attach. The **glenoid cavity** is the shallow socket where the **humerus** sits.
 
 **Picture this.** A shield with a sword stuck across it. The blade of the sword is the spine. Above the sword is “supra” (on top) and below is “infra” (beneath). The sword handle sticks out at the top of the shoulder as the acromion.
 
@@ -45,9 +44,9 @@ The spine ends at the acromion, the bony tip of the shoulder. The coracoid proce
 
 ### The muscles that steer the shoulder blade
 
-On the back: the trapezius pulls the shoulder blades together, shrugs the shoulders up, and helps extend the head. The rhomboids (major and minor) also pull the shoulder blades together, towards the spine.
+On the back: the **trapezius** pulls the shoulder blades together, shrugs the shoulders up, and helps extend the head. The **rhomboids** (major and minor) also pull the shoulder blades together, towards the spine.
 
-On the front: serratus anterior pulls the scapula forwards around the ribs, bringing the arm from the side of the body to the front. Pectoralis minor pulls the shoulder forwards and down.
+On the front: **serratus anterior** pulls the scapula forwards around the ribs, bringing the arm from the side of the body to the front. **Pectoralis minor** pulls the shoulder forwards and down.
 
 **Picture this.** Rowing a boat. Pulling the oars back, the trapezius and rhomboids squeeze your shoulder blades together. Pushing the oars forward to reach for the next stroke, serratus anterior slides them forwards around your ribs.
 
@@ -101,11 +100,11 @@ Sources: [OpenStax Anatomy and Physiology, 8.1 The Pectoral Girdle](https://open
 
 ### The most mobile joint in the body
 
-The shoulder joint proper is the glenohumeral joint: the ball-shaped head of the humerus sitting in the glenoid cavity of the scapula. It’s a ball-and-socket joint and has the largest range of movement of any joint in the body.
+The shoulder joint proper is the **glenohumeral joint**: the ball-shaped head of the humerus sitting in the glenoid cavity of the scapula. It’s a **ball-and-socket joint** and has the largest range of movement of any joint in the body.
 
-That freedom costs stability. The socket is shallow, deepened a little by a lip of fibrocartilage called the glenoid labrum. The main support comes from the muscles crossing the joint, not from bone or ligaments.
+That freedom costs stability. The socket is shallow, deepened a little by a lip of fibrocartilage called the **glenoid labrum**. The main support comes from the muscles crossing the joint, not from bone or ligaments.
 
-Most shoulder dislocations happen downwards (inferiorly). Two bursae, the subacromial and subscapular bursae, help prevent friction.
+Most shoulder dislocations happen downwards (inferiorly). Two **bursae**, the subacromial and subscapular bursae, help prevent friction.
 
 **Picture this.** A golf ball sitting on a tee. It can roll in any direction, which is brilliant for movement, but it would fall off in a breeze. The labrum is a little rubber ring round the tee, and the rotator cuff is a hand cupped round the ball holding it on.
 
@@ -117,11 +116,11 @@ Most shoulder dislocations happen downwards (inferiorly). Two bursae, the subacr
 
 ### The rotator cuff: four muscles that hug the ball
 
-The rotator cuff is a ring of four muscles whose tendons connect the scapula to the humerus and hold the head of the humerus in its socket.
+The **rotator cuff** is a ring of four muscles whose tendons connect the scapula to the humerus and hold the head of the humerus in its socket.
 
-Supraspinatus (in the supraspinous fossa, above the spine) abducts the arm. Infraspinatus (below the spine) laterally rotates the arm. Teres minor laterally rotates and extends the arm. Subscapularis (on the front of the scapula) medially rotates the arm.
+**Supraspinatus** (in the supraspinous fossa, above the spine) abducts the arm. **Infraspinatus** (below the spine) laterally rotates the arm. **Teres minor** laterally rotates and extends the arm. **Subscapularis** (on the front of the scapula) medially rotates the arm.
 
-Bigger muscles do the heavy lifting: the deltoid is the main abductor of the arm, and pectoralis major and latissimus dorsi move the humerus too.
+Bigger muscles do the heavy lifting: the **deltoid** is the main abductor of the arm, and **pectoralis major** and **latissimus dorsi** move the humerus too.
 
 **Picture this.** Four friends sitting round the shoulder ball having a picnic, each holding onto it so it can’t roll away. Three sit on the back (supraspinatus, infraspinatus, teres minor) and one sits on the front (subscapularis).
 
@@ -184,11 +183,11 @@ Sources: [OpenStax Anatomy and Physiology, 9.6 Anatomy of Selected Synovial Join
 
 ### The elbow: a hinge with a twist
 
-The forearm has two bones: the radius on the thumb side (lateral) and the ulna on the little-finger side (medial). The olecranon of the ulna is the bony point of your elbow.
+The forearm has two bones: the radius on the thumb side (lateral) and the ulna on the little-finger side (medial). The **olecranon** of the ulna is the bony point of your elbow.
 
-The elbow joint is a hinge joint between the humerus and ulna, so it only bends and straightens. It’s supported by the ulnar collateral ligament on the inside and the radial collateral ligament on the outside.
+The elbow joint is a hinge joint between the humerus and ulna, so it only bends and straightens. It’s supported by the **ulnar collateral ligament** on the inside and the **radial collateral ligament** on the outside.
 
-Just below, the annular ligament wraps round the head of the radius. This proximal radioulnar joint is a pivot joint that lets the radius roll over the ulna, turning the palm up (supination) or down (pronation).
+Just below, the **annular ligament** wraps round the head of the radius. This proximal **radioulnar joint** is a pivot joint that lets the radius roll over the ulna, turning the palm up (supination) or down (**pronation**).
 
 **Picture this.** Holding a bowl of soup. Palm up to carry the soup is supination. Turn your palm down and you’ve poured it on the floor: pronation. The radius is the bone that rolls to do it, on the thumb side.
 
@@ -200,11 +199,11 @@ Just below, the annular ligament wraps round the head of the radius. This proxim
 
 ### Who bends and straightens the elbow
 
-Elbow flexors: biceps brachii, brachialis and brachioradialis. The biceps also crosses the shoulder, and it helps turn the palm up (supination).
+Elbow flexors: biceps brachii, **brachialis** and **brachioradialis**. The biceps also crosses the shoulder, and it helps turn the palm up (supination).
 
-Elbow extensors: triceps brachii and the small anconeus.
+Elbow extensors: triceps brachii and the small **anconeus**.
 
-In the forearm, the superficial muscles on the front, which bend the wrist and fingers, start from the medial epicondyle. The superficial muscles on the back, which straighten the wrist and fingers, start from the lateral epicondyle.
+In the forearm, the superficial muscles on the front, which bend the wrist and fingers, start from the **medial epicondyle**. The superficial muscles on the back, which straighten the wrist and fingers, start from the **lateral epicondyle**.
 
 **Picture this.** Lifting a pint glass to your mouth. The biceps bends the elbow and turns the glass upright, ready to drink. Push the glass away across the bar and the triceps straightens the arm.
 
@@ -216,11 +215,11 @@ In the forearm, the superficial muscles on the front, which bend the wrist and f
 
 ### Wrist and hand: 27 bones
 
-Each upper limb has 30 bones: the humerus, the radius and ulna, then 8 carpals in the wrist, 5 metacarpals in the palm and 14 phalanges in the fingers and thumb.
+Each upper limb has 30 bones: the humerus, the radius and ulna, then 8 **carpals** in the wrist, 5 **metacarpals** in the palm and 14 **phalanges** in the fingers and thumb.
 
-The scaphoid is the most commonly fractured carpal bone, often from a fall onto the hand.
+The **scaphoid** is the most commonly fractured carpal bone, often from a fall onto the hand.
 
-The carpal bones form the walls and floor of the carpal tunnel, and a band called the flexor retinaculum forms its roof. Nine tendons and a major nerve pass through it.
+The carpal bones form the walls and floor of the **carpal tunnel**, and a band called the **flexor retinaculum** forms its roof. Nine tendons and a major nerve pass through it.
 
 **Picture this.** A tunnel built under a bridge. The carpal bones are the bricks of the walls and floor, the flexor retinaculum is the road across the top, and nine tendon “trains” plus one nerve “cable” run through underneath.
 
