@@ -81,7 +81,7 @@ export default function App() {
       <main id="main" ref={main} tabIndex={-1} className="wrap">
         <Page key={path} />
       </main>
-      <Footer onChangeCookies={() => setCookieKey((k) => k + 1)} contactEmail={CONTACT_EMAIL || undefined} iosHint={isIos()} />
+      <Footer onChangeCookies={() => setCookieKey((k) => k + 1)} contactEmail={CONTACT_EMAIL || undefined} iosHint={isIos()} dedication="This app is dedicated to my sports massage anatomy teacher, the inimitable oracle of anatomy, Alice Grayson" />
       <CookieBar appName={APP_NAME} gaId={GA_ID} reopenKey={cookieKey} />
     </AuthProvider>
   );
