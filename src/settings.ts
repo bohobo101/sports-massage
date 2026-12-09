@@ -6,7 +6,7 @@ import { useSyncExternalStore } from 'react';
  * Old saved values for removed settings are ignored by readSettings.
  */
 export type Settings = {
-  /** OpenDyslexic, wider letter and word spacing, warm low-glare background */
+  /** Atkinson Hyperlegible, wider letter and word spacing, warm low-glare background */
   dyslexia: boolean;
   /** Speak a muscle's facts when it is tapped (screen readers already read them) */
   readAloud: boolean;

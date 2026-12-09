@@ -26,7 +26,7 @@ export default function Settings() {
       <section className="kit-card" aria-labelledby="read-h">
         <h2 id="read-h">Reading</h2>
         <Switch id="set-dyslexia" setting="dyslexia" label="Dyslexia-friendly text"
-          hint="Uses the OpenDyslexic font, wider spacing between letters and words, and a warm background with less glare" />
+          hint="Uses the Atkinson Hyperlegible font, wider spacing between letters and words, and a warm background with less glare" />
         <Switch id="set-read-aloud" setting="readAloud" label="Read muscle facts aloud"
           hint="When you tap a muscle, your device reads its name, origin, insertion and action. Screen readers read them anyway, so leave this off if you use one" />
       </section>

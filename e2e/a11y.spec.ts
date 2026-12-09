@@ -67,7 +67,7 @@ for (const size of SIZES) {
 
       await sw('Dyslexia-friendly text').click();
       await expect(page.locator('html')).toHaveAttribute('data-dyslexia', 'true');
-      expect(await page.evaluate(() => getComputedStyle(document.body).fontFamily)).toContain('OpenDyslexic');
+      expect(await page.evaluate(() => getComputedStyle(document.body).fontFamily)).toContain('Atkinson Hyperlegible');
       await page.reload();
       await expect(sw('Dyslexia-friendly text')).toHaveAttribute('aria-checked', 'true');
       await check(page, `${size.name}-settings-dyslexia`);
