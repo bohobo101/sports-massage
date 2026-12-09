@@ -16,11 +16,11 @@ Share this page with the teacher. Status key: done, in progress, next, not start
 | 3.1 | Three kinds of joint | done | in app |
 | 3.2 | Cartilage and inside a synovial joint | done | in app |
 | 3.3 | The six synovial movements | done | in app |
-| 4 | Muscles: three muscle types, structure, origin and insertion, roles | done | 3/3 |
-| 4 deep dive 1 | Connective tissue layers | done | passed |
-| 4 deep dive 2 | Sliding filament detail | done | passed |
-| 4 deep dive 3 | Muscle fibre types | done, merged (content/lessons/module-04-deep-dive-fibre-types.md) | not yet taken |
-| 4 deep dive 4 | Contraction types | draft (content/lessons/module-04-deep-dive-contraction-types.md) | not yet taken |
+| 4 | Muscles: types, structure, roles, contraction, fibre and contraction types (content/lessons/module-04-muscles.md) | done (app format, 9 Dec 2026; includes the four deep dives) | earlier 3/3; app checks 4 lessons |
+| 4.1 | Three muscle types and how a muscle is built | done | in app |
+| 4.2 | Origin, insertion and team roles | done | in app |
+| 4.3 | How a muscle contracts, and what a knot might be | done | in app |
+| 4.4 | Fibre types and contraction types | done | in app |
 | 5 | Phase 2: Muscular system map (content/lessons/module-05-muscular-system-map.md) | done in the app (4 lessons, 9 Dec 2026) | not yet taken |
 | 5.1 | Neck, shoulders and arms | done | in app |
 | 5.2 | The trunk | done | in app |
