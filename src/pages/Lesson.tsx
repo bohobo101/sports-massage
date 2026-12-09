@@ -15,6 +15,21 @@ export function LessonRoute() {
 
 export const lessonTitle = (lesson: Lesson) => `${lesson.code} ${lesson.title} | ${APP_NAME}`;
 
+/** Small line icons, drawn for this app (no licence needed). Decorative: the label beside them says what they mean. */
+const ICON_PATHS = {
+  picture: 'M3 5h18v14H3z M3 15l5-5 4 4 3-3 6 6',
+  memory: 'M12 3a6 6 0 0 0-3 11.2V17h6v-2.8A6 6 0 0 0 12 3z M9 21h6',
+  couch: 'M4 11V8a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v3 M2 11h20v5H2z M4 16v3 M20 16v3',
+} as const;
+
+function LabelIcon({ name }: { name: keyof typeof ICON_PATHS }) {
+  return (
+    <svg className="label-icon" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false">
+      <path d={ICON_PATHS[name]} fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" />
+    </svg>
+  );
+}
+
 function ExplanationFeedback({ section }: { section: Section }) {
   const { explanations } = useLearning();
   const saved = explanations[section.id] ?? { vote: null as Vote };
@@ -160,19 +175,19 @@ export function LessonView({ lesson }: { lesson: Lesson }) {
           {s.paragraphs.map((p) => <p key={p}>{p}</p>)}
           {s.picture && (
             <div className="kit-card memory-aid">
-              <h3 id={`${s.id}-pic`}>Picture this</h3>
+              <h3 id={`${s.id}-pic`}><LabelIcon name="picture" />Picture this</h3>
               <p>{s.picture}</p>
             </div>
           )}
           {s.memoryAid && (
             <aside className="kit-card memory-aid" aria-labelledby={`${s.id}-aid`}>
-              <h3 id={`${s.id}-aid`}>Memory aid: {s.memoryAid.title}</h3>
+              <h3 id={`${s.id}-aid`}><LabelIcon name="memory" />Memory aid: {s.memoryAid.title}</h3>
               <p>{s.memoryAid.text}</p>
             </aside>
           )}
           {s.onTheCouch && (
             <div className="kit-card memory-aid">
-              <h3 id={`${s.id}-couch`}>On the couch</h3>
+              <h3 id={`${s.id}-couch`}><LabelIcon name="couch" />On the couch</h3>
               <p>{s.onTheCouch}</p>
             </div>
           )}

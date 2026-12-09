@@ -136,6 +136,7 @@ legend { font-weight: 700; margin-bottom: 8px; }
 .lesson-section { margin: 32px 0; }
 .memory-aid { border-left: 6px solid var(--kit-accent); }
 .memory-aid h3 { margin-top: 0; }
+.label-icon { width: 1.25em; height: 1.25em; vertical-align: -0.25em; margin-right: 0.4em; flex: none; }
 .vote-row, .understand-row, .actions { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; margin: 12px 0; }
 .vote-btn { min-height: 44px; min-width: 44px; padding: 8px 16px; font: inherit; color: var(--kit-ink); background: var(--glaze-cream); border: 2px solid var(--kit-ink); border-radius: 8px; cursor: pointer; text-decoration: none; display: inline-flex; align-items: center; gap: 6px; }
 .vote-btn[aria-pressed="true"] { background: var(--kit-ink); color: var(--glaze-cream); }
