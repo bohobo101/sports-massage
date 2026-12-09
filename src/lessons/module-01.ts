@@ -10,6 +10,7 @@ const MOVEMENTS = { title: 'OpenStax Anatomy and Physiology 2e, section 9.5 Type
 const SUPINATION = { title: 'Britannica: supination', url: 'https://www.britannica.com/science/supination' };
 const FRONTAL = { title: 'Mt Hood CC, Describing Motion and Movements (scapular elevation is a frontal plane movement)', url: 'https://mhcc.pressbooks.pub/hpe172/chapter/describing-motion-and-movements/' };
 const CARTWHEEL = { title: 'CrossFit: Anatomical Planes and Axes (cartwheel frontal, somersault sagittal)', url: 'https://www.crossfit.com/essentials/anatomical-planes-axes' };
+const SAGITTARIUS = { title: 'Britannica: Sagittarius constellation (the archer)', url: 'https://www.britannica.com/place/Sagittarius-constellation' };
 const SAGITTAL = { title: 'Merriam-Webster: sagittal (from Latin sagitta, arrow)', url: 'https://www.merriam-webster.com/dictionary/sagittal' };
 
 export const MODULE_1_LESSONS: Lesson[] = [
@@ -263,7 +264,7 @@ export const MODULE_1_LESSONS: Lesson[] = [
     title: 'Planes and movements',
     minutes: 15,
     reviewed: true,
-    sources: [TERMS, MOVEMENTS, SAGITTAL, FRONTAL, CARTWHEEL],
+    sources: [TERMS, MOVEMENTS, SAGITTAL, SAGITTARIUS, FRONTAL, CARTWHEEL],
     sections: [
       {
         id: 'm1-l3-planes',
@@ -274,8 +275,8 @@ export const MODULE_1_LESSONS: Lesson[] = [
           'The frontal plane, also called the coronal plane, slices you into a front half and a back half.',
           'The transverse plane slices straight across, into a top half and a bottom half. You may also hear it called the horizontal plane.',
         ],
-        picture: 'Sagittal: Cupid, with terrible aim, fires an arrow in through your nose and out the back of your head, parting you into left and right. Frontal: you walk face first into a glass door, and the glass separates your front from your back. Transverse: the magician’s saw, cutting the assistant into a top half and a bottom half.',
-        memoryAid: { title: 'Arrow, glass door, saw', text: 'Sagittal is the arrow (left from right). Frontal is the glass door (front from back). Transverse is the magician’s saw (top from bottom).' },
+        picture: 'Sagittal: an archer fires an arrow in at your nose and out of the back of your head. Frontal: you walk face first into a glass door. Transverse: a magician saws you in half, top from bottom.',
+        memoryAid: { title: 'Archer, glass door, saw', text: 'Sagittal: an archer’s arrow flies front to back and splits you into left and right.\nFrontal: a glass door splits you into front and back.\nTransverse: a magician’s saw splits you into top and bottom.' },
         onTheCouch: 'Physios, coaches and your teacher will all talk in planes. When a coach says a footballer is ‘weak in the frontal plane’, you’ll know they mean side-to-side movement, not forwards and backwards.',
         simpler: 'Sagittal cuts the body into left and right, like an arrow down the middle. Frontal cuts it into front and back. Transverse cuts it across the middle, into top and bottom halves.',
       },
