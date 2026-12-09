@@ -56,7 +56,7 @@ Module 5 became the muscular system map, so the nervous system moved to Module 6
 
 | Module | Title | Planned lessons | Status |
 |---|---|---|---|
-| 16 | Inflammation and healing | Acute and chronic changes, tissue repair | Not started |
+| 16 | Inflammation and healing | Inflammation; how soft tissue heals; PEACE and LOVE | Written (app format) |
 | 17 | Common sports injuries | Strains, sprains, tendinopathy, muscle soreness | Not started |
 | 18 | Assessment and clinical reasoning | Observation, palpation, client history, red flags | Not started |
 

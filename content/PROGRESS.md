@@ -59,6 +59,10 @@ Share this page with the teacher. Status key: done, in progress, next, not start
 | 15.1 | Posture | written | in app |
 | 15.2 | The walking cycle | written | in app |
 | 15.3 | Running, and muscle patterns | written | in app |
+| 16 | Inflammation and healing (content/lessons/module-16-inflammation-and-healing.md) | written, waiting for B3x's review (9 Dec 2026) | not yet taken |
+| 16.1 | Inflammation | written | in app |
+| 16.2 | How soft tissue heals | written | in app |
+| 16.3 | Helping healing: PEACE and LOVE | written | in app |
 | 13 to 21 | Phases 3 to 6 (see content/SYLLABUS.md) | not started | not started |
 
 ## Notes for the teacher
