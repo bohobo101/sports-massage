@@ -11,6 +11,6 @@ A free, no-ads PWA for learning the anatomy and physiology behind sports massage
 - `npm ci` then `npm run dev`: run it locally for testing
 - `npm run typecheck`, `npm test`, `npm run build`
 - `npm run test:a11y`: axe-core WCAG 2.2 AAA check in Chrome via Playwright (set `CHROME_PATH` to use an installed Chrome)
-- `npm run icons`: redraw the icons from `public/favicon.svg`
+- `npm run icons`: redraw the icons from `public/logo.png`
 
 Deploys run from GitHub Actions (`.github/workflows/deploy.yml`): a 7-day preview link on pull requests, live on merge to `main`. Copy `.env.example` to `.env.local` for local runs.
