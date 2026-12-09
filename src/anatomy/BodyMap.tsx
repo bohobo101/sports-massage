@@ -18,7 +18,7 @@ function speak(text: string): void {
 export default function BodyMap({ title = 'Front of the body, simplified' }: { title?: string }) {
   const s = useSettings();
   const [selected, setSelected] = useState<MuscleShape | null>(null);
-  const opts = { biarticular: s.biarticular, dramaQueens: s.dramaQueens };
+  const opts = { biarticular: true };
 
   useEffect(() => () => { window.speechSynthesis?.cancel(); }, []);
 
@@ -53,7 +53,7 @@ export default function BodyMap({ title = 'Front of the body, simplified' }: { t
         {SHAPES.map((shape) => {
           const m = MUSCLES[shape.key];
           const isSel = selected?.id === shape.id;
-          const isFlag = s.biarticular && m.biarticular;
+          const isFlag = m.biarticular;
           const cls = ['muscle', isSel && 'is-selected', isFlag && 'is-flagged'].filter(Boolean).join(' ');
           return (
             <path
@@ -70,8 +70,8 @@ export default function BodyMap({ title = 'Front of the body, simplified' }: { t
           {selected && facts ? (
             <>
               <h3>{shapeLabel(selected)}</h3>
-              {s.biarticular && facts.biarticular && (
-                <p className="flag-tag"><span className="flag-chip" aria-hidden="true" /> <span><strong>{biarticularTag(s.dramaQueens)}</strong>: crosses the {facts.joints}</span></p>
+              {facts.biarticular && (
+                <p className="flag-tag"><span className="flag-chip" aria-hidden="true" /> <span><strong>{biarticularTag}</strong>: crosses the {facts.joints}</span></p>
               )}
               <dl>
                 <dt>Origin</dt><dd>{facts.origin}</dd>
@@ -89,21 +89,17 @@ export default function BodyMap({ title = 'Front of the body, simplified' }: { t
         </div>
 
         <ul className="map-key" aria-label="Key">
-          <li><svg aria-hidden="true" width="40" height="24"><rect x="2" y="2" width="36" height="20" rx="4" className="muscle is-selected key-swatch" /></svg> Selected muscle{s.patterns ? ' (stripes)' : ''}</li>
-          {s.biarticular && (
-            <li><svg aria-hidden="true" width="40" height="24"><rect x="2" y="2" width="36" height="20" rx="4" className="muscle is-flagged key-swatch" /></svg> {s.dramaQueens ? 'Biarticular, the Maximum Melodrama' : 'Biarticular, crosses two joints'}{s.patterns ? ' (dots)' : ''}</li>
-          )}
+          <li><svg aria-hidden="true" width="40" height="24"><rect x="2" y="2" width="36" height="20" rx="4" className="muscle is-selected key-swatch" /></svg> Selected muscle (stripes)</li>
+          <li><svg aria-hidden="true" width="40" height="24"><rect x="2" y="2" width="36" height="20" rx="4" className="muscle is-flagged key-swatch" /></svg> Biarticular, the Maximum Melodrama (dots)</li>
           <li><svg aria-hidden="true" width="40" height="24"><line x1="2" y1="12" x2="38" y2="12" className="line-artery" /></svg> Artery: solid line</li>
           <li><svg aria-hidden="true" width="40" height="24"><line x1="2" y1="12" x2="38" y2="12" className="line-vein" /></svg> Vein: dashed line</li>
           <li><svg aria-hidden="true" width="40" height="24"><line x1="2" y1="12" x2="38" y2="12" className="line-nerve" /></svg> Nerve: dotted line</li>
         </ul>
-        {s.biarticular && (
           <p className="flag-note">
-            {s.dramaQueens && <>Why Maximum Melodrama? </>}{BIARTICULAR_NOTE.text}.{' '}
+            Why Maximum Melodrama? {BIARTICULAR_NOTE.text}.{' '}
             <a href={BIARTICULAR_NOTE.source.url} target="_blank" rel="noopener">Source<span className="kit-sr-only">: {BIARTICULAR_NOTE.source.title} (opens in a new tab)</span></a>
             {!BIARTICULAR_NOTE.reviewed && <> <span className="unreviewed">Not yet checked by a teacher</span></>}
           </p>
-        )}
       </div>
     </div>
   );

@@ -18,7 +18,6 @@ function Switch({ id, label, hint, setting }: { id: string; label: string; hint:
 }
 
 export default function Settings() {
-  const s = useSettings();
   return (
     <>
       <h1>Settings</h1>
@@ -34,15 +33,9 @@ export default function Settings() {
 
       <section className="kit-card" aria-labelledby="diagram-h">
         <h2 id="diagram-h">Diagrams</h2>
-        <Switch id="set-patterns" setting="patterns" label="Patterns on highlights"
-          hint="Highlighted muscles get stripes or dots as well as colour, so you can spot them with any kind of colour vision" />
-        <Switch id="set-biarticular" setting="biarticular" label="Show biarticular muscles"
-          hint="Marks muscles that cross two joints. These are often strained, so they matter in sports massage" />
-        {s.biarticular && (
-          <Switch id="set-drama" setting="dramaQueens" label="Call them attention-seekers"
-            hint="Adds a playful nickname to help you remember them. The proper term, biarticular, always stays" />
-        )}
-        <p>Every muscle in a diagram has a name that screen readers announce, such as ‘Left biceps brachii, anterior view’. This is always on</p>
+        <p>Highlighted muscles always get stripes or dots as well as colour, so you can spot them with any kind of colour vision.</p>
+        <p>Muscles that cross two joints are always marked as biarticular, with the nickname attention-seeker to help you remember them. These are often strained, so they matter in sports massage.</p>
+        <p>Every muscle in a diagram has a name that screen readers announce, such as ‘Left biceps brachii, anterior view’.</p>
       </section>
 
       <section aria-labelledby="preview-h">

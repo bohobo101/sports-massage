@@ -70,17 +70,18 @@ export const SHAPES: MuscleShape[] = [
 const cap = (s: string) => s.charAt(0).toUpperCase() + s.slice(1);
 
 /** Screen-reader name for a shape, e.g. 'Left biceps brachii, anterior view' */
-export function shapeLabel(shape: MuscleShape, opts: { biarticular?: boolean; dramaQueens?: boolean } = {}): string {
+export function shapeLabel(shape: MuscleShape, opts: { biarticular?: boolean } = {}): string {
   const m = MUSCLES[shape.key];
   let label = `${cap(shape.side)} ${m.name}, ${shape.view} view`;
-  if (opts.biarticular && m.biarticular) label += `, ${biarticularTag(opts.dramaQueens)}`;
+  if (opts.biarticular && m.biarticular) label += `, ${biarticularTag}`;
   return label;
 }
 
-export const biarticularTag = (dramaQueens = false): string => (dramaQueens ? 'biarticular (attention-seeker)' : 'biarticular');
+/** The proper term always comes first; the playful nickname always follows it. */
+export const biarticularTag = 'biarticular (attention-seeker)';
 
 /** The words read aloud on tap: the same facts the panel shows. */
-export function speechFor(shape: MuscleShape, opts: { biarticular?: boolean; dramaQueens?: boolean } = {}): string {
+export function speechFor(shape: MuscleShape, opts: { biarticular?: boolean } = {}): string {
   const m = MUSCLES[shape.key];
   const parts = [shapeLabel(shape, opts), `Origin: ${m.origin}`, `Insertion: ${m.insertion}`, `Action: ${m.action}`];
   if (opts.biarticular && m.biarticular) parts.push(`Crosses the ${m.joints}`);

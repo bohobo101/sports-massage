@@ -2,22 +2,17 @@ import { useSyncExternalStore } from 'react';
 
 /**
  * Accessibility settings, kept per device (PLAYBOOK section 8). Defaults live here and nowhere else.
- * Screen-reader labels on the diagrams are always on: they are not a setting.
+ * Stripes or dots on highlights, biarticular marking, nicknames and screen-reader labels are always on: they are not settings.
+ * Old saved values for removed settings are ignored by readSettings.
  */
 export type Settings = {
   /** OpenDyslexic, wider letter and word spacing, warm low-glare background */
   dyslexia: boolean;
-  /** Stripes and dots on diagram highlights as well as colour */
-  patterns: boolean;
   /** Speak a muscle's facts when it is tapped (screen readers already read them) */
   readAloud: boolean;
-  /** Mark muscles that cross two joints */
-  biarticular: boolean;
-  /** Use the playful 'attention-seeker' name alongside 'biarticular' */
-  dramaQueens: boolean;
 };
 
-export const DEFAULTS: Settings = { dyslexia: false, patterns: true, readAloud: false, biarticular: false, dramaQueens: false };
+export const DEFAULTS: Settings = { dyslexia: false, readAloud: false };
 const KEY = 'sm:settings';
 const listeners = new Set<() => void>();
 let current: Settings | null = null;
@@ -36,7 +31,6 @@ export function readSettings(): Settings {
 export function applySettings(s: Settings = readSettings()): void {
   const root = document.documentElement;
   root.dataset.dyslexia = String(s.dyslexia);
-  root.dataset.patterns = String(s.patterns);
 }
 
 export function updateSettings(change: Partial<Settings>): void {

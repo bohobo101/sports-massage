@@ -61,13 +61,6 @@ for (const size of SIZES) {
       await expect(page.getByRole('heading', { name: 'Left biceps brachii, anterior view' })).toBeVisible();
       await check(page, `${size.name}-settings-default-stripes`);
 
-      await sw('Patterns on highlights').click();
-      await expect(sw('Patterns on highlights')).toHaveAttribute('aria-checked', 'false');
-      await check(page, `${size.name}-settings-patterns-off`);
-      await sw('Patterns on highlights').click();
-
-      await sw('Show biarticular muscles').click();
-      await sw('Call them attention-seekers').click();
       await page.getByRole('button', { name: 'Left rectus femoris, anterior view, biarticular (attention-seeker)' }).click();
       await expect(page.getByText('crosses the hip and knee')).toBeVisible();
       await check(page, `${size.name}-settings-biarticular-dots`);
