@@ -35,7 +35,11 @@ Share this page with the teacher. Status key: done, in progress, next, not start
 | 9 | Respiratory system (content/lessons/module-09-respiratory-system.md) | written, waiting for B3x's review (9 Dec 2026) | not yet taken |
 | 9.1 | Airways and lungs | written | in app |
 | 9.2 | The breathing muscles | written | in app |
-| 10 to 21 | Phases 2 to 6 (see content/SYLLABUS.md) | not started | not started |
+| 10 | Skin and fascia (content/lessons/module-10-skin-and-fascia.md) | written, waiting for B3x's review (9 Dec 2026) | not yet taken |
+| 10.1 | The layers of the skin | written | in app |
+| 10.2 | What skin feels and does | written | in app |
+| 10.3 | Fascia and tissue glide | written | in app |
+| 11 to 21 | Phases 3 to 6 (see content/SYLLABUS.md) | not started | not started |
 
 ## Notes for the teacher
 

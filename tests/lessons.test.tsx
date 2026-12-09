@@ -42,6 +42,7 @@ describe('lesson content', () => {
     expect(LESSONS.filter((l) => l.module === 7).map((l) => l.code)).toEqual(['7.1', '7.2', '7.3']);
     expect(LESSONS.filter((l) => l.module === 8).map((l) => l.code)).toEqual(['8.1', '8.2']);
     expect(LESSONS.filter((l) => l.module === 9).map((l) => l.code)).toEqual(['9.1', '9.2']);
+    expect(LESSONS.filter((l) => l.module === 10).map((l) => l.code)).toEqual(['10.1', '10.2', '10.3']);
     for (const l of LESSONS) {
       expect(l.questions.length).toBeGreaterThan(0);
       expect(l.sources.length).toBeGreaterThan(0);
