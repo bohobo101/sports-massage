@@ -36,8 +36,8 @@ Module 5 became the muscular system map, so the nervous system moved to Module 6
 | Module | Title | Planned lessons | Status |
 |---|---|---|---|
 | 5 | Muscular system map | Neck, shoulders and arms; the trunk; hips and thighs; the lower leg | Done (app format) |
-| 6 | Nervous system | Nerve cells; the spinal cord and spinal nerves; sensation and pain; reflexes and autopilot | Written (app format) |
-| 7 | Cardiovascular system | The heart, arteries, veins, capillaries, blood flow | Not started |
+| 6 | Nervous system | Nerve cells; the spinal cord and spinal nerves; sensation and pain; reflexes and autopilot | Done (app format) |
+| 7 | Cardiovascular system | The heart; arteries, veins and capillaries; getting blood home (muscle pump, varicose veins, DVT) | Written (app format) |
 | 8 | Lymphatic system | Lymph vessels, nodes, drainage | Not started |
 | 9 | Respiratory system | Lungs, breathing muscles, breathing and relaxation | Not started |
 | 10 | Skin and fascia | Skin layers, fascia, tissue glide | Not started |
