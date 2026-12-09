@@ -110,8 +110,8 @@ export const MODULE_3_LESSONS: Lesson[] = [
           'Many joints also have a **bursa**, a small fluid-filled sac that cuts friction where a tendon, muscle or skin rubs over bone.',
         ],
         picture: 'A sealed oil can (the capsule) with two polished marbles (cartilage-capped bone ends) rolling against each other inside, tied together with luggage straps (ligaments).',
-        memoryAid: { title: 'Ligaments link, tendons tie', text: 'Ligaments link bone to bone. Tendons tie muscle to bone. Bursa: think of a little purse of fluid.' },
-        onTheCouch: 'A sprain is a torn or twisted ligament. A strain is an overstretched or torn muscle. You’ll treat them differently, so knowing which tissue joins what matters from day one.',
+        memoryAid: { title: 'Ligament links bones, tendon tugs', text: 'Ligament Links Bone to Bone: L, B, B. Tendon Tugs: the muscle tugs on the bone through its tendon. Bursa sounds like purse: a little purse of fluid.' },
+        onTheCouch: 'A sprain is a stretched or torn ligament. A strain is a stretched or torn muscle. You’ll treat them differently, so knowing which tissue joins what matters from day one.',
         simpler: 'A synovial joint has a capsule, fluid to oil it, smooth cartilage on the bone ends, ligaments joining bone to bone, and sometimes a bursa to cut friction.',
       },
       {
@@ -150,7 +150,7 @@ export const MODULE_3_LESSONS: Lesson[] = [
         prompt: 'What joins bone to bone?',
         options: ['Tendon', 'Ligament', 'Bursa', 'Synovial fluid'],
         answer: 1,
-        explanation: 'Ligaments link bone to bone. Tendons are the tempting wrong answer: they tie muscle to bone. A bursa cuts friction and synovial fluid oils the joint.',
+        explanation: 'Ligament Links Bone to Bone. Tendons are the tempting wrong answer: the muscle tugs on bone through them, so they join muscle to bone. A bursa cuts friction and synovial fluid oils the joint.',
       },
       {
         id: 'm3-q2-4',
@@ -193,7 +193,7 @@ export const MODULE_3_LESSONS: Lesson[] = [
           'In the forearm, turning the palm up (forwards, in the anatomical position) is **supination**, and the radius and ulna lie side by side. Turning it down is **pronation**, and the radius crosses over the ulna.',
           '**Hyperextension** means extending a joint past its normal range. It often goes with injury, especially at hinge joints like the knee and elbow.',
         ],
-        picture: 'Holding a bowl of soup in your upturned palm. Tip your hand over and the soup goes everywhere: prone, palm down.',
+        picture: 'Holding a bowl of soup in your upturned palm (supination). Tip your hand over and the soup goes everywhere: palm down, pronation.',
         memoryAid: { title: 'Supinate to carry soup', text: 'SUPination: palm up, carrying SOUP. Pronation: palm down, pouring it out.' },
         onTheCouch: 'Ask the client to point their toes and pull them back up. Their calf works in plantar flexion and stretches in dorsiflexion, which tells you how to position the foot when you work the calf.',
         simpler: 'Ankle: toes up is dorsiflexion, toes down is plantar flexion. Forearm: palm up is supination, palm down is pronation. Hyperextension goes past normal straight.',
@@ -212,7 +212,7 @@ export const MODULE_3_LESSONS: Lesson[] = [
         prompt: 'Pointing your toes down is called what?',
         options: ['Dorsiflexion', 'Plantar flexion', 'Extension', 'Pronation'],
         answer: 1,
-        explanation: 'Plantar flexion points the toes down. Dorsiflexion is the opposite (toes up), extension isn’t the word used at the ankle, and pronation is a forearm movement in this lesson.',
+        explanation: 'Plantar flexion points the toes down. Dorsiflexion is the opposite (toes up). Extension is the general word, but at the ankle we say plantar flexion and dorsiflexion instead, and pronation is a forearm movement in this lesson.',
       },
       {
         id: 'm3-q3-3',

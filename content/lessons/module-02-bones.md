@@ -19,7 +19,7 @@ Your skeleton holds you up against gravity, gives muscles something to pull on, 
 
 It is also a store cupboard. Bone keeps minerals such as calcium and phosphate, and it houses the marrow that makes blood cells.
 
-Bone is wrapped in a tough skin called the **periosteum**. Tendons and ligaments anchor into it, which is how a muscle’s pull reaches the bone.
+Bone is wrapped in a tough skin called the **periosteum**. Tendons and ligaments anchor into it, and that’s how a muscle’s pull reaches the bone.
 
 **Picture this.** A busy building site that never closes. Scaffolding goes up in one corner while old walls come down in another, and the building is never quite the same shape two years running.
 
@@ -121,7 +121,7 @@ The shoulder blade, collarbone and pelvis are appendicular, not axial. Their job
 
 **Memory aid: Axis and appendages.** Axial sounds like axis, the line down the middle: skull, spine, ribs, sternum. Appendicular sounds like appendage, the bits that hang off: limbs and girdles.
 
-**On the couch.** Your notes will often say “axial” or “peripheral” when you describe where a client’s problem is. A stiff thoracic spine is axial. A sore wrist is appendicular.
+**On the couch.** These words help you say where a problem sits. A stiff upper back is in the axial skeleton. A sore wrist is in the appendicular skeleton.
 
 **Simpler version (shown on "I don't understand").** Axial skeleton: skull, spine, ribs and sternum, down the middle. Appendicular skeleton: arms, legs and the girdles that hang them on.
 
@@ -213,7 +213,7 @@ Below them, 5 vertebrae are fused into one sacrum and 4 are fused into the coccy
 
 We name each vertebra by its region letter and number, counting down: C1 to C7, T1 to T12, L1 to L5.
 
-**Picture this.** Getting dressed from the top down: a Collar (cervical), a T-shirt over the ribs (thoracic), a belt round the Lower back (lumbar), then you Sit on your Seat (sacrum) and tuck in your Curled tail (coccyx).
+**Picture this.** Getting dressed from the top down: a Collar round the neck (cervical), a T-shirt over the ribs (thoracic), a belt round the Lower back (lumbar), a Seat to sit on (sacrum) and a Curled tail tucked in at the bottom (coccyx).
 
 **Memory aid: Cartels transporting large ships of Coke.** B3x’s own: Cartels Transporting Large Ships (of) Coke. Cervical 7, Thoracic 12, Lumbar 5, Sacrum 5 fused, Coccyx 4 fused.
 
@@ -247,7 +247,7 @@ Too much curve has a name. **Kyphosis** is too much rounding in the thoracic spi
 
 **Picture this.** A baby on its tummy lifting its head (making the neck curve), then a toddler standing up (making the low-back curve).
 
-**Memory aid: Lordosis is low, S for scoliosis.** LOrdosis is in the LOw back. Kyphosis is the hunch higher up. Scoliosis bends sideways like an S.
+**Memory aid: Lordosis is low, kyphosis is a kettle, scoliosis is an S.** LOrdosis is in the LOw back. Kyphosis is the hunch higher up: picture a Kettle’s curved back. Scoliosis bends sideways like the letter S.
 
 **On the couch.** You’ll notice a rounded upper back or a deep low-back hollow when a client stands. Note what you see, but don’t diagnose: that comes with assessment in Module 18.
 

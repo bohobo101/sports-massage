@@ -41,7 +41,7 @@ The sarcomere is the unit that actually contracts. Everything bigger is just lot
 
 **Picture this.** A string of sausages in a packet. Open the packet (muscle) and you find strings of links (fascicles). Each link (fibre) is stuffed with long strands (myofibrils), and each strand is made of tiny beads in a row (sarcomeres).
 
-**Memory aid: My Fat Friend Made Sausages.** Biggest to smallest: Muscle, Fascicle, Fibre, Myofibril, Sarcomere. Muscle really is packed like sausages in casings.
+**Memory aid: My FAmily FInally Made Sausages.** Biggest to smallest: Muscle, FAscicle, FIbre, Myofibril, Sarcomere. FA comes before FI, just as the fascicle bundle comes before the fibre inside it. And muscle really is packed like sausages in casings.
 
 **On the couch.** Fibres are far too small to feel one by one. What your hands follow is the grain of the fascicles, so stroke along the line the muscle runs.
 
@@ -83,7 +83,7 @@ These wrappings are continuous with the body’s wider network of fascia, which 
    - C. Myofibril, sarcomere, fascicle, fibre, muscle
    - D. Fascicle, fibre, myofibril, sarcomere, muscle
 
-   Why: My Fat Friend Made Sausages read backwards: Sarcomere, Myofibril, Fibre, Fascicle, Muscle. The others muddle the order, often by putting the fascicle (a bundle of fibres) below the fibre.
+   Why: My FAmily FInally Made Sausages, read backwards: Sarcomere, Myofibril, Fibre, Fascicle, Muscle. The others muddle the order, often by putting the fascicle (a bundle of fibres) below the fibre.
 
 3. Which layer wraps a whole muscle?
 
@@ -188,7 +188,7 @@ Nearby, a network called the **sarcoplasmic reticulum** stores calcium, ready to
 
 **Picture this.** A rowing boat. The myosin heads are the oars, and the actin is the water they pull against.
 
-**Memory aid: Thin actin, thick myosin.** Actin is thin, like a thin line of Action. Myosin is thick and Mighty, with the heads that do the pulling.
+**Memory aid: Thin actin, thick myosin.** Actin ends in “tin”: thin as tin foil. Myosin is Mighty and thick, with the heads that do the pulling.
 
 **On the couch.** You’ll never feel a sarcomere, but this picture explains the next section, and it’s the basis of the leading idea about muscle knots at the end of this lesson.
 
@@ -300,9 +300,9 @@ A **concentric** contraction shortens the muscle as it works, like biceps liftin
 
 An **eccentric** contraction lengthens the muscle while it still works, lowering the load slowly and under control, like biceps letting the same weight down.
 
-Concentric and eccentric together are called **isotonic** contractions, because the muscle changes length to move the load.
+Concentric and eccentric together are called **isotonic** contractions. Tonic means tension: the tension stays about the same while the muscle changes length to move the load.
 
-An **isometric** contraction makes tension without moving the joint, like pushing against a weight that’s too heavy to shift. Iso means same: the joint angle stays the same.
+An **isometric** contraction makes tension without moving the joint, like pushing against a weight that’s too heavy to shift. Iso means same: the muscle length and joint angle stay the same.
 
 **Picture this.** One dumbbell, three moments: curling it up (concentric), lowering it slowly (eccentric), and straining against a dumbbell glued to the table (isometric).
 
