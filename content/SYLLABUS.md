@@ -50,7 +50,7 @@ Module 5 became the muscular system map, so the nervous system moved to Module 6
 | 12 | Shoulder and upper limb | The shoulder girdle; the shoulder joint and rotator cuff; elbow, forearm, wrist and hand | Written (app format) |
 | 13 | Hip and pelvis | The pelvic girdle; the hip joint; muscles of the hip | Written (app format) |
 | 14 | Knee and ankle | The knee joint; muscles that move the knee; ankle and foot | Written (app format) |
-| 15 | Movement and gait | Walking, running, posture | Not started |
+| 15 | Movement and gait | Posture; the walking cycle; running and muscle patterns | Written (app format) |
 
 ## Phase 4: Pathology and assessment (Modules 16 to 18)
 
