@@ -5,7 +5,7 @@ import { useSyncExternalStore } from 'react';
  * Screen-reader labels on the diagrams are always on: they are not a setting.
  */
 export type Settings = {
-  /** OpenDyslexic, wider letter and word spacing, warm low-glare background */
+  /** Atkinson Hyperlegible, wider letter and word spacing, warm low-glare background */
   dyslexia: boolean;
   /** Stripes and dots on diagram highlights as well as colour */
   patterns: boolean;
