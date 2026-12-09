@@ -35,20 +35,25 @@ describe('spaced repetition', () => {
 });
 
 describe('lesson content', () => {
-  it('has three lessons in Module 1, each with a check and sources', () => {
-    expect(LESSONS.map((l) => l.code)).toEqual(['1.1', '1.2', '1.3']);
+  it('has the Module 1 and Module 5 lessons, each with a check and sources', () => {
+    expect(LESSONS.filter((l) => l.module === 1).map((l) => l.code)).toEqual(['1.1', '1.2', '1.3']);
+    expect(LESSONS.filter((l) => l.module === 5).map((l) => l.code)).toEqual(['5.1', '5.2', '5.3', '5.4']);
     for (const l of LESSONS) {
       expect(l.questions.length).toBeGreaterThan(0);
       expect(l.sources.length).toBeGreaterThan(0);
       for (const q of l.questions) expect(q.answer).toBeLessThan(q.options.length);
     }
   });
-  it('gives every Module 1 idea a picture, a memory aid and a massage example', () => {
+  it('gives every idea a picture, a memory aid and a massage example', () => {
     for (const s of LESSONS.flatMap((l) => l.sections)) {
       expect(s.picture, s.id).toBeTruthy();
       expect(s.memoryAid, s.id).toBeTruthy();
       expect(s.onTheCouch, s.id).toBeTruthy();
     }
+  });
+  it('has unique question and section ids', () => {
+    const ids = LESSONS.flatMap((l) => [l.id, ...l.sections.map((s) => s.id), ...l.questions.map((q) => q.id)]);
+    expect(new Set(ids).size).toBe(ids.length);
   });
   it('uses an 80 per cent pass mark', () => {
     expect(passed(4, 5)).toBe(true);

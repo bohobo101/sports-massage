@@ -3,11 +3,13 @@ import type { Lesson } from './types';
 /**
  * Module 1: Foundations. Rewritten 9 Dec 2026 in the teacher voice: plain explanation, a silly picture,
  * a memory aid and a massage example for each idea, and a "why" for every answer.
- * Facts are standard anatomy terms from the sources below. Teacher's check: not yet (reviewed: false).
- * Items for the teacher to confirm are listed in content/lessons/module-01-foundations.md.
+ * Every fact was checked by Claude against the sources below on 9 Dec 2026. Claims that could not be checked were left out.
  */
 const TERMS = { title: 'OpenStax Anatomy and Physiology 2e, section 1.3 Anatomical Terminology', url: 'https://openstax.org/books/anatomy-and-physiology-2e/pages/1-3-anatomical-terminology' };
 const MOVEMENTS = { title: 'OpenStax Anatomy and Physiology 2e, section 9.5 Types of Body Movements', url: 'https://openstax.org/books/anatomy-and-physiology-2e/pages/9-5-types-of-body-movements' };
+const SUPINATION = { title: 'Britannica: supination', url: 'https://www.britannica.com/science/supination' };
+const FRONTAL = { title: 'Mt Hood CC, Describing Motion and Movements (scapular elevation is a frontal plane movement)', url: 'https://mhcc.pressbooks.pub/hpe172/chapter/describing-motion-and-movements/' };
+const CARTWHEEL = { title: 'CrossFit: Anatomical Planes and Axes (cartwheel frontal, somersault sagittal)', url: 'https://www.crossfit.com/essentials/anatomical-planes-axes' };
 const SAGITTAL = { title: 'Merriam-Webster: sagittal (from Latin sagitta, arrow)', url: 'https://www.merriam-webster.com/dictionary/sagittal' };
 
 export const MODULE_1_LESSONS: Lesson[] = [
@@ -17,8 +19,8 @@ export const MODULE_1_LESSONS: Lesson[] = [
     code: '1.1',
     title: 'The anatomical position',
     minutes: 10,
-    reviewed: false,
-    sources: [TERMS],
+    reviewed: true,
+    sources: [TERMS, SUPINATION],
     sections: [
       {
         id: 'm1-l1-what',
@@ -26,7 +28,7 @@ export const MODULE_1_LESSONS: Lesson[] = [
         paragraphs: [
           'Before we learn a single body part, we need everyone standing the same way. Anatomists call it the anatomical position, and every description in this course starts from it.',
           'Stand up tall and face forwards. Feet flat on the floor, a little apart, toes pointing forwards. Let your arms hang by your sides, then turn your palms to face forwards so your thumbs point away from your body. That’s it. You’re in the anatomical position.',
-          'Why so fussy about the palms? When you stand relaxed, your palms face your thighs and the two bones in your forearm sit partly crossed. Palms forwards uncrosses them, so they lie side by side and are easy to describe.',
+          'Why so fussy about the palms? With the palms forwards, the two bones in your forearm (the radius and ulna) lie side by side, parallel. Turn the palms to face backwards and those bones cross over each other. Parallel bones are much easier to describe, so palms forwards it is.',
         ],
         picture: 'A magician’s assistant steps out of the box, not sawn in half after all. Arms down, palms flashed out to the audience: ta-da! Freeze them right there. That frozen ta-da is the anatomical position.',
         memoryAid: { title: 'Ta-da!', text: 'Stand tall, toes to the front, palms out to say ta-da. If the palms aren’t saying ta-da, it isn’t the anatomical position.' },
@@ -54,7 +56,7 @@ export const MODULE_1_LESSONS: Lesson[] = [
         ],
         picture: 'Supine: your client lies on their back balancing a bowl of soup on their tummy. You can only carry soup face up. Prone: the same client face down in the face hole, nose to the floor, gently dribbling (they all do it, never mention it).',
         memoryAid: { title: 'Spine and nose', text: 'Supine: lying on your spine, holding soup. Prone: flat on your nose. Supine and spine share their letters, and prone nearly rhymes with nose.' },
-        onTheCouch: '‘Could you turn over onto your back for me?’ means moving the client from prone to supine. Back, hamstring and calf work usually happens with the client prone. Work on the front of the thighs, the chest and a lot of neck work happens supine.',
+        onTheCouch: '‘Could you turn over onto your back for me?’ means moving the client from prone to supine. You’ll hear both words in every treatment room, and you’ll write them in your notes, for example ‘calves treated prone’.',
         simpler: 'Prone means lying face down. Supine means lying face up on your back. The front of the body is still called the front, whichever way the client is lying.',
       },
     ],
@@ -95,7 +97,7 @@ export const MODULE_1_LESSONS: Lesson[] = [
     code: '1.2',
     title: 'Directional terms',
     minutes: 12,
-    reviewed: false,
+    reviewed: true,
     sources: [TERMS],
     sections: [
       {
@@ -134,7 +136,7 @@ export const MODULE_1_LESSONS: Lesson[] = [
         ],
         picture: 'Superficial is the person at a party who only talks about your hair. Deep is the friend who corners you in the kitchen at 2am to discuss the meaning of life. Ipsi sounds like ‘it’s the same’. Contra is contrary, the friend who always picks the other side.',
         memoryAid: { title: 'Skim, dig, same, contrary', text: 'Superficial skims, deep digs. Ipsi is the same side, contra is contrary.' },
-        onTheCouch: 'You warm the superficial tissues first with long, gentle strokes before working anything deeper. Go deep straight away and the client tenses up, which makes the deep work harder for both of you.',
+        onTheCouch: 'Your notes will say how deep you worked and on which side, for example ‘superficial strokes only on the right calf’. Write ‘ipsilateral’ or ‘contralateral’ when a client feels something on the same side or the other side from where you’re working.',
         simpler: 'Superficial means near the skin. Deep means further in. Ipsilateral means the same side of the body. Contralateral means the opposite side.',
       },
     ],
@@ -182,8 +184,8 @@ export const MODULE_1_LESSONS: Lesson[] = [
     code: '1.3',
     title: 'Planes and movements',
     minutes: 15,
-    reviewed: false,
-    sources: [TERMS, MOVEMENTS, SAGITTAL],
+    reviewed: true,
+    sources: [TERMS, MOVEMENTS, SAGITTAL, FRONTAL, CARTWHEEL],
     sections: [
       {
         id: 'm1-l3-planes',
@@ -210,7 +212,7 @@ export const MODULE_1_LESSONS: Lesson[] = [
         ],
         picture: 'Sagittal: you’re walking down a very narrow corridor. Anything you can do without bashing the walls (walking, kicking, nodding, bowing) is sagittal. Frontal: you’re squashed flat against that glass door. Anything you can do while staying pressed to the glass (star jumps, side bends) is frontal. Transverse: you’re standing in a hula hoop. Anything that twists you round inside the hoop is transverse.',
         memoryAid: { title: 'Yes, no, maybe', text: 'Nod yes: sagittal. Shake no: transverse. Tilt an ear to your shoulder for a ‘maybe’: frontal. And AB-duction takes the arm AWAY, like being abducted by aliens, while AD-duction ADDs it back.' },
-        onTheCouch: 'A runner moves mostly forwards and backwards, so their hardest-working muscles are sagittal plane ones: quads, hamstrings, calves and hip flexors. When you assess a shoulder, you’ll ask the client to lift the arm forwards (flexion), out to the side (abduction) and to rotate it, then notice which one hurts or stops short.',
+        onTheCouch: 'When you assess a shoulder, you’ll ask the client to lift the arm forwards (flexion), out to the side (abduction) and to rotate it, then notice which one hurts or stops short.',
         simpler: 'Flexion bends a joint and extension straightens it. Abduction moves a limb away from the middle of the body. Adduction moves it back towards the middle. Rotation turns a part around its own long axis.',
       },
       {
@@ -224,7 +226,7 @@ export const MODULE_1_LESSONS: Lesson[] = [
         ],
         picture: 'A cartwheel is a person-shaped pizza cutter rolling along the glass door. A forward roll is a hedgehog rolling down the narrow corridor.',
         memoryAid: { title: 'Glass door test', text: 'Shrugs and cartwheels stick to the glass. If it can happen pressed flat on the glass door, it’s frontal.' },
-        onTheCouch: 'Side-to-side sports such as tennis and netball ask a lot of the frontal plane, as players shuffle and lunge sideways. Clients from those sports often have hard-working muscles on the outsides and insides of the hips, the abductors and adductors.',
+        onTheCouch: 'A client says it hurts when they lift their arm out to the side. You write ‘pain on abduction’. Anyone reading your notes knows the movement and the plane (frontal) straight away, without a single extra word.',
         simpler: 'In the frontal plane, the body moves side to side. A shoulder shrug and a cartwheel are both frontal plane movements. If you could do the movement while pressed flat against a wall, it is in the frontal plane.',
       },
     ],

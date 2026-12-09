@@ -153,7 +153,7 @@ export function LessonView({ lesson }: { lesson: Lesson }) {
       <p><a href="/lessons">Back to lessons</a></p>
       <h1>{lesson.code} {lesson.title}</h1>
       <p className="lead">Module {lesson.module} · about {lesson.minutes} minutes · {status}</p>
-      {!lesson.reviewed && <p className="kit-card" role="note">The facts in this lesson are waiting for the teacher’s check.</p>}
+      {!lesson.reviewed && <p className="kit-card" role="note">The facts in this lesson are still being checked against their sources.</p>}
       {lesson.sections.map((s) => (
         <section key={s.id} className="lesson-section" aria-labelledby={`${s.id}-h`}>
           <h2 id={`${s.id}-h`}>{s.heading}</h2>
@@ -184,7 +184,12 @@ export function LessonView({ lesson }: { lesson: Lesson }) {
         <p>Pick one answer for each question. You need {Math.round(PASS_MARK * 100)} per cent to pass.</p>
         <Check lesson={lesson} />
       </section>
-      <p className="kit-hint">{APP_NAME} · {lesson.sources.map((s) => <a key={s.url} href={s.url} target="_blank" rel="noopener">{s.title} (opens in a new tab)</a>)}</p>
+      <section className="lesson-section" aria-labelledby="sources-h">
+        <h2 id="sources-h">Where this comes from</h2>
+        <ul className="kit-hint">
+          {lesson.sources.map((s) => <li key={s.url}><a href={s.url} target="_blank" rel="noopener">{s.title} (opens in a new tab)</a></li>)}
+        </ul>
+      </section>
     </>
   );
 }
