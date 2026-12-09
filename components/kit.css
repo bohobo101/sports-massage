@@ -10,8 +10,8 @@
 .kit-btn { display:inline-flex; align-items:center; gap:8px; min-height:44px; padding:8px 16px; border:2px solid var(--kit-accent); border-radius:999px; background:var(--kit-bg); color:var(--kit-accent); font:inherit; text-decoration:none; cursor:pointer; }
 .kit-btn.kit-primary { background:var(--kit-accent); color:#fff; }
 .kit-btn.kit-quiet { border-color:transparent; text-decoration:underline; }
-.kit-btn.kit-grey { background:#e6e6e6; border-color:#e6e6e6; color:#1a1a1a; text-decoration:none; }
-.kit-btn.kit-grey:hover { background:#d9d9d9; border-color:#d9d9d9; }
+.kit-btn.kit-grey { background:var(--kit-tint, #e6e6e6); border-color:var(--kit-tint, #e6e6e6); color:var(--kit-ink); text-decoration:none; }
+.kit-btn.kit-grey:hover { filter:brightness(.96); }
 .kit-btn.kit-danger { border-color:var(--kit-error); color:var(--kit-error); }
 .kit-link-btn { min-height:44px; padding:0; background:none; border:0; color:var(--kit-accent); font:inherit; text-decoration:underline; cursor:pointer; }
 :where(.kit-btn, .kit-link-btn, .kit-kofi, a, input, textarea):focus-visible { outline:3px solid var(--kit-focus); outline-offset:0; box-shadow:0 0 0 6px var(--kit-ink); }

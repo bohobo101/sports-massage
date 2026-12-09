@@ -8,7 +8,7 @@
   --sec-plum: #6B2D5C;      /* 9.4:1 on Glaze Cream, 7.6:1 on Parchment, 9.7:1 white on plum */
   --tert-saffron: #F2C14E;  /* Cobalt ink on saffron 8.3:1. Saffron itself is a fill, never text on cream (1.6:1) */
   --progress-fill: var(--sec-plum);
-  --kit-ink: var(--deep-cobalt); --kit-bg: var(--warm-low-glare); --kit-accent: var(--midnight-blue); --kit-line: #8C8270;
+  --kit-tint: var(--parchment); --kit-ink: var(--deep-cobalt); --kit-bg: var(--warm-low-glare); --kit-accent: var(--midnight-blue); --kit-line: #8C8270;
   --kit-error: var(--tissue-artery); --kit-focus: #ffdd00;
   --brand: var(--deep-cobalt); --panel: var(--parchment);
   /* Midnight blue is under 7:1 on parchment, so links on parchment use deep cobalt */
