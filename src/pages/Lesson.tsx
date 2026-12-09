@@ -185,7 +185,7 @@ export function LessonView({ lesson }: { lesson: Lesson }) {
           {s.memoryAid && (
             <aside className="kit-card memory-aid" aria-labelledby={`${s.id}-aid`}>
               <h3 id={`${s.id}-aid`}><LabelIcon name="memory" />Memory aid: {s.memoryAid.title}</h3>
-              <p>{s.memoryAid.text}</p>
+              {s.memoryAid.text.split('\n').map((t) => <p key={t}>{t}</p>)}
             </aside>
           )}
           {s.onTheCouch && (

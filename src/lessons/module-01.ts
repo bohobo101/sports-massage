@@ -198,7 +198,7 @@ export const MODULE_1_LESSONS: Lesson[] = [
           'The transverse plane slices straight across, into a top half and a bottom half. You may also hear it called the horizontal plane.',
         ],
         picture: 'Sagittal: an archer fires an arrow in at your nose and out of the back of your head. Frontal: you walk face first into a glass door. Transverse: a magician saws you in half, top from bottom.',
-        memoryAid: { title: 'Archer, glass door, saw', text: 'Sagittal: an archer’s arrow flies front to back and splits you into left and right. Frontal: a glass door splits you into front and back. Transverse: a magician’s saw splits you into top and bottom.' },
+        memoryAid: { title: 'Archer, glass door, saw', text: 'Sagittal: an archer’s arrow flies front to back and splits you into left and right.\nFrontal: a glass door splits you into front and back.\nTransverse: a magician’s saw splits you into top and bottom.' },
         onTheCouch: 'Physios, coaches and your teacher will all talk in planes. When a coach says a footballer is ‘weak in the frontal plane’, you’ll know they mean side-to-side movement, not forwards and backwards.',
         simpler: 'Sagittal cuts the body into left and right, like an arrow down the middle. Frontal cuts it into front and back. Transverse cuts it across the middle, into top and bottom halves.',
       },
