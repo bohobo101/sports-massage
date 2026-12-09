@@ -14,8 +14,8 @@ export default function Home() {
       )}
       <p className="lead">Learn the anatomy and physiology behind sports massage, a little at a time.</p>
       <section className="kit-card" aria-labelledby="soon-h">
-        <h2 id="soon-h">Lessons are on their way</h2>
-        <p>The first lessons are being written and checked. They will appear here when they are ready.</p>
+        <h2 id="soon-h">Start learning</h2>
+        <p><a href="/lessons">Go to the lessons</a>. The first module is Foundations. More lessons are being written and checked.</p>
       </section>
       {!user && (
         <section className="kit-card" aria-labelledby="keep-h">

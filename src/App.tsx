@@ -9,6 +9,10 @@ import { APP_NAME, CONTACT_EMAIL, GA_ID } from './config';
 import { normalise, onLinkClick, usePath } from './router';
 import Account from './pages/Account';
 import Feedback from './pages/Feedback';
+import Lessons from './pages/Lessons';
+import Review from './pages/Review';
+import { LessonRoute, lessonTitle } from './pages/Lesson';
+import { lessonById } from './lessons';
 import Home from './pages/Home';
 import NotFound from './pages/NotFound';
 import Privacy from './pages/Privacy';
@@ -19,15 +23,24 @@ export const ROUTES: Record<string, { title: string; Page: ComponentType }> = {
   '/': { title: APP_NAME, Page: Home },
   '/account': { title: `Your account | ${APP_NAME}`, Page: Account },
   '/feedback': { title: `Send feedback | ${APP_NAME}`, Page: Feedback },
+  '/lessons': { title: `Lessons | ${APP_NAME}`, Page: Lessons },
+  '/review': { title: `Questions to revisit | ${APP_NAME}`, Page: Review },
   '/privacy': { title: `Privacy notice | ${APP_NAME}`, Page: Privacy },
   '/settings': { title: `Settings | ${APP_NAME}`, Page: Settings },
 };
 const NOT_FOUND = { title: `Page not found | ${APP_NAME}`, Page: NotFound };
-const NAV = [['/', 'Home'], ['/settings', 'Settings'], ['/feedback', 'Feedback'], ['/account', 'Account']] as const;
+
+/** /lessons/<id> routes: one page component, a title from the lesson itself. */
+function lessonRoute(path: string): { title: string; Page: ComponentType } | undefined {
+  if (!path.startsWith('/lessons/')) return undefined;
+  const lesson = lessonById(path.slice('/lessons/'.length));
+  return lesson ? { title: lessonTitle(lesson), Page: LessonRoute } : undefined;
+}
+const NAV = [['/', 'Home'], ['/lessons', 'Lessons'], ['/settings', 'Settings'], ['/feedback', 'Feedback'], ['/account', 'Account']] as const;
 
 export default function App() {
   const path = normalise(usePath());
-  const route = ROUTES[path] ?? NOT_FOUND;
+  const route = ROUTES[path] ?? lessonRoute(path) ?? NOT_FOUND;
   const main = useRef<HTMLElement>(null);
   const first = useRef(true);
   const [cookieKey, setCookieKey] = useState(0);

@@ -1,0 +1,179 @@
+import { useState, type FormEvent } from 'react';
+import { usePath, normalise } from '../router';
+import { lessonById, passed, PASS_MARK } from '../lessons';
+import { recordQuiz, updateExplanation, useLearning, type Vote } from '../lessons/store';
+import type { Lesson, Section } from '../lessons/types';
+import { APP_NAME } from '../config';
+
+/** Route target for /lessons/<id>. Reads the id from the address so the page stays a plain component. */
+export function LessonRoute() {
+  const id = normalise(usePath()).replace(/^\/lessons\//, '');
+  const lesson = lessonById(id);
+  if (!lesson) return <h1>Lesson not found</h1>;
+  return <LessonView lesson={lesson} />;
+}
+
+export const lessonTitle = (lesson: Lesson) => `${lesson.code} ${lesson.title} | ${APP_NAME}`;
+
+function ExplanationFeedback({ section }: { section: Section }) {
+  const { explanations } = useLearning();
+  const saved = explanations[section.id] ?? { vote: null as Vote };
+  const [note, setNote] = useState(saved.why ?? '');
+  const [noteSaved, setNoteSaved] = useState(false);
+
+  const vote = (v: Vote) => updateExplanation(section.id, { vote: saved.vote === v ? null : v });
+  const saveNote = (e: FormEvent) => {
+    e.preventDefault();
+    updateExplanation(section.id, { why: note.trim() || undefined });
+    setNoteSaved(true);
+  };
+
+  return (
+    <div className="explain-feedback">
+      <div role="group" aria-labelledby={`${section.id}-vote`} className="vote-row">
+        <span id={`${section.id}-vote`}>Was this explanation helpful?</span>
+        <button type="button" aria-pressed={saved.vote === 'up'} onClick={() => vote('up')} className="vote-btn">
+          <span aria-hidden="true">👍</span> Helpful
+        </button>
+        <button type="button" aria-pressed={saved.vote === 'down'} onClick={() => vote('down')} className="vote-btn">
+          <span aria-hidden="true">👎</span> Not helpful
+        </button>
+      </div>
+
+      {saved.vote === 'down' && (
+        <form className="why-note" onSubmit={saveNote}>
+          <label htmlFor={`${section.id}-why`}>Tell us why it did not help (optional)</label>
+          <textarea id={`${section.id}-why`} rows={3} value={note} maxLength={500}
+            onChange={(e) => { setNote(e.target.value); setNoteSaved(false); }} />
+          <button type="submit" className="vote-btn">Save note</button>
+          {noteSaved && <p role="status" className="kit-hint">Thank you. Your note is saved on this device.</p>}
+        </form>
+      )}
+
+      <div className="understand-row">
+        <button type="button" aria-pressed={!!saved.wantedSimpler} className="vote-btn"
+          onClick={() => updateExplanation(section.id, { wantedSimpler: !saved.wantedSimpler })}>
+          I don’t understand
+        </button>
+      </div>
+      {saved.wantedSimpler && (
+        <div className="explain-pair">
+          <section className="kit-card original" aria-label="Original explanation">
+            <h4>Original</h4>
+            {section.paragraphs.map((p) => <p key={p}>{p}</p>)}
+          </section>
+          <section className="kit-card simpler" aria-labelledby={`${section.id}-simpler`}>
+            <h4 id={`${section.id}-simpler`}>A simpler explanation</h4>
+            <p>{section.simpler}</p>
+            <p className="kit-hint">Still stuck? <a href="/feedback">Send us a message</a> and we will write it again.</p>
+          </section>
+        </div>
+      )}
+    </div>
+  );
+}
+
+function Check({ lesson }: { lesson: Lesson }) {
+  const { quizzes } = useLearning();
+  const saved = quizzes[lesson.id];
+  const [answers, setAnswers] = useState<(number | undefined)[]>(() => lesson.questions.map(() => undefined));
+  const [result, setResult] = useState<{ score: number; checked: boolean[] } | null>(null);
+  const [missing, setMissing] = useState(0);
+
+  const choose = (qi: number, oi: number) => setAnswers((a) => a.map((v, i) => (i === qi ? oi : v)));
+
+  const submit = (e: FormEvent) => {
+    e.preventDefault();
+    const unanswered = answers.filter((a) => a === undefined).length;
+    setMissing(unanswered);
+    if (unanswered > 0) return;
+    const checked = lesson.questions.map((q, i) => answers[i] === q.answer);
+    const score = checked.filter(Boolean).length;
+    const total = lesson.questions.length;
+    setResult({ score, checked });
+    recordQuiz(lesson.id, { score, total, passed: passed(score, total), at: Date.now() },
+      lesson.questions.map((q, i) => ({ questionId: q.id, correct: checked[i] })));
+  };
+
+  const retry = () => { setAnswers(lesson.questions.map(() => undefined)); setResult(null); setMissing(0); };
+  const total = lesson.questions.length;
+
+  if (result) {
+    const didPass = passed(result.score, total);
+    return (
+      <div aria-live="polite">
+        <h3>Your result</h3>
+        <p><strong>You got {result.score} out of {total} right.</strong> {didPass ? 'You passed this check.' : `The pass mark is ${Math.round(PASS_MARK * 100)} per cent. Not yet, so revise the questions you missed and try again.`}</p>
+        {didPass && <p>Well done, you!</p>}
+        <ol className="answers">
+          {lesson.questions.map((q, i) => (
+            <li key={q.id}>
+              <p><span aria-hidden="true">{result.checked[i] ? '✓ ' : '✗ '}</span>
+                <strong>{result.checked[i] ? 'Right' : 'Wrong'}:</strong> {q.prompt}</p>
+              {!result.checked[i] && <p>You chose: {q.options[answers[i] ?? 0]}</p>}
+              <p>The right answer is: {q.options[q.answer]}</p>
+              <p>{q.explanation}</p>
+            </li>
+          ))}
+        </ol>
+        <div className="actions">
+          {!didPass && <a className="vote-btn" href="/review">Revise missed questions</a>}
+          <button type="button" className="vote-btn" onClick={retry}>Try the check again</button>
+        </div>
+      </div>
+    );
+  }
+
+  return (
+    <form onSubmit={submit} noValidate>
+      {saved && <p className="kit-hint">Last check: {saved.score} out of {saved.total}, {saved.passed ? 'passed' : 'not passed'}.</p>}
+      {missing > 0 && <p role="alert" className="kit-error">Answer every question. {missing} still to answer.</p>}
+      {lesson.questions.map((q, qi) => (
+        <fieldset key={q.id} className="quiz-q">
+          <legend><strong>{qi + 1}. {q.prompt}</strong></legend>
+          {q.options.map((opt, oi) => (
+            <label key={opt} className="quiz-option">
+              <input type="radio" name={q.id} value={oi} checked={answers[qi] === oi} onChange={() => choose(qi, oi)} />
+              <span>{opt}</span>
+            </label>
+          ))}
+        </fieldset>
+      ))}
+      <button type="submit" className="vote-btn">Check my answers</button>
+    </form>
+  );
+}
+
+export function LessonView({ lesson }: { lesson: Lesson }) {
+  const { quizzes } = useLearning();
+  const result = quizzes[lesson.id];
+  const status = !result ? 'Not started' : result.passed ? 'Passed' : 'Revise and try again';
+  return (
+    <>
+      <p><a href="/lessons">Back to lessons</a></p>
+      <h1>{lesson.code} {lesson.title}</h1>
+      <p className="lead">Module {lesson.module} · about {lesson.minutes} minutes · {status}</p>
+      {!lesson.reviewed && <p className="kit-card" role="note">The facts in this lesson are waiting for the teacher’s check.</p>}
+      {lesson.sections.map((s) => (
+        <section key={s.id} className="lesson-section" aria-labelledby={`${s.id}-h`}>
+          <h2 id={`${s.id}-h`}>{s.heading}</h2>
+          {s.paragraphs.map((p) => <p key={p}>{p}</p>)}
+          {s.memoryAid && (
+            <aside className="kit-card memory-aid" aria-label="Memory aid">
+              <h3>Memory aid: {s.memoryAid.title}</h3>
+              <p>{s.memoryAid.text}</p>
+            </aside>
+          )}
+          <ExplanationFeedback section={s} />
+        </section>
+      ))}
+      <section className="lesson-section" aria-labelledby="check-h">
+        <h2 id="check-h">Check your learning</h2>
+        <p>Pick one answer for each question. You need {Math.round(PASS_MARK * 100)} per cent to pass.</p>
+        <Check lesson={lesson} />
+      </section>
+      <p className="kit-hint">{APP_NAME} · {lesson.sources.map((s) => <a key={s.url} href={s.url} target="_blank" rel="noopener">{s.title} (opens in a new tab)</a>)}</p>
+    </>
+  );
+}
+

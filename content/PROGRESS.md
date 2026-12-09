@@ -4,7 +4,10 @@ Share this page with the teacher. Status key: done, in progress, next, not start
 
 | Module | Topic | Status | Knowledge check | Teacher checked |
 |---|---|---|---|---|
-| 1 | Foundations: anatomical position, directional terms, the three planes | done | 8/9 | no |
+| 1 | Foundations: anatomical position, directional terms, the three planes | done (app format, 9 Dec 2026) | earlier 8/9; app checks 3 lessons | no |
+| 1.1 | The anatomical position | done | in app | no |
+| 1.2 | Directional terms | done | in app | no |
+| 1.3 | Planes and movements | done | in app | no |
 | 2 | Bones: living tissue, axial and appendicular skeleton, spine counts | done | passed | no |
 | 3 | Joints: joint types, cartilage, the six synovial movements | done | passed | no |
 | 4 | Muscles: three muscle types, structure, origin and insertion, roles | done | 3/3 | no |
@@ -12,7 +15,7 @@ Share this page with the teacher. Status key: done, in progress, next, not start
 | 4 deep dive 2 | Sliding filament detail | done | passed | no |
 | 4 deep dive 3 | Muscle fibre types | done, merged (content/lessons/module-04-deep-dive-fibre-types.md) | not yet taken | no |
 | 4 deep dive 4 | Contraction types | draft (content/lessons/module-04-deep-dive-contraction-types.md) | not yet taken | no |
-| 5 onwards | Phase 2: systems that matter for massage | not started | not started | no |
+| 5 to 20 | Phases 2 to 6 (see content/SYLLABUS.md) | not started | not started | no |
 
 ## Notes for the teacher
 
