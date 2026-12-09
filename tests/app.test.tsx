@@ -30,7 +30,7 @@ describe('app shell', () => {
     expect(screen.getByRole('heading', { level: 1, name: 'Sports Massage Anatomy' })).toBeTruthy();
     expect(screen.getByRole('button', { name: 'Yep, fine with me' })).toBeTruthy();
     expect(screen.getByRole('button', { name: 'No thanks' })).toBeTruthy();
-    expect(screen.getByRole('link', { name: /Buy me a cuppa/ }).getAttribute('href')).toBe('https://ko-fi.com/afterdarkdesigns?ref=footer');
+    expect(screen.getByRole('link', { name: /Buy Becks a cuppa/ }).getAttribute('href')).toBe('https://ko-fi.com/afterdarkdesigns?ref=footer');
   });
 
   it('gives every page its own title and moves focus to the h1', async () => {
