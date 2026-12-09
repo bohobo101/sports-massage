@@ -10,8 +10,8 @@
 .kit-btn { display:inline-flex; align-items:center; gap:8px; min-height:44px; padding:8px 16px; border:2px solid var(--kit-accent); border-radius:999px; background:var(--kit-bg); color:var(--kit-accent); font:inherit; text-decoration:none; cursor:pointer; }
 .kit-btn.kit-primary { background:var(--kit-accent); color:#fff; }
 .kit-btn.kit-quiet { border-color:transparent; text-decoration:underline; }
-.kit-btn.kit-grey { background:#e6e6e6; border-color:#e6e6e6; color:#1a1a1a; text-decoration:none; }
-.kit-btn.kit-grey:hover { background:#d9d9d9; border-color:#d9d9d9; }
+.kit-btn.kit-grey { background:var(--kit-tint, #e6e6e6); border-color:var(--kit-tint, #e6e6e6); color:var(--kit-ink); text-decoration:none; }
+.kit-btn.kit-grey:hover { filter:brightness(.96); }
 .kit-btn.kit-danger { border-color:var(--kit-error); color:var(--kit-error); }
 .kit-link-btn { min-height:44px; padding:0; background:none; border:0; color:var(--kit-accent); font:inherit; text-decoration:underline; cursor:pointer; }
 :where(.kit-btn, .kit-link-btn, .kit-kofi, a, input, textarea):focus-visible { outline:3px solid var(--kit-focus); outline-offset:0; box-shadow:0 0 0 6px var(--kit-ink); }
@@ -50,3 +50,6 @@ a:hover, .kit-link-btn:hover, .kit-btn.kit-quiet:hover { text-decoration-thickne
 .kit-message-face { flex:0 0 auto; height:40px; width:40px; }
 .kit-message-error { border:3px solid var(--kit-ink); border-left-width:10px; }
 .kit-message-success { border:6px double var(--kit-ink); }
+/* Ko-fi card: buttons in one column, equal width (same layout on every app). */
+.kit-support .kit-row { flex-direction:column; align-items:stretch; }
+.kit-support .kit-row .kit-btn { width:100%; justify-content:center; }
