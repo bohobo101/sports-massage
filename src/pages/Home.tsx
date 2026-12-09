@@ -1,6 +1,5 @@
 import SupportCard from '../../components/SupportCard';
 import { getConsent } from '../../lib/analytics';
-import { APP_NAME } from '../config';
 import { useAuth } from '../auth';
 import becks from '../../assets/becks.jpg';
 
@@ -8,7 +7,7 @@ export default function Home() {
   const { user } = useAuth();
   return (
     <>
-      <h1>{APP_NAME}</h1>
+      <h1 className="home-title"><img className="home-logo" src="/logo.png" alt="A dancer in a blue floral pattern" width="84" height="112" /></h1>
       {new URLSearchParams(location.search).has('deleted') && (
         <p className="kit-card" role="status">Your account and saved progress have been deleted</p>
       )}

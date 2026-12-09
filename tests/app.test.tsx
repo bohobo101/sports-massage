@@ -27,7 +27,7 @@ describe('app errors', () => {
 describe('app shell', () => {
   it('shows the home page, the cookie bar and the footer', () => {
     render(<App />);
-    expect(screen.getByRole('heading', { level: 1, name: 'Sports Massage Anatomy' })).toBeTruthy();
+    expect(screen.getByRole('heading', { level: 1, name: 'A dancer in a blue floral pattern' })).toBeTruthy();
     expect(screen.getByRole('button', { name: 'Yep, fine with me' })).toBeTruthy();
     expect(screen.getByRole('button', { name: 'No thanks' })).toBeTruthy();
     expect(screen.getByRole('link', { name: /Buy me a cuppa/ }).getAttribute('href')).toBe('https://ko-fi.com/afterdarkdesigns?ref=footer');

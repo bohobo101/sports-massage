@@ -38,6 +38,25 @@ function lessonRoute(path: string): { title: string; Page: ComponentType } | und
 }
 const NAV = [['/', 'Home'], ['/lessons', 'Lessons'], ['/settings', 'Settings'], ['/feedback', 'Feedback'], ['/account', 'Account']] as const;
 
+/** Simple line icons beside each menu item. Decorative: the text label carries the meaning. */
+const ICON_PATHS: Record<string, string[]> = {
+  '/': ['M3 11l9-8 9 8v9h-6v-6H9v6H3z'],
+  '/lessons': ['M5 3h13a1 1 0 0 1 1 1v15H6a1 1 0 0 0-1 1V3z', 'M9 7h6', 'M9 11h6'],
+  '/settings': ['M4 6h16', 'M4 12h16', 'M4 18h16'],
+  '/feedback': ['M4 5h16v11H9l-5 4z'],
+  '/account': ['M4 21c0-4 3.6-6 8-6s8 2 8 6'],
+};
+function NavIcon({ href }: { href: string }) {
+  const paths = ICON_PATHS[href] ?? [];
+  return (
+    <svg className="nav-icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+      {paths.map((d) => <path key={d} d={d} />)}
+      {href === '/settings' && <><circle cx="9" cy="6" r="2" fill="currentColor" /><circle cx="15" cy="12" r="2" fill="currentColor" /><circle cx="8" cy="18" r="2" fill="currentColor" /></>}
+      {href === '/account' && <circle cx="12" cy="8" r="4" />}
+    </svg>
+  );
+}
+
 export default function App() {
   const path = normalise(usePath());
   const route = ROUTES[path] ?? lessonRoute(path) ?? NOT_FOUND;
@@ -71,7 +90,7 @@ export default function App() {
           <nav aria-label="Main">
             <ul>
               {NAV.map(([href, label]) => (
-                <li key={href}><a href={href} aria-current={path === href ? 'page' : undefined}>{label}</a></li>
+                <li key={href}><a href={href} aria-current={path === href ? 'page' : undefined}><NavIcon href={href} />{label}</a></li>
               ))}
             </ul>
           </nav>
