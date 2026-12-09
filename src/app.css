@@ -4,7 +4,7 @@
   --glaze-cream: #FDFBF7; --deep-cobalt: #0A2A5E; --midnight-blue: #1D4E89; --parchment: #EAE3D2;
   --tissue-artery: #8B1A1A; --tissue-vein: #005F73; --tissue-nerve: #5C4500; --tissue-lymph: #2E4A27; --tissue-bone: #4A453E;
   --warm-low-glare: #FAF0DC;
-  --kit-ink: var(--deep-cobalt); --kit-bg: var(--glaze-cream); --kit-accent: var(--midnight-blue); --kit-line: #8C8270;
+  --kit-ink: var(--deep-cobalt); --kit-bg: var(--warm-low-glare); --kit-accent: var(--midnight-blue); --kit-line: #8C8270;
   --kit-error: var(--tissue-artery); --kit-focus: #ffdd00;
   --brand: var(--deep-cobalt); --panel: var(--parchment);
   /* Midnight blue is under 7:1 on parchment, so links on parchment use deep cobalt */
@@ -14,9 +14,8 @@
   --kit-display: "Source Serif 4", Georgia, serif;
   color-scheme: light;
 }
-/* Dyslexia-friendly setting: Atkinson Hyperlegible, WCAG 1.4.12 spacing, warm low-glare background */
+/* Dyslexia-friendly setting: Atkinson Hyperlegible and WCAG 1.4.12 spacing (the warm low-glare background is used by everyone) */
 :root[data-dyslexia=true] {
-  --kit-bg: var(--warm-low-glare);
   --kit-body: "Atkinson Hyperlegible", "Lexend", Arial, sans-serif;
   --kit-display: "Atkinson Hyperlegible", Georgia, serif;
 }
@@ -51,10 +50,10 @@ main > .kit-card, main > section { margin: 24px 0; }
 .header-inner { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 24px; padding-top: 8px; padding-bottom: 8px; }
 /* Home page heading: the logo, larger, in place of the name (the name is already in the header) */
 .home-title { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; margin-top: 16px; }
-.home-logo { display: block; height: 112px; width: auto; border-radius: 8px; flex: none; }
+.home-logo { display: block; height: 112px; width: auto; padding: 8px; border-radius: 8px; background: var(--brand); flex: none; }
 .nav-icon { flex: none; margin-right: 6px; }
 /* The app name shows in the header on every page except home, where the heading carries it */
-.site-name { color: #fff; font-family: var(--kit-display); font-weight: 700; font-size: 1.25rem; text-decoration: none; min-height: 44px; display: inline-flex; align-items: center; }
+.site-name { color: #fff; font-family: var(--kit-display); font-weight: 400; font-size: 1.25rem; line-height: 1.2; text-decoration: none; min-height: 44px; display: inline-flex; align-items: center; }
 .site-name:focus-visible { outline: 3px solid var(--kit-focus); outline-offset: 0; box-shadow: 0 0 0 6px var(--kit-ink); }
 .site-header nav { margin-left: auto; }
 .site-header ul { display: flex; flex-wrap: wrap; gap: 0 16px; list-style: none; margin: 0; padding: 0; }
