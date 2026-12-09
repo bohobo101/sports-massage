@@ -40,7 +40,6 @@ export default function SupportCard({ actionsDone, placement, photoSrc, blocked 
         <button type="button" className="kit-btn" onClick={() => hide(false)}><span aria-hidden="true">😔</span> {WORDING.dismiss}</button>
         <button type="button" className="kit-btn kit-quiet" onClick={() => hide(true)}>{WORDING.donated}</button>
       </div>
-      <p className="kit-support-feedback">Is there something you’d like to see in the app? Let us know in the <a href="/feedback">feedback form</a>. We read every message.</p>
     </section>
   );
 }
