@@ -26,7 +26,7 @@ The module list is a proposal. Check it against the Level 4 course specification
 |---|---|---|---|
 | 1 | Foundations | 1.1 The anatomical position. 1.2 Directional terms. 1.3 Planes and movements | Done (app format) |
 | 2 | Bones | 2.1 Bone is alive. 2.2 The axial and appendicular skeleton. 2.3 The spine: regions and counts | Done (app format) |
-| 3 | Joints | 3.1 Joint types. 3.2 Cartilage. 3.3 Synovial movements | Done (notes) |
+| 3 | Joints | 3.1 Three kinds of joint. 3.2 Cartilage and inside a synovial joint. 3.3 The six synovial movements | Done (app format) |
 | 4 | Muscles | 4.1 Muscle types and structure. 4.2 Origin, insertion and roles. Deep dives: connective tissue, sliding filaments, fibre types, contraction types | Done (notes); deep dives 3 and 4 need a check |
 
 ## Phase 2: Systems that matter for massage (Modules 5 to 10)
