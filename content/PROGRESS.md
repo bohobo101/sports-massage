@@ -39,7 +39,11 @@ Share this page with the teacher. Status key: done, in progress, next, not start
 | 10.1 | The layers of the skin | written | in app |
 | 10.2 | What skin feels and does | written | in app |
 | 10.3 | Fascia and tissue glide | written | in app |
-| 11 to 21 | Phases 3 to 6 (see content/SYLLABUS.md) | not started | not started |
+| 11 | The spine (content/lessons/module-11-the-spine.md) | written, waiting for B3x's review (9 Dec 2026) | not yet taken |
+| 11.1 | The building blocks: vertebrae | written | in app |
+| 11.2 | Curves, discs and ligaments | written | in app |
+| 11.3 | The muscles that hold you up | written | in app |
+| 12 to 21 | Phases 3 to 6 (see content/SYLLABUS.md) | not started | not started |
 
 ## Notes for the teacher
 

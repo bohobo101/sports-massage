@@ -46,7 +46,7 @@ Module 5 became the muscular system map, so the nervous system moved to Module 6
 
 | Module | Title | Planned lessons | Status |
 |---|---|---|---|
-| 11 | The spine | Curves, discs, spinal muscles | Not started |
+| 11 | The spine | The building blocks: vertebrae; curves, discs and ligaments; the muscles that hold you up | Written (app format) |
 | 12 | Shoulder and upper limb | Shoulder girdle, rotator cuff, elbow, wrist, hand | Not started |
 | 13 | Hip and pelvis | Hip joint, pelvic muscles, sacroiliac joint | Not started |
 | 14 | Knee and ankle | Knee and ankle joints, ligaments, the ankle's special movements | Not started |
