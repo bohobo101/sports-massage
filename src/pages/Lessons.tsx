@@ -33,7 +33,6 @@ export default function Lessons() {
               );
             })}
           </ul>
-          <p className="kit-hint">More lessons in this module are being written and checked.</p>
         </section>
       ))}
       <SupportCard actionsDone={passedCount} placement="lessons" photoSrc={becks} blocked={getConsent() === null} />
