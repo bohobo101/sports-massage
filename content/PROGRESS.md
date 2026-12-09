@@ -63,6 +63,11 @@ Share this page with the teacher. Status key: done, in progress, next, not start
 | 16.1 | Inflammation | written | in app |
 | 16.2 | How soft tissue heals | written | in app |
 | 16.3 | Helping healing: PEACE and LOVE | written | in app |
+| 17 | Common sports injuries (content/lessons/module-17-common-sports-injuries.md) | written, waiting for B3x's review (9 Dec 2026) | not yet taken |
+| 17.1 | Muscle strains | written | in app |
+| 17.2 | Ligament sprains and the rolled ankle | written | in app |
+| 17.3 | Tendinopathy | written | in app |
+| 17.4 | Muscle soreness after exercise (DOMS) | written | in app |
 | 13 to 21 | Phases 3 to 6 (see content/SYLLABUS.md) | not started | not started |
 
 ## Notes for the teacher
@@ -76,3 +81,4 @@ Share this page with the teacher. Status key: done, in progress, next, not start
 - Module 7 memory aids: atria arrive, ventricles vent; right to the lungs, left to the lot; Try Pulling My Aorta (valve order); A for Away; systolic squeezes, diastolic dozes; squeeze and seal (muscle pump); one hot, swollen leg? Not on my couch (DVT).
 - Module 8 memory aids: 20, 17, 3 (litres leaked, returned, drained as lymph); no pump, so jump; right takes a quarter, thoracic takes the rest; neck, pits and bits (node sites); hard, growing or stuck? Get it checked.
 - Module 9 memory aids: No Posh Lady Takes Buses Before Afternoon (airway route); crowded to roomy (gas exchange); down and out, air comes in; scalenes lift, abs squeeze; CO2 is the boss.
+- Module 17 memory aids: strain has a T for tug; frayed, half, snapped (strain grades); does the gate still shut? (sprain grades); ATFL Always Tears First; no fire, just fraying (tendinopathy); react, fray, decay (tendon continuum); DOMS: Downhill Only Makes Soreness; lactate has an alibi.
