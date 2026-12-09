@@ -35,12 +35,13 @@ describe('spaced repetition', () => {
 });
 
 describe('lesson content', () => {
-  it('has the Module 1 and 5 to 8 lessons, each with a check and sources', () => {
+  it('has the Module 1 and 5 to 9 lessons, each with a check and sources', () => {
     expect(LESSONS.filter((l) => l.module === 1).map((l) => l.code)).toEqual(['1.1', '1.2', '1.3']);
     expect(LESSONS.filter((l) => l.module === 5).map((l) => l.code)).toEqual(['5.1', '5.2', '5.3', '5.4']);
     expect(LESSONS.filter((l) => l.module === 6).map((l) => l.code)).toEqual(['6.1', '6.2', '6.3', '6.4']);
     expect(LESSONS.filter((l) => l.module === 7).map((l) => l.code)).toEqual(['7.1', '7.2', '7.3']);
     expect(LESSONS.filter((l) => l.module === 8).map((l) => l.code)).toEqual(['8.1', '8.2']);
+    expect(LESSONS.filter((l) => l.module === 9).map((l) => l.code)).toEqual(['9.1', '9.2']);
     for (const l of LESSONS) {
       expect(l.questions.length).toBeGreaterThan(0);
       expect(l.sources.length).toBeGreaterThan(0);

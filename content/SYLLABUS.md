@@ -37,9 +37,9 @@ Module 5 became the muscular system map, so the nervous system moved to Module 6
 |---|---|---|---|
 | 5 | Muscular system map | Neck, shoulders and arms; the trunk; hips and thighs; the lower leg | Done (app format) |
 | 6 | Nervous system | Nerve cells; the spinal cord and spinal nerves; sensation and pain; reflexes and autopilot | Done (app format) |
-| 7 | Cardiovascular system | The heart; arteries, veins and capillaries; getting blood home (muscle pump, varicose veins, DVT) | Written (app format) |
-| 8 | Lymphatic system | The body's drains; nodes, filters and swelling (swollen glands, lymphoedema) | Written (app format) |
-| 9 | Respiratory system | Lungs, breathing muscles, breathing and relaxation | Not started |
+| 7 | Cardiovascular system | The heart; arteries, veins and capillaries; getting blood home (muscle pump, varicose veins, DVT) | Done (app format) |
+| 8 | Lymphatic system | The body's drains; nodes, filters and swelling (swollen glands, lymphoedema) | Done (app format) |
+| 9 | Respiratory system | Airways and lungs; the breathing muscles | Written (app format) |
 | 10 | Skin and fascia | Skin layers, fascia, tissue glide | Not started |
 
 ## Phase 3: Functional biomechanics (Modules 11 to 15)
