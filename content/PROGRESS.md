@@ -25,14 +25,17 @@ Share this page with the teacher. Status key: done, in progress, next, not start
 | 6.2 | The spinal cord and spinal nerves | written | in app |
 | 6.3 | Sensation and pain | written | in app |
 | 6.4 | Reflexes and autopilot | written | in app |
-| 7 | Cardiovascular system (content/lessons/module-07-cardiovascular-system.md) | written, waiting for B3x's review (9 Dec 2026) | not yet taken |
+| 7 | Cardiovascular system (content/lessons/module-07-cardiovascular-system.md) | done in the app (3 lessons, 9 Dec 2026) | not yet taken |
 | 7.1 | The heart: two pumps in one | written | in app |
 | 7.2 | The pipes: arteries, veins and capillaries | written | in app |
 | 7.3 | Getting blood home | written | in app |
-| 8 | Lymphatic system (content/lessons/module-08-lymphatic-system.md) | written, waiting for B3x's review (9 Dec 2026) | not yet taken |
+| 8 | Lymphatic system (content/lessons/module-08-lymphatic-system.md) | done in the app (2 lessons, 9 Dec 2026) | not yet taken |
 | 8.1 | The body's drains | written | in app |
 | 8.2 | Nodes, filters and swelling | written | in app |
-| 9 to 21 | Phases 2 to 6 (see content/SYLLABUS.md) | not started | not started |
+| 9 | Respiratory system (content/lessons/module-09-respiratory-system.md) | written, waiting for B3x's review (9 Dec 2026) | not yet taken |
+| 9.1 | Airways and lungs | written | in app |
+| 9.2 | The breathing muscles | written | in app |
+| 10 to 21 | Phases 2 to 6 (see content/SYLLABUS.md) | not started | not started |
 
 ## Notes for the teacher
 
@@ -44,3 +47,4 @@ Share this page with the teacher. Status key: done, in progress, next, not start
 - Module 6 memory aids: sense it, sort it, send it; Dogs Chase Away (dendrites, cell body, axon); Schwann swans and the oligodendrOctopus; Cartels add one in the neck (8 cervical nerves); SAME DAVE (afferent and efferent roots); Noci says no; rub the bump, close the gate; Spindle Steve and Golgi Gail; Sympathetic sprints, Para paddles.
 - Module 7 memory aids: atria arrive, ventricles vent; right to the lungs, left to the lot; Try Pulling My Aorta (valve order); A for Away; systolic squeezes, diastolic dozes; squeeze and seal (muscle pump); one hot, swollen leg? Not on my couch (DVT).
 - Module 8 memory aids: 20, 17, 3 (litres leaked, returned, drained as lymph); no pump, so jump; right takes a quarter, thoracic takes the rest; neck, pits and bits (node sites); hard, growing or stuck? Get it checked.
+- Module 9 memory aids: No Posh Lady Takes Buses Before Afternoon (airway route); crowded to roomy (gas exchange); down and out, air comes in; scalenes lift, abs squeeze; CO2 is the boss.
