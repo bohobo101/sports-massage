@@ -136,7 +136,8 @@ legend { font-weight: 700; margin-bottom: 8px; }
 .lesson-section { margin: 32px 0; }
 .memory-aid { border-left: 6px solid var(--kit-accent); }
 .memory-aid h3 { margin-top: 0; }
-.label-disc { display: inline-flex; align-items: center; justify-content: center; width: 1.9em; height: 1.9em; margin-right: 0.45em; border-radius: 50%; vertical-align: -0.45em; flex: none; color: #1d2b3a; }
+.label-disc { display: inline-flex; align-items: center; justify-content: center; width: 2.4em; height: 2.4em; margin-right: 0.5em; border-radius: 50%; vertical-align: middle; flex: none; color: #1d2b3a; line-height: 0; }
+.label-disc svg { width: 1.4em; height: 1.4em; display: block; }
 .label-disc-picture { background: #cfe8f5; }
 .label-disc-memory { background: #fbe0cc; }
 .label-disc-couch { background: #d5f0dc; }
