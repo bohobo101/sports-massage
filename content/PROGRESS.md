@@ -8,7 +8,10 @@ Share this page with the teacher. Status key: done, in progress, next, not start
 | 1.1 | The anatomical position | done | in app |
 | 1.2 | Directional terms | done | in app |
 | 1.3 | Planes and movements | done | in app |
-| 2 | Bones: living tissue, axial and appendicular skeleton, spine counts | done | passed |
+| 2 | Bones: living tissue, axial and appendicular skeleton, spine counts (content/lessons/module-02-bones.md) | done (app format, 9 Dec 2026) | earlier: passed; app checks 3 lessons |
+| 2.1 | Bone is alive | done | in app |
+| 2.2 | The axial and appendicular skeleton | done | in app |
+| 2.3 | The spine: regions and counts | done | in app |
 | 3 | Joints: joint types, cartilage, the six synovial movements | done | passed |
 | 4 | Muscles: three muscle types, structure, origin and insertion, roles | done | 3/3 |
 | 4 deep dive 1 | Connective tissue layers | done | passed |
