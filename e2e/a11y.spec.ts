@@ -112,8 +112,11 @@ test('footer reopens the cookie bar', async ({ page }) => {
 
 test('skip link, manifest and service worker are in place', async ({ page, request }) => {
   await page.goto('/');
+  // Wait for React to draw the link before the first Tab, or the key press can land before it exists.
+  const skip = page.getByRole('link', { name: 'Skip to main content' });
+  await expect(skip).toBeAttached();
   await page.keyboard.press('Tab');
-  await expect(page.getByRole('link', { name: 'Skip to main content' })).toBeFocused();
+  await expect(skip).toBeFocused();
   const manifest = await (await request.get('/manifest.webmanifest')).json();
   expect(manifest.icons.map((i: { purpose?: string }) => i.purpose ?? 'any')).toContain('maskable');
   for (const icon of ['/icon-192.png', '/icon-512.png', '/icon-maskable-512.png', '/apple-touch-icon.png']) expect((await request.get(icon)).ok()).toBe(true);
