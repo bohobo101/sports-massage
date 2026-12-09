@@ -86,6 +86,7 @@ export default function App() {
       <UpdateBanner appName={APP_NAME} />
       <header className="site-header">
         <div className="wrap header-inner">
+          {path !== '/' && <a className="site-name" href="/">{APP_NAME}</a>}
           <nav aria-label="Main">
             <ul>
               {NAV.map(([href, label]) => (
