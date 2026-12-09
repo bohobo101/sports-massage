@@ -1,0 +1,107 @@
+// @vitest-environment jsdom
+import { afterEach, beforeEach, describe, expect, it } from 'vitest';
+import { act, cleanup, fireEvent, render, screen } from '@testing-library/react';
+import App from '../src/App';
+import { navigate } from '../src/router';
+import { gradeCard, isDue, BOX_GAP_DAYS } from '../src/lessons/srs';
+import { dueQuestionIds } from '../src/lessons/review';
+import { LESSONS, lessonById, passed } from '../src/lessons';
+import { readLearning, resetLearningCache } from '../src/lessons/store';
+
+window.scrollTo = () => {};
+const DAY = 86_400_000;
+
+beforeEach(() => { localStorage.clear(); resetLearningCache(); });
+afterEach(() => { cleanup(); localStorage.clear(); resetLearningCache(); history.replaceState(null, '', '/'); });
+
+describe('spaced repetition', () => {
+  it('sends a missed question straight back to box 1', () => {
+    const c = gradeCard({ box: 4, due: 0, missed: false }, false, 1000);
+    expect(c).toEqual({ box: 1, due: 1000, missed: true });
+  });
+  it('moves a right answer up one box and waits longer each time', () => {
+    const now = 0;
+    let c = gradeCard(undefined, true, now);
+    expect(c.box).toBe(2);
+    expect(c.due).toBe(BOX_GAP_DAYS[1] * DAY);
+    c = gradeCard(c, true, now);
+    expect(c.box).toBe(3);
+    for (let i = 0; i < 5; i++) c = gradeCard(c, true, now);
+    expect(c.box).toBe(5);
+  });
+  it('treats a new question as due', () => {
+    expect(isDue(undefined, 0)).toBe(true);
+  });
+});
+
+describe('lesson content', () => {
+  it('has three lessons in Module 1, each with a check and sources', () => {
+    expect(LESSONS.map((l) => l.code)).toEqual(['1.1', '1.2', '1.3']);
+    for (const l of LESSONS) {
+      expect(l.questions.length).toBeGreaterThan(0);
+      expect(l.sources.length).toBeGreaterThan(0);
+      for (const q of l.questions) expect(q.answer).toBeLessThan(q.options.length);
+    }
+  });
+  it('uses an 80 per cent pass mark', () => {
+    expect(passed(4, 5)).toBe(true);
+    expect(passed(3, 5)).toBe(false);
+  });
+  it('has no em dashes in learner-facing text', () => {
+    const text = JSON.stringify(LESSONS);
+    expect(text.includes('—')).toBe(false);
+  });
+});
+
+describe('review queue', () => {
+  it('includes missed questions and leaves out new ones', () => {
+    const cards = { a: { box: 1, due: 0, missed: true }, b: { box: 2, due: 0, missed: false }, c: { box: 3, due: 9e15, missed: false } };
+    expect(dueQuestionIds(cards, 1)).toEqual(['a', 'b']);
+  });
+});
+
+describe('lesson pages', () => {
+  it('lists the lessons from the lessons page', () => {
+    render(<App />);
+    act(() => navigate('/lessons'));
+    expect(screen.getByRole('heading', { level: 1, name: 'Lessons' })).toBeTruthy();
+    expect(screen.getByRole('link', { name: /1\.1 The anatomical position/ }).getAttribute('href')).toBe('/lessons/m1-l1-anatomical-position');
+  });
+
+  it('shows the simpler explanation beside the original after "I don’t understand"', () => {
+    render(<App />);
+    act(() => navigate(`/lessons/${LESSONS[0].id}`));
+    const section = lessonById(LESSONS[0].id)!.sections[0];
+    expect(screen.queryByText(section.simpler)).toBeNull();
+    fireEvent.click(screen.getAllByRole('button', { name: 'I don’t understand' })[0]);
+    expect(screen.getByText(section.simpler)).toBeTruthy();
+    expect(screen.getByRole('heading', { name: 'A simpler explanation' })).toBeTruthy();
+    expect(screen.getByRole('heading', { name: 'Original' })).toBeTruthy();
+  });
+
+  it('asks for a reason only after a down vote, and saves it', () => {
+    render(<App />);
+    act(() => navigate(`/lessons/${LESSONS[0].id}`));
+    const sectionId = lessonById(LESSONS[0].id)!.sections[0].id;
+    fireEvent.click(screen.getAllByRole('button', { name: /Not helpful/ })[0]);
+    expect(readLearning().explanations[sectionId].vote).toBe('down');
+    fireEvent.change(screen.getByLabelText('Tell us why it did not help (optional)'), { target: { value: 'Too long' } });
+    fireEvent.click(screen.getByRole('button', { name: 'Save note' }));
+    expect(readLearning().explanations[sectionId].why).toBe('Too long');
+  });
+
+  it('passes at 4 out of 5 (80 per cent) and keeps the wrong answer for review', () => {
+    const { container } = render(<App />);
+    const lesson = lessonById(LESSONS[1].id)!;
+    act(() => navigate(`/lessons/${lesson.id}`));
+    // Get one question wrong out of five: 80 per cent, which is a pass.
+    lesson.questions.forEach((q, i) => {
+      const pick = i === 0 ? (q.answer === 0 ? 1 : 0) : q.answer;
+      fireEvent.click(container.querySelector(`input[name="${q.id}"][value="${pick}"]`)!);
+    });
+    fireEvent.click(screen.getByRole('button', { name: 'Check my answers' }));
+    expect(screen.getByText(/You got 4 out of 5 right/)).toBeTruthy();
+    expect(readLearning().quizzes[lesson.id].passed).toBe(true);
+    expect(readLearning().cards[lesson.questions[0].id].missed).toBe(true);
+  });
+});

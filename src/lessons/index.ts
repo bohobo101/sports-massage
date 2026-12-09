@@ -1,0 +1,23 @@
+import { MODULE_1_LESSONS } from './module-01';
+import type { Lesson, Module, Question } from './types';
+
+/** Every lesson that is written and checked for the app. Other modules are in content/SYLLABUS.md. */
+export const LESSONS: Lesson[] = [...MODULE_1_LESSONS];
+
+export const MODULES: Module[] = [
+  { number: 1, title: 'Foundations', lessons: MODULE_1_LESSONS.map((l) => l.id) },
+];
+
+export const lessonById = (id: string): Lesson | undefined => LESSONS.find((l) => l.id === id);
+
+export const questionById = (id: string): { question: Question; lesson: Lesson } | undefined => {
+  for (const lesson of LESSONS) {
+    const question = lesson.questions.find((q) => q.id === id);
+    if (question) return { question, lesson };
+  }
+  return undefined;
+};
+
+/** Pass mark for a lesson check (PLAYBOOK section 15). */
+export const PASS_MARK = 0.8;
+export const passed = (score: number, total: number): boolean => score / total >= PASS_MARK;

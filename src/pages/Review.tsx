@@ -1,0 +1,66 @@
+import { useState, type FormEvent } from 'react';
+import { questionById } from '../lessons';
+import { dueQuestionIds } from '../lessons/review';
+import { readLearning, recordReview } from '../lessons/store';
+
+function ReviewItem({ id }: { id: string }) {
+  const found = questionById(id);
+  const [choice, setChoice] = useState<number | undefined>(undefined);
+  const [checked, setChecked] = useState<boolean | null>(null);
+  if (!found) return null;
+  const { question: q, lesson } = found;
+
+  const submit = (e: FormEvent) => {
+    e.preventDefault();
+    if (choice === undefined) return;
+    const correct = choice === q.answer;
+    setChecked(correct);
+    recordReview(q.id, correct);
+  };
+
+  return (
+    <li className="kit-card review-item">
+      <p className="lesson-meta">From {lesson.code} {lesson.title}</p>
+      <form onSubmit={submit} noValidate>
+        <fieldset>
+          <legend><strong>{q.prompt}</strong></legend>
+          {q.options.map((opt, oi) => (
+            <label key={opt} className="quiz-option">
+              <input type="radio" name={q.id} value={oi} checked={choice === oi} disabled={checked !== null}
+                onChange={() => setChoice(oi)} />
+              <span>{opt}</span>
+            </label>
+          ))}
+        </fieldset>
+        {checked === null && <button type="submit" className="vote-btn">Check this answer</button>}
+      </form>
+      {checked !== null && (
+        <div role="status">
+          <p><span aria-hidden="true">{checked ? '✓ ' : '✗ '}</span>
+            <strong>{checked ? 'Right' : 'Wrong'}.</strong> The right answer is: {q.options[q.answer]}</p>
+          <p>{q.explanation}</p>
+          <p className="kit-hint">{checked ? 'This question will come back later to check it stuck.' : 'This question will come back soon.'}</p>
+        </div>
+      )}
+    </li>
+  );
+}
+
+export default function Review() {
+  // Fixed when the page opens, so an answered question stays on screen until the learner leaves.
+  const [ids] = useState(() => dueQuestionIds(readLearning().cards, Date.now()));
+  return (
+    <>
+      <h1>Questions to revisit</h1>
+      <p className="lead">These are the questions you missed, and the ones due for another look. Wrong answers come back until you get them right.</p>
+      {ids.length === 0 ? (
+        <p className="kit-card">Nothing to revisit right now. You can carry on with the next lesson.</p>
+      ) : (
+        <ol className="review-list">
+          {ids.map((id) => <ReviewItem key={id} id={id} />)}
+        </ol>
+      )}
+      <p><a href="/lessons">Back to lessons</a></p>
+    </>
+  );
+}
