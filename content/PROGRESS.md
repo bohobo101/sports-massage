@@ -80,7 +80,10 @@ Share this page with the teacher. Status key: done, in progress, next, not start
 | 20.1 | Setting goals with the client | written | in app |
 | 20.2 | Timing: pre-event, post-event and between events | written | in app |
 | 20.3 | Matching treatment to the healing stage | written | in app |
-| 13 to 21 | Phases 3 to 6 (see content/SYLLABUS.md) | not started | not started |
+| 21 | Case studies and professional practice (content/lessons/module-21-case-studies-and-professional-practice.md) | written, waiting for B3x's review (9 Dec 2026) | not yet taken |
+| 21.1 | Consent and client records | written | in app |
+| 21.2 | Contraindications: when not to massage | written | in app |
+| 21.3 | Professional practice and a case to put it all together | written | in app |
 
 ## Notes for the teacher
 
@@ -97,3 +100,4 @@ Share this page with the teacher. Status key: done, in progress, next, not start
 - Module 18 memory aids: detective questions (where, when, how); SOAP: say, find, think, do; they do it, you do it, push me (active, passive, resisted); same way ligament, opposite way muscle; one flag ask more, lots of flags stop the game; saddle, bladder, legs: go now, one hot calf: hands off.
 - Module 19 memory aids: effleurage glides, petrissage kneads (French roots); Every Player Feels Tension Vanish (the five strokes); body, blood, brain, mood (how massage may work); sore? massage scores; massage doesn't flush; popular is not proven.
 - Module 20 memory aids: destination before route; SMART hits the bullseye; before the race, short and pacey; after the race is massage's place; wet concrete, keep off; recalculating (assess, plan, treat, review).
+- Module 21 memory aids: the VIC stool (voluntary, informed, capacity); health notes get the gold lock; red couch, red patch, amber (contraindications); don't shake the pipe (DVT); know your map, use the signposts; story, test, flags, stage, plan.

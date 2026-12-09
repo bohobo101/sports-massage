@@ -71,7 +71,7 @@ Module 5 became the muscular system map, so the nervous system moved to Module 6
 
 | Module | Title | Planned lessons | Status |
 |---|---|---|---|
-| 21 | Case studies and professional practice | Worked cases, consent, contraindications, safety, ethics | Not started |
+| 21 | Case studies and professional practice | Consent and records; contraindications; professional practice and a worked case | Written (app format) |
 
 ## Rhythm
 
