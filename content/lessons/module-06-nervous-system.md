@@ -37,7 +37,7 @@ Messages only travel one way: in through the dendrites, across the cell body, an
 
 **Picture this.** A tree pulled up by the roots and laid on its side. The bushy branches are the dendrites, catching gossip. The trunk’s base is the cell body. Then the trunk stretches into a ridiculously long tail (the axon), ending in little roots (the terminals) that whisper the gossip to the next tree.
 
-**Memory aid: D, C, A: Dogs Chase Away.** Dendrites, Cell body, Axon. Dogs Chase Away, always in that order, never backwards.
+**Memory aid: D, C, A: Dogs Chase Away.** A message runs through a neuron like a dog chasing a ball: in at the Dendrites, through the Cell body, away down the Axon. Never backwards.
 
 **On the couch.** When your client says your pressure feels "nice and firm", that message has travelled dendrite to cell body to axon, neuron after neuron, all the way to the brain, in the blink of an eye.
 
@@ -53,7 +53,7 @@ The myelin has small gaps along it, called nodes of Ranvier, which matter for ho
 
 **Picture this.** Your phone charger cable, with its plastic coating. Now imagine a tiny Schwann swan wrapping itself round and round one bit of the cable, like a feathery scarf. In the brain, an octopus (the oligodendrocyte) wraps several cables at once with its many arms.
 
-**Memory aid: Swans out, octopus in.** Schwann swans wrap one cable out in the PNS. The oligodendrOctopus wraps many cables inside the CNS.
+**Memory aid: Swans out, octopus in.** Out in the PNS, each Schwann swan wraps its wing round one cable. Inside the CNS, the oligodendrOctopus wraps its arms round many cables at once.
 
 **On the couch.** You won’t feel myelin under your hands, but it’s working every time your hands land. The insulated cables help carry the feeling of your touch from your client’s skin towards their brain.
 
@@ -143,7 +143,7 @@ Sciatica is the name for symptoms when this nerve is irritated or compressed. Th
 
 **Picture this.** A six-lane motorway leaving the city through a tunnel under the buttock (the piriformis bridge), heading south down the back of the thigh, then splitting at the junction behind the knee into two A-roads.
 
-**Memory aid: Sciatic, the big attic cable.** Sciatic: the biggest cable, from the lower back down the back of the leg. Under piriformis, down the back, split at the knee.
+**Memory aid: Sciatic, the biggest cable.** Picture a thick rope leaving the lower back, slipping under piriformis in the buttock, running down the back of the thigh and splitting in two just above the back of the knee.
 
 **On the couch.** Some signs need emergency care, not massage. The NHS says to go to A&E or call 999 for sciatica on both sides, numbness around the genitals or bottom, or new problems controlling your bladder or bowel. Stop, don’t treat, and send the client straight for help.
 
@@ -243,7 +243,7 @@ In 1965, Ronald Melzack and Patrick Wall proposed the gate control theory of pai
 
 **Picture this.** A nightclub with one door. A crowd of loud touch-and-pressure signals (big bouncers) rushes the door and fills the doorway. The small, whiny pain signals behind them can’t squeeze through as easily.
 
-**Memory aid: Rub the bump, close the gate.** Big fibres, touch. Small fibres, pain. Rub the bump and the big ones close the gate again.
+**Memory aid: Rub the bump, close the gate.** Big fibres carry touch, small fibres carry pain. Bang your shin, rub it, and the big touch fibres swing the gate shut on the pain.
 
 **On the couch.** Gate control is one reason touch can ease pain. Your hands are, quite literally, sending in the big bouncers.
 
@@ -292,7 +292,7 @@ This path (receptor, sensory nerve, spinal cord, motor nerve, muscle) is called 
 
 **Picture this.** A security guard on the ground floor of head office. He sees smoke and pulls the fire alarm himself. He doesn’t wait for the lift to the boss’s office on the top floor.
 
-**Memory aid: Reflex skips the boss.** Sense, spine, snap back. The reflex arc takes the shortcut through the spinal cord.
+**Memory aid: Reflex skips the boss.** Sense, spine, snap back. The reflex arc doesn’t wait for the boss upstairs: it takes the shortcut through the spinal cord.
 
 **On the couch.** A client who jerks away when you touch a tender spot isn’t being dramatic: that may be protective reflexes at work. Ease off, and communicate.
 
@@ -308,7 +308,7 @@ Golgi tendon organs sit in the tendon, next to where it meets the muscle. They s
 
 **Picture this.** Two guards on a bungee rope. Spindle Steve watches the rope: stretch it fast and he yanks it back. Golgi Gail watches the anchor: if the pull lasts long enough, she says "fine, let it go", and the rope relaxes.
 
-**Memory aid: Fast tightens, slow softens.** Spindles spot speed and say "tighten". Golgi gauges tension and says "let go".
+**Memory aid: Spindle tightens, Golgi lets go.** Muscle spindles spot stretch and speed and say "tighten". Golgi tendon organs gauge tension and say "let go".
 
 **On the couch.** Spindles react to how fast a muscle is stretched, so a sudden, bouncy stretch can make a muscle tighten instead of letting go. Slow, held stretches give Golgi Gail time to help it relax.
 

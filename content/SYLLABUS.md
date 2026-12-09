@@ -47,16 +47,16 @@ Module 5 became the muscular system map, so the nervous system moved to Module 6
 | Module | Title | Planned lessons | Status |
 |---|---|---|---|
 | 11 | The spine | The building blocks: vertebrae; curves, discs and ligaments; the muscles that hold you up | Written (app format) |
-| 12 | Shoulder and upper limb | Shoulder girdle, rotator cuff, elbow, wrist, hand | Not started |
-| 13 | Hip and pelvis | Hip joint, pelvic muscles, sacroiliac joint | Not started |
-| 14 | Knee and ankle | Knee and ankle joints, ligaments, the ankle's special movements | Not started |
-| 15 | Movement and gait | Walking, running, posture | Not started |
+| 12 | Shoulder and upper limb | The shoulder girdle; the shoulder joint and rotator cuff; elbow, forearm, wrist and hand | Written (app format) |
+| 13 | Hip and pelvis | The pelvic girdle; the hip joint; muscles of the hip | Written (app format) |
+| 14 | Knee and ankle | The knee joint; muscles that move the knee; ankle and foot | Written (app format) |
+| 15 | Movement and gait | Posture; the walking cycle; running and muscle patterns | Written (app format) |
 
 ## Phase 4: Pathology and assessment (Modules 16 to 18)
 
 | Module | Title | Planned lessons | Status |
 |---|---|---|---|
-| 16 | Inflammation and healing | Acute and chronic changes, tissue repair | Not started |
+| 16 | Inflammation and healing | Inflammation; how soft tissue heals; PEACE and LOVE | Written (app format) |
 | 17 | Common sports injuries | Strains, sprains, tendinopathy, muscle soreness | Not started |
 | 18 | Assessment and clinical reasoning | Observation, palpation, client history, red flags | Not started |
 

@@ -124,7 +124,7 @@ Merkel cells sit in the stratum basale, the deepest layer of the epidermis, and 
 
 **Picture this.** A three-piece band in your client’s skin. Meissner is the light-fingered harpist near the top who notices the softest brush. Pacinian is the bass player down in the basement who only feels the buzz of vibration. Merkel is the drummer sitting right at the bottom of the epidermis keeping touch time.
 
-**Memory aid: Meissner is mild, Pacinian is percussion.** Meissner: mild, light touch, near the top. Pacinian: pulsing vibration, down deep. Merkel: the epidermis member of the band.
+**Memory aid: Meissner is mild, Pacinian is percussion.** Meissner: mild, light touch, near the top. Pacinian: pulsing vibration and deep pressure, down deep. Merkel marks the spot: steady touch, at the base of the epidermis.
 
 **On the couch.** A feather-light first stroke still gets noticed, thanks to Meissner corpuscles, which is why a calm, confident first touch matters so much. Vibration techniques are talking mainly to the Pacinian corpuscles further down.
 

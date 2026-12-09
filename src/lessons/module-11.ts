@@ -141,7 +141,7 @@ export const MODULE_11_LESSONS: Lesson[] = [
           'Ligaments hold the column together. The anterior longitudinal ligament runs down the front of the bodies and resists bending backwards. The posterior longitudinal ligament runs down the back of the bodies, inside the canal, and resists bending forwards. The ligamentum flavum links the arches behind the cord and is elastic.',
         ],
         picture: 'A jam doughnut squashed between two building blocks. The dough is the anulus fibrosus and the jam in the middle is the nucleus pulposus. Squash it too hard in one spot and the jam squirts out through a weak patch in the dough: a herniated disc.',
-        memoryAid: { title: 'Jam doughnut, and each ligament stops you leaning away', text: 'Anulus is the dough, nucleus is the jam. The anterior ligament is at the front, so it stops you bending backwards, away from it. The posterior one is at the back, so it stops you bending forwards.' },
+        memoryAid: { title: 'Jam doughnut with straps front and back', text: 'Anulus is the dough, nucleus is the jam. The anterior ligament is at the front, so it stops you bending backwards, away from it. The posterior one is at the back, so it stops you bending forwards.' },
         onTheCouch: 'Back pain with pain, tingling or numbness travelling down the leg can mean a nerve is being pressed, perhaps by a disc. That’s a sign to refer the client to a doctor, not something to diagnose or treat on the couch.',
         simpler: 'Discs sit between the vertebrae. Each is like a jam doughnut: a tough outer ring with soft jelly inside. If the jelly pushes out, it can press on a nerve. Ligaments down the front and back of the spine hold it all together.',
       },

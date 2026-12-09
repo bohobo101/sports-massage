@@ -23,7 +23,7 @@ Why fuss about the palms? Your forearm has two bones, the **radius** and the **u
 
 **Picture this.** A magician’s assistant bursts out of the box, still in one piece. Arms down by their sides, palms flashed out to the audience: ta-da! Now freeze them. That frozen ta-da is the anatomical position.
 
-**Memory aid: Ta-da!.** Stand tall, toes to the front, palms out to say ta-da. If the palms aren’t saying ta-da, it isn’t the anatomical position.
+**Memory aid: Ta-da!.** Stand tall, feet facing forwards, arms by your sides with palms facing forwards, like a magician’s ta-da. No ta-da palms, no anatomical position.
 
 **On the couch.** Your client will spend the whole session lying down, nowhere near a ta-da. It doesn’t matter. When you write ‘tender spot on the front of the left thigh’, you mean the front as if they were standing in the ta-da pose. Any therapist who reads your notes will find the same spot.
 
@@ -55,7 +55,7 @@ Prone and supine only tell you how the client is lying. They don’t change any 
 
 **Picture this.** Supine: your client lies on their back balancing a bowl of soup on their tummy. You can only carry soup face up. Prone: the same client face down in the face hole, nose to the floor, gently dribbling (they all do it, never mention it).
 
-**Memory aid: Spine and nose.** Supine: lying on your spine, holding soup. Prone: flat on your nose. Supine and spine share their letters, and prone nearly rhymes with nose.
+**Memory aid: Spine and nose.** Supine: lying on your spine, face up, with a bowl of soup balanced on your tummy. Prone: face down, squashing your nose.
 
 **On the couch.** ‘Could you turn over onto your back for me?’ means moving the client from prone to supine. You’ll hear both words in every treatment room, and you’ll write them in your notes, for example ‘calves treated prone’.
 
@@ -119,7 +119,7 @@ The **midline** is an imaginary line running straight down the middle of you, th
 
 **Picture this.** Superior is Superman, always flying up at the head end. Inferior is down by the feet, where it’s a bit smelly. Posterior is your bum, round the back. Medial is a meddler, standing right in the middle of everything. Lateral is someone sidling out of the side door saying ‘see you later’.
 
-**Memory aid: Bum at the back.** Your posterior is your bum, and your bum is at the back. Superman is superior. The meddler stays medial, and lateral says ‘see you later’ out the side.
+**Memory aid: Bum at the back, Superman on top.** Your posterior is your bum, and your bum is at the back. Superman is superior, flying above everyone. The meddler stays medial, in the middle of everything. Lateral waves ‘see you later’ out of the side door.
 
 **On the couch.** Your notes might read ‘tight band on the lateral thigh, tender just superior to the knee’. Another therapist can find that exact spot without ringing you. That’s why we bother with the posh words.
 
@@ -151,7 +151,7 @@ Each limb bone has a proximal end and a distal end too. The **femur**, your thig
 
 **Picture this.** Superficial is the person at a party who only talks about your hair. Deep is the friend who corners you in the kitchen at 2am to discuss the meaning of life. Ipsi sounds like ‘it’s the same’. Contra is contrary, the friend who always picks the other side.
 
-**Memory aid: Skim, dig, same, contrary.** Superficial skims, deep digs. Ipsi is the same side, contra is contrary.
+**Memory aid: Skim, dig, same, contrary.** Superficial skims the surface like a pebble on a pond, deep digs down. Ipsilateral is the same side, contralateral is the contrary side.
 
 **On the couch.** Your notes will say how deep you worked and on which side, for example ‘superficial strokes only on the right calf’. Write ‘ipsilateral’ or ‘contralateral’ when a client feels something on the same side or the other side from where you’re working.
 

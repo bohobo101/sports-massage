@@ -43,7 +43,27 @@ Share this page with the teacher. Status key: done, in progress, next, not start
 | 11.1 | The building blocks: vertebrae | written | in app |
 | 11.2 | Curves, discs and ligaments | written | in app |
 | 11.3 | The muscles that hold you up | written | in app |
-| 12 to 21 | Phases 3 to 6 (see content/SYLLABUS.md) | not started | not started |
+| 12 | Shoulder and upper limb (content/lessons/module-12-shoulder-and-upper-limb.md) | written, waiting for B3x's review (9 Dec 2026) | not yet taken |
+| 12.1 | The shoulder girdle | written | in app |
+| 12.2 | The shoulder joint and rotator cuff | written | in app |
+| 12.3 | Elbow, forearm, wrist and hand | written | in app |
+| 13 | Hip and pelvis (content/lessons/module-13-hip-and-pelvis.md) | written, waiting for B3x's review (9 Dec 2026) | not yet taken |
+| 13.1 | The pelvic girdle | written | in app |
+| 13.2 | The hip joint | written | in app |
+| 13.3 | Muscles of the hip | written | in app |
+| 14 | Knee and ankle (content/lessons/module-14-knee-and-ankle.md) | written, waiting for B3x's review (9 Dec 2026) | not yet taken |
+| 14.1 | The knee joint | written | in app |
+| 14.2 | Muscles that move the knee | written | in app |
+| 14.3 | Ankle and foot | written | in app |
+| 15 | Movement and gait (content/lessons/module-15-movement-and-gait.md) | written, waiting for B3x's review (9 Dec 2026) | not yet taken |
+| 15.1 | Posture | written | in app |
+| 15.2 | The walking cycle | written | in app |
+| 15.3 | Running, and muscle patterns | written | in app |
+| 16 | Inflammation and healing (content/lessons/module-16-inflammation-and-healing.md) | written, waiting for B3x's review (9 Dec 2026) | not yet taken |
+| 16.1 | Inflammation | written | in app |
+| 16.2 | How soft tissue heals | written | in app |
+| 16.3 | Helping healing: PEACE and LOVE | written | in app |
+| 13 to 21 | Phases 3 to 6 (see content/SYLLABUS.md) | not started | not started |
 
 ## Notes for the teacher
 

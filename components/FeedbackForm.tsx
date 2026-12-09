@@ -1,5 +1,6 @@
 import { useId, useRef, useState, type FormEvent } from 'react';
 import { trackEvent } from '../lib/analytics';
+import { ErrorMessage, SuccessMessage } from './Message';
 
 export type FeedbackKind = 'fix' | 'nice';
 export interface FeedbackData { message: string; kind: FeedbackKind; uid: string }
@@ -27,15 +28,15 @@ export default function FeedbackForm({ send, uid, signInHref = '/account' }:
 
   const intro = (
     <>
-      <p>This app is built and maintained by one little human bean. If you spot a bug, tell me all about it and I’ll do my best to squish it.</p>
-      <p>And if you have something nice to say, I love a compliment too.</p>
+      <p>This app is built and maintained by one little human bean. If you spot a bug, tell us all about it and we will try to squish it.</p>
+      <p>And if you have something nice to say, we love a compliment too.</p>
     </>
   );
 
   if (!uid) return (
     <div className="kit-feedback">
       {intro}
-      <p>Please sign in to send a message, so I know who to thank or reply to.</p>
+      <p>Please sign in to send a message, so Becks knows who to thank or reply to.</p>
       <a className="kit-btn kit-primary" href={signInHref}>Sign in</a>
     </div>
   );
@@ -65,7 +66,7 @@ export default function FeedbackForm({ send, uid, signInHref = '/account' }:
         </div>
       )}
       <fieldset>
-        <legend>What would you like to tell me?</legend>
+        <legend>What would you like to tell us?</legend>
         {KINDS.map((k) => (
           <label key={k.id} className="kit-radio">
             <input type="radio" name={`${id}-kind`} value={k.id} checked={kind === k.id} onChange={() => setKind(k.id)} /> {k.label}
@@ -80,11 +81,9 @@ export default function FeedbackForm({ send, uid, signInHref = '/account' }:
           aria-describedby={`${id}-hint${error ? ` ${id}-message-error` : ''}`} aria-invalid={!!error || undefined} />
       </div>
       <button type="submit" className="kit-btn kit-primary">Send</button>
-      <p role="status">
-        {status === 'sending' && 'Sending, please wait'}
-        {status === 'sent' && 'Thank you. Your message has been sent.'}
-        {status === 'error' && 'Your message could not be sent. Check your connection and try again.'}
-      </p>
+      {status === 'sending' && <p role="status">Sending, please wait</p>}
+      {status === 'sent' && <SuccessMessage>Thank you. Your message has been sent.</SuccessMessage>}
+      {status === 'error' && <ErrorMessage>Your message could not be sent. Check your connection and try again.</ErrorMessage>}
     </form>
   );
 }

@@ -53,6 +53,9 @@ main > .kit-card, main > section { margin: 24px 0; }
 .home-title { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; margin-top: 16px; }
 .home-logo { display: block; height: 112px; width: auto; border-radius: 8px; flex: none; }
 .nav-icon { flex: none; margin-right: 6px; }
+/* The app name shows in the header on every page except home, where the heading carries it */
+.site-name { color: #fff; font-family: var(--kit-display); font-weight: 700; font-size: 1.25rem; text-decoration: none; min-height: 44px; display: inline-flex; align-items: center; }
+.site-name:focus-visible { outline: 3px solid var(--kit-focus); outline-offset: 0; box-shadow: 0 0 0 6px var(--kit-ink); }
 .site-header nav { margin-left: auto; }
 .site-header ul { display: flex; flex-wrap: wrap; gap: 0 16px; list-style: none; margin: 0; padding: 0; }
 .site-header nav a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 4px; color: #fff; }

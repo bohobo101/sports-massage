@@ -49,7 +49,7 @@ The right lymphatic duct drains only the upper right side of the body. The thora
 
 **Picture this.** Two drains in a car park. A small one in the top right corner catches just one corner of the car park. A huge one takes all the rest. Both empty into the same river (the blood) near the neck.
 
-**Memory aid: Right takes a quarter, thoracic takes the rest.** The right duct gets the upper right quarter. The thoracic duct gets the lot.
+**Memory aid: Right takes a quarter, thoracic takes the rest.** The right lymphatic duct drains the upper right quarter of the body: right arm, right side of the head and chest. The thoracic duct drains everything else.
 
 **On the couch.** Picture the route next time you work up a client’s leg: lymph from the foot travels all the way up through the body to the thoracic duct, and into the blood at the base of the neck.
 
