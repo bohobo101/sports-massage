@@ -102,10 +102,10 @@ legend { font-weight: 700; margin-bottom: 8px; }
 .muscle.is-flagged { fill: #D8C9A3; stroke: var(--kit-ink); stroke-width: 5; }
 .muscle.is-selected { fill: var(--midnight-blue); stroke: var(--kit-ink); stroke-width: 3; }
 .muscle.is-selected.is-flagged { stroke-width: 5; }
-:root[data-patterns=true] .muscle.is-flagged { fill: url(#pat-dots); }
-:root[data-patterns=true] .muscle.is-selected { fill: url(#pat-stripes); }
+.muscle.is-flagged { fill: url(#pat-dots); }
+.muscle.is-selected { fill: url(#pat-stripes); }
 .key-swatch.is-flagged { fill: #D8C9A3; stroke-width: 3; }
-:root[data-patterns=true] .key-swatch.is-flagged { fill: url(#pat-dots); }
+.key-swatch.is-flagged { fill: url(#pat-dots); }
 .pat-bg-selected { fill: var(--midnight-blue); } .pat-fg-selected { fill: var(--glaze-cream); }
 .pat-bg-flag { fill: var(--parchment); } .pat-fg-flag { fill: var(--deep-cobalt); }
 .muscle:focus { outline: none; }
