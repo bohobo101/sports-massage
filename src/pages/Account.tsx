@@ -136,7 +136,7 @@ function SignIn() {
       </p>
 
       <details className="kit-details" open={linkNeedsEmail || undefined}>
-        <summary>Sign in without a password</summary>
+        <summary><span className="kit-disclosure-text">Sign in without a password</span></summary>
         <p>We’ll email you a link. Open it on this device to sign in.</p>
         <button type="button" className="kit-btn" onClick={sendLink}>Email me a sign-in link</button>
       </details>

@@ -114,9 +114,9 @@ Many joints also have a **bursa**, a small fluid-filled sac that cuts friction w
 
 **Picture this.** A sealed oil can (the capsule) with two polished marbles (cartilage-capped bone ends) rolling against each other inside, tied together with luggage straps (ligaments).
 
-**Memory aid: Ligaments link, tendons tie.** Ligaments link bone to bone. Tendons tie muscle to bone. Bursa: think of a little purse of fluid.
+**Memory aid: Ligament links bones, tendon tugs.** Ligament Links Bone to Bone: L, B, B. Tendon Tugs: the muscle tugs on the bone through its tendon. Bursa sounds like purse: a little purse of fluid.
 
-**On the couch.** A sprain is a torn or twisted ligament. A strain is an overstretched or torn muscle. You’ll treat them differently, so knowing which tissue joins what matters from day one.
+**On the couch.** A sprain is a stretched or torn ligament. A strain is a stretched or torn muscle. You’ll treat them differently, so knowing which tissue joins what matters from day one.
 
 **Simpler version (shown on "I don't understand").** A synovial joint has a capsule, fluid to oil it, smooth cartilage on the bone ends, ligaments joining bone to bone, and sometimes a bursa to cut friction.
 
@@ -167,7 +167,7 @@ The shoulder has a shallow socket, so it’s the most mobile joint. The hip has 
    - C. Bursa
    - D. Synovial fluid
 
-   Why: Ligaments link bone to bone. Tendons are the tempting wrong answer: they tie muscle to bone. A bursa cuts friction and synovial fluid oils the joint.
+   Why: Ligament Links Bone to Bone. Tendons are the tempting wrong answer: the muscle tugs on bone through them, so they join muscle to bone. A bursa cuts friction and synovial fluid oils the joint.
 
 4. Which joint is the most mobile in the body?
 
@@ -210,7 +210,7 @@ In the forearm, turning the palm up (forwards, in the anatomical position) is **
 
 **Hyperextension** means extending a joint past its normal range. It often goes with injury, especially at hinge joints like the knee and elbow.
 
-**Picture this.** Holding a bowl of soup in your upturned palm. Tip your hand over and the soup goes everywhere: prone, palm down.
+**Picture this.** Holding a bowl of soup in your upturned palm (supination). Tip your hand over and the soup goes everywhere: palm down, pronation.
 
 **Memory aid: Supinate to carry soup.** SUPination: palm up, carrying SOUP. Pronation: palm down, pouring it out.
 
@@ -236,7 +236,7 @@ In the forearm, turning the palm up (forwards, in the anatomical position) is **
    - C. Extension
    - D. Pronation
 
-   Why: Plantar flexion points the toes down. Dorsiflexion is the opposite (toes up), extension isn’t the word used at the ankle, and pronation is a forearm movement in this lesson.
+   Why: Plantar flexion points the toes down. Dorsiflexion is the opposite (toes up). Extension is the general word, but at the ankle we say plantar flexion and dorsiflexion instead, and pronation is a forearm movement in this lesson.
 
 3. Turning the palm up to hold a bowl of soup is which movement?
 
