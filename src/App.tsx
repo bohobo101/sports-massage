@@ -86,7 +86,6 @@ export default function App() {
       <UpdateBanner appName={APP_NAME} />
       <header className="site-header">
         <div className="wrap header-inner">
-          <a className="site-name" href="/"><img className="site-logo" src="/logo.png" alt="A dancer in a blue floral pattern" width="30" height="40" />{APP_NAME}</a>
           <nav aria-label="Main">
             <ul>
               {NAV.map(([href, label]) => (
