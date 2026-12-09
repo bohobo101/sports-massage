@@ -176,3 +176,6 @@ legend { font-weight: 700; margin-bottom: 8px; }
 .body-colour .colour-abs { fill: #B8AED6; }
 .body-colour .colour-obl { fill: #A9C6DA; }
 .body-colour .colour-line { fill: none; stroke-width: 1; }
+
+/* New terms in lesson text: pale highlight plus bold, so it doesn't rely on colour alone */
+mark.term { background: #FFF1B8; color: var(--deep-cobalt); font-weight: 600; padding: 0 0.15em; border-radius: 0.2em; }

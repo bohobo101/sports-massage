@@ -13,13 +13,13 @@ Three lessons. Each idea has a plain explanation, a silly picture, a memory aid 
 
 ### The ta-da pose
 
-Before we learn a single body part, we need everyone to agree on one starting pose. It’s called the anatomical position, and every description in this course starts from it.
+Before we learn a single body part, we need everyone to agree on one starting pose. It’s called the **anatomical position**, and every description in this course starts from it.
 
 Here’s how to stand in it. Stand tall and look straight ahead. Feet flat on the floor, a little apart, toes pointing forwards.
 
 Now the arms. Let them hang by your sides, then turn your palms to face forwards so your thumbs point away from your body. That’s it. You’re in the anatomical position.
 
-Why fuss about the palms? Your forearm has two bones, the radius and the ulna. Palms forwards, they lie side by side. Palms backwards, they cross over each other. Side by side is far easier to describe, so palms forwards wins.
+Why fuss about the palms? Your forearm has two bones, the **radius** and the **ulna**. Palms forwards, they lie side by side. Palms backwards, they cross over each other. Side by side is far easier to describe, so palms forwards wins.
 
 **Picture this.** A magician’s assistant bursts out of the box, still in one piece. Arms down by their sides, palms flashed out to the audience: ta-da! Now freeze them. That frozen ta-da is the anatomical position.
 
@@ -49,7 +49,7 @@ Front and back are fixed in the same way. The front of the body is still the fro
 
 Two words you’ll use on the couch every single day.
 
-Prone means lying face down. Supine means lying face up, on your back.
+**Prone** means lying face down. **Supine** means lying face up, on your back.
 
 Prone and supine only tell you how the client is lying. They don’t change any of the direction words in the next lesson. The front of the body is still the front, whichever way up it is.
 
@@ -109,13 +109,13 @@ Direction words come in opposite pairs, like socks. Learn one and you get its pa
 
 Each word tells you where something is compared with something else. So you’ll always meet them in a sentence like ‘the knee is superior to the ankle’.
 
-Anterior means towards the front. Posterior means towards the back. Your nose is anterior. Your shoulder blades are posterior.
+**Anterior** means towards the front. **Posterior** means towards the back. Your nose is anterior. Your shoulder blades are posterior.
 
-Superior means towards the head. Inferior means towards the feet. Your chin is superior to your belly button, and your belly button is inferior to your chin.
+**Superior** means towards the head. **Inferior** means towards the feet. Your chin is superior to your belly button, and your belly button is inferior to your chin.
 
-The midline is an imaginary line running straight down the middle of you, through your nose and belly button.
+The **midline** is an imaginary line running straight down the middle of you, through your nose and belly button.
 
-Medial means towards the midline. Lateral means away from it, out to the sides. Your nose is medial to your ears, and your ears are lateral to your nose.
+**Medial** means towards the midline. **Lateral** means away from it, out to the sides. Your nose is medial to your ears, and your ears are lateral to your nose.
 
 **Picture this.** Superior is Superman, always flying up at the head end. Inferior is down by the feet, where it’s a bit smelly. Posterior is your bum, round the back. Medial is a meddler, standing right in the middle of everything. Lateral is someone sidling out of the side door saying ‘see you later’.
 
@@ -127,13 +127,13 @@ Medial means towards the midline. Lateral means away from it, out to the sides. 
 
 ### Arms and legs: proximal and distal
 
-Proximal and distal are words for arms and legs.
+**Proximal** and **distal** are words for arms and legs.
 
 The trick is where you measure from: the point where the limb joins the trunk. That’s the shoulder for the arm and the hip for the leg. Not the midline. This catches lots of people out, so slow down here.
 
 Proximal means closer to where the limb joins the trunk. Distal means further away. Your elbow is proximal to your wrist. Your fingers are distal to your elbow. Your knee is distal to your hip.
 
-Each limb bone has a proximal end and a distal end too. The femur, your thigh bone, has its proximal end at the hip and its distal end at the knee.
+Each limb bone has a proximal end and a distal end too. The **femur**, your thigh bone, has its proximal end at the hip and its distal end at the knee.
 
 **Picture this.** Femur rhymes with lemur. A lemur climbs onto your lap and sits down, so it’s sitting on your femurs, your two thigh bones. Its little face is up by your hips, close to your body: proximal. Its long stripy tail dangles down towards your knees, far away: distal.
 
@@ -145,9 +145,9 @@ Each limb bone has a proximal end and a distal end too. The femur, your thigh bo
 
 ### Surface and depth, same side and other side
 
-Superficial means nearer the surface of the body. Deep means further in. Your skin is superficial to your muscles, and your bones are deep to them.
+**Superficial** means nearer the surface of the body. **Deep** means further in. Your skin is superficial to your muscles, and your bones are deep to them.
 
-Ipsilateral means on the same side of the body. Contralateral means on the opposite side. Your right hand and right foot are ipsilateral. Your right hand and left foot are contralateral.
+**Ipsilateral** means on the same side of the body. **Contralateral** means on the opposite side. Your right hand and right foot are ipsilateral. Your right hand and left foot are contralateral.
 
 **Picture this.** Superficial is the person at a party who only talks about your hair. Deep is the friend who corners you in the kitchen at 2am to discuss the meaning of life. Ipsi sounds like ‘it’s the same’. Contra is contrary, the friend who always picks the other side.
 
@@ -210,15 +210,15 @@ Sources: [OpenStax Anatomy and Physiology 2e, section 1.3 Anatomical Terminology
 
 ### The three planes
 
-A plane is an imaginary flat sheet that slices through the body. No actual slicing, I promise.
+A **plane** is an imaginary flat sheet that slices through the body. No actual slicing, I promise.
 
 There are three planes, and each one cuts you a different way.
 
-The sagittal plane slices you into a left side and a right side. The name comes from sagitta, the Latin for arrow. Picture an arrow flying front to back straight through you and you’ve got it.
+The **sagittal plane** slices you into a left side and a right side. The name comes from sagitta, the Latin for arrow. Picture an arrow flying front to back straight through you and you’ve got it.
 
-The frontal plane, also called the coronal plane, slices you into a front half and a back half.
+The **frontal plane**, also called the **coronal plane**, slices you into a front half and a back half.
 
-The transverse plane slices straight across, into a top half and a bottom half. You may also hear it called the horizontal plane.
+The **transverse plane** slices straight across, into a top half and a bottom half. You may also hear it called the **horizontal plane**.
 
 **Picture this.** Sagittal: an archer fires an arrow in at your nose and out of the back of your head. Frontal: you walk face first into a glass door. Transverse: a magician saws you in half, top from bottom.
 
@@ -234,15 +234,15 @@ Transverse: a magician’s saw splits you into top and bottom.
 
 Here’s the trick. A movement belongs to a plane when the body part moves along that flat sheet, staying parallel to it.
 
-Sagittal plane: flexion and extension, the forwards and backwards movements. Think of bending the elbow, kicking a football, nodding yes or touching your toes.
+Sagittal plane: **flexion** and **extension**, the forwards and backwards movements. Think of bending the elbow, kicking a football, nodding yes or touching your toes.
 
 Flexion usually bends a joint, making the angle between the bones smaller. Extension straightens it again.
 
-Frontal plane: abduction and adduction, the side-to-side movements. Think of lifting your arm out to the side, doing a star jump, or bending sideways to pick up a shopping bag.
+Frontal plane: **abduction** and **adduction**, the side-to-side movements. Think of lifting your arm out to the side, doing a star jump, or bending sideways to pick up a shopping bag.
 
 Abduction takes a limb away from the midline. Adduction brings it back in.
 
-Transverse plane: rotation, the twisting movements. Think of shaking your head no, or twisting round to look behind you.
+Transverse plane: **rotation**, the twisting movements. Think of shaking your head no, or twisting round to look behind you.
 
 **Picture this.** Sagittal: you’re walking down a very narrow corridor. Anything you can do without bashing the walls (walking, kicking, nodding, bowing) is sagittal. Frontal: you’re squashed flat against that glass door. Anything you can do while staying pressed to the glass (star jumps, side bends) is frontal. Transverse: you’re standing in a hula hoop. Anything that twists you round inside the hoop is transverse.
 

@@ -5,6 +5,11 @@ import { recordQuiz, updateExplanation, useLearning, type Vote } from '../lesson
 import type { Lesson, Section } from '../lessons/types';
 import { APP_NAME } from '../config';
 
+/** New terms are written as **term** in lesson text and shown highlighted the first time they appear. */
+export function withTerms(text: string) {
+  return text.split(/\*\*(.+?)\*\*/).map((part, i) => (i % 2 ? <mark key={i} className="term">{part}</mark> : part));
+}
+
 /** Route target for /lessons/<id>. Reads the id from the address so the page stays a plain component. */
 export function LessonRoute() {
   const id = normalise(usePath()).replace(/^\/lessons\//, '');
@@ -78,7 +83,7 @@ function ExplanationFeedback({ section }: { section: Section }) {
         <div className="explain-pair">
           <section className="kit-card original" aria-label="Original explanation">
             <h4>Original</h4>
-            {section.paragraphs.map((p) => <p key={p}>{p}</p>)}
+            {section.paragraphs.map((p) => <p key={p}>{withTerms(p)}</p>)}
           </section>
           <section className="kit-card simpler" aria-labelledby={`${section.id}-simpler`}>
             <h4 id={`${section.id}-simpler`}>A simpler explanation</h4>
@@ -175,7 +180,7 @@ export function LessonView({ lesson }: { lesson: Lesson }) {
       {lesson.sections.map((s) => (
         <section key={s.id} className="lesson-section" aria-labelledby={`${s.id}-h`}>
           <h2 id={`${s.id}-h`}>{s.heading}</h2>
-          {s.paragraphs.map((p) => <p key={p}>{p}</p>)}
+          {s.paragraphs.map((p) => <p key={p}>{withTerms(p)}</p>)}
           {s.picture && (
             <div className="kit-card memory-aid">
               <h3 id={`${s.id}-pic`}><LabelIcon name="picture" />Picture this</h3>

@@ -45,6 +45,16 @@ describe('spaced repetition', () => {
 });
 
 describe('lesson content', () => {
+  it('marks new terms with matched ** pairs', () => {
+    for (const l of LESSONS) for (const s of l.sections) for (const p of s.paragraphs) expect(p.split('**').length % 2, `${s.id}: ${p}`).toBe(1);
+  });
+
+  it('shows marked terms highlighted', () => {
+    navigate('/lessons/m1-l1-anatomical-position');
+    render(<App />);
+    expect(screen.getAllByText('anatomical position', { selector: 'mark.term' }).length).toBeGreaterThan(0);
+  });
+
   it('has the Module 1 and 5 to 9 lessons, each with a check and sources', () => {
     expect(LESSONS.filter((l) => l.module === 1).map((l) => l.code)).toEqual(['1.1', '1.2', '1.3']);
     expect(LESSONS.filter((l) => l.module === 5).map((l) => l.code)).toEqual(['5.1', '5.2', '5.3', '5.4']);
