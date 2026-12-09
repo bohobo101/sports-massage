@@ -57,6 +57,7 @@ describe('lesson content', () => {
 
   it('has the Module 1 and 5 to 9 lessons, each with a check and sources', () => {
     expect(LESSONS.filter((l) => l.module === 1).map((l) => l.code)).toEqual(['1.1', '1.2', '1.3']);
+    expect(LESSONS.filter((l) => l.module === 2).map((l) => l.code)).toEqual(['2.1', '2.2', '2.3']);
     expect(LESSONS.filter((l) => l.module === 5).map((l) => l.code)).toEqual(['5.1', '5.2', '5.3', '5.4']);
     expect(LESSONS.filter((l) => l.module === 6).map((l) => l.code)).toEqual(['6.1', '6.2', '6.3', '6.4']);
     expect(LESSONS.filter((l) => l.module === 7).map((l) => l.code)).toEqual(['7.1', '7.2', '7.3']);
