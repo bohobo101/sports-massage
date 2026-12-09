@@ -58,7 +58,7 @@ Module 5 became the muscular system map, so the nervous system moved to Module 6
 |---|---|---|---|
 | 16 | Inflammation and healing | Inflammation; how soft tissue heals; PEACE and LOVE | Written (app format) |
 | 17 | Common sports injuries | Muscle strains; ligament sprains and the rolled ankle; tendinopathy; DOMS | Written (app format) |
-| 18 | Assessment and clinical reasoning | Observation, palpation, client history, red flags | Not started |
+| 18 | Assessment and clinical reasoning | Consultation and SOAP notes; active, passive and resisted testing; red flags | Written (app format) |
 
 ## Phase 5: Treatment application (Modules 19 to 20)
 
