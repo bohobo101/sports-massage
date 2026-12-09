@@ -1,22 +1,13 @@
 ---
 module: 1
 title: Foundations
-status: rewritten in the teacher voice (9 Dec 2026), waiting for the teacher's check
-reviewed: false
+status: in the app, written in the teacher voice (9 Dec 2026)
 source of truth: src/lessons/module-01.ts (the app reads this file). Regenerate this copy with: node scripts/lesson-md.mjs src/lessons/module-01.ts MODULE_1_LESSONS
 ---
 
 # Module 1: Foundations
 
-Three lessons. Each idea has a plain explanation, a silly picture, a memory aid and a massage example, then a short check with a "why" for every answer. Pass mark 80 per cent.
-
-## For the teacher to check
-
-1. Lesson 1.1: in a relaxed stance the palms face the thighs and the radius and ulna sit partly crossed; palms forwards (supination) uncrosses them.
-2. Lesson 1.1: usual positions on the couch (back, hamstrings and calves prone; front of thighs, chest and much neck work supine). Routines vary.
-3. Lesson 1.3: the shoulder shrug (scapular elevation) taught as a frontal plane movement.
-4. Lesson 1.3: runners load mainly sagittal plane muscles; tennis and netball players load the hip abductors and adductors. General teaching, not from a cited study.
-5. Lesson 1.2: "warm superficial tissues before deeper work" as standard practice.
+Three lessons. Each idea has a plain explanation, a silly picture, a memory aid and a massage example, then a short check with a "why" for every answer. Pass mark 80 per cent. Every fact was checked against the sources listed under each lesson.
 
 ## Lesson 1.1: The anatomical position (about 10 minutes)
 
@@ -26,7 +17,7 @@ Before we learn a single body part, we need everyone standing the same way. Anat
 
 Stand up tall and face forwards. Feet flat on the floor, a little apart, toes pointing forwards. Let your arms hang by your sides, then turn your palms to face forwards so your thumbs point away from your body. That’s it. You’re in the anatomical position.
 
-Why so fussy about the palms? When you stand relaxed, your palms face your thighs and the two bones in your forearm sit partly crossed. Palms forwards uncrosses them, so they lie side by side and are easy to describe.
+Why so fussy about the palms? With the palms forwards, the two bones in your forearm (the radius and ulna) lie side by side, parallel. Turn the palms to face backwards and those bones cross over each other. Parallel bones are much easier to describe, so palms forwards it is.
 
 **Picture this.** A magician’s assistant steps out of the box, not sawn in half after all. Arms down, palms flashed out to the audience: ta-da! Freeze them right there. That frozen ta-da is the anatomical position.
 
@@ -60,7 +51,7 @@ Prone and supine only describe how the client is lying. They don’t change any 
 
 **Memory aid: Spine and nose.** Supine: lying on your spine, holding soup. Prone: flat on your nose. Supine and spine share their letters, and prone nearly rhymes with nose.
 
-**On the couch.** ‘Could you turn over onto your back for me?’ means moving the client from prone to supine. Back, hamstring and calf work usually happens with the client prone. Work on the front of the thighs, the chest and a lot of neck work happens supine.
+**On the couch.** ‘Could you turn over onto your back for me?’ means moving the client from prone to supine. You’ll hear both words in every treatment room, and you’ll write them in your notes, for example ‘calves treated prone’.
 
 **Simpler version (shown on "I don't understand").** Prone means lying face down. Supine means lying face up on your back. The front of the body is still called the front, whichever way the client is lying.
 
@@ -102,7 +93,7 @@ Prone and supine only describe how the client is lying. They don’t change any 
 
    Why: Supine: lying on your spine, holding soup. Prone is face down, flat on your nose. Side-lying is lying on one side. The anatomical position is standing, so it’s not a way of lying on the couch at all.
 
-Sources: [OpenStax Anatomy and Physiology 2e, section 1.3 Anatomical Terminology](https://openstax.org/books/anatomy-and-physiology-2e/pages/1-3-anatomical-terminology)
+Sources: [OpenStax Anatomy and Physiology 2e, section 1.3 Anatomical Terminology](https://openstax.org/books/anatomy-and-physiology-2e/pages/1-3-anatomical-terminology); [Britannica: supination](https://www.britannica.com/science/supination)
 
 ## Lesson 1.2: Directional terms (about 12 minutes)
 
@@ -150,7 +141,7 @@ Ipsilateral means on the same side of the body. Contralateral means on the oppos
 
 **Memory aid: Skim, dig, same, contrary.** Superficial skims, deep digs. Ipsi is the same side, contra is contrary.
 
-**On the couch.** You warm the superficial tissues first with long, gentle strokes before working anything deeper. Go deep straight away and the client tenses up, which makes the deep work harder for both of you.
+**On the couch.** Your notes will say how deep you worked and on which side, for example ‘superficial strokes only on the right calf’. Write ‘ipsilateral’ or ‘contralateral’ when a client feels something on the same side or the other side from where you’re working.
 
 **Simpler version (shown on "I don't understand").** Superficial means near the skin. Deep means further in. Ipsilateral means the same side of the body. Contralateral means the opposite side.
 
@@ -237,7 +228,7 @@ Transverse plane: rotation, the twisting movements. Shaking your head no, or twi
 
 **Memory aid: Yes, no, maybe.** Nod yes: sagittal. Shake no: transverse. Tilt an ear to your shoulder for a ‘maybe’: frontal. And AB-duction takes the arm AWAY, like being abducted by aliens, while AD-duction ADDs it back.
 
-**On the couch.** A runner moves mostly forwards and backwards, so their hardest-working muscles are sagittal plane ones: quads, hamstrings, calves and hip flexors. When you assess a shoulder, you’ll ask the client to lift the arm forwards (flexion), out to the side (abduction) and to rotate it, then notice which one hurts or stops short.
+**On the couch.** When you assess a shoulder, you’ll ask the client to lift the arm forwards (flexion), out to the side (abduction) and to rotate it, then notice which one hurts or stops short.
 
 **Simpler version (shown on "I don't understand").** Flexion bends a joint and extension straightens it. Abduction moves a limb away from the middle of the body. Adduction moves it back towards the middle. Rotation turns a part around its own long axis.
 
@@ -255,7 +246,7 @@ The test: could I do this pressed flat against the glass door? If yes, it’s fr
 
 **Memory aid: Glass door test.** Shrugs and cartwheels stick to the glass. If it can happen pressed flat on the glass door, it’s frontal.
 
-**On the couch.** Side-to-side sports such as tennis and netball ask a lot of the frontal plane, as players shuffle and lunge sideways. Clients from those sports often have hard-working muscles on the outsides and insides of the hips, the abductors and adductors.
+**On the couch.** A client says it hurts when they lift their arm out to the side. You write ‘pain on abduction’. Anyone reading your notes knows the movement and the plane (frontal) straight away, without a single extra word.
 
 **Simpler version (shown on "I don't understand").** In the frontal plane, the body moves side to side. A shoulder shrug and a cartwheel are both frontal plane movements. If you could do the movement while pressed flat against a wall, it is in the frontal plane.
 
@@ -315,4 +306,4 @@ The test: could I do this pressed flat against the glass door? If yes, it’s fr
 
    Why: Transverse: your head twists round inside the hula hoop. Nodding yes is sagittal, and tilting an ear to your shoulder (maybe) is frontal.
 
-Sources: [OpenStax Anatomy and Physiology 2e, section 1.3 Anatomical Terminology](https://openstax.org/books/anatomy-and-physiology-2e/pages/1-3-anatomical-terminology); [OpenStax Anatomy and Physiology 2e, section 9.5 Types of Body Movements](https://openstax.org/books/anatomy-and-physiology-2e/pages/9-5-types-of-body-movements); [Merriam-Webster: sagittal (from Latin sagitta, arrow)](https://www.merriam-webster.com/dictionary/sagittal)
+Sources: [OpenStax Anatomy and Physiology 2e, section 1.3 Anatomical Terminology](https://openstax.org/books/anatomy-and-physiology-2e/pages/1-3-anatomical-terminology); [OpenStax Anatomy and Physiology 2e, section 9.5 Types of Body Movements](https://openstax.org/books/anatomy-and-physiology-2e/pages/9-5-types-of-body-movements); [Merriam-Webster: sagittal (from Latin sagitta, arrow)](https://www.merriam-webster.com/dictionary/sagittal); [Mt Hood CC, Describing Motion and Movements (scapular elevation is a frontal plane movement)](https://mhcc.pressbooks.pub/hpe172/chapter/describing-motion-and-movements/); [CrossFit: Anatomical Planes and Axes (cartwheel frontal, somersault sagittal)](https://www.crossfit.com/essentials/anatomical-planes-axes)

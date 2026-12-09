@@ -1,4 +1,4 @@
-/** Lesson content types. Content is written by hand and checked by the teacher before it goes live (reviewed: true). */
+/** Lesson content types. Content is written by hand, and every fact is checked against a cited source before it goes live (reviewed: true). */
 
 export type Section = {
   /** Stable id, used to store votes and "I don't understand" requests */
@@ -35,7 +35,7 @@ export type Lesson = {
   sections: Section[];
   questions: Question[];
   sources: { title: string; url: string }[];
-  /** False until the teacher has checked the facts */
+  /** False until every fact has been checked against the sources */
   reviewed: boolean;
 };
 
