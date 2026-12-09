@@ -65,6 +65,19 @@ export default function BodyMap({ title: frontTitle = 'Front of the body, simpli
           <path className="body-detail-fill" d="M262 240 L240 244 C236 256 234 270 238 278 C242 288 256 290 262 280 C268 270 266 252 262 240 Z" />
           <path className="body-detail-fill" d="M38 252 C30 248 24 244 20 236 C26 232 34 238 40 246 Z" />
           <path className="body-detail-fill" d="M262 252 C270 248 276 244 280 236 C274 232 266 238 260 246 Z" />
+          {/* Muscle-chart colours for the front (decoration only, not tappable, no facts yet) */}
+          {view === 'front' && (
+            <g aria-hidden="true" className="body-colour">
+              <path className="colour-pec" d="M150 116 C132 106 110 112 104 136 C102 148 110 160 128 162 C138 162 146 152 150 140 Z" />
+              <path className="colour-pec" d="M 150 116 C 168 106 190 112 196 136 C 198 148 190 160 172 162 C 162 162 154 152 150 140Z" />
+              <path className="colour-delt" d="M106 118 C94 124 84 140 84 162 C86 176 96 180 104 170 C110 156 114 138 106 118 Z" />
+              <path className="colour-delt" d="M 194 118 C 206 124 216 140 216 162 C 214 176 204 180 196 170 C 190 156 186 138 194 118Z" />
+              <path className="colour-obl" d="M124 166 C116 176 114 200 116 224 C124 230 132 228 134 222 L134 170 Z" />
+              <path className="colour-obl" d="M 176 166 C 184 176 186 200 184 224 C 176 230 168 228 166 222 L 166 170Z" />
+              <path className="colour-abs" d="M134 170 C138 164 162 164 166 170 L168 226 C160 232 140 232 132 226 Z" />
+              <path className="colour-line" d="M150 170 L150 230 M132 196 L168 196 M132 212 L168 212" />
+            </g>
+          )}
           {view === 'front' ? (
             <g className="body-detail">
               {/* Face */}
@@ -72,9 +85,6 @@ export default function BodyMap({ title: frontTitle = 'Front of the body, simpli
               <circle cx="160" cy="40" r="2.5" className="body-dot" />
               <path d="M150 46 L147 56 L153 56" />
               <path d="M141 64 Q150 70 159 64" />
-              {/* Chest (pectoral outline, decoration) */}
-              <path d="M150 118 C132 108 112 116 110 140 C124 148 142 144 150 134" />
-              <path d="M150 118 C168 108 188 116 190 140 C176 148 158 144 150 134" />
             </g>
           ) : (
             <g className="body-detail">

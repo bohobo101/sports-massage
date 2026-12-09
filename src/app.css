@@ -157,3 +157,10 @@ legend { font-weight: 700; margin-bottom: 8px; }
 .body-detail .body-dot { fill: var(--kit-ink); stroke: none; }
 .body-detail .body-detail-fill { fill: #E6DCC6; stroke: var(--tissue-bone); stroke-width: 1.5; }
 .body-detail .body-spine { stroke-dasharray: 4 6; }
+
+.body-colour path { stroke: var(--tissue-bone); stroke-width: 1.5; stroke-linejoin: round; }
+.body-colour .colour-pec { fill: #A9C4A0; }
+.body-colour .colour-delt { fill: #D9A48C; }
+.body-colour .colour-abs { fill: #B8AED6; }
+.body-colour .colour-obl { fill: #A9C6DA; }
+.body-colour .colour-line { fill: none; stroke-width: 1; }
