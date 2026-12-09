@@ -5,8 +5,12 @@ export type Section = {
   id: string;
   heading: string;
   paragraphs: string[];
-  /** A short rhyme, mnemonic or picture to remember the hard part */
+  /** A silly picture to hold in your head */
+  picture?: string;
+  /** A short rhyme or mnemonic to remember the hard part */
   memoryAid?: { title: string; text: string };
+  /** How this shows up on the massage couch */
+  onTheCouch?: string;
   /** Shown beside the original when the learner presses "I don't understand" */
   simpler: string;
 };

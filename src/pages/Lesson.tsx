@@ -158,11 +158,23 @@ export function LessonView({ lesson }: { lesson: Lesson }) {
         <section key={s.id} className="lesson-section" aria-labelledby={`${s.id}-h`}>
           <h2 id={`${s.id}-h`}>{s.heading}</h2>
           {s.paragraphs.map((p) => <p key={p}>{p}</p>)}
+          {s.picture && (
+            <div className="kit-card memory-aid">
+              <h3 id={`${s.id}-pic`}>Picture this</h3>
+              <p>{s.picture}</p>
+            </div>
+          )}
           {s.memoryAid && (
-            <aside className="kit-card memory-aid" aria-label="Memory aid">
-              <h3>Memory aid: {s.memoryAid.title}</h3>
+            <aside className="kit-card memory-aid" aria-labelledby={`${s.id}-aid`}>
+              <h3 id={`${s.id}-aid`}>Memory aid: {s.memoryAid.title}</h3>
               <p>{s.memoryAid.text}</p>
             </aside>
+          )}
+          {s.onTheCouch && (
+            <div className="kit-card memory-aid">
+              <h3 id={`${s.id}-couch`}>On the couch</h3>
+              <p>{s.onTheCouch}</p>
+            </div>
           )}
           <ExplanationFeedback section={s} />
         </section>
