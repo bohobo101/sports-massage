@@ -8,6 +8,7 @@ import { State } from 'ts-fsrs';
 import { dueQuestionIds } from '../src/lessons/review';
 import { LESSONS, lessonById, passed } from '../src/lessons';
 import { readLearning, resetLearningCache } from '../src/lessons/store';
+import { nextLessonAfter } from '../src/pages/Lesson';
 
 window.scrollTo = () => {};
 const DAY = 86_400_000;
@@ -151,8 +152,42 @@ describe('lesson pages', () => {
       fireEvent.click(container.querySelector(`input[name="${q.id}"][value="${pick}"]`)!);
     });
     fireEvent.click(screen.getByRole('button', { name: 'Check my answers' }));
-    expect(screen.getByText(/You got 4 out of 5 right/)).toBeTruthy();
+    expect(screen.getAllByText(/You got 4 out of 5 right/).length).toBeGreaterThan(0);
     expect(readLearning().quizzes[lesson.id].passed).toBe(true);
     expect(readLearning().cards[lesson.questions[0].id].state).toBe(State.Learning);
+  });
+
+  it('shows one retest button, a Next part link and a score bar after a check', () => {
+    const { container } = render(<App />);
+    const lesson = lessonById(LESSONS[1].id)!;
+    act(() => navigate(`/lessons/${lesson.id}`));
+    lesson.questions.forEach((q, i) => {
+      const pick = i === 0 ? (q.answer === 0 ? 1 : 0) : q.answer;
+      fireEvent.click(container.querySelector(`input[name="${q.id}"][value="${pick}"]`)!);
+    });
+    fireEvent.click(screen.getByRole('button', { name: 'Check my answers' }));
+    expect(screen.queryByRole('button', { name: 'Test me again' })).toBeNull();
+    expect(screen.queryByRole('button', { name: 'Try the check again' })).toBeNull();
+    expect(screen.getByRole('button', { name: 'Take the test again' })).toBeTruthy();
+    expect(screen.getByRole('link', { name: 'Next part' }).getAttribute('href')).toBe(`/lessons/${LESSONS[2].id}`);
+    const bar = document.querySelector('.score-bar') as HTMLElement;
+    expect(bar.getAttribute('role')).toBe('status');
+    expect(bar.textContent).toContain('You got 4 out of 5 right');
+  });
+
+  it('congratulates a full score in the score bar', () => {
+    const { container } = render(<App />);
+    const lesson = lessonById(LESSONS[1].id)!;
+    act(() => navigate(`/lessons/${lesson.id}`));
+    lesson.questions.forEach((q) => {
+      fireEvent.click(container.querySelector(`input[name="${q.id}"][value="${q.answer}"]`)!);
+    });
+    fireEvent.click(screen.getByRole('button', { name: 'Check my answers' }));
+    expect((document.querySelector('.score-bar') as HTMLElement).textContent).toContain('Congratulations! You got 5 out of 5 right.');
+  });
+
+  it('has no next part after the last lesson', () => {
+    expect(nextLessonAfter(LESSONS[LESSONS.length - 1])).toBeUndefined();
+    expect(nextLessonAfter(LESSONS[0])?.id).toBe(LESSONS[1].id);
   });
 });

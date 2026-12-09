@@ -11,6 +11,12 @@ export function withTerms(text: string) {
   return text.split(/\*\*(.+?)\*\*/).map((part, i) => (i % 2 ? <mark key={i} className="term">{part}</mark> : part));
 }
 
+/** The lesson that follows this one in the course, or undefined after the last lesson. */
+export function nextLessonAfter(lesson: Lesson): Lesson | undefined {
+  const i = LESSONS.findIndex((l) => l.id === lesson.id);
+  return i >= 0 ? LESSONS[i + 1] : undefined;
+}
+
 /** Route target for /lessons/<id>. Reads the id from the address so the page stays a plain component. */
 export function LessonRoute() {
   const id = normalise(usePath()).replace(/^\/lessons\//, '');
@@ -121,13 +127,6 @@ function Check({ lesson }: { lesson: Lesson }) {
       active.map((q, i) => ({ questionId: q.id, correct: checked[i] })));
   };
 
-  const retry = () => {
-    setActive(lesson.questions);
-    setAnswers(lesson.questions.map(() => undefined));
-    setResult(null);
-    setMissing(0);
-  };
-
   const testAgain = () => {
     if (!result) return;
     const missedIds = active.filter((_, i) => !result.checked[i]).map((q) => q.id);
@@ -143,8 +142,9 @@ function Check({ lesson }: { lesson: Lesson }) {
 
   if (result) {
     const didPass = passed(result.score, total);
+    const nextLesson = nextLessonAfter(lesson);
     return (
-      <div aria-live="polite">
+      <div aria-live="polite" className="check-result">
         <h3>Your result</h3>
         <p><strong>You got {result.score} out of {total} right.</strong> {didPass ? 'You passed this check.' : `The pass mark is ${Math.round(PASS_MARK * 100)} per cent. Not yet, so revise the questions you missed and try again.`}</p>
         {didPass && <p>Well done, you!</p>}
@@ -161,8 +161,15 @@ function Check({ lesson }: { lesson: Lesson }) {
         </ol>
         <div className="actions">
           {!didPass && <a className="vote-btn" href="/review">Revise missed questions</a>}
-          <button type="button" className="vote-btn" onClick={testAgain}>Test me again</button>
-          <button type="button" className="vote-btn" onClick={retry}>Try the check again</button>
+          <button type="button" className="vote-btn" onClick={testAgain}>Take the test again</button>
+          {nextLesson
+            ? <a className="vote-btn" href={`/lessons/${nextLesson.id}`}>Next part</a>
+            : <a className="vote-btn" href="/lessons">Back to lessons</a>}
+        </div>
+        <div className="score-bar" role="status">
+          {didPass
+            ? <p><strong>Congratulations!</strong> You got {result.score} out of {total} right.</p>
+            : <p>You got {result.score} out of {total} right. The pass mark is {Math.round(PASS_MARK * 100)} per cent.</p>}
         </div>
       </div>
     );
