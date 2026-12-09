@@ -133,6 +133,7 @@ legend { font-weight: 700; margin-bottom: 8px; }
 .flag-chip { display: inline-block; width: 24px; height: 16px; border: 3px solid var(--kit-ink); border-radius: 4px; background: radial-gradient(var(--deep-cobalt) 30%, transparent 32%) 0 0 / 6px 6px, var(--parchment); }
 .unreviewed { font-style: italic; }
 .sources a { overflow-wrap: anywhere; }
+.sources-heading { font-size: 1rem; font-weight: 600; margin-top: 2rem; }
 
 /* Lessons: votes, simpler explanation, quiz and review (PLAYBOOK section 15). Targets 44px or more. */
 .lesson-list { list-style: none; padding: 0; margin: 0; }
@@ -141,6 +142,11 @@ legend { font-weight: 700; margin-bottom: 8px; }
 .lesson-section { margin: 32px 0; }
 .memory-aid { border-left: 6px solid var(--kit-accent); }
 .memory-aid h3 { margin-top: 0; }
+.label-disc { display: inline-flex; align-items: center; justify-content: center; width: 2.4em; height: 2.4em; margin-right: 0.5em; border-radius: 50%; vertical-align: middle; flex: none; color: #1d2b3a; line-height: 0; }
+.label-disc svg { width: 1.4em; height: 1.4em; display: block; }
+.label-disc-picture { background: #cfe8f5; }
+.label-disc-memory { background: #fbe0cc; }
+.label-disc-couch { background: #d5f0dc; }
 .vote-row, .understand-row, .actions { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; margin: 12px 0; }
 .vote-btn { min-height: 44px; min-width: 44px; padding: 8px 16px; font: inherit; color: var(--kit-ink); background: var(--glaze-cream); border: 2px solid var(--kit-ink); border-radius: 8px; cursor: pointer; text-decoration: none; display: inline-flex; align-items: center; gap: 6px; }
 .vote-btn[aria-pressed="true"] { background: var(--kit-ink); color: var(--glaze-cream); }

@@ -37,26 +37,26 @@ Module 5 became the muscular system map, so the nervous system moved to Module 6
 |---|---|---|---|
 | 5 | Muscular system map | Neck, shoulders and arms; the trunk; hips and thighs; the lower leg | Done (app format) |
 | 6 | Nervous system | Nerve cells; the spinal cord and spinal nerves; sensation and pain; reflexes and autopilot | Done (app format) |
-| 7 | Cardiovascular system | The heart; arteries, veins and capillaries; getting blood home (muscle pump, varicose veins, DVT) | Written (app format) |
-| 8 | Lymphatic system | The body's drains; nodes, filters and swelling (swollen glands, lymphoedema) | Written (app format) |
-| 9 | Respiratory system | Lungs, breathing muscles, breathing and relaxation | Not started |
-| 10 | Skin and fascia | Skin layers, fascia, tissue glide | Not started |
+| 7 | Cardiovascular system | The heart; arteries, veins and capillaries; getting blood home (muscle pump, varicose veins, DVT) | Done (app format) |
+| 8 | Lymphatic system | The body's drains; nodes, filters and swelling (swollen glands, lymphoedema) | Done (app format) |
+| 9 | Respiratory system | Airways and lungs; the breathing muscles | Written (app format) |
+| 10 | Skin and fascia | The layers of the skin; what skin feels and does; fascia and tissue glide | Written (app format) |
 
 ## Phase 3: Functional biomechanics (Modules 11 to 15)
 
 | Module | Title | Planned lessons | Status |
 |---|---|---|---|
-| 11 | The spine | Curves, discs, spinal muscles | Not started |
-| 12 | Shoulder and upper limb | Shoulder girdle, rotator cuff, elbow, wrist, hand | Not started |
-| 13 | Hip and pelvis | Hip joint, pelvic muscles, sacroiliac joint | Not started |
-| 14 | Knee and ankle | Knee and ankle joints, ligaments, the ankle's special movements | Not started |
-| 15 | Movement and gait | Walking, running, posture | Not started |
+| 11 | The spine | The building blocks: vertebrae; curves, discs and ligaments; the muscles that hold you up | Written (app format) |
+| 12 | Shoulder and upper limb | The shoulder girdle; the shoulder joint and rotator cuff; elbow, forearm, wrist and hand | Written (app format) |
+| 13 | Hip and pelvis | The pelvic girdle; the hip joint; muscles of the hip | Written (app format) |
+| 14 | Knee and ankle | The knee joint; muscles that move the knee; ankle and foot | Written (app format) |
+| 15 | Movement and gait | Posture; the walking cycle; running and muscle patterns | Written (app format) |
 
 ## Phase 4: Pathology and assessment (Modules 16 to 18)
 
 | Module | Title | Planned lessons | Status |
 |---|---|---|---|
-| 16 | Inflammation and healing | Acute and chronic changes, tissue repair | Not started |
+| 16 | Inflammation and healing | Inflammation; how soft tissue heals; PEACE and LOVE | Written (app format) |
 | 17 | Common sports injuries | Strains, sprains, tendinopathy, muscle soreness | Not started |
 | 18 | Assessment and clinical reasoning | Observation, palpation, client history, red flags | Not started |
 

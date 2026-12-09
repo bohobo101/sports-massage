@@ -243,7 +243,7 @@ It’s the main hip flexor: it lifts the thigh forwards and raises the knee.
 
 **Picture this.** A toy soldier marching past Buckingham Palace, knees up high, one, two, one, two. Every knee lift is iliopsoas. And our lemur from Module 1 is still sitting on your femurs, getting a bumpy ride.
 
-**Memory aid: Silent P, knees up.** Psoas has a silent P, like a psychic. Iliopsoas lifts the knee: march, soldier, march.
+**Memory aid: Silent P, knees up.** Psoas has a silent P, like psychic, so say “SO-as”. Iliopsoas is the marching muscle: it lifts the knee, march, soldier, march.
 
 **On the couch.** It lies deep inside the abdomen and pelvis, so it’s not a muscle you just press into. Your teacher will show you if and how to work near it. For now, know that ‘hip flexor’ in a client’s story usually means iliopsoas.
 
@@ -356,7 +356,7 @@ It’s the main muscle that lifts the foot up towards the shin (dorsiflexion). I
 
 **Picture this.** You’re stuck in a painfully slow queue, tapping your foot impatiently: toes up, toes down, toes up. Every ‘toes up’ is tibialis anterior.
 
-**Memory aid: Toe tapper.** Tibialis anterior: front of the shin, lifts the toes to tap in the queue.
+**Memory aid: Toe tapper.** Tibialis anterior sits at the front of the shin and pulls the front of the foot up, like tapping your toes while stuck in a queue.
 
 **On the couch.** Here’s the trick for finding any muscle: ask it to do its job. With the client supine, ask them to pull their toes up towards their nose against your hand. Tibialis anterior firms up on the outer side of the shin bone.
 
@@ -372,7 +372,7 @@ Both join the Achilles tendon (also called the calcaneal tendon), which fixes on
 
 **Picture this.** Gastrocnemius is a big chicken drumstick on show at the back of your leg. Soleus is the flat plate it’s sitting on. Both pour into one rope, the Achilles tendon, which yanks your heel up so you can reach the top shelf.
 
-**Memory aid: Belly on show, soleus below.** Gastrocnemius is the belly of the leg, on show. Soleus lies flat below. Both pull the Achilles to point the toes.
+**Memory aid: Belly on show, soleus below.** Gastrocnemius means belly of the leg: the bulge on show. Soleus is named after the sole, a flat fish, and lies flat underneath. Both pull on the Achilles to point the toes.
 
 **On the couch.** Here’s the trick for finding any muscle: ask it to do its job. With the client prone, ask them to press the ball of the foot into your hand, like pressing a car pedal. The calf tightens and you can trace it down into the Achilles tendon.
 

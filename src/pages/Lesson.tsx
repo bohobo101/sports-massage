@@ -1,8 +1,9 @@
 import { useState, type FormEvent } from 'react';
 import { usePath, normalise } from '../router';
-import { lessonById, passed, PASS_MARK } from '../lessons';
+import { LESSONS, lessonById, passed, PASS_MARK } from '../lessons';
+import { buildRetest } from '../lessons/retest';
 import { recordQuiz, updateExplanation, useLearning, type Vote } from '../lessons/store';
-import type { Lesson, Section } from '../lessons/types';
+import type { Lesson, Question, Section } from '../lessons/types';
 import { APP_NAME } from '../config';
 
 /** Route target for /lessons/<id>. Reads the id from the address so the page stays a plain component. */
@@ -14,6 +15,24 @@ export function LessonRoute() {
 }
 
 export const lessonTitle = (lesson: Lesson) => `${lesson.code} ${lesson.title} | ${APP_NAME}`;
+
+/** Small line glyphs inside pastel discs, in the spirit of the Open Peeps circles. Drawn for this app, so no licence applies. Decorative: the label says what they mean. */
+const ICON_PATHS = {
+  // Beach: sun, palm tree and sand line
+  picture: 'M19.5 6.5a2.5 2.5 0 1 1-5 0a2.5 2.5 0 1 1 5 0 M8.5 21C9.5 16.5 10.3 13 11 9.5 M11 9.5C8.8 7.6 6.2 7.8 4.2 9.2 M11 9.5C12.9 7.7 15.5 7.8 17.3 9.6 M11 9.5C10.4 6.8 10.9 4.7 12.6 3.4 M11 9.5C9.2 8.4 7.9 6.2 8.5 3.9 M2.5 21.5h19',
+  memory: 'M12 3a6 6 0 0 0-3 11.2V17h6v-2.8A6 6 0 0 0 12 3z M9 21h6',
+  couch: 'M4 11V8a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v3 M2 11h20v5H2z M4 16v3 M20 16v3',
+} as const;
+
+function LabelIcon({ name }: { name: keyof typeof ICON_PATHS }) {
+  return (
+    <span className={`label-disc label-disc-${name}`} aria-hidden="true">
+      <svg viewBox="0 0 24 24" width="16" height="16" focusable="false">
+        <path d={ICON_PATHS[name]} fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" />
+      </svg>
+    </span>
+  );
+}
 
 function ExplanationFeedback({ section }: { section: Section }) {
   const { explanations } = useLearning();
@@ -76,6 +95,8 @@ function ExplanationFeedback({ section }: { section: Section }) {
 function Check({ lesson }: { lesson: Lesson }) {
   const { quizzes } = useLearning();
   const saved = quizzes[lesson.id];
+  /** The questions on the screen: the lesson's own check, or a "Test me again" retest */
+  const [active, setActive] = useState<Question[]>(() => lesson.questions);
   const [answers, setAnswers] = useState<(number | undefined)[]>(() => lesson.questions.map(() => undefined));
   const [result, setResult] = useState<{ score: number; checked: boolean[] } | null>(null);
   const [missing, setMissing] = useState(0);
@@ -87,16 +108,33 @@ function Check({ lesson }: { lesson: Lesson }) {
     const unanswered = answers.filter((a) => a === undefined).length;
     setMissing(unanswered);
     if (unanswered > 0) return;
-    const checked = lesson.questions.map((q, i) => answers[i] === q.answer);
+    const checked = active.map((q, i) => answers[i] === q.answer);
     const score = checked.filter(Boolean).length;
-    const total = lesson.questions.length;
+    const total = active.length;
     setResult({ score, checked });
     recordQuiz(lesson.id, { score, total, passed: passed(score, total), at: Date.now() },
-      lesson.questions.map((q, i) => ({ questionId: q.id, correct: checked[i] })));
+      active.map((q, i) => ({ questionId: q.id, correct: checked[i] })));
   };
 
-  const retry = () => { setAnswers(lesson.questions.map(() => undefined)); setResult(null); setMissing(0); };
-  const total = lesson.questions.length;
+  const retry = () => {
+    setActive(lesson.questions);
+    setAnswers(lesson.questions.map(() => undefined));
+    setResult(null);
+    setMissing(0);
+  };
+
+  const testAgain = () => {
+    if (!result) return;
+    const missedIds = active.filter((_, i) => !result.checked[i]).map((q) => q.id);
+    const modulePool = LESSONS.filter((l) => l.module === lesson.module);
+    const next = buildRetest(lesson, missedIds, modulePool);
+    setActive(next);
+    setAnswers(next.map(() => undefined));
+    setResult(null);
+    setMissing(0);
+  };
+
+  const total = active.length;
 
   if (result) {
     const didPass = passed(result.score, total);
@@ -106,7 +144,7 @@ function Check({ lesson }: { lesson: Lesson }) {
         <p><strong>You got {result.score} out of {total} right.</strong> {didPass ? 'You passed this check.' : `The pass mark is ${Math.round(PASS_MARK * 100)} per cent. Not yet, so revise the questions you missed and try again.`}</p>
         {didPass && <p>Well done, you!</p>}
         <ol className="answers">
-          {lesson.questions.map((q, i) => (
+          {active.map((q, i) => (
             <li key={q.id}>
               <p><span aria-hidden="true">{result.checked[i] ? '✓ ' : '✗ '}</span>
                 <strong>{result.checked[i] ? 'Right' : 'Wrong'}:</strong> {q.prompt}</p>
@@ -118,6 +156,7 @@ function Check({ lesson }: { lesson: Lesson }) {
         </ol>
         <div className="actions">
           {!didPass && <a className="vote-btn" href="/review">Revise missed questions</a>}
+          <button type="button" className="vote-btn" onClick={testAgain}>Test me again</button>
           <button type="button" className="vote-btn" onClick={retry}>Try the check again</button>
         </div>
       </div>
@@ -128,7 +167,7 @@ function Check({ lesson }: { lesson: Lesson }) {
     <form onSubmit={submit} noValidate>
       {saved && <p className="kit-hint">Last check: {saved.score} out of {saved.total}, {saved.passed ? 'passed' : 'not passed'}.</p>}
       {missing > 0 && <p role="alert" className="kit-error">Answer every question. {missing} still to answer.</p>}
-      {lesson.questions.map((q, qi) => (
+      {active.map((q, qi) => (
         <fieldset key={q.id} className="quiz-q">
           <legend><strong>{qi + 1}. {q.prompt}</strong></legend>
           {q.options.map((opt, oi) => (
@@ -160,19 +199,19 @@ export function LessonView({ lesson }: { lesson: Lesson }) {
           {s.paragraphs.map((p) => <p key={p}>{p}</p>)}
           {s.picture && (
             <div className="kit-card memory-aid">
-              <h3 id={`${s.id}-pic`}>Picture this</h3>
+              <h3 id={`${s.id}-pic`}><LabelIcon name="picture" />Picture this</h3>
               <p>{s.picture}</p>
             </div>
           )}
           {s.memoryAid && (
             <aside className="kit-card memory-aid" aria-labelledby={`${s.id}-aid`}>
-              <h3 id={`${s.id}-aid`}>Memory aid: {s.memoryAid.title}</h3>
-              <p>{s.memoryAid.text}</p>
+              <h3 id={`${s.id}-aid`}><LabelIcon name="memory" />Memory aid: {s.memoryAid.title}</h3>
+              {s.memoryAid.text.split('\n').map((t) => <p key={t}>{t}</p>)}
             </aside>
           )}
           {s.onTheCouch && (
             <div className="kit-card memory-aid">
-              <h3 id={`${s.id}-couch`}>On the couch</h3>
+              <h3 id={`${s.id}-couch`}><LabelIcon name="couch" />On the couch</h3>
               <p>{s.onTheCouch}</p>
             </div>
           )}
@@ -185,7 +224,7 @@ export function LessonView({ lesson }: { lesson: Lesson }) {
         <Check lesson={lesson} />
       </section>
       <section className="lesson-section" aria-labelledby="sources-h">
-        <h2 id="sources-h">Where this comes from</h2>
+        <h2 id="sources-h" className="sources-heading">Sources</h2>
         <ul className="kit-hint">
           {lesson.sources.map((s) => <li key={s.url}><a href={s.url} target="_blank" rel="noopener">{s.title} (opens in a new tab)</a></li>)}
         </ul>

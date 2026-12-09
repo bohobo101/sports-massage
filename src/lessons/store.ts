@@ -1,5 +1,5 @@
 import { useSyncExternalStore } from 'react';
-import { gradeCard, type Card } from './srs';
+import { gradeCard, migrateLegacyCard, type Card } from './srs';
 
 /**
  * Learning progress, kept on this device in localStorage (key sm:learning).
@@ -27,7 +27,12 @@ export function readLearning(): LearningState {
   if (cache) return cache;
   let saved: Partial<LearningState> = {};
   try { saved = JSON.parse(localStorage.getItem(KEY) ?? '{}') ?? {}; } catch { /* broken value: start fresh */ }
-  cache = { explanations: saved.explanations ?? {}, quizzes: saved.quizzes ?? {}, cards: saved.cards ?? {} };
+  const cards: Record<string, Card> = {};
+  for (const [id, c] of Object.entries(saved.cards ?? {})) {
+    // Saved before FSRS: the old Leitner shape has a `box` field
+    cards[id] = 'box' in c ? migrateLegacyCard(c as unknown as { box: number; due: number; missed: boolean }) : c as Card;
+  }
+  cache = { explanations: saved.explanations ?? {}, quizzes: saved.quizzes ?? {}, cards };
   return cache;
 }
 

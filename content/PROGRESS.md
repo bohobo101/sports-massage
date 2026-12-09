@@ -25,18 +25,49 @@ Share this page with the teacher. Status key: done, in progress, next, not start
 | 6.2 | The spinal cord and spinal nerves | written | in app |
 | 6.3 | Sensation and pain | written | in app |
 | 6.4 | Reflexes and autopilot | written | in app |
-| 7 | Cardiovascular system (content/lessons/module-07-cardiovascular-system.md) | written, waiting for B3x's review (9 Dec 2026) | not yet taken |
+| 7 | Cardiovascular system (content/lessons/module-07-cardiovascular-system.md) | done in the app (3 lessons, 9 Dec 2026) | not yet taken |
 | 7.1 | The heart: two pumps in one | written | in app |
 | 7.2 | The pipes: arteries, veins and capillaries | written | in app |
 | 7.3 | Getting blood home | written | in app |
-| 8 | Lymphatic system (content/lessons/module-08-lymphatic-system.md) | written, waiting for B3x's review (9 Dec 2026) | not yet taken |
+| 8 | Lymphatic system (content/lessons/module-08-lymphatic-system.md) | done in the app (2 lessons, 9 Dec 2026) | not yet taken |
 | 8.1 | The body's drains | written | in app |
 | 8.2 | Nodes, filters and swelling | written | in app |
-| 9 to 21 | Phases 2 to 6 (see content/SYLLABUS.md) | not started | not started |
+| 9 | Respiratory system (content/lessons/module-09-respiratory-system.md) | written, waiting for B3x's review (9 Dec 2026) | not yet taken |
+| 9.1 | Airways and lungs | written | in app |
+| 9.2 | The breathing muscles | written | in app |
+| 10 | Skin and fascia (content/lessons/module-10-skin-and-fascia.md) | written, waiting for B3x's review (9 Dec 2026) | not yet taken |
+| 10.1 | The layers of the skin | written | in app |
+| 10.2 | What skin feels and does | written | in app |
+| 10.3 | Fascia and tissue glide | written | in app |
+| 11 | The spine (content/lessons/module-11-the-spine.md) | written, waiting for B3x's review (9 Dec 2026) | not yet taken |
+| 11.1 | The building blocks: vertebrae | written | in app |
+| 11.2 | Curves, discs and ligaments | written | in app |
+| 11.3 | The muscles that hold you up | written | in app |
+| 12 | Shoulder and upper limb (content/lessons/module-12-shoulder-and-upper-limb.md) | written, waiting for B3x's review (9 Dec 2026) | not yet taken |
+| 12.1 | The shoulder girdle | written | in app |
+| 12.2 | The shoulder joint and rotator cuff | written | in app |
+| 12.3 | Elbow, forearm, wrist and hand | written | in app |
+| 13 | Hip and pelvis (content/lessons/module-13-hip-and-pelvis.md) | written, waiting for B3x's review (9 Dec 2026) | not yet taken |
+| 13.1 | The pelvic girdle | written | in app |
+| 13.2 | The hip joint | written | in app |
+| 13.3 | Muscles of the hip | written | in app |
+| 14 | Knee and ankle (content/lessons/module-14-knee-and-ankle.md) | written, waiting for B3x's review (9 Dec 2026) | not yet taken |
+| 14.1 | The knee joint | written | in app |
+| 14.2 | Muscles that move the knee | written | in app |
+| 14.3 | Ankle and foot | written | in app |
+| 15 | Movement and gait (content/lessons/module-15-movement-and-gait.md) | written, waiting for B3x's review (9 Dec 2026) | not yet taken |
+| 15.1 | Posture | written | in app |
+| 15.2 | The walking cycle | written | in app |
+| 15.3 | Running, and muscle patterns | written | in app |
+| 16 | Inflammation and healing (content/lessons/module-16-inflammation-and-healing.md) | written, waiting for B3x's review (9 Dec 2026) | not yet taken |
+| 16.1 | Inflammation | written | in app |
+| 16.2 | How soft tissue heals | written | in app |
+| 16.3 | Helping healing: PEACE and LOVE | written | in app |
+| 13 to 21 | Phases 3 to 6 (see content/SYLLABUS.md) | not started | not started |
 
 ## Notes for the teacher
 
-- Every fact in these lessons was checked against a source, listed under "Where this comes from" at the end of each lesson. Claims that could not be checked were left out.
+- Every fact in these lessons was checked against a source, listed under "Sources" at the end of each lesson. Claims that could not be checked were left out.
 - Topics B3x finds hard: the frontal plane (shrugging versus cartwheels), and proximal versus distal.
 - Memory aids in use: "Cartels transporting large ships of Coke" (spine regions, 7-12-5-5-4).
 - Module 1 rewritten in the teacher voice on 9 Dec 2026: femur and the lemur on your lap (proximal and distal), the glass door test (frontal plane), yes-no-maybe (planes), supine holds soup.
@@ -44,3 +75,4 @@ Share this page with the teacher. Status key: done, in progress, next, not start
 - Module 6 memory aids: sense it, sort it, send it; Dogs Chase Away (dendrites, cell body, axon); Schwann swans and the oligodendrOctopus; Cartels add one in the neck (8 cervical nerves); SAME DAVE (afferent and efferent roots); Noci says no; rub the bump, close the gate; Spindle Steve and Golgi Gail; Sympathetic sprints, Para paddles.
 - Module 7 memory aids: atria arrive, ventricles vent; right to the lungs, left to the lot; Try Pulling My Aorta (valve order); A for Away; systolic squeezes, diastolic dozes; squeeze and seal (muscle pump); one hot, swollen leg? Not on my couch (DVT).
 - Module 8 memory aids: 20, 17, 3 (litres leaked, returned, drained as lymph); no pump, so jump; right takes a quarter, thoracic takes the rest; neck, pits and bits (node sites); hard, growing or stuck? Get it checked.
+- Module 9 memory aids: No Posh Lady Takes Buses Before Afternoon (airway route); crowded to roomy (gas exchange); down and out, air comes in; scalenes lift, abs squeeze; CO2 is the boss.
