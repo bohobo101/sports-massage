@@ -47,6 +47,10 @@ Share this page with the teacher. Status key: done, in progress, next, not start
 | 12.1 | The shoulder girdle | written | in app |
 | 12.2 | The shoulder joint and rotator cuff | written | in app |
 | 12.3 | Elbow, forearm, wrist and hand | written | in app |
+| 13 | Hip and pelvis (content/lessons/module-13-hip-and-pelvis.md) | written, waiting for B3x's review (9 Dec 2026) | not yet taken |
+| 13.1 | The pelvic girdle | written | in app |
+| 13.2 | The hip joint | written | in app |
+| 13.3 | Muscles of the hip | written | in app |
 | 13 to 21 | Phases 3 to 6 (see content/SYLLABUS.md) | not started | not started |
 
 ## Notes for the teacher
