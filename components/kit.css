@@ -20,6 +20,7 @@
 .kit-support { display:grid; grid-template-columns:1fr; gap:12px; align-items:center; }
 .kit-support:has(.kit-support-photo) { grid-template-columns:auto 1fr; column-gap:16px; }
 .kit-support .kit-row { grid-column:1 / -1; }
+.kit-support .kit-row .kit-btn.kit-primary { flex:1 1 100%; width:100%; justify-content:center; }
 .kit-support-heading { margin:0 0 12px; font-family:var(--kit-display); font-size:1.5rem; line-height:1.2; color:var(--kit-ink); }
 .kit-support:has(.kit-support-photo) .kit-row { grid-column:1 / -1; }
 .kit-support p { margin:0; }
