@@ -72,6 +72,10 @@ Share this page with the teacher. Status key: done, in progress, next, not start
 | 18.1 | The consultation and SOAP notes | written | in app |
 | 18.2 | Testing movement: active, passive, resisted | written | in app |
 | 18.3 | Red flags: when to stop and refer | written | in app |
+| 19 | Massage techniques and physiology (content/lessons/module-19-massage-techniques-and-physiology.md) | written, waiting for B3x's review (9 Dec 2026) | not yet taken |
+| 19.1 | The five classic strokes | written | in app |
+| 19.2 | What massage does to the body | written | in app |
+| 19.3 | Massage myths and honest claims | written | in app |
 | 13 to 21 | Phases 3 to 6 (see content/SYLLABUS.md) | not started | not started |
 
 ## Notes for the teacher
@@ -87,3 +91,4 @@ Share this page with the teacher. Status key: done, in progress, next, not start
 - Module 9 memory aids: No Posh Lady Takes Buses Before Afternoon (airway route); crowded to roomy (gas exchange); down and out, air comes in; scalenes lift, abs squeeze; CO2 is the boss.
 - Module 17 memory aids: strain has a T for tug; frayed, half, snapped (strain grades); does the gate still shut? (sprain grades); ATFL Always Tears First; no fire, just fraying (tendinopathy); react, fray, decay (tendon continuum); DOMS: Downhill Only Makes Soreness; lactate has an alibi.
 - Module 18 memory aids: detective questions (where, when, how); SOAP: say, find, think, do; they do it, you do it, push me (active, passive, resisted); same way ligament, opposite way muscle; one flag ask more, lots of flags stop the game; saddle, bladder, legs: go now, one hot calf: hands off.
+- Module 19 memory aids: effleurage glides, petrissage kneads (French roots); Every Player Feels Tension Vanish (the five strokes); body, blood, brain, mood (how massage may work); sore? massage scores; massage doesn't flush; popular is not proven.
