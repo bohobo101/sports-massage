@@ -3,7 +3,7 @@
 // Never reloads on its own: the new version waits until the person taps 'Update now' (never mid-lesson).
 const VERSION = '__BUILD_VERSION__'; // stamped by scripts/stamp-sw.mjs on every build
 const CACHE = `app-${VERSION}`;
-const SHELL = ['/', '/index.html', '/manifest.webmanifest', '/icon-192.png', '/favicon.svg'];
+const SHELL = ['/', '/index.html', '/manifest.webmanifest', '/icon-192.png', '/favicon.png'];
 
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(SHELL)));
