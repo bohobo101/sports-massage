@@ -11,10 +11,11 @@ import { MODULE_13_LESSONS } from './module-13';
 import { MODULE_14_LESSONS } from './module-14';
 import { MODULE_15_LESSONS } from './module-15';
 import { MODULE_16_LESSONS } from './module-16';
+import { MODULE_17_LESSONS } from './module-17';
 import type { Lesson, Module, Question } from './types';
 
 /** Every lesson that is written and checked for the app. Other modules are in content/SYLLABUS.md. */
-export const LESSONS: Lesson[] = [...MODULE_1_LESSONS, ...MODULE_5_LESSONS, ...MODULE_6_LESSONS, ...MODULE_7_LESSONS, ...MODULE_8_LESSONS, ...MODULE_9_LESSONS, ...MODULE_10_LESSONS, ...MODULE_11_LESSONS, ...MODULE_12_LESSONS, ...MODULE_13_LESSONS, ...MODULE_14_LESSONS, ...MODULE_15_LESSONS, ...MODULE_16_LESSONS];
+export const LESSONS: Lesson[] = [...MODULE_1_LESSONS, ...MODULE_5_LESSONS, ...MODULE_6_LESSONS, ...MODULE_7_LESSONS, ...MODULE_8_LESSONS, ...MODULE_9_LESSONS, ...MODULE_10_LESSONS, ...MODULE_11_LESSONS, ...MODULE_12_LESSONS, ...MODULE_13_LESSONS, ...MODULE_14_LESSONS, ...MODULE_15_LESSONS, ...MODULE_16_LESSONS, ...MODULE_17_LESSONS];
 
 export const MODULES: Module[] = [
   { number: 1, title: 'Foundations', lessons: MODULE_1_LESSONS.map((l) => l.id) },
@@ -30,6 +31,7 @@ export const MODULES: Module[] = [
   { number: 14, title: 'Knee and ankle', lessons: MODULE_14_LESSONS.map((l) => l.id) },
   { number: 15, title: 'Movement and gait', lessons: MODULE_15_LESSONS.map((l) => l.id) },
   { number: 16, title: 'Inflammation and healing', lessons: MODULE_16_LESSONS.map((l) => l.id) },
+  { number: 17, title: 'Common sports injuries', lessons: MODULE_17_LESSONS.map((l) => l.id) },
 ];
 
 export const lessonById = (id: string): Lesson | undefined => LESSONS.find((l) => l.id === id);
