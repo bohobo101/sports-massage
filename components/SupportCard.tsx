@@ -29,18 +29,17 @@ export default function SupportCard({ actionsDone, placement, photoSrc, blocked 
   };
 
   return (
-    <section className="kit-card kit-support" aria-label="Support the app">
+    <section className="kit-card kit-support" aria-label="Psst, do you like this app?">
       {photoSrc && <img className="kit-support-photo" src={photoSrc} alt="Becks, who makes this app" width={64} height={64} />}
-      <div>{children ?? <p>If you like this web app, treat Becks to a cup of tea.</p>}</div>
+      <div><h2 className="kit-support-heading">Psst, do you like this app?</h2>{children ?? <p>This web app is free with no ads. If you like it, a tip on Ko-fi helps Becks cover the running costs.</p>}</div>
       <div className="kit-row">
         <a className="kit-btn kit-primary" href={kofiUrl(placement)} target="_blank" rel="noopener"
           onClick={() => { recordClick(); trackEvent('kofi_click', { placement }); setShow(false); }}>
           <span aria-hidden="true">☕</span> {WORDING.cardButton}<span className="kit-ext" aria-hidden="true"> ↗</span><span className="kit-sr-only">{WORDING.newTab}</span>
         </a>
-        <button type="button" className="kit-btn" onClick={() => hide(false)}><span aria-hidden="true">😔</span> {WORDING.dismiss}</button>
-        <button type="button" className="kit-btn kit-quiet" onClick={() => hide(true)}>{WORDING.donated}</button>
+        <button type="button" className="kit-btn kit-grey" onClick={() => hide(false)}><span aria-hidden="true">😔</span> {WORDING.dismiss}</button>
+        <button type="button" className="kit-btn kit-grey" onClick={() => hide(true)}>{WORDING.donated}</button>
       </div>
-      <p className="kit-support-feedback">Is there something you’d like to see in the app? Let us know in the <a href="/feedback">feedback form</a>. We read every message.</p>
     </section>
   );
 }

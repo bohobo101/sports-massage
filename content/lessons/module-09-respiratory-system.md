@@ -10,15 +10,14 @@ source of truth: src/lessons/module-09.ts (the app reads this file). Regenerate 
 Two lessons: airways and lungs; the breathing muscles. Each idea has a plain explanation, a silly picture, a memory aid and a massage example, then a short check with a "why" for every answer. Pass mark 80 per cent. Every fact was checked against the sources listed under each lesson. Claims that could not be checked were left out.
 
 ## Lesson 9.1: Airways and lungs (about 15 minutes)
-## Lesson 9.1: Airways and lungs (about 15 minutes)
 
 ### The route in: nose to alveoli
 
-Air’s main way in and out is the nose. From there it passes the pharynx (the throat), then the larynx (the voice box), then the trachea (the windpipe).
+Air’s main way in and out is the nose. From there it passes the **pharynx** (the throat), then the **larynx** (the voice box), then the **trachea** (the windpipe).
 
-The trachea is built from 16 to 20 stacked, C-shaped pieces of cartilage, which hold it open. At the bottom it splits into the right and left bronchi, one for each lung. These branch again and again into smaller bronchioles, ending in tiny air sacs called alveoli.
+The trachea is built from 16 to 20 stacked, C-shaped pieces of cartilage, which hold it open. At the bottom it splits into the right and left **bronchi**, one for each lung. These branch again and again into smaller **bronchioles**, ending in tiny air sacs called **alveoli**.
 
-The tubes that just carry air are the conducting zone. The parts where gases are actually swapped are the respiratory zone.
+The tubes that just carry air are the **conducting zone**. The parts where gases are actually swapped are the **respiratory zone**.
 
 **Picture this.** An upside-down tree growing in your chest. The trachea is the trunk, the bronchi are the two big branches, the bronchioles are the twigs, and the alveoli are bunches of grapes hanging off the end of every twig.
 
@@ -30,11 +29,11 @@ The tubes that just carry air are the conducting zone. The parts where gases are
 
 ### Gas exchange: the great swap
 
-In the alveoli, oxygen moves into the blood and carbon dioxide moves out. Each gas moves from where there is more of it (a higher partial pressure) to where there is less.
+In the alveoli, oxygen moves into the blood and **carbon dioxide** moves out. Each gas moves from where there is more of it (a higher **partial pressure**) to where there is less.
 
 The walls of the alveoli and the capillaries wrapped around them are very thin, which makes the swap easy.
 
-This swap in the lungs is called external respiration. The swap between blood and body tissues, such as your muscles, is called internal respiration.
+This swap in the lungs is called **external respiration**. The swap between blood and body tissues, such as your muscles, is called **internal respiration**.
 
 **Picture this.** A swap shop with a very thin counter. Oxygen hops over from the air sac side because the air sac is crowded with it. Carbon dioxide hops back the other way because the blood is crowded with that. Everyone moves from crowded to roomy.
 
@@ -88,11 +87,11 @@ Sources: [OpenStax Anatomy and Physiology, 22.1 Organs and Structures of the Res
 
 ### Quiet breathing: the diaphragm does the work
 
-Breathing works on one rule: when a space gets bigger, the pressure inside it drops, and air rushes in from where the pressure is higher. That’s called Boyle’s law.
+Breathing works on one rule: when a space gets bigger, the pressure inside it drops, and air rushes in from where the pressure is higher. That’s called **Boyle’s law**.
 
-To breathe in quietly, the diaphragm (a dome of muscle under the lungs) contracts and moves down. The external intercostals, the muscles between the ribs, lift the ribs up and out. The chest gets bigger, pressure drops, and air flows in.
+To breathe in quietly, the **diaphragm** (a dome of muscle under the lungs) contracts and moves down. The **external intercostals**, the muscles between the ribs, lift the ribs up and out. The chest gets bigger, pressure drops, and air flows in.
 
-Breathing out quietly is passive: no energy needed. The muscles relax, the lungs spring back by elastic recoil, and air flows out.
+Breathing out quietly is passive: no energy needed. The muscles relax, the lungs spring back by **elastic recoil**, and air flows out.
 
 A resting adult breathes about 12 to 18 times a minute, moving about 500 millilitres of air with each quiet breath.
 
@@ -106,9 +105,9 @@ A resting adult breathes about 12 to 18 times a minute, moving about 500 millili
 
 ### Forced breathing: calling in the helpers
 
-When you need more air, such as during hard exercise, accessory muscles join in.
+When you need more air, such as during hard exercise, **accessory muscles** join in.
 
-Forced breathing in: neck muscles, including the scalenes, lift the chest wall. Forced breathing out: the internal intercostals squeeze the rib cage, and the abdominal muscles, including the obliques, push the abdominal organs up against the diaphragm.
+Forced breathing in: neck muscles, including the **scalenes**, lift the chest wall. Forced breathing out: the **internal intercostals** squeeze the rib cage, and the abdominal muscles, including the obliques, push the abdominal organs up against the diaphragm.
 
 **Picture this.** A rowing crew. On a gentle paddle, one rower (the diaphragm) does it all. In a race, the cox yells and everyone else grabs an oar: the scalenes heaving from the neck, the abs and internal intercostals pulling hard on the way out.
 
@@ -120,7 +119,7 @@ Forced breathing in: neck muscles, including the scalenes, lift the chest wall. 
 
 ### Who decides when you breathe?
 
-Breathing rate is controlled by the respiratory centre in the medulla oblongata, at the base of the brain, with help from a group in the pons.
+Breathing rate is controlled by the **respiratory centre** in the **medulla oblongata**, at the base of the brain, with help from a group in the **pons**.
 
 The main signal it watches is the amount of carbon dioxide in the blood, not oxygen. When carbon dioxide rises, you breathe more.
 

@@ -27,7 +27,7 @@ export const MODULE_20_LESSONS: Lesson[] = [
         id: 'm20-l1-why-goals',
         heading: 'Why goals come first',
         paragraphs: [
-          'A treatment plan starts with a goal. Goal setting points treatment towards a specific outcome, and it can lead to better recovery and happier clients.',
+          'A **treatment plan** starts with a goal. Goal setting points treatment towards a specific outcome, and it can lead to better recovery and happier clients.',
           'Goal setting is a negotiation between you and the client (and sometimes their family or coach). It isn’t something you decide for them.',
           'Your assessment from Module 18 feeds straight into this: the client’s story and your findings tell you what is realistic.',
         ],
@@ -40,7 +40,7 @@ export const MODULE_20_LESSONS: Lesson[] = [
         id: 'm20-l1-smart',
         heading: 'Making goals SMART',
         paragraphs: [
-          'A popular way to write goals is SMART: Specific, Measurable, Achievable, Relevant and Time-bound.',
+          'A popular way to write goals is **SMART**: Specific, Measurable, Achievable, Relevant and Time-bound.',
           'One practical method builds a goal from up to four parts: the activity, any support needed, a measure of performance, and the time to get there.',
           '“Feel better” is a wish. “Run 5 km without calf pain within 6 weeks” is a SMART goal.',
         ],
@@ -95,8 +95,8 @@ export const MODULE_20_LESSONS: Lesson[] = [
         heading: 'Before the event',
         paragraphs: [
           'Sports massage research is usually grouped by timing: before an event, during performance, recovery afterwards, and rehabilitation of injuries.',
-          'A 2018 review by Mine and colleagues found no evidence that massage before activity improves maximal strength, sprint or jump performance in young healthy people.',
-          'Longer pre-event massage (more than about 9 minutes) tended to make strength, sprint and jump results worse. So pre-event massage should be short and should not be relied on to boost performance.',
+          'A 2018 review by Mine and colleagues found no evidence that massage before activity improves **maximal strength**, sprint or jump performance in young healthy people.',
+          'Longer **pre-event** massage (more than about 9 minutes) tended to make strength, sprint and jump results worse. So pre-event massage should be short and should not be relied on to boost performance.',
         ],
         picture: 'A sprinter on the start line, half asleep on a massage couch after a long, slow, relaxing massage, while the others are already off down the track.',
         memoryAid: { title: 'Before the race, short and pacey', text: 'Pre-event: keep it short. Long massages before sprinting or jumping tended to make performance worse.' },
@@ -162,8 +162,9 @@ export const MODULE_20_LESSONS: Lesson[] = [
         heading: 'Let the healing stage choose',
         paragraphs: [
           'The healing phases from Module 16 are your best guide to what to do.',
-          'In the first days (bleeding and inflammation, peaking at 1 to 3 days), follow PEACE: protect the area, and avoid deep work on it. You can still work on other areas.',
-          'During proliferation (from about 24 to 48 hours up to 2 to 3 weeks), new tissue is being laid down. Remodelling then carries on for a long time, which is when the tissue is ready for more work, alongside the LOVE approach of load and exercise.',
+          'In the first days (bleeding and **inflammation**, peaking at 1 to 3 days), follow **PEACE**: protect the area, and avoid deep work on it. You can still work on other areas.',
+          'During **proliferation** (from about 24 to 48 hours up to 2 to 3 weeks), new tissue is being laid down. It is still the weaker type III collagen, so work gently around the area.',
+          '**Remodelling** then carries on for a long time. This is when the tissue is ready for more work, alongside the **LOVE** approach of load and exercise.',
         ],
         picture: 'A building site. In the first days, there’s a “keep out” sign round the wet concrete. Later the builders are working and you can help carefully. Months on, the decorators are in and you can get stuck in.',
         memoryAid: { title: 'Wet concrete, keep off', text: 'Days old: keep off the wet concrete (PEACE, no deep work). Weeks to months: help with the LOVE (load, exercise, more hands-on work).' },

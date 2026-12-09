@@ -1,10 +1,13 @@
 import SupportCard from '../../components/SupportCard';
 import { APP_NAME } from '../config';
 import { useAuth } from '../auth';
+import { useLearning } from '../lessons/store';
 import becks from '../../assets/becks.jpg';
 
 export default function Home() {
   const { user } = useAuth();
+  const learning = useLearning();
+  const passedCount = Object.values(learning.quizzes).filter((r) => r.passed).length;
   return (
     <>
       <svg width="0" height="0" style={{ position: 'absolute' }} aria-hidden="true" focusable="false">
@@ -36,7 +39,7 @@ export default function Home() {
         </section>
       )}
       {/* Shows only after a completed lesson, following the kit rules in lib/kofi.ts. No lessons yet, so 0 for now. */}
-      <SupportCard actionsDone={0} placement="home" photoSrc={becks} />
+      <SupportCard actionsDone={passedCount} placement="home" photoSrc={becks} />
     </>
   );
 }

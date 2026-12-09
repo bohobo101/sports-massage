@@ -8,14 +8,13 @@ source of truth: src/lessons/module-07.ts (the app reads this file). Regenerate 
 # Module 7: Cardiovascular system
 
 Three lessons: the heart; arteries, veins and capillaries; getting blood home. Each idea has a plain explanation, a silly picture, a memory aid and a massage example, then a short check with a "why" for every answer. Pass mark 80 per cent. Every fact was checked against the sources listed under each lesson. Claims that could not be checked were left out.
-
 ## Lesson 7.1: The heart: two pumps in one (about 15 minutes)
 
 ### A fist-sized pump between the lungs
 
-Your heart sits in the chest, between the lungs, in a space called the mediastinum. It’s about the size of a fist.
+Your heart sits in the chest, between the lungs, in a space called the **mediastinum**. It’s about the size of a fist.
 
-It has four chambers. The two at the top are the atria (one is an atrium). They receive blood coming in. The two at the bottom are the ventricles, the main pumps, which push blood out.
+It has four chambers. The two at the top are the **atria** (one is an **atrium**). They receive blood coming in. The two at the bottom are the **ventricles**, the main pumps, which push blood out.
 
 There’s a right atrium and right ventricle on the right side, and a left atrium and left ventricle on the left. Remember from Module 1: that’s the client’s right and left, not yours.
 
@@ -29,9 +28,9 @@ There’s a right atrium and right ventricle on the right side, and a left atriu
 
 ### Two circuits: the lungs and the body
 
-The heart is really two pumps side by side. The right side runs the pulmonary circuit: the right ventricle sends blood low in oxygen to the lungs, where it picks up oxygen and drops off carbon dioxide. That blood comes back to the left atrium.
+The heart is really two pumps side by side. The right side runs the **pulmonary circuit**: the right ventricle sends blood low in oxygen to the lungs, where it picks up oxygen and drops off carbon dioxide. That blood comes back to the left atrium.
 
-The left side runs the systemic circuit: the left ventricle pumps oxygen-rich blood through the aorta to the whole body. Blood comes back, low in oxygen, to the right atrium. Then round it goes again.
+The left side runs the **systemic circuit**: the left ventricle pumps oxygen-rich blood through the **aorta** to the whole body. Blood comes back, low in oxygen, to the right atrium. Then round it goes again.
 
 The left ventricle has a much thicker, stronger wall than the right, because it has to push blood all the way round the body, not just next door to the lungs.
 
@@ -47,7 +46,7 @@ The left ventricle has a much thicker, stronger wall than the right, because it 
 
 Four valves keep blood flowing in one direction only.
 
-The tricuspid valve sits between the right atrium and right ventricle, and has three flaps. The pulmonary valve stops blood falling back into the right ventricle. The mitral valve (also called the bicuspid) sits between the left atrium and left ventricle, and has two flaps. The aortic valve stops blood falling back into the left ventricle.
+The **tricuspid valve** sits between the right atrium and right ventricle, and has three flaps. The **pulmonary valve** stops blood falling back into the right ventricle. The **mitral valve** (also called the **bicuspid**) sits between the left atrium and left ventricle, and has two flaps. The **aortic valve** stops blood falling back into the left ventricle.
 
 **Picture this.** Cat flaps that only swing one way. The cat (your blood) can get through, but once it’s through, it can’t sneak back.
 
@@ -101,7 +100,7 @@ Sources: [OpenStax Anatomy and Physiology, 19.1 Heart Anatomy](https://openstax.
 
 ### Arteries away, veins back
 
-An artery carries blood away from the heart. A vein carries blood towards the heart. That’s the whole definition: it’s about direction, not about oxygen.
+An **artery** carries blood away from the heart. A **vein** carries blood towards the heart. That’s the whole definition: it’s about direction, not about oxygen.
 
 Arteries have thicker walls than veins, because the blood inside them is under higher pressure. Many larger veins have valves that keep blood flowing towards the heart.
 
@@ -117,7 +116,7 @@ The trick question everyone falls for: the pulmonary arteries carry blood low in
 
 ### Capillaries: the delivery drivers
 
-Between the smallest arteries and the smallest veins are the capillaries. They’re microscopic channels that supply blood to the tissues, which is called perfusion.
+Between the smallest arteries and the smallest veins are the **capillaries**. They’re microscopic channels that supply blood to the tissues, which is called **perfusion**.
 
 A small capillary’s wall may be just a single cell thick. That thin wall is what lets oxygen and nutrients get out to the tissues, and waste get back in.
 
@@ -131,7 +130,7 @@ A small capillary’s wall may be just a single cell thick. That thin wall is wh
 
 ### Blood pressure: two numbers
 
-A blood pressure reading has two numbers, for example 120/80. The top number is systolic: the highest pressure, when the heart pumps. The bottom number is diastolic: the lowest pressure, when the heart relaxes between beats.
+A blood pressure reading has two numbers, for example 120/80. The top number is **systolic**: the highest pressure, when the heart pumps. The bottom number is **diastolic**: the lowest pressure, when the heart relaxes between beats.
 
 OpenStax gives 120/80 as a normal adult blood pressure. The NHS counts 140/90 or higher, checked by a health professional, as high blood pressure.
 
@@ -189,9 +188,9 @@ Sources: [OpenStax Anatomy and Physiology, 20.1 Structure and Function of Blood 
 
 At any moment, about 64 per cent of your blood is sitting in the veins of the body. Getting it back uphill from your feet is hard work, and the heart gets help.
 
-When leg muscles contract, they squeeze the veins running through them. The valves above the squeeze open, so blood moves up towards the heart. The valves below close, so it can’t fall back to the feet. This is the skeletal muscle pump.
+When leg muscles contract, they squeeze the veins running through them. The valves above the squeeze open, so blood moves up towards the heart. The valves below close, so it can’t fall back to the feet. This is the **skeletal muscle pump**.
 
-Breathing helps too. The respiratory pump: when you breathe in, pressure in the chest drops and draws blood from the veins into the chest.
+Breathing helps too. The **respiratory pump**: when you breathe in, pressure in the chest drops and draws blood from the veins into the chest.
 
 **Picture this.** A tube of toothpaste with one-way doors inside it. Every time your calf muscle squeezes the tube, toothpaste is pushed upwards through the doors, and the doors slam behind it so none slides back down.
 
@@ -203,7 +202,7 @@ Breathing helps too. The respiratory pump: when you breathe in, pressure in the 
 
 ### When the valves let you down
 
-Varicose veins happen when the valves in a vein don’t work properly. Blood builds up and puts pressure on the vein, which makes it swell and twist. They’re most common on the legs.
+**Varicose veins** happen when the valves in a vein don’t work properly. Blood builds up and puts pressure on the vein, which makes it swell and twist. They’re most common on the legs.
 
 **Picture this.** One of the toothpaste tube’s one-way doors is jammed open. Toothpaste piles up behind it and the tube starts to bulge and kink.
 
@@ -215,11 +214,11 @@ Varicose veins happen when the valves in a vein don’t work properly. Blood bui
 
 ### DVT: the red flag in the calf
 
-A deep vein thrombosis (DVT) is a blood clot in a vein, usually in the leg. The NHS says it can be dangerous and needs medical help quickly.
+A **deep vein thrombosis** (**DVT**) is a blood clot in a vein, usually in the leg. The NHS says it can be dangerous and needs medical help quickly.
 
 Signs, usually in one leg: throbbing pain in the calf or thigh, swelling, red, blue or darkened skin around the painful area, and swollen veins.
 
-The real danger is that a clot can travel to the lungs (a pulmonary embolism). DVT symptoms plus breathlessness or chest pain means call 999 or go to A&E.
+The real danger is that a clot can travel to the lungs (a **pulmonary embolism**). DVT symptoms plus breathlessness or chest pain means call 999 or go to A&E.
 
 Risk goes up with things like being over 60, smoking, a previous DVT, recent surgery or a hospital stay, long journeys of over 4 hours, pregnancy, and some hormone medicines.
 

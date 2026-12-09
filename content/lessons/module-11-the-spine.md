@@ -8,12 +8,11 @@ source of truth: src/lessons/module-11.ts (the app reads this file). Regenerate 
 # Module 11: The spine
 
 Three lessons: the building blocks (vertebrae); curves, discs and ligaments; the muscles that hold you up. Each idea has a plain explanation, a silly picture, a memory aid tied to the topic and a massage example, then a short check with a "why" for every answer. Pass mark 80 per cent. Every fact was checked against the sources listed under each lesson. Claims that could not be checked were left out.
-
 ## Lesson 11.1: The building blocks: vertebrae (about 15 minutes)
 
 ### Five regions, one column
 
-You met the spine’s regions back in Module 2. Quick refresher: an adult has 7 cervical (neck), 12 thoracic (chest) and 5 lumbar (lower back) vertebrae. Below those, the sacrum is 5 vertebrae fused together and the coccyx is 4 fused together.
+You met the spine’s regions back in Module 2. Quick refresher: an adult has 7 cervical (neck), 12 thoracic (chest) and 5 lumbar (lower back) **vertebrae**. Below those, the **sacrum** is 5 vertebrae fused together and the **coccyx** is 4 fused together.
 
 A baby starts with 33 separate vertebrae. The sacral and coccygeal ones fuse later, starting after age 20 and finishing in middle age.
 
@@ -27,9 +26,9 @@ A baby starts with 33 separate vertebrae. The sacral and coccygeal ones fuse lat
 
 ### Anatomy of one vertebra
 
-A typical vertebra has a chunky body at the front, which takes the weight, and a vertebral arch at the back. The arch and body surround a hole, the vertebral foramen. Stack the vertebrae up and these holes line up to form the spinal canal, where the spinal cord runs.
+A typical vertebra has a chunky body at the front, which takes the weight, and a vertebral arch at the back. The arch and body surround a hole, the **vertebral foramen**. Stack the vertebrae up and these holes line up to form the **spinal canal**, where the spinal cord runs.
 
-Sticking out of the arch are seven processes: one spinous process pointing backwards, two transverse processes pointing out to the sides, and four articular processes (two up, two down) that make joints with the vertebrae above and below.
+Sticking out of the arch are seven processes: one **spinous process** pointing backwards, two **transverse processes** pointing out to the sides, and four **articular processes** (two up, two down) that make joints with the vertebrae above and below.
 
 The bumps you feel down the middle of someone’s back are the spinous processes.
 
@@ -43,9 +42,9 @@ The bumps you feel down the middle of someone’s back are the spinous processes
 
 ### The special ones
 
-C1 is the atlas. It has no body and no spinous process: it’s a ring that holds up the skull.
+C1 is the **atlas**. It has no body and no spinous process: it’s a ring that holds up the skull.
 
-C2 is the axis. It has a peg called the dens that pokes up into the atlas, so the atlas and head can turn on it.
+C2 is the **axis**. It has a peg called the **dens** that pokes up into the atlas, so the atlas and head can turn on it.
 
 C7 has a much longer spinous process than the vertebrae above it, so it’s easy to feel at the base of the neck.
 
@@ -112,7 +111,7 @@ Sources: [OpenStax Anatomy and Physiology, 7.3 The Vertebral Column](https://ope
 
 ### Four curves: born with two, earned two
 
-Seen from the side, an adult spine has four curves: cervical, thoracic, lumbar and sacrococcygeal.
+Seen from the side, an adult spine has four curves: cervical, thoracic, lumbar and **sacrococcygeal**.
 
 The thoracic and sacrococcygeal curves are primary curves. They are left over from the single C-shaped curve a baby has in the womb.
 
@@ -128,11 +127,11 @@ The cervical and lumbar curves are secondary curves. They develop after birth: t
 
 ### When curves go too far
 
-Kyphosis is too much backwards curve in the thoracic spine, the hunched upper back. It can come from vertebrae collapsing because of osteoporosis.
+**Kyphosis** is too much backwards curve in the thoracic spine, the hunched upper back. It can come from vertebrae collapsing because of osteoporosis.
 
-Lordosis is too much forwards curve in the lumbar spine, the hollow lower back. It is most often linked with obesity or late pregnancy.
+**Lordosis** is too much forwards curve in the lumbar spine, the hollow lower back. It is most often linked with obesity or late pregnancy.
 
-Scoliosis is a sideways curve, with some twisting. It’s the most common spinal abnormality among girls.
+**Scoliosis** is a sideways curve, with some twisting. It’s the most common spinal abnormality among girls.
 
 **Picture this.** Three characters. A hunched old wizard bending over his spell book (kyphosis). A pompous lord leaning back with his belly sticking out (lordosis). And a snake slithering sideways in an S across the back (scoliosis).
 
@@ -144,11 +143,11 @@ Scoliosis is a sideways curve, with some twisting. It’s the most common spinal
 
 ### Discs and ligaments
 
-Between the vertebral bodies sit the intervertebral discs. Each has a tough outer ring, the anulus fibrosus, and a soft, gel-like centre full of water, the nucleus pulposus. Discs make up about 25 per cent of your height between the pelvis and the skull.
+Between the vertebral bodies sit the **intervertebral discs**. Each has a tough outer ring, the **anulus fibrosus**, and a soft, gel-like centre full of water, the **nucleus pulposus**. Discs make up about 25 per cent of your height between the pelvis and the skull.
 
-If the anulus weakens, the nucleus can push out through it: a herniated disc. The most common places are between L4 and L5, and between L5 and S1, where it can press on a nerve and cause sciatica (pain down the leg).
+If the anulus weakens, the nucleus can push out through it: a **herniated disc**. The most common places are between L4 and L5, and between L5 and S1, where it can press on a nerve and cause sciatica (pain down the leg).
 
-Ligaments hold the column together. The anterior longitudinal ligament runs down the front of the bodies and resists bending backwards. The posterior longitudinal ligament runs down the back of the bodies, inside the canal, and resists bending forwards. The ligamentum flavum links the arches behind the cord and is elastic.
+Ligaments hold the column together. The **anterior longitudinal ligament** runs down the front of the bodies and resists bending backwards. The **posterior longitudinal ligament** runs down the back of the bodies, inside the canal, and resists bending forwards. The **ligamentum flavum** links the arches behind the cord and is elastic.
 
 **Picture this.** A jam doughnut squashed between two building blocks. The dough is the anulus fibrosus and the jam in the middle is the nucleus pulposus. Squash it too hard in one spot and the jam squirts out through a weak patch in the dough: a herniated disc.
 
@@ -211,9 +210,9 @@ Sources: [OpenStax Anatomy and Physiology, 7.3 The Vertebral Column](https://ope
 
 ### Erector spinae: the big three
 
-The erector spinae make up most of the muscle mass of the back and are the main extensors of the spine: they straighten you up. They also control bending forwards, bending sideways and twisting, and they help keep the lumbar curve.
+The **erector spinae** make up most of the muscle mass of the back and are the main extensors of the spine: they straighten you up. They also control bending forwards, bending sideways and twisting, and they help keep the lumbar curve.
 
-They come in three columns on each side. From the outside in: iliocostalis (lateral), longissimus (in the middle) and spinalis (closest to the spine, medial).
+They come in three columns on each side. From the outside in: **iliocostalis** (lateral), **longissimus** (in the middle) and **spinalis** (closest to the spine, medial).
 
 Each column has regional parts named after where they work, such as iliocostalis lumborum in the lower back or spinalis thoracis in the chest region.
 
@@ -227,13 +226,13 @@ Each column has regional parts named after where they work, such as iliocostalis
 
 ### The deep crew and the side benders
 
-Under the erector spinae are the transversospinales. They run from the transverse processes to the spinous processes. They include the semispinalis and the multifidus. The multifidus in the lower back helps extend the spine and bend it sideways.
+Under the erector spinae are the **transversospinales**. They run from the transverse processes to the spinous processes. They include the **semispinalis** and the **multifidus**. The multifidus in the lower back helps extend the spine and bend it sideways.
 
-Deeper still are tiny segmental muscles, the interspinales and intertransversarii. They join each vertebra to the next and are important for keeping the column stable.
+Deeper still are tiny segmental muscles, the **interspinales** and **intertransversarii**. They join each vertebra to the next and are important for keeping the column stable.
 
-In the neck, the splenius muscles extend, side-bend and rotate the head.
+In the neck, the **splenius** muscles extend, side-bend and rotate the head.
 
-Quadratus lumborum is part of the back wall of the abdomen. It bends the spine to the side and helps stabilise the body and hold posture.
+**Quadratus lumborum** is part of the back wall of the abdomen. It bends the spine to the side and helps stabilise the body and hold posture.
 
 **Picture this.** A scaffold. The erector spinae are the long poles running the full height. The transversospinales are the diagonal braces going from side to middle. The tiny segmental muscles are the short clips between each level, keeping every joint snug.
 

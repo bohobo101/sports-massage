@@ -8,16 +8,15 @@ source of truth: src/lessons/module-08.ts (the app reads this file). Regenerate 
 # Module 8: Lymphatic system
 
 Two lessons: the body's drains; nodes, filters and swelling. Each idea has a plain explanation, a silly picture, a memory aid and a massage example, then a short check with a "why" for every answer. Pass mark 80 per cent. Every fact was checked against the sources listed under each lesson. Claims that could not be checked were left out.
-
 ## Lesson 8.1: The body’s drains (about 15 minutes)
 
 ### Lymph: the leftover fluid
 
 Remember the capillaries from Module 7? Fluid leaks out of them into the spaces between your cells. Every day about 20 litres of plasma leaks out. The blood vessels soak about 17 litres back up. The other 3 litres need another way home.
 
-That’s the job of the lymphatic system: draining fluid from the tissues and returning it to the bloodstream. Once that fluid has entered a lymphatic vessel, it’s called lymph.
+That’s the job of the **lymphatic system**: draining fluid from the tissues and returning it to the bloodstream. Once that fluid has entered a lymphatic vessel, it’s called **lymph**.
 
-The lymphatic system has two other jobs. It’s closely linked to the immune system, and special lymph vessels in the gut called lacteals carry dietary fats into the blood.
+The lymphatic system has two other jobs. It’s closely linked to the immune system, and special lymph vessels in the gut called **lacteals** carry dietary fats into the blood.
 
 **Picture this.** You’re mopping up after a bath that overflowed. The plughole (the blood vessels) takes most of the water, but 3 litres are left on the floor. The lymphatic system is the backup crew with mops and buckets.
 
@@ -31,7 +30,7 @@ The lymphatic system has two other jobs. It’s closely linked to the immune sys
 
 Here’s the big difference from blood: lymph isn’t pumped by the heart. It’s pushed along by the movements of the body, including skeletal muscles contracting and breathing.
 
-Lymph vessels start as tiny, blind-ended lymphatic capillaries. Their walls are one cell thick, with flaps that let fluid in and close to stop it flowing back out. The bigger lymph vessels have one-way valves that keep lymph moving towards the heart.
+Lymph vessels start as tiny, blind-ended **lymphatic capillaries**. Their walls are one cell thick, with flaps that let fluid in and close to stop it flowing back out. The bigger lymph vessels have one-way valves that keep lymph moving towards the heart.
 
 **Picture this.** A bouncy castle with no blower. The only way air moves through it is when the children jump about. Lymph is the same: no pump, so it moves when you move.
 
@@ -43,9 +42,9 @@ Lymph vessels start as tiny, blind-ended lymphatic capillaries. Their walls are 
 
 ### Where it all ends up
 
-All lymph drains into two main ducts, which empty into big veins in the neck, near where the jugular and subclavian veins meet.
+All lymph drains into two main ducts, which empty into big veins in the neck, near where the **jugular** and **subclavian** veins meet.
 
-The right lymphatic duct drains only the upper right side of the body. The thoracic duct drains everything else, and empties into the left subclavian vein.
+The **right lymphatic duct** drains only the upper right side of the body. The **thoracic duct** drains everything else, and empties into the left subclavian vein.
 
 **Picture this.** Two drains in a car park. A small one in the top right corner catches just one corner of the car park. A huge one takes all the rest. Both empty into the same river (the blood) near the neck.
 
@@ -99,11 +98,11 @@ Sources: [OpenStax Anatomy and Physiology, 21.1 Anatomy of the Lymphatic and Imm
 
 ### Lymph nodes: the filters
 
-On its way back to the blood, lymph passes through lymph nodes, sometimes called the "filters of the lymph". They’re part of how the body fights infection.
+On its way back to the blood, lymph passes through **lymph nodes**, sometimes called the "filters of the lymph". They’re part of how the body fights infection.
 
 Lymph nodes are commonly found near the groin, armpits, neck, chest and abdomen.
 
-The spleen is a bigger relative, sometimes called the "filter of the blood". It removes microbes and worn-out red blood cells from the blood.
+The **spleen** is a bigger relative, sometimes called the "filter of the blood". It removes microbes and worn-out red blood cells from the blood.
 
 **Picture this.** Airport security checkpoints along the lymph motorway. Every bag of lymph goes through the scanner. Suspicious items (germs) get pulled aside before they reach the blood.
 
@@ -129,7 +128,7 @@ The NHS says to see a GP if they’re getting bigger or haven’t gone down with
 
 ### Lymphoedema
 
-Lymphoedema is a long-term condition that causes swelling in the body’s tissues, often in all or part of a limb.
+**Lymphoedema** is a long-term condition that causes swelling in the body’s tissues, often in all or part of a limb.
 
 Secondary lymphoedema happens when the lymphatic system is damaged or can’t drain properly. Causes include cancer treatment, infection, injury, inflammation of the limb, or a lack of limb movement.
 

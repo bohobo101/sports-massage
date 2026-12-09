@@ -8,12 +8,11 @@ source of truth: src/lessons/module-19.ts (the app reads this file). Regenerate 
 # Module 19: Massage techniques and physiology
 
 Three lessons: the five classic strokes; what massage does to the body; massage myths and honest claims. Each idea has a plain explanation, a silly picture, a memory aid tied to the topic and a massage example, then a short check with a "why" for every answer. Pass mark 80 per cent. Every fact was checked against the sources listed under each lesson. Claims that could not be checked were left out.
-
 ## Lesson 19.1: The five classic strokes (about 15 minutes)
 
 ### Effleurage and petrissage
 
-Classic (Swedish) massage uses five main strokes: effleurage, petrissage, friction, tapotement and vibration.
+**Classic (Swedish) massage** uses five main strokes: **effleurage**, **petrissage**, **friction**, **tapotement** and **vibration**.
 
 Effleurage is a gliding, stroking movement over the skin, usually towards the heart. It doesn’t try to move the muscle underneath. It is the stroke you use most, especially to open and close a session. You can use your palm, a soft fist or the backs of your fingers.
 
@@ -29,7 +28,7 @@ Petrissage is kneading: you compress, pick up and release the soft tissue. Varia
 
 ### Friction, tapotement and vibration
 
-Friction is a small, firm rubbing movement, often circular or across the grain of the tissue, aimed at deeper structures. Avoid it on injured or inflamed areas.
+Friction is a small, firm rubbing movement, often circular or across the grain of the tissue, aimed at deeper structures. Avoid it on fresh or inflamed injuries.
 
 Tapotement is rhythmic percussion: hacking, clapping, beating or pounding, often with quick alternating hands.
 
@@ -75,11 +74,11 @@ Vibration is a rapid shaking or trembling of a body part, used for a short time.
 4. Where should you avoid friction?
 
    - A. On a healthy, warmed-up calf
-   - B. On an injured or inflamed area (right answer)
+   - B. On a fresh or inflamed injury (right answer)
    - C. On the back
    - D. Anywhere after effleurage
 
-   Why: Avoid friction on injured or inflamed areas, as you learned with PEACE in Module 16. A healthy calf or back can take friction, and following effleurage is the normal order, not a reason to avoid it.
+   Why: Avoid friction on fresh or inflamed injuries, as you learned with PEACE in Module 16. A healthy calf or back can take friction, and following effleurage is the normal order, not a reason to avoid it.
 
 Sources: [Physiopedia, Massage](https://www.physio-pedia.com/Massage)
 
@@ -89,7 +88,13 @@ Sources: [Physiopedia, Massage](https://www.physio-pedia.com/Massage)
 
 A well-known review by Weerapong, Hume and Kolt sorted the proposed effects of massage into four groups.
 
-Biomechanical: pressure may make muscle more compliant (less stiff), increasing range of motion. Physiological: pressure may increase blood flow, and rubbing may warm the muscle. Neurological: depending on the technique, massage may increase or decrease how excitable the nerves to the muscle are. Psychological: less anxiety and better mood, which help relaxation.
+**Biomechanical**: pressure may make muscle more compliant (less stiff), increasing **range of motion**.
+
+**Physiological**: pressure may increase blood flow, and rubbing may warm the muscle.
+
+**Neurological**: depending on the technique, massage may make the nerves to the muscle more or less excitable.
+
+**Psychological**: less anxiety and better mood, which help relaxation.
 
 The authors were honest: many of these mechanisms are proposed rather than proven, and there is little scientific data on massage improving performance.
 
@@ -161,9 +166,9 @@ Sources: [Weerapong, Hume and Kolt, The mechanisms of massage and effects on per
 
 ### Myth: massage flushes out lactic acid
 
-Many people believe massage speeds up blood flow and flushes lactic acid out of tired muscles.
+Many people believe massage speeds up blood flow and flushes **lactic acid** out of tired muscles.
 
-Wiltshire and colleagues tested this in 2010. Twelve people did hard handgrip exercise, then recovered with rest, light exercise or massage (effleurage and petrissage). Blood flow in the forearm was highest with passive rest and lowest with massage, and massage slowed the removal of lactate.
+Wiltshire and colleagues tested this in 2010. Twelve people did hard handgrip exercise, then recovered with rest, light exercise or massage (effleurage and petrissage). Blood flow in the forearm was highest with passive rest and lowest with massage, and massage slowed the removal of **lactate**.
 
 It was a small study of the forearm, and it measured blood flow and lactate rather than how people felt or performed. But it’s a good reason not to promise clients that massage “flushes out lactic acid”.
 
@@ -177,7 +182,7 @@ It was a small study of the forearm, and it measured blood flow and lactate rath
 
 ### Deep friction: popular, but unproven
 
-Deep friction massage, made famous by James Cyriax (Module 18), is used on tendons and ligaments. The idea is to keep tissue mobile and stop scar tissue sticking where it shouldn’t.
+**Deep friction** massage, made famous by James Cyriax (Module 18), is used on tendons and ligaments. The idea is to keep tissue mobile and stop scar tissue sticking where it shouldn’t.
 
 A systematic review of deep friction for tendinopathy found only anecdotal support. The studies were too different to combine, and therapists don’t all apply it the same way.
 

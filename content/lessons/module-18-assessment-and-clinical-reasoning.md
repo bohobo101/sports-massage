@@ -8,12 +8,11 @@ source of truth: src/lessons/module-18.ts (the app reads this file). Regenerate 
 # Module 18: Assessment and clinical reasoning
 
 Three lessons: the consultation and SOAP notes; testing movement (active, passive, resisted); red flags and when to stop and refer. Each idea has a plain explanation, a silly picture, a memory aid tied to the topic and a massage example, then a short check with a "why" for every answer. Pass mark 80 per cent. Every fact was checked against the sources listed under each lesson. Claims that could not be checked were left out.
-
 ## Lesson 18.1: The consultation and SOAP notes (about 15 minutes)
 
 ### Let the client tell the story
 
-Assessment starts before your hands touch anyone. The client’s own account of the problem is called the subjective part, because it comes from them.
+Assessment starts before your hands touch anyone. The client’s own account of the problem is called the **subjective** part, because it comes from them.
 
 Useful questions: where is it, when did it start, how did it happen, what makes it better or worse, and has it changed? Also ask about their sport, training, work and health.
 
@@ -29,7 +28,7 @@ Record what the client says factually, without judging. If they haven’t done t
 
 ### SOAP notes
 
-Many therapists write up each session using SOAP: Subjective, Objective, Assessment, Plan.
+Many therapists write up each session using **SOAP**: Subjective, Objective, Assessment, Plan.
 
 Subjective is the client’s account. Objective is what you observe, measure and test, in enough detail that another therapist could follow it. Assessment is your professional judgement and the reasoning behind it. Plan is what happens next: treatment, home exercises, how often, and any referral.
 
@@ -87,15 +86,15 @@ Sources: [Physiopedia, SOAP Notes](https://www.physio-pedia.com/SOAP_Notes)
 
 ### Three ways to move a joint
 
-James Cyriax, a British doctor often called the father of orthopaedic medicine, developed a system called selective tissue tension testing.
+James Cyriax, a British doctor often called the father of **orthopaedic medicine**, developed a system called **selective tissue tension testing**.
 
-Active movement: the client moves the joint themselves. Passive movement: you move it while the client relaxes. Resisted movement: the client pushes against your hand while the joint stays still (an isometric contraction).
+**Active movement**: the client moves the joint themselves. **Passive movement**: you move it while the client relaxes. **Resisted movement**: the client pushes against your hand while the joint stays still (an **isometric contraction**).
 
 The idea is that each test stresses different tissues. Contractile tissue means muscle and its tendon attachments. Inert tissue means structures that don’t contract, such as ligaments, the joint capsule and bursae.
 
 **Picture this.** A puppet show. Active: the puppet dances by itself. Passive: you move the puppet’s strings while it goes floppy. Resisted: the puppet pushes against your hand but doesn’t move.
 
-**Memory aid: They do it, you do it, push me.** Active: they do it. Passive: you do it. Resisted: they push, nothing moves. Resisted tests the muscle, because only muscle can push.
+**Memory aid: They move, you move, nobody moves.** Active: they move it. Passive: you move it while they relax. Resisted: they push, you hold, nobody moves. Only muscle can push, so resisted tests the muscle.
 
 **On the couch.** Before massaging a sore shoulder, try the three tests gently and compare with the other side. They help you decide what tissue to focus on, and whether you need to refer.
 
@@ -103,9 +102,9 @@ The idea is that each test stresses different tissues. Contractile tissue means 
 
 ### Reading the patterns
 
-Pain on resisted testing points to contractile tissue (muscle or tendon), because only contracting tissue is working hard while the joint stays still.
+Pain on resisted testing points to **contractile tissue** (muscle or tendon), because only contracting tissue is working hard while the joint stays still.
 
-Pain on active and passive movement in the same direction points to inert tissue, such as a ligament or the capsule, because it is stretched or squeezed either way.
+Pain on active and passive movement in the same direction points to **inert tissue**, such as a ligament or the capsule, because it is stretched or squeezed either way.
 
 Pain on active movement in one direction and passive movement in the opposite direction points to contractile tissue: the muscle hurts when it works, and again when you stretch it.
 
@@ -163,7 +162,7 @@ Sources: [Wikipedia, James Cyriax](https://en.wikipedia.org/wiki/James_Cyriax); 
 
 ### What red flags are
 
-Red flags are signs and symptoms that might mean something serious, such as cancer, infection, a fracture or nerve compression, is behind the pain.
+**Red flags** are signs and symptoms that might mean something serious, such as cancer, infection, a fracture or nerve compression, is behind the pain.
 
 Examples include a history of cancer, unexplained weight loss, fever or chills, and pain that doesn’t improve. Age over 50 adds to concern when combined with others.
 
@@ -179,15 +178,15 @@ Red flags are screening aids, not a diagnosis. One on its own often means little
 
 ### Two you must never miss
 
-Cauda equina syndrome: the bundle of nerves at the bottom of the spinal cord gets squashed. Warning signs include numbness or pins and needles around the genitals, bottom or inner thighs (saddle numbness), changes in bladder or bowel control, and weakness or numbness in both legs. It is an emergency: send the client to A&E straight away, because delay can cause permanent damage.
+**Cauda equina syndrome**: the bundle of nerves at the bottom of the spinal cord gets squashed. Warning signs include numbness or pins and needles around the genitals, bottom or inner thighs (**saddle numbness**), changes in bladder or bowel control, and weakness or numbness in both legs. It is an emergency: send the client to A&E straight away, because delay can cause permanent damage.
 
-Deep vein thrombosis (DVT): a blood clot in a deep vein, usually in the leg. Signs include throbbing pain, swelling and warm skin in one leg, usually the calf or thigh. The NHS says to get an urgent GP appointment or call 111, and to call 999 if there is also breathlessness or chest pain, because the clot may have travelled to the lungs.
+**Deep vein thrombosis** (**DVT**): a blood clot in a deep vein, usually in the leg. Signs include throbbing pain, swelling and warm skin in one leg, usually the calf or thigh. The NHS says to get an urgent GP appointment or call 111, and to call 999 if there is also breathlessness or chest pain, because the clot may have travelled to the lungs.
 
 Never massage a leg you suspect has a DVT.
 
 **Picture this.** A horse’s tail (cauda equina is Latin for horse’s tail) wrapped round a saddle. And a single swollen, red, hot calf glowing like a warning light.
 
-**Memory aid: Saddle, bladder, legs: go now. One hot calf: hands off.** Numb saddle, bladder or bowel changes, or weak legs: send them to A&E now. One hot, swollen, painful calf: don’t touch, get it checked urgently.
+**Memory aid: Saddle, bladder, legs: A&E now. Hot calf: hands off.** Numb saddle, bladder or bowel changes, or weak legs: send them to A&E now. One hot, swollen, painful calf: don’t touch, get it checked urgently.
 
 **On the couch.** If a client with back pain mentions numbness around their bottom or trouble passing urine, stop and tell them to go to A&E today. If one calf is hot, swollen and painful, don’t massage it: send them for urgent medical advice.
 

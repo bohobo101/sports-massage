@@ -4,6 +4,10 @@
   --glaze-cream: #FDFBF7; --deep-cobalt: #0A2A5E; --midnight-blue: #1D4E89; --parchment: #EAE3D2;
   --tissue-artery: #8B1A1A; --tissue-vein: #005F73; --tissue-nerve: #5C4500; --tissue-lymph: #2E4A27; --tissue-bone: #4A453E;
   --warm-low-glare: #FAF0DC;
+  /* Secondary and tertiary, used only for states: term highlight, progress, lesson type icons. Never for body text. */
+  --sec-plum: #6B2D5C;      /* 9.4:1 on Glaze Cream, 7.6:1 on Parchment, 9.7:1 white on plum */
+  --tert-saffron: #F2C14E;  /* Cobalt ink on saffron 8.3:1. Saffron itself is a fill, never text on cream (1.6:1) */
+  --progress-fill: var(--sec-plum);
   --kit-ink: var(--deep-cobalt); --kit-bg: var(--warm-low-glare); --kit-accent: var(--midnight-blue); --kit-line: #8C8270;
   --kit-error: var(--tissue-artery); --kit-focus: #ffdd00;
   --brand: var(--deep-cobalt); --panel: var(--parchment);
@@ -82,7 +86,10 @@ body:has(.kit-cookie) .kit-footer { padding-bottom: 160px; }
 fieldset { border: 0; padding: 0; margin: 0 0 24px; }
 legend { font-weight: 700; margin-bottom: 8px; }
 .kit-details { margin: 24px 0; }
-.kit-details summary { cursor: pointer; color: var(--kit-accent); text-decoration: underline; min-height: 44px; display: list-item; padding: 8px 0; }
+/* Disclosure link style (PLAYBOOK section 7): 1px background line under 0.2em padding, clear of descenders. */
+/* Disclosure link style (PLAYBOOK section 7): the underline sits under the words only, with 0.2em padding, clear of descenders. */
+.kit-details summary { cursor: pointer; color: var(--kit-accent); text-decoration: none; min-height: 44px; display: list-item; padding: 8px 0; }
+.kit-details summary .kit-disclosure-text { display: inline; text-decoration: none; background-image: linear-gradient(currentColor, currentColor); background-repeat: no-repeat; background-size: 100% 1px; background-position: 0 100%; padding-bottom: 0.2em; }
 .kit-details summary:focus-visible { outline: 3px solid var(--kit-focus); box-shadow: 0 0 0 6px var(--kit-ink); }
 .kit-status:empty { margin: 0; }
 .kit-warning { background: #fff; padding: 12px 16px; }
@@ -108,8 +115,9 @@ legend { font-weight: 700; margin-bottom: 8px; }
 .body-map { display: grid; gap: 24px; }
 @media (min-width: 720px) { .body-map { grid-template-columns: minmax(240px, 360px) 1fr; align-items: start; } }
 .body-map-svg { width: 100%; max-width: 360px; height: auto; display: block; }
+.image-credit { font-size: 0.85rem; max-width: 360px; }
 .body-outline circle, .body-outline path { fill: #F3EEE3; stroke: var(--tissue-bone); stroke-width: 1.5; }
-.muscle { fill: var(--parchment); stroke: var(--tissue-bone); stroke-width: 2; cursor: pointer; }
+.muscle { fill: rgba(255, 255, 255, 0.12); stroke: var(--tissue-bone); stroke-width: 2; cursor: pointer; }
 .muscle:hover { stroke: var(--kit-ink); stroke-width: 3; }
 .muscle.is-flagged { fill: #D8C9A3; stroke: var(--kit-ink); stroke-width: 5; }
 .muscle.is-selected { fill: var(--midnight-blue); stroke: var(--kit-ink); stroke-width: 3; }
@@ -148,8 +156,8 @@ legend { font-weight: 700; margin-bottom: 8px; }
 .label-disc { display: inline-flex; align-items: center; justify-content: center; width: 2.4em; height: 2.4em; margin-right: 0.5em; border-radius: 50%; vertical-align: middle; flex: none; color: #1d2b3a; line-height: 0; }
 .label-disc svg { width: 1.4em; height: 1.4em; display: block; }
 .label-disc-picture { background: #cfe8f5; }
-.label-disc-memory { background: #fbe0cc; }
-.label-disc-couch { background: #d5f0dc; }
+.label-disc-memory { background: var(--tert-saffron); }
+.label-disc-couch { background: var(--sec-plum); color: var(--glaze-cream); }
 .vote-row, .understand-row, .actions { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; margin: 12px 0; }
 .vote-btn { min-height: 44px; min-width: 44px; padding: 8px 16px; font: inherit; color: var(--kit-ink); background: var(--glaze-cream); border: 2px solid var(--kit-ink); border-radius: 8px; cursor: pointer; text-decoration: none; display: inline-flex; align-items: center; gap: 6px; }
 .vote-btn[aria-pressed="true"] { background: var(--kit-ink); color: var(--glaze-cream); }
@@ -187,4 +195,4 @@ legend { font-weight: 700; margin-bottom: 8px; }
 .body-colour .colour-line { fill: none; stroke-width: 1; }
 
 /* New terms in lesson text: pale highlight plus bold, so it doesn't rely on colour alone */
-mark.term { background: #FFF1B8; color: var(--deep-cobalt); font-weight: 600; padding: 0 0.15em; border-radius: 0.2em; }
+mark.term { background: var(--tert-saffron); color: var(--deep-cobalt); font-weight: 600; padding: 0 0.15em; border-radius: 0.2em; }

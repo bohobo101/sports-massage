@@ -26,7 +26,7 @@ export const MODULE_19_LESSONS: Lesson[] = [
         id: 'm19-l1-glide-knead',
         heading: 'Effleurage and petrissage',
         paragraphs: [
-          'Classic (Swedish) massage uses five main strokes: effleurage, petrissage, friction, tapotement and vibration.',
+          '**Classic (Swedish) massage** uses five main strokes: **effleurage**, **petrissage**, **friction**, **tapotement** and **vibration**.',
           'Effleurage is a gliding, stroking movement over the skin, usually towards the heart. It doesn’t try to move the muscle underneath. It is the stroke you use most, especially to open and close a session. You can use your palm, a soft fist or the backs of your fingers.',
           'Petrissage is kneading: you compress, pick up and release the soft tissue. Variations include squeezing, picking up, rolling and wringing. Use it when you want a deeper effect than effleurage.',
         ],
@@ -39,7 +39,7 @@ export const MODULE_19_LESSONS: Lesson[] = [
         id: 'm19-l1-rub-tap-shake',
         heading: 'Friction, tapotement and vibration',
         paragraphs: [
-          'Friction is a small, firm rubbing movement, often circular or across the grain of the tissue, aimed at deeper structures. Avoid it on injured or inflamed areas.',
+          'Friction is a small, firm rubbing movement, often circular or across the grain of the tissue, aimed at deeper structures. Avoid it on fresh or inflamed injuries.',
           'Tapotement is rhythmic percussion: hacking, clapping, beating or pounding, often with quick alternating hands.',
           'Vibration is a rapid shaking or trembling of a body part, used for a short time.',
         ],
@@ -74,9 +74,9 @@ export const MODULE_19_LESSONS: Lesson[] = [
       {
         id: 'm19-q1-4',
         prompt: 'Where should you avoid friction?',
-        options: ['On a healthy, warmed-up calf', 'On an injured or inflamed area', 'On the back', 'Anywhere after effleurage'],
+        options: ['On a healthy, warmed-up calf', 'On a fresh or inflamed injury', 'On the back', 'Anywhere after effleurage'],
         answer: 1,
-        explanation: 'Avoid friction on injured or inflamed areas, as you learned with PEACE in Module 16. A healthy calf or back can take friction, and following effleurage is the normal order, not a reason to avoid it.',
+        explanation: 'Avoid friction on fresh or inflamed injuries, as you learned with PEACE in Module 16. A healthy calf or back can take friction, and following effleurage is the normal order, not a reason to avoid it.',
       },
     ],
   },
@@ -94,7 +94,10 @@ export const MODULE_19_LESSONS: Lesson[] = [
         heading: 'Four possible ways massage works',
         paragraphs: [
           'A well-known review by Weerapong, Hume and Kolt sorted the proposed effects of massage into four groups.',
-          'Biomechanical: pressure may make muscle more compliant (less stiff), increasing range of motion. Physiological: pressure may increase blood flow, and rubbing may warm the muscle. Neurological: depending on the technique, massage may increase or decrease how excitable the nerves to the muscle are. Psychological: less anxiety and better mood, which help relaxation.',
+          '**Biomechanical**: pressure may make muscle more compliant (less stiff), increasing **range of motion**.',
+          '**Physiological**: pressure may increase blood flow, and rubbing may warm the muscle.',
+          '**Neurological**: depending on the technique, massage may make the nerves to the muscle more or less excitable.',
+          '**Psychological**: less anxiety and better mood, which help relaxation.',
           'The authors were honest: many of these mechanisms are proposed rather than proven, and there is little scientific data on massage improving performance.',
         ],
         picture: 'Four doors into the same massage room, labelled Body, Blood, Brain and Mood. Some doors have a sign saying “proven”, and others say “we think so”.',
@@ -160,8 +163,8 @@ export const MODULE_19_LESSONS: Lesson[] = [
         id: 'm19-l3-lactic',
         heading: 'Myth: massage flushes out lactic acid',
         paragraphs: [
-          'Many people believe massage speeds up blood flow and flushes lactic acid out of tired muscles.',
-          'Wiltshire and colleagues tested this in 2010. Twelve people did hard handgrip exercise, then recovered with rest, light exercise or massage (effleurage and petrissage). Blood flow in the forearm was highest with passive rest and lowest with massage, and massage slowed the removal of lactate.',
+          'Many people believe massage speeds up blood flow and flushes **lactic acid** out of tired muscles.',
+          'Wiltshire and colleagues tested this in 2010. Twelve people did hard handgrip exercise, then recovered with rest, light exercise or massage (effleurage and petrissage). Blood flow in the forearm was highest with passive rest and lowest with massage, and massage slowed the removal of **lactate**.',
           'It was a small study of the forearm, and it measured blood flow and lactate rather than how people felt or performed. But it’s a good reason not to promise clients that massage “flushes out lactic acid”.',
         ],
         picture: 'A massage therapist with a plunger trying to flush lactic acid out of a leg, while a scientist with a clipboard shakes their head.',
@@ -173,7 +176,7 @@ export const MODULE_19_LESSONS: Lesson[] = [
         id: 'm19-l3-friction',
         heading: 'Deep friction: popular, but unproven',
         paragraphs: [
-          'Deep friction massage, made famous by James Cyriax (Module 18), is used on tendons and ligaments. The idea is to keep tissue mobile and stop scar tissue sticking where it shouldn’t.',
+          '**Deep friction** massage, made famous by James Cyriax (Module 18), is used on tendons and ligaments. The idea is to keep tissue mobile and stop scar tissue sticking where it shouldn’t.',
           'A systematic review of deep friction for tendinopathy found only anecdotal support. The studies were too different to combine, and therapists don’t all apply it the same way.',
           'That doesn’t mean never use it. It means be honest that the evidence is limited, and use it as one part of a plan alongside loading exercise.',
         ],

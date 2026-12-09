@@ -8,16 +8,15 @@ source of truth: src/lessons/module-16.ts (the app reads this file). Regenerate 
 # Module 16: Inflammation and healing
 
 Three lessons: inflammation; how soft tissue heals; helping healing with PEACE and LOVE. Each idea has a plain explanation, a silly picture, a memory aid tied to the topic and a massage example, then a short check with a "why" for every answer. Pass mark 80 per cent. Every fact was checked against the sources listed under each lesson. Claims that could not be checked were left out.
-
 ## Lesson 16.1: Inflammation (about 15 minutes)
 
 ### The signs you can see and feel
 
-Inflammation is the body’s response to damage. It doesn’t need an infection: a torn muscle or a sprained ankle sets it off too.
+**Inflammation** is the body’s response to damage. It doesn’t need an infection: a torn muscle or a sprained ankle sets it off too.
 
 The four classic signs are heat, redness, pain and swelling. Loss of function is sometimes added as a fifth.
 
-Inflammation is useful. It removes debris, walls off the area and brings in the clotting factors that start repair.
+Inflammation is useful. It removes debris, walls off the area and brings in the **clotting factors** that start repair.
 
 **Picture this.** Stubbing your toe on the bed. Within minutes it’s hot, red, throbbing, puffed up, and you can’t bend it properly.
 
@@ -29,11 +28,11 @@ Inflammation is useful. It removes debris, walls off the area and brings in the 
 
 ### Why each sign happens
 
-Damaged cells release chemicals. Histamine widens the local blood vessels (vasodilation), so more blood flows in. That extra blood causes the heat and redness.
+Damaged cells release chemicals. **Histamine** widens the local blood vessels (**vasodilation**), so more blood flows in. That extra blood causes the heat and redness.
 
-Histamine also makes the capillaries leaky. Plasma leaks into the tissue and becomes the swelling (oedema).
+Histamine also makes the capillaries leaky. Plasma leaks into the tissue and becomes the swelling (**oedema**).
 
-Prostaglandins also widen vessels and are a major cause of the pain. Painkillers such as ibuprofen and aspirin work by reducing prostaglandin production.
+**Prostaglandins** also widen vessels and are a major cause of the pain. Painkillers such as ibuprofen and aspirin work by reducing prostaglandin production.
 
 **Picture this.** A motorway with extra lanes suddenly opened (vasodilation). More traffic pours in, the road gets hot and red with brake lights, and the leaky hard shoulder lets cars spill out onto the verge (swelling).
 
@@ -45,11 +44,11 @@ Prostaglandins also widen vessels and are a major cause of the pain. Painkillers
 
 ### The clean-up crew, and when it goes on too long
 
-Neutrophils, a type of white blood cell, arrive early. Then macrophages are called in to clear up the debris.
+**Neutrophils**, a type of white blood cell, arrive early. Then **macrophages** are called in to clear up the debris.
 
-Acute inflammation is a short-term response to an injury.
+**Acute inflammation** is a short-term response to an injury.
 
-If the cause isn’t sorted out, inflammation can become chronic. Chronic inflammation is linked with tissue destruction and fibrosis (extra scar-like tissue). Causes include persisting irritants and autoimmune conditions such as rheumatoid arthritis.
+If the cause isn’t sorted out, inflammation can become chronic. **Chronic inflammation** is linked with tissue destruction and **fibrosis** (extra scar-like tissue). Causes include persisting irritants and **autoimmune** conditions such as rheumatoid arthritis.
 
 **Picture this.** After a party, the first friends to arrive grab the mess quickly (neutrophils). Then the professional cleaners turn up with hoovers and bin bags to finish the job (macrophages).
 
@@ -107,9 +106,9 @@ Bleeding: lasts roughly 6 to 8 hours after the injury (up to 24 hours for a crus
 
 Inflammation: starts within 6 to 8 hours, peaks at 1 to 3 days, and settles over a few weeks.
 
-Proliferation: starts 24 to 48 hours after injury and lasts up to 2 to 3 weeks. New blood vessels grow in and new tissue is laid down.
+**Proliferation**: starts 24 to 48 hours after injury and lasts up to 2 to 3 weeks. New blood vessels grow in and new tissue is laid down.
 
-Remodelling: starts around the peak of proliferation and carries on for a long time, slowly organising the new tissue into a scar. The phases overlap rather than switching cleanly from one to the next.
+**Remodelling**: starts around the peak of proliferation and carries on for a long time, slowly organising the new tissue into a scar. The phases overlap rather than switching cleanly from one to the next.
 
 **Picture this.** A burst water pipe in a house. First the leak (bleeding). Then the emergency crew and cleaners (inflammation). Then the builders put up new walls (proliferation). Finally the decorators spend months sanding, painting and tidying (remodelling).
 
@@ -121,9 +120,9 @@ Remodelling: starts around the peak of proliferation and carries on for a long t
 
 ### Collagen: temporary first, stronger later
 
-Fibroblasts are the builder cells. In proliferation they first make type III collagen, a quick, weaker type.
+**Fibroblasts** are the builder cells. In proliferation they first make **type III collagen**, a quick, weaker type.
 
-As the tissue matures they make less type III and more of the stronger type I collagen.
+As the tissue matures they make less type III and more of the stronger **type I collagen**.
 
 Even after remodelling, scar tissue rarely gets back the full strength of the original tissue.
 
@@ -179,15 +178,15 @@ Sources: [Physiopedia, Soft Tissue Healing](https://www.physio-pedia.com/Soft_Ti
 
 ### Straight after injury: PEACE
 
-Blaise Dubois and Jean-Francois Esculier wrote PEACE and LOVE for soft tissue injuries in the British Journal of Sports Medicine. Many people still learned the older RICE (rest, ice, compression, elevation).
+Blaise Dubois and Jean-Francois Esculier wrote **PEACE** and **LOVE** for soft tissue injuries in the British Journal of Sports Medicine. Many people still learned the older **RICE** (rest, ice, compression, elevation).
 
-P is Protect: limit movement for about 1 to 3 days, letting pain guide you.
+P is **Protect**: limit movement for about 1 to 3 days, letting pain guide you.
 
-E is Elevate: raise the limb above the heart. The evidence is weak, but the risk is low.
+E is **Elevate**: raise the limb above the heart. The evidence is weak, but the risk is low.
 
 A is Avoid anti-inflammatories. Inflammation is part of healing, and the authors say there is no high-quality evidence for ice on soft tissue injuries.
 
-C is Compress, with tape or bandages, to limit swelling. E is Educate: active recovery beats passive treatment, and realistic expectations matter.
+C is **Compress**, with tape or bandages, to limit swelling. E is Educate: active recovery beats passive treatment, and realistic expectations matter.
 
 **Picture this.** A peace sign held up over a freshly sprained ankle resting on a cushion, wrapped in a bandage, with a little sign saying “let the crew work”.
 
@@ -199,11 +198,11 @@ C is Compress, with tape or bandages, to limit swelling. E is Educate: active re
 
 ### After the first few days: LOVE
 
-L is Load: bring back movement and exercise early, as symptoms allow.
+L is **Load**: bring back movement and exercise early, as symptoms allow.
 
-O is Optimism: positive expectations help, while fear and low mood can slow recovery.
+O is **Optimism**: positive expectations help, while fear and low mood can slow recovery.
 
-V is Vascularisation: start pain-free aerobic exercise a few days after injury to increase blood flow.
+V is **Vascularisation**: start pain-free aerobic exercise a few days after injury to increase blood flow.
 
 E is Exercise: rebuild mobility, strength and balance.
 
