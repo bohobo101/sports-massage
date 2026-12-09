@@ -27,7 +27,7 @@ export const MODULE_9_LESSONS: Lesson[] = [
           'The tubes that just carry air are the conducting zone. The parts where gases are actually swapped are the respiratory zone.',
         ],
         picture: 'An upside-down tree growing in your chest. The trachea is the trunk, the bronchi are the two big branches, the bronchioles are the twigs, and the alveoli are bunches of grapes hanging off the end of every twig.',
-        memoryAid: { title: 'No Posh Lady Takes Buses Before Afternoon', text: 'Nose, Pharynx, Larynx, Trachea, Bronchi, Bronchioles, Alveoli: the route from outside to the grapes.' },
+        memoryAid: { title: 'Naughty Pensioners Let Those Bottom Burps Attack', text: 'Nose, Pharynx, Larynx, Trachea, Bronchi, Bronchioles, Alveoli: the route air takes from outside to the grapes. Fitting, since burps are air going the wrong way.' },
         onTheCouch: 'When you work near the front of a client’s neck, remember what’s in there: the windpipe as well as the carotid sheath from Module 5. Another reason that area never gets deep pressure.',
         simpler: 'Air goes in through the nose, down the throat and voice box, into the windpipe, then into two bronchi, smaller and smaller tubes, and finally tiny air sacs called alveoli.',
       },

@@ -10,6 +10,7 @@ source of truth: src/lessons/module-09.ts (the app reads this file). Regenerate 
 Two lessons: airways and lungs; the breathing muscles. Each idea has a plain explanation, a silly picture, a memory aid and a massage example, then a short check with a "why" for every answer. Pass mark 80 per cent. Every fact was checked against the sources listed under each lesson. Claims that could not be checked were left out.
 
 ## Lesson 9.1: Airways and lungs (about 15 minutes)
+## Lesson 9.1: Airways and lungs (about 15 minutes)
 
 ### The route in: nose to alveoli
 
@@ -21,7 +22,7 @@ The tubes that just carry air are the conducting zone. The parts where gases are
 
 **Picture this.** An upside-down tree growing in your chest. The trachea is the trunk, the bronchi are the two big branches, the bronchioles are the twigs, and the alveoli are bunches of grapes hanging off the end of every twig.
 
-**Memory aid: No Posh Lady Takes Buses Before Afternoon.** Nose, Pharynx, Larynx, Trachea, Bronchi, Bronchioles, Alveoli: the route from outside to the grapes.
+**Memory aid: Naughty Pensioners Let Those Bottom Burps Attack.** Nose, Pharynx, Larynx, Trachea, Bronchi, Bronchioles, Alveoli: the route air takes from outside to the grapes. Fitting, since burps are air going the wrong way.
 
 **On the couch.** When you work near the front of a client’s neck, remember what’s in there: the windpipe as well as the carotid sheath from Module 5. Another reason that area never gets deep pressure.
 
