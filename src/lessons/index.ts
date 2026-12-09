@@ -1,4 +1,7 @@
 import { MODULE_1_LESSONS } from './module-01';
+import { MODULE_2_LESSONS } from './module-02';
+import { MODULE_3_LESSONS } from './module-03';
+import { MODULE_4_LESSONS } from './module-04';
 import { MODULE_5_LESSONS } from './module-05';
 import { MODULE_6_LESSONS } from './module-06';
 import { MODULE_7_LESSONS } from './module-07';
@@ -19,10 +22,13 @@ import { MODULE_21_LESSONS } from './module-21';
 import type { Lesson, Module, Question } from './types';
 
 /** Every lesson that is written and checked for the app. Other modules are in content/SYLLABUS.md. */
-export const LESSONS: Lesson[] = [...MODULE_1_LESSONS, ...MODULE_5_LESSONS, ...MODULE_6_LESSONS, ...MODULE_7_LESSONS, ...MODULE_8_LESSONS, ...MODULE_9_LESSONS, ...MODULE_10_LESSONS, ...MODULE_11_LESSONS, ...MODULE_12_LESSONS, ...MODULE_13_LESSONS, ...MODULE_14_LESSONS, ...MODULE_15_LESSONS, ...MODULE_16_LESSONS, ...MODULE_17_LESSONS, ...MODULE_18_LESSONS, ...MODULE_19_LESSONS, ...MODULE_20_LESSONS, ...MODULE_21_LESSONS];
+export const LESSONS: Lesson[] = [...MODULE_1_LESSONS, ...MODULE_2_LESSONS, ...MODULE_3_LESSONS, ...MODULE_4_LESSONS, ...MODULE_5_LESSONS, ...MODULE_6_LESSONS, ...MODULE_7_LESSONS, ...MODULE_8_LESSONS, ...MODULE_9_LESSONS, ...MODULE_10_LESSONS, ...MODULE_11_LESSONS, ...MODULE_12_LESSONS, ...MODULE_13_LESSONS, ...MODULE_14_LESSONS, ...MODULE_15_LESSONS, ...MODULE_16_LESSONS, ...MODULE_17_LESSONS, ...MODULE_18_LESSONS, ...MODULE_19_LESSONS, ...MODULE_20_LESSONS, ...MODULE_21_LESSONS];
 
 export const MODULES: Module[] = [
   { number: 1, title: 'Foundations', lessons: MODULE_1_LESSONS.map((l) => l.id) },
+  { number: 2, title: 'Bones', lessons: MODULE_2_LESSONS.map((l) => l.id) },
+  { number: 3, title: 'Joints', lessons: MODULE_3_LESSONS.map((l) => l.id) },
+  { number: 4, title: 'Muscles', lessons: MODULE_4_LESSONS.map((l) => l.id) },
   { number: 5, title: 'Muscular system map', lessons: MODULE_5_LESSONS.map((l) => l.id) },
   { number: 6, title: 'Nervous system', lessons: MODULE_6_LESSONS.map((l) => l.id) },
   { number: 7, title: 'Cardiovascular system', lessons: MODULE_7_LESSONS.map((l) => l.id) },
