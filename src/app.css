@@ -9,13 +9,16 @@
   --brand: var(--deep-cobalt); --panel: var(--parchment);
   /* Midnight blue is under 7:1 on parchment, so links on parchment use deep cobalt */
   --link-on-panel: var(--deep-cobalt);
+  /* Lexend for reading text, Source Serif 4 for headings (both bundled, so the same on every device) */
+  --kit-body: "Lexend", Arial, sans-serif;
+  --kit-display: "Source Serif 4", Georgia, serif;
   color-scheme: light;
 }
-/* Dyslexia-friendly setting: OpenDyslexic, WCAG 1.4.12 spacing, warm low-glare background */
+/* Dyslexia-friendly setting: Atkinson Hyperlegible, WCAG 1.4.12 spacing, warm low-glare background */
 :root[data-dyslexia=true] {
   --kit-bg: var(--warm-low-glare);
-  --kit-body: "OpenDyslexic", "Source Sans 3", Arial, sans-serif;
-  --kit-display: "OpenDyslexic", Georgia, serif;
+  --kit-body: "Atkinson Hyperlegible", "Lexend", Arial, sans-serif;
+  --kit-display: "Atkinson Hyperlegible", Georgia, serif;
 }
 :root[data-dyslexia=true] body { letter-spacing: 0.12em; word-spacing: 0.16em; line-height: 1.8; }
 :root[data-dyslexia=true] :is(h1, h2, h3) { letter-spacing: 0.06em; line-height: 1.5; }
