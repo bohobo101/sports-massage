@@ -1,5 +1,4 @@
 import SupportCard from '../../components/SupportCard';
-import { getConsent } from '../../lib/analytics';
 import { APP_NAME } from '../config';
 import { useAuth } from '../auth';
 import becks from '../../assets/becks.jpg';
@@ -37,7 +36,7 @@ export default function Home() {
         </section>
       )}
       {/* Shows only after a completed lesson, following the kit rules in lib/kofi.ts. No lessons yet, so 0 for now. */}
-      <SupportCard actionsDone={0} placement="home" photoSrc={becks} blocked={getConsent() === null} />
+      <SupportCard actionsDone={0} placement="home" photoSrc={becks} />
     </>
   );
 }

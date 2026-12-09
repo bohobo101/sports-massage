@@ -1,11 +1,10 @@
 import { useEffect, useRef, useState, type ComponentType } from 'react';
-import CookieBar from '../components/CookieBar';
 import Footer from '../components/Footer';
 import { InstallButton, UpdateBanner } from '../components/UpdateBanner';
 import { trackPage } from '../lib/analytics';
 import { isIos } from '../lib/pwa';
 import { AuthProvider } from './auth';
-import { APP_NAME, CONTACT_EMAIL, GA_ID } from './config';
+import { APP_NAME, CONTACT_EMAIL, CF_BEACON_TOKEN } from './config';
 import { normalise, onLinkClick, usePath } from './router';
 import Account from './pages/Account';
 import Feedback from './pages/Feedback';
@@ -62,7 +61,6 @@ export default function App() {
   const route = ROUTES[path] ?? lessonRoute(path) ?? NOT_FOUND;
   const main = useRef<HTMLElement>(null);
   const first = useRef(true);
-  const [cookieKey, setCookieKey] = useState(0);
 
   useEffect(() => {
     document.addEventListener('click', onLinkClick);
@@ -100,8 +98,7 @@ export default function App() {
       <main id="main" ref={main} tabIndex={-1} className="wrap">
         <Page key={path} />
       </main>
-      <Footer onChangeCookies={() => setCookieKey((k) => k + 1)} contactEmail={CONTACT_EMAIL || undefined} iosHint={isIos()} dedication="This app is dedicated to my sports massage anatomy teacher, the inimitable oracle of anatomy, Alice Grayson" />
-      <CookieBar appName={APP_NAME} gaId={GA_ID} reopenKey={cookieKey} />
+      <Footer contactEmail={CONTACT_EMAIL || undefined} iosHint={isIos()} dedication="This app is dedicated to my sports massage anatomy teacher, the inimitable oracle of anatomy, Alice Grayson" />
     </AuthProvider>
   );
 }

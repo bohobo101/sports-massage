@@ -15,6 +15,6 @@ Read `PLAYBOOK.md` (in this repo or the kit, bohobo101/add-pwa-kit) before any w
 ## Non-negotiables
 - WCAG 2.2 AAA, checked with axe-core via Playwright.
 - No streaks, nudges, reminders, push notifications or guilt wording, ever.
-- GA4 only after consent. Ko-fi follows `lib/kofi.ts` rules and is web only (never in an Android build).
+- Analytics is Cloudflare Web Analytics (cookieless, no banner). Ko-fi follows `lib/kofi.ts` rules and is web only (never in an Android build).
 - Never invent facts; flag unverified content and cite sources.
 - Never commit secrets, `.env.local` or the admin email.

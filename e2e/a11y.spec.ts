@@ -94,7 +94,7 @@ for (const size of SIZES) {
 
 test('Google Analytics loads only after consent', async ({ page }) => {
   const gaRequests: string[] = [];
-  await page.route('https://www.googletagmanager.com/**', (r) => { gaRequests.push(r.request().url()); return r.abort(); });
+  await page.route('https://static.cloudflareinsights.com/**', (r) => { gaRequests.push(r.request().url()); return r.abort(); });
   await page.goto('/');
   await page.waitForLoadState('networkidle');
   expect(gaRequests).toEqual([]);

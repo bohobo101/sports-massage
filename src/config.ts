@@ -3,7 +3,7 @@ const env = import.meta.env;
 
 export const APP_NAME = 'Sports Massage Anatomy';
 export const SITE_URL = 'https://sports-massage.afterdarkdesigns.co.uk';
-export const GA_ID: string = env.VITE_GA_ID ?? '';
+export const CF_BEACON_TOKEN: string = env.VITE_CF_BEACON_TOKEN ?? '';
 export const CONTACT_EMAIL: string = env.VITE_CONTACT_EMAIL ?? '';
 
 export const firebaseConfig = {
