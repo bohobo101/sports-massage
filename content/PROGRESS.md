@@ -15,7 +15,8 @@ Share this page with the teacher. Status key: done, in progress, next, not start
 | 4 deep dive 2 | Sliding filament detail | done | passed | no |
 | 4 deep dive 3 | Muscle fibre types | done, merged (content/lessons/module-04-deep-dive-fibre-types.md) | not yet taken | no |
 | 4 deep dive 4 | Contraction types | draft (content/lessons/module-04-deep-dive-contraction-types.md) | not yet taken | no |
-| 5 to 20 | Phases 2 to 6 (see content/SYLLABUS.md) | not started | not started | no |
+| 5 | Phase 2: Muscular system map (content/lessons/module-05-muscular-system-map.md) | draft, PR 6 | not yet taken | no |
+| 6 to 20 | Phases 2 to 6 (see content/SYLLABUS.md) | not started | not started | no |
 
 ## Notes for the teacher
 
