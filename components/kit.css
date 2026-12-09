@@ -39,3 +39,9 @@ a:hover, .kit-link-btn:hover, .kit-btn.kit-quiet:hover { text-decoration-thickne
 .kit-warning { border-left:4px solid var(--kit-error); padding-left:12px; }
 @media (prefers-reduced-motion: reduce) { * { animation:none !important; transition:none !important; scroll-behavior:auto !important; } }
 @media (forced-colors: active) { .kit-btn { border:2px solid ButtonText; } }
+/* Failure and success messages (section 21): face, bold lead word, border style differs (solid vs double). */
+.kit-message { display:flex; gap:12px; align-items:flex-start; padding:16px; margin:16px 0; background:var(--kit-bg); }
+.kit-message p { margin:0; }
+.kit-message-face { flex:0 0 auto; height:40px; width:40px; }
+.kit-message-error { border:3px solid var(--kit-ink); border-left-width:10px; }
+.kit-message-success { border:6px double var(--kit-ink); }

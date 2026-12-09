@@ -1,5 +1,6 @@
 import { useId, useRef, useState, type FormEvent } from 'react';
 import { trackEvent } from '../lib/analytics';
+import { ErrorMessage, SuccessMessage } from './Message';
 
 export type FeedbackKind = 'fix' | 'nice';
 export interface FeedbackData { message: string; kind: FeedbackKind; uid: string }
@@ -80,11 +81,9 @@ export default function FeedbackForm({ send, uid, signInHref = '/account' }:
           aria-describedby={`${id}-hint${error ? ` ${id}-message-error` : ''}`} aria-invalid={!!error || undefined} />
       </div>
       <button type="submit" className="kit-btn kit-primary">Send</button>
-      <p role="status">
-        {status === 'sending' && 'Sending, please wait'}
-        {status === 'sent' && 'Thank you. Your message has been sent.'}
-        {status === 'error' && 'Your message could not be sent. Check your connection and try again.'}
-      </p>
+      {status === 'sending' && <p role="status">Sending, please wait</p>}
+      {status === 'sent' && <SuccessMessage>Thank you. Your message has been sent.</SuccessMessage>}
+      {status === 'error' && <ErrorMessage>Your message could not be sent. Check your connection and try again.</ErrorMessage>}
     </form>
   );
 }
