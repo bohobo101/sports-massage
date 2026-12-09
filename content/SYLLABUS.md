@@ -6,7 +6,7 @@ reviewed: false
 
 # Sports Massage Anatomy and Physiology
 
-A course in 6 phases and 20 modules. Each module has lessons. Each lesson ends with a short check (pass mark 80 per cent). Missed questions come back in the app's review queue.
+A course in 6 phases and 21 modules. Each module has lessons. Each lesson ends with a short check (pass mark 80 per cent). Missed questions come back in the app's review queue.
 
 Time: 20 to 45 minutes a day. Progress is in content/PROGRESS.md, which is shared with the teacher.
 
@@ -29,46 +29,49 @@ The module list is a proposal. Check it against the Level 4 course specification
 | 3 | Joints | 3.1 Joint types. 3.2 Cartilage. 3.3 Synovial movements | Done (notes) |
 | 4 | Muscles | 4.1 Muscle types and structure. 4.2 Origin, insertion and roles. Deep dives: connective tissue, sliding filaments, fibre types, contraction types | Done (notes); deep dives 3 and 4 need a check |
 
-## Phase 2: Systems that matter for massage (Modules 5 to 9)
+## Phase 2: Systems that matter for massage (Modules 5 to 10)
+
+Module 5 became the muscular system map, so the nervous system moved to Module 6 and every later module moved down one. The course now has 21 modules.
 
 | Module | Title | Planned lessons | Status |
 |---|---|---|---|
-| 5 | Nervous system | Nerve cells, the spinal cord, sensation and pain, reflexes | Not started |
-| 6 | Cardiovascular system | The heart, arteries, veins, capillaries, blood flow | Not started |
-| 7 | Lymphatic system | Lymph vessels, nodes, drainage | Not started |
-| 8 | Respiratory system | Lungs, breathing muscles, breathing and relaxation | Not started |
-| 9 | Skin and fascia | Skin layers, fascia, tissue glide | Not started |
+| 5 | Muscular system map | Neck, shoulders and arms; the trunk; hips and thighs; the lower leg | Done (app format) |
+| 6 | Nervous system | Nerve cells; the spinal cord and spinal nerves; sensation and pain; reflexes and autopilot | Written (app format) |
+| 7 | Cardiovascular system | The heart, arteries, veins, capillaries, blood flow | Not started |
+| 8 | Lymphatic system | Lymph vessels, nodes, drainage | Not started |
+| 9 | Respiratory system | Lungs, breathing muscles, breathing and relaxation | Not started |
+| 10 | Skin and fascia | Skin layers, fascia, tissue glide | Not started |
 
-## Phase 3: Functional biomechanics (Modules 10 to 14)
-
-| Module | Title | Planned lessons | Status |
-|---|---|---|---|
-| 10 | The spine | Curves, discs, spinal muscles | Not started |
-| 11 | Shoulder and upper limb | Shoulder girdle, rotator cuff, elbow, wrist, hand | Not started |
-| 12 | Hip and pelvis | Hip joint, pelvic muscles, sacroiliac joint | Not started |
-| 13 | Knee and ankle | Knee and ankle joints, ligaments, the ankle's special movements | Not started |
-| 14 | Movement and gait | Walking, running, posture | Not started |
-
-## Phase 4: Pathology and assessment (Modules 15 to 17)
+## Phase 3: Functional biomechanics (Modules 11 to 15)
 
 | Module | Title | Planned lessons | Status |
 |---|---|---|---|
-| 15 | Inflammation and healing | Acute and chronic changes, tissue repair | Not started |
-| 16 | Common sports injuries | Strains, sprains, tendinopathy, muscle soreness | Not started |
-| 17 | Assessment and clinical reasoning | Observation, palpation, client history, red flags | Not started |
+| 11 | The spine | Curves, discs, spinal muscles | Not started |
+| 12 | Shoulder and upper limb | Shoulder girdle, rotator cuff, elbow, wrist, hand | Not started |
+| 13 | Hip and pelvis | Hip joint, pelvic muscles, sacroiliac joint | Not started |
+| 14 | Knee and ankle | Knee and ankle joints, ligaments, the ankle's special movements | Not started |
+| 15 | Movement and gait | Walking, running, posture | Not started |
 
-## Phase 5: Treatment application (Modules 18 to 19)
-
-| Module | Title | Planned lessons | Status |
-|---|---|---|---|
-| 18 | Massage techniques and physiology | What each stroke does to tissue and circulation | Not started |
-| 19 | Treatment planning | Pre, during and post treatment, choosing techniques | Not started |
-
-## Phase 6: Integration (Module 20)
+## Phase 4: Pathology and assessment (Modules 16 to 18)
 
 | Module | Title | Planned lessons | Status |
 |---|---|---|---|
-| 20 | Case studies and professional practice | Worked cases, consent, contraindications, safety, ethics | Not started |
+| 16 | Inflammation and healing | Acute and chronic changes, tissue repair | Not started |
+| 17 | Common sports injuries | Strains, sprains, tendinopathy, muscle soreness | Not started |
+| 18 | Assessment and clinical reasoning | Observation, palpation, client history, red flags | Not started |
+
+## Phase 5: Treatment application (Modules 19 to 20)
+
+| Module | Title | Planned lessons | Status |
+|---|---|---|---|
+| 19 | Massage techniques and physiology | What each stroke does to tissue and circulation | Not started |
+| 20 | Treatment planning | Pre, during and post treatment, choosing techniques | Not started |
+
+## Phase 6: Integration (Module 21)
+
+| Module | Title | Planned lessons | Status |
+|---|---|---|---|
+| 21 | Case studies and professional practice | Worked cases, consent, contraindications, safety, ethics | Not started |
 
 ## Rhythm
 
