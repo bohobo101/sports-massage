@@ -108,8 +108,9 @@ legend { font-weight: 700; margin-bottom: 8px; }
 .body-map { display: grid; gap: 24px; }
 @media (min-width: 720px) { .body-map { grid-template-columns: minmax(240px, 360px) 1fr; align-items: start; } }
 .body-map-svg { width: 100%; max-width: 360px; height: auto; display: block; }
+.image-credit { font-size: 0.85rem; max-width: 360px; }
 .body-outline circle, .body-outline path { fill: #F3EEE3; stroke: var(--tissue-bone); stroke-width: 1.5; }
-.muscle { fill: var(--parchment); stroke: var(--tissue-bone); stroke-width: 2; cursor: pointer; }
+.muscle { fill: rgba(255, 255, 255, 0.12); stroke: var(--tissue-bone); stroke-width: 2; cursor: pointer; }
 .muscle:hover { stroke: var(--kit-ink); stroke-width: 3; }
 .muscle.is-flagged { fill: #D8C9A3; stroke: var(--kit-ink); stroke-width: 5; }
 .muscle.is-selected { fill: var(--midnight-blue); stroke: var(--kit-ink); stroke-width: 3; }

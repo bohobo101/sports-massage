@@ -59,12 +59,12 @@ export const BIARTICULAR_NOTE = {
 
 /** Simplified shapes for the preview diagram (anterior view, so the figure's left is on the viewer's right). */
 export const SHAPES: MuscleShape[] = [
-  { id: 'biceps-brachii-right', key: 'biceps-brachii', side: 'right', view: 'anterior', d: 'M62 118 C50 140 48 172 56 196 C64 200 74 198 80 192 C84 168 82 140 76 118 Z' },
-  { id: 'biceps-brachii-left', key: 'biceps-brachii', side: 'left', view: 'anterior', d: 'M238 118 C250 140 252 172 244 196 C236 200 226 198 220 192 C216 168 218 140 224 118 Z' },
-  { id: 'rectus-femoris-right', key: 'rectus-femoris', side: 'right', view: 'anterior', d: 'M120 262 C112 290 112 330 118 362 L134 362 C140 330 140 290 134 262 Z' },
-  { id: 'rectus-femoris-left', key: 'rectus-femoris', side: 'left', view: 'anterior', d: 'M180 262 C188 290 188 330 182 362 L166 362 C160 330 160 290 166 262 Z' },
-  { id: 'vastus-lateralis-right', key: 'vastus-lateralis', side: 'right', view: 'anterior', d: 'M110 270 C98 296 98 336 108 366 L116 364 C110 330 110 296 118 268 Z' },
-  { id: 'vastus-lateralis-left', key: 'vastus-lateralis', side: 'left', view: 'anterior', d: 'M190 270 C202 296 202 336 192 366 L184 364 C190 330 190 296 182 268 Z' },
+  { id: 'biceps-brachii-right', key: 'biceps-brachii', side: 'right', view: 'anterior', d: 'M175 300 C160 320 150 360 152 400 C160 420 180 420 192 404 C198 370 200 330 192 300 Z' },
+  { id: 'biceps-brachii-left', key: 'biceps-brachii', side: 'left', view: 'anterior', d: 'M465 300 C480 320 490 360 488 400 C480 420 460 420 448 404 C442 370 440 330 448 300 Z' },
+  { id: 'rectus-femoris-right', key: 'rectus-femoris', side: 'right', view: 'anterior', d: 'M262 500 C272 560 282 640 290 740 L305 740 C300 640 292 560 282 500 Z' },
+  { id: 'rectus-femoris-left', key: 'rectus-femoris', side: 'left', view: 'anterior', d: 'M378 500 C368 560 358 640 350 740 L335 740 C340 640 348 560 358 500 Z' },
+  { id: 'vastus-lateralis-right', key: 'vastus-lateralis', side: 'right', view: 'anterior', d: 'M240 500 C222 560 218 640 224 720 L256 740 C250 650 252 570 262 500 Z' },
+  { id: 'vastus-lateralis-left', key: 'vastus-lateralis', side: 'left', view: 'anterior', d: 'M400 500 C418 560 422 640 416 720 L384 740 C390 650 388 570 378 500 Z' },
 ];
 
 const cap = (s: string) => s.charAt(0).toUpperCase() + s.slice(1);
