@@ -17,8 +17,8 @@ export const lessonTitle = (lesson: Lesson) => `${lesson.code} ${lesson.title} |
 
 /** Small line glyphs inside pastel discs, in the spirit of the Open Peeps circles. Drawn for this app, so no licence applies. Decorative: the label says what they mean. */
 const ICON_PATHS = {
-  // Beach scene: sun, sea line and a palm tree
-  picture: 'M15 4a2.5 2.5 0 1 1 0 .01 M3 17c2 0 2-1 4-1s2 1 4 1 2-1 4-1 2 1 4 1 M11 17V11 M11 11c-3-1-5-3-6-6 M11 11c3-1 5-3 6-6 M11 11c-2-2-1-4 0-5 M11 11c2-2 1-4 0-5',
+  // Beach: sun, palm tree and sand line
+  picture: 'M19.5 6.5a2.5 2.5 0 1 1-5 0a2.5 2.5 0 1 1 5 0 M8.5 21C9.5 16.5 10.3 13 11 9.5 M11 9.5C8.8 7.6 6.2 7.8 4.2 9.2 M11 9.5C12.9 7.7 15.5 7.8 17.3 9.6 M11 9.5C10.4 6.8 10.9 4.7 12.6 3.4 M11 9.5C9.2 8.4 7.9 6.2 8.5 3.9 M2.5 21.5h19',
   memory: 'M12 3a6 6 0 0 0-3 11.2V17h6v-2.8A6 6 0 0 0 12 3z M9 21h6',
   couch: 'M4 11V8a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v3 M2 11h20v5H2z M4 16v3 M20 16v3',
 } as const;
