@@ -27,7 +27,7 @@ export default function Home() {
       )}
       <section className="kit-card" aria-labelledby="soon-h">
         <h2 id="soon-h">Start learning</h2>
-        <p><a href="/lessons">Go to the lessons</a>. The first module is Foundations. More lessons are being written and checked.</p>
+        <p><a href="/lessons">Go to the lessons</a>. The first module is Foundations.</p>
       </section>
       {!user && (
         <section className="kit-card" aria-labelledby="keep-h">
