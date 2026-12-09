@@ -43,7 +43,11 @@ Share this page with the teacher. Status key: done, in progress, next, not start
 | 11.1 | The building blocks: vertebrae | written | in app |
 | 11.2 | Curves, discs and ligaments | written | in app |
 | 11.3 | The muscles that hold you up | written | in app |
-| 12 to 21 | Phases 3 to 6 (see content/SYLLABUS.md) | not started | not started |
+| 12 | Shoulder and upper limb (content/lessons/module-12-shoulder-and-upper-limb.md) | written, waiting for B3x's review (9 Dec 2026) | not yet taken |
+| 12.1 | The shoulder girdle | written | in app |
+| 12.2 | The shoulder joint and rotator cuff | written | in app |
+| 12.3 | Elbow, forearm, wrist and hand | written | in app |
+| 13 to 21 | Phases 3 to 6 (see content/SYLLABUS.md) | not started | not started |
 
 ## Notes for the teacher
 
