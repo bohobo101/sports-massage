@@ -2,6 +2,8 @@ import { useEffect, useState, type KeyboardEvent } from 'react';
 import { useSettings } from '../settings';
 import { BIARTICULAR_NOTE, MUSCLES, SHAPES, biarticularTag, shapeLabel, speechFor, type MuscleShape } from './muscles';
 
+type FigureView = 'front' | 'back';
+
 function speak(text: string): void {
   const synth = typeof window !== 'undefined' ? window.speechSynthesis : undefined;
   if (!synth || typeof SpeechSynthesisUtterance === 'undefined') return;
@@ -15,9 +17,11 @@ function speak(text: string): void {
  * Tap-to-identify diagram. Every muscle shape is a labelled button for screen readers and keyboards.
  * Highlights never rely on colour alone: stripes or dots (setting), outline weight and words.
  */
-export default function BodyMap({ title = 'Front of the body, simplified' }: { title?: string }) {
+export default function BodyMap({ title: frontTitle = 'Front of the body, simplified' }: { title?: string }) {
   const s = useSettings();
   const [selected, setSelected] = useState<MuscleShape | null>(null);
+  const [view, setView] = useState<FigureView>('front');
+  const title = view === 'front' ? frontTitle : 'Back of the body, simplified';
   const opts = { biarticular: true };
 
   useEffect(() => () => { window.speechSynthesis?.cancel(); }, []);
@@ -30,9 +34,15 @@ export default function BodyMap({ title = 'Front of the body, simplified' }: { t
     if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); choose(shape); }
   };
   const facts = selected ? MUSCLES[selected.key] : null;
+  const showView = (next: FigureView) => { setView(next); setSelected(null); };
 
   return (
     <div className="body-map">
+      <div className="body-map-figure">
+      <div className="view-toggle" role="group" aria-label="Choose view">
+        <button type="button" aria-pressed={view === 'front'} onClick={() => showView('front')}>Front view</button>
+        <button type="button" aria-pressed={view === 'back'} onClick={() => showView('back')}>Back view</button>
+      </div>
       <svg viewBox="0 0 300 420" role="group" aria-labelledby="body-map-title" className="body-map-svg" data-testid="body-map">
         <title id="body-map-title">{title}</title>
         <defs>
@@ -45,12 +55,52 @@ export default function BodyMap({ title = 'Front of the body, simplified' }: { t
             <circle cx="4" cy="4" r="1.8" className="pat-fg-flag" />
           </pattern>
         </defs>
-        {/* Body outline: decoration only */}
+        {/* Body outline and details: decoration only */}
         <g aria-hidden="true" className="body-outline">
+          <path className="body-detail-fill" d="M138 56 L138 84 Q150 92 162 84 L162 56 Z" />
           <circle cx="150" cy="44" r="28" />
-          <path d="M112 84 L188 84 L230 108 L258 200 L262 240 L240 244 L222 196 L204 140 L200 250 L196 400 L156 400 L150 280 L144 400 L104 400 L100 250 L96 140 L78 196 L60 244 L38 240 L42 200 L70 108 Z" />
+          <path d="M118 84 L182 84 C 202 90 218 100 230 112 C 248 130 258 166 258 200 C 258 214 260 230 262 240 L 242 246 C 236 228 226 212 220 196 C 212 172 206 152 204 138 C 202 170 200 210 198 250 C 198 310 196 350 196 400 L 156 400 L 150 280 L 144 400 L 104 400 C 104 350 102 310 102 250 C 100 210 98 170 96 138 C 94 152 88 172 80 196 C 74 212 64 228 58 246 L 38 240 C 40 230 42 214 42 200 C 42 166 52 130 70 112 C 82 100 98 90 118 84 Z" />
+          {/* Hands with thumbs, palms facing forward */}
+          <path className="body-detail-fill" d="M38 240 L60 244 C64 256 66 270 62 278 C58 288 44 290 38 280 C32 270 34 252 38 240 Z" />
+          <path className="body-detail-fill" d="M262 240 L240 244 C236 256 234 270 238 278 C242 288 256 290 262 280 C268 270 266 252 262 240 Z" />
+          <path className="body-detail-fill" d="M38 252 C30 248 24 244 20 236 C26 232 34 238 40 246 Z" />
+          <path className="body-detail-fill" d="M262 252 C270 248 276 244 280 236 C274 232 266 238 260 246 Z" />
+          {/* Muscle-chart colours for the front (decoration only, not tappable, no facts yet) */}
+          {view === 'front' && (
+            <g aria-hidden="true" className="body-colour">
+              <path className="colour-pec" d="M150 116 C132 106 110 112 104 136 C102 148 110 160 128 162 C138 162 146 152 150 140 Z" />
+              <path className="colour-pec" d="M 150 116 C 168 106 190 112 196 136 C 198 148 190 160 172 162 C 162 162 154 152 150 140Z" />
+              <path className="colour-delt" d="M106 118 C94 124 84 140 84 162 C86 176 96 180 104 170 C110 156 114 138 106 118 Z" />
+              <path className="colour-delt" d="M 194 118 C 206 124 216 140 216 162 C 214 176 204 180 196 170 C 190 156 186 138 194 118Z" />
+              <path className="colour-obl" d="M124 166 C116 176 114 200 116 224 C124 230 132 228 134 222 L134 170 Z" />
+              <path className="colour-obl" d="M 176 166 C 184 176 186 200 184 224 C 176 230 168 228 166 222 L 166 170Z" />
+              <path className="colour-abs" d="M134 170 C138 164 162 164 166 170 L168 226 C160 232 140 232 132 226 Z" />
+              <path className="colour-line" d="M150 170 L150 230 M132 196 L168 196 M132 212 L168 212" />
+            </g>
+          )}
+          {view === 'front' ? (
+            <g className="body-detail">
+              {/* Face */}
+              <circle cx="140" cy="40" r="2.5" className="body-dot" />
+              <circle cx="160" cy="40" r="2.5" className="body-dot" />
+              <path d="M150 46 L147 56 L153 56" />
+              <path d="M141 64 Q150 70 159 64" />
+            </g>
+          ) : (
+            <g className="body-detail">
+              {/* Hair and ponytail, tied at the back of the head */}
+              <path className="body-detail-fill" d="M122 46 C122 14 178 14 178 46 C170 30 132 30 122 46 Z" />
+              <path d="M150 66 C172 70 184 96 178 124 C176 136 170 146 166 154 C164 140 166 126 162 112 C158 96 152 82 150 70 Z" className="body-detail-fill" />
+              <circle cx="150" cy="68" r="4" className="body-dot" />
+              {/* Shoulder blades */}
+              <path d="M124 132 C112 140 108 166 114 186 C122 196 136 192 142 178 C146 162 140 140 124 132 Z" />
+              <path d="M176 132 C188 140 192 166 186 186 C178 196 164 192 158 178 C154 162 160 140 176 132 Z" />
+              {/* Spine */}
+              <path d="M150 100 L150 230" className="body-spine" />
+            </g>
+          )}
         </g>
-        {SHAPES.map((shape) => {
+        {view === 'front' && SHAPES.map((shape) => {
           const m = MUSCLES[shape.key];
           const isSel = selected?.id === shape.id;
           const isFlag = m.biarticular;
@@ -64,6 +114,7 @@ export default function BodyMap({ title = 'Front of the body, simplified' }: { t
           );
         })}
       </svg>
+      </div>
 
       <div className="body-map-side">
         <div aria-live="polite" className="kit-card muscle-facts">
@@ -84,22 +135,24 @@ export default function BodyMap({ title = 'Front of the body, simplified' }: { t
               ))}</p>
             </>
           ) : (
-            <p>Tap or select a muscle to see its origin, insertion and action</p>
+            <p>{view === 'front' ? 'Tap or select a muscle to see its origin, insertion and action' : 'Muscle highlights are on the front view only in this preview'}</p>
           )}
         </div>
 
-        <ul className="map-key" aria-label="Key">
+        {view === 'front' && <ul className="map-key" aria-label="Key">
           <li><svg aria-hidden="true" width="40" height="24"><rect x="2" y="2" width="36" height="20" rx="4" className="muscle is-selected key-swatch" /></svg> Selected muscle (stripes)</li>
           <li><svg aria-hidden="true" width="40" height="24"><rect x="2" y="2" width="36" height="20" rx="4" className="muscle is-flagged key-swatch" /></svg> Biarticular, the Maximum Melodrama (dots)</li>
           <li><svg aria-hidden="true" width="40" height="24"><line x1="2" y1="12" x2="38" y2="12" className="line-artery" /></svg> Artery: solid line</li>
           <li><svg aria-hidden="true" width="40" height="24"><line x1="2" y1="12" x2="38" y2="12" className="line-vein" /></svg> Vein: dashed line</li>
           <li><svg aria-hidden="true" width="40" height="24"><line x1="2" y1="12" x2="38" y2="12" className="line-nerve" /></svg> Nerve: dotted line</li>
-        </ul>
+        </ul>}
+        {view === 'front' && (
           <p className="flag-note">
             Why Maximum Melodrama? {BIARTICULAR_NOTE.text}.{' '}
             <a href={BIARTICULAR_NOTE.source.url} target="_blank" rel="noopener">Source<span className="kit-sr-only">: {BIARTICULAR_NOTE.source.title} (opens in a new tab)</span></a>
             {!BIARTICULAR_NOTE.reviewed && <> <span className="unreviewed">Not yet checked by a teacher</span></>}
           </p>
+        )}
       </div>
     </div>
   );
