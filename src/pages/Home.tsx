@@ -8,11 +8,13 @@ export default function Home() {
   const { user } = useAuth();
   return (
     <>
-      <h1 className="home-title"><img className="home-logo" src="/logo-white.png" alt="A dancer in a blue floral pattern" width="84" height="112" />{APP_NAME}</h1>
+      <div className="home-top">
+        <h1 className="home-title"><img className="home-logo" src="/logo-white.png" alt="A dancer in a blue floral pattern" width="84" height="112" />{APP_NAME}</h1>
+        <p className="lead">Learn the anatomy and physiology behind sports massage, a little at a time.</p>
+      </div>
       {new URLSearchParams(location.search).has('deleted') && (
         <p className="kit-card" role="status">Your account and saved progress have been deleted</p>
       )}
-      <p className="lead">Learn the anatomy and physiology behind sports massage, a little at a time.</p>
       <section className="kit-card" aria-labelledby="soon-h">
         <h2 id="soon-h">Start learning</h2>
         <p><a href="/lessons">Go to the lessons</a>. The first module is Foundations. More lessons are being written and checked.</p>

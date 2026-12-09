@@ -49,7 +49,9 @@ main > .kit-card, main > section { margin: 24px 0; }
 .site-header { background: var(--brand); color: #fff; }
 .header-inner { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 24px; padding-top: 8px; padding-bottom: 8px; }
 /* Home page heading: the logo, larger, in place of the name (the name is already in the header) */
-.home-title { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; margin-top: 16px; }
+.home-top { display: flex; flex-wrap: wrap; align-items: center; gap: 16px 32px; margin-top: 16px; }
+.home-top .lead { margin: 0; flex: 1 1 280px; }
+.home-title { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; margin: 0; }
 .home-logo { display: block; height: 112px; width: auto; padding: 8px; border-radius: 8px; background: var(--brand); flex: none; }
 .nav-icon { flex: none; margin-right: 6px; }
 /* The app name shows in the header on every page except home, where the heading carries it */
