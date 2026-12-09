@@ -23,6 +23,8 @@ export type Question = {
   answer: number;
   /** Full answer, shown after the quiz whether right or wrong */
   explanation: string;
+  /** Other wordings of this question with the same answer idea. Used on a "Test me again" retest. Each variant has its own options and answer. */
+  variants?: Omit<Question, 'id' | 'variants'>[];
 };
 
 export type Lesson = {
