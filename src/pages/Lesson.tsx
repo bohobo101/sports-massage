@@ -15,7 +15,7 @@ export function LessonRoute() {
 
 export const lessonTitle = (lesson: Lesson) => `${lesson.code} ${lesson.title} | ${APP_NAME}`;
 
-/** Small line icons, drawn for this app (no licence needed). Decorative: the label beside them says what they mean. */
+/** Small line glyphs inside pastel discs, in the spirit of the Open Peeps circles. Drawn for this app, so no licence applies. Decorative: the label says what they mean. */
 const ICON_PATHS = {
   picture: 'M3 5h18v14H3z M3 15l5-5 4 4 3-3 6 6',
   memory: 'M12 3a6 6 0 0 0-3 11.2V17h6v-2.8A6 6 0 0 0 12 3z M9 21h6',
@@ -24,9 +24,11 @@ const ICON_PATHS = {
 
 function LabelIcon({ name }: { name: keyof typeof ICON_PATHS }) {
   return (
-    <svg className="label-icon" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false">
-      <path d={ICON_PATHS[name]} fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" />
-    </svg>
+    <span className={`label-disc label-disc-${name}`} aria-hidden="true">
+      <svg viewBox="0 0 24 24" width="16" height="16" focusable="false">
+        <path d={ICON_PATHS[name]} fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" />
+      </svg>
+    </span>
   );
 }
 
