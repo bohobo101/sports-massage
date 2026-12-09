@@ -16,7 +16,7 @@ export default function Home() {
         </defs>
       </svg>
       <div className="home-top">
-        <h1 className="home-title"><img className="home-logo" src="/logo-white.png" alt="A dancer in a blue floral pattern" width="84" height="112" />{APP_NAME}</h1>
+        <h1 className="home-title"><img className="home-logo" src="/logo-white.png" alt="A dancer in a blue floral pattern" width="112" height="150" />{APP_NAME}</h1>
         <p className="lead">Learn the anatomy and physiology behind sports massage, a little at a time.</p>
       </div>
       {new URLSearchParams(location.search).has('deleted') && (
