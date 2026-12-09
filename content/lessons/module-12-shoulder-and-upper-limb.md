@@ -125,7 +125,7 @@ Bigger muscles do the heavy lifting: the deltoid is the main abductor of the arm
 
 **Picture this.** Four friends sitting round the shoulder ball having a picnic, each holding onto it so it can’t roll away. Three sit on the back (supraspinatus, infraspinatus, teres minor) and one sits on the front (subscapularis).
 
-**Memory aid: The cuff SITS on the shoulder.** Supraspinatus, Infraspinatus, Teres minor, Subscapularis. The S on the front (subscapularis) turns the arm in. The I and T at the back turn it out.
+**Memory aid: The cuff SITS on the shoulder.** Supraspinatus, Infraspinatus, Teres minor, Subscapularis. The last S, subscapularis, sits on the front and turns the arm in. The I and T sit at the back and turn it out.
 
 **On the couch.** You can reach infraspinatus and teres minor below the spine of the scapula on a prone client. Supraspinatus sits above the spine under the trapezius, and subscapularis is hidden on the front of the blade against the ribs.
 
@@ -208,7 +208,7 @@ In the forearm, the superficial muscles on the front, which bend the wrist and f
 
 **Picture this.** Lifting a pint glass to your mouth. The biceps bends the elbow and turns the glass upright, ready to drink. Push the glass away across the bar and the triceps straightens the arm.
 
-**Memory aid: Flexors face in, extensors face out.** Wrist flexors start on the medial (inside) epicondyle. Wrist extensors start on the lateral (outside) epicondyle. Biceps brings the pint to your mouth, triceps pushes it away.
+**Memory aid: Flexors face in, extensors face out.** Wrist flexors start on the medial (inside) epicondyle. Wrist extensors start on the lateral (outside) epicondyle. Golfer’s elbow hurts on the inside bump (flexors), tennis elbow on the outside bump (extensors).
 
 **On the couch.** Racket players and climbers use their wrist and finger muscles heavily. Tracing those muscles back to their common starting points on the epicondyles helps you understand where clients feel tightness around the elbow.
 

@@ -21,13 +21,13 @@ The patella (kneecap) is the largest sesamoid bone in the body: a bone that grow
 
 The knee is the largest joint in the body. It is really three joints sharing one capsule: kneecap on femur, and femur on the tibia on the inner and outer sides.
 
-**Picture this.** A tall chef (the femur) standing on a sturdy table (the tibia). A thin walking stick (the fibula) leans against the outside of the table but holds no weight. The chef carries a round dinner plate (the patella) tucked into the front of their apron strings (the quadriceps tendon).
+**Picture this.** A tall chef (the femur) standing on a sturdy table (the tibia). A thin walking stick (the fibula) leans against the outside of the table and takes hardly any of the weight. The chef carries a round dinner plate (the patella) tucked into the front of their apron strings (the quadriceps tendon).
 
-**Memory aid: Fibula is the fib.** The fibula looks like a leg bone but tells a fib: it carries no weight. The tibia does the real work, on the inside.
+**Memory aid: Fibula is the fib.** The fibula looks like a proper leg bone but tells a fib: it carries only a small share of your weight. The tibia does the real work, on the inside.
 
 **On the couch.** With a client supine, you can feel the patella move when the thigh muscles relax. The thin fibula is easy to feel at its head, just below the outer side of the knee.
 
-**Simpler version (shown on "I don't understand").** The knee is where the femur (thigh bone) meets the tibia (shin bone), with the patella (kneecap) at the front. The fibula is the thin outer leg bone and carries no weight.
+**Simpler version (shown on "I don't understand").** The knee is where the femur (thigh bone) meets the tibia (shin bone), with the patella (kneecap) at the front. The fibula is the thin outer leg bone and carries only a small share of the weight.
 
 ### A hinge with shock absorbers
 
@@ -74,7 +74,7 @@ A hard blow to the outside of a straight knee can injure three structures in a r
    - C. Patella
    - D. Talus
 
-   Why: The tibia, the table the chef stands on. The fibula tells a fib: it carries no weight. The patella is the kneecap, and the talus is in the ankle, below the leg.
+   Why: The tibia, the table the chef stands on. The fibula tells a fib: it carries only a small share of the weight. The patella is the kneecap, and the talus is in the ankle, below the leg.
 
 2. What kind of bone is the patella?
 
@@ -112,7 +112,7 @@ A hard blow to the outside of a straight knee can injure three structures in a r
 
    Why: Popliteus, the small key at the back of the knee. Rectus femoris straightens the knee, soleus works at the ankle, and sartorius bends the knee but isn’t the unlocker.
 
-Sources: [OpenStax Anatomy and Physiology, 8.4 Bones of the Lower Limb](https://openstax.org/books/anatomy-and-physiology/pages/8-4-bones-of-the-lower-limb); [OpenStax Anatomy and Physiology, 9.6 Anatomy of Selected Synovial Joints](https://openstax.org/books/anatomy-and-physiology/pages/9-6-anatomy-of-selected-synovial-joints)
+Sources: [OpenStax Anatomy and Physiology, 8.4 Bones of the Lower Limb](https://openstax.org/books/anatomy-and-physiology/pages/8-4-bones-of-the-lower-limb); [OpenStax Anatomy and Physiology, 9.6 Anatomy of Selected Synovial Joints](https://openstax.org/books/anatomy-and-physiology/pages/9-6-anatomy-of-selected-synovial-joints); [Physiopedia, Fibular Fracture](https://www.physio-pedia.com/Fibular_Fracture)
 
 ## Lesson 14.2: Muscles that move the knee (about 15 minutes)
 
@@ -144,7 +144,7 @@ Their tendons frame the popliteal fossa, the diamond-shaped hollow at the back o
 
 **Picture this.** A three-string hammock hung from the sit bones down to just below the knee. Sit down hard and you tug all three strings at once.
 
-**Memory aid: Two semis and a bicep.** Two “semi” twins (semitendinosus, semimembranosus) turn the leg in. One biceps femoris turns it out. All three hang from the iSIT-chium.
+**Memory aid: Two semis and a bicep.** Two “semi” twins (semitendinosus, semimembranosus) turn the leg in. One biceps femoris turns it out. All three hang from the iSIT-chium (the short head of biceps femoris also grabs the femur).
 
 **On the couch.** Work the hamstring bellies above the knee and keep pressure gentle in the popliteal fossa itself. Tight hamstrings are common in runners and in clients who sit all day.
 

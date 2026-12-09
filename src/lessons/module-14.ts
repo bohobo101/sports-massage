@@ -9,6 +9,7 @@ const BONES = { title: 'OpenStax Anatomy and Physiology, 8.4 Bones of the Lower 
 const JOINTS = { title: 'OpenStax Anatomy and Physiology, 9.6 Anatomy of Selected Synovial Joints', url: 'https://openstax.org/books/anatomy-and-physiology/pages/9-6-anatomy-of-selected-synovial-joints' };
 const MUSCLES = { title: 'OpenStax Anatomy and Physiology, 11.6 Appendicular Muscles of the Pelvic Girdle and Lower Limbs', url: 'https://openstax.org/books/anatomy-and-physiology/pages/11-6-appendicular-muscles-of-the-pelvic-girdle-and-lower-limbs' };
 const FIBULARIS = { title: 'Kenhub, Fibularis (peroneal) muscles of the lower leg', url: 'https://www.kenhub.com/en/library/anatomy/peroneal-muscles-of-the-lower-leg' };
+const FIB_FRACTURE = { title: 'Physiopedia, Fibular Fracture', url: 'https://www.physio-pedia.com/Fibular_Fracture' };
 const FIB_LONGUS = { title: 'Physiopedia, Peroneus (Fibularis) Longus', url: 'https://www.physio-pedia.com/Peroneal_(Fibularis)_Longus' };
 
 export const MODULE_14_LESSONS: Lesson[] = [
@@ -19,7 +20,7 @@ export const MODULE_14_LESSONS: Lesson[] = [
     title: 'The knee joint',
     minutes: 20,
     reviewed: true,
-    sources: [BONES, JOINTS],
+    sources: [BONES, JOINTS, FIB_FRACTURE],
     sections: [
       {
         id: 'm14-l1-bones',
@@ -30,10 +31,10 @@ export const MODULE_14_LESSONS: Lesson[] = [
           'The patella (kneecap) is the largest sesamoid bone in the body: a bone that grows inside a tendon. It sits in the quadriceps tendon and protects it from rubbing.',
           'The knee is the largest joint in the body. It is really three joints sharing one capsule: kneecap on femur, and femur on the tibia on the inner and outer sides.',
         ],
-        picture: 'A tall chef (the femur) standing on a sturdy table (the tibia). A thin walking stick (the fibula) leans against the outside of the table but holds no weight. The chef carries a round dinner plate (the patella) tucked into the front of their apron strings (the quadriceps tendon).',
-        memoryAid: { title: 'Fibula is the fib', text: 'The fibula looks like a leg bone but tells a fib: it carries no weight. The tibia does the real work, on the inside.' },
+        picture: 'A tall chef (the femur) standing on a sturdy table (the tibia). A thin walking stick (the fibula) leans against the outside of the table and takes hardly any of the weight. The chef carries a round dinner plate (the patella) tucked into the front of their apron strings (the quadriceps tendon).',
+        memoryAid: { title: 'Fibula is the fib', text: 'The fibula looks like a proper leg bone but tells a fib: it carries only a small share of your weight. The tibia does the real work, on the inside.' },
         onTheCouch: 'With a client supine, you can feel the patella move when the thigh muscles relax. The thin fibula is easy to feel at its head, just below the outer side of the knee.',
-        simpler: 'The knee is where the femur (thigh bone) meets the tibia (shin bone), with the patella (kneecap) at the front. The fibula is the thin outer leg bone and carries no weight.',
+        simpler: 'The knee is where the femur (thigh bone) meets the tibia (shin bone), with the patella (kneecap) at the front. The fibula is the thin outer leg bone and carries only a small share of the weight.',
       },
       {
         id: 'm14-l1-menisci',
@@ -70,7 +71,7 @@ export const MODULE_14_LESSONS: Lesson[] = [
         prompt: 'Which leg bone carries your body weight?',
         options: ['Fibula', 'Tibia', 'Patella', 'Talus'],
         answer: 1,
-        explanation: 'The tibia, the table the chef stands on. The fibula tells a fib: it carries no weight. The patella is the kneecap, and the talus is in the ankle, below the leg.',
+        explanation: 'The tibia, the table the chef stands on. The fibula tells a fib: it carries only a small share of the weight. The patella is the kneecap, and the talus is in the ankle, below the leg.',
       },
       {
         id: 'm14-q1-2',
@@ -134,7 +135,7 @@ export const MODULE_14_LESSONS: Lesson[] = [
           'Their tendons frame the popliteal fossa, the diamond-shaped hollow at the back of the knee.',
         ],
         picture: 'A three-string hammock hung from the sit bones down to just below the knee. Sit down hard and you tug all three strings at once.',
-        memoryAid: { title: 'Two semis and a bicep', text: 'Two “semi” twins (semitendinosus, semimembranosus) turn the leg in. One biceps femoris turns it out. All three hang from the iSIT-chium.' },
+        memoryAid: { title: 'Two semis and a bicep', text: 'Two “semi” twins (semitendinosus, semimembranosus) turn the leg in. One biceps femoris turns it out. All three hang from the iSIT-chium (the short head of biceps femoris also grabs the femur).' },
         onTheCouch: 'Work the hamstring bellies above the knee and keep pressure gentle in the popliteal fossa itself. Tight hamstrings are common in runners and in clients who sit all day.',
         simpler: 'The three hamstrings on the back of the thigh bend the knee and help straighten the hip. They start at the sit bones. The hollow at the back of the knee is the popliteal fossa.',
       },
