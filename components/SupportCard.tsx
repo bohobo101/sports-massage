@@ -37,8 +37,8 @@ export default function SupportCard({ actionsDone, placement, photoSrc, blocked 
           onClick={() => { recordClick(); trackEvent('kofi_click', { placement }); setShow(false); }}>
           <span aria-hidden="true">☕</span> {WORDING.cardButton}<span className="kit-ext" aria-hidden="true"> ↗</span><span className="kit-sr-only">{WORDING.newTab}</span>
         </a>
-        <button type="button" className="kit-btn" onClick={() => hide(false)}><span aria-hidden="true">😔</span> {WORDING.dismiss}</button>
-        <button type="button" className="kit-btn kit-quiet" onClick={() => hide(true)}>{WORDING.donated}</button>
+        <button type="button" className="kit-btn kit-grey" onClick={() => hide(false)}><span aria-hidden="true">😔</span> {WORDING.dismiss}</button>
+        <button type="button" className="kit-btn kit-grey" onClick={() => hide(true)}>{WORDING.donated}</button>
       </div>
     </section>
   );
