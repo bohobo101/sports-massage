@@ -1,74 +1,318 @@
 ---
 module: 1
 title: Foundations
-status: done in the app (9 Dec 2026)
+status: rewritten in the teacher voice (9 Dec 2026), waiting for the teacher's check
 reviewed: false
-source of truth: src/lessons/module-01.ts (the app reads this file; keep this copy in step with it)
+source of truth: src/lessons/module-01.ts (the app reads this file). Regenerate this copy with: node scripts/lesson-md.mjs src/lessons/module-01.ts MODULE_1_LESSONS
 ---
 
 # Module 1: Foundations
 
-Three lessons, each with a short check. Pass mark 80 per cent.
+Three lessons. Each idea has a plain explanation, a silly picture, a memory aid and a massage example, then a short check with a "why" for every answer. Pass mark 80 per cent.
 
-## Lesson 1.1: The anatomical position (about 8 minutes)
+## For the teacher to check
 
-**The ta-da pose.** The body stands upright, feet flat and slightly apart, toes forwards, arms by the sides, palms forwards. Every body part is described from this pose, even when the client is lying face down.
+1. Lesson 1.1: in a relaxed stance the palms face the thighs and the radius and ulna sit partly crossed; palms forwards (supination) uncrosses them.
+2. Lesson 1.1: usual positions on the couch (back, hamstrings and calves prone; front of thighs, chest and much neck work supine). Routines vary.
+3. Lesson 1.3: the shoulder shrug (scapular elevation) taught as a frontal plane movement.
+4. Lesson 1.3: runners load mainly sagittal plane muscles; tennis and netball players load the hip abductors and adductors. General teaching, not from a cited study.
+5. Lesson 1.2: "warm superficial tissues before deeper work" as standard practice.
 
-**Why it matters.** Left and right stay fixed. The client's left is your right when you face them.
+## Lesson 1.1: The anatomical position (about 10 minutes)
 
-Memory aid: *Upright, feet forward, palms forward. Ta-da!*
+### The ta-da pose
 
-Check:
-1. Which way do the palms face? (Forwards)
-2. A client lies face down. Which pose do you still use? (The anatomical position)
-3. You face a client. Their left arm is on which side from your view? (Your right)
+Before we learn a single body part, we need everyone standing the same way. Anatomists call it the anatomical position, and every description in this course starts from it.
 
-## Lesson 1.2: Directional terms (about 10 minutes)
+Stand up tall and face forwards. Feet flat on the floor, a little apart, toes pointing forwards. Let your arms hang by your sides, then turn your palms to face forwards so your thumbs point away from your body. That’s it. You’re in the anatomical position.
 
-| Pair | Meaning |
-|---|---|
-| Anterior / posterior | Front / back |
-| Superior / inferior | Towards the head / towards the feet |
-| Medial / lateral | Towards the middle line / away from it |
-| Proximal / distal | Closer to / further from where a limb joins the trunk (limbs only) |
-| Superficial / deep | Nearer the surface / further in |
-| Ipsilateral / contralateral | Same side / opposite side |
+Why so fussy about the palms? When you stand relaxed, your palms face your thighs and the two bones in your forearm sit partly crossed. Palms forwards uncrosses them, so they lie side by side and are easy to describe.
 
-Memory aids:
-- *Anterior is Ahead. Posterior is your back Pocket.*
-- *Proximal is your close pal, near the trunk. Distal is distant.*
-- *Ipsi means same. Contra means against, so the other side.*
+**Picture this.** A magician’s assistant steps out of the box, not sawn in half after all. Arms down, palms flashed out to the audience: ta-da! Freeze them right there. That frozen ta-da is the anatomical position.
 
-Check:
-1. Which term means towards the back? (Posterior)
-2. The elbow is ___ to the wrist. (Proximal)
-3. The nose is ___ to the ears. (Medial)
-4. The skin is ___ to the muscles underneath. (Superficial)
-5. The wrist is ___ to the elbow. (Distal)
+**Memory aid: Ta-da!.** Stand tall, toes to the front, palms out to say ta-da. If the palms aren’t saying ta-da, it isn’t the anatomical position.
 
-## Lesson 1.3: Planes and movements (about 10 minutes)
+**On the couch.** Your client will spend the session lying down, nowhere near a ta-da. Doesn’t matter. When you write ‘tender spot on the front of the left thigh’, you mean the front as if they were standing in the ta-da pose, so any therapist reading your notes finds the same spot.
 
-| Plane | Cuts the body into | Movements |
-|---|---|---|
-| Sagittal | Left and right | Flexion and extension |
-| Frontal (coronal) | Front and back | Abduction and adduction; side bending; shrugging (scapula up and down) |
-| Transverse | Upper and lower | Rotation |
+**Simpler version (shown on "I don't understand").** Stand up straight, feet flat and a little apart, arms down by your sides, palms facing forwards. That is the standard pose. Therapists always describe the body from this pose, even if the person is lying down or bent over.
 
-Memory aids:
-- *Sagittal is a sword cutting left from right. Frontal is a frisbee splitting front from back. Transverse is a belt across the waist.*
-- *AB-duction takes the limb AWAY from the middle. AD-duction brings it ADD-ed back in.*
+### Their left, not yours
 
-Warning for teaching: a shrug and a cartwheel are both frontal plane movements, even though one is up and down and one is sideways.
+Left and right always belong to the body you’re describing, never to you. Face your client and their left arm is on your right. Every new therapist muddles this at least once, so let’s muddle it now, while it’s free.
 
-Check:
-1. Which plane splits the body into left and right? (Sagittal)
-2. Bending the elbow is which movement, in which plane? (Flexion, sagittal)
-3. Lifting the arm out to the side is called? (Abduction)
+The anatomical position fixes front and back too. The front stays the front even when the client is lying face down with it squashed into the couch.
 
-## Sources
+**Picture this.** Imagine your client is your reflection in a mirror. You raise your right hand and the reflection raises the hand on your left. Face to face, everything swaps.
 
-- OpenStax Anatomy and Physiology 2e, section 1.3 Anatomical Terminology: https://openstax.org/books/anatomy-and-physiology-2e/pages/1-3-anatomical-terminology
+**Memory aid: Face to face.** Face to face, the sides swap place.
 
-## Teacher's check
+**On the couch.** A client says ‘it’s my right shoulder’. You’re facing them, so it’s on your left. Before you touch anything, point and ask ‘this one?’ It takes two seconds and saves you working on the wrong shoulder for half an hour.
 
-Not yet reviewed. Please check: the frontal plane list (scapula elevation and depression, side bending), and whether the course spec wants pronation and supination in Module 1.
+**Simpler version (shown on "I don't understand").** The body has a fixed front and back and a fixed left and right. The standard pose stops the words changing when someone turns around. The client’s left is your right when you stand in front of them.
+
+### Face down, face up: prone and supine
+
+Two words you’ll use every single day on the couch. Prone means lying face down. Supine means lying face up, on your back.
+
+Prone and supine only describe how the client is lying. They don’t change any of the direction words in the next lesson. The front of the body is still the front, whichever way up it is.
+
+**Picture this.** Supine: your client lies on their back balancing a bowl of soup on their tummy. You can only carry soup face up. Prone: the same client face down in the face hole, nose to the floor, gently dribbling (they all do it, never mention it).
+
+**Memory aid: Spine and nose.** Supine: lying on your spine, holding soup. Prone: flat on your nose. Supine and spine share their letters, and prone nearly rhymes with nose.
+
+**On the couch.** ‘Could you turn over onto your back for me?’ means moving the client from prone to supine. Back, hamstring and calf work usually happens with the client prone. Work on the front of the thighs, the chest and a lot of neck work happens supine.
+
+**Simpler version (shown on "I don't understand").** Prone means lying face down. Supine means lying face up on your back. The front of the body is still called the front, whichever way the client is lying.
+
+### Knowledge check 1.1
+
+1. In the anatomical position, which way do the palms face?
+
+   - A. Facing the thighs
+   - B. Backwards, thumbs pointing in
+   - C. Upwards, like holding a tray
+   - D. Forwards, thumbs pointing away from the body (right answer)
+
+   Why: Forwards, thumbs pointing away from the body: the ta-da. Facing the thighs is how most people stand when relaxed, which is exactly why it’s the tempting wrong answer. Backwards and tray-style are nowhere near a ta-da.
+
+2. A client lies face down on the couch. Which pose do you still use to describe their body?
+
+   - A. The anatomical position (right answer)
+   - B. Their relaxed lying pose
+   - C. A sitting pose
+   - D. Whatever pose the couch allows
+
+   Why: Always the anatomical position. However the client is lying, sitting or twisted, we describe them as if they were standing in the ta-da pose. One pose for everyone means nobody argues about what ‘front’ means. The other answers would change from client to client.
+
+3. You stand facing a client. Their left arm is on which side from your point of view?
+
+   - A. Your left
+   - B. Straight ahead of you
+   - C. Your right (right answer)
+   - D. It depends which way they are lying
+
+   Why: Your right. Face to face, the sides swap place. Left and right always belong to the client’s body, so the answer can’t depend on where you stand or how they lie.
+
+4. A client is lying face up on the couch. What is this position called?
+
+   - A. Prone
+   - B. Supine (right answer)
+   - C. Side-lying
+   - D. The anatomical position
+
+   Why: Supine: lying on your spine, holding soup. Prone is face down, flat on your nose. Side-lying is lying on one side. The anatomical position is standing, so it’s not a way of lying on the couch at all.
+
+Sources: [OpenStax Anatomy and Physiology 2e, section 1.3 Anatomical Terminology](https://openstax.org/books/anatomy-and-physiology-2e/pages/1-3-anatomical-terminology)
+
+## Lesson 1.2: Directional terms (about 12 minutes)
+
+### The opposite pairs
+
+Direction words come in opposite pairs, like socks. Learn one and you get its partner free. Each one says where something is compared with something else, so you’ll always see them in a sentence like ‘the knee is superior to the ankle’.
+
+Anterior means towards the front. Posterior means towards the back. Your nose is anterior. Your shoulder blades are posterior.
+
+Superior means towards the head. Inferior means towards the feet. Your chin is superior to your belly button, and your belly button is inferior to your chin.
+
+Medial means towards the midline, the imaginary line running straight down the middle of you through your nose and belly button. Lateral means away from the midline, out to the sides. Your nose is medial to your ears. Your ears are lateral to your nose.
+
+**Picture this.** Superior is Superman, always flying up at the head end. Inferior is down by the feet, where it’s a bit smelly. Posterior is your bum, round the back. Medial is a meddler, standing right in the middle of everything. Lateral is someone sidling out of the side door saying ‘see you later’.
+
+**Memory aid: Bum at the back.** Your posterior is your bum, and your bum is at the back. Superman is superior. The meddler stays medial, and lateral says ‘see you later’ out the side.
+
+**On the couch.** Your notes might read ‘tight band on the lateral thigh, tender just superior to the knee’. Another therapist can find that exact spot without ringing you. That’s why we bother with the posh words.
+
+**Simpler version (shown on "I don't understand").** Pairs that mean opposites: front and back (anterior and posterior), head end and foot end (superior and inferior), and middle and outside (medial and lateral). Medial means nearer the middle line. Lateral means further from the middle line.
+
+### Arms and legs: proximal and distal
+
+Proximal and distal are for arms and legs. Measure from where the limb joins the trunk: the shoulder for the arm, the hip for the leg. Not from the midline. This one catches lots of people out, so slow down here.
+
+Proximal means closer to where the limb joins the trunk. Distal means further away. Your elbow is proximal to your wrist. Your fingers are distal to your elbow. Your knee is distal to your hip.
+
+Each limb bone has a proximal end and a distal end too. The femur, your thigh bone, has its proximal end at the hip and its distal end at the knee.
+
+**Picture this.** Femur rhymes with lemur. A lemur climbs onto your lap and sits down, so it’s sitting on your femurs, your two thigh bones. Its little face is up by your hips, close to your body: proximal. Its long stripy tail dangles down towards your knees, far away: distal.
+
+**Memory aid: Close pal, distant cousin.** Proximal is your close pal, in close proximity to the trunk. Distal is the distant cousin, out at the far end.
+
+**On the couch.** A runner points at their shin and says it hurts ‘lower down’. You write ‘tender on the medial shin, distal third’. Distal tells the next person it’s the end nearer the ankle, with no guessing about what ‘lower down’ meant.
+
+**Simpler version (shown on "I don't understand").** Proximal and distal are for arms and legs. Start at the point where the arm or leg joins the body. Close to that point is proximal. Far from it is distal. The wrist is distal to the elbow.
+
+### Surface and depth, same side and other side
+
+Superficial means nearer the surface of the body. Deep means further in. Your skin is superficial to your muscles, and your bones are deep to them.
+
+Ipsilateral means on the same side of the body. Contralateral means on the opposite side. Your right hand and right foot are ipsilateral. Your right hand and left foot are contralateral.
+
+**Picture this.** Superficial is the person at a party who only talks about your hair. Deep is the friend who corners you in the kitchen at 2am to discuss the meaning of life. Ipsi sounds like ‘it’s the same’. Contra is contrary, the friend who always picks the other side.
+
+**Memory aid: Skim, dig, same, contrary.** Superficial skims, deep digs. Ipsi is the same side, contra is contrary.
+
+**On the couch.** You warm the superficial tissues first with long, gentle strokes before working anything deeper. Go deep straight away and the client tenses up, which makes the deep work harder for both of you.
+
+**Simpler version (shown on "I don't understand").** Superficial means near the skin. Deep means further in. Ipsilateral means the same side of the body. Contralateral means the opposite side.
+
+### Knowledge check 1.2
+
+1. Which term means "towards the back"?
+
+   - A. Anterior
+   - B. Superior
+   - C. Posterior (right answer)
+   - D. Medial
+
+   Why: Posterior, as in your posterior, your bum, which is round the back. Anterior is its opposite partner, the front. Superior means towards the head and medial means towards the midline, so neither is about the back.
+
+2. The elbow is ___ to the wrist.
+
+   - A. Proximal (right answer)
+   - B. Distal
+   - C. Medial
+   - D. Inferior
+
+   Why: Proximal. Measure from where the arm joins the trunk, at the shoulder. The elbow is closer to the shoulder than the wrist is, so it’s the close pal. Distal is the wrong way round. Inferior is wrong too, because in the ta-da pose the elbow is above the wrist, and for limbs we use proximal and distal anyway.
+
+3. The nose is ___ to the ears.
+
+   - A. Lateral
+   - B. Inferior
+   - C. Superficial
+   - D. Medial (right answer)
+
+   Why: Medial. The nose sits on the midline and the ears are out at the sides. So the ears are lateral to the nose, and the nose is medial to the ears. Always check which way round the sentence goes.
+
+4. The skin is ___ to the muscles underneath it.
+
+   - A. Deep
+   - B. Superficial (right answer)
+   - C. Proximal
+   - D. Contralateral
+
+   Why: Superficial: the skin is at the surface, the party person who only talks about your hair. The muscles are deep to the skin. Proximal is for limbs and contralateral is about sides, so neither describes depth.
+
+5. A client points to a spot on their thigh just above the knee. Which end of the femur is that?
+
+   - A. The proximal end
+   - B. The distal end (right answer)
+   - C. The posterior end
+   - D. The contralateral end
+
+   Why: The distal end. The lemur’s tail dangles down towards the knee, far from where the leg joins the trunk at the hip. The proximal end is up at the hip, by the lemur’s face. Posterior means the back and contralateral means the other side, and neither names an end of a bone.
+
+Sources: [OpenStax Anatomy and Physiology 2e, section 1.3 Anatomical Terminology](https://openstax.org/books/anatomy-and-physiology-2e/pages/1-3-anatomical-terminology)
+
+## Lesson 1.3: Planes and movements (about 15 minutes)
+
+### The three planes
+
+A plane is an imaginary flat sheet that slices through the body. No actual slicing, I promise. There are three, and each one cuts you a different way.
+
+The sagittal plane slices you into a left side and a right side. The word comes from the Latin for arrow, so picture an arrow flying front to back straight through you.
+
+The frontal plane, also called the coronal plane, slices you into a front half and a back half.
+
+The transverse plane slices straight across, into a top half and a bottom half. You may also hear it called the horizontal plane.
+
+**Picture this.** Sagittal: Cupid, with terrible aim, fires an arrow in through your nose and out the back of your head, parting you into left and right. Frontal: you walk face first into a glass door, and the glass separates your front from your back. Transverse: the magician’s saw, cutting the assistant into a top half and a bottom half.
+
+**Memory aid: Arrow, glass door, saw.** Sagittal is the arrow (left from right). Frontal is the glass door (front from back). Transverse is the magician’s saw (top from bottom).
+
+**On the couch.** Physios, coaches and your teacher will all talk in planes. When a coach says a footballer is ‘weak in the frontal plane’, you’ll know they mean side-to-side movement, not forwards and backwards.
+
+**Simpler version (shown on "I don't understand").** Sagittal cuts the body into left and right, like an arrow down the middle. Frontal cuts it into front and back. Transverse cuts it across the middle, into top and bottom halves.
+
+### Which movements happen in which plane
+
+Here’s the trick. A movement belongs to a plane when the body part slides along that flat sheet.
+
+Sagittal plane: flexion and extension, the forwards and backwards movements. Bending the elbow, kicking a football, nodding yes, touching your toes. Flexion usually bends a joint and extension straightens it.
+
+Frontal plane: abduction and adduction, the side-to-side movements. Lifting your arm out to the side, a star jump, bending sideways to pick up a shopping bag. Abduction takes a limb away from the midline. Adduction brings it back in.
+
+Transverse plane: rotation, the twisting movements. Shaking your head no, or twisting round to look behind you.
+
+**Picture this.** Sagittal: you’re walking down a very narrow corridor. Anything you can do without bashing the walls (walking, kicking, nodding, bowing) is sagittal. Frontal: you’re squashed flat against that glass door. Anything you can do while staying pressed to the glass (star jumps, side bends) is frontal. Transverse: you’re standing in a hula hoop. Anything that twists you round inside the hoop is transverse.
+
+**Memory aid: Yes, no, maybe.** Nod yes: sagittal. Shake no: transverse. Tilt an ear to your shoulder for a ‘maybe’: frontal. And AB-duction takes the arm AWAY, like being abducted by aliens, while AD-duction ADDs it back.
+
+**On the couch.** A runner moves mostly forwards and backwards, so their hardest-working muscles are sagittal plane ones: quads, hamstrings, calves and hip flexors. When you assess a shoulder, you’ll ask the client to lift the arm forwards (flexion), out to the side (abduction) and to rotate it, then notice which one hurts or stops short.
+
+**Simpler version (shown on "I don't understand").** Flexion bends a joint and extension straightens it. Abduction moves a limb away from the middle of the body. Adduction moves it back towards the middle. Rotation turns a part around its own long axis.
+
+### The two frontal plane traps
+
+The frontal plane trips almost everyone up, so here are the two classic traps.
+
+Trap one: the shrug. Your shoulders go straight up and down, so it feels like it should be sagittal. It isn’t, because sagittal means forwards and backwards. Stand against the glass door and you can shrug without your shoulders leaving the glass. The shoulder blades slide up and down in the frontal plane.
+
+Trap two: the cartwheel. You spin all the way round, so it feels like rotation in the transverse plane. It isn’t. Your whole body wheels sideways, flat against the glass door all the way, so a cartwheel is frontal. A forward roll goes head over heels down the narrow corridor, so that one is sagittal.
+
+The test: could I do this pressed flat against the glass door? If yes, it’s frontal.
+
+**Picture this.** A cartwheel is a person-shaped pizza cutter rolling along the glass door. A forward roll is a hedgehog rolling down the narrow corridor.
+
+**Memory aid: Glass door test.** Shrugs and cartwheels stick to the glass. If it can happen pressed flat on the glass door, it’s frontal.
+
+**On the couch.** Side-to-side sports such as tennis and netball ask a lot of the frontal plane, as players shuffle and lunge sideways. Clients from those sports often have hard-working muscles on the outsides and insides of the hips, the abductors and adductors.
+
+**Simpler version (shown on "I don't understand").** In the frontal plane, the body moves side to side. A shoulder shrug and a cartwheel are both frontal plane movements. If you could do the movement while pressed flat against a wall, it is in the frontal plane.
+
+### Knowledge check 1.3
+
+1. Which plane splits the body into left and right halves?
+
+   - A. Frontal
+   - B. Coronal
+   - C. Transverse
+   - D. Sagittal (right answer)
+
+   Why: Sagittal: Cupid’s arrow through the nose. Frontal and coronal are two names for the same plane, the glass door, which splits front from back. Transverse is the magician’s saw, top from bottom.
+
+2. Bending the elbow is which movement, and in which plane?
+
+   - A. Abduction, frontal
+   - B. Flexion, sagittal (right answer)
+   - C. Rotation, transverse
+   - D. Adduction, sagittal
+
+   Why: Flexion in the sagittal plane. The forearm swings forwards and up, down the narrow corridor. Abduction is frontal and rotation is transverse, so neither fits a bend. ‘Adduction, sagittal’ is a mismatch, because adduction lives in the frontal plane.
+
+3. Lifting the arm out to the side is called what?
+
+   - A. Adduction
+   - B. Extension
+   - C. Abduction (right answer)
+   - D. Rotation
+
+   Why: Abduction: the arm is taken away from the midline, abducted by aliens. Adduction brings it back in. Extension is a sagittal movement and rotation is a twist, so neither is a lift out to the side.
+
+4. A client shrugs their shoulders up towards their ears. Which plane is that?
+
+   - A. Frontal (right answer)
+   - B. Sagittal
+   - C. Transverse
+   - D. No plane, it is just up and down
+
+   Why: Frontal. The shoulders slide up and down along the glass door without leaving it. Up and down feels sagittal, but sagittal movements go forwards and backwards. There’s no twist, so it isn’t transverse, and every movement belongs to a plane.
+
+5. Which plane does a cartwheel happen in?
+
+   - A. Sagittal
+   - B. Transverse
+   - C. It changes halfway round
+   - D. Frontal (right answer)
+
+   Why: Frontal. The body wheels sideways, flat along the glass door the whole time. It feels like a spin, which tempts people towards transverse, but transverse means twisting round inside the hula hoop. A forward roll would be sagittal.
+
+6. Shaking your head to say no happens in which plane?
+
+   - A. Sagittal
+   - B. Transverse (right answer)
+   - C. Frontal
+   - D. All three at once
+
+   Why: Transverse: your head twists round inside the hula hoop. Nodding yes is sagittal, and tilting an ear to your shoulder (maybe) is frontal.
+
+Sources: [OpenStax Anatomy and Physiology 2e, section 1.3 Anatomical Terminology](https://openstax.org/books/anatomy-and-physiology-2e/pages/1-3-anatomical-terminology); [OpenStax Anatomy and Physiology 2e, section 9.5 Types of Body Movements](https://openstax.org/books/anatomy-and-physiology-2e/pages/9-5-types-of-body-movements); [Merriam-Webster: sagittal (from Latin sagitta, arrow)](https://www.merriam-webster.com/dictionary/sagittal)

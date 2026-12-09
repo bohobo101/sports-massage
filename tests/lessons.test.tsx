@@ -43,13 +43,20 @@ describe('lesson content', () => {
       for (const q of l.questions) expect(q.answer).toBeLessThan(q.options.length);
     }
   });
+  it('gives every Module 1 idea a picture, a memory aid and a massage example', () => {
+    for (const s of LESSONS.flatMap((l) => l.sections)) {
+      expect(s.picture, s.id).toBeTruthy();
+      expect(s.memoryAid, s.id).toBeTruthy();
+      expect(s.onTheCouch, s.id).toBeTruthy();
+    }
+  });
   it('uses an 80 per cent pass mark', () => {
     expect(passed(4, 5)).toBe(true);
     expect(passed(3, 5)).toBe(false);
   });
   it('has no em dashes in learner-facing text', () => {
     const text = JSON.stringify(LESSONS);
-    expect(text.includes('—')).toBe(false);
+    expect(/[—–]/.test(text)).toBe(false);
   });
 });
 

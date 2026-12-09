@@ -23,3 +23,4 @@ Share this page with the teacher. Status key: done, in progress, next, not start
 - Facts in these lessons come with a source. Each lesson says whether the teacher has checked it.
 - Topics B3x finds hard: the frontal plane (shrugging versus cartwheels), and proximal versus distal.
 - Memory aids in use: "Cartels transporting large ships of Coke" (spine regions, 7-12-5-5-4).
+- Module 1 rewritten in the teacher voice on 9 Dec 2026 (lemur on the lap, glass door test, yes-no-maybe). The new memory aids and examples are waiting for the teacher's check. See the list at the top of content/lessons/module-01-foundations.md.
