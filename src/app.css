@@ -127,6 +127,7 @@ legend { font-weight: 700; margin-bottom: 8px; }
 .flag-chip { display: inline-block; width: 24px; height: 16px; border: 3px solid var(--kit-ink); border-radius: 4px; background: radial-gradient(var(--deep-cobalt) 30%, transparent 32%) 0 0 / 6px 6px, var(--parchment); }
 .unreviewed { font-style: italic; }
 .sources a { overflow-wrap: anywhere; }
+.sources-heading { font-size: 1rem; font-weight: 600; margin-top: 2rem; }
 
 /* Lessons: votes, simpler explanation, quiz and review (PLAYBOOK section 15). Targets 44px or more. */
 .lesson-list { list-style: none; padding: 0; margin: 0; }

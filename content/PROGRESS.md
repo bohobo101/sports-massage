@@ -47,7 +47,7 @@ Share this page with the teacher. Status key: done, in progress, next, not start
 
 ## Notes for the teacher
 
-- Every fact in these lessons was checked against a source, listed under "Where this comes from" at the end of each lesson. Claims that could not be checked were left out.
+- Every fact in these lessons was checked against a source, listed under "Sources" at the end of each lesson. Claims that could not be checked were left out.
 - Topics B3x finds hard: the frontal plane (shrugging versus cartwheels), and proximal versus distal.
 - Memory aids in use: "Cartels transporting large ships of Coke" (spine regions, 7-12-5-5-4).
 - Module 1 rewritten in the teacher voice on 9 Dec 2026: femur and the lemur on your lap (proximal and distal), the glass door test (frontal plane), yes-no-maybe (planes), supine holds soup.

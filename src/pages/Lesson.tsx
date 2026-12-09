@@ -185,7 +185,7 @@ export function LessonView({ lesson }: { lesson: Lesson }) {
         <Check lesson={lesson} />
       </section>
       <section className="lesson-section" aria-labelledby="sources-h">
-        <h2 id="sources-h">Where this comes from</h2>
+        <h2 id="sources-h" className="sources-heading">Sources</h2>
         <ul className="kit-hint">
           {lesson.sources.map((s) => <li key={s.url}><a href={s.url} target="_blank" rel="noopener">{s.title} (opens in a new tab)</a></li>)}
         </ul>
