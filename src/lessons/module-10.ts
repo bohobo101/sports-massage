@@ -120,7 +120,7 @@ export const MODULE_10_LESSONS: Lesson[] = [
           'Merkel cells sit in the stratum basale, the deepest layer of the epidermis, and are touch receptors too. Hair follicles also have nerve endings around their base that sense the hair being moved, and pain and temperature receptors are spread throughout the skin.',
         ],
         picture: 'A three-piece band in your client’s skin. Meissner is the light-fingered harpist near the top who notices the softest brush. Pacinian is the bass player down in the basement who only feels the buzz of vibration. Merkel is the drummer sitting right at the bottom of the epidermis keeping touch time.',
-        memoryAid: { title: 'Meissner is mild, Pacinian is percussion', text: 'Meissner: mild, light touch, near the top. Pacinian: pulsing vibration, down deep. Merkel: the epidermis member of the band.' },
+        memoryAid: { title: 'Meissner is mild, Pacinian is percussion', text: 'Meissner: mild, light touch, near the top. Pacinian: pulsing vibration and deep pressure, down deep. Merkel marks the spot: steady touch, at the base of the epidermis.' },
         onTheCouch: 'A feather-light first stroke still gets noticed, thanks to Meissner corpuscles, which is why a calm, confident first touch matters so much. Vibration techniques are talking mainly to the Pacinian corpuscles further down.',
         simpler: 'Skin has touch receptors. Meissner corpuscles near the surface feel light touch. Pacinian corpuscles deeper down feel vibration. Merkel cells at the bottom of the epidermis feel touch too.',
       },

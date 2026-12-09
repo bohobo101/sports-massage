@@ -190,7 +190,7 @@ export const MODULE_15_LESSONS: Lesson[] = [
           'Running needs more balance, strength and joint range than walking. As speed goes up, the trunk leans forward and the centre of mass drops.',
         ],
         picture: 'A kangaroo bouncing past a person strolling with a pram. The kangaroo spends most of its time in the air, with both feet off the ground between bounces. The stroller always has a foot down.',
-        memoryAid: { title: 'Walking sticks, running flies', text: 'Walking: 60% on the ground, with both feet down for moments. Running: about 60% in the air, with float time when both feet are off.' },
+        memoryAid: { title: 'Walking keeps a foot down, running takes off', text: 'Walking: each foot is down about 60% of the time, and there are moments with both feet down. Running: each foot is down only about 40% of the time, and there are moments with both feet in the air (float).' },
         onTheCouch: 'Each running stride lands with up to two and a half times body weight, so their leg muscles do a lot of work with every step. Ask runners about their weekly distance and any recent increase.',
         simpler: 'Walking always has a foot on the ground. Running has moments with both feet in the air. In running, each foot is on the ground for less time and lands with much more force.',
       },
