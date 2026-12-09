@@ -57,13 +57,14 @@ export default function BodyMap({ title: frontTitle = 'Front of the body, simpli
         </defs>
         {/* Body outline and details: decoration only */}
         <g aria-hidden="true" className="body-outline">
+          <path className="body-detail-fill" d="M138 56 L138 84 Q150 92 162 84 L162 56 Z" />
           <circle cx="150" cy="44" r="28" />
-          <path d="M112 84 L188 84 L230 108 L258 200 L262 240 L240 244 L222 196 L204 140 L200 250 L196 400 L156 400 L150 280 L144 400 L104 400 L100 250 L96 140 L78 196 L60 244 L38 240 L42 200 L70 108 Z" />
+          <path d="M118 84 L182 84 C 202 90 218 100 230 112 C 248 130 258 166 258 200 C 258 214 260 230 262 240 L 242 246 C 236 228 226 212 220 196 C 212 172 206 152 204 138 C 202 170 200 210 198 250 C 198 310 196 350 196 400 L 156 400 L 150 280 L 144 400 L 104 400 C 104 350 102 310 102 250 C 100 210 98 170 96 138 C 94 152 88 172 80 196 C 74 212 64 228 58 246 L 38 240 C 40 230 42 214 42 200 C 42 166 52 130 70 112 C 82 100 98 90 118 84 Z" />
           {/* Hands with thumbs, palms facing forward */}
-          <path className="body-detail-fill" d="M38 240 L60 244 L66 262 C68 276 60 286 50 284 C40 282 34 272 34 258 Z" />
-          <path className="body-detail-fill" d="M262 240 L240 244 L234 262 C232 276 240 286 250 284 C260 282 266 272 266 258 Z" />
-          <path className="body-detail-fill" d="M38 256 C30 252 24 246 22 238 C26 234 32 238 38 246 Z" />
-          <path className="body-detail-fill" d="M262 256 C270 252 276 246 278 238 C274 234 268 238 262 246 Z" />
+          <path className="body-detail-fill" d="M38 240 L60 244 C64 256 66 270 62 278 C58 288 44 290 38 280 C32 270 34 252 38 240 Z" />
+          <path className="body-detail-fill" d="M262 240 L240 244 C236 256 234 270 238 278 C242 288 256 290 262 280 C268 270 266 252 262 240 Z" />
+          <path className="body-detail-fill" d="M38 252 C30 248 24 244 20 236 C26 232 34 238 40 246 Z" />
+          <path className="body-detail-fill" d="M262 252 C270 248 276 244 280 236 C274 232 266 238 260 246 Z" />
           {view === 'front' ? (
             <g className="body-detail">
               {/* Face */}
