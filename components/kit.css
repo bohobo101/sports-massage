@@ -15,9 +15,13 @@
 :where(.kit-btn, .kit-link-btn, .kit-kofi, a, input, textarea):focus-visible { outline:3px solid var(--kit-focus); outline-offset:0; box-shadow:0 0 0 6px var(--kit-ink); }
 .kit-row { display:flex; flex-wrap:wrap; gap:8px; margin-top:16px; }
 .kit-card { padding:24px; border:1px solid var(--kit-line); border-radius:var(--kit-radius); background:var(--kit-bg); }
-.kit-support { display:grid; grid-template-columns:auto 1fr; gap:16px; align-items:start; }
-.kit-support .kit-row { grid-column:1 / -1; }
-.kit-support-photo { border-radius:50%; object-fit:cover; }
+.kit-support { display:grid; grid-template-columns:1fr; gap:12px; align-items:start; }
+.kit-support .kit-row, .kit-support-feedback { grid-column:1 / -1; }
+.kit-support-feedback { margin:0; }
+.kit-ext { display:inline-block; text-decoration:none; }
+a, .kit-link-btn, .kit-btn.kit-quiet { text-underline-offset:.3em; text-decoration-thickness:1px; text-decoration-skip-ink:auto; }
+a:hover, .kit-link-btn:hover, .kit-btn.kit-quiet:hover { text-decoration-thickness:3px; }
+.kit-support-photo { border-radius:50%; object-fit:cover; justify-self:start; }
 .kit-cookie { position:fixed; inset:auto 0 0 0; z-index:50; display:flex; flex-wrap:wrap; gap:8px 16px; align-items:center; justify-content:center; padding:8px 16px; background:var(--kit-ink); color:#fff; font-size:.95rem; }
 .kit-cookie p { margin:0; max-width:70ch; } .kit-cookie a { color:#fff; }
 .kit-cookie .kit-btn { min-height:44px; background:transparent; border-color:#fff; color:#fff; }
@@ -35,3 +39,9 @@
 .kit-warning { border-left:4px solid var(--kit-error); padding-left:12px; }
 @media (prefers-reduced-motion: reduce) { * { animation:none !important; transition:none !important; scroll-behavior:auto !important; } }
 @media (forced-colors: active) { .kit-btn { border:2px solid ButtonText; } }
+/* Failure and success messages (section 21): face, bold lead word, border style differs (solid vs double). */
+.kit-message { display:flex; gap:12px; align-items:flex-start; padding:16px; margin:16px 0; background:var(--kit-bg); }
+.kit-message p { margin:0; }
+.kit-message-face { flex:0 0 auto; height:40px; width:40px; }
+.kit-message-error { border:3px solid var(--kit-ink); border-left-width:10px; }
+.kit-message-success { border:6px double var(--kit-ink); }

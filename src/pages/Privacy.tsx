@@ -44,6 +44,8 @@ export default function Privacy() {
 
       <h2>Changes</h2>
       <p>The date at the top shows when this page last changed.</p>
+      <h2>Credits</h2>
+      <p>Faces in success and failure messages: Fluent Emoji by Microsoft, MIT licence. The licence text is in <code>src/assets/fluent-emoji/LICENSE.txt</code>.</p>
     </>
   );
 }

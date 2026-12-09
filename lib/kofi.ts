@@ -60,8 +60,8 @@ export function recordDonated(): void { save({ ...load(), donated: true }); }
 /** Wording (cello). The ☕ is decorative: render it with aria-hidden. */
 export const WORDING = {
   footer: 'Free, no ads, made by Becks',
-  footerLink: 'Buy me a cuppa',
-  cardButton: 'Treat me to a cup of tea',
+  footerLink: 'Buy Becks a cuppa',
+  cardButton: 'Treat Becks to a cup of tea',
   dismiss: 'I can’t afford it right now',
   donated: 'I’ve already donated',
   newTab: ' (opens Ko-fi in a new tab)',
