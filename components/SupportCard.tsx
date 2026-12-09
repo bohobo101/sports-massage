@@ -29,9 +29,9 @@ export default function SupportCard({ actionsDone, placement, photoSrc, blocked 
   };
 
   return (
-    <section className="kit-card kit-support" aria-label="Support the app">
+    <section className="kit-card kit-support" aria-label="Psst, do you like this app?">
       {photoSrc && <img className="kit-support-photo" src={photoSrc} alt="Becks, who makes this app" width={64} height={64} />}
-      <div>{children ?? <p>This web app is free with no ads. If you like it, a tip on Ko-fi helps cover the running costs.</p>}</div>
+      <div><h2 className="kit-support-heading">Psst, do you like this app?</h2>{children ?? <p>This web app is free with no ads. If you like it, a tip on Ko-fi helps cover the running costs.</p>}</div>
       <div className="kit-row">
         <a className="kit-btn kit-primary" href={kofiUrl(placement)} target="_blank" rel="noopener"
           onClick={() => { recordClick(); trackEvent('kofi_click', { placement }); setShow(false); }}>
