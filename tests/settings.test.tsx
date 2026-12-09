@@ -58,7 +58,7 @@ describe('body map', () => {
     render(<BodyMap />);
     expect(screen.getByRole('button', { name: 'Left biceps brachii, anterior view, biarticular (attention-seeker)' })).toBeTruthy();
     expect(screen.getByRole('button', { name: 'Left vastus lateralis, anterior view' })).toBeTruthy();
-    expect(screen.getByText(/Biarticular, the Maximum Melodrama/)).toBeTruthy();
+    expect(screen.getByText(/Biarticular, the Drama Llama/)).toBeTruthy();
   });
 });
 
