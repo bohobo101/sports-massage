@@ -18,22 +18,21 @@ async function check(page: Page, label: string) {
 
 const signIn = (page: Page) => page.evaluate(() => localStorage.setItem('e2e:user',
   JSON.stringify({ uid: 'test-user', email: 'learner@example.com', name: null, method: 'password' })));
-const acceptCookies = (page: Page) => page.evaluate(() => localStorage.setItem('kit:analytics-consent', 'denied'));
 
 for (const size of SIZES) {
   test.describe(size.name, () => {
     test.use({ viewport: { width: size.width, height: size.height } });
 
     for (const [path, name] of [['/', 'home'], ['/privacy', 'privacy'], ['/account', 'sign-in'], ['/feedback', 'feedback-guest'], ['/settings', 'settings'], ['/lessons', 'lessons'], ['/lessons/m1-l1-anatomical-position', 'lesson'], ['/lessons/m5-l1-neck-shoulders-arms', 'lesson-m5'], ['/review', 'review'], ['/nowhere', 'not-found']]) {
-      test(`${name} page with the cookie bar`, async ({ page }) => {
+      test(`${name} page, with no cookie bar`, async ({ page }) => {
         await page.goto(path);
-        await expect(page.getByRole('button', { name: 'Yep, fine with me' })).toBeVisible();
+        await expect(page.getByRole('button', { name: 'Yep, fine with me' })).toHaveCount(0);
         await check(page, `${size.name}-${name}`);
       });
     }
 
     test('sign-in form errors and the password-free option', async ({ page }) => {
-      await page.goto('/'); await acceptCookies(page); await page.goto('/account');
+      await page.goto('/'); await page.goto('/account');
       await page.getByRole('button', { name: 'Sign in', exact: true }).click();
       await expect(page.getByRole('alert').first()).toBeVisible();
       await page.getByText('Sign in without a password').click();
@@ -41,7 +40,7 @@ for (const size of SIZES) {
     });
 
     test('signed-in account page and delete account', async ({ page }) => {
-      await page.goto('/'); await acceptCookies(page); await signIn(page); await page.goto('/account');
+      await page.goto('/'); await signIn(page); await page.goto('/account');
       await expect(page.getByText('learner@example.com')).toBeVisible();
       await check(page, `${size.name}-account`);
       await page.getByRole('button', { name: 'Delete my account' }).click();
@@ -55,7 +54,7 @@ for (const size of SIZES) {
     });
 
     test('accessibility settings and the body map', async ({ page }) => {
-      await page.goto('/'); await acceptCookies(page); await page.goto('/settings');
+      await page.goto('/'); await page.goto('/settings');
       const sw = (name: string) => page.getByRole('switch', { name });
       await page.getByRole('button', { name: 'Left biceps brachii, anterior view' }).click();
       await expect(page.getByRole('heading', { name: 'Left biceps brachii, anterior view' })).toBeVisible();
@@ -74,14 +73,14 @@ for (const size of SIZES) {
     });
 
     test('muscles work with the keyboard', async ({ page }) => {
-      await page.goto('/'); await acceptCookies(page); await page.goto('/settings');
+      await page.goto('/'); await page.goto('/settings');
       await page.getByRole('button', { name: 'Right vastus lateralis, anterior view' }).focus();
       await page.keyboard.press('Enter');
       await expect(page.getByRole('heading', { name: 'Right vastus lateralis, anterior view' })).toBeVisible();
     });
 
     test('signed-in feedback form with an error', async ({ page }) => {
-      await page.goto('/'); await acceptCookies(page); await signIn(page); await page.goto('/feedback');
+      await page.goto('/'); await signIn(page); await page.goto('/feedback');
       await page.getByRole('button', { name: 'Send' }).click();
       await expect(page.locator('.kit-error-summary')).toBeFocused();
       await check(page, `${size.name}-feedback-error`);
@@ -92,22 +91,13 @@ for (const size of SIZES) {
   });
 }
 
-test('Google Analytics loads only after consent', async ({ page }) => {
-  const gaRequests: string[] = [];
-  await page.route('https://static.cloudflareinsights.com/**', (r) => { gaRequests.push(r.request().url()); return r.abort(); });
+test('the cookieless Cloudflare beacon loads, and no cookie bar appears', async ({ page }) => {
+  const beaconRequests: string[] = [];
+  await page.route('https://static.cloudflareinsights.com/**', (r) => { beaconRequests.push(r.request().url()); return r.abort(); });
   await page.goto('/');
   await page.waitForLoadState('networkidle');
-  expect(gaRequests).toEqual([]);
-  await page.getByRole('button', { name: 'Yep, fine with me' }).click();
-  await expect.poll(() => gaRequests.length).toBe(1);
-  await expect(page.getByRole('status').filter({ hasText: 'accepted analytics cookies' })).toBeAttached();
-});
-
-test('footer reopens the cookie bar', async ({ page }) => {
-  await page.goto('/'); await acceptCookies(page); await page.reload();
+  await expect.poll(() => beaconRequests.length).toBe(1);
   await expect(page.getByRole('button', { name: 'No thanks' })).toHaveCount(0);
-  await page.getByRole('button', { name: 'Change cookie settings' }).click();
-  await expect(page.getByRole('button', { name: 'No thanks' })).toBeVisible();
 });
 
 test('skip link, manifest and service worker are in place', async ({ page, request }) => {
