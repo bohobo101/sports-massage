@@ -3,7 +3,9 @@ import Footer from '../components/Footer';
 import { InstallButton, UpdateBanner } from '../components/UpdateBanner';
 import { trackPage } from '../lib/analytics';
 import { isIos } from '../lib/pwa';
-import { AuthProvider } from './auth';
+import { AuthProvider, useAuth } from './auth';
+import TeacherNote from '../components/TeacherNote';
+import { useSettings } from './settings';
 import { APP_NAME, CONTACT_EMAIL, CF_BEACON_TOKEN } from './config';
 import { normalise, onLinkClick, usePath } from './router';
 import Account from './pages/Account';
@@ -18,6 +20,15 @@ import Home from './pages/Home';
 import NotFound from './pages/NotFound';
 import Privacy from './pages/Privacy';
 import Settings from './pages/Settings';
+
+/** Teacher feedback button: only rendered for the teacher role (`roles/{uid}` in Firestore). */
+function TeacherSlot({ path }: { path: string }) {
+  const { user, api } = useAuth();
+  const { teacherMode } = useSettings();
+  if (!user?.teacher || !teacherMode) return null;
+  const lessonId = path.startsWith('/lessons/') ? path.slice('/lessons/'.length) : undefined;
+  return <TeacherNote page={path} lessonId={lessonId} uid={user.uid} send={(d) => api.sendTeacherNote(d)} />;
+}
 
 /** Every page has a unique title (PLAYBOOK section 15). */
 export const ROUTES: Record<string, { title: string; Page: ComponentType }> = {
@@ -102,6 +113,7 @@ export default function App() {
       <main id="main" ref={main} tabIndex={-1} className="wrap">
         <Page key={path} />
       </main>
+      <TeacherSlot path={path} />
       <Footer contactEmail={CONTACT_EMAIL || undefined} iosHint={isIos()} dedication="This app is dedicated to my sports massage anatomy teacher, the inimitable oracle of anatomy, Alice Grayson" />
     </AuthProvider>
   );

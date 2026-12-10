@@ -206,3 +206,12 @@ legend { font-weight: 700; margin-bottom: 8px; }
 
 /* New terms in lesson text: pale highlight plus bold, so it doesn't rely on colour alone */
 mark.term { background: var(--tert-saffron); color: var(--deep-cobalt); font-weight: 600; padding: 0 0.15em; border-radius: 0.2em; }
+
+/* Teacher feedback: fixed in the corner on every page, shown only to the teacher role */
+.teacher-note { position: fixed; right: 16px; bottom: 16px; z-index: 30; display: flex; flex-direction: column; align-items: flex-end; gap: 8px; max-width: calc(100vw - 32px); }
+.teacher-note-toggle { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 8px 16px; border: 3px solid #FFFFFF; border-radius: 12px; background: #4B1E7A; color: #FFFFFF; font: inherit; font-weight: 700; cursor: pointer; }
+.teacher-note-kitten { flex: none; }
+.teacher-note-toggle:focus-visible { outline: 3px solid #ffdd00; outline-offset: 2px; }
+.teacher-note-panel { width: min(360px, calc(100vw - 32px)); max-height: 60vh; overflow: auto; padding: 16px; border: 3px solid #4B1E7A; border-radius: 12px; background: #F5EEFB; color: #4B1E7A; }
+.teacher-note-panel h2 { margin-top: 0; font-size: 1.25rem; color: #4B1E7A; }
+.teacher-note-panel textarea { width: 100%; box-sizing: border-box; font: inherit; }
