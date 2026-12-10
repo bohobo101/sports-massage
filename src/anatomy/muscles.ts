@@ -17,6 +17,14 @@ export type MuscleFacts = {
   biarticular: boolean;
   /** Joints crossed, in words */
   joints: string;
+  /** Nerve supply, only where a source states it */
+  innervation?: string;
+  /** Plain place on the front of the body, for the tap-the-muscle card. Never names the muscle */
+  region: string;
+  /** Bony landmarks named in the origin and insertion, for the cloze and landmark cards */
+  landmarks: { name: string; role: 'origin' | 'insertion' }[];
+  /** A short story with one clear answer: the muscle itself */
+  vignette: { story: string; why: string };
   sources: { title: string; url: string }[];
   reviewed: boolean;
 };
@@ -24,6 +32,8 @@ export type MuscleFacts = {
 export type MuscleShape = { id: string; key: string; side: Side; view: View; d: string };
 
 const OPENSTAX_ARM = { title: 'OpenStax Anatomy and Physiology, section 11.5', url: 'https://openstax.org/books/anatomy-and-physiology/pages/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs' };
+const STATPEARLS_THIGH = { title: 'StatPearls, Anatomy, Bony Pelvis and Lower Limb: Anterior Thigh Muscles', url: 'https://www.statpearls.com/articlelibrary/viewarticle/32250/' };
+const RADIOPAEDIA_BICEPS = { title: 'Radiopaedia, Biceps brachii', url: 'https://radiopaedia.org/articles/biceps-brachii' };
 const OPENSTAX_LEG = { title: 'OpenStax Anatomy and Physiology 2e, section 11.6', url: 'https://openstax.org/books/anatomy-and-physiology-2e/pages/11-6-appendicular-muscles-of-the-pelvic-girdle-and-lower-limbs' };
 
 export const MUSCLES: Record<string, MuscleFacts> = {
@@ -32,21 +42,49 @@ export const MUSCLES: Record<string, MuscleFacts> = {
     origin: 'Long head: supraglenoid tubercle of the scapula. Short head: coracoid process of the scapula',
     insertion: 'Radial tuberosity and the bicipital aponeurosis',
     action: 'Flexes the elbow and supinates the forearm; helps flex the shoulder',
-    biarticular: true, joints: 'shoulder and elbow', sources: [OPENSTAX_ARM], reviewed: false,
+    biarticular: true, joints: 'shoulder and elbow', innervation: 'musculocutaneous nerve',
+    region: 'the front of the upper arm',
+    landmarks: [
+      { name: 'supraglenoid tubercle', role: 'origin' }, { name: 'coracoid process', role: 'origin' },
+      { name: 'radial tuberosity', role: 'insertion' },
+    ],
+    vignette: {
+      story: 'A climber feels pain at the front of the upper arm when turning a screwdriver palm-up against resistance. Which muscle both bends the elbow and turns the palm up?',
+      why: 'Biceps brachii flexes the elbow and supinates the forearm, and it crosses the shoulder as well',
+    },
+    sources: [OPENSTAX_ARM, RADIOPAEDIA_BICEPS], reviewed: false,
   },
   'rectus-femoris': {
     key: 'rectus-femoris', name: 'rectus femoris',
     origin: 'Anterior inferior iliac spine and the ilium just above the acetabulum',
     insertion: 'Tibial tuberosity, through the quadriceps tendon, patella and patellar ligament',
     action: 'Extends the knee and flexes the hip',
-    biarticular: true, joints: 'hip and knee', sources: [OPENSTAX_LEG], reviewed: false,
+    biarticular: true, joints: 'hip and knee', innervation: 'femoral nerve',
+    region: 'the front of the thigh, down the middle',
+    landmarks: [
+      { name: 'anterior inferior iliac spine', role: 'origin' }, { name: 'tibial tuberosity', role: 'insertion' },
+    ],
+    vignette: {
+      story: 'A sprinter pulls up with pain at the front of the thigh after a hard kick-through. Which quadriceps muscle crosses the hip as well as the knee, so it is stretched at both joints at once?',
+      why: 'Rectus femoris crosses the hip as well as the knee. It flexes the hip and extends the knee',
+    },
+    sources: [OPENSTAX_LEG, STATPEARLS_THIGH], reviewed: false,
   },
   'vastus-lateralis': {
     key: 'vastus-lateralis', name: 'vastus lateralis',
     origin: 'Greater trochanter and the lateral lip of the linea aspera of the femur',
     insertion: 'Tibial tuberosity, through the quadriceps tendon, patella and patellar ligament',
     action: 'Extends the knee',
-    biarticular: false, joints: 'knee', sources: [OPENSTAX_LEG], reviewed: false,
+    biarticular: false, joints: 'knee', innervation: 'femoral nerve',
+    region: 'the front of the thigh, on the outer side',
+    landmarks: [
+      { name: 'greater trochanter', role: 'origin' }, { name: 'tibial tuberosity', role: 'insertion' },
+    ],
+    vignette: {
+      story: 'A cyclist has an ache along the outer thigh on a long climb. Which muscle is the largest of the four quadriceps, starts at the greater trochanter and crosses only the knee?',
+      why: 'Vastus lateralis is the largest of the four quadriceps muscles. It starts at the greater trochanter and extends the knee',
+    },
+    sources: [OPENSTAX_LEG, STATPEARLS_THIGH], reviewed: false,
   },
 };
 
