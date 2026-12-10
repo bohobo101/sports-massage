@@ -5,7 +5,10 @@ import { FAKE_AUTH, firebaseConfig, firebaseReady, SITE_URL } from './config';
 import { appError } from './errors';
 
 export type SignInMethod = 'google' | 'password' | 'emailLink';
-export interface AppUser { uid: string; email: string | null; name: string | null; method: SignInMethod }
+/** `teacher` comes from the `roles/{uid}` document, which only the admin sets in the Firebase console, never the app. */
+export interface AppUser { uid: string; email: string | null; name: string | null; method: SignInMethod; teacher?: boolean }
+
+export interface TeacherNoteData { message: string; page: string; lessonId?: string; uid: string }
 
 export interface AuthBackend {
   watch(cb: (u: AppUser | null) => void): () => void;
@@ -20,6 +23,8 @@ export interface AuthBackend {
   /** Fresh identity check, then deletes the person's data and account (GDPR right to erasure). */
   deleteAccount(password?: string): Promise<void>;
   sendFeedback(d: FeedbackData): Promise<void>;
+  /** Teacher-only. Goes to `teacherFeedback/`, which the rules reject for everyone else. */
+  sendTeacherNote(d: TeacherNoteData): Promise<void>;
 }
 
 // How the person last signed in on this device, so delete account knows which identity check to ask for.
@@ -53,7 +58,15 @@ function firebaseBackend(): AuthBackend {
     watch(cb) {
       let stop = () => {};
       let live = true;
-      void load().then(({ a, auth }) => { if (live) stop = a.onAuthStateChanged(auth, (u) => cb(u ? toUser(u) : null)); });
+      void load().then(({ a, f, auth, db }) => {
+        if (!live) return;
+        stop = a.onAuthStateChanged(auth, async (u) => {
+          if (!u) return cb(null);
+          // Reading your own roles document is allowed by the rules. Anything else counts as not a teacher.
+          const teacher = await f.getDoc(f.doc(db, 'roles', u.uid)).then((s) => s.data()?.teacher === true, () => false);
+          if (live) cb({ ...toUser(u), teacher });
+        });
+      });
       return () => { live = false; stop(); };
     },
     async signInGoogle() {
@@ -112,6 +125,12 @@ function firebaseBackend(): AuthBackend {
       const { f, db } = await load();
       await f.addDoc(f.collection(db, 'feedback'), { message: d.message, kind: d.kind, uid: d.uid, createdAt: f.serverTimestamp() });
     },
+    async sendTeacherNote(d) {
+      const { f, db } = await load();
+      const data: Record<string, unknown> = { message: d.message, page: d.page, uid: d.uid, createdAt: f.serverTimestamp() };
+      if (d.lessonId) data.lessonId = d.lessonId;
+      await f.addDoc(f.collection(db, 'teacherFeedback'), data);
+    },
   };
 }
 
@@ -121,7 +140,7 @@ function notConfiguredBackend(): AuthBackend {
   return {
     watch: (cb) => { cb(null); return () => {}; },
     signInGoogle: no, signInPassword: no, createAccount: no, resetPassword: no, sendLink: no,
-    completeLink: async () => 'none', signOut: async () => {}, deleteAccount: no, sendFeedback: no,
+    completeLink: async () => 'none', signOut: async () => {}, deleteAccount: no, sendFeedback: no, sendTeacherNote: no,
   };
 }
 
@@ -137,7 +156,7 @@ function fakeBackend(): AuthBackend {
     signInGoogle: as('learner@example.com', 'google'),
     signInPassword: (e) => as(e, 'password')(), createAccount: (e) => as(e, 'password')(),
     resetPassword: async () => {}, sendLink: async () => {}, completeLink: async () => 'none',
-    signOut: async () => set(null), deleteAccount: async () => set(null), sendFeedback: async () => {},
+    signOut: async () => set(null), deleteAccount: async () => set(null), sendFeedback: async () => {}, sendTeacherNote: async () => {},
   };
 }
 
