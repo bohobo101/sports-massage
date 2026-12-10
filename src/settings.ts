@@ -10,9 +10,11 @@ export type Settings = {
   dyslexia: boolean;
   /** Speak a muscle's facts when it is tapped (screen readers already read them) */
   readAloud: boolean;
+  /** Teachers only: show the Teacher feedback button. Off hides it so the app can be seen as a learner sees it. */
+  teacherMode: boolean;
 };
 
-export const DEFAULTS: Settings = { dyslexia: false, readAloud: false };
+export const DEFAULTS: Settings = { dyslexia: false, readAloud: false, teacherMode: true };
 const KEY = 'sm:settings';
 const listeners = new Set<() => void>();
 let current: Settings | null = null;

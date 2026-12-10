@@ -1,4 +1,5 @@
 import BodyMap from '../anatomy/BodyMap';
+import { useAuth } from '../auth';
 import { updateSettings, useSettings, type Settings as S } from '../settings';
 
 /** On-off switch: label on the left, state in words (PLAYBOOK section 17). The state word is visible but not part of the name. */
@@ -18,10 +19,19 @@ function Switch({ id, label, hint, setting }: { id: string; label: string; hint:
 }
 
 export default function Settings() {
+  const { user } = useAuth();
   return (
     <>
       <h1>Settings</h1>
       <p className="lead">Make the app easier to read and use. Changes save on this device straight away</p>
+
+      {user?.teacher && (
+        <section className="kit-card" aria-labelledby="teacher-h">
+          <h2 id="teacher-h">Teacher</h2>
+          <Switch id="set-teacher-mode" setting="teacherMode" label="View in teacher mode"
+            hint="Shows the purple Teacher feedback button on every page. Turn it off to see the app as a learner does" />
+        </section>
+      )}
 
       <section className="kit-card" aria-labelledby="read-h">
         <h2 id="read-h">Reading</h2>

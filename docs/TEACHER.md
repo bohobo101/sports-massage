@@ -27,3 +27,6 @@ Success: the Rules tab shows the new publish time. Check it with a test note fro
 ## Notes
 - No custom claims or admin scripts are needed.
 - The admin email stays in the Firebase console rules only, never in git.
+
+## B3x: give your own account the role too
+Repeat the steps above with your own User UID (from Authentication > Users, your row). Then open **Settings** in the app. Under **Teacher**, the **View in teacher mode** switch turns the button on or off on that device. Alice has the same switch once her role is set.

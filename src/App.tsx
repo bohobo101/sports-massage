@@ -5,6 +5,7 @@ import { trackPage } from '../lib/analytics';
 import { isIos } from '../lib/pwa';
 import { AuthProvider, useAuth } from './auth';
 import TeacherNote from '../components/TeacherNote';
+import { useSettings } from './settings';
 import { APP_NAME, CONTACT_EMAIL, CF_BEACON_TOKEN } from './config';
 import { normalise, onLinkClick, usePath } from './router';
 import Account from './pages/Account';
@@ -23,7 +24,8 @@ import Settings from './pages/Settings';
 /** Teacher feedback button: only rendered for the teacher role (`roles/{uid}` in Firestore). */
 function TeacherSlot({ path }: { path: string }) {
   const { user, api } = useAuth();
-  if (!user?.teacher) return null;
+  const { teacherMode } = useSettings();
+  if (!user?.teacher || !teacherMode) return null;
   const lessonId = path.startsWith('/lessons/') ? path.slice('/lessons/'.length) : undefined;
   return <TeacherNote page={path} lessonId={lessonId} uid={user.uid} send={(d) => api.sendTeacherNote(d)} />;
 }

@@ -4,6 +4,7 @@ import { act, cleanup, fireEvent, render, screen } from '@testing-library/react'
 import BodyMap from '../src/anatomy/BodyMap';
 import { MUSCLES, SHAPES, shapeLabel, speechFor } from '../src/anatomy/muscles';
 import Settings from '../src/pages/Settings';
+import { AuthProvider, type AppUser, type AuthBackend } from '../src/auth';
 import { DEFAULTS, readSettings, resetSettingsCache, updateSettings } from '../src/settings';
 
 beforeEach(() => { localStorage.clear(); resetSettingsCache(); });
@@ -11,7 +12,7 @@ afterEach(() => { cleanup(); });
 
 describe('settings store', () => {
   it('starts with dyslexia-friendly text and read-aloud off', () => {
-    expect(readSettings()).toEqual({ dyslexia: false, readAloud: false });
+    expect(readSettings()).toEqual({ dyslexia: false, readAloud: false, teacherMode: true });
   });
 
   it('saves on this device and mirrors page-wide settings onto <html>', () => {
@@ -64,7 +65,7 @@ describe('body map', () => {
 
 describe('settings page', () => {
   it('switches show their state and only the reading settings are switches', () => {
-    render(<Settings />);
+    render(<AuthProvider><Settings /></AuthProvider>);
     const dys = screen.getByRole('switch', { name: 'Dyslexia-friendly text' });
     expect(dys.getAttribute('aria-checked')).toBe('false');
     fireEvent.click(dys);
@@ -72,5 +73,18 @@ describe('settings page', () => {
     expect(screen.queryByRole('switch', { name: 'Patterns on highlights' })).toBeNull();
     expect(screen.queryByRole('switch', { name: 'Show biarticular muscles' })).toBeNull();
     expect(screen.queryByRole('switch', { name: 'Call them attention-seekers' })).toBeNull();
+    // The teacher switch only appears for the teacher role
+    expect(screen.queryByRole('switch', { name: 'View in teacher mode' })).toBeNull();
+  });
+
+  it('shows the teacher-mode switch only to a teacher', () => {
+    const teacher: AppUser = { uid: 't', email: null, name: null, method: 'password', teacher: true };
+    const backend = { watch: (cb: (u: AppUser | null) => void) => { cb(teacher); return () => {}; } } as unknown as AuthBackend;
+    render(<AuthProvider backend={backend}><Settings /></AuthProvider>);
+    const mode = screen.getByRole('switch', { name: 'View in teacher mode' });
+    expect(mode.getAttribute('aria-checked')).toBe('true');
+    fireEvent.click(mode);
+    expect(mode.getAttribute('aria-checked')).toBe('false');
+    expect(readSettings().teacherMode).toBe(false);
   });
 });
