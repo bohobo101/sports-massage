@@ -15,6 +15,6 @@ export default defineConfig({
     url: 'http://localhost:4173',
     reuseExistingServer: false,
     timeout: 120_000,
-    env: { VITE_E2E_FAKE_AUTH: '1', VITE_GA_ID: 'G-TEST000000', VITE_CONTACT_EMAIL: 'hello@example.com' },
+    env: { VITE_E2E_FAKE_AUTH: '1', VITE_CF_BEACON_TOKEN: 'TEST000000', VITE_CONTACT_EMAIL: 'hello@example.com' },
   },
 });

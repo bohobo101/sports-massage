@@ -1,5 +1,4 @@
 import SupportCard from '../../components/SupportCard';
-import { getConsent } from '../../lib/analytics';
 import { MODULES, lessonById, passed } from '../lessons';
 import { dueQuestionIds } from '../lessons/review';
 import { useLearning } from '../lessons/store';
@@ -35,7 +34,7 @@ export default function Lessons() {
           </ul>
         </section>
       ))}
-      <SupportCard actionsDone={passedCount} placement="lessons" photoSrc={becks} blocked={getConsent() === null} />
+      <SupportCard actionsDone={passedCount} placement="lessons" photoSrc={becks} />
     </>
   );
 }
