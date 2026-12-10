@@ -10,6 +10,8 @@ import Account from './pages/Account';
 import Feedback from './pages/Feedback';
 import Lessons from './pages/Lessons';
 import Review from './pages/Review';
+import MuscleCards from './pages/MuscleCards';
+import Mnemonics from './pages/Mnemonics';
 import { LessonRoute, lessonTitle } from './pages/Lesson';
 import { lessonById } from './lessons';
 import Home from './pages/Home';
@@ -24,6 +26,8 @@ export const ROUTES: Record<string, { title: string; Page: ComponentType }> = {
   '/feedback': { title: `Send feedback | ${APP_NAME}`, Page: Feedback },
   '/lessons': { title: `Lessons | ${APP_NAME}`, Page: Lessons },
   '/review': { title: `Questions to revisit | ${APP_NAME}`, Page: Review },
+  '/muscle-cards': { title: `Muscle cards | ${APP_NAME}`, Page: MuscleCards },
+  '/mnemonics': { title: `Mnemonic bank | ${APP_NAME}`, Page: Mnemonics },
   '/privacy': { title: `Privacy notice | ${APP_NAME}`, Page: Privacy },
   '/settings': { title: `Settings | ${APP_NAME}`, Page: Settings },
 };

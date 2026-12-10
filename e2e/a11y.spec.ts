@@ -23,7 +23,7 @@ for (const size of SIZES) {
   test.describe(size.name, () => {
     test.use({ viewport: { width: size.width, height: size.height } });
 
-    for (const [path, name] of [['/', 'home'], ['/privacy', 'privacy'], ['/account', 'sign-in'], ['/feedback', 'feedback-guest'], ['/settings', 'settings'], ['/lessons', 'lessons'], ['/lessons/m1-l1-anatomical-position', 'lesson'], ['/lessons/m5-l1-neck-shoulders-arms', 'lesson-m5'], ['/review', 'review'], ['/nowhere', 'not-found']]) {
+    for (const [path, name] of [['/', 'home'], ['/privacy', 'privacy'], ['/account', 'sign-in'], ['/feedback', 'feedback-guest'], ['/settings', 'settings'], ['/lessons', 'lessons'], ['/lessons/m1-l1-anatomical-position', 'lesson'], ['/lessons/m5-l1-neck-shoulders-arms', 'lesson-m5'], ['/review', 'review'], ['/muscle-cards', 'muscle-cards'], ['/mnemonics', 'mnemonics'], ['/nowhere', 'not-found']]) {
       test(`${name} page, with no cookie bar`, async ({ page }) => {
         await page.goto(path);
         await expect(page.getByRole('button', { name: 'Yep, fine with me' })).toHaveCount(0);
