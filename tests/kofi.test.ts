@@ -5,9 +5,15 @@ const DAY = 86_400_000;
 const NOW = Date.UTC(2026, 11, 8);
 
 describe('Ko-fi card rules', () => {
-  it('waits for one completed action', () => {
+  it('waits for 3 completed actions', () => {
     expect(canShowCard(emptyState(), 0, false, NOW)).toBe(false);
-    expect(canShowCard(emptyState(), 1, false, NOW)).toBe(true);
+    expect(canShowCard(emptyState(), 2, false, NOW)).toBe(false);
+    expect(canShowCard(emptyState(), 3, false, NOW)).toBe(true);
+  });
+  it('also shows after 15 minutes of active use, whichever comes first', () => {
+    const m = 60_000;
+    expect(canShowCard({ ...emptyState(), activeMs: 14 * m }, 0, false, NOW)).toBe(false);
+    expect(canShowCard({ ...emptyState(), activeMs: 15 * m }, 0, false, NOW)).toBe(true);
   });
   it('shows at most once per session', () => {
     expect(canShowCard(emptyState(), 3, true, NOW)).toBe(false);

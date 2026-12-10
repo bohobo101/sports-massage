@@ -1,6 +1,7 @@
 import { useEffect, useId, useRef, useState, type FormEvent } from 'react';
 import DeleteAccount from '../../components/DeleteAccount';
-import KofiLink from '../../components/KofiLink';
+import SupportSection from '../../components/SupportSection';
+import becks from '../../assets/becks.jpg';
 import PasswordField from '../../components/PasswordField';
 import { passwordProblem } from '../../lib/password';
 import { useAuth } from '../auth';
@@ -22,8 +23,7 @@ function SignedIn() {
       <p>Your progress is saved to your account, so you can use it on any device.</p>
       <button type="button" className="kit-btn" onClick={() => void api.signOut()}>Sign out</button>
 
-      <h2>Support the app</h2>
-      <p>This app is free with no ads. <KofiLink placement="account" /></p>
+      <SupportSection photoSrc={becks} />
 
       <h2>Delete your account</h2>
       <p>This deletes your account and everything saved to it.</p>
@@ -142,6 +142,7 @@ function SignIn() {
       </details>
 
       <p role="status" className="kit-status">{status}</p>
+      <SupportSection photoSrc={becks} />
     </>
   );
 }

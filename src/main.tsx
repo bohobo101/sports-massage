@@ -12,10 +12,12 @@ import '../components/kit.css';
 import './app.css';
 import { loadAnalytics } from '../lib/analytics';
 import { registerServiceWorker } from '../lib/pwa';
+import { startActiveTimer } from '../lib/kofi';
 import App from './App';
 import { applySettings } from './settings';
 import { GA_ID } from './config';
 
+startActiveTimer(); // counts active use for the Ko-fi card (lib/kofi.ts)
 applySettings(); // before the first paint, so there is no flash of the wrong font or background
 loadAnalytics(GA_ID); // does nothing unless the person already said yes
 

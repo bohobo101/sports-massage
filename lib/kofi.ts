@@ -1,21 +1,23 @@
 /**
- * Ko-fi support rules (PLAYBOOK section 5). Everything stays in this browser's storage; nothing is sent anywhere.
+ * Ko-fi support rules (PLAYBOOK section 5.10). Everything stays in this browser's storage; nothing is sent anywhere.
  *
  * Passive links (footer, account settings) always show.
  * The timed card shows only when ALL of these hold:
- * - at least one completed action (a lesson, a session, a save)
+ * - 3 completed actions (a lesson, a session, a save) OR 15 minutes of active use in total across visits, whichever comes first
  * - not already shown this session
  * - at least 14 days since it was last shown
  * - shown fewer than 5 times ever
  * - no Ko-fi click in the last 60 days
  * - the person has not said they donated
- * Callers must also hold it back during a task, quiz or sign-in, and while the cookie bar is showing.
+ * Callers must also hold it back during a task, quiz or sign-in, and while the cookie bar is showing:
+ * render the card only on the home page or a success screen (a calm moment).
+ * Active use is counted by `startActiveTimer()` (call once at app start), only while the page is visible.
  */
 export const KOFI_PAGE = 'https://ko-fi.com/afterdarkdesigns';
 export const kofiUrl = (ref: string, base = KOFI_PAGE): string =>
   `${base}${base.includes('?') ? '&' : '?'}ref=${encodeURIComponent(ref)}`;
 
-export const RULES = { minActions: 1, gapDays: 14, maxShows: 5, silenceAfterClickDays: 60 } as const;
+export const RULES = { minActions: 3, activeMinutes: 15, gapDays: 14, maxShows: 5, silenceAfterClickDays: 60 } as const;
 const DAY = 86_400_000;
 
 export interface KofiState {
@@ -23,13 +25,15 @@ export interface KofiState {
   lastShownAt: number | null;
   lastClickAt: number | null;
   donated: boolean;
+  /** Total milliseconds the page has been visible and in use, across visits. */
+  activeMs: number;
 }
-export const emptyState = (): KofiState => ({ shows: 0, lastShownAt: null, lastClickAt: null, donated: false });
+export const emptyState = (): KofiState => ({ shows: 0, lastShownAt: null, lastClickAt: null, donated: false, activeMs: 0 });
 
 /** Pure decision, so it can be tested. */
 export function canShowCard(s: KofiState, actionsDone: number, shownThisSession: boolean, now = Date.now()): boolean {
   if (s.donated || shownThisSession) return false;
-  if (actionsDone < RULES.minActions) return false;
+  if (actionsDone < RULES.minActions && s.activeMs < RULES.activeMinutes * 60_000) return false;
   if (s.shows >= RULES.maxShows) return false;
   if (s.lastShownAt !== null && now - s.lastShownAt < RULES.gapDays * DAY) return false;
   if (s.lastClickAt !== null && now - s.lastClickAt < RULES.silenceAfterClickDays * DAY) return false;
@@ -57,8 +61,23 @@ export function recordShown(now = Date.now()): void {
 export function recordClick(now = Date.now()): void { save({ ...load(), lastClickAt: now }); }
 export function recordDonated(): void { save({ ...load(), donated: true }); }
 
-/** Wording (cello). The ☕ is decorative: render it with aria-hidden. */
+/** Adds active time. Pure storage step, so it can be tested. */
+export function addActiveTime(ms: number): void { const s = load(); save({ ...s, activeMs: s.activeMs + ms }); }
+
+const TICK = 5_000;
+/** Counts active use: one tick every 5 seconds, only while the page is visible. Call once at app start. Returns a stop function. */
+export function startActiveTimer(): () => void {
+  if (typeof document === 'undefined') return () => {};
+  const id = window.setInterval(() => { if (document.visibilityState === 'visible') addActiveTime(TICK); }, TICK);
+  return () => window.clearInterval(id);
+}
+
+/** Wording. The ☕ and 😔 are decorative: render them with aria-hidden. */
 export const WORDING = {
+  heading: 'Psst, do you like this app?',
+  cardBody: 'This web app is free with no ads. If you like it, a £3 tip on Ko-fi helps cover the running costs.',
+  /** Static Support section only: B3x's signed note, the one place "I" means Becks (PLAYBOOK section 4.1). */
+  supportNote: 'Hey there, I’m Becks. This app is free with no ads, so if you like it, a £3 tip helps me cover the running costs. ❤',
   footer: 'Free, no ads, made by Becks',
   footerLink: 'Buy Becks a cuppa',
   cardButton: 'Treat Becks to a cup of tea',
