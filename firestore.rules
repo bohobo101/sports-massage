@@ -15,7 +15,8 @@ service cloud.firestore {
     // Only signed-in people can send feedback (stops bot spam), and only as themselves.
     match /feedback/{id} {
       allow create: if request.auth != null
-        && request.resource.data.keys().hasOnly(['message', 'kind', 'uid', 'createdAt'])
+        && request.resource.data.keys().hasOnly(['message', 'kind', 'uid', 'images', 'createdAt'])
+        && request.resource.data.images is list && request.resource.data.images.size() <= 3
         && request.resource.data.uid == request.auth.uid
         && request.resource.data.message is string
         && request.resource.data.message.size() > 0

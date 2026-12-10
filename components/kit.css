@@ -53,3 +53,6 @@ a:hover, .kit-link-btn:hover, .kit-btn.kit-quiet:hover { text-decoration-thickne
 /* Ko-fi card: buttons in one column, equal width (same layout on every app). */
 .kit-support .kit-row { flex-direction:column; align-items:stretch; }
 .kit-support .kit-row .kit-btn { width:100%; justify-content:flex-start; text-align:left; }
+.kit-shots { list-style:none; margin:16px 0 0; padding:0; display:flex; flex-wrap:wrap; gap:16px; }
+.kit-shots li { display:flex; flex-direction:column; align-items:flex-start; gap:8px; }
+.kit-shots img { height:96px; width:auto; border:2px solid var(--kit-line, #b1b4b6); border-radius:8px; }
