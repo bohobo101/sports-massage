@@ -186,6 +186,17 @@ describe('lesson pages', () => {
     expect((document.querySelector('.score-bar') as HTMLElement).textContent).toContain('Congratulations! You got 5 out of 5 right.');
   });
 
+  it('reassures the learner that they can retake the test', () => {
+    const { container } = render(<App />);
+    const lesson = lessonById(LESSONS[1].id)!;
+    act(() => navigate(`/lessons/${lesson.id}`));
+    lesson.questions.forEach((q) => {
+      fireEvent.click(container.querySelector(`input[name="${q.id}"][value="${q.answer}"]`)!);
+    });
+    fireEvent.click(screen.getByRole('button', { name: 'Check my answers' }));
+    expect(screen.getByText(/You can take the test as many times as you need to/)).toBeTruthy();
+  });
+
   it('has no next part after the last lesson', () => {
     expect(nextLessonAfter(LESSONS[LESSONS.length - 1])).toBeUndefined();
     expect(nextLessonAfter(LESSONS[0])?.id).toBe(LESSONS[1].id);
