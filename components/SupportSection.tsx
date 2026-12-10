@@ -9,7 +9,7 @@ export default function SupportSection({ photoSrc }: { photoSrc?: string }) {
   return (
     <section className="kit-card kit-support" aria-labelledby="kit-support-title">
       {photoSrc && <img className="kit-support-photo" src={photoSrc} alt="Becks, who makes this app" width={64} height={64} />}
-      <div><h2 id="kit-support-title" className="kit-support-heading">Support</h2><p>{WORDING.supportNote}</p></div>
+      <div><h2 id="kit-support-title" className="kit-support-heading">Psst, do you like this app?</h2><p>{WORDING.supportNote}</p></div>
       <div className="kit-row">
         <a className="kit-btn kit-primary" href={kofiUrl('account')} target="_blank" rel="noopener"
           onClick={() => { recordClick(); trackEvent('kofi_click', { placement: 'account' }); }}>
