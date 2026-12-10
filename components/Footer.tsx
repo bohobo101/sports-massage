@@ -10,7 +10,13 @@ export default function Footer({ contactEmail, privacyHref = '/privacy', web = t
   return (
     <footer className="kit-footer">
       {dedication && <p>{dedication}</p>}
-      {web && <p>{WORDING.footer} <KofiLink placement="footer" icon={false} />.</p>}
+      {web && (
+        <div className="kit-footer-tip">
+          <span className="kit-footer-cup" aria-hidden="true">☕</span>
+          <p>{WORDING.footer}</p>
+          <KofiLink placement="footer" icon={false} />
+        </div>
+      )}
       <p>
         <a href={privacyHref}>Privacy</a>
         {contactEmail && <> <span aria-hidden="true">·</span> <a href={`mailto:${contactEmail}`}>Contact</a></>}
