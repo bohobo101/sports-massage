@@ -42,6 +42,8 @@ a { color: var(--kit-accent); text-decoration: none; background-image: linear-gr
 a:hover { background-size: 100% 3px; }
 .kit-btn, .kit-kofi, .vote-btn, .skip-link, .kit-link-btn, .kit-ext { background-image: none; padding-bottom: 0; }
 .kit-link-btn { text-decoration: underline; text-underline-offset: 0.3em; }
+/* Ko-fi link: underline the words only (2px, 0.3em offset), so the ↗ arrow is not underlined. */
+.kit-kofi-label { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 0.3em; text-decoration-skip-ink: auto; }
 .lead { font-size: 1.25rem; }
 
 .wrap { width: 100%; max-width: 1100px; margin: 0 auto; padding: 0 16px; }
@@ -75,6 +77,7 @@ main > .kit-card, main > section { margin: 24px 0; }
 
 .kit-footer { background: var(--panel); }
 .kit-footer a, .kit-footer .kit-link-btn { color: var(--link-on-panel); }
+.kit-footer a:not(.kit-kofi), .kit-footer .kit-link-btn { background-image: none; padding-bottom: 0; text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 0.3em; }
 .kit-footer p { margin: 8px auto; }
 /* Leave room so the fixed cookie bar never hides the footer */
 body:has(.kit-cookie) .kit-footer { padding-bottom: 160px; }
