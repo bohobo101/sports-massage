@@ -78,8 +78,8 @@ export const WORDING = {
   cardBody: 'This web app is free with no ads. If you like it, a £3 tip on Ko-fi helps cover the running costs.',
   /** Static Support section only: B3x's signed note, the one place "I" means Becks (PLAYBOOK section 4.1). */
   supportNote: 'Hey there, I’m Becks. This app is free with no ads, so if you like it, a £3 tip helps me cover the running costs. ❤',
-  footer: 'Free, no ads, made by Becks',
-  footerLink: 'Buy Becks a cuppa',
+  footer: 'Free with no ads, in this economy!? Please help Becks keep it free by',
+  footerLink: 'leaving a tip',
   cardButton: 'Treat Becks to a cup of tea',
   dismiss: 'I can’t afford it right now',
   donated: 'I’ve already donated',
