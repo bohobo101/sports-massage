@@ -40,7 +40,8 @@ p, li { max-width: 70ch; }
 /* Link underline (PLAYBOOK section 7): drawn as a background line under padding, so it sits clear of descenders (p, g, j, q, y) on body text and headings alike. */
 a { color: var(--kit-accent); text-decoration: none; background-image: linear-gradient(currentColor, currentColor); background-repeat: no-repeat; background-size: 100% 1px; background-position: 0 100%; padding-bottom: 0.2em; }
 a:hover { background-size: 100% 3px; }
-.kit-btn, .kit-kofi, .vote-btn, .skip-link, .kit-link-btn, .kit-ext { background-image: none; padding-bottom: 0; }
+.kit-kofi, .vote-btn, .skip-link, .kit-ext, .kit-link-btn { background-image: none; padding-bottom: 0; }
+.kit-btn { background-image: none; }
 .kit-link-btn { text-decoration: underline; text-underline-offset: 0.3em; }
 /* Ko-fi link: underline the words only (2px, 0.3em offset), so the ↗ arrow is not underlined. */
 .kit-kofi-label { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 0.3em; text-decoration-skip-ink: auto; }

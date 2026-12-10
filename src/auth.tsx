@@ -110,7 +110,7 @@ function firebaseBackend(): AuthBackend {
     },
     async sendFeedback(d) {
       const { f, db } = await load();
-      await f.addDoc(f.collection(db, 'feedback'), { message: d.message, kind: d.kind, uid: d.uid, createdAt: f.serverTimestamp() });
+      await f.addDoc(f.collection(db, 'feedback'), { message: d.message, kind: d.kind, uid: d.uid, images: d.images ?? [], createdAt: f.serverTimestamp() });
     },
   };
 }

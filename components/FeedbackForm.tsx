@@ -1,9 +1,10 @@
 import { useId, useRef, useState, type FormEvent } from 'react';
 import { trackEvent } from '../lib/analytics';
+import { MAX_IMAGES, compressImage } from '../lib/feedbackImages';
 import { ErrorMessage, SuccessMessage } from './Message';
 
 export type FeedbackKind = 'fix' | 'nice';
-export interface FeedbackData { message: string; kind: FeedbackKind; uid: string }
+export interface FeedbackData { message: string; kind: FeedbackKind; uid: string; images?: string[] }
 
 const MAX = 2000;
 const KINDS: { id: FeedbackKind; label: string; hint: string }[] = [
@@ -22,6 +23,9 @@ export default function FeedbackForm({ send, uid, signInHref = '/account' }:
   const [kind, setKind] = useState<FeedbackKind>('fix');
   const [message, setMessage] = useState('');
   const [error, setError] = useState('');
+  const [images, setImages] = useState<string[]>([]);
+  const [imgNote, setImgNote] = useState('');
+  const file = useRef<HTMLInputElement>(null);
   const [status, setStatus] = useState<'idle' | 'sending' | 'sent' | 'error'>('idle');
   const summary = useRef<HTMLDivElement>(null);
   const current = KINDS.find((k) => k.id === kind)!;
@@ -50,10 +54,25 @@ export default function FeedbackForm({ send, uid, signInHref = '/account' }:
     if (er) { setTimeout(() => summary.current?.focus(), 0); return; }
     setStatus('sending');
     try {
-      await send({ message: message.trim(), kind, uid });
+      await send({ message: message.trim(), kind, uid, images });
       trackEvent('feedback_sent', { kind });
-      setStatus('sent'); setMessage('');
+      setStatus('sent'); setMessage(''); setImages([]);
     } catch { setStatus('error'); }
+  };
+
+  const addFiles = async (list: FileList | null) => {
+    if (!list || list.length === 0) return;
+    setImgNote('');
+    const room = MAX_IMAGES - images.length;
+    if (room <= 0) { setImgNote(`You can add up to ${MAX_IMAGES} screenshots`); return; }
+    const picked = Array.from(list);
+    if (picked.some((f) => !f.type.startsWith('image/'))) { setImgNote('Only screenshots and photos can be added. For a screen recording, please describe what happened'); return; }
+    try {
+      const next = await Promise.all(picked.slice(0, room).map(compressImage));
+      setImages((cur) => [...cur, ...next]);
+      if (picked.length > room) setImgNote(`Only ${room} added. The limit is ${MAX_IMAGES} screenshots`);
+    } catch { setImgNote('That image could not be read. Please try another'); }
+    finally { if (file.current) file.current.value = ''; }
   };
 
   return (
@@ -79,6 +98,23 @@ export default function FeedbackForm({ send, uid, signInHref = '/account' }:
         {error && <p className="kit-error" id={`${id}-message-error`}>{error}</p>}
         <textarea id={`${id}-message`} rows={5} value={message} onChange={(e) => setMessage(e.target.value)}
           aria-describedby={`${id}-hint${error ? ` ${id}-message-error` : ''}`} aria-invalid={!!error || undefined} />
+      </div>
+      <div className="kit-field">
+        <p className="kit-label" id={`${id}-shots`}>Screenshots (optional)</p>
+        <p className="kit-hint">Up to {MAX_IMAGES}. We can’t take screen recordings yet, so a screenshot and a few words work best.</p>
+        <input ref={file} type="file" accept="image/*" multiple className="kit-sr-only kit-file" id={`${id}-file`} onChange={(e) => void addFiles(e.target.files)} />
+        <label htmlFor={`${id}-file`} className="kit-btn kit-grey">Add a screenshot</label>
+        {imgNote && <p role="status">{imgNote}</p>}
+        {images.length > 0 && (
+          <ul className="kit-shots">
+            {images.map((src, i) => (
+              <li key={i}>
+                <img src={src} alt={`Screenshot ${i + 1}`} />
+                <button type="button" className="kit-btn kit-grey" onClick={() => setImages((cur) => cur.filter((_, j) => j !== i))}>Remove screenshot {i + 1}</button>
+              </li>
+            ))}
+          </ul>
+        )}
       </div>
       <button type="submit" className="kit-btn kit-primary">Send</button>
       {status === 'sending' && <p role="status">Sending, please wait</p>}
