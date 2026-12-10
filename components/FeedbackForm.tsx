@@ -102,7 +102,7 @@ export default function FeedbackForm({ send, uid, signInHref = '/account' }:
       <div className="kit-field">
         <p className="kit-label" id={`${id}-shots`}>Screenshots (optional)</p>
         <p className="kit-hint">Up to {MAX_IMAGES}. We can’t take screen recordings yet, so a screenshot and a few words work best.</p>
-        <input ref={file} type="file" accept="image/*" multiple className="kit-sr-only" id={`${id}-file`} onChange={(e) => void addFiles(e.target.files)} />
+        <input ref={file} type="file" accept="image/*" multiple className="kit-sr-only kit-file" id={`${id}-file`} onChange={(e) => void addFiles(e.target.files)} />
         <label htmlFor={`${id}-file`} className="kit-btn kit-grey">Add a screenshot</label>
         {imgNote && <p role="status">{imgNote}</p>}
         {images.length > 0 && (

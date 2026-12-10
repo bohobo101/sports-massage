@@ -56,3 +56,4 @@ a:hover, .kit-link-btn:hover, .kit-btn.kit-quiet:hover { text-decoration-thickne
 .kit-shots { list-style:none; margin:16px 0 0; padding:0; display:flex; flex-wrap:wrap; gap:16px; }
 .kit-shots li { display:flex; flex-direction:column; align-items:flex-start; gap:8px; }
 .kit-shots img { height:96px; width:auto; border:2px solid var(--kit-line, #b1b4b6); border-radius:8px; }
+.kit-file { left:0; }
