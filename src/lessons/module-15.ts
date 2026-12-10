@@ -8,6 +8,7 @@ import type { Lesson } from './types';
 const POSTURE = { title: 'Physiopedia, Posture', url: 'https://www.physio-pedia.com/Posture' };
 const GAIT = { title: 'Physiopedia, The Gait Cycle', url: 'https://www.physio-pedia.com/The_Gait_Cycle' };
 const RUNNING = { title: 'Physiopedia, Running Biomechanics', url: 'https://www.physio-pedia.com/Running_Biomechanics' };
+const UCS = { title: 'Physiopedia, Upper-Crossed Syndrome', url: 'https://www.physio-pedia.com/Upper-Crossed_Syndrome' };
 const GMED = { title: 'Physiopedia, Gluteus Medius', url: 'https://www.physio-pedia.com/Gluteus_Medius' };
 
 export const MODULE_15_LESSONS: Lesson[] = [
@@ -54,8 +55,8 @@ export const MODULE_15_LESSONS: Lesson[] = [
           'Flat back: the lower back curve is flattened and the pelvis tips backwards (**posterior tilt**). **Sway back**: the pelvis tips backwards and the hips and knees push back into **hyperextension**.',
           'The honest bit: research on whether posture causes pain is unclear and inconsistent. Some weak links exist, such as forward head posture with neck pain, but a posture is not a diagnosis.',
         ],
-        picture: 'A line-up of characters at a bus stop: a tortoise poking its head forward (forward head), a hunched old wizard (kyphosis), a duck sticking its bottom out (lordosis), a stiff ironing board (flat back) and a teenager slouching with their hips pushed forward (sway back).',
-        memoryAid: { title: 'Tortoise, wizard, duck, ironing board, slouching teen', text: 'Forward head is the tortoise. Kyphosis is the hunched wizard. Lordosis is the duck’s bottom. Flat back is the ironing board. Sway back is the slouching teen.' },
+        picture: 'A line-up of characters at a bus stop: a tortoise poking its head forward (forward head), a typist hunched over a keyboard (kyphosis), a duck sticking its bottom out (lordosis), a stiff ironing board (flat back) and a teenager slouching with their hips pushed forward (sway back).',
+        memoryAid: { title: 'Tortoise, typist, duck, ironing board, slouching teen', text: 'Forward head is the tortoise. Kyphosis is the typist hunched over a keyboard. Lordosis is the duck’s bottom. Flat back is the ironing board. Sway back is the slouching teen.' },
         onTheCouch: 'Never tell a client their posture is “causing” their pain. Describe what you see, treat the tissues that feel tight or tender, and refer on if pain is persistent or unexplained.',
         simpler: 'Common postures are forward head, kyphosis (rounded upper back), lordosis (big low back curve), flat back and sway back. Research hasn’t shown that posture on its own clearly causes pain.',
       },
@@ -123,7 +124,7 @@ export const MODULE_15_LESSONS: Lesson[] = [
           'In pre-swing the plantar flexors (calf) push off, and the hamstrings start to bend the knee ready for swing.',
         ],
         picture: 'A footprint stamp being rolled: heel stamps down, the whole foot flattens, you stand over it, the heel peels up, and finally the toe flicks off.',
-        memoryAid: { title: 'Heel hits, foot flats, middle stands, heel lifts, toe leaves', text: 'The five parts of stance in order, just as a footprint rolls from heel to toe.' },
+        memoryAid: { title: 'Walk it and say it', text: 'Stand up and take three slow steps, saying each part as your foot does it: heel hits, foot flat, stand over it, heel lifts, toe leaves. The five parts of stance, in order, as a footprint rolls from heel to toe.' },
         onTheCouch: 'Runners and walkers load their calves at every push-off and their shin muscles at every heel strike. These are common places to find tension in people who walk or run a lot.',
         simpler: 'On the ground, the foot goes heel strike, foot flat, mid-stance, heel off, toe off. The shin muscles lower the foot gently at heel strike, and the calf pushes off at the end.',
       },
@@ -178,7 +179,7 @@ export const MODULE_15_LESSONS: Lesson[] = [
     title: 'Running, and muscle patterns',
     minutes: 15,
     reviewed: true,
-    sources: [RUNNING, POSTURE],
+    sources: [RUNNING, POSTURE, UCS],
     sections: [
       {
         id: 'm15-l3-flip',
@@ -204,7 +205,7 @@ export const MODULE_15_LESSONS: Lesson[] = [
           'These are not medical diagnoses, and the research does not fully support them. Treat them as a way of organising what you feel, not as proof of what is wrong.',
         ],
         picture: 'Draw a big X over the side view of a person at the shoulders. One stroke of the X joins the tight muscles (back of the neck and front of the chest). The other joins the weak ones (front of the neck and lower trapezius). Draw a second X at the hips the same way.',
-        memoryAid: { title: 'An X at the neck, an X at the hips', text: 'Tight on one diagonal, weak on the other. Upper X: tight pecs and upper traps, weak deep neck flexors and lower traps. Lower X: tight hip flexors and low back, weak abs and glutes.' },
+        memoryAid: { title: 'Draw the X', text: 'Picture someone side-on and draw an X across them. Upper X: one line joins the back of the neck to the chest, and both ends are tight (upper traps, pecs). The other joins the front of the neck to the mid-back, and both ends are weak (deep neck flexors, lower traps). Lower X, same trick round the pelvis: low back and hip flexors tight, abs and glutes weak.' },
         onTheCouch: 'A desk worker with tight pecs and upper traps fits the upper pattern. Massage can ease the tight side, but the weak side needs exercise, so suggest a referral to a physiotherapist or trainer rather than prescribing exercise yourself unless you’re qualified.',
         simpler: 'Upper crossed: tight chest and upper shoulders, weak front neck and lower back of shoulders. Lower crossed: tight hip flexors and lower back, weak tummy and buttock muscles. They’re useful ideas, not diagnoses.',
       },

@@ -186,7 +186,7 @@ Plan (Modules 16 and 20): at four days, Sam is between the inflammation peak and
 
 **Picture this.** Sam on the couch, with little sticky notes from every module stuck to their leg: “strain?”, “red flags clear”, “day 4: wet concrete”, “SMART goal”, “consent ✓”.
 
-**Memory aid: Story, test, flags, stage, plan.** Every case: hear the story, test, check the red flags, work out the healing stage, then plan with consent.
+**Memory aid: Count it on one hand.** Every case, one finger at a time. Thumb: hear the story. Index: test. Middle: check the red flags. Ring: work out the healing stage. Little finger: plan, with consent.
 
 **On the couch.** This is what a real session looks like. Each module gives you one piece, and the case is where they come together.
 

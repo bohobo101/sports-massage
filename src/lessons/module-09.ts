@@ -107,7 +107,7 @@ export const MODULE_9_LESSONS: Lesson[] = [
           'Forced breathing in: neck muscles, including the **scalenes**, lift the chest wall. Forced breathing out: the **internal intercostals** squeeze the rib cage, and the abdominal muscles, including the obliques, push the abdominal organs up against the diaphragm.',
         ],
         picture: 'A rowing crew. On a gentle paddle, one rower (the diaphragm) does it all. In a race, the cox yells and everyone else grabs an oar: the scalenes heaving from the neck, the abs and internal intercostals pulling hard on the way out.',
-        memoryAid: { title: 'Scalenes lift, abs squeeze', text: 'Forced in: scalenes lift. Forced out: abs and internal intercostals squeeze. External intercostals in, internal intercostals out.' },
+        memoryAid: { title: 'Externals expand, internals pull in', text: 'Forced in: scalenes lift the top ribs. Forced out: abs and internal intercostals squeeze. For the rib muscles: Externals Expand the chest (breathing in), Internals pull it In (forced breathing out).' },
         onTheCouch: 'Remember the obliques from Module 5? They aren’t just for twisting. After a hard race, your client’s neck and abdominal muscles may have been working as breathing muscles too, so ask about breathing when you ask about training.',
         simpler: 'During hard breathing, extra muscles help. Neck muscles such as the scalenes help lift the chest to breathe in. The internal rib muscles and the abdominal muscles squeeze to breathe out.',
       },

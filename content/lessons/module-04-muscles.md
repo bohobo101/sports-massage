@@ -41,7 +41,7 @@ The sarcomere is the unit that actually contracts. Everything bigger is just lot
 
 **Picture this.** A string of sausages in a packet. Open the packet (muscle) and you find strings of links (fascicles). Each link (fibre) is stuffed with long strands (myofibrils), and each strand is made of tiny beads in a row (sarcomeres).
 
-**Memory aid: My FAmily FInally Made Sausages.** Biggest to smallest: Muscle, FAscicle, FIbre, Myofibril, Sarcomere. FA comes before FI, just as the fascicle bundle comes before the fibre inside it. And muscle really is packed like sausages in casings.
+**Memory aid: Unpick a rope.** Picture a thick ship’s rope and pull it apart. The whole rope is the muscle. It splits into bundles (fascicles). Each bundle splits into single strands (fibres, one muscle cell each). Each strand is packed with threads (myofibrils). Each thread is a chain of tiny links (sarcomeres). Rope, bundle, strand, thread, link: biggest to smallest.
 
 **On the couch.** Fibres are far too small to feel one by one. What your hands follow is the grain of the fascicles, so stroke along the line the muscle runs.
 
@@ -137,7 +137,7 @@ A **fixator** is a synergist that holds the bone at the agonist’s origin stead
 
 **Picture this.** A crane on a lorry. The arm of the crane lifts (agonist), a helper winch adds power (synergist), a cable on the far side pays out slowly (antagonist), and the legs that fold down onto the road stop the lorry tipping (fixator).
 
-**Memory aid: The crane crew.** Agonist lifts, synergist helps, antagonist pays out, fixator plants the feet.
+**Memory aid: Feel it in your own arm.** Lift a mug to your mouth and feel what happens. Biceps bulges and does the lift: agonist. Brachialis, underneath, helps: synergist. Triceps at the back goes soft and lets it happen: antagonist. The muscles round your shoulder blade hold it still so biceps has something firm to pull from: fixators.
 
 **On the couch.** When a movement is painful, think about the whole crew. The agonist is the obvious suspect, but the synergists and the antagonist are worth checking too.
 

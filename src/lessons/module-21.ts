@@ -179,7 +179,7 @@ export const MODULE_21_LESSONS: Lesson[] = [
           'Plan (Modules 16 and 20): at four days, Sam is between the inflammation peak and early proliferation, so no deep work on the injury. Get consent, work on other areas, educate about **PEACE** and **LOVE**, set a **SMART** goal with Sam, and refer to a physio for loading exercises. Review next week.',
         ],
         picture: 'Sam on the couch, with little sticky notes from every module stuck to their leg: “strain?”, “red flags clear”, “day 4: wet concrete”, “SMART goal”, “consent ✓”.',
-        memoryAid: { title: 'Story, test, flags, stage, plan', text: 'Every case: hear the story, test, check the red flags, work out the healing stage, then plan with consent.' },
+        memoryAid: { title: 'Count it on one hand', text: 'Every case, one finger at a time. Thumb: hear the story. Index: test. Middle: check the red flags. Ring: work out the healing stage. Little finger: plan, with consent.' },
         onTheCouch: 'This is what a real session looks like. Each module gives you one piece, and the case is where they come together.',
         simpler: 'Sam strained a hamstring four days ago. No red flags. It’s too early for deep work there, so treat around it, educate, set a goal with Sam and refer for exercises.',
       },

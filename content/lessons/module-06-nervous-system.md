@@ -110,7 +110,7 @@ Spot the sneaky one? You learnt 7 cervical vertebrae in Module 2, but there are 
 
 **Picture this.** Your old friends the Cartels are back, transporting large ships of Coke. But in the neck, one extra cable has been smuggled on board: 8 nerves for 7 bones.
 
-**Memory aid: Cartels add one in the neck.** 8, 12, 5, 5, 1. Neck nerves are one more than neck bones (8 not 7). Then 12, 5 and 5 match the spine, and the tail end gets just 1 pair.
+**Memory aid: One extra in the neck.** Count the gaps, not the bones. The first neck nerve slips out above C1, between the skull and the atlas. Each one after comes out above its own bone, so you run out of bones at C7 and the eighth nerve exits below it. Neck 8, then 12, 5 and 5 match the spine, and the tail end gets just 1 pair: 31 pairs in all.
 
 **On the couch.** When a physio’s letter mentions "L5" or "C6", they mean a spinal level. Knowing the numbering means you can follow their notes and talk to them in their language.
 

@@ -223,7 +223,7 @@ The carpal bones form the walls and floor of the **carpal tunnel**, and a band c
 
 **Picture this.** A tunnel built under a bridge. The carpal bones are the bricks of the walls and floor, the flexor retinaculum is the road across the top, and nine tendon “trains” plus one nerve “cable” run through underneath.
 
-**Memory aid: So Long To Pinky, Here Comes The Thumb.** The 8 carpals in order: Scaphoid, Lunate, Triquetrum, Pisiform, Hamate, Capitate, Trapezoid, Trapezium. Starts at the thumb side of the top row, goes to the pinky, then back along the bottom row to the thumb.
+**Memory aid: So Long To Pinky, Here Comes The Thumb.** The 8 carpals in order: Scaphoid, Lunate, Triquetrum, Pisiform, Hamate, Capitate, Trapezoid, Trapezium. Trace it on your own wrist, palm up: start under the thumb on the row nearest your arm, walk across to the little finger, drop to the row nearer your fingers, and walk back to the thumb. Say the sentence as you go.
 
 **On the couch.** Your own hands are your tools, so this lesson is about you too. Looking after your wrists, with good technique and using forearms and body weight rather than just your thumbs, helps protect your own carpal tunnels.
 

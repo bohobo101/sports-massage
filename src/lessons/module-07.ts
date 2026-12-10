@@ -55,7 +55,7 @@ export const MODULE_7_LESSONS: Lesson[] = [
           'The **tricuspid valve** sits between the right atrium and right ventricle, and has three flaps. The **pulmonary valve** stops blood falling back into the right ventricle. The **mitral valve** (also called the **bicuspid**) sits between the left atrium and left ventricle, and has two flaps. The **aortic valve** stops blood falling back into the left ventricle.',
         ],
         picture: 'Cat flaps that only swing one way. The cat (your blood) can get through, but once it’s through, it can’t sneak back.',
-        memoryAid: { title: 'Try Pulling My Aorta', text: 'Tricuspid, Pulmonary, Mitral, Aortic: the order blood passes through them. Tri has three flaps on the right; the mitral (bi) has two on the left.' },
+        memoryAid: { title: 'Try Pulling My Aorta', text: 'Tricuspid, Pulmonary, Mitral, Aortic: the order blood passes through them. To get the sides right, try before you buy: blood reaches the tricuspid (three flaps, right side) before the bicuspid, also called the mitral (two flaps, left side).' },
         onTheCouch: 'Clients sometimes list a "heart valve problem" on their consultation form. Now you know what a valve is, you can ask sensible questions and check with their doctor before treating.',
         simpler: 'Valves are one-way doors that stop blood going backwards. There are four: tricuspid, pulmonary, mitral (bicuspid) and aortic.',
       },

@@ -50,9 +50,9 @@ Flat back: the lower back curve is flattened and the pelvis tips backwards (**po
 
 The honest bit: research on whether posture causes pain is unclear and inconsistent. Some weak links exist, such as forward head posture with neck pain, but a posture is not a diagnosis.
 
-**Picture this.** A line-up of characters at a bus stop: a tortoise poking its head forward (forward head), a hunched old wizard (kyphosis), a duck sticking its bottom out (lordosis), a stiff ironing board (flat back) and a teenager slouching with their hips pushed forward (sway back).
+**Picture this.** A line-up of characters at a bus stop: a tortoise poking its head forward (forward head), a typist hunched over a keyboard (kyphosis), a duck sticking its bottom out (lordosis), a stiff ironing board (flat back) and a teenager slouching with their hips pushed forward (sway back).
 
-**Memory aid: Tortoise, wizard, duck, ironing board, slouching teen.** Forward head is the tortoise. Kyphosis is the hunched wizard. Lordosis is the duck’s bottom. Flat back is the ironing board. Sway back is the slouching teen.
+**Memory aid: Tortoise, typist, duck, ironing board, slouching teen.** Forward head is the tortoise. Kyphosis is the typist hunched over a keyboard. Lordosis is the duck’s bottom. Flat back is the ironing board. Sway back is the slouching teen.
 
 **On the couch.** Never tell a client their posture is “causing” their pain. Describe what you see, treat the tissues that feel tight or tender, and refer on if pain is persistent or unexplained.
 
@@ -128,7 +128,7 @@ In pre-swing the plantar flexors (calf) push off, and the hamstrings start to be
 
 **Picture this.** A footprint stamp being rolled: heel stamps down, the whole foot flattens, you stand over it, the heel peels up, and finally the toe flicks off.
 
-**Memory aid: Heel hits, foot flats, middle stands, heel lifts, toe leaves.** The five parts of stance in order, just as a footprint rolls from heel to toe.
+**Memory aid: Walk it and say it.** Stand up and take three slow steps, saying each part as your foot does it: heel hits, foot flat, stand over it, heel lifts, toe leaves. The five parts of stance, in order, as a footprint rolls from heel to toe.
 
 **On the couch.** Runners and walkers load their calves at every push-off and their shin muscles at every heel strike. These are common places to find tension in people who walk or run a lot.
 
@@ -220,7 +220,7 @@ These are not medical diagnoses, and the research does not fully support them. T
 
 **Picture this.** Draw a big X over the side view of a person at the shoulders. One stroke of the X joins the tight muscles (back of the neck and front of the chest). The other joins the weak ones (front of the neck and lower trapezius). Draw a second X at the hips the same way.
 
-**Memory aid: An X at the neck, an X at the hips.** Tight on one diagonal, weak on the other. Upper X: tight pecs and upper traps, weak deep neck flexors and lower traps. Lower X: tight hip flexors and low back, weak abs and glutes.
+**Memory aid: Draw the X.** Picture someone side-on and draw an X across them. Upper X: one line joins the back of the neck to the chest, and both ends are tight (upper traps, pecs). The other joins the front of the neck to the mid-back, and both ends are weak (deep neck flexors, lower traps). Lower X, same trick round the pelvis: low back and hip flexors tight, abs and glutes weak.
 
 **On the couch.** A desk worker with tight pecs and upper traps fits the upper pattern. Massage can ease the tight side, but the weak side needs exercise, so suggest a referral to a physiotherapist or trainer rather than prescribing exercise yourself unless you’re qualified.
 
@@ -264,4 +264,4 @@ These are not medical diagnoses, and the research does not fully support them. T
 
    Why: As a way to organise what you notice. It isn’t a medical diagnosis and the evidence is incomplete, so don’t present it as one. It can still be useful, so ignoring it completely throws away a handy tool, and it isn’t specific to runners.
 
-Sources: [Physiopedia, Running Biomechanics](https://www.physio-pedia.com/Running_Biomechanics); [Physiopedia, Posture](https://www.physio-pedia.com/Posture)
+Sources: [Physiopedia, Running Biomechanics](https://www.physio-pedia.com/Running_Biomechanics); [Physiopedia, Posture](https://www.physio-pedia.com/Posture); [Physiopedia, Upper-Crossed Syndrome](https://www.physio-pedia.com/Upper-Crossed_Syndrome)
