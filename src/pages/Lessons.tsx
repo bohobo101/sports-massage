@@ -1,12 +1,9 @@
-import SupportCard from '../../components/SupportCard';
 import { MODULES, lessonById, passed } from '../lessons';
 import { dueQuestionIds } from '../lessons/review';
 import { useLearning } from '../lessons/store';
-import becks from '../../assets/becks.jpg';
 
 export default function Lessons() {
   const learning = useLearning();
-  const passedCount = Object.entries(learning.quizzes).filter(([, r]) => r.passed).length;
   const toRevisit = dueQuestionIds(learning.cards, Date.now()).length;
   return (
     <>
@@ -34,7 +31,6 @@ export default function Lessons() {
           </ul>
         </section>
       ))}
-      <SupportCard actionsDone={passedCount} placement="lessons" photoSrc={becks} />
     </>
   );
 }

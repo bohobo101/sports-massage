@@ -38,7 +38,7 @@ export default function Home() {
           <p><a href="/account">Sign in or create an account</a></p>
         </section>
       )}
-      {/* Shows only after a completed lesson, following the kit rules in lib/kofi.ts. No lessons yet, so 0 for now. */}
+      {/* Shows at a calm moment after 3 passed checks or 15 minutes of use, following the kit rules in lib/kofi.ts. No lessons yet, so 0 for now. */}
       <SupportCard actionsDone={passedCount} placement="home" photoSrc={becks} />
     </>
   );

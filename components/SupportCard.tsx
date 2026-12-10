@@ -3,8 +3,8 @@ import { canShowCard, kofiUrl, load, recordClick, recordDonated, recordShown, sh
 import { trackEvent } from '../lib/analytics';
 
 /**
- * The timed Ko-fi card (PLAYBOOK section 5). Inline, never a pop-up, never takes focus.
- * Render it only at an achievement moment (after a lesson, on the home page), never mid-task,
+ * The timed Ko-fi card (PLAYBOOK section 5.10). Inline, never a pop-up, never takes focus.
+ * Render it only at a calm moment (the home page or a success screen), never mid-task,
  * in a quiz, during sign-in, or while the cookie bar is open (pass `blocked`).
  */
 export default function SupportCard({ actionsDone, placement, photoSrc, blocked = false, children }:
@@ -29,9 +29,9 @@ export default function SupportCard({ actionsDone, placement, photoSrc, blocked 
   };
 
   return (
-    <section className="kit-card kit-support" aria-label="Psst, do you like this app?">
+    <section className="kit-card kit-support" aria-label={WORDING.heading}>
       {photoSrc && <img className="kit-support-photo" src={photoSrc} alt="Becks, who makes this app" width={64} height={64} />}
-      <div><h2 className="kit-support-heading">Psst, do you like this app?</h2>{children ?? <p>This web app is free with no ads. If you like it, a tip on Ko-fi helps Becks cover the running costs.</p>}</div>
+      <div><h2 className="kit-support-heading">{WORDING.heading}</h2>{children ?? <p>{WORDING.cardBody}</p>}</div>
       <div className="kit-row">
         <a className="kit-btn kit-primary" href={kofiUrl(placement)} target="_blank" rel="noopener"
           onClick={() => { recordClick(); trackEvent('kofi_click', { placement }); setShow(false); }}>

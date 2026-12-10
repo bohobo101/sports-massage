@@ -12,10 +12,12 @@ import '../components/kit.css';
 import './app.css';
 import { loadAnalytics } from '../lib/analytics';
 import { registerServiceWorker } from '../lib/pwa';
+import { startActiveTimer } from '../lib/kofi';
 import App from './App';
 import { applySettings } from './settings';
 import { CF_BEACON_TOKEN } from './config';
 
+startActiveTimer(); // counts active use for the Ko-fi card (lib/kofi.ts)
 applySettings(); // before the first paint, so there is no flash of the wrong font or background
 loadAnalytics(CF_BEACON_TOKEN); // cookieless Cloudflare beacon; does nothing without a token
 
