@@ -222,3 +222,10 @@ mark.term { background: var(--tert-saffron); color: var(--deep-cobalt); font-wei
 .kit-footer-cup { font-size: 1.6rem; line-height: 1; }
 .kit-footer .kit-footer-tip a.kit-kofi { display: inline-flex; align-items: center; min-height: 48px; padding: 8px 20px; border-radius: 999px; background: var(--kit-accent); color: #fff; font-weight: 700; text-decoration: none; }
 .kit-footer-tip .kit-kofi-label { text-decoration: none; }
+
+/* Header Ko-fi link: in the flow, top right, small */
+.kit-header-tip { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; padding: 4px 12px; margin-left: auto; border: 2px solid #fff; border-radius: 999px; color: #fff; font-size: .9rem; text-decoration: none; }
+.kit-header-tip:hover { text-decoration: underline; }
+.kit-header-tip:focus-visible { outline: 3px solid var(--kit-focus); outline-offset: 0; box-shadow: 0 0 0 6px var(--kit-ink); }
+.kit-header-tip-full { display: none; }
+@media (min-width: 1100px) { .kit-header-tip-full { display: inline; } }
