@@ -6,7 +6,6 @@ import { recordQuiz, updateExplanation, useLearning, type Vote } from '../lesson
 import type { Lesson, Question, Section } from '../lessons/types';
 import { APP_NAME } from '../config';
 import SupportCard from '../../components/SupportCard';
-import { getConsent } from '../../lib/analytics';
 import becks from '../../assets/becks.jpg';
 
 /** New terms are written as **term** in lesson text and shown highlighted the first time they appear. */
@@ -149,9 +148,10 @@ function Check({ lesson }: { lesson: Lesson }) {
     return (
       <div aria-live="polite" className="check-result">
         <h3>Your result</h3>
+        <p className="kit-hint">You can take the test as many times as you need to. The topics you’re a bit wobbly on will keep coming up till you’ve mastered them.</p>
         <p><strong>You got {result.score} out of {total} right.</strong> {didPass ? 'You passed this check.' : `The pass mark is ${Math.round(PASS_MARK * 100)} per cent. Not yet, so revise the questions you missed and try again.`}</p>
         {didPass && <p>Well done, you!</p>}
-        {didPass && <SupportCard actionsDone={Object.values(quizzes).filter((r) => r.passed).length} placement="lesson-pass" photoSrc={becks} blocked={getConsent() === null} />}
+        {didPass && <SupportCard actionsDone={Object.values(quizzes).filter((r) => r.passed).length} placement="lesson-pass" photoSrc={becks} />}
         <ol className="answers">
           {active.map((q, i) => (
             <li key={q.id}>

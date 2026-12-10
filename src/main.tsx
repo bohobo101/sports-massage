@@ -15,11 +15,11 @@ import { registerServiceWorker } from '../lib/pwa';
 import { startActiveTimer } from '../lib/kofi';
 import App from './App';
 import { applySettings } from './settings';
-import { GA_ID } from './config';
+import { CF_BEACON_TOKEN } from './config';
 
 startActiveTimer(); // counts active use for the Ko-fi card (lib/kofi.ts)
 applySettings(); // before the first paint, so there is no flash of the wrong font or background
-loadAnalytics(GA_ID); // does nothing unless the person already said yes
+loadAnalytics(CF_BEACON_TOKEN); // cookieless Cloudflare beacon; does nothing without a token
 
 if (import.meta.env.PROD) {
   registerServiceWorker('/sw.js');

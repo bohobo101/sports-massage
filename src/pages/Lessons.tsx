@@ -4,7 +4,6 @@ import { useLearning } from '../lessons/store';
 
 export default function Lessons() {
   const learning = useLearning();
-  const passedCount = Object.entries(learning.quizzes).filter(([, r]) => r.passed).length;
   const toRevisit = dueQuestionIds(learning.cards, Date.now()).length;
   return (
     <>

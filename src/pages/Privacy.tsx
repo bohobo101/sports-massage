@@ -8,7 +8,7 @@ export default function Privacy() {
   return (
     <>
       <h1>Privacy notice</h1>
-      <p>Last updated 8 December 2026</p>
+      <p>Last updated 9 December 2026</p>
 
       <h2>Who we are</h2>
       <p>{APP_NAME} is made by Becks (After Dark Designs). You can contact Becks using {contact}.</p>
@@ -18,12 +18,12 @@ export default function Privacy() {
         <li>Your progress, saved in your browser on this device</li>
         <li>If you sign in: your email address, your name if you use Google, and your progress, stored in Google Firebase</li>
         <li>Feedback you choose to send us, linked to your account so we can reply</li>
-        <li>If you accept analytics cookies: anonymised information about how the app is used, from Google Analytics</li>
+        <li>Page views: Cloudflare Web Analytics counts pages visited in total. It does not record how you use the lessons, and does not identify you</li>
       </ul>
 
       <h2>Cookies and analytics</h2>
-      <p>The bar at the bottom of the screen asks you first. If you choose ‘No thanks’, Google Analytics is not loaded at all. Your choice is saved in your browser. You can change it at any time with ‘Change cookie settings’ in the footer.</p>
-      <p>We never use advertising cookies. Google signals and ad personalisation are turned off.</p>
+      <p>We use no cookies for analytics. Cloudflare Web Analytics sets no cookies and stores nothing on your device, so there is no cookie bar.</p>
+      <p>We never use advertising cookies.</p>
 
       <h2>Hosting</h2>
       <p>The app is hosted on Google Firebase Hosting, in line with Google’s own privacy terms. Like any website host, it keeps ordinary server logs, such as IP addresses.</p>
@@ -32,7 +32,7 @@ export default function Privacy() {
       <ul>
         <li>Account data: until you delete your account</li>
         <li>Feedback: as long as we need it to deal with your message</li>
-        <li>Analytics: under Google’s retention settings</li>
+        <li>Page-view counts: under Cloudflare’s retention settings</li>
       </ul>
 
       <h2>We do not sell your information</h2>

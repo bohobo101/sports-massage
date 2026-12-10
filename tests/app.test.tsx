@@ -25,11 +25,11 @@ describe('app errors', () => {
 });
 
 describe('app shell', () => {
-  it('shows the home page, the cookie bar and the footer', () => {
+  it('shows the home page and the footer, with no cookie bar (analytics is cookieless)', () => {
     render(<App />);
     expect(screen.getByRole('heading', { level: 1, name: /Sports Massage Anatomy/ })).toBeTruthy();
-    expect(screen.getByRole('button', { name: 'Yep, fine with me' })).toBeTruthy();
-    expect(screen.getByRole('button', { name: 'No thanks' })).toBeTruthy();
+    expect(screen.queryByRole('button', { name: 'Yep, fine with me' })).toBeNull();
+    expect(screen.queryByRole('button', { name: 'Change cookie settings' })).toBeNull();
     expect(screen.getByRole('link', { name: /Buy Becks a cuppa/ }).getAttribute('href')).toBe('https://ko-fi.com/afterdarkdesigns?ref=footer');
   });
 
@@ -42,13 +42,6 @@ describe('app shell', () => {
     expect(screen.getByRole('heading', { level: 1, name: 'Page not found' })).toBeTruthy();
   });
 
-  it('hides the cookie bar after a choice and announces it', async () => {
-    render(<App />);
-    fireEvent.click(screen.getByRole('button', { name: 'No thanks' }));
-    expect(screen.queryByRole('button', { name: 'No thanks' })).toBeNull();
-    expect(screen.getByText(/rejected analytics cookies/)).toBeTruthy();
-    expect(localStorage.getItem('kit:analytics-consent')).toBe('denied');
-  });
 
   it('asks guests to sign in before sending feedback', async () => {
     history.replaceState(null, '', '/feedback');
