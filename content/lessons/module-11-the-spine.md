@@ -133,9 +133,9 @@ The cervical and lumbar curves are secondary curves. They develop after birth: t
 
 **Scoliosis** is a sideways curve, with some twisting. It’s the most common spinal abnormality among girls.
 
-**Picture this.** Three characters. A hunched old wizard bending over his spell book (kyphosis). A pompous lord leaning back with his belly sticking out (lordosis). And a snake slithering sideways in an S across the back (scoliosis).
+**Picture this.** Three characters. Someone hunched over a laptop keyboard (kyphosis). A pompous lord leaning back with his belly sticking out (lordosis). And a snake slithering sideways in an S across the back (scoliosis).
 
-**Memory aid: Hunch, lord, snake.** Kyphosis: the hunch. Lordosis: the lord leaning back with a hollow lower back. Scoliosis: the S-shaped snake going sideways.
+**Memory aid: Low, keyboard, S.** Same hook as Module 2. LOrdosis is the hollow in the LOw back, like the lord leaning back. Kyphosis is the upper-back hunch you get bent over a Keyboard. Scoliosis bends Sideways like the letter S.
 
 **On the couch.** You don’t diagnose these: you notice and refer. But knowing the words lets you understand a client’s doctor’s letter, and a client with scoliosis may feel one side of the back working harder than the other.
 

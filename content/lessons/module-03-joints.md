@@ -41,7 +41,7 @@ A **diarthrosis** moves freely. Every synovial joint is a diarthrosis.
 
 **Picture this.** A sealed jar lid (stuck), a wobbly table leg (moves a bit) and a swing door (moves freely).
 
-**Memory aid: Sealed, a little, dances.** SYNarthrosis is Sealed. AMPHIarthrosis moves A little. DIarthrosis Dances freely. S, A, D: least to most.
+**Memory aid: Sealed, amphibian, dancer.** SYNarthrosis is Sealed shut. AMPHIarthrosis is like an amphibian, a bit of both: it moves a little. DIarthrosis Dances freely. S, A, D runs from least movement to most.
 
 **On the couch.** One spinal disc only allows a little movement, but add up all the discs in the spine and it bends a long way. That’s why you treat the spine as a chain, not one joint.
 
@@ -94,7 +94,7 @@ Cartilage has no blood supply of its own. Nutrients have to seep through it, whi
 
 **Picture this.** A glass marble on the end of a bone (hyaline), a tough rubber washer between two vertebrae (fibrocartilage), and a floppy ear you can fold and let go (elastic).
 
-**Memory aid: Hyaline holds, fibro fights, elastic in ears.** Hyaline holds the smooth ends of bones. Fibrocartilage fights the force in knees and discs. Elastic is in your ears.
+**Memory aid: Hyaline holds, fibro fights, elastic in ears.** Hyaline holds the smooth ends of bones. Fibrocartilage fights the force in knees and discs. For elastic, try it now: fold the top of your ear forwards and let go. It springs straight back, because it’s made of elastic cartilage.
 
 **On the couch.** A client with a torn knee meniscus may be told it will heal slowly or not fully. Now you know why: fibrocartilage has no blood supply of its own.
 

@@ -10,6 +10,7 @@ const JOINTS = { title: 'OpenStax Anatomy and Physiology, 9.6 Anatomy of Selecte
 const MUSCLES = { title: 'OpenStax Anatomy and Physiology, 11.6 Appendicular Muscles of the Pelvic Girdle and Lower Limbs', url: 'https://openstax.org/books/anatomy-and-physiology/pages/11-6-appendicular-muscles-of-the-pelvic-girdle-and-lower-limbs' };
 const FIBULARIS = { title: 'Kenhub, Fibularis (peroneal) muscles of the lower leg', url: 'https://www.kenhub.com/en/library/anatomy/peroneal-muscles-of-the-lower-leg' };
 const FIB_FRACTURE = { title: 'Physiopedia, Fibular Fracture', url: 'https://www.physio-pedia.com/Fibular_Fracture' };
+const SARTORIUS = { title: 'Britannica, Sartorius muscle', url: 'https://www.britannica.com/science/sartorius-muscle' };
 const FIB_LONGUS = { title: 'Physiopedia, Peroneus (Fibularis) Longus', url: 'https://www.physio-pedia.com/Peroneal_(Fibularis)_Longus' };
 
 export const MODULE_14_LESSONS: Lesson[] = [
@@ -110,7 +111,7 @@ export const MODULE_14_LESSONS: Lesson[] = [
     title: 'Muscles that move the knee',
     minutes: 15,
     reviewed: true,
-    sources: [MUSCLES],
+    sources: [MUSCLES, SARTORIUS],
     sections: [
       {
         id: 'm14-l2-quads',
@@ -147,7 +148,7 @@ export const MODULE_14_LESSONS: Lesson[] = [
           '**Gracilis** is a thin strap on the inner thigh. It adducts the thigh and helps bend the knee.',
         ],
         picture: 'A tailor sitting cross-legged on the floor sewing. Every part of that position, hip bent, turned out and knee bent, is sartorius at work.',
-        memoryAid: { title: 'Sartorius sits cross-legged', text: 'Sartorius makes the cross-legged pose. Gracilis is graceful and slim, a thin strap on the inside of the thigh.' },
+        memoryAid: { title: 'The tailor’s muscle', text: 'Sartor is Latin for tailor. Old-time tailors sat cross-legged on the floor to sew, and sartorius is the muscle that puts you in that pose. Gracilis is graceful and slim, a thin strap on the inside of the thigh.' },
         onTheCouch: 'Sartorius runs diagonally over the front of the thigh, so your strokes along the quads cross over it. Gracilis sits with the adductors, so the inner thigh needs clear consent and draping.',
         simpler: 'Sartorius runs across the front of the thigh and lets you sit cross-legged. Gracilis is a thin strap on the inner thigh that pulls the legs together and helps bend the knee.',
       },

@@ -116,7 +116,7 @@ export const MODULE_6_LESSONS: Lesson[] = [
           'Spot the sneaky one? You learnt 7 cervical vertebrae in Module 2, but there are 8 cervical nerves. The rest of the numbers match your spine.',
         ],
         picture: 'Your old friends the Cartels are back, transporting large ships of Coke. But in the neck, one extra cable has been smuggled on board: 8 nerves for 7 bones.',
-        memoryAid: { title: 'Cartels add one in the neck', text: '8, 12, 5, 5, 1. Neck nerves are one more than neck bones (8 not 7). Then 12, 5 and 5 match the spine, and the tail end gets just 1 pair.' },
+        memoryAid: { title: 'One extra in the neck', text: 'Count the gaps, not the bones. The first neck nerve slips out above C1, between the skull and the atlas. Each one after comes out above its own bone, so you run out of bones at C7 and the eighth nerve exits below it. Neck 8, then 12, 5 and 5 match the spine, and the tail end gets just 1 pair: 31 pairs in all.' },
         onTheCouch: 'When a physio’s letter mentions "L5" or "C6", they mean a spinal level. Knowing the numbering means you can follow their notes and talk to them in their language.',
         simpler: 'There are 31 pairs of spinal nerves: 8 in the neck, 12 in the chest region, 5 in the lower back, 5 in the sacrum and 1 at the tailbone.',
       },

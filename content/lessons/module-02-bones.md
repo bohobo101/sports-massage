@@ -23,7 +23,7 @@ Bone is wrapped in a tough skin called the **periosteum**. Tendons and ligaments
 
 **Picture this.** A busy building site that never closes. Scaffolding goes up in one corner while old walls come down in another, and the building is never quite the same shape two years running.
 
-**Memory aid: Peri means around.** Periosteum: peri means around (like a perimeter fence), osteum means bone. It’s the fence of skin around every bone.
+**Memory aid: Peri means around.** Periosteum: peri means around (like a perimeter fence), osteum means bone. It’s the tough wrapping that runs round every bone like a fence.
 
 **On the couch.** When you press over a bony landmark such as the shin, you’re pressing on periosteum, which contains nerves. Work the muscle beside a bone, not the bone itself.
 
@@ -247,7 +247,7 @@ Too much curve has a name. **Kyphosis** is too much rounding in the thoracic spi
 
 **Picture this.** A baby on its tummy lifting its head (making the neck curve), then a toddler standing up (making the low-back curve).
 
-**Memory aid: Lordosis is low, kyphosis is a kettle, scoliosis is an S.** LOrdosis is in the LOw back. Kyphosis is the hunch higher up: picture a Kettle’s curved back. Scoliosis bends sideways like the letter S.
+**Memory aid: Low, keyboard, S.** LOrdosis is the hollow in the LOw back. Kyphosis is the upper-back hunch you get bent over a Keyboard. Scoliosis bends Sideways like the letter S.
 
 **On the couch.** You’ll notice a rounded upper back or a deep low-back hollow when a client stands. Note what you see, but don’t diagnose: that comes with assessment in Module 18.
 

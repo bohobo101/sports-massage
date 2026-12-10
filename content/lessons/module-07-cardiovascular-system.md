@@ -50,7 +50,7 @@ The **tricuspid valve** sits between the right atrium and right ventricle, and h
 
 **Picture this.** Cat flaps that only swing one way. The cat (your blood) can get through, but once it’s through, it can’t sneak back.
 
-**Memory aid: Try Pulling My Aorta.** Tricuspid, Pulmonary, Mitral, Aortic: the order blood passes through them. Tri has three flaps on the right; the mitral (bi) has two on the left.
+**Memory aid: Try Pulling My Aorta.** Tricuspid, Pulmonary, Mitral, Aortic: the order blood passes through them. To get the sides right, try before you buy: blood reaches the tricuspid (three flaps, right side) before the bicuspid, also called the mitral (two flaps, left side).
 
 **On the couch.** Clients sometimes list a "heart valve problem" on their consultation form. Now you know what a valve is, you can ask sensible questions and check with their doctor before treating.
 

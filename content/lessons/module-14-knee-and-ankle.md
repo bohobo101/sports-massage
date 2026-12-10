@@ -157,7 +157,7 @@ Their tendons frame the **popliteal fossa**, the diamond-shaped hollow at the ba
 
 **Picture this.** A tailor sitting cross-legged on the floor sewing. Every part of that position, hip bent, turned out and knee bent, is sartorius at work.
 
-**Memory aid: Sartorius sits cross-legged.** Sartorius makes the cross-legged pose. Gracilis is graceful and slim, a thin strap on the inside of the thigh.
+**Memory aid: The tailor’s muscle.** Sartor is Latin for tailor. Old-time tailors sat cross-legged on the floor to sew, and sartorius is the muscle that puts you in that pose. Gracilis is graceful and slim, a thin strap on the inside of the thigh.
 
 **On the couch.** Sartorius runs diagonally over the front of the thigh, so your strokes along the quads cross over it. Gracilis sits with the adductors, so the inner thigh needs clear consent and draping.
 
@@ -201,7 +201,7 @@ Their tendons frame the **popliteal fossa**, the diamond-shaped hollow at the ba
 
    Why: Sartorius: bends the hip and knee and turns the hip out. Gracilis pulls the legs together, semimembranosus is a hamstring, and vastus medialis straightens the knee.
 
-Sources: [OpenStax Anatomy and Physiology, 11.6 Appendicular Muscles of the Pelvic Girdle and Lower Limbs](https://openstax.org/books/anatomy-and-physiology/pages/11-6-appendicular-muscles-of-the-pelvic-girdle-and-lower-limbs)
+Sources: [OpenStax Anatomy and Physiology, 11.6 Appendicular Muscles of the Pelvic Girdle and Lower Limbs](https://openstax.org/books/anatomy-and-physiology/pages/11-6-appendicular-muscles-of-the-pelvic-girdle-and-lower-limbs); [Britannica, Sartorius muscle](https://www.britannica.com/science/sartorius-muscle)
 
 ## Lesson 14.3: Ankle and foot (about 20 minutes)
 

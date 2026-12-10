@@ -111,7 +111,7 @@ Forced breathing in: neck muscles, including the **scalenes**, lift the chest wa
 
 **Picture this.** A rowing crew. On a gentle paddle, one rower (the diaphragm) does it all. In a race, the cox yells and everyone else grabs an oar: the scalenes heaving from the neck, the abs and internal intercostals pulling hard on the way out.
 
-**Memory aid: Scalenes lift, abs squeeze.** Forced in: scalenes lift. Forced out: abs and internal intercostals squeeze. External intercostals in, internal intercostals out.
+**Memory aid: Externals expand, internals pull in.** Forced in: scalenes lift the top ribs. Forced out: abs and internal intercostals squeeze. For the rib muscles: Externals Expand the chest (breathing in), Internals pull it In (forced breathing out).
 
 **On the couch.** Remember the obliques from Module 5? They aren’t just for twisting. After a hard race, your client’s neck and abdominal muscles may have been working as breathing muscles too, so ask about breathing when you ask about training.
 
