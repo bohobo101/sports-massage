@@ -6,7 +6,7 @@ const PLAIN: Record<string, string> = {
   'auth/invalid-email': 'Enter an email address in the correct format, like name@example.com',
   'auth/missing-password': 'Enter your password',
   'auth/weak-password': 'Password must be at least 10 characters',
-  'auth/invalid-credential': 'Email address or password is incorrect',
+  'auth/invalid-credential': 'That password is not right. Please check it and try again.',
   'auth/email-already-in-use': 'An account already exists with this email address. Sign in instead',
   'auth/popup-blocked': 'Your browser blocked the Google window. Allow pop-ups for this page and try again',
   'auth/popup-closed-by-user': 'The Google window was closed before you finished signing in. Try again',
