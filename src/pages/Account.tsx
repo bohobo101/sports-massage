@@ -109,7 +109,7 @@ function SignIn() {
       {linkNeedsEmail && <p className="kit-warning">To finish signing in, enter the email address the link was sent to, then choose ‘Email me a sign-in link’.</p>}
       {error && !error.field && <p className="kit-error" role="alert">{error.text}</p>}
 
-      <button type="button" className="kit-btn" onClick={() => void run(() => api.signInGoogle(), 'Opening Google, please wait')}>
+      <button type="button" className="kit-btn kit-google-btn" onClick={() => void run(() => api.signInGoogle(), 'Opening Google, please wait')}>
         <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M21.35 11.1H12v3.2h5.35c-.5 2.4-2.5 3.7-5.35 3.7a6 6 0 1 1 0-12c1.5 0 2.8.5 3.8 1.4l2.3-2.3A9.2 9.2 0 0 0 12 2.8a9.2 9.2 0 1 0 9.35 8.3z"/></svg>
         Continue with Google
       </button>

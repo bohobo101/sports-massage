@@ -85,6 +85,10 @@ body:has(.kit-cookie) .kit-footer { padding-bottom: 160px; }
 
 .kit-btn { font-weight: 700; min-height: 48px; }
 .kit-btn:hover { text-decoration: underline; }
+/* Google sign-in button: icon and words centred on one line */
+.kit-google-btn { justify-content: center; }
+/* Hide password checkbox: keep it on one line with its label. The generic .kit-field label rule (block, bottom margin) would otherwise drop it below the field. */
+.kit-field .kit-show-pw { display: flex; margin: 0; }
 .kit-field input:not([type=checkbox]):not([type=radio]), .kit-field textarea { max-width: 32rem; background: #fff; color: var(--kit-ink); }
 .kit-field textarea { max-width: 70ch; }
 fieldset { border: 0; padding: 0; margin: 0 0 24px; }
