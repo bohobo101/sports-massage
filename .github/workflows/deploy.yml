@@ -43,16 +43,7 @@ jobs:
           if [ -n "$SA" ] && [ -n "$PID" ]; then echo "ok=true" >> "$GITHUB_OUTPUT";
           else echo "ok=false" >> "$GITHUB_OUTPUT"; echo "::notice::Build passed. Skipping deploy: add the FIREBASE_SERVICE_ACCOUNT secret and FIREBASE_PROJECT_ID variable (see PLAYBOOK section 1)."; fi
 
-      # Pull requests get a temporary preview link (expires after 1 day)
-      - name: Deploy preview
-        if: steps.cfg.outputs.ok == 'true' && github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository
-        uses: FirebaseExtended/action-hosting-deploy@v0
-        with:
-          repoToken: ${{ secrets.GITHUB_TOKEN }}
-          firebaseServiceAccount: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
-          projectId: ${{ vars.FIREBASE_PROJECT_ID }}
-          expires: 1d
-          channelId: pr${{ github.event.number }}
+      # PR preview links are off: the Firebase Hosting preview channel quota was reached (429), which failed PR checks.
 
       # Pushes to main go live
       - name: Deploy live
