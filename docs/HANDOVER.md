@@ -23,7 +23,6 @@ Start a fresh chat with: "Read CLAUDE.md and docs/HANDOVER.md, then carry on."
 - Icons regenerated in Deep Cobalt; the yellow smile line on the icon is unchanged
 - Privacy page is a draft until B3x checks it
 - Delete account removes `users/{uid}`. When progress is stored in sub-collections, delete those too in `src/auth.tsx`
-- App name "Sports Massage Anatomy" is a placeholder; change it in `src/config.ts`, `index.html` and `public/manifest.webmanifest`
 
 ## Gotchas
 - After a deploy, hard refresh (Cmd+Shift+R). A stale service worker is the first suspect when "it doesn't work".
