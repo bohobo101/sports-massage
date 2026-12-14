@@ -21,7 +21,7 @@ export default function Home() {
         <span className="home-drop"><img className="home-figure" src="/logo-white.png" alt="A dancer in a blue floral pattern" width="99" height="130" /></span>
         <div className="home-text">
           <h1 className="home-title">{APP_NAME}</h1>
-          <p className="lead">Learn the anatomy and physiology behind sports massage, a little at a time.</p>
+          <p className="lead">Anatomy and physiology for massage therapists, in short daily lessons.</p>
         </div>
       </div>
       {new URLSearchParams(location.search).has('deleted') && (
@@ -29,7 +29,8 @@ export default function Home() {
       )}
       <section className="kit-card" aria-labelledby="soon-h">
         <h2 id="soon-h">Start learning</h2>
-        <p><a href="/lessons">Go to the lessons</a>. The first module is Foundations.</p>
+        <p><a className="kit-btn kit-primary" href="/lessons/m1-l1-anatomical-position">Start lesson 1: Foundations</a></p>
+        <p><a href="/lessons">See all the lessons</a></p>
       </section>
       {!user && (
         <section className="kit-card" aria-labelledby="keep-h">
