@@ -26,7 +26,12 @@
 .kit-ext { display:inline-block; text-decoration:none; }
 a, .kit-link-btn, .kit-btn.kit-quiet { text-underline-offset:.3em; text-decoration-thickness:1px; text-decoration-skip-ink:auto; }
 a:hover, .kit-link-btn:hover, .kit-btn.kit-quiet:hover { text-decoration-thickness:3px; }
-.kit-support-photo { width:64px; height:64px; border-radius:50%; object-fit:cover; display:block; }
+.kit-support-photo { width:48px; height:48px; border-radius:50%; object-fit:cover; display:block; }
+@media (min-width:600px) { .kit-support-photo { width:64px; height:64px; } }
+/* Ko-fi conversion (PLAYBOOK 5.10): card button always filled, card smaller on phones, buttons wrap in a row. */
+.kit-support .kit-btn.kit-primary { background:var(--kit-accent); color:#fff; }
+@media (max-width:599px) { .kit-support { padding:16px; gap:8px 12px; } .kit-support-heading { margin:0 0 4px; font-size:1.125rem; } .kit-support .kit-row { margin-top:8px; flex-direction:row; flex-wrap:wrap; } .kit-support .kit-row .kit-btn { width:auto; } }
+.kit-tip-redirect { max-width:30rem; margin:48px auto; padding:0 16px; }
 .kit-cookie { position:fixed; inset:auto 0 0 0; z-index:50; display:flex; flex-wrap:wrap; gap:8px 16px; align-items:center; justify-content:center; padding:8px 16px; background:var(--kit-ink); color:#fff; font-size:1rem; }
 .kit-cookie p { margin:0; max-width:70ch; } .kit-cookie a { color:#fff; }
 .kit-cookie .kit-btn { min-height:44px; background:transparent; border-color:#fff; color:#fff; }
@@ -55,9 +60,7 @@ a:hover, .kit-link-btn:hover, .kit-btn.kit-quiet:hover { text-decoration-thickne
 .kit-message-face { flex:0 0 auto; height:40px; width:40px; }
 .kit-message-error { border:3px solid var(--kit-ink); border-left-width:10px; }
 .kit-message-success { border:6px double var(--kit-ink); }
-/* Ko-fi card: buttons in one column, equal width (same layout on every app). */
-.kit-support .kit-row { flex-direction:column; align-items:stretch; }
-.kit-support .kit-row .kit-btn { width:100%; justify-content:flex-start; text-align:left; }
+.kit-support .kit-row .kit-btn { justify-content:flex-start; text-align:left; }
 .kit-shots { list-style:none; margin:16px 0 0; padding:0; display:flex; flex-wrap:wrap; gap:16px; }
 .kit-shots li { display:flex; flex-direction:column; align-items:flex-start; gap:8px; }
 .kit-shots img { height:96px; width:auto; border:2px solid var(--kit-line, #b1b4b6); border-radius:8px; }
