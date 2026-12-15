@@ -3,7 +3,8 @@
 Start a fresh chat with: "Read CLAUDE.md and docs/HANDOVER.md, then carry on."
 
 ## State of main
-- Kit shell only, no lesson content: home, privacy, account (sign-in, sign-out, delete account), feedback, 404
+- Lessons for all 21 modules (56 lessons) in `src/lessons/`, each with cited sources and `reviewed: true` (checked by Claude, not yet by the teacher). Teacher copies in `content/lessons/`
+- Pages: home, lessons and lesson pages, review queue (spaced repetition in `src/lessons/srs.ts`), muscle cards, mnemonic bank, settings, account (sign-in, sign-out, delete account), feedback, privacy, 404
 - Install button and 'Update now' banner, service worker (version stamped on every build), manifest, icons and install screenshots
 - Slim cookie bar with cello wording; GA4 loads only after "Yep, fine with me"; footer with Ko-fi line and "Change cookie settings"
 - Sign-in: Google, email and password (10 characters minimum), email link. Apple not used
@@ -16,10 +17,11 @@ Start a fresh chat with: "Read CLAUDE.md and docs/HANDOVER.md, then carry on."
 1. B3x: Firebase, DNS, GA4 and GitHub secrets (docs/SETUP.md)
 2. B3x: check the privacy page wording (Claude's draft) and the icon
 3. B3x: on a phone, check sign-in, delete account and the install prompt on Android and iOS
-4. Claude: lesson structure, spaced repetition, guest progress merged into the account on sign-in, "Report this fact"
+4. Claude: guest progress merged into the account on sign-in, and "Report this fact". Neither is in the code yet (checked 15 Dec)
 
 ## Open items
-- Sample muscle facts and the biarticular strain note need the teacher's check before lessons use them
+- Lesson content: no lesson has the teacher's check yet. Progress is logged in `content/PROGRESS.md`
+- Sample muscle facts (`src/anatomy/`, 5 facts still `reviewed: false`) and the biarticular strain note need the teacher's check
 - Icons regenerated in Deep Cobalt; the yellow smile line on the icon is unchanged
 - Privacy page is a draft until B3x checks it
 - Delete account removes `users/{uid}`. When progress is stored in sub-collections, delete those too in `src/auth.tsx`

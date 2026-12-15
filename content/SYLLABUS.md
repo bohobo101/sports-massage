@@ -1,6 +1,6 @@
 ---
 course: Sports Massage Anatomy and Physiology (Level 4 study plan)
-status: draft, written 9 Dec 2026
+status: all 21 modules in the app (56 lessons), updated 15 Dec 2026; teacher check pending
 reviewed: false
 ---
 
@@ -24,10 +24,10 @@ The module list is a proposal. Check it against the Level 4 course specification
 
 | Module | Title | Lessons | Status |
 |---|---|---|---|
-| 1 | Foundations | 1.1 The anatomical position. 1.2 Directional terms. 1.3 Planes and movements | Done (app format) |
-| 2 | Bones | 2.1 Bone is alive. 2.2 The axial and appendicular skeleton. 2.3 The spine: regions and counts | Done (app format) |
-| 3 | Joints | 3.1 Three kinds of joint. 3.2 Cartilage and inside a synovial joint. 3.3 The six synovial movements | Done (app format) |
-| 4 | Muscles | 4.1 Three muscle types and how a muscle is built. 4.2 Origin, insertion and team roles. 4.3 How a muscle contracts, and what a knot might be. 4.4 Fibre types and contraction types | Done (app format) |
+| 1 | Foundations | 1.1 The anatomical position. 1.2 Directional terms. 1.3 Planes and movements | In app, sourced; teacher check pending |
+| 2 | Bones | 2.1 Bone is alive. 2.2 The axial and appendicular skeleton. 2.3 The spine: regions and counts | In app, sourced; teacher check pending |
+| 3 | Joints | 3.1 Three kinds of joint. 3.2 Cartilage and inside a synovial joint. 3.3 The six synovial movements | In app, sourced; teacher check pending |
+| 4 | Muscles | 4.1 Three muscle types and how a muscle is built. 4.2 Origin, insertion and team roles. 4.3 How a muscle contracts, and what a knot might be. 4.4 Fibre types and contraction types | In app, sourced; teacher check pending |
 
 ## Phase 2: Systems that matter for massage (Modules 5 to 10)
 
@@ -35,43 +35,43 @@ Module 5 became the muscular system map, so the nervous system moved to Module 6
 
 | Module | Title | Planned lessons | Status |
 |---|---|---|---|
-| 5 | Muscular system map | Neck, shoulders and arms; the trunk; hips and thighs; the lower leg | Done (app format) |
-| 6 | Nervous system | Nerve cells; the spinal cord and spinal nerves; sensation and pain; reflexes and autopilot | Done (app format) |
-| 7 | Cardiovascular system | The heart; arteries, veins and capillaries; getting blood home (muscle pump, varicose veins, DVT) | Done (app format) |
-| 8 | Lymphatic system | The body's drains; nodes, filters and swelling (swollen glands, lymphoedema) | Done (app format) |
-| 9 | Respiratory system | Airways and lungs; the breathing muscles | Written (app format) |
-| 10 | Skin and fascia | The layers of the skin; what skin feels and does; fascia and tissue glide | Written (app format) |
+| 5 | Muscular system map | Neck, shoulders and arms; the trunk; hips and thighs; the lower leg | In app, sourced; teacher check pending |
+| 6 | Nervous system | Nerve cells; the spinal cord and spinal nerves; sensation and pain; reflexes and autopilot | In app, sourced; teacher check pending |
+| 7 | Cardiovascular system | The heart; arteries, veins and capillaries; getting blood home (muscle pump, varicose veins, DVT) | In app, sourced; teacher check pending |
+| 8 | Lymphatic system | The body's drains; nodes, filters and swelling (swollen glands, lymphoedema) | In app, sourced; teacher check pending |
+| 9 | Respiratory system | Airways and lungs; the breathing muscles | In app, sourced; teacher check pending |
+| 10 | Skin and fascia | The layers of the skin; what skin feels and does; fascia and tissue glide | In app, sourced; teacher check pending |
 
 ## Phase 3: Functional biomechanics (Modules 11 to 15)
 
 | Module | Title | Planned lessons | Status |
 |---|---|---|---|
-| 11 | The spine | The building blocks: vertebrae; curves, discs and ligaments; the muscles that hold you up | Written (app format) |
-| 12 | Shoulder and upper limb | The shoulder girdle; the shoulder joint and rotator cuff; elbow, forearm, wrist and hand | Written (app format) |
-| 13 | Hip and pelvis | The pelvic girdle; the hip joint; muscles of the hip | Written (app format) |
-| 14 | Knee and ankle | The knee joint; muscles that move the knee; ankle and foot | Written (app format) |
-| 15 | Movement and gait | Posture; the walking cycle; running and muscle patterns | Written (app format) |
+| 11 | The spine | The building blocks: vertebrae; curves, discs and ligaments; the muscles that hold you up | In app, sourced; teacher check pending |
+| 12 | Shoulder and upper limb | The shoulder girdle; the shoulder joint and rotator cuff; elbow, forearm, wrist and hand | In app, sourced; teacher check pending |
+| 13 | Hip and pelvis | The pelvic girdle; the hip joint; muscles of the hip | In app, sourced; teacher check pending |
+| 14 | Knee and ankle | The knee joint; muscles that move the knee; ankle and foot | In app, sourced; teacher check pending |
+| 15 | Movement and gait | Posture; the walking cycle; running and muscle patterns | In app, sourced; teacher check pending |
 
 ## Phase 4: Pathology and assessment (Modules 16 to 18)
 
 | Module | Title | Planned lessons | Status |
 |---|---|---|---|
-| 16 | Inflammation and healing | Inflammation; how soft tissue heals; PEACE and LOVE | Written (app format) |
-| 17 | Common sports injuries | Muscle strains; ligament sprains and the rolled ankle; tendinopathy; DOMS | Written (app format) |
-| 18 | Assessment and clinical reasoning | Consultation and SOAP notes; active, passive and resisted testing; red flags | Written (app format) |
+| 16 | Inflammation and healing | Inflammation; how soft tissue heals; PEACE and LOVE | In app, sourced; teacher check pending |
+| 17 | Common sports injuries | Muscle strains; ligament sprains and the rolled ankle; tendinopathy; DOMS | In app, sourced; teacher check pending |
+| 18 | Assessment and clinical reasoning | Consultation and SOAP notes; active, passive and resisted testing; red flags | In app, sourced; teacher check pending |
 
 ## Phase 5: Treatment application (Modules 19 to 20)
 
 | Module | Title | Planned lessons | Status |
 |---|---|---|---|
-| 19 | Massage techniques and physiology | The five classic strokes; what massage does; myths and honest claims | Written (app format) |
-| 20 | Treatment planning | Goals with the client; pre-event, post-event and between; matching treatment to healing | Written (app format) |
+| 19 | Massage techniques and physiology | The five classic strokes; what massage does; myths and honest claims | In app, sourced; teacher check pending |
+| 20 | Treatment planning | Goals with the client; pre-event, post-event and between; matching treatment to healing | In app, sourced; teacher check pending |
 
 ## Phase 6: Integration (Module 21)
 
 | Module | Title | Planned lessons | Status |
 |---|---|---|---|
-| 21 | Case studies and professional practice | Consent and records; contraindications; professional practice and a worked case | Written (app format) |
+| 21 | Case studies and professional practice | Consent and records; contraindications; professional practice and a worked case | In app, sourced; teacher check pending |
 
 ## Rhythm
 
