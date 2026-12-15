@@ -17,17 +17,17 @@ export default function Lessons() {
       {MODULES.map((m) => (
         <section key={m.number} className="kit-card" aria-labelledby={`m${m.number}-h`}>
           <h2 id={`m${m.number}-h`}>Module {m.number}: {m.title}</h2>
-          <ul className="lesson-list">
+          <ul className="kit-stripes">
             {m.lessons.map((id) => {
               const lesson = lessonById(id);
               if (!lesson) return null;
               const result = learning.quizzes[id];
               const status = !result ? 'Not started' : result.passed ? 'Passed' : 'Revise and try again';
               return (
-                <li key={id} className="fav-row">
-                  <a href={`/lessons/${id}`}>{lesson.code} {lesson.title}</a>
-                  <span className="lesson-meta"> · {lesson.minutes} minutes · {status}</span>
-                  <FavouriteToggle kind="lessons" id={id} label={`${lesson.code} ${lesson.title}`} />
+                <li key={id} className="kit-stripe-row">
+                  <a className="kit-stripe-title" href={`/lessons/${id}`}>{lesson.code} {lesson.title}</a>
+                  <span className="kit-time">{lesson.minutes} minutes · {status}</span>
+                  <span className="kit-stripe-action"><FavouriteToggle kind="lessons" id={id} label={`${lesson.code} ${lesson.title}`} /></span>
                 </li>
               );
             })}

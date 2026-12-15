@@ -21,11 +21,11 @@ export default function Favourites() {
       {lessons.length > 0 && (
         <section className="lesson-section" aria-labelledby="fav-lessons-h">
           <h2 id="fav-lessons-h">Saved lessons</h2>
-          <ul className="lesson-list">
+          <ul className="kit-stripes">
             {lessons.map((lesson) => (
-              <li key={lesson.id} className="fav-row">
-                <a href={`/lessons/${lesson.id}`}>{lesson.code} {lesson.title}</a>
-                <FavouriteToggle kind="lessons" id={lesson.id} label={`${lesson.code} ${lesson.title}`} />
+              <li key={lesson.id} className="kit-stripe-row">
+                <a className="kit-stripe-title" href={`/lessons/${lesson.id}`}>{lesson.code} {lesson.title}</a>
+                <span className="kit-stripe-action"><FavouriteToggle kind="lessons" id={lesson.id} label={`${lesson.code} ${lesson.title}`} /></span>
               </li>
             ))}
           </ul>
@@ -34,14 +34,14 @@ export default function Favourites() {
       {sections.length > 0 && (
         <section className="lesson-section" aria-labelledby="fav-sections-h">
           <h2 id="fav-sections-h">Saved sections</h2>
-          <ul className="lesson-list">
+          <ul className="kit-stripes">
             {sections.map(({ lesson, section }) => {
               const key = sectionKey(lesson.id, section.id);
               return (
-                <li key={key} className="fav-row">
-                  <a href={`/lessons/${lesson.id}`}>{section.heading}</a>
-                  <span className="lesson-meta"> · {lesson.code} {lesson.title}</span>
-                  <FavouriteToggle kind="sections" id={key} label={section.heading} />
+                <li key={key} className="kit-stripe-row">
+                  <a className="kit-stripe-title" href={`/lessons/${lesson.id}`}>{section.heading}</a>
+                  <span className="kit-time">{lesson.code} {lesson.title}</span>
+                  <span className="kit-stripe-action"><FavouriteToggle kind="sections" id={key} label={section.heading} /></span>
                 </li>
               );
             })}

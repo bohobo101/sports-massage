@@ -9,10 +9,10 @@ export default function Practise() {
     <>
       <h1>Practise</h1>
       <p className="lead">Go over what you have learned, in short sets.</p>
-      <ul className="lesson-list">
-        <li><a href="/review">Questions to revisit</a><span className="lesson-meta"> · {toRevisit > 0 ? `${toRevisit} waiting` : 'none waiting right now'}</span></li>
-        <li><a href="/muscle-cards">Muscle cards</a></li>
-        <li><a href="/mnemonics">Mnemonic bank</a></li>
+      <ul className="kit-stripes">
+        <li className="kit-stripe-row"><a className="kit-stripe-title" href="/review">Questions to revisit</a><span className="kit-time">{toRevisit > 0 ? `${toRevisit} waiting` : 'none waiting right now'}</span></li>
+        <li className="kit-stripe-row"><a className="kit-stripe-title" href="/muscle-cards">Muscle cards</a></li>
+        <li className="kit-stripe-row"><a className="kit-stripe-title" href="/mnemonics">Mnemonic bank</a></li>
       </ul>
     </>
   );
