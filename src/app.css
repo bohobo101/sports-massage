@@ -49,11 +49,14 @@ a:hover { background-size: 100% 3px; }
 .kit-kofi-label { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 0.3em; text-decoration-skip-ink: auto; }
 .lead { font-size: 1.25rem; }
 
-.wrap { width: 100%; max-width: 1100px; margin: 0 auto; padding: 0 16px; }
+/* Page width (PLAYBOOK 3.3): same column and gutter as the kit. */
+:root { --kit-page-max: 1100px; --kit-gutter: 16px; }
+@media (min-width: 768px) { :root { --kit-gutter: 24px; } }
+.wrap { width: 100%; max-width: var(--kit-page-max); margin: 0 auto; padding: 0 var(--kit-gutter); box-sizing: border-box; }
 main.wrap { flex: 1; background: var(--kit-bg); padding-bottom: 48px; }
 main:focus { outline: none; }
 main > .kit-card, main > section { margin: 24px 0; }
-@media (min-width: 720px) { main.wrap { padding: 8px 48px 64px; } }
+@media (min-width: 720px) { main.wrap { padding: 8px var(--kit-gutter) 64px; } }
 
 .skip-link { position: absolute; left: 8px; top: -100px; z-index: 100; padding: 12px 16px; background: var(--kit-focus); color: var(--kit-ink); font-weight: 700; }
 .skip-link:focus { top: 8px; }
@@ -75,7 +78,7 @@ main > .kit-card, main > section { margin: 24px 0; }
 .kit-footer a, .kit-footer .kit-link-btn { color: var(--link-on-panel); }
 .kit-footer a:not(.kit-kofi), .kit-footer .kit-link-btn { background-image: none; padding-bottom: 0; text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 0.3em; }
 .kit-footer p { margin: 4px auto; }
-.kit-footer { padding: 12px 16px; font-size: 1rem; line-height: 1.4; }
+.kit-footer { padding: 12px var(--kit-gutter); font-size: 1rem; line-height: 1.4; }
 /* Leave room so the fixed cookie bar never hides the footer */
 body:has(.kit-cookie) .kit-footer { padding-bottom: 160px; }
 
@@ -249,8 +252,8 @@ main .kit-card, main section.kit-card {
 :root { --kit-teal: #006179; --kit-g1: #34379c; --kit-g2: #005f79; --kit-bar-btn-ink: #0E2A33; --kit-menu-bg: #fff; --kit-menu-ink: #0b0c0c; --kit-menu-line: #d6d6d6; }
 .kit-nav-icon { width:1.25em; height:1.25em; flex:none; fill:currentColor; }
 .kit-bar { position:sticky; top:0; z-index:20; background:linear-gradient(90deg, var(--kit-g1), var(--kit-g2)); color:#fff; }
-.kit-bar-wrap { position:relative; max-width:1100px; margin:0 auto; }
-.kit-bar-in { min-height:64px; padding:8px 16px; display:flex; align-items:center; gap:16px; }
+.kit-bar-wrap { position:relative; max-width:var(--kit-page-max); margin:0 auto; }
+.kit-bar-in { min-height:64px; padding:8px var(--kit-gutter); display:flex; align-items:center; gap:16px; }
 .kit-brand { display:flex; align-items:center; gap:10px; min-height:44px; margin-right:auto; color:#fff; text-decoration:none; font-family:var(--kit-display); font-size:1.125rem; font-weight:var(--kit-fw-semibold); line-height:1.2; }
 .kit-brand img { width:36px; height:36px; border-radius:50%; object-fit:contain; background:var(--kit-logo-bg, transparent); }
 .kit-top-links { display:none; list-style:none; margin:0; padding:0; gap:4px; }
@@ -268,7 +271,7 @@ main .kit-card, main section.kit-card {
 .kit-menu hr { margin:8px 0; border:0; border-top:1px solid var(--kit-menu-line); }
 .kit-narrow-only { display:none; }
 .kit-tabs { position:fixed; left:0; right:0; bottom:0; z-index:20; padding-bottom:env(safe-area-inset-bottom); background:linear-gradient(90deg, var(--kit-g1), var(--kit-g2)); color:#fff; }
-.kit-tabs ul { display:flex; list-style:none; margin:0 auto; padding:4px; max-width:600px; }
+.kit-tabs ul { display:flex; list-style:none; margin:0 auto; padding:4px; max-width:var(--kit-page-max); }
 .kit-tabs li { flex:1 1 auto; min-width:0; }
 .kit-tabs a { letter-spacing:0; padding:0 4px; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:2px; min-height:60px; border-radius:12px; color:#fff; text-decoration:none; font-size:1rem; line-height:1.2; }
 .kit-tabs a .kit-nav-icon { width:26px; height:26px; }
@@ -276,7 +279,7 @@ main .kit-card, main section.kit-card {
 .kit-tabs a[aria-current] span { text-decoration:underline; text-decoration-thickness:2px; text-underline-offset:.25em; }
 /* Apps with tabs add this class to body so content clears the fixed bar. */
 .kit-has-tabs main { padding-bottom:96px; }
-@media (min-width:768px) {
+@media (min-width:900px) {
   .kit-top-links { display:flex; }
   .kit-tabs { display:none; }
   .kit-has-tabs main { padding-bottom:24px; }
