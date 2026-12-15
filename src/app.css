@@ -306,3 +306,6 @@ main .kit-card, main section.kit-card {
 .fav-row { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; justify-content: space-between; }
 .sec-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; }
 .sec-head h2 { margin-right: auto; }
+
+/* The fixed tab bar must not hide the last footer lines on phones (found while standardising the footer). */
+@media (max-width:767px) { .kit-has-tabs .kit-footer { padding-bottom: calc(88px + env(safe-area-inset-bottom)); } }
