@@ -2,7 +2,7 @@ import { useEffect, useRef, useSyncExternalStore, type ComponentType } from 'rea
 import Footer from '../components/Footer';
 import { UpdateBanner } from '../components/UpdateBanner';
 import AppHeader, { TabBar, type MenuItem, type NavItem } from '../components/AppHeader';
-import { kofiUrl, recordClick } from '../lib/kofi';
+import { tipPath, recordClick } from '../lib/kofi';
 import { trackEvent } from '../lib/analytics';
 import { trackPage } from '../lib/analytics';
 import { canInstall, install, isIos, subscribe } from '../lib/pwa';
@@ -93,7 +93,7 @@ export default function App() {
       <a className="skip-link" href="#main">Skip to main content</a>
       <UpdateBanner appName={APP_NAME} />
       <AppHeader appName={APP_NAME} logoSrc="/logo-white.png" tabs={tabs} menuItems={menuItems}
-        tip={{ href: kofiUrl('menu'), onClick: () => { recordClick(); trackEvent('kofi_click', { placement: 'menu' }); } }} />
+        tip={{ href: tipPath('menu'), onClick: () => { recordClick(); trackEvent('kofi_click', { placement: 'menu' }); } }} />
       <main id="main" ref={main} tabIndex={-1} className="wrap">
         <Page key={path} />
       </main>

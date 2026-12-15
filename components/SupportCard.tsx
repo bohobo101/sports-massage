@@ -1,5 +1,5 @@
 import { useEffect, useState, type ReactNode } from 'react';
-import { canShowCard, kofiUrl, load, recordClick, recordDonated, recordShown, shownThisSession, WORDING } from '../lib/kofi';
+import { canShowCard, tipPath, load, recordClick, recordDonated, recordShown, shownThisSession, WORDING } from '../lib/kofi';
 import { trackEvent } from '../lib/analytics';
 
 /**
@@ -30,10 +30,10 @@ export default function SupportCard({ actionsDone, placement, photoSrc, blocked 
 
   return (
     <section className="kit-card kit-support" aria-label={WORDING.heading}>
-      {photoSrc && <img className="kit-support-photo" src={photoSrc} alt="Becks, who makes this app" width={64} height={64} />}
+      {photoSrc && <img className="kit-support-photo" src={photoSrc} alt="Becks, who makes this app" width={48} height={48} />}
       <div><h2 className="kit-support-heading">{WORDING.heading}</h2>{children ?? <p>{WORDING.cardBody}</p>}</div>
       <div className="kit-row">
-        <a className="kit-btn kit-primary" href={kofiUrl(placement)} target="_blank" rel="noopener"
+        <a className="kit-btn kit-primary" href={tipPath('card')} target="_blank" rel="noopener"
           onClick={() => { recordClick(); trackEvent('kofi_click', { placement }); setShow(false); }}>
           <span aria-hidden="true">☕</span> {WORDING.cardButton}<span className="kit-ext" aria-hidden="true"> ↗</span><span className="kit-sr-only">{WORDING.newTab}</span>
         </a>

@@ -31,7 +31,7 @@ describe('app shell', () => {
     expect(screen.getByRole('heading', { level: 1, name: /Sports Massage Anatomy/ })).toBeTruthy();
     expect(screen.queryByRole('button', { name: 'Yep, fine with me' })).toBeNull();
     expect(screen.queryByRole('button', { name: 'Change cookie settings' })).toBeNull();
-    expect(screen.getAllByRole('link', { name: /Treat Becks to a cup of tea/ }).map((a) => a.getAttribute('href'))).toContain('https://ko-fi.com/afterdarkdesigns?ref=footer');
+    expect(screen.getAllByRole('link', { name: /Treat Becks to a cup of tea/ }).map((a) => a.getAttribute('href'))).toContain('/tip/footer');
   });
 
   it('home follows progress once a lesson is tried, and Practise is in the menu', async () => {
