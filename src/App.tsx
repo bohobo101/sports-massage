@@ -10,6 +10,7 @@ import { APP_NAME, CONTACT_EMAIL, CF_BEACON_TOKEN } from './config';
 import { normalise, onLinkClick, usePath } from './router';
 import Account from './pages/Account';
 import Feedback from './pages/Feedback';
+import Favourites from './pages/Favourites';
 import Lessons from './pages/Lessons';
 import Review from './pages/Review';
 import Practise from './pages/Practise';
@@ -35,6 +36,7 @@ function TeacherSlot({ path }: { path: string }) {
 export const ROUTES: Record<string, { title: string; Page: ComponentType }> = {
   '/': { title: APP_NAME, Page: Home },
   '/account': { title: `Your account | ${APP_NAME}`, Page: Account },
+  '/favourites': { title: `Favourites | ${APP_NAME}`, Page: Favourites },
   '/feedback': { title: `Send feedback | ${APP_NAME}`, Page: Feedback },
   '/lessons': { title: `Lessons | ${APP_NAME}`, Page: Lessons },
   '/practise': { title: `Practise | ${APP_NAME}`, Page: Practise },
