@@ -31,6 +31,18 @@ for (const size of SIZES) {
       });
     }
 
+    test('menu open: Feedback is inside it and the page still passes', async ({ page }) => {
+      await page.goto('/');
+      const menu = page.getByRole('button', { name: 'Menu' });
+      await expect(menu).toHaveAttribute('aria-expanded', 'false');
+      await menu.click();
+      await expect(menu).toHaveAttribute('aria-expanded', 'true');
+      await expect(page.locator('#site-menu').getByRole('link', { name: 'Feedback' })).toBeVisible();
+      await check(page, `${size.name}-menu-open`);
+      await page.keyboard.press('Escape');
+      await expect(menu).toHaveAttribute('aria-expanded', 'false');
+    });
+
     test('save a lesson and a section as favourites, then unsave', async ({ page }) => {
       await page.goto('/lessons');
       await page.getByRole('button', { name: /^Favourite, / }).first().click();

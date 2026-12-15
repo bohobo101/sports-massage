@@ -1,18 +1,20 @@
 /* Sports massage palette and layout. Every text pair is at least 7:1 (WCAG AAA). */
 :root {
   /* "Chinoiserie Clinical" palette. Contrast checked 8 Dec 2026 (see docs/PALETTE.md); axe-core checks every page */
-  --glaze-cream: #FDFBF7; --deep-cobalt: #0A2A5E; --midnight-blue: #1D4E89; --parchment: #EAE3D2;
+  --glaze-cream: #FFFFFF; --deep-cobalt: #0E2A33; --midnight-blue: #006179; --parchment: #DCEBEA;
   --tissue-artery: #8B1A1A; --tissue-vein: #005F73; --tissue-nerve: #5C4500; --tissue-lymph: #2E4A27; --tissue-bone: #4A453E;
-  --warm-low-glare: #FAF0DC;
+  --warm-low-glare: #F7F4EC;
   /* Secondary and tertiary, used only for states: term highlight, progress, lesson type icons. Never for body text. */
-  --sec-plum: #6B2D5C;      /* 9.4:1 on Glaze Cream, 7.6:1 on Parchment, 9.7:1 white on plum */
+  --sec-plum: #7A3B1E;      /* terracotta: 7.7:1 on pearl, 8.5:1 white on it */
   --tert-saffron: #F2C14E;  /* Cobalt ink on saffron 8.3:1. Saffron itself is a fill, never text on cream (1.6:1) */
   --progress-fill: var(--sec-plum);
-  --kit-tint: var(--parchment); --kit-ink: var(--deep-cobalt); --kit-bg: var(--warm-low-glare); --kit-accent: var(--midnight-blue); --kit-line: #8C8270;
+  --kit-tint: var(--parchment); --kit-ink: var(--deep-cobalt); --kit-bg: var(--warm-low-glare); --kit-accent: #004E60; --kit-line: #5E7D83;
   --kit-error: var(--tissue-artery); --kit-focus: #ffdd00;
-  --brand: var(--deep-cobalt); --panel: var(--parchment);
+  --brand: #006179; --panel: #F7F4EC;
+  /* Topaz and pearl (PALETTE.md): header and bottom bar gradient, button teal, card band */
+  --topaz-from: #34379C; --topaz-to: #006179; --band-from: #8E93EC; --band-to: #3FB3C9;
   /* Midnight blue is under 7:1 on parchment, so links on parchment use deep cobalt */
-  --link-on-panel: var(--deep-cobalt);
+  --link-on-panel: #004E60;
   /* Lexend for reading text, Source Serif 4 for headings (both bundled, so the same on every device) */
   --kit-body: "Lexend", Arial, sans-serif;
   --kit-display: "Source Serif 4", Georgia, serif;
@@ -56,7 +58,6 @@ main > .kit-card, main > section { margin: 24px 0; }
 .skip-link { position: absolute; left: 8px; top: -100px; z-index: 100; padding: 12px 16px; background: var(--kit-focus); color: var(--kit-ink); font-weight: 700; }
 .skip-link:focus { top: 8px; }
 
-.site-header { background: var(--brand); color: #fff; }
 .header-inner { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 24px; padding-top: 8px; padding-bottom: 8px; }
 /* Home page heading: the logo, larger, in place of the name (the name is already in the header) */
 .home-top { display: flex; flex-wrap: wrap; align-items: center; gap: 16px 32px; margin-top: 16px; }
@@ -69,17 +70,12 @@ main > .kit-card, main > section { margin: 24px 0; }
 /* The app name shows in the header on every page except home, where the heading carries it */
 .site-name { color: #fff; font-family: var(--kit-display); font-weight: 400; font-size: 1.25rem; line-height: 1.2; text-decoration: none; min-height: 44px; display: inline-flex; align-items: center; }
 .site-name:focus-visible { outline: 3px solid var(--kit-focus); outline-offset: 0; box-shadow: 0 0 0 6px var(--kit-ink); }
-.site-header nav { margin-left: auto; }
-.site-header ul { display: flex; flex-wrap: wrap; gap: 0 16px; list-style: none; margin: 0; padding: 0; }
-.site-header nav a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 4px; color: #fff; }
-.site-header nav a[aria-current=page] { font-weight: 700; text-decoration-thickness: 3px; }
-.site-header .kit-btn { background: transparent; border-color: #fff; color: #fff; }
-.site-header nav a:focus-visible { outline: 3px solid var(--kit-focus); outline-offset: 0; box-shadow: 0 0 0 6px var(--kit-ink); }
 
 .kit-footer { background: var(--panel); }
 .kit-footer a, .kit-footer .kit-link-btn { color: var(--link-on-panel); }
 .kit-footer a:not(.kit-kofi), .kit-footer .kit-link-btn { background-image: none; padding-bottom: 0; text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 0.3em; }
-.kit-footer p { margin: 8px auto; }
+.kit-footer p { margin: 4px auto; }
+.kit-footer { padding: 12px 16px; font-size: .8125rem; line-height: 1.4; }
 /* Leave room so the fixed cookie bar never hides the footer */
 body:has(.kit-cookie) .kit-footer { padding-bottom: 160px; }
 
@@ -219,15 +215,15 @@ mark.term { background: var(--tert-saffron); color: var(--deep-cobalt); font-wei
 .teacher-note-panel textarea { width: 100%; box-sizing: border-box; font: inherit; }
 
 /* Footer tip box (PLAYBOOK section 5): line and button together */
-.kit-footer-tip { display: flex; flex-direction: column; align-items: center; gap: 6px; max-width: 30rem; margin: 12px auto; padding: 12px 16px; background: #fff; border: 2px solid var(--kit-accent); border-radius: var(--kit-radius); }
-.kit-footer-tip p { margin: 0; }
-.kit-footer-cup { font-size: 1.6rem; line-height: 1; }
-.kit-footer .kit-footer-tip a.kit-kofi { display: inline-flex; align-items: center; min-height: 44px; padding: 4px 16px; border-radius: 999px; background: #fff; color: var(--kit-ink, #0a1f44); border: 3px solid #A30876; font-weight: 700; text-decoration: none; }
+.kit-footer-tip { display: flex; flex-direction: column; align-items: center; gap: 4px; max-width: 40rem; margin: 6px auto; padding: 6px 10px; background: #fff; border: 2px solid var(--kit-accent); border-radius: var(--kit-radius); }
+@media (min-width: 640px) { .kit-footer-tip { flex-direction: row; justify-content: center; gap: 12px; text-align: left; } }
+.kit-footer-tip p { margin: 0; font-size: .8125rem; }
+.kit-footer .kit-footer-tip a.kit-kofi { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; padding: 2px 12px; font-size: .875rem; border-radius: 999px; background: #fff; color: var(--kit-ink, #0a1f44); border: 3px solid #006179; font-weight: 700; text-decoration: none; }
 .kit-footer-tip .kit-kofi-label { text-decoration: none; }
 
 /* Header Ko-fi link: in the flow, top right, small */
 .header-tip-row { display: flex; justify-content: flex-end; margin: 8px 0 0; }
-.header-tip-row .kit-header-tip { color: var(--kit-accent); border-color: #A30876; white-space: nowrap; }
+.header-tip-row .kit-header-tip { color: var(--kit-accent); border-color: #006179; white-space: nowrap; }
 .kit-header-tip { display: inline-flex; align-items: center; justify-content: center; gap: 6px; width: fit-content; min-height: 44px; margin: 0; padding: 4px 12px; border: 2px solid #fff; border-radius: 999px; color: #fff; font-size: .9rem; text-decoration: none; }
 .kit-header-tip:hover { text-decoration: underline; }
 .kit-header-tip:focus-visible { outline: 3px solid var(--kit-focus); outline-offset: 0; box-shadow: 0 0 0 6px var(--kit-ink); }
@@ -236,6 +232,72 @@ mark.term { background: var(--tert-saffron); color: var(--deep-cobalt); font-wei
 
 /* Phones: the header tip is a full-width pill, and the footer tip button centres its text. */
 @media (max-width: 640px) { .kit-header-tip { justify-content: center; text-align: center; } .kit-footer .kit-footer-tip a.kit-kofi { width: 100%; justify-content: center; text-align: center; white-space: normal; } }
+
+/* Topaz and pearl look (PALETTE.md). Header and bottom bar: indigo to teal, white text 7.03:1 or better along the gradient. */
+.home-drop { background: linear-gradient(135deg, var(--topaz-from) 0%, var(--topaz-to) 100%); }
+.kit-btn.kit-primary { background: #006179; color: #fff; }
+.switch[aria-checked=true] .switch-track, .view-toggle button[aria-pressed=true] { background: #006179; border-color: #006179; }
+/* Sections: light gradient body, soft shadow, no border, decorative band on top (no text on it) */
+main .kit-card, main section.kit-card {
+  border: 0; border-radius: 12px; overflow: hidden; padding-top: 24px;
+  background: linear-gradient(90deg, var(--band-from) 0%, var(--band-to) 100%) top / 100% 8px no-repeat,
+              linear-gradient(160deg, #F7F4EC 0%, #EEE8F6 100%);
+  box-shadow: 0 2px 8px rgba(74, 40, 120, 0.12);
+}
+/* Shared header and tab bar (PLAYBOOK 5.13). Each app sets --kit-g1 and --kit-g2 (white text must reach 7:1 on both). */
+:root { --kit-teal: #006179; --kit-g1: #34379c; --kit-g2: #005f79; --kit-bar-btn-ink: #0E2A33; --kit-menu-bg: #fff; --kit-menu-ink: #0b0c0c; --kit-menu-line: #d6d6d6; }
+.kit-nav-icon { width:1.25em; height:1.25em; flex:none; fill:currentColor; }
+.kit-bar { position:sticky; top:0; z-index:20; background:linear-gradient(90deg, var(--kit-g1), var(--kit-g2)); color:#fff; }
+.kit-bar-wrap { position:relative; max-width:1100px; margin:0 auto; }
+.kit-bar-in { min-height:64px; padding:8px 16px; display:flex; align-items:center; gap:16px; }
+.kit-brand { display:flex; align-items:center; gap:10px; min-height:44px; margin-right:auto; color:#fff; text-decoration:none; font-family:var(--kit-display); font-size:1.125rem; font-weight:var(--kit-fw-semibold); line-height:1.2; }
+.kit-brand img { width:36px; height:36px; border-radius:50%; object-fit:contain; background:var(--kit-logo-bg, transparent); }
+.kit-top-links { display:none; list-style:none; margin:0; padding:0; gap:4px; }
+.kit-top-links a { display:flex; align-items:center; gap:6px; min-height:44px; padding:0 10px; border-radius:999px; color:#fff; text-decoration:none; font-size:1rem; }
+.kit-top-links a:hover span, .kit-menu a:hover span, .kit-menu button:hover span { text-decoration:underline; text-decoration-thickness:2px; text-underline-offset:.3em; }
+.kit-top-links a[aria-current] { background:#fff; color:var(--kit-bar-btn-ink); }
+.kit-top-links a[aria-current] span { text-decoration:underline; text-decoration-thickness:2px; text-underline-offset:.3em; }
+.kit-menu-btn { display:flex; align-items:center; gap:8px; min-height:44px; padding:0 16px; border:2px solid #fff; border-radius:999px; background:#fff; color:var(--kit-bar-btn-ink); font:inherit; font-size:1rem; font-weight:var(--kit-fw-semibold); cursor:pointer; }
+.kit-menu-btn:hover { box-shadow:0 4px 12px rgba(0,0,0,.25); }
+.kit-menu { position:absolute; right:16px; top:64px; width:min(20rem, calc(100vw - 32px)); padding:8px 0; border-radius:12px; background:var(--kit-menu-bg); color:var(--kit-menu-ink); box-shadow:0 8px 28px rgba(0,0,0,.28); }
+.kit-menu[hidden] { display:none; }
+.kit-menu ul { list-style:none; margin:0; padding:0; }
+.kit-menu a, .kit-menu button { display:flex; align-items:center; gap:12px; width:100%; min-height:48px; padding:0 20px; border:0; background:none; color:inherit; font:inherit; font-size:1.125rem; text-align:left; text-decoration:none; cursor:pointer; }
+.kit-menu a[aria-current] span { text-decoration:underline; text-decoration-thickness:2px; text-underline-offset:.3em; }
+.kit-menu hr { margin:8px 0; border:0; border-top:1px solid var(--kit-menu-line); }
+.kit-narrow-only { display:none; }
+.kit-tabs { position:fixed; left:0; right:0; bottom:0; z-index:20; padding-bottom:env(safe-area-inset-bottom); background:linear-gradient(90deg, var(--kit-g1), var(--kit-g2)); color:#fff; }
+.kit-tabs ul { display:flex; list-style:none; margin:0 auto; padding:4px; max-width:600px; }
+.kit-tabs li { flex:1 1 auto; min-width:0; }
+.kit-tabs a { letter-spacing:0; padding:0 4px; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:2px; min-height:60px; border-radius:12px; color:#fff; text-decoration:none; font-size:1rem; line-height:1.2; }
+.kit-tabs a .kit-nav-icon { width:26px; height:26px; }
+.kit-tabs a[aria-current] { background:rgba(0,0,0,.3); }
+.kit-tabs a[aria-current] span { text-decoration:underline; text-decoration-thickness:2px; text-underline-offset:.25em; }
+/* Apps with tabs add this class to body so content clears the fixed bar. */
+.kit-has-tabs main { padding-bottom:96px; }
+@media (min-width:768px) {
+  .kit-top-links { display:flex; }
+  .kit-tabs { display:none; }
+  .kit-has-tabs main { padding-bottom:24px; }
+}
+@media (max-width:359px) {
+  .kit-tabs { display:none; }
+  .kit-has-tabs main { padding-bottom:24px; }
+  .kit-narrow-only { display:block; }
+  .kit-brand { font-size:1rem; }
+}
+@media (min-width:768px) { .kit-narrow-only { display:none; } }
+/* Apps that draw body links with a background line: keep it off header, menu and tab links */
+.kit-bar a, .kit-menu a, .kit-tabs a { background-image:none; padding-bottom:0; }
+/* Tea link at the foot of the Menu card (web only) */
+.kit-menu-tip { margin:8px 16px 4px; padding-top:8px; border-top:1px solid var(--kit-menu-line); }
+.kit-menu .kit-menu-tip a { justify-content:center; gap:8px; min-height:44px; width:100%; padding:4px 12px; border:2px solid var(--kit-teal); border-radius:999px; font-size:.9rem; font-weight:var(--kit-fw-semibold); text-align:center; }
+
+@media (forced-colors: active) {
+  .home-drop, .kit-bar, .kit-tabs { background: Canvas; }
+  main .kit-card { background: Canvas; box-shadow: none; border: 1px solid CanvasText; }
+  .kit-menu-btn { border-color: ButtonText; } .kit-menu { border: 1px solid CanvasText; box-shadow: none; }
+}
 
 /* Favourites (sports massage): heart-only toggle, filled when saved */
 .fav-toggle { min-width: 44px; min-height: 44px; padding: 0; border: 0; border-radius: 50%; background: none; color: var(--kit-ink); cursor: pointer; display: inline-flex; align-items: center; justify-content: center; flex: none; }
