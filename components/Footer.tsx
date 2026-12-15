@@ -12,9 +12,8 @@ export default function Footer({ contactEmail, feedbackHref, privacyHref = '/pri
       {dedication && <p>{dedication}</p>}
       {web && (
         <div className="kit-footer-tip">
-          <span className="kit-footer-cup" aria-hidden="true">☕</span>
           <p>{WORDING.footer}</p>
-          <KofiLink placement="footer" icon={false} />
+          <KofiLink placement="footer" />
         </div>
       )}
       <p>

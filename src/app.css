@@ -81,7 +81,8 @@ main > .kit-card, main > section { margin: 24px 0; }
 .kit-footer { background: var(--panel); }
 .kit-footer a, .kit-footer .kit-link-btn { color: var(--link-on-panel); }
 .kit-footer a:not(.kit-kofi), .kit-footer .kit-link-btn { background-image: none; padding-bottom: 0; text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 0.3em; }
-.kit-footer p { margin: 8px auto; }
+.kit-footer p { margin: 4px auto; }
+.kit-footer { padding: 12px 16px; font-size: .8125rem; line-height: 1.4; }
 /* Leave room so the fixed cookie bar never hides the footer */
 body:has(.kit-cookie) .kit-footer { padding-bottom: 160px; }
 
@@ -221,10 +222,10 @@ mark.term { background: var(--tert-saffron); color: var(--deep-cobalt); font-wei
 .teacher-note-panel textarea { width: 100%; box-sizing: border-box; font: inherit; }
 
 /* Footer tip box (PLAYBOOK section 5): line and button together */
-.kit-footer-tip { display: flex; flex-direction: column; align-items: center; gap: 6px; max-width: 30rem; margin: 12px auto; padding: 12px 16px; background: #fff; border: 2px solid var(--kit-accent); border-radius: var(--kit-radius); }
-.kit-footer-tip p { margin: 0; }
-.kit-footer-cup { font-size: 1.6rem; line-height: 1; }
-.kit-footer .kit-footer-tip a.kit-kofi { display: inline-flex; align-items: center; min-height: 44px; padding: 4px 16px; border-radius: 999px; background: #fff; color: var(--kit-ink, #0a1f44); border: 3px solid #A30876; font-weight: 700; text-decoration: none; }
+.kit-footer-tip { display: flex; flex-direction: column; align-items: center; gap: 4px; max-width: 40rem; margin: 6px auto; padding: 6px 10px; background: #fff; border: 2px solid var(--kit-accent); border-radius: var(--kit-radius); }
+@media (min-width: 640px) { .kit-footer-tip { flex-direction: row; justify-content: center; gap: 12px; text-align: left; } }
+.kit-footer-tip p { margin: 0; font-size: .8125rem; }
+.kit-footer .kit-footer-tip a.kit-kofi { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; padding: 2px 12px; font-size: .875rem; border-radius: 999px; background: #fff; color: var(--kit-ink, #0a1f44); border: 3px solid #A30876; font-weight: 700; text-decoration: none; }
 .kit-footer-tip .kit-kofi-label { text-decoration: none; }
 
 /* Header Ko-fi link: in the flow, top right, small */
