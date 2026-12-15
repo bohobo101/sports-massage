@@ -227,7 +227,7 @@ mark.term { background: var(--tert-saffron); color: var(--deep-cobalt); font-wei
 
 /* Header Ko-fi link: in the flow, top right, small */
 .header-tip-row { display: flex; justify-content: flex-end; margin: 8px 0 0; }
-.header-tip-row .kit-header-tip { color: var(--kit-accent); border-color: var(--kit-accent); }
+.header-tip-row .kit-header-tip { color: var(--kit-accent); border-color: #A30876; white-space: nowrap; }
 .kit-header-tip { display: inline-flex; align-items: center; justify-content: center; gap: 6px; width: fit-content; min-height: 44px; margin: 0; padding: 4px 12px; border: 2px solid #fff; border-radius: 999px; color: #fff; font-size: .9rem; text-decoration: none; }
 .kit-header-tip:hover { text-decoration: underline; }
 .kit-header-tip:focus-visible { outline: 3px solid var(--kit-focus); outline-offset: 0; box-shadow: 0 0 0 6px var(--kit-ink); }
