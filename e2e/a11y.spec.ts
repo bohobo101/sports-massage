@@ -33,11 +33,12 @@ for (const size of SIZES) {
 
     test('menu open: Feedback is inside it and the page still passes', async ({ page }) => {
       await page.goto('/');
-      const menu = page.getByRole('button', { name: 'Menu' });
+      // The button's name changes from Menu to Close when open, so find it by its control, not its name.
+      const menu = page.locator('button[aria-controls="kit-menu"]');
       await expect(menu).toHaveAttribute('aria-expanded', 'false');
       await menu.click();
       await expect(menu).toHaveAttribute('aria-expanded', 'true');
-      await expect(page.locator('#site-menu').getByRole('link', { name: 'Feedback' })).toBeVisible();
+      await expect(page.locator('#kit-menu').getByRole('link', { name: 'Feedback' })).toBeVisible();
       await check(page, `${size.name}-menu-open`);
       await page.keyboard.press('Escape');
       await expect(menu).toHaveAttribute('aria-expanded', 'false');
