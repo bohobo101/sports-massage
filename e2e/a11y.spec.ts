@@ -43,6 +43,23 @@ for (const size of SIZES) {
       await expect(menu).toHaveAttribute('aria-expanded', 'false');
     });
 
+    test('lesson list links are 44px tall', async ({ page }) => {
+      await page.goto('/lessons');
+      const heights = await page.locator('.lesson-list li > a').evaluateAll((els) => els.map((e) => e.getBoundingClientRect().height));
+      expect(Math.min(...heights)).toBeGreaterThanOrEqual(44);
+    });
+
+    test('report this fact opens, sends and passes', async ({ page }) => {
+      await page.goto('/'); await signIn(page);
+      await page.goto('/lessons/m1-l1-anatomical-position');
+      await page.getByRole('button', { name: /^Report this fact/ }).first().click();
+      await expect(page.getByRole('group', { name: 'What is wrong?' }).first()).toBeVisible();
+      await check(page, `${size.name}-report-fact`);
+      await page.getByRole('button', { name: 'Send report' }).click();
+      await expect(page.getByText('Becks will check this section')).toBeVisible();
+      await check(page, `${size.name}-report-fact-sent`);
+    });
+
     test('save a lesson and a section as favourites, then unsave', async ({ page }) => {
       await page.goto('/lessons');
       await page.getByRole('button', { name: /^Favourite, / }).first().click();

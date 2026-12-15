@@ -7,6 +7,7 @@ import { sectionKey } from '../lessons/favourites';
 import { recordQuiz, updateExplanation, useLearning, type Vote } from '../lessons/store';
 import type { Lesson, Question, Section } from '../lessons/types';
 import { APP_NAME } from '../config';
+import ReportFact from '../../components/ReportFact';
 import SupportCard from '../../components/SupportCard';
 import becks from '../../assets/becks.jpg';
 
@@ -29,7 +30,7 @@ export function LessonRoute() {
   return <LessonView lesson={lesson} />;
 }
 
-export const lessonTitle = (lesson: Lesson) => `${lesson.code} ${lesson.title} | ${APP_NAME}`;
+export const lessonTitle = (lesson: Lesson) => `${lesson.code} ${lesson.title}: ${APP_NAME}`;
 
 /** Small line glyphs inside pastel discs, in the spirit of the Open Peeps circles. Drawn for this app, so no licence applies. Decorative: the label says what they mean. */
 const ICON_PATHS = {
@@ -234,6 +235,7 @@ export function LessonView({ lesson }: { lesson: Lesson }) {
             </div>
           )}
           <ExplanationFeedback section={s} />
+          <ReportFact lesson={lesson} section={s} />
         </section>
       ))}
       <section className="lesson-section" aria-labelledby="check-h">

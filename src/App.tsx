@@ -37,19 +37,19 @@ function TeacherSlot({ path }: { path: string }) {
 
 /** Every page has a unique title (PLAYBOOK section 15). */
 export const ROUTES: Record<string, { title: string; Page: ComponentType }> = {
-  '/': { title: APP_NAME, Page: Home },
-  '/account': { title: `Your account | ${APP_NAME}`, Page: Account },
-  '/favourites': { title: `Favourites | ${APP_NAME}`, Page: Favourites },
-  '/feedback': { title: `Send feedback | ${APP_NAME}`, Page: Feedback },
-  '/lessons': { title: `Lessons | ${APP_NAME}`, Page: Lessons },
-  '/practise': { title: `Practise | ${APP_NAME}`, Page: Practise },
-  '/review': { title: `Questions to revisit | ${APP_NAME}`, Page: Review },
-  '/muscle-cards': { title: `Muscle cards | ${APP_NAME}`, Page: MuscleCards },
-  '/mnemonics': { title: `Mnemonic bank | ${APP_NAME}`, Page: Mnemonics },
-  '/privacy': { title: `Privacy notice | ${APP_NAME}`, Page: Privacy },
-  '/settings': { title: `Settings | ${APP_NAME}`, Page: Settings },
+  '/': { title: `Home: ${APP_NAME}`, Page: Home },
+  '/account': { title: `Your account: ${APP_NAME}`, Page: Account },
+  '/favourites': { title: `Favourites: ${APP_NAME}`, Page: Favourites },
+  '/feedback': { title: `Send feedback: ${APP_NAME}`, Page: Feedback },
+  '/lessons': { title: `Lessons: ${APP_NAME}`, Page: Lessons },
+  '/practise': { title: `Practise: ${APP_NAME}`, Page: Practise },
+  '/review': { title: `Questions to revisit: ${APP_NAME}`, Page: Review },
+  '/muscle-cards': { title: `Muscle cards: ${APP_NAME}`, Page: MuscleCards },
+  '/mnemonics': { title: `Mnemonic bank: ${APP_NAME}`, Page: Mnemonics },
+  '/privacy': { title: `Privacy notice: ${APP_NAME}`, Page: Privacy },
+  '/settings': { title: `Settings: ${APP_NAME}`, Page: Settings },
 };
-const NOT_FOUND = { title: `Page not found | ${APP_NAME}`, Page: NotFound };
+const NOT_FOUND = { title: `Page not found: ${APP_NAME}`, Page: NotFound };
 
 /** /lessons/<id> routes: one page component, a title from the lesson itself. */
 function lessonRoute(path: string): { title: string; Page: ComponentType } | undefined {

@@ -41,14 +41,14 @@ describe('app shell', () => {
     expect(screen.getByRole('link', { name: /^Continue: 1\.2 / }).getAttribute('href')).toBe('/lessons/m1-l2-directional-terms');
     expect(screen.getByText(/Lessons passed: 1 of \d+/)).toBeTruthy();
     await act(async () => navigate('/practise'));
-    expect(document.title).toBe('Practise | Sports Massage Anatomy');
+    expect(document.title).toBe('Practise: Sports Massage Anatomy');
     expect(screen.getByRole('link', { name: 'Muscle cards' })).toBeTruthy();
   });
 
   it('gives every page its own title and moves focus to the h1', async () => {
     render(<App />);
     await act(async () => navigate('/privacy'));
-    expect(document.title).toBe('Privacy notice | Sports Massage Anatomy');
+    expect(document.title).toBe('Privacy notice: Sports Massage Anatomy');
     expect(document.activeElement?.textContent).toBe('Privacy notice');
     await act(async () => navigate('/nowhere'));
     expect(screen.getByRole('heading', { level: 1, name: 'Page not found' })).toBeTruthy();
