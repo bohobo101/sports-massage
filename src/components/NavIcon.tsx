@@ -9,7 +9,7 @@ const PATHS = {
 export default function NavIcon({ name }: { name: keyof typeof PATHS }) {
   return (
     <svg className="kit-icon nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-      <path d={PATHS[name]} fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" />
+      <path d={PATHS[name]} fill="none" stroke="currentColor" strokeWidth="1.1" strokeLinecap="round" strokeLinejoin="round" />
     </svg>
   );
 }
