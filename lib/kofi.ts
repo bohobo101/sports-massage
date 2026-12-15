@@ -93,7 +93,8 @@ export function startActiveTimer(): () => void {
 /** Wording. The ☕ and 😔 are decorative: render them with aria-hidden. */
 export const WORDING = {
   heading: 'Psst, do you like this app?',
-  cardBody: 'This web app is free with no ads. If you like it, a £3 tip on Ko-fi helps cover the running costs.',
+  /** Signed note in Becks' voice (B3x, 15 Dec): same as supportNote, so "I" is Becks here. */
+  cardBody: 'Hey there, I’m Becks. This app is free with no ads, so if you like it, a £3 tip helps me cover the running costs. ❤',
   /** Static Support section only: B3x's signed note, the one place "I" means Becks (PLAYBOOK section 4.1). */
   supportNote: 'Hey there, I’m Becks. This app is free with no ads, so if you like it, a £3 tip helps me cover the running costs. ❤',
   footer: 'Free with no ads, in this economy!? Please help Becks keep it free by leaving a tip.',
