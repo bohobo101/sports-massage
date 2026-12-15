@@ -33,14 +33,32 @@ for (const size of SIZES) {
 
     test('menu open: Feedback is inside it and the page still passes', async ({ page }) => {
       await page.goto('/');
-      const menu = page.getByRole('button', { name: 'Menu' });
+      // The button's name changes from Menu to Close when open, so find it by its control, not its name.
+      const menu = page.locator('button[aria-controls="kit-menu"]');
       await expect(menu).toHaveAttribute('aria-expanded', 'false');
       await menu.click();
       await expect(menu).toHaveAttribute('aria-expanded', 'true');
-      await expect(page.locator('#site-menu').getByRole('link', { name: 'Feedback' })).toBeVisible();
+      await expect(page.locator('#kit-menu').getByRole('link', { name: 'Feedback' })).toBeVisible();
       await check(page, `${size.name}-menu-open`);
       await page.keyboard.press('Escape');
       await expect(menu).toHaveAttribute('aria-expanded', 'false');
+    });
+
+    test('lesson list links are 44px tall', async ({ page }) => {
+      await page.goto('/lessons');
+      const heights = await page.locator('.lesson-list li > a').evaluateAll((els) => els.map((e) => e.getBoundingClientRect().height));
+      expect(Math.min(...heights)).toBeGreaterThanOrEqual(44);
+    });
+
+    test('report this fact opens, sends and passes', async ({ page }) => {
+      await page.goto('/'); await signIn(page);
+      await page.goto('/lessons/m1-l1-anatomical-position');
+      await page.getByRole('button', { name: /^Report this fact/ }).first().click();
+      await expect(page.getByRole('group', { name: 'What is wrong?' }).first()).toBeVisible();
+      await check(page, `${size.name}-report-fact`);
+      await page.getByRole('button', { name: 'Send report' }).click();
+      await expect(page.getByText('Becks will check this section')).toBeVisible();
+      await check(page, `${size.name}-report-fact-sent`);
     });
 
     test('save a lesson and a section as favourites, then unsave', async ({ page }) => {

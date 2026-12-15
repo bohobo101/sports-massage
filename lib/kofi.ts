@@ -17,6 +17,24 @@ export const KOFI_PAGE = 'https://ko-fi.com/afterdarkdesigns';
 export const kofiUrl = (ref: string, base = KOFI_PAGE): string =>
   `${base}${base.includes('?') ? '&' : '?'}ref=${encodeURIComponent(ref)}`;
 
+
+/**
+ * Click counting without cookies or custom events (PLAYBOOK section 5.10).
+ * Every Ko-fi link points at a tiny page in the app, `/tip/<spot>`. The page forwards to Ko-fi
+ * (with `?ref=<spot>`) after a short pause, and Cloudflare Web Analytics counts it as a page view,
+ * so each spot's clicks show up per path. Web only.
+ */
+export const TIP_SPOTS = ['card', 'footer', 'pill', 'support', 'menu'] as const;
+export type TipSpot = (typeof TIP_SPOTS)[number];
+export const tipPath = (spot: TipSpot): string => `/tip/${spot}`;
+/** Gives the spot for a path such as `/tip/card` or `/tip/card/`, or null when it is not a tip page. */
+export function tipSpotFromPath(pathname: string): TipSpot | null {
+  const m = /^\/tip\/([a-z]+)\/?$/.exec(pathname);
+  return m && (TIP_SPOTS as readonly string[]).includes(m[1]) ? (m[1] as TipSpot) : null;
+}
+/** Long enough for the Cloudflare beacon to send the page view before the browser leaves. */
+export const REDIRECT_DELAY_MS = 600;
+
 export const RULES = { minActions: 3, activeMinutes: 15, gapDays: 14, maxShows: 5, silenceAfterClickDays: 60 } as const;
 const DAY = 86_400_000;
 
@@ -74,14 +92,18 @@ export function startActiveTimer(): () => void {
 
 /** Wording. The ☕ and 😔 are decorative: render them with aria-hidden. */
 export const WORDING = {
-  heading: 'Psst, do you like this app?',
-  cardBody: 'This web app is free with no ads. If you like it, a £3 tip on Ko-fi helps cover the running costs.',
+  heading: 'I hope you’re finding this app useful',
+  /** Signed note in Becks' voice (B3x, 15 Dec): same as supportNote, so "I" is Becks here. */
+  cardBody: 'Hey there, I’m Becks. This app is free with no ads, so if you like it, a £3 tip helps Becks cover the running costs. ❤',
   /** Static Support section only: B3x's signed note, the one place "I" means Becks (PLAYBOOK section 4.1). */
-  supportNote: 'Hey there, I’m Becks. This app is free with no ads, so if you like it, a £3 tip helps me cover the running costs. ❤',
+  supportNote: 'Hey there, I’m Becks. This app is free with no ads, so if you like it, a £3 tip helps Becks cover the running costs. ❤',
   footer: 'Free with no ads, in this economy!? Please help Becks keep it free by leaving a tip.',
   footerLink: 'Treat Becks to a cup of tea',
   cardButton: 'Treat Becks to a cup of tea',
   dismiss: 'I can’t afford it right now',
   donated: 'I’ve already donated',
   newTab: ' (opens Ko-fi in a new tab)',
+  /** SUGGESTION ONLY, B3x to approve or reword: shown for a moment on the /tip pages. */
+  redirecting: 'Taking you to Ko-fi.',
+  redirectFallback: 'Open Ko-fi',
 } as const;
