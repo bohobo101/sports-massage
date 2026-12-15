@@ -38,7 +38,7 @@ for (const size of SIZES) {
       await expect(menu).toHaveAttribute('aria-expanded', 'false');
       await menu.click();
       await expect(menu).toHaveAttribute('aria-expanded', 'true');
-      await expect(page.locator('#site-menu').getByRole('link', { name: 'Feedback' })).toBeVisible();
+      await expect(page.locator('#kit-menu').getByRole('link', { name: 'Feedback' })).toBeVisible();
       await check(page, `${size.name}-menu-open`);
       await page.keyboard.press('Escape');
       await expect(menu).toHaveAttribute('aria-expanded', 'false');
