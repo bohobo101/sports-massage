@@ -8,8 +8,8 @@ export default function FavouriteToggle({ kind, id, label }: { kind: FavouriteKi
     <button type="button" className="fav-toggle" aria-pressed={on} aria-label={`Favourite, ${label}`}
       onClick={() => toggleFavourite(kind, id)}>
       <svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true" focusable="false">
-        <path d="M12 21s-7.5-4.6-9.5-9.1C1 9 2.6 6 5.6 6c1.8 0 3.1 1 3.9 2.2C10.3 7 11.6 6 13.4 6c3 0 4.6 3 3.1 5.9C18.5 16.4 12 21 12 21z"
-          fill={on ? 'currentColor' : 'none'} stroke="currentColor" strokeWidth="2" strokeLinejoin="round" />
+        <path d="M12.4 20.6C9.6 18.3 4.6 14.9 4.3 10.1C4.1 7.2 6.2 4.9 8.7 5C10.2 5.1 11.4 5.9 12.2 7.2C13 5.8 14.4 4.7 16.1 4.8C18.7 4.9 20.2 7.1 19.9 9.9C19.4 14.6 14.9 18.1 12.4 20.6Z"
+          fill={on ? 'currentColor' : 'none'} stroke="currentColor" strokeWidth="2" strokeLinejoin="round" strokeLinecap="round" />
       </svg>
     </button>
   );
