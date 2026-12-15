@@ -94,9 +94,9 @@ export function startActiveTimer(): () => void {
 export const WORDING = {
   heading: 'Psst, do you like this app?',
   /** Signed note in Becks' voice (B3x, 15 Dec): same as supportNote, so "I" is Becks here. */
-  cardBody: 'Hey there, I’m Becks. This app is free with no ads, so if you like it, a £3 tip helps me cover the running costs. ❤',
+  cardBody: 'Hey there, I’m Becks. This app is free with no ads, so if you like it, a £3 tip helps Becks cover the running costs. ❤',
   /** Static Support section only: B3x's signed note, the one place "I" means Becks (PLAYBOOK section 4.1). */
-  supportNote: 'Hey there, I’m Becks. This app is free with no ads, so if you like it, a £3 tip helps me cover the running costs. ❤',
+  supportNote: 'Hey there, I’m Becks. This app is free with no ads, so if you like it, a £3 tip helps Becks cover the running costs. ❤',
   footer: 'Free with no ads, in this economy!? Please help Becks keep it free by leaving a tip.',
   footerLink: 'Treat Becks to a cup of tea',
   cardButton: 'Treat Becks to a cup of tea',
