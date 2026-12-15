@@ -13,6 +13,7 @@ import Account from './pages/Account';
 import Feedback from './pages/Feedback';
 import Lessons from './pages/Lessons';
 import Review from './pages/Review';
+import Practise from './pages/Practise';
 import MuscleCards from './pages/MuscleCards';
 import Mnemonics from './pages/Mnemonics';
 import { LessonRoute, lessonTitle } from './pages/Lesson';
@@ -37,6 +38,7 @@ export const ROUTES: Record<string, { title: string; Page: ComponentType }> = {
   '/account': { title: `Your account | ${APP_NAME}`, Page: Account },
   '/feedback': { title: `Send feedback | ${APP_NAME}`, Page: Feedback },
   '/lessons': { title: `Lessons | ${APP_NAME}`, Page: Lessons },
+  '/practise': { title: `Practise | ${APP_NAME}`, Page: Practise },
   '/review': { title: `Questions to revisit | ${APP_NAME}`, Page: Review },
   '/muscle-cards': { title: `Muscle cards | ${APP_NAME}`, Page: MuscleCards },
   '/mnemonics': { title: `Mnemonic bank | ${APP_NAME}`, Page: Mnemonics },
@@ -51,12 +53,13 @@ function lessonRoute(path: string): { title: string; Page: ComponentType } | und
   const lesson = lessonById(path.slice('/lessons/'.length));
   return lesson ? { title: lessonTitle(lesson), Page: LessonRoute } : undefined;
 }
-const NAV = [['/', 'Home'], ['/lessons', 'Lessons'], ['/settings', 'Settings'], ['/feedback', 'Feedback'], ['/account', 'Account']] as const;
+const NAV = [['/', 'Home'], ['/lessons', 'Lessons'], ['/practise', 'Practise'], ['/settings', 'Settings'], ['/feedback', 'Feedback'], ['/account', 'Account']] as const;
 
 /** Simple line icons beside each menu item. Decorative: the text label carries the meaning. */
 const ICON_PATHS: Record<string, string[]> = {
   '/': ['M3 11l9-8 9 8v9h-6v-6H9v6H3z'],
   '/lessons': ['M5 3h13a1 1 0 0 1 1 1v15H6a1 1 0 0 0-1 1V3z', 'M9 7h6', 'M9 11h6'],
+  '/practise': ['M4 12l5 5L20 6'],
   '/settings': ['M4 6h16', 'M4 12h16', 'M4 18h16'],
   '/feedback': ['M4 5h16v11H9l-5 4z'],
   '/account': ['M4 21c0-4 3.6-6 8-6s8 2 8 6'],

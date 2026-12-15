@@ -14,11 +14,11 @@ const KINDS: { id: FeedbackKind; label: string; hint: string }[] = [
 
 /**
  * Feedback form (PLAYBOOK section 6). Sign-in required, to stop bot spam.
- * Without `uid` it shows the intro and a Sign in link. `send` writes to Firestore `feedback/`
+ * Without `uid` it shows the intro, a Sign in link and, if given, an email link for people who would rather not sign in. `send` writes to Firestore `feedback/`
  * (templates/firestore.rules checks the uid matches the signed-in person).
  */
-export default function FeedbackForm({ send, uid, signInHref = '/account' }:
-  { send: (d: FeedbackData) => Promise<void>; uid?: string | null; signInHref?: string }) {
+export default function FeedbackForm({ send, uid, signInHref = '/account', contactEmail }:
+  { send: (d: FeedbackData) => Promise<void>; uid?: string | null; signInHref?: string; contactEmail?: string }) {
   const id = useId();
   const [kind, setKind] = useState<FeedbackKind>('fix');
   const [message, setMessage] = useState('');
@@ -42,6 +42,7 @@ export default function FeedbackForm({ send, uid, signInHref = '/account' }:
       {intro}
       <p>Please sign in to send a message, so Becks knows who to thank or reply to.</p>
       <a className="kit-btn kit-primary" href={signInHref}>Sign in</a>
+      {contactEmail && <p>Rather not sign in? Email Becks at <a href={`mailto:${contactEmail}`}>{contactEmail}</a></p>}
     </div>
   );
 
