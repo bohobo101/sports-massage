@@ -2,6 +2,7 @@ import { lessonById } from '../lessons';
 import { sectionKey, useFavourites } from '../lessons/favourites';
 import { LESSONS } from '../lessons';
 import FavouriteToggle from '../components/FavouriteToggle';
+import EmptyState from '../../components/EmptyState';
 
 /** Suggested copy, for B3x to rewrite or approve. */
 export default function Favourites() {
@@ -16,7 +17,7 @@ export default function Favourites() {
     <>
       <h1>Favourites</h1>
       <p className="lead">Lessons and sections you've saved. Saved on this device.</p>
-      {empty && <p className="kit-card" role="status">Nothing saved yet. Tap the heart on any lesson or section.</p>}
+      {empty && <EmptyState title="Nothing saved yet">Tap the heart on any lesson or section.</EmptyState>}
       {lessons.length > 0 && (
         <section className="lesson-section" aria-labelledby="fav-lessons-h">
           <h2 id="fav-lessons-h">Saved lessons</h2>
