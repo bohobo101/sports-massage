@@ -29,3 +29,10 @@ How the app avoids the fails
 - Tissue colours are used for lines and swatches only; their legend text is always Deep Cobalt
 - Secondary and tertiary colours are for states only: term highlight (saffron), progress fill (plum), lesson type discs (saffron for memory aid, plum for couch). Saffron is never used as text on cream.
 - Several claimed ratios were a little high, so the measured figures above replace them
+
+
+## Topaz and pearl (15 Dec 2026, approved by B3x)
+Pearl page `#F7F4EC`, ink `#0E2A33` (13.7:1 on pearl), card body gradient pearl to lilac `#EEE8F6` (ink 12.5:1, links 7.6:1), tint `#DCEBEA`.
+Header, home drop and bottom bar: indigo `#34379C` to teal `#006179` (white 9.84:1 at the indigo end, 7.03:1 at the teal end; selected tab uses a 30 per cent black overlay, 10.7:1 or more).
+Button and switch teal `#006179` (white 7.03:1). Links `#004E60` (8.46:1 on pearl, 7.75:1 on lilac). Terracotta `#7A3B1E` replaces plum for progress and states (7.7:1 on pearl, 8.5:1 white on it).
+Card top band `#8E93EC` to `#3FB3C9` is decorative, with no text on it. Bright teals cannot carry 7:1 as text, so buttons and links use two shades of the same teal.

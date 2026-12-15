@@ -1,18 +1,20 @@
 /* Sports massage palette and layout. Every text pair is at least 7:1 (WCAG AAA). */
 :root {
   /* "Chinoiserie Clinical" palette. Contrast checked 8 Dec 2026 (see docs/PALETTE.md); axe-core checks every page */
-  --glaze-cream: #FDFBF7; --deep-cobalt: #0A2A5E; --midnight-blue: #1D4E89; --parchment: #EAE3D2;
+  --glaze-cream: #FFFFFF; --deep-cobalt: #0E2A33; --midnight-blue: #006179; --parchment: #DCEBEA;
   --tissue-artery: #8B1A1A; --tissue-vein: #005F73; --tissue-nerve: #5C4500; --tissue-lymph: #2E4A27; --tissue-bone: #4A453E;
-  --warm-low-glare: #FAF0DC;
+  --warm-low-glare: #F7F4EC;
   /* Secondary and tertiary, used only for states: term highlight, progress, lesson type icons. Never for body text. */
-  --sec-plum: #6B2D5C;      /* 9.4:1 on Glaze Cream, 7.6:1 on Parchment, 9.7:1 white on plum */
+  --sec-plum: #7A3B1E;      /* terracotta: 7.7:1 on pearl, 8.5:1 white on it */
   --tert-saffron: #F2C14E;  /* Cobalt ink on saffron 8.3:1. Saffron itself is a fill, never text on cream (1.6:1) */
   --progress-fill: var(--sec-plum);
-  --kit-tint: var(--parchment); --kit-ink: var(--deep-cobalt); --kit-bg: var(--warm-low-glare); --kit-accent: var(--midnight-blue); --kit-line: #8C8270;
+  --kit-tint: var(--parchment); --kit-ink: var(--deep-cobalt); --kit-bg: var(--warm-low-glare); --kit-accent: #004E60; --kit-line: #5E7D83;
   --kit-error: var(--tissue-artery); --kit-focus: #ffdd00;
-  --brand: var(--deep-cobalt); --panel: var(--parchment);
+  --brand: #006179; --panel: #F7F4EC;
+  /* Topaz and pearl (PALETTE.md): header and bottom bar gradient, button teal, card band */
+  --topaz-from: #34379C; --topaz-to: #006179; --band-from: #8E93EC; --band-to: #3FB3C9;
   /* Midnight blue is under 7:1 on parchment, so links on parchment use deep cobalt */
-  --link-on-panel: var(--deep-cobalt);
+  --link-on-panel: #004E60;
   /* Lexend for reading text, Source Serif 4 for headings (both bundled, so the same on every device) */
   --kit-body: "Lexend", Arial, sans-serif;
   --kit-display: "Source Serif 4", Georgia, serif;
@@ -234,3 +236,55 @@ mark.term { background: var(--tert-saffron); color: var(--deep-cobalt); font-wei
 
 /* Phones: the header tip is a full-width pill, and the footer tip button centres its text. */
 @media (max-width: 640px) { .kit-header-tip { width: 100%; margin-left: 0; justify-content: center; text-align: center; } .kit-footer .kit-footer-tip a.kit-kofi { width: 100%; justify-content: center; text-align: center; white-space: normal; } }
+
+/* Topaz and pearl look (PALETTE.md). Header and bottom bar: indigo to teal, white text 7.03:1 or better along the gradient. */
+.site-header { background: linear-gradient(135deg, var(--topaz-from) 0%, var(--topaz-to) 100%); }
+.home-drop { background: linear-gradient(135deg, var(--topaz-from) 0%, var(--topaz-to) 100%); }
+.kit-btn.kit-primary { background: #006179; color: #fff; }
+.switch[aria-checked=true] .switch-track, .view-toggle button[aria-pressed=true] { background: #006179; border-color: #006179; }
+/* Sections: light gradient body, soft shadow, no border, decorative band on top (no text on it) */
+main .kit-card, main section.kit-card {
+  border: 0; border-radius: 12px; overflow: hidden; padding-top: 24px;
+  background: linear-gradient(90deg, var(--band-from) 0%, var(--band-to) 100%) top / 100% 8px no-repeat,
+              linear-gradient(160deg, #F7F4EC 0%, #EEE8F6 100%);
+  box-shadow: 0 2px 8px rgba(74, 40, 120, 0.12);
+}
+/* Slim header: logo, name and Menu. Tab bar fixed to the bottom on phones, inline links on wide screens. */
+.site-header.tabs .header-inner { flex-wrap: nowrap; justify-content: space-between; gap: 12px; padding-top: 4px; padding-bottom: 4px; }
+.site-logo { width: 32px; height: 32px; margin-right: 10px; flex: none; }
+.site-header.tabs .site-name { font-size: 1.1rem; min-width: 0; }
+.menu-wrap { position: relative; flex: none; }
+.menu-btn { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 4px 16px; border: 2px solid #fff; border-radius: 999px; background: transparent; color: #fff; font: inherit; font-weight: 700; cursor: pointer; }
+.menu-btn:focus-visible, .site-header nav a:focus-visible, .menu-card a:focus-visible { outline: 3px solid var(--kit-focus); outline-offset: -3px; box-shadow: 0 0 0 6px var(--kit-ink); }
+.menu-card { position: absolute; right: 0; top: calc(100% + 8px); z-index: 40; width: min(340px, calc(100vw - 32px)); padding: 8px; background: #fff; color: var(--kit-ink); border-radius: 16px; box-shadow: 0 8px 28px rgba(14, 42, 51, 0.22); }
+.menu-card[hidden] { display: none; }
+.menu-card ul { list-style: none; margin: 0; padding: 0; display: block; }
+.menu-card a { display: flex; align-items: center; min-height: 52px; width: 100%; padding: 0 12px; border-radius: 12px; color: #004E60; font-size: 1.125rem; }
+.menu-card a:hover { background: #E6F0F2; }
+.menu-card .nav-icon { margin-right: 12px; }
+.menu-card .menu-extras { display: flex; flex-direction: column; gap: 12px; margin-top: 4px; padding-top: 8px; border-top: 1px solid #B9CDD2; }
+.menu-card .kit-header-tip { color: #004E60; border-color: #004E60; font-size: .875rem; padding: 4px 10px; white-space: nowrap; margin-left: 0; width: 100%; justify-content: center; }
+.menu-card .kit-btn { color: #004E60; border-color: #004E60; background: #fff; width: 100%; }
+body { padding-bottom: 76px; }
+.site-header.tabs nav { position: fixed; left: 0; right: 0; bottom: 0; z-index: 30; margin: 0; background: linear-gradient(90deg, var(--topaz-from) 0%, var(--topaz-to) 100%); border-top: 1px solid rgba(255,255,255,.5); padding-bottom: env(safe-area-inset-bottom); }
+.site-header.tabs nav ul { display: grid; grid-template-columns: repeat(5, 1fr); gap: 0; }
+.site-header.tabs nav li { min-width: 0; }
+.site-header.tabs nav a { flex-direction: column; justify-content: center; gap: 2px; width: 100%; min-height: 64px; padding: 6px 2px; font-size: .8125rem; text-align: center; text-decoration: none; border-top: 4px solid transparent; }
+.site-header.tabs nav a .nav-icon { margin: 0; width: 24px; height: 24px; }
+.site-header.tabs nav a[aria-current=page] { font-weight: 700; background: rgba(0,0,0,.3); border-top-color: #fff; text-decoration: underline; text-decoration-thickness: 2px; }
+@media (min-width: 900px) {
+  body { padding-bottom: 0; }
+  .site-header.tabs .header-inner { justify-content: flex-start; }
+  .site-header.tabs nav { position: static; background: none; border: 0; margin-left: auto; padding: 0; }
+  .site-header.tabs nav ul { display: flex; flex-wrap: wrap; gap: 0 16px; }
+  .site-header.tabs nav a { flex-direction: row; width: auto; min-height: 44px; padding: 0 6px; gap: 6px; font-size: 1rem; border-top: 0; text-decoration: underline; }
+  .site-header.tabs nav a .nav-icon { width: 20px; height: 20px; }
+  .site-header.tabs nav a[aria-current=page] { background: none; border-top: 0; text-decoration-thickness: 3px; }
+  .menu-card .menu-extras { flex-direction: row; }
+}
+@media (forced-colors: active) {
+  .site-header, .home-drop, .site-header.tabs nav { background: Canvas; }
+  main .kit-card { background: Canvas; box-shadow: none; border: 1px solid CanvasText; }
+  .menu-btn { border-color: ButtonText; } .menu-card { border: 1px solid CanvasText; box-shadow: none; }
+}
+.menu-card .kit-header-tip-full { display: none; }

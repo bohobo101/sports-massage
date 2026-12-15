@@ -80,6 +80,9 @@ export default function App() {
   const route = ROUTES[path] ?? lessonRoute(path) ?? NOT_FOUND;
   const main = useRef<HTMLElement>(null);
   const first = useRef(true);
+  const [menuOpen, setMenuOpen] = useState(false);
+  useEffect(() => { setMenuOpen(false); }, [path]);
+  useEffect(() => { const k = (e: KeyboardEvent) => { if (e.key === 'Escape') setMenuOpen(false); }; document.addEventListener('keydown', k); return () => document.removeEventListener('keydown', k); }, []);
 
   useEffect(() => {
     document.addEventListener('click', onLinkClick);
@@ -101,25 +104,35 @@ export default function App() {
     <AuthProvider>
       <a className="skip-link" href="#main">Skip to main content</a>
       <UpdateBanner appName={APP_NAME} />
-      <header className="site-header">
+      <header className="site-header compact tabs">
         <div className="wrap header-inner">
-          {path !== '/' && <a className="site-name" href="/">{APP_NAME}</a>}
+          <a className="site-name" href="/"><img className="site-logo" src="/logo-white.png" alt="" width="32" height="32" />{APP_NAME}</a>
           <nav aria-label="Main">
             <ul>
-              {NAV.map(([href, label]) => (
+              {NAV.filter(([href]) => href !== '/feedback').map(([href, label]) => (
                 <li key={href}><a href={href} aria-current={path === href ? 'page' : undefined}><NavIcon href={href} />{label}</a></li>
               ))}
             </ul>
           </nav>
-          <InstallButton />
-          <HeaderTip />
+          <div className="menu-wrap">
+            <button type="button" className="menu-btn" aria-expanded={menuOpen} aria-controls="site-menu" onClick={() => setMenuOpen((o) => !o)}>
+              <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round"><path d="M4 6h16" /><path d="M4 12h16" /><path d="M4 18h16" /></svg>
+              <span>Menu</span>
+            </button>
+            <div id="site-menu" className="menu-card" hidden={!menuOpen}>
+              <ul>
+                <li><a href="/feedback" aria-current={path === '/feedback' ? 'page' : undefined}><NavIcon href="/feedback" />Feedback</a></li>
+              </ul>
+              <div className="menu-extras"><InstallButton /><HeaderTip /></div>
+            </div>
+          </div>
         </div>
       </header>
       <main id="main" ref={main} tabIndex={-1} className="wrap">
         <Page key={path} />
       </main>
       <TeacherSlot path={path} />
-      <Footer contactEmail={CONTACT_EMAIL || undefined} iosHint={isIos()} dedication="This app is dedicated to my sports massage anatomy teacher, the inimitable oracle of anatomy, Alice Grayson" />
+      <Footer feedbackHref="/feedback" contactEmail={CONTACT_EMAIL || undefined} iosHint={isIos()} dedication="This app is dedicated to my sports massage anatomy teacher, the inimitable oracle of anatomy, Alice Grayson" />
     </AuthProvider>
   );
 }
