@@ -23,13 +23,13 @@ export default function DeleteAccount({ onDelete, needsPassword, showHeading = t
     if (typed.trim().toLowerCase() !== CONFIRM_WORD) { setError(`Type ${CONFIRM_WORD} to confirm`); return; }
     if (needsPassword && !password) { setError('Enter your password'); return; }
     setBusy(true); setError('');
-    try { await onDelete(needsPassword ? password : undefined); } catch (e) { setError(`Your account could not be deleted. ${explainError(e)}`); setBusy(false); }
+    try { await onDelete(needsPassword ? password : undefined); } catch (e) { setError(`Your account couldn’t be deleted. ${explainError(e)}`); setBusy(false); }
   };
 
   return (
     <section className="kit-card kit-danger-zone" aria-labelledby={showHeading ? `${id}-h` : undefined} aria-label={showHeading ? undefined : 'Delete your account'}>
       {showHeading && <h3 id={`${id}-h`}>Delete your account</h3>}
-      <p className="kit-warning"><strong>This cannot be undone.</strong> Your account and all your saved progress will be deleted from every device.</p>
+      <p className="kit-warning"><strong>This can’t be undone.</strong> Your account and all your saved progress will be deleted from every device.</p>
       <div className="kit-field">
         <label htmlFor={`${id}-word`}>Type <strong>{CONFIRM_WORD}</strong> to confirm</label>
         <input id={`${id}-word`} autoComplete="off" autoCapitalize="off" spellCheck={false} value={typed} onChange={(e) => setTyped(e.target.value)} />

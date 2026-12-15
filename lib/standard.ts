@@ -16,7 +16,7 @@ export const STANDARD = {
     body: 'Your progress is only on this device. Create a free account to keep it safe and use it on all your devices.',
     action: 'Create an account',
     dismiss: 'Not now',
-    accountLine: 'You do not need an account to learn. Sign in to keep your progress safe and use it on all your devices.',
+    accountLine: 'You don’t need an account to learn. Sign in to keep your progress safe and use it on all your devices.',
     accountLink: 'Sign in or create an account',
     toCreate: 'I’m new here, create an account',
     toSignIn: 'I already have an account',
@@ -26,16 +26,16 @@ export const STANDARD = {
   deleteAccount: {
     open: 'Delete my account',
     heading: 'Delete your account',
-    warning: 'This cannot be undone.',
+    warning: 'This can’t be undone.',
     detail: 'Your account and all your saved progress will be deleted from every device.',
     cancel: 'Cancel',
     busy: 'Deleting, please wait',
     typeToConfirm: 'to confirm',
   },
   /** SUGGESTION. */
-  notFound: { title: 'Page not found', body: 'That page does not exist, or it has moved.', action: 'Go to the home page' },
+  notFound: { title: 'Page not found', body: 'That page doesn’t exist, or it’s moved.', action: 'Go to the home page' },
   /** SUGGESTION. */
-  offline: { title: 'You are offline', body: 'This page needs a connection. Pages you have already opened still work.', action: 'Try again' },
+  offline: { title: 'You’re offline', body: 'This page needs a connection. Pages you’ve already opened still work.', action: 'Try again' },
 } as const;
 
 /** One page title format in every app (B3x, 15 Dec): page name, a colon, then the app name. */

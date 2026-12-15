@@ -137,7 +137,7 @@ describe('lesson pages', () => {
     const sectionId = lessonById(LESSONS[0].id)!.sections[0].id;
     fireEvent.click(screen.getAllByRole('button', { name: /Not helpful/ })[0]);
     expect(readLearning().explanations[sectionId].vote).toBe('down');
-    fireEvent.change(screen.getByLabelText('Tell us why it did not help (optional)'), { target: { value: 'Too long' } });
+    fireEvent.change(screen.getByLabelText('Tell us why it didn’t help (optional)'), { target: { value: 'Too long' } });
     fireEvent.click(screen.getByRole('button', { name: 'Save note' }));
     expect(readLearning().explanations[sectionId].why).toBe('Too long');
   });

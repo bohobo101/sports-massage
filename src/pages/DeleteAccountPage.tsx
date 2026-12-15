@@ -26,7 +26,7 @@ export default function DeleteAccountPage() {
       </div>
       {CONTACT_EMAIL && (
         <div className="kit-card">
-          <h2>Cannot sign in?</h2>
+          <h2>Can’t sign in?</h2>
           <p>Email <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a> and we will delete your account for you.</p>
         </div>
       )}

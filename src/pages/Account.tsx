@@ -106,7 +106,7 @@ function SignIn() {
     <>
       <h1>{mode === 'create' ? 'Create an account' : 'Sign in'}</h1>
       <p>{STANDARD.savePrompt.accountLine}</p>
-      {!configured && <p className="kit-warning">Sign-in is not set up yet, so these buttons will not work for now.</p>}
+      {!configured && <p className="kit-warning">Sign-in isn’t set up yet, so these buttons won’t work for now.</p>}
       {linkNeedsEmail && <p className="kit-warning">To finish signing in, enter the email address the link was sent to, then choose ‘Email me a sign-in link’.</p>}
       {error && !error.field && <p className="kit-error" role="alert">{error.text}</p>}
 
