@@ -83,7 +83,7 @@ export default function Settings() {
 
       <section aria-labelledby="preview-h">
         <h2 id="preview-h">Preview</h2>
-        <p>A simplified diagram so you can try your settings. It is not drawn to scale</p>
+        <p>A simplified diagram so you can try your settings. It isn’t drawn to scale</p>
         <BodyMap />
       </section>
     </>

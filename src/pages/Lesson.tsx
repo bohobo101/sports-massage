@@ -77,7 +77,7 @@ function ExplanationFeedback({ section }: { section: Section }) {
 
       {saved.vote === 'down' && (
         <form className="why-note" onSubmit={saveNote}>
-          <label htmlFor={`${section.id}-why`}>Tell us why it did not help (optional)</label>
+          <label htmlFor={`${section.id}-why`}>Tell us why it didn’t help (optional)</label>
           <textarea id={`${section.id}-why`} rows={3} value={note} maxLength={500}
             onChange={(e) => { setNote(e.target.value); setNoteSaved(false); }} />
           <button type="submit" className="vote-btn">Save note</button>
