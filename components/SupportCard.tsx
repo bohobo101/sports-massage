@@ -38,7 +38,7 @@ export default function SupportCard({ actionsDone, placement, photoSrc, blocked 
           <span aria-hidden="true">☕</span> {WORDING.cardButton}<span className="kit-ext" aria-hidden="true"> ↗</span><span className="kit-sr-only">{WORDING.newTab}</span>
         </a>
         <button type="button" className="kit-link-btn" onClick={() => hide(false)}><span aria-hidden="true">😔</span> {WORDING.dismiss}</button>
-        <button type="button" className="kit-link-btn" onClick={() => hide(true)}>{WORDING.donated}</button>
+        <button type="button" className="kit-link-btn" onClick={() => hide(true)}><span aria-hidden="true">😇</span> {WORDING.donated}</button>
       </div>
     </section>
   );
