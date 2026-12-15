@@ -4,7 +4,7 @@ import type { Lesson, Section } from '../src/lessons/types';
 import { ErrorMessage, SuccessMessage } from './Message';
 
 /** Kinds of problem a learner can flag. Suggested wording, awaiting B3x. */
-const ISSUES = ['The fact looks wrong', 'It is hard to understand', 'Something else'] as const;
+const ISSUES = ['The fact looks wrong', 'It’s hard to understand', 'Something else'] as const;
 
 /**
  * Lets a signed-in person flag a problem with one section's facts. It goes through the feedback form
@@ -63,7 +63,7 @@ export default function ReportFact({ lesson, section }: { lesson: Lesson; sectio
               </div>
               <button type="button" className="kit-btn kit-primary" onClick={send}>Send report</button>
               {status === 'sending' && <p role="status">Sending, please wait</p>}
-              {status === 'error' && <ErrorMessage>That did not send. Check your connection and try again.</ErrorMessage>}
+              {status === 'error' && <ErrorMessage>That didn’t send. Check your connection and try again.</ErrorMessage>}
             </>
           )}
         </div>

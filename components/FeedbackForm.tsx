@@ -73,7 +73,7 @@ export default function FeedbackForm({ send, uid, signInHref = '/account', conta
       const next = await Promise.all(picked.slice(0, room).map(compressImage));
       setImages((cur) => [...cur, ...next]);
       if (picked.length > room) setImgNote(`Only ${room} added. The limit is ${MAX_IMAGES} screenshots`);
-    } catch { setImgNote('That image could not be read. Please try another'); }
+    } catch { setImgNote('That image couldn’t be read. Please try another'); }
     finally { if (file.current) file.current.value = ''; }
   };
 
@@ -82,7 +82,7 @@ export default function FeedbackForm({ send, uid, signInHref = '/account', conta
       {intro}
       {error && (
         <div className="kit-error-summary" ref={summary} tabIndex={-1} role="alert">
-          <h2>There is a problem</h2>
+          <h2>There’s a problem</h2>
           <ul><li><a href={`#${id}-message`}>{error}</a></li></ul>
         </div>
       )}
@@ -121,7 +121,7 @@ export default function FeedbackForm({ send, uid, signInHref = '/account', conta
       <button type="submit" className="kit-btn kit-primary">Send</button>
       {status === 'sending' && <p role="status">Sending, please wait</p>}
       {status === 'sent' && <SuccessMessage>Thank you. Your message has been sent.</SuccessMessage>}
-      {status === 'error' && <ErrorMessage>Your message could not be sent. Check your connection and try again.</ErrorMessage>}
+      {status === 'error' && <ErrorMessage>Your message couldn’t be sent. Check your connection and try again.</ErrorMessage>}
     </form>
   );
 }

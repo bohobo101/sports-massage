@@ -60,11 +60,11 @@ export default function TeacherNote({ page, lessonId, uid, send }:
       {open && (
         <section className="teacher-note-panel" aria-labelledby={`${id}-title`} onKeyDown={(e) => { if (e.key === 'Escape') close(); }}>
           <h2 id={`${id}-title`}>Teacher feedback</h2>
-          <p className="kit-hint">This goes to the top of the pile. It is about: {lessonId ? `lesson ${lessonId}` : page}.</p>
+          <p className="kit-hint">This goes to the top of the pile. It’s about: {lessonId ? `lesson ${lessonId}` : page}.</p>
           <form onSubmit={submit} noValidate>
             {error && (
               <div className="kit-error-summary" ref={summary} tabIndex={-1} role="alert">
-                <h3>There is a problem</h3>
+                <h3>There’s a problem</h3>
                 <ul><li><a href={`#${id}-message`}>{error}</a></li></ul>
               </div>
             )}
@@ -79,7 +79,7 @@ export default function TeacherNote({ page, lessonId, uid, send }:
               <button type="button" className="kit-btn" onClick={close}>Close</button>
             </div>
             {status === 'sent' && <SuccessMessage>Thank you. Your note is saved.</SuccessMessage>}
-            {status === 'error' && <ErrorMessage>Your note did not send. Try again.</ErrorMessage>}
+            {status === 'error' && <ErrorMessage>Your note didn’t send. Try again.</ErrorMessage>}
           </form>
         </section>
       )}

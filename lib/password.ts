@@ -9,5 +9,5 @@ export function passwordProblem(pw: string): string | null {
   return null;
 }
 
-export const WRONG_PASSWORD = 'That password is not right. Please check it and try again.';
+export const WRONG_PASSWORD = 'That password isn’t right. Please check it and try again.';
 export const CHECKING = 'Checking password, please wait';
