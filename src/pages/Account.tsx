@@ -1,3 +1,4 @@
+import { STANDARD } from '../../lib/standard';
 import { useEffect, useId, useRef, useState, type FormEvent } from 'react';
 import DeleteAccount from '../../components/DeleteAccount';
 import SupportSection from '../../components/SupportSection';
@@ -104,7 +105,7 @@ function SignIn() {
   return (
     <>
       <h1>{mode === 'create' ? 'Create an account' : 'Sign in'}</h1>
-      <p>You don’t need an account to learn. Sign in to keep your progress safe and use it on all your devices.</p>
+      <p>{STANDARD.savePrompt.accountLine}</p>
       {!configured && <p className="kit-warning">Sign-in is not set up yet, so these buttons will not work for now.</p>}
       {linkNeedsEmail && <p className="kit-warning">To finish signing in, enter the email address the link was sent to, then choose ‘Email me a sign-in link’.</p>}
       {error && !error.field && <p className="kit-error" role="alert">{error.text}</p>}

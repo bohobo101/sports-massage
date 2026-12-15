@@ -9,7 +9,18 @@ export const STANDARD = {
   /** SUGGESTION. Shown in the footer on iOS, where there is no install button. */
   iosHint: 'On iPhone, tap Share then Add to Home Screen to install',
   installButton: 'Install app',
-  signIn: { button: 'Sign in', google: 'Continue with Google', create: 'Create account', signOut: 'Sign out' },
+  signIn: { button: 'Sign in', google: 'Continue with Google', create: 'Create an account', signOut: 'Sign out' },
+  /** SUGGESTION. "Account", never "login" or "profile". */
+  savePrompt: {
+    heading: 'Save your progress',
+    body: 'Your progress is only on this device. Create a free account to keep it safe and use it on all your devices.',
+    action: 'Create an account',
+    dismiss: 'Not now',
+    accountLine: 'You do not need an account to learn. Sign in to keep your progress safe and use it on all your devices.',
+    accountLink: 'Sign in or create an account',
+    toCreate: 'I’m new here, create an account',
+    toSignIn: 'I already have an account',
+  },
   /** SUGGESTION. B3x allows "we" on the feedback form (section 4.1). */
   feedbackGuest: 'Please sign in to send a message, so we know who to thank or reply to.',
   deleteAccount: {

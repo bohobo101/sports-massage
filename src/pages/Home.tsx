@@ -1,3 +1,4 @@
+import SavePrompt from '../../components/SavePrompt';
 import HeaderTip from '../../components/HeaderTip';
 import { APP_NAME } from '../config';
 import { useAuth } from '../auth';
@@ -50,13 +51,7 @@ export default function Home() {
           <p><a href="/lessons">See all the lessons</a></p>
         </section>
       )}
-      {!user && (
-        <section className="kit-card" aria-labelledby="keep-h">
-          <h2 id="keep-h">Keep your progress safe</h2>
-          <p>You can learn without an account. Your progress is saved on this device. Sign in if you want to use it on your other devices too.</p>
-          <p><a href="/account">Sign in or create an account</a></p>
-        </section>
-      )}
+      {!user && <SavePrompt />}
     </>
   );
 }
