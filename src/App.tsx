@@ -112,10 +112,10 @@ export default function App() {
             </ul>
           </nav>
           <InstallButton />
-          <HeaderTip />
         </div>
       </header>
       <main id="main" ref={main} tabIndex={-1} className="wrap">
+        <div className="header-tip-row"><HeaderTip /></div>
         <Page key={path} />
       </main>
       <TeacherSlot path={path} />
