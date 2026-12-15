@@ -72,3 +72,6 @@ a:hover, .kit-link-btn:hover, .kit-btn.kit-quiet:hover { text-decoration-thickne
 /* Decline and donated actions are links, not buttons (B3x, 15 Dec). */
 .kit-support .kit-row { align-items:center; gap:4px 24px; }
 .kit-support .kit-row .kit-link-btn { width:auto; padding:0 4px; text-align:left; }
+
+/* Save your progress card (kit PLAYBOOK section 5.15) */
+.kit-save .kit-row { align-items:center; gap:4px 24px; }
