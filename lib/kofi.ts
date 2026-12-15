@@ -24,7 +24,7 @@ export const kofiUrl = (ref: string, base = KOFI_PAGE): string =>
  * (with `?ref=<spot>`) after a short pause, and Cloudflare Web Analytics counts it as a page view,
  * so each spot's clicks show up per path. Web only.
  */
-export const TIP_SPOTS = ['card', 'footer', 'pill', 'support'] as const;
+export const TIP_SPOTS = ['card', 'footer', 'pill', 'support', 'menu'] as const;
 export type TipSpot = (typeof TIP_SPOTS)[number];
 export const tipPath = (spot: TipSpot): string => `/tip/${spot}`;
 /** Gives the spot for a path such as `/tip/card` or `/tip/card/`, or null when it is not a tip page. */
