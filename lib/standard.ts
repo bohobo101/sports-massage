@@ -27,7 +27,7 @@ export const STANDARD = {
   offline: { title: 'You are offline', body: 'This page needs a connection. Pages you have already opened still work.', action: 'Try again' },
 } as const;
 
-/** One page title format in every app: "Page | App name". */
+/** One page title format in every app (B3x, 15 Dec): page name, a colon, then the app name. */
 export function pageTitle(page: string | undefined, appName: string): string {
-  return page ? `${page} | ${appName}` : appName;
+  return page ? `${page}: ${appName}` : appName;
 }

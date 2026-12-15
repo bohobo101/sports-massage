@@ -4,7 +4,7 @@ import DeleteAccountPage from './pages/DeleteAccountPage';
 import { UpdateBanner } from '../components/UpdateBanner';
 import AppHeader, { TabBar, type MenuItem, type NavItem } from '../components/AppHeader';
 import { pageTitle } from '../lib/standard';
-import { kofiUrl, recordClick } from '../lib/kofi';
+import { tipPath, recordClick } from '../lib/kofi';
 import { trackEvent } from '../lib/analytics';
 import { trackPage } from '../lib/analytics';
 import { canInstall, install, isIos, subscribe } from '../lib/pwa';
@@ -39,18 +39,18 @@ function TeacherSlot({ path }: { path: string }) {
 
 /** Every page has a unique title (PLAYBOOK section 15). */
 export const ROUTES: Record<string, { title: string; Page: ComponentType }> = {
-  '/': { title: APP_NAME, Page: Home },
-  '/account': { title: `Your account | ${APP_NAME}`, Page: Account },
-  '/favourites': { title: `Favourites | ${APP_NAME}`, Page: Favourites },
-  '/delete-account': { title: `Delete your account | ${APP_NAME}`, Page: DeleteAccountPage },
-  '/feedback': { title: `Send feedback | ${APP_NAME}`, Page: Feedback },
-  '/lessons': { title: `Lessons | ${APP_NAME}`, Page: Lessons },
-  '/practise': { title: `Practise | ${APP_NAME}`, Page: Practise },
-  '/review': { title: `Questions to revisit | ${APP_NAME}`, Page: Review },
-  '/muscle-cards': { title: `Muscle cards | ${APP_NAME}`, Page: MuscleCards },
-  '/mnemonics': { title: `Mnemonic bank | ${APP_NAME}`, Page: Mnemonics },
-  '/privacy': { title: `Privacy notice | ${APP_NAME}`, Page: Privacy },
-  '/settings': { title: `Settings | ${APP_NAME}`, Page: Settings },
+  '/': { title: `Home: ${APP_NAME}`, Page: Home },
+  '/account': { title: `Your account: ${APP_NAME}`, Page: Account },
+  '/favourites': { title: `Favourites: ${APP_NAME}`, Page: Favourites },
+  '/delete-account': { title: `Delete your account: ${APP_NAME}`, Page: DeleteAccountPage },
+  '/feedback': { title: `Send feedback: ${APP_NAME}`, Page: Feedback },
+  '/lessons': { title: `Lessons: ${APP_NAME}`, Page: Lessons },
+  '/practise': { title: `Practise: ${APP_NAME}`, Page: Practise },
+  '/review': { title: `Questions to revisit: ${APP_NAME}`, Page: Review },
+  '/muscle-cards': { title: `Muscle cards: ${APP_NAME}`, Page: MuscleCards },
+  '/mnemonics': { title: `Mnemonic bank: ${APP_NAME}`, Page: Mnemonics },
+  '/privacy': { title: `Privacy notice: ${APP_NAME}`, Page: Privacy },
+  '/settings': { title: `Settings: ${APP_NAME}`, Page: Settings },
 };
 const NOT_FOUND = { title: pageTitle('Page not found', APP_NAME), Page: NotFound };
 
@@ -96,7 +96,7 @@ export default function App() {
       <a className="skip-link" href="#main">Skip to main content</a>
       <UpdateBanner appName={APP_NAME} />
       <AppHeader appName={APP_NAME} logoSrc="/logo-white.png" tabs={tabs} menuItems={menuItems}
-        tip={{ href: kofiUrl('menu'), onClick: () => { recordClick(); trackEvent('kofi_click', { placement: 'menu' }); } }} />
+        tip={{ href: tipPath('menu'), onClick: () => { recordClick(); trackEvent('kofi_click', { placement: 'menu' }); } }} />
       <main id="main" ref={main} tabIndex={-1} className="wrap">
         <Page key={path} />
       </main>

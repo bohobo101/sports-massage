@@ -31,7 +31,7 @@ describe('app shell', () => {
     expect(screen.getByRole('heading', { level: 1, name: /Sports Massage Anatomy/ })).toBeTruthy();
     expect(screen.queryByRole('button', { name: 'Yep, fine with me' })).toBeNull();
     expect(screen.queryByRole('button', { name: 'Change cookie settings' })).toBeNull();
-    expect(screen.getAllByRole('link', { name: /Treat Becks to a cup of tea/ }).map((a) => a.getAttribute('href'))).toContain('https://ko-fi.com/afterdarkdesigns?ref=footer');
+    expect(screen.getAllByRole('link', { name: /Treat Becks to a cup of tea/ }).map((a) => a.getAttribute('href'))).toContain('/tip/footer');
   });
 
   it('home follows progress once a lesson is tried, and Practise is in the menu', async () => {
@@ -41,14 +41,14 @@ describe('app shell', () => {
     expect(screen.getByRole('link', { name: /^Continue: 1\.2 / }).getAttribute('href')).toBe('/lessons/m1-l2-directional-terms');
     expect(screen.getByText(/Lessons passed: 1 of \d+/)).toBeTruthy();
     await act(async () => navigate('/practise'));
-    expect(document.title).toBe('Practise | Sports Massage Anatomy');
+    expect(document.title).toBe('Practise: Sports Massage Anatomy');
     expect(screen.getByRole('link', { name: 'Muscle cards' })).toBeTruthy();
   });
 
   it('gives every page its own title and moves focus to the h1', async () => {
     render(<App />);
     await act(async () => navigate('/privacy'));
-    expect(document.title).toBe('Privacy notice | Sports Massage Anatomy');
+    expect(document.title).toBe('Privacy notice: Sports Massage Anatomy');
     expect(document.activeElement?.textContent).toBe('Privacy notice');
     await act(async () => navigate('/nowhere'));
     expect(screen.getByRole('heading', { level: 1, name: 'Page not found' })).toBeTruthy();

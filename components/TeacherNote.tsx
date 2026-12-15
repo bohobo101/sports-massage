@@ -73,7 +73,7 @@ export default function TeacherNote({ page, lessonId, uid, send }:
             <textarea id={`${id}-message`} ref={field} rows={4} value={message} maxLength={MAX + 1}
               onChange={(e) => setMessage(e.target.value)} />
             <div className="actions">
-              <button type="submit" className="kit-btn kit-primary" disabled={status === 'sending'}>
+              <button type="submit" className="kit-btn kit-primary">
                 {status === 'sending' ? 'Sending' : 'Send note'}
               </button>
               <button type="button" className="kit-btn" onClick={close}>Close</button>

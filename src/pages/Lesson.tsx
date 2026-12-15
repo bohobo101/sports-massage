@@ -7,6 +7,7 @@ import { sectionKey } from '../lessons/favourites';
 import { recordQuiz, updateExplanation, useLearning, type Vote } from '../lessons/store';
 import type { Lesson, Question, Section } from '../lessons/types';
 import { APP_NAME } from '../config';
+import ReportFact from '../../components/ReportFact';
 import SupportCard from '../../components/SupportCard';
 import becks from '../../assets/becks.jpg';
 
@@ -29,7 +30,7 @@ export function LessonRoute() {
   return <LessonView lesson={lesson} />;
 }
 
-export const lessonTitle = (lesson: Lesson) => `${lesson.code} ${lesson.title} | ${APP_NAME}`;
+export const lessonTitle = (lesson: Lesson) => `${lesson.code} ${lesson.title}: ${APP_NAME}`;
 
 /** Small line glyphs inside pastel discs, in the spirit of the Open Peeps circles. Drawn for this app, so no licence applies. Decorative: the label says what they mean. */
 const ICON_PATHS = {
@@ -153,7 +154,7 @@ function Check({ lesson }: { lesson: Lesson }) {
         <p className="kit-hint">You can take the test as many times as you need to. The topics you’re a bit wobbly on will keep coming up till you’ve mastered them.</p>
         <p><strong>You got {result.score} out of {total} right.</strong> {didPass ? 'You passed this check.' : `The pass mark is ${Math.round(PASS_MARK * 100)} per cent. Not yet, so revise the questions you missed and try again.`}</p>
         {didPass && <p>Well done, you!</p>}
-        {didPass && <SupportCard actionsDone={Object.values(quizzes).filter((r) => r.passed).length} placement="lesson-pass" photoSrc={becks} />}
+        {didPass && <SupportCard actionsDone={Object.values(quizzes).filter((r) => r.passed).length} placement="card" photoSrc={becks} />}
         <ol className="answers">
           {active.map((q, i) => (
             <li key={q.id}>
@@ -234,6 +235,7 @@ export function LessonView({ lesson }: { lesson: Lesson }) {
             </div>
           )}
           <ExplanationFeedback section={s} />
+          <ReportFact lesson={lesson} section={s} />
         </section>
       ))}
       <section className="lesson-section" aria-labelledby="check-h">

@@ -1,11 +1,9 @@
 import HeaderTip from '../../components/HeaderTip';
-import SupportCard from '../../components/SupportCard';
 import { APP_NAME } from '../config';
 import { useAuth } from '../auth';
 import { useLearning } from '../lessons/store';
 import { LESSONS } from '../lessons';
 import { dueQuestionIds } from '../lessons/review';
-import becks from '../../assets/becks.jpg';
 
 export default function Home() {
   const { user } = useAuth();
@@ -59,8 +57,6 @@ export default function Home() {
           <p><a href="/account">Sign in or create an account</a></p>
         </section>
       )}
-      {/* Shows at a calm moment after 3 passed checks or 15 minutes of use, following the kit rules in lib/kofi.ts. No lessons yet, so 0 for now. */}
-      <SupportCard actionsDone={passedCount} placement="home" photoSrc={becks} />
     </>
   );
 }

@@ -14,6 +14,8 @@ import { loadAnalytics } from '../lib/analytics';
 import { registerServiceWorker } from '../lib/pwa';
 import { startActiveTimer } from '../lib/kofi';
 import App from './App';
+import TipRedirect from '../components/TipRedirect';
+import { tipSpotFromPath } from '../lib/kofi';
 import { applySettings } from './settings';
 import { CF_BEACON_TOKEN } from './config';
 
@@ -29,4 +31,5 @@ if (import.meta.env.PROD) {
   });
 }
 
-createRoot(document.getElementById('root')!).render(<StrictMode><App /></StrictMode>);
+const tipSpot = tipSpotFromPath(location.pathname);
+createRoot(document.getElementById('root')!).render(<StrictMode>{tipSpot ? <TipRedirect spot={tipSpot} /> : <App />}</StrictMode>);
