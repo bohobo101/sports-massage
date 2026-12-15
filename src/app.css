@@ -1,7 +1,7 @@
 /* Sports massage palette and layout. Every text pair is at least 7:1 (WCAG AAA). */
 :root {
   /* "Chinoiserie Clinical" palette. Contrast checked 8 Dec 2026 (see docs/PALETTE.md); axe-core checks every page */
-  --glaze-cream: #FFFFFF; --deep-cobalt: #0E2A33; --midnight-blue: #006179; --parchment: #DCEBEA;
+  --glaze-cream: #FFFFFF; --deep-cobalt: #0E2A33; --midnight-blue: #006179; --parchment: #DCEBEA; --kit-stripe: #F2F8F7;
   --tissue-artery: #8B1A1A; --tissue-vein: #005F73; --tissue-nerve: #5C4500; --tissue-lymph: #2E4A27; --tissue-bone: #4A453E;
   --warm-low-glare: #F7F4EC;
   /* Secondary and tertiary, used only for states: term highlight, progress, lesson type icons. Never for body text. */

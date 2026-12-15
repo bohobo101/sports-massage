@@ -79,7 +79,7 @@ a:hover, .kit-link-btn:hover, .kit-btn.kit-quiet:hover { text-decoration-thickne
 .kit-stripes { list-style:none; margin:0; padding:0; border:1px solid var(--kit-line); border-radius:var(--kit-radius); overflow:hidden; background:var(--kit-bg); }
 .kit-stripes > li { margin:0; border-top:1px solid var(--kit-line); }
 .kit-stripes > li:first-child { border-top:0; }
-.kit-stripes > li:nth-child(even) { background:var(--kit-stripe, var(--kit-tint, #e6e6e6)); }
+.kit-stripes > li:nth-child(even) { background:var(--kit-stripe, #eef3fb); }
 .kit-stripe-row { display:grid; grid-template-columns:minmax(0,1fr) auto auto; align-items:center; column-gap:16px; min-height:44px; padding:8px 16px; }
 .kit-stripe-title { min-width:0; overflow-wrap:anywhere; color:var(--kit-ink); }
 .kit-time { justify-self:end; text-align:right; white-space:nowrap; font-variant-numeric:tabular-nums; color:var(--kit-ink); }
@@ -94,5 +94,8 @@ a:hover, .kit-link-btn:hover, .kit-btn.kit-quiet:hover { text-decoration-thickne
 @media (max-width:479px) { .kit-table th, .kit-table td { padding:8px; } }
 .kit-table thead th { border-bottom:2px solid var(--kit-line); font-weight:var(--kit-fw-semibold); }
 .kit-table .kit-num { text-align:right; white-space:nowrap; }
-.kit-table tbody tr:nth-child(even) { background:var(--kit-stripe, var(--kit-tint, #e6e6e6)); }
+.kit-table tbody tr:nth-child(even) { background:var(--kit-stripe, #eef3fb); }
 .kit-table-wrap { overflow-x:auto; border:1px solid var(--kit-line); border-radius:var(--kit-radius); }
+
+/* Icon-only heart toggles never carry an underline (B3x, 15 Dec). */
+.kit-stripe-action button, .fav-toggle { text-decoration:none; }
