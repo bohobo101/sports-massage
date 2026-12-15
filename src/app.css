@@ -236,3 +236,11 @@ mark.term { background: var(--tert-saffron); color: var(--deep-cobalt); font-wei
 
 /* Phones: the header tip is a full-width pill, and the footer tip button centres its text. */
 @media (max-width: 640px) { .kit-header-tip { justify-content: center; text-align: center; } .kit-footer .kit-footer-tip a.kit-kofi { width: 100%; justify-content: center; text-align: center; white-space: normal; } }
+
+/* Favourites (sports massage): heart-only toggle, filled when saved */
+.fav-toggle { min-width: 44px; min-height: 44px; padding: 0; border: 0; border-radius: 50%; background: none; color: var(--kit-ink); cursor: pointer; display: inline-flex; align-items: center; justify-content: center; flex: none; }
+.fav-toggle[aria-pressed=true] { color: var(--sec-plum); }
+.fav-toggle:focus-visible { outline: 3px solid var(--kit-focus); outline-offset: 0; box-shadow: 0 0 0 6px var(--kit-ink); }
+.fav-row { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; justify-content: space-between; }
+.sec-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; }
+.sec-head h2 { margin-right: auto; }

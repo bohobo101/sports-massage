@@ -1,0 +1,52 @@
+import { lessonById } from '../lessons';
+import { sectionKey, useFavourites } from '../lessons/favourites';
+import { LESSONS } from '../lessons';
+import FavouriteToggle from '../components/FavouriteToggle';
+
+/** Suggested copy, for B3x to rewrite or approve. */
+export default function Favourites() {
+  const favourites = useFavourites();
+  const lessons = favourites.lessons.map((id) => lessonById(id)).filter((l) => l !== undefined);
+  const sections = LESSONS.flatMap((lesson) => lesson.sections
+    .filter((s) => favourites.sections.includes(sectionKey(lesson.id, s.id)))
+    .map((s) => ({ lesson, section: s })));
+  const empty = lessons.length === 0 && sections.length === 0;
+
+  return (
+    <>
+      <h1>Favourites</h1>
+      <p className="lead">Lessons and sections you have saved. Saved on this device.</p>
+      {empty && <p className="kit-card" role="status">Nothing saved yet. Tap the heart on any lesson or section.</p>}
+      {lessons.length > 0 && (
+        <section className="lesson-section" aria-labelledby="fav-lessons-h">
+          <h2 id="fav-lessons-h">Saved lessons</h2>
+          <ul className="lesson-list">
+            {lessons.map((lesson) => (
+              <li key={lesson.id} className="fav-row">
+                <a href={`/lessons/${lesson.id}`}>{lesson.code} {lesson.title}</a>
+                <FavouriteToggle kind="lessons" id={lesson.id} label={`${lesson.code} ${lesson.title}`} />
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
+      {sections.length > 0 && (
+        <section className="lesson-section" aria-labelledby="fav-sections-h">
+          <h2 id="fav-sections-h">Saved sections</h2>
+          <ul className="lesson-list">
+            {sections.map(({ lesson, section }) => {
+              const key = sectionKey(lesson.id, section.id);
+              return (
+                <li key={key} className="fav-row">
+                  <a href={`/lessons/${lesson.id}`}>{section.heading}</a>
+                  <span className="lesson-meta"> · {lesson.code} {lesson.title}</span>
+                  <FavouriteToggle kind="sections" id={key} label={section.heading} />
+                </li>
+              );
+            })}
+          </ul>
+        </section>
+      )}
+    </>
+  );
+}

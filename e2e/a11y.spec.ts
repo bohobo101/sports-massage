@@ -23,13 +23,26 @@ for (const size of SIZES) {
   test.describe(size.name, () => {
     test.use({ viewport: { width: size.width, height: size.height } });
 
-    for (const [path, name] of [['/', 'home'], ['/privacy', 'privacy'], ['/account', 'sign-in'], ['/feedback', 'feedback-guest'], ['/settings', 'settings'], ['/lessons', 'lessons'], ['/lessons/m1-l1-anatomical-position', 'lesson'], ['/lessons/m5-l1-neck-shoulders-arms', 'lesson-m5'], ['/practise', 'practise'], ['/review', 'review'], ['/muscle-cards', 'muscle-cards'], ['/mnemonics', 'mnemonics'], ['/nowhere', 'not-found']]) {
+    for (const [path, name] of [['/', 'home'], ['/privacy', 'privacy'], ['/account', 'sign-in'], ['/feedback', 'feedback-guest'], ['/settings', 'settings'], ['/lessons', 'lessons'], ['/lessons/m1-l1-anatomical-position', 'lesson'], ['/lessons/m5-l1-neck-shoulders-arms', 'lesson-m5'], ['/practise', 'practise'], ['/review', 'review'], ['/muscle-cards', 'muscle-cards'], ['/mnemonics', 'mnemonics'], ['/favourites', 'favourites'], ['/nowhere', 'not-found']]) {
       test(`${name} page, with no cookie bar`, async ({ page }) => {
         await page.goto(path);
         await expect(page.getByRole('button', { name: 'Yep, fine with me' })).toHaveCount(0);
         await check(page, `${size.name}-${name}`);
       });
     }
+
+    test('save a lesson and a section as favourites, then unsave', async ({ page }) => {
+      await page.goto('/lessons');
+      await page.getByRole('button', { name: /^Favourite, / }).first().click();
+      await expect(page.getByRole('button', { name: /^Favourite, / }).first()).toHaveAttribute('aria-pressed', 'true');
+      await page.goto('/lessons/m1-l1-anatomical-position');
+      await page.getByRole('button', { name: /^Favourite, / }).first().click();
+      await page.goto('/favourites');
+      await expect(page.getByRole('heading', { name: 'Saved lessons' })).toBeVisible();
+      await expect(page.getByRole('heading', { name: 'Saved sections' })).toBeVisible();
+      await check(page, `${size.name}-favourites-saved`);
+      await page.getByRole('button', { name: /^Favourite, / }).first().click();
+    });
 
     test('sign-in form errors and the password-free option', async ({ page }) => {
       await page.goto('/'); await page.goto('/account');
