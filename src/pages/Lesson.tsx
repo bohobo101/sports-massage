@@ -2,6 +2,8 @@ import { useState, type FormEvent } from 'react';
 import { usePath, normalise } from '../router';
 import { LESSONS, lessonById, passed, PASS_MARK } from '../lessons';
 import { buildRetest } from '../lessons/retest';
+import FavouriteToggle from '../components/FavouriteToggle';
+import { sectionKey } from '../lessons/favourites';
 import { recordQuiz, updateExplanation, useLearning, type Vote } from '../lessons/store';
 import type { Lesson, Question, Section } from '../lessons/types';
 import { APP_NAME } from '../config';
@@ -211,7 +213,7 @@ export function LessonView({ lesson }: { lesson: Lesson }) {
       {!lesson.reviewed && <p className="kit-card" role="note">The facts in this lesson are still being checked against their sources.</p>}
       {lesson.sections.map((s) => (
         <section key={s.id} className="lesson-section" aria-labelledby={`${s.id}-h`}>
-          <h2 id={`${s.id}-h`}>{s.heading}</h2>
+          <div className="sec-head"><h2 id={`${s.id}-h`}>{s.heading}</h2><FavouriteToggle kind="sections" id={sectionKey(lesson.id, s.id)} label={s.heading} /></div>
           {s.paragraphs.map((p) => <p key={p}>{withTerms(p)}</p>)}
           {s.picture && (
             <div className="kit-card memory-aid">
