@@ -1,3 +1,4 @@
+import HeaderTip from '../../components/HeaderTip';
 import SupportCard from '../../components/SupportCard';
 import { APP_NAME } from '../config';
 import { useAuth } from '../auth';
@@ -28,6 +29,7 @@ export default function Home() {
         <div className="home-text">
           <h1 className="home-title">{APP_NAME}</h1>
           <p className="lead">Anatomy and physiology for massage therapists, in short daily lessons.</p>
+          <div className="header-tip-row"><HeaderTip /></div>
         </div>
       </div>
       {new URLSearchParams(location.search).has('deleted') && (
