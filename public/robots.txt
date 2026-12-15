@@ -1,4 +1,8 @@
 User-agent: *
 Allow: /
 
+# AI search and assistant crawlers may read the site
+User-agent: Google-Extended
+Allow: /
+
 Sitemap: https://sports-massage.afterdarkdesigns.co.uk/sitemap.xml
