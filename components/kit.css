@@ -62,3 +62,7 @@ a:hover, .kit-link-btn:hover, .kit-btn.kit-quiet:hover { text-decoration-thickne
 .kit-shots li { display:flex; flex-direction:column; align-items:flex-start; gap:8px; }
 .kit-shots img { height:96px; width:auto; border:2px solid var(--kit-line, #b1b4b6); border-radius:8px; }
 .kit-file { left:0; }
+
+/* Not found, offline and empty states (kit PLAYBOOK section 5.15) */
+.kit-empty { max-width:40rem; margin:24px auto; text-align:left; }
+.kit-empty h1, .kit-empty h2 { margin-top:0; }

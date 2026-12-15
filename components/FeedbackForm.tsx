@@ -1,5 +1,6 @@
 import { useId, useRef, useState, type FormEvent } from 'react';
 import { trackEvent } from '../lib/analytics';
+import { STANDARD } from '../lib/standard';
 import { MAX_IMAGES, compressImage } from '../lib/feedbackImages';
 import { ErrorMessage, SuccessMessage } from './Message';
 
@@ -40,7 +41,7 @@ export default function FeedbackForm({ send, uid, signInHref = '/account', conta
   if (!uid) return (
     <div className="kit-feedback">
       {intro}
-      <p>Please sign in to send a message, so Becks knows who to thank or reply to.</p>
+      <p>{STANDARD.feedbackGuest}</p>
       <a className="kit-btn kit-primary" href={signInHref}>Sign in</a>
       {contactEmail && <p>Rather not sign in? Email Becks at <a href={`mailto:${contactEmail}`}>{contactEmail}</a></p>}
     </div>
