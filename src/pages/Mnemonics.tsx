@@ -3,7 +3,7 @@ import { MNEMONICS } from '../anatomy/mnemonics';
 export default function Mnemonics() {
   return (
     <>
-      <h1>Mnemonic bank</h1>
+      <h1>Memory aids</h1>
       <p className="lead">Hooks to hang the hard lists on. The facts behind each one are checked against the sources listed.</p>
       <ul className="review-list">
         {MNEMONICS.map((m) => (

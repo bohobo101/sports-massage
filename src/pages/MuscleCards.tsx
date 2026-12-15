@@ -82,7 +82,7 @@ export default function MuscleCards() {
       ) : (
         <ol className="review-list">{session.map((c) => <Item key={c.id} card={c} />)}</ol>
       )}
-      <p><a href="/mnemonics">Mnemonic bank</a> · <a href="/lessons">Back to lessons</a></p>
+      <p><a href="/mnemonics">Memory aids</a> · <a href="/lessons">Back to lessons</a></p>
     </>
   );
 }

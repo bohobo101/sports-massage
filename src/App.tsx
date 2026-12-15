@@ -48,7 +48,7 @@ export const ROUTES: Record<string, { title: string; Page: ComponentType }> = {
   '/practise': { title: `Practise: ${APP_NAME}`, Page: Practise },
   '/review': { title: `Questions to revisit: ${APP_NAME}`, Page: Review },
   '/muscle-cards': { title: `Muscle cards: ${APP_NAME}`, Page: MuscleCards },
-  '/mnemonics': { title: `Mnemonic bank: ${APP_NAME}`, Page: Mnemonics },
+  '/mnemonics': { title: `Memory aids: ${APP_NAME}`, Page: Mnemonics },
   '/privacy': { title: `Privacy notice: ${APP_NAME}`, Page: Privacy },
   '/settings': { title: `Settings: ${APP_NAME}`, Page: Settings },
 };
