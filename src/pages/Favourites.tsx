@@ -15,7 +15,7 @@ export default function Favourites() {
   return (
     <>
       <h1>Favourites</h1>
-      <p className="lead">Lessons and sections you have saved. Saved on this device.</p>
+      <p className="lead">Lessons and sections you've saved. Saved on this device.</p>
       {empty && <p className="kit-card" role="status">Nothing saved yet. Tap the heart on any lesson or section.</p>}
       {lessons.length > 0 && (
         <section className="lesson-section" aria-labelledby="fav-lessons-h">
