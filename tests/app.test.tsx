@@ -5,10 +5,11 @@ import App from '../src/App';
 import { explainError } from '../src/errors';
 import { navigate, normalise } from '../src/router';
 import { resetSettingsCache } from '../src/settings';
+import { recordQuiz, resetLearningCache } from '../src/lessons/store';
 
 window.scrollTo = () => {}; // jsdom has no scrolling
 
-afterEach(() => { cleanup(); localStorage.clear(); resetSettingsCache(); history.replaceState(null, '', '/'); });
+afterEach(() => { cleanup(); localStorage.clear(); resetSettingsCache(); resetLearningCache(); history.replaceState(null, '', '/'); });
 
 describe('router', () => {
   it('treats a trailing slash as the same page', () => {
@@ -31,6 +32,17 @@ describe('app shell', () => {
     expect(screen.queryByRole('button', { name: 'Yep, fine with me' })).toBeNull();
     expect(screen.queryByRole('button', { name: 'Change cookie settings' })).toBeNull();
     expect(screen.getAllByRole('link', { name: /Treat Becks to a cup of tea/ }).map((a) => a.getAttribute('href'))).toContain('https://ko-fi.com/afterdarkdesigns?ref=footer');
+  });
+
+  it('home follows progress once a lesson is tried, and Practise is in the menu', async () => {
+    recordQuiz('m1-l1-anatomical-position', { score: 4, total: 4, passed: true, at: 0 }, []);
+    render(<App />);
+    expect(screen.getByRole('heading', { name: 'Pick up where you left off' })).toBeTruthy();
+    expect(screen.getByRole('link', { name: /^Continue: 1\.2 / }).getAttribute('href')).toBe('/lessons/m1-l2-directional-terms');
+    expect(screen.getByText(/Lessons passed: 1 of \d+/)).toBeTruthy();
+    await act(async () => navigate('/practise'));
+    expect(document.title).toBe('Practise | Sports Massage Anatomy');
+    expect(screen.getByRole('link', { name: 'Muscle cards' })).toBeTruthy();
   });
 
   it('gives every page its own title and moves focus to the h1', async () => {
