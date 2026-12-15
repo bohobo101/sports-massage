@@ -1,7 +1,9 @@
 import { useEffect, useRef, useSyncExternalStore, type ComponentType } from 'react';
 import Footer from '../components/Footer';
+import DeleteAccountPage from './pages/DeleteAccountPage';
 import { UpdateBanner } from '../components/UpdateBanner';
 import AppHeader, { TabBar, type MenuItem, type NavItem } from '../components/AppHeader';
+import { pageTitle } from '../lib/standard';
 import { tipPath, recordClick } from '../lib/kofi';
 import { trackEvent } from '../lib/analytics';
 import { trackPage } from '../lib/analytics';
@@ -40,6 +42,7 @@ export const ROUTES: Record<string, { title: string; Page: ComponentType }> = {
   '/': { title: `Home: ${APP_NAME}`, Page: Home },
   '/account': { title: `Your account: ${APP_NAME}`, Page: Account },
   '/favourites': { title: `Favourites: ${APP_NAME}`, Page: Favourites },
+  '/delete-account': { title: `Delete your account: ${APP_NAME}`, Page: DeleteAccountPage },
   '/feedback': { title: `Send feedback: ${APP_NAME}`, Page: Feedback },
   '/lessons': { title: `Lessons: ${APP_NAME}`, Page: Lessons },
   '/practise': { title: `Practise: ${APP_NAME}`, Page: Practise },
@@ -49,7 +52,7 @@ export const ROUTES: Record<string, { title: string; Page: ComponentType }> = {
   '/privacy': { title: `Privacy notice: ${APP_NAME}`, Page: Privacy },
   '/settings': { title: `Settings: ${APP_NAME}`, Page: Settings },
 };
-const NOT_FOUND = { title: `Page not found: ${APP_NAME}`, Page: NotFound };
+const NOT_FOUND = { title: pageTitle('Page not found', APP_NAME), Page: NotFound };
 
 /** /lessons/<id> routes: one page component, a title from the lesson itself. */
 function lessonRoute(path: string): { title: string; Page: ComponentType } | undefined {
@@ -99,7 +102,7 @@ export default function App() {
       </main>
       <TabBar tabs={tabs} />
       <TeacherSlot path={path} />
-      <Footer feedbackHref="/feedback" contactEmail={CONTACT_EMAIL || undefined} iosHint={isIos()} dedication="This app is dedicated to my sports massage anatomy teacher, the inimitable oracle of anatomy, Alice Grayson" />
+      <Footer feedbackHref="/feedback" contactEmail={CONTACT_EMAIL || undefined} iosHint={isIos()}><p>This app is dedicated to my sports massage anatomy teacher, the inimitable oracle of anatomy, Alice Grayson</p></Footer>
     </AuthProvider>
   );
 }

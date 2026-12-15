@@ -66,6 +66,9 @@ a:hover, .kit-link-btn:hover, .kit-btn.kit-quiet:hover { text-decoration-thickne
 .kit-shots img { height:96px; width:auto; border:2px solid var(--kit-line, #b1b4b6); border-radius:8px; }
 .kit-file { left:0; }
 
+/* Not found, offline and empty states (kit PLAYBOOK section 5.15) */
+.kit-empty { max-width:40rem; margin:24px auto; text-align:left; }
+.kit-empty h1, .kit-empty h2 { margin-top:0; }
 /* Decline and donated actions are links, not buttons (B3x, 15 Dec). */
 .kit-support .kit-row { align-items:center; gap:4px 24px; }
 .kit-support .kit-row .kit-link-btn { width:auto; padding:0 4px; text-align:left; }
