@@ -101,3 +101,4 @@ a:hover, .kit-link-btn:hover, .kit-btn.kit-quiet:hover { text-decoration-thickne
 .kit-stripe-action button, .fav-toggle { text-decoration:none; }
 /* Decorative icon beside a link label (B3x, 15 Dec). */
 a > .kit-icon { vertical-align:-0.2em; margin-inline-end:4px; }
+.nav-icon { fill:none; }
