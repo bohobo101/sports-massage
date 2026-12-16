@@ -2,6 +2,7 @@ import { MODULES, lessonById, passed } from '../lessons';
 import { dueQuestionIds } from '../lessons/review';
 import { useLearning } from '../lessons/store';
 import FavouriteToggle from '../components/FavouriteToggle';
+import NavIcon from '../components/NavIcon';
 
 export default function Lessons() {
   const learning = useLearning();
@@ -13,21 +14,21 @@ export default function Lessons() {
       {toRevisit > 0 && (
         <p className="kit-card"><a href="/review">Questions to revisit: {toRevisit}</a></p>
       )}
-      <p className="kit-card"><a href="/favourites">Favourites</a> · <a href="/muscle-cards">Muscle cards</a> · <a href="/mnemonics">Mnemonic bank</a></p>
+      <p className="kit-card"><a href="/favourites"><NavIcon name="favourite" /> Favourites</a> · <a href="/muscle-cards"><NavIcon name="cards" /> Muscle cards</a> · <a href="/mnemonics"><NavIcon name="memory" /> Memory aids</a></p>
       {MODULES.map((m) => (
         <section key={m.number} className="kit-card" aria-labelledby={`m${m.number}-h`}>
           <h2 id={`m${m.number}-h`}>Module {m.number}: {m.title}</h2>
-          <ul className="lesson-list">
+          <ul className="kit-stripes">
             {m.lessons.map((id) => {
               const lesson = lessonById(id);
               if (!lesson) return null;
               const result = learning.quizzes[id];
               const status = !result ? 'Not started' : result.passed ? 'Passed' : 'Revise and try again';
               return (
-                <li key={id} className="fav-row">
-                  <a href={`/lessons/${id}`}>{lesson.code} {lesson.title}</a>
-                  <span className="lesson-meta"> · {lesson.minutes} minutes · {status}</span>
-                  <FavouriteToggle kind="lessons" id={id} label={`${lesson.code} ${lesson.title}`} />
+                <li key={id} className="kit-stripe-row">
+                  <a className="kit-stripe-title" href={`/lessons/${id}`}>{lesson.code} {lesson.title}</a>
+                  <span className="kit-time">{lesson.minutes} minutes · {status}</span>
+                  <span className="kit-stripe-action"><FavouriteToggle kind="lessons" id={id} label={`${lesson.code} ${lesson.title}`} /></span>
                 </li>
               );
             })}
