@@ -243,8 +243,8 @@ afterdarkdesigns.co.uk (portfolio site, not a PWA)
 Sports massage (new)
 - Start from the kit. Needs: anatomy content with sources and "Report this fact", spaced repetition, the kit components, subdomain sports-massage.afterdarkdesigns.co.uk.
 
-## 19. Quiz rules for learning apps [KIT] (suggested wording, B3x to rewrite or approve)
-Suggested by Claude on 16 Dec 2026 after sports massage quizzes showed the same muscle card after card. Not yet approved.
+## 19. Quiz rules for learning apps [KIT]
+Approved by B3x on 16 Dec 2026. First written after sports massage quizzes showed the same muscle card after card.
 - Mix the session. Spread cards across topics (muscles, regions, nerves, landmarks) and question types. Never let one topic fill a set.
 - No repeats in a row. Two cards in a row never share the same topic, unless only one topic is left. Due cards still come first.
 - Sensible wrong answers. Take them from the same area as the right answer (same body group or topic). Never mix in items from an unrelated area. A wrong answer must never be right too. Skip a question if two answers fit.
