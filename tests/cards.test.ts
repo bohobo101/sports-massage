@@ -88,3 +88,29 @@ describe('mnemonic bank', () => {
     expect(new Set(MNEMONICS.map((m) => m.id)).size).toBe(MNEMONICS.length);
   });
 });
+
+describe('muscle card mixing', () => {
+  it('never puts two cards on the same muscle in a row, and mixes muscles and question types', () => {
+    const session = pickSession(cards, {}, Date.now());
+    expect(session.length).toBe(10);
+    for (let i = 1; i < session.length; i++) {
+      expect(session[i].muscleKey, `${session[i - 1].id} then ${session[i].id}`).not.toBe(session[i - 1].muscleKey);
+    }
+    expect(new Set(session.map((c) => c.muscleKey)).size).toBeGreaterThanOrEqual(2);
+    expect(new Set(session.map((c) => c.kind)).size).toBeGreaterThanOrEqual(4);
+  });
+
+  it('keeps due cards first', () => {
+    const now = Date.now();
+    const due = cards.find((c) => c.muscleKey === 'vastus-lateralis')!;
+    const saved = { [due.id]: { ...gradeCard(undefined, false, now), due: now - 1000 } };
+    expect(pickSession(cards, saved, now)[0].id).toBe(due.id);
+  });
+
+  it('gives wrong answers from the same body group only', () => {
+    const upperArm = ['brachialis', 'coracobrachialis', 'triceps brachii', 'biceps brachii'];
+    for (const c of cards.filter((x) => x.muscleKey === 'biceps-brachii' && (x.kind === 'occlusion' || x.kind === 'vignette' || x.kind === 'action'))) {
+      for (const opt of c.options) expect(upperArm.map((n) => n.toLowerCase()), c.id).toContain(opt.toLowerCase());
+    }
+  });
+});

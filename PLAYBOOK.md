@@ -242,3 +242,14 @@ afterdarkdesigns.co.uk (portfolio site, not a PWA)
 
 Sports massage (new)
 - Start from the kit. Needs: anatomy content with sources and "Report this fact", spaced repetition, the kit components, subdomain sports-massage.afterdarkdesigns.co.uk.
+
+## 19. Quiz rules for learning apps [KIT] (suggested wording, B3x to rewrite or approve)
+Suggested by Claude on 16 Dec 2026 after sports massage quizzes showed the same muscle card after card. Not yet approved.
+- Mix the session. Spread cards across topics (muscles, regions, nerves, landmarks) and question types. Never let one topic fill a set.
+- No repeats in a row. Two cards in a row never share the same topic, unless only one topic is left. Due cards still come first.
+- Sensible wrong answers. Take them from the same area as the right answer (same body group or topic). Never mix in items from an unrelated area. A wrong answer must never be right too. Skip a question if two answers fit.
+- Vary the question type. Use a mix such as name, fill the gap, which one does this, story. Keep the same question type from repeating back to back.
+- Check every fact. Each question cites a source, and each source supports the exact claim. Mark unchecked facts `reviewed: false` until B3x's teacher has checked them.
+- Wording. Short, plain sentences. Name the thing being asked about in the prompt only where the question needs it. Never give the answer away in the prompt. Copy is approved by B3x before it ships.
+- Feedback. Show the right answer, a tick or cross with words, and the reason in one or two sentences.
+- Tests. Each app has tests that fail when two cards in a row share a topic, or a wrong answer comes from an unrelated area.
