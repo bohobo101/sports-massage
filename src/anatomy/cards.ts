@@ -36,8 +36,16 @@ export const KIND_LABEL: Record<CardKind, string> = {
 
 /** Real nerves and landmarks used only as wrong answers. Each is filtered out when it is also right for the muscle. */
 const NERVE_DECOYS = ['femoral nerve', 'musculocutaneous nerve', 'radial nerve', 'sciatic nerve'];
-const LANDMARK_DECOYS = ['ischial tuberosity', 'anterior superior iliac spine', 'lateral epicondyle'];
-const MUSCLE_DECOYS = ['semitendinosus', 'sartorius', 'gracilis'];
+
+/** Real muscles and bony landmarks from the same body group, so wrong answers look plausible (never from an unrelated area). */
+const GROUP_MUSCLE_DECOYS: Record<string, string[]> = {
+  'upper arm': ['brachialis', 'coracobrachialis', 'triceps brachii'],
+  thigh: ['sartorius', 'gracilis', 'semitendinosus'],
+};
+const GROUP_LANDMARK_DECOYS: Record<string, string[]> = {
+  'upper arm': ['olecranon', 'greater tubercle of the humerus', 'lateral epicondyle'],
+  thigh: ['ischial tuberosity', 'anterior superior iliac spine', 'lateral condyle of the femur'],
+};
 
 export const isMuscleCardId = (id: string): boolean => id.startsWith('muscle:');
 
@@ -61,10 +69,15 @@ const others = (m: MuscleFacts, all: MuscleFacts[]) => all.filter((o) => o.key !
 const mentions = (m: MuscleFacts, text: string) => `${m.origin} ${m.insertion}`.toLowerCase().includes(text.toLowerCase());
 const unique = (xs: string[]) => [...new Set(xs)];
 
+/** Wrong muscle names: the same body group first (other records, then real decoys). Never the whole of another area. */
+const groupMuscleNames = (m: MuscleFacts, pool: MuscleFacts[]) =>
+  unique([...pool.filter((o) => o.group === m.group).map((o) => o.name), ...(GROUP_MUSCLE_DECOYS[m.group] ?? [])])
+    .filter((n) => n !== m.name);
+
 export function buildCards(m: MuscleFacts, all: MuscleFacts[] = Object.values(MUSCLES)): MuscleCard[] {
   const cards: MuscleCard[] = [];
   const rest = others(m, all);
-  const muscleNames = (pool: MuscleFacts[]) => unique([...pool.map((o) => o.name), ...MUSCLE_DECOYS]).filter((n) => n !== m.name);
+  const muscleNames = (pool: MuscleFacts[]) => groupMuscleNames(m, pool);
 
   // 1 Tap the muscle: the options are the region of each tappable shape
   const regions = unique(all.map((o) => o.region));
@@ -96,8 +109,10 @@ export function buildCards(m: MuscleFacts, all: MuscleFacts[] = Object.values(MU
   const origin = m.landmarks.find((l) => l.role === 'origin');
   if (origin) {
     const id = `muscle:${m.key}:cloze-origin`;
-    const wrong = unique([...rest.flatMap((o) => o.landmarks.map((l) => l.name)), ...LANDMARK_DECOYS])
-      .filter((n) => !mentions(m, n));
+    const wrong = unique([
+      ...rest.filter((o) => o.group === m.group).flatMap((o) => o.landmarks.map((l) => l.name)),
+      ...(GROUP_LANDMARK_DECOYS[m.group] ?? []),
+    ]).filter((n) => !mentions(m, n));
     cards.push({
       id, kind: 'cloze', muscleKey: m.key,
       prompt: `The ${m.name} starts at the ______ (one of its origins)`,
@@ -162,6 +177,36 @@ export function buildCards(m: MuscleFacts, all: MuscleFacts[] = Object.values(MU
 export function allMuscleCards(): MuscleCard[] {
   const all = Object.values(MUSCLES);
   return all.flatMap((m) => buildCards(m, all));
+}
+
+/**
+ * Picks up to `size` cards from an ordered pool (due cards first) so that:
+ * no two cards in a row share a muscle (unless only one muscle is left),
+ * each muscle and each question type is spread across the set.
+ * Pure, so it can be tested without the page.
+ */
+export function mixSession(pool: MuscleCard[], size: number): MuscleCard[] {
+  const left = [...pool];
+  const out: MuscleCard[] = [];
+  const kindCount = new Map<CardKind, number>();
+  const muscleCount = new Map<string, number>();
+  while (out.length < size && left.length > 0) {
+    const last = out[out.length - 1];
+    const otherMuscleExists = left.some((c) => !last || c.muscleKey !== last.muscleKey);
+    let best = -1;
+    let bestScore = Infinity;
+    left.forEach((c, i) => {
+      if (last && otherMuscleExists && c.muscleKey === last.muscleKey) return;
+      // Lower is better: least used kind and muscle so far; pool order breaks ties (due cards first)
+      const score = (kindCount.get(c.kind) ?? 0) * 2 + (muscleCount.get(c.muscleKey) ?? 0) * 2 + i / (pool.length + 1);
+      if (score < bestScore) { bestScore = score; best = i; }
+    });
+    const [picked] = left.splice(best, 1);
+    out.push(picked);
+    kindCount.set(picked.kind, (kindCount.get(picked.kind) ?? 0) + 1);
+    muscleCount.set(picked.muscleKey, (muscleCount.get(picked.muscleKey) ?? 0) + 1);
+  }
+  return out;
 }
 
 export const muscleCardById = (id: string): MuscleCard | undefined => allMuscleCards().find((c) => c.id === id);

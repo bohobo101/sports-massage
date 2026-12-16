@@ -1,6 +1,6 @@
 import { useState, type FormEvent } from 'react';
 import CardFigure from '../anatomy/CardFigure';
-import { KIND_LABEL, allMuscleCards, type MuscleCard } from '../anatomy/cards';
+import { KIND_LABEL, allMuscleCards, mixSession, type MuscleCard } from '../anatomy/cards';
 import { MUSCLES } from '../anatomy/muscles';
 import { isDue } from '../lessons/srs';
 import { readLearning, recordReview } from '../lessons/store';
@@ -8,11 +8,11 @@ import { readLearning, recordReview } from '../lessons/store';
 const SESSION_SIZE = 10;
 const REGIONS = Object.fromEntries(Object.values(MUSCLES).map((m) => [m.key, m.region]));
 
-/** Cards due now first, then cards never seen, up to a short session. */
+/** Cards due now first, then cards never seen, mixed so muscles and question types alternate. */
 export function pickSession(cards: MuscleCard[], saved: ReturnType<typeof readLearning>['cards'], now: number): MuscleCard[] {
   const seen = cards.filter((c) => saved[c.id] && isDue(saved[c.id], now));
   const fresh = cards.filter((c) => !saved[c.id]);
-  return [...seen, ...fresh].slice(0, SESSION_SIZE);
+  return mixSession([...seen, ...fresh], SESSION_SIZE);
 }
 
 function Item({ card }: { card: MuscleCard }) {

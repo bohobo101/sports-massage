@@ -10,6 +10,8 @@ export type View = 'anterior' | 'posterior';
 export type MuscleFacts = {
   key: string;
   name: string;
+  /** Body group, so wrong answers come from the same area: 'upper arm' or 'thigh' */
+  group: string;
   origin: string;
   insertion: string;
   action: string;
@@ -43,6 +45,7 @@ export const MUSCLES: Record<string, MuscleFacts> = {
     insertion: 'Radial tuberosity and the bicipital aponeurosis',
     action: 'Flexes the elbow and supinates the forearm; helps flex the shoulder',
     biarticular: true, joints: 'shoulder and elbow', innervation: 'musculocutaneous nerve',
+    group: 'upper arm',
     region: 'the front of the upper arm',
     landmarks: [
       { name: 'supraglenoid tubercle', role: 'origin' }, { name: 'coracoid process', role: 'origin' },
@@ -60,6 +63,7 @@ export const MUSCLES: Record<string, MuscleFacts> = {
     insertion: 'Tibial tuberosity, through the quadriceps tendon, patella and patellar ligament',
     action: 'Extends the knee and flexes the hip',
     biarticular: true, joints: 'hip and knee', innervation: 'femoral nerve',
+    group: 'thigh',
     region: 'the front of the thigh, down the middle',
     landmarks: [
       { name: 'anterior inferior iliac spine', role: 'origin' }, { name: 'tibial tuberosity', role: 'insertion' },
@@ -76,6 +80,7 @@ export const MUSCLES: Record<string, MuscleFacts> = {
     insertion: 'Tibial tuberosity, through the quadriceps tendon, patella and patellar ligament',
     action: 'Extends the knee',
     biarticular: false, joints: 'knee', innervation: 'femoral nerve',
+    group: 'thigh',
     region: 'the front of the thigh, on the outer side',
     landmarks: [
       { name: 'greater trochanter', role: 'origin' }, { name: 'tibial tuberosity', role: 'insertion' },
