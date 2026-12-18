@@ -151,8 +151,9 @@ function Check({ lesson }: { lesson: Lesson }) {
     return (
       <div aria-live="polite" className="check-result">
         <h3>Your result</h3>
+        <p className="score-summary"><strong>{result.score === total ? `Ooh, you clever little sausage! ${result.score} out of ${total} right!` : `You got ${result.score} out of ${total} right.`}</strong></p>
         <p className="kit-hint">You can take the test as many times as you need to. The topics you’re a bit wobbly on will keep coming up till you’ve mastered them.</p>
-        <p><strong>You got {result.score} out of {total} right.</strong> {didPass ? 'You passed this check.' : `The pass mark is ${Math.round(PASS_MARK * 100)} per cent. Not yet, so revise the questions you missed and try again.`}</p>
+        <p>{didPass ? 'You passed this check.' : `The pass mark is ${Math.round(PASS_MARK * 100)} per cent. Not yet, so revise the questions you missed and try again.`}</p>
         {didPass && <p>Well done, you!</p>}
         {didPass && <SupportCard actionsDone={Object.values(quizzes).filter((r) => r.passed).length} placement="card" photoSrc={becks} />}
         <ol className="answers">
@@ -172,11 +173,6 @@ function Check({ lesson }: { lesson: Lesson }) {
           {nextLesson
             ? <a className="vote-btn" href={`/lessons/${nextLesson.id}`}>Next part</a>
             : <a className="vote-btn" href="/lessons">Back to lessons</a>}
-        </div>
-        <div className="score-bar" role="status">
-          {didPass
-            ? <p><strong>Congratulations!</strong> You got {result.score} out of {total} right.</p>
-            : <p>You got {result.score} out of {total} right. The pass mark is {Math.round(PASS_MARK * 100)} per cent.</p>}
         </div>
       </div>
     );
