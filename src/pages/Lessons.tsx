@@ -11,10 +11,10 @@ export default function Lessons() {
     <>
       <h1>Lessons</h1>
       <p className="lead">Short lessons, one step at a time. Each lesson ends with a short check.</p>
-      {toRevisit > 0 && (
-        <p className="kit-card"><a href="/review">Questions to revisit: {toRevisit}</a></p>
-      )}
-      <p className="kit-card"><a href="/favourites"><NavIcon name="favourite" /> Favourites</a> · <a href="/muscle-cards"><NavIcon name="cards" /> Muscle cards</a> · <a href="/mnemonics"><NavIcon name="memory" /> Memory aids</a></p>
+      <p className="lessons-tools">
+        {toRevisit > 0 && (<><a href="/review">Questions to revisit: {toRevisit}</a> · </>)}
+        <a href="/favourites"><NavIcon name="favourite" /> Favourites</a> · <a href="/muscle-cards"><NavIcon name="cards" /> Muscle cards</a> · <a href="/mnemonics"><NavIcon name="memory" /> Memory aids</a>
+      </p>
       {MODULES.map((m) => (
         <section key={m.number} className="kit-card" aria-labelledby={`m${m.number}-h`}>
           <h2 id={`m${m.number}-h`}>Module {m.number}: {m.title}</h2>
