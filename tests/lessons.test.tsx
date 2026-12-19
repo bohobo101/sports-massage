@@ -170,12 +170,11 @@ describe('lesson pages', () => {
     expect(screen.queryByRole('button', { name: 'Try the check again' })).toBeNull();
     expect(screen.getByRole('button', { name: 'Take the test again' })).toBeTruthy();
     expect(screen.getByRole('link', { name: 'Next part' }).getAttribute('href')).toBe(`/lessons/${LESSONS[2].id}`);
-    const bar = document.querySelector('.score-bar') as HTMLElement;
-    expect(bar.getAttribute('role')).toBe('status');
-    expect(bar.textContent).toContain('You got 4 out of 5 right');
+    expect(document.querySelector('.score-bar')).toBeNull();
+    expect(document.querySelector('.score-summary')!.textContent).toContain('You got 4 out of 5 right.');
   });
 
-  it('congratulates a full score in the score bar', () => {
+  it('shows a full score as the summary headline', () => {
     const { container } = render(<App />);
     const lesson = lessonById(LESSONS[1].id)!;
     act(() => navigate(`/lessons/${lesson.id}`));
@@ -183,7 +182,7 @@ describe('lesson pages', () => {
       fireEvent.click(container.querySelector(`input[name="${q.id}"][value="${q.answer}"]`)!);
     });
     fireEvent.click(screen.getByRole('button', { name: 'Check my answers' }));
-    expect((document.querySelector('.score-bar') as HTMLElement).textContent).toContain('Congratulations! You got 5 out of 5 right.');
+    expect(document.querySelector('.score-summary')!.textContent).toContain('Ooh, you clever little sausage! 5 out of 5 right!');
   });
 
   it('reassures the learner that they can retake the test', () => {
