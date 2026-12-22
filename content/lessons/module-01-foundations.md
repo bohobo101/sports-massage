@@ -7,7 +7,7 @@ source of truth: src/lessons/module-01.ts (the app reads this file). Regenerate 
 
 # Module 1: Foundations
 
-Three lessons. Each idea has a plain explanation, a silly picture, a memory aid and a massage example, then a short check with a "why" for every answer. Pass mark 80 per cent. Every fact was checked against the sources listed under each lesson.
+Three lessons. Each idea has a plain explanation, a silly picture, a memory aid and a massage example, then a short check with a "why" for every answer. Pass mark 75 per cent. Every fact was checked against the sources listed under each lesson.
 
 ## Lesson 1.1: The anatomical position (about 10 minutes)
 

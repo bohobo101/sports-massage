@@ -7,7 +7,7 @@ source of truth: src/lessons/module-04.ts (the app reads this file). Regenerate 
 
 # Module 4: Muscles
 
-Four lessons: the three muscle types and how a muscle is built; origin, insertion and team roles; how a muscle contracts and what a knot might be; fibre types and contraction types. Built from B3x's earlier course notes and the four deep dives (connective tissue, sliding filaments, fibre types, contraction types), which this module replaces. Each idea has a plain explanation, a silly picture, a memory aid tied to the topic and a massage example, then a short check with a "why" for every answer. Pass mark 80 per cent. Every fact was checked against the sources listed under each lesson. Claims that could not be checked were left out.
+Four lessons: the three muscle types and how a muscle is built; origin, insertion and team roles; how a muscle contracts and what a knot might be; fibre types and contraction types. Built from B3x's earlier course notes and the four deep dives (connective tissue, sliding filaments, fibre types, contraction types), which this module replaces. Each idea has a plain explanation, a silly picture, a memory aid tied to the topic and a massage example, then a short check with a "why" for every answer. Pass mark 75 per cent. Every fact was checked against the sources listed under each lesson. Claims that could not be checked were left out.
 
 ## Lesson 4.1: Three muscle types and how a muscle is built (about 20 minutes)
 

@@ -7,7 +7,7 @@ source of truth: src/lessons/module-05.ts (the app reads this file). Regenerate 
 
 # Module 5: Muscular system map
 
-Four lessons, head to toe: neck, shoulders and arms; the trunk; hips and thighs; the lower leg. Each muscle has a plain explanation, a silly picture, a memory aid and a massage example, then a short check with a "why" for every answer. Pass mark 80 per cent. Every fact was checked against the sources listed under each lesson. Claims that could not be checked (for example that sitting tightens the hip flexors) were left out.
+Four lessons, head to toe: neck, shoulders and arms; the trunk; hips and thighs; the lower leg. Each muscle has a plain explanation, a silly picture, a memory aid and a massage example, then a short check with a "why" for every answer. Pass mark 75 per cent. Every fact was checked against the sources listed under each lesson. Claims that could not be checked (for example that sitting tightens the hip flexors) were left out.
 ## Lesson 5.1: Neck, shoulders and arms (about 15 minutes)
 
 ### Your body is a city

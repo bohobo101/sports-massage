@@ -7,7 +7,7 @@ source of truth: src/lessons/module-17.ts (the app reads this file). Regenerate 
 
 # Module 17: Common sports injuries
 
-Four lessons: muscle strains; ligament sprains and the rolled ankle; tendinopathy; muscle soreness after exercise (DOMS). Each idea has a plain explanation, a silly picture, a memory aid tied to the topic and a massage example, then a short check with a "why" for every answer. Pass mark 80 per cent. Every fact was checked against the sources listed under each lesson. Claims that could not be checked were left out.
+Four lessons: muscle strains; ligament sprains and the rolled ankle; tendinopathy; muscle soreness after exercise (DOMS). Each idea has a plain explanation, a silly picture, a memory aid tied to the topic and a massage example, then a short check with a "why" for every answer. Pass mark 75 per cent. Every fact was checked against the sources listed under each lesson. Claims that could not be checked were left out.
 ## Lesson 17.1: Muscle strains (about 15 minutes)
 
 ### Strain or sprain?

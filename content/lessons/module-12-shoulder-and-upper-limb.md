@@ -7,7 +7,7 @@ source of truth: src/lessons/module-12.ts (the app reads this file). Regenerate 
 
 # Module 12: Shoulder and upper limb
 
-Three lessons: the shoulder girdle; the shoulder joint and rotator cuff; elbow, forearm, wrist and hand. Each idea has a plain explanation, a silly picture, a memory aid tied to the topic and a massage example, then a short check with a "why" for every answer. Pass mark 80 per cent. Every fact was checked against the sources listed under each lesson. Claims that could not be checked were left out.
+Three lessons: the shoulder girdle; the shoulder joint and rotator cuff; elbow, forearm, wrist and hand. Each idea has a plain explanation, a silly picture, a memory aid tied to the topic and a massage example, then a short check with a "why" for every answer. Pass mark 75 per cent. Every fact was checked against the sources listed under each lesson. Claims that could not be checked were left out.
 ## Lesson 12.1: The shoulder girdle (about 15 minutes)
 
 ### Two bones and a floating blade
@@ -148,7 +148,7 @@ Bigger muscles do the heavy lifting: the **deltoid** is the main abductor of the
    - C. Biceps, triceps, brachialis, deltoid
    - D. Supraspinatus, infraspinatus, teres major, serratus anterior
 
-   Why: SITS: supraspinatus, infraspinatus, teres minor, subscapularis. The last option is the sneaky one: teres major is not in the cuff (it’s teres minor), and serratus anterior moves the scapula. The others are big movers, not the cuff.
+   Why: SITS: supraspinatus, infraspinatus, teres minor, subscapularis. The sneaky answer swaps in teres major, which is not in the cuff (it’s teres minor), and serratus anterior, which moves the scapula. The others are big movers, not the cuff.
 
 3. Which rotator cuff muscle turns the arm inwards (medial rotation)?
 

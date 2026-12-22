@@ -7,7 +7,7 @@ source of truth: src/lessons/module-07.ts (the app reads this file). Regenerate 
 
 # Module 7: Cardiovascular system
 
-Three lessons: the heart; arteries, veins and capillaries; getting blood home. Each idea has a plain explanation, a silly picture, a memory aid and a massage example, then a short check with a "why" for every answer. Pass mark 80 per cent. Every fact was checked against the sources listed under each lesson. Claims that could not be checked were left out.
+Three lessons: the heart; arteries, veins and capillaries; getting blood home. Each idea has a plain explanation, a silly picture, a memory aid and a massage example, then a short check with a "why" for every answer. Pass mark 75 per cent. Every fact was checked against the sources listed under each lesson. Claims that could not be checked were left out.
 ## Lesson 7.1: The heart: two pumps in one (about 15 minutes)
 
 ### A fist-sized pump between the lungs

@@ -7,7 +7,7 @@ source of truth: src/lessons/module-02.ts (the app reads this file). Regenerate 
 
 # Module 2: Bones
 
-Three lessons: bone as living tissue; the axial and appendicular skeleton; the spine's regions and counts. Built from B3x's earlier course notes. Each idea has a plain explanation, a silly picture, a memory aid tied to the topic and a massage example, then a short check with a "why" for every answer. Pass mark 80 per cent. Every fact was checked against the sources listed under each lesson. Claims that could not be checked were left out.
+Three lessons: bone as living tissue; the axial and appendicular skeleton; the spine's regions and counts. Built from B3x's earlier course notes. Each idea has a plain explanation, a silly picture, a memory aid tied to the topic and a massage example, then a short check with a "why" for every answer. Pass mark 75 per cent. Every fact was checked against the sources listed under each lesson. Claims that could not be checked were left out.
 
 ## Lesson 2.1: Bone is alive (about 15 minutes)
 

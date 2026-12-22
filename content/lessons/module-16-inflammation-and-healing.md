@@ -7,7 +7,7 @@ source of truth: src/lessons/module-16.ts (the app reads this file). Regenerate 
 
 # Module 16: Inflammation and healing
 
-Three lessons: inflammation; how soft tissue heals; helping healing with PEACE and LOVE. Each idea has a plain explanation, a silly picture, a memory aid tied to the topic and a massage example, then a short check with a "why" for every answer. Pass mark 80 per cent. Every fact was checked against the sources listed under each lesson. Claims that could not be checked were left out.
+Three lessons: inflammation; how soft tissue heals; helping healing with PEACE and LOVE. Each idea has a plain explanation, a silly picture, a memory aid tied to the topic and a massage example, then a short check with a "why" for every answer. Pass mark 75 per cent. Every fact was checked against the sources listed under each lesson. Claims that could not be checked were left out.
 ## Lesson 16.1: Inflammation (about 15 minutes)
 
 ### The signs you can see and feel
@@ -94,7 +94,7 @@ If the cause isn’t sorted out, inflammation can become chronic. **Chronic infl
    - C. Red blood cells, then platelets
    - D. Fibroblasts, then neutrophils
 
-   Why: Neutrophils first, macrophages mop up: N before M. The first option is the same pair in the wrong order. Red cells and platelets aren’t the clean-up crew, and fibroblasts are the builders of the next lesson.
+   Why: Neutrophils first, macrophages mop up: N before M. Macrophages first is the same pair in the wrong order. Red cells and platelets aren’t the clean-up crew, and fibroblasts are the builders of the next lesson.
 
 Sources: [OpenStax Anatomy and Physiology, 21.2 Barrier Defenses and the Innate Immune Response](https://openstax.org/books/anatomy-and-physiology/pages/21-2-barrier-defenses-and-the-innate-immune-response)
 
@@ -184,7 +184,9 @@ P is **Protect**: limit movement for about 1 to 3 days, letting pain guide you.
 
 E is **Elevate**: raise the limb above the heart. The evidence is weak, but the risk is low.
 
-A is Avoid anti-inflammatories. Inflammation is part of healing, and the authors say there is no high-quality evidence for ice on soft tissue injuries.
+A is Avoid anti-inflammatories. Inflammation is part of healing, and the authors say there is no high-quality evidence for ice on soft tissue injuries. Never tell a client to stop prescribed medicine.
+
+PEACE is a newer approach. The NHS still advises ice for up to 20 minutes every 2 to 3 hours, so know both. It also says to avoid massage for the first couple of days.
 
 C is **Compress**, with tape or bandages, to limit swelling. E is Educate: active recovery beats passive treatment, and realistic expectations matter.
 
@@ -194,7 +196,7 @@ C is **Compress**, with tape or bandages, to limit swelling. E is Educate: activ
 
 **On the couch.** PEACE says to protect a fresh injury and avoid treatments that switch off inflammation. That means no deep work on a fresh injury. Educate the client, and refer if the injury looks serious.
 
-**Simpler version (shown on "I don't understand").** For a fresh injury, PEACE: protect it, raise it, avoid anti-inflammatories, compress it and learn what to expect. It replaces the older RICE advice.
+**Simpler version (shown on "I don't understand").** For a fresh injury, PEACE: protect it, raise it, avoid anti-inflammatories, compress it and learn what to expect. It is a newer approach than RICE. The NHS still advises ice, so know both.
 
 ### After the first few days: LOVE
 
@@ -223,7 +225,7 @@ E is Exercise: rebuild mobility, strength and balance.
    - C. Always rest
    - D. Assess
 
-   Why: Avoid anti-inflammatories, because inflammation is part of healing. “Apply ice” is the tempting one from the old RICE habit, but the authors found no high-quality evidence for ice. “Always rest” goes against loading early.
+   Why: Avoid anti-inflammatories, because inflammation is part of healing. “Apply ice” is the tempting one from RICE. The NHS still advises ice, but it isn’t part of PEACE. “Always rest” goes against loading early.
 
 2. In LOVE, what does the V stand for?
 
@@ -241,7 +243,7 @@ E is Exercise: rebuild mobility, strength and balance.
    - C. Ice for an hour, then run
    - D. Ignore it
 
-   Why: PEACE, and no deep work on a fresh injury. Deep friction on an acutely inflamed ligament goes against protect. Long icing isn’t backed by good evidence, and ignoring it misses the chance to educate.
+   Why: PEACE, and no deep work on a fresh injury. Deep friction on an acutely inflamed ligament goes against protect. An hour is far longer than the 20 minutes the NHS advises for ice, running is too soon, and ignoring it misses the chance to educate.
 
 4. Why does optimism appear in LOVE?
 
@@ -252,4 +254,4 @@ E is Exercise: rebuild mobility, strength and balance.
 
    Why: The authors note that fear, catastrophising and low mood can slow recovery. It’s not filler, it doesn’t act on swelling directly, and it works alongside exercise rather than replacing it.
 
-Sources: [Dubois and Esculier, Soft-tissue injuries simply need PEACE and LOVE, British Journal of Sports Medicine](https://bjsm.bmj.com/content/54/2/72.full); [Physiopedia, Soft Tissue Healing](https://www.physio-pedia.com/Soft_Tissue_Healing)
+Sources: [Dubois and Esculier, Soft-tissue injuries simply need PEACE and LOVE, British Journal of Sports Medicine](https://bjsm.bmj.com/content/54/2/72.full); [Physiopedia, Soft Tissue Healing](https://www.physio-pedia.com/Soft_Tissue_Healing); [NHS, Sprains and strains](https://www.nhs.uk/conditions/sprains-and-strains/)

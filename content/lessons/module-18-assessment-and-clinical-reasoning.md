@@ -7,7 +7,7 @@ source of truth: src/lessons/module-18.ts (the app reads this file). Regenerate 
 
 # Module 18: Assessment and clinical reasoning
 
-Three lessons: the consultation and SOAP notes; testing movement (active, passive, resisted); red flags and when to stop and refer. Each idea has a plain explanation, a silly picture, a memory aid tied to the topic and a massage example, then a short check with a "why" for every answer. Pass mark 80 per cent. Every fact was checked against the sources listed under each lesson. Claims that could not be checked were left out.
+Three lessons: the consultation and SOAP notes; testing movement (active, passive, resisted); red flags and when to stop and refer. Each idea has a plain explanation, a silly picture, a memory aid tied to the topic and a massage example, then a short check with a "why" for every answer. Pass mark 75 per cent. Every fact was checked against the sources listed under each lesson. Claims that could not be checked were left out.
 ## Lesson 18.1: The consultation and SOAP notes (about 15 minutes)
 
 ### Let the client tell the story
@@ -127,7 +127,7 @@ A health warning: studies haven’t proved this system is valid, and how reliabl
    - C. The client moves the joint on their own
    - D. You stretch the joint as far as it goes
 
-   Why: Push me: the client pushes and nothing moves (isometric). The first option is passive, the third is active, and stretching to the end of range isn’t a resisted test.
+   Why: Push me: the client pushes and nothing moves (isometric). If the client relaxes while you move the joint, that’s passive. If they move it on their own, that’s active, and stretching to the end of range isn’t a resisted test.
 
 2. Which is inert tissue in Cyriax’s system?
 
@@ -166,15 +166,15 @@ Sources: [Wikipedia, James Cyriax](https://en.wikipedia.org/wiki/James_Cyriax); 
 
 Examples include a history of cancer, unexplained weight loss, fever or chills, and pain that doesn’t improve. Age over 50 adds to concern when combined with others.
 
-Red flags are screening aids, not a diagnosis. One on its own often means little: in one study night pain wasn’t linked to any particular diagnosis. Several together should raise your suspicion.
+Red flags are screening aids, not a diagnosis. Some matter on their own: past cancer was the strongest single flag for spinal cancer in a BMJ review. Others mean less alone: in one study night pain wasn’t linked to any particular diagnosis. Several together should raise your suspicion.
 
-**Picture this.** A football linesman raising a red flag. One flag might be offside by a whisker. Three flags waving at once and the referee definitely stops the game.
+**Picture this.** A football linesman raising a red flag. For a small flag, the referee takes a closer look. For a big one, the whistle blows and the game stops, even if it’s the only flag up.
 
-**Memory aid: One flag, ask more. Lots of flags, stop the game.** A single red flag means ask more questions. Several together means stop and refer to a doctor.
+**Memory aid: Big flags stop the game.** Some flags stop the game alone: numb saddle, new bladder or bowel changes, suspected DVT. Back pain with past cancer: GP before treatment. Other flags: ask more, and refer if unsure.
 
 **On the couch.** A client over 50 with back pain who mentions they’ve lost weight without trying, and had cancer in the past, needs to see their GP before you treat. You’re not diagnosing: you’re noticing and referring.
 
-**Simpler version (shown on "I don't understand").** Red flags are warning signs of something serious, like a history of cancer, unexplained weight loss or fever. Several together means stop and refer.
+**Simpler version (shown on "I don't understand").** Red flags are warning signs of something serious, like a history of cancer, unexplained weight loss or fever. Some mean stop and refer even on their own. For others, ask more, and refer if unsure.
 
 ### Two you must never miss
 
@@ -197,11 +197,11 @@ Never massage a leg you suspect has a DVT.
 1. What is the best way to think about red flags?
 
    - A. Each one proves serious disease
-   - B. They are screening aids: several together raise concern (right answer)
+   - B. They are screening aids: some stop treatment alone, others mean ask more (right answer)
    - C. They don’t matter for massage therapists
    - D. Only doctors need to know them
 
-   Why: Screening aids: one flag, ask more; lots of flags, stop the game. A single flag doesn’t prove disease, and massage therapists are often the first to notice, so they matter to you.
+   Why: Big flags stop the game: a numb saddle, new bladder or bowel changes or a suspected DVT is enough alone. For others, ask more, and refer if unsure. A flag doesn’t prove disease, and massage therapists are often the first to notice, so they matter to you.
 
 2. A client with back pain mentions numbness around their bottom and trouble passing urine. What should you do?
 
@@ -230,4 +230,4 @@ Never massage a leg you suspect has a DVT.
 
    Why: Call 999: the clot may have travelled to the lungs. A GP next week is far too slow, massaging could make things worse, and waiting is dangerous.
 
-Sources: [Physiopedia, Red Flags in Spinal Conditions](https://www.physio-pedia.com/Red_Flags_in_Spinal_Conditions); [Night pain and red flags in back pain (PubMed 29509613)](https://pubmed.ncbi.nlm.nih.gov/29509613/); [Torbay and South Devon NHS Foundation Trust, Cauda Equina Syndrome](https://www.torbayandsouthdevon.nhs.uk/services/specialist-spinal-orthopaedic-physiotherapy-service/common-spinal-conditions/cauda-equina-syndrome/); [NHS, Deep vein thrombosis (DVT)](https://www.nhs.uk/conditions/deep-vein-thrombosis-dvt/)
+Sources: [Physiopedia, Red Flags in Spinal Conditions](https://www.physio-pedia.com/Red_Flags_in_Spinal_Conditions); [Downie and others, Red flags to screen for malignancy and fracture in patients with low back pain: systematic review, BMJ](https://repub.eur.nl/pub/72777); [Night pain and red flags in back pain (PubMed 29509613)](https://pubmed.ncbi.nlm.nih.gov/29509613/); [Torbay and South Devon NHS Foundation Trust, Cauda Equina Syndrome](https://www.torbayandsouthdevon.nhs.uk/services/specialist-spinal-orthopaedic-physiotherapy-service/common-spinal-conditions/cauda-equina-syndrome/); [NHS, Deep vein thrombosis (DVT)](https://www.nhs.uk/conditions/deep-vein-thrombosis-dvt/)

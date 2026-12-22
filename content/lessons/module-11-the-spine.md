@@ -7,7 +7,7 @@ source of truth: src/lessons/module-11.ts (the app reads this file). Regenerate 
 
 # Module 11: The spine
 
-Three lessons: the building blocks (vertebrae); curves, discs and ligaments; the muscles that hold you up. Each idea has a plain explanation, a silly picture, a memory aid tied to the topic and a massage example, then a short check with a "why" for every answer. Pass mark 80 per cent. Every fact was checked against the sources listed under each lesson. Claims that could not be checked were left out.
+Three lessons: the building blocks (vertebrae); curves, discs and ligaments; the muscles that hold you up. Each idea has a plain explanation, a silly picture, a memory aid tied to the topic and a massage example, then a short check with a "why" for every answer. Pass mark 75 per cent. Every fact was checked against the sources listed under each lesson. Claims that could not be checked were left out.
 ## Lesson 11.1: The building blocks: vertebrae (about 15 minutes)
 
 ### Five regions, one column

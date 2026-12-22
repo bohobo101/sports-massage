@@ -7,7 +7,7 @@ source of truth: src/lessons/module-21.ts (the app reads this file). Regenerate 
 
 # Module 21: Case studies and professional practice
 
-Three lessons: consent and client records; contraindications; professional practice and a worked case that brings the course together. Each idea has a plain explanation, a silly picture, a memory aid tied to the topic and a massage example, then a short check with a "why" for every answer. Pass mark 80 per cent. Every fact was checked against the sources listed under each lesson. Claims that could not be checked were left out. Contraindication lists vary between sources, so the lesson teaches the groups and "if unsure, refer" rather than one fixed list.
+Three lessons: consent and client records; contraindications; professional practice and a worked case that brings the course together. Each idea has a plain explanation, a silly picture, a memory aid tied to the topic and a massage example, then a short check with a "why" for every answer. Pass mark 75 per cent. Every fact was checked against the sources listed under each lesson. Claims that could not be checked were left out. Contraindication lists vary between sources, so the lesson teaches the groups and "if unsure, refer" rather than one fixed list.
 ## Lesson 21.1: Consent and client records (about 15 minutes)
 
 ### What makes consent valid
@@ -180,13 +180,13 @@ Part of being professional is knowing your **scope**: the limits of what you are
 
 Sam, 28, plays Sunday football. Four days ago they felt a sharp pain in the back of the right thigh while sprinting. It’s bruised and tender, and they can walk, but it hurts to lengthen the stride. No numbness, no fever, and the calf isn’t swollen.
 
-Assessment (Modules 17 and 18): a sudden pain while sprinting fits a **hamstring strain**. No gap is felt, so it doesn’t look like a grade 3. No red flags, and no signs of DVT.
+Assessment (Modules 17 and 18): Sam’s story shows no red flags and no signs of DVT, so get consent, then test. A sudden pain while sprinting fits a **hamstring strain**. No gap is felt, so it doesn’t look like a grade 3.
 
-Plan (Modules 16 and 20): at four days, Sam is between the inflammation peak and early proliferation, so no deep work on the injury. Get consent, work on other areas, educate about **PEACE** and **LOVE**, set a **SMART** goal with Sam, and refer to a physio for loading exercises. Review next week.
+Plan (Modules 16 and 20): at four days, Sam is between the inflammation peak and early proliferation, so no deep work on the injury. Agree the plan with Sam, work on other areas, educate about **PEACE** and **LOVE**, set a **SMART** goal with Sam, and refer to a physio for loading exercises. Review next week.
 
 **Picture this.** Sam on the couch, with little sticky notes from every module stuck to their leg: “strain?”, “red flags clear”, “day 4: wet concrete”, “SMART goal”, “consent ✓”.
 
-**Memory aid: Count it on one hand.** Every case, one finger at a time. Thumb: hear the story. Index: test. Middle: check the red flags. Ring: work out the healing stage. Little finger: plan, with consent.
+**Memory aid: Count it on one hand.** Every case, one finger at a time. Thumb: hear the story and check red flags. Index: get consent, then test. Middle: work out the healing stage. Ring: agree the plan. Little finger: treat and review.
 
 **On the couch.** This is what a real session looks like. Each module gives you one piece, and the case is where they come together.
 
@@ -223,11 +223,11 @@ Plan (Modules 16 and 20): at four days, Sam is between the inflammation peak and
 
 4. What is the right order for working through any case?
 
-   - A. Plan, test, story, flags
-   - B. Story, test, flags, healing stage, plan (right answer)
-   - C. Flags, plan, story, test
-   - D. Test, plan, story, flags
+   - A. Plan, consent, story and red flags, test, healing stage
+   - B. Story and red flags, consent, test, healing stage, plan (right answer)
+   - C. Story, test, red flags, healing stage, plan, consent
+   - D. Test, story, consent, plan, red flags
 
-   Why: Story, test, flags, stage, plan. The other orders jump to a plan or test before hearing the story, which is how important clues get missed.
+   Why: Story and red flags, consent, test, healing stage, plan. The other orders test or plan before checking red flags and getting consent, which isn’t safe.
 
 Sources: [CNHC, Code of Conduct, Ethics and Performance](https://www.cnhc.org.uk/code-conduct-registrants); [Physiopedia, Soft Tissue Healing](https://www.physio-pedia.com/Soft_Tissue_Healing)

@@ -1,5 +1,5 @@
 // @vitest-environment jsdom
-import { afterEach, beforeEach, describe, expect, it } from 'vitest';
+import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import { act, cleanup, fireEvent, render, screen } from '@testing-library/react';
 import App from '../src/App';
 import { navigate } from '../src/router';
@@ -8,13 +8,21 @@ import { State } from 'ts-fsrs';
 import { dueQuestionIds } from '../src/lessons/review';
 import { LESSONS, lessonById, passed } from '../src/lessons';
 import { readLearning, resetLearningCache } from '../src/lessons/store';
+import type { Question } from '../src/lessons/types';
 import { nextLessonAfter } from '../src/pages/Lesson';
 
 window.scrollTo = () => {};
 const DAY = 86_400_000;
 
+/** Answers are shuffled on screen, so choose by the words, not the position. */
+function choose(container: HTMLElement, q: Question, right: boolean) {
+  const want = q.options[right ? q.answer : (q.answer + 1) % q.options.length];
+  const labels = [...container.querySelectorAll<HTMLInputElement>(`input[name="${q.id}"]`)].map((i) => i.closest('label')!);
+  fireEvent.click(labels.find((l) => l.textContent === want)!.querySelector('input')!);
+}
+
 beforeEach(() => { localStorage.clear(); resetLearningCache(); });
-afterEach(() => { cleanup(); localStorage.clear(); resetLearningCache(); history.replaceState(null, '', '/'); });
+afterEach(() => { vi.restoreAllMocks(); cleanup(); localStorage.clear(); resetLearningCache(); history.replaceState(null, '', '/'); });
 
 describe('spaced repetition', () => {
   it('sends a missed question back to be relearnt the same day', () => {
@@ -95,9 +103,14 @@ describe('lesson content', () => {
     const ids = LESSONS.flatMap((l) => [l.id, ...l.sections.map((s) => s.id), ...l.questions.map((q) => q.id)]);
     expect(new Set(ids).size).toBe(ids.length);
   });
-  it('uses an 80 per cent pass mark', () => {
+  it('uses a 75 per cent pass mark, so one slip in four still passes', () => {
+    expect(passed(3, 4)).toBe(true);
+    expect(passed(2, 4)).toBe(false);
     expect(passed(4, 5)).toBe(true);
     expect(passed(3, 5)).toBe(false);
+  });
+  it('never refers to an answer by its position, because answers are shuffled', () => {
+    for (const q of LESSONS.flatMap((l) => l.questions)) expect(q.explanation, q.id).not.toMatch(/\b(first|second|third|fourth|last) (option|answer|one|choice)\b|\boption [A-D]\b/i);
   });
   it('has no em dashes in learner-facing text', () => {
     const text = JSON.stringify(LESSONS);
@@ -148,8 +161,7 @@ describe('lesson pages', () => {
     act(() => navigate(`/lessons/${lesson.id}`));
     // Get one question wrong out of five: 80 per cent, which is a pass.
     lesson.questions.forEach((q, i) => {
-      const pick = i === 0 ? (q.answer === 0 ? 1 : 0) : q.answer;
-      fireEvent.click(container.querySelector(`input[name="${q.id}"][value="${pick}"]`)!);
+      choose(container, q, i !== 0);
     });
     fireEvent.click(screen.getByRole('button', { name: 'Check my answers' }));
     expect(screen.getAllByText(/You got 4 out of 5 right/).length).toBeGreaterThan(0);
@@ -162,8 +174,7 @@ describe('lesson pages', () => {
     const lesson = lessonById(LESSONS[1].id)!;
     act(() => navigate(`/lessons/${lesson.id}`));
     lesson.questions.forEach((q, i) => {
-      const pick = i === 0 ? (q.answer === 0 ? 1 : 0) : q.answer;
-      fireEvent.click(container.querySelector(`input[name="${q.id}"][value="${pick}"]`)!);
+      choose(container, q, i !== 0);
     });
     fireEvent.click(screen.getByRole('button', { name: 'Check my answers' }));
     expect(screen.queryByRole('button', { name: 'Test me again' })).toBeNull();
@@ -179,7 +190,7 @@ describe('lesson pages', () => {
     const lesson = lessonById(LESSONS[1].id)!;
     act(() => navigate(`/lessons/${lesson.id}`));
     lesson.questions.forEach((q) => {
-      fireEvent.click(container.querySelector(`input[name="${q.id}"][value="${q.answer}"]`)!);
+      choose(container, q, true);
     });
     fireEvent.click(screen.getByRole('button', { name: 'Check my answers' }));
     expect(document.querySelector('.score-summary')!.textContent).toContain('Ooh, you clever little sausage! 5 out of 5 right!');
@@ -190,10 +201,33 @@ describe('lesson pages', () => {
     const lesson = lessonById(LESSONS[1].id)!;
     act(() => navigate(`/lessons/${lesson.id}`));
     lesson.questions.forEach((q) => {
-      fireEvent.click(container.querySelector(`input[name="${q.id}"][value="${q.answer}"]`)!);
+      choose(container, q, true);
     });
     fireEvent.click(screen.getByRole('button', { name: 'Check my answers' }));
     expect(screen.getByText(/You can take the test as many times as you need to/)).toBeTruthy();
+  });
+
+  it('shuffles the answers on the first check and in the review queue', () => {
+    const lesson = LESSONS.find((l) => l.code === '21.1')!;
+    const q = lesson.questions[0];
+    const spy = vi.spyOn(Math, 'random').mockReturnValue(0);
+    const shown = (c: HTMLElement) => [...c.querySelectorAll(`input[name="${q.id}"]`)].map((i) => i.closest('label')!.textContent);
+    const { container } = render(<App />);
+    act(() => navigate(`/lessons/${lesson.id}`));
+    expect(shown(container)).not.toEqual(q.options);
+    expect([...shown(container)].sort()).toEqual([...q.options].sort());
+    lesson.questions.forEach((x, i) => choose(container, x, i !== 0));
+    fireEvent.click(screen.getByRole('button', { name: 'Check my answers' }));
+    expect(readLearning().quizzes[lesson.id].passed).toBe(true);
+    act(() => navigate('/review'));
+    vi.spyOn(Date, 'now').mockReturnValue(Date.now() + 2 * DAY);
+    act(() => navigate('/'));
+    act(() => navigate('/review'));
+    expect(shown(container)).not.toEqual(q.options);
+    choose(container, q, true);
+    fireEvent.click(screen.getAllByRole('button', { name: 'Check this answer' })[0]);
+    expect(container.querySelector('.review-item [role="status"]')!.textContent).toContain('Right');
+    spy.mockRestore();
   });
 
   it('has no next part after the last lesson', () => {

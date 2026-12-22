@@ -7,7 +7,7 @@ source of truth: src/lessons/module-06.ts (the app reads this file). Regenerate 
 
 # Module 6: Nervous system
 
-Four lessons: the wiring (nerve cells); the spinal cord and spinal nerves; sensation and pain; reflexes and autopilot. Each idea has a plain explanation, a silly picture, a memory aid and a massage example, then a short check with a "why" for every answer. Pass mark 80 per cent. Every fact was checked against the sources listed under each lesson. Claims that could not be checked were left out.
+Four lessons: the wiring (nerve cells); the spinal cord and spinal nerves; sensation and pain; reflexes and autopilot. Each idea has a plain explanation, a silly picture, a memory aid and a massage example, then a short check with a "why" for every answer. Pass mark 75 per cent. Every fact was checked against the sources listed under each lesson. Claims that could not be checked were left out.
 ## Lesson 6.1: The wiring: nerve cells (about 15 minutes)
 
 ### Head office and the cables

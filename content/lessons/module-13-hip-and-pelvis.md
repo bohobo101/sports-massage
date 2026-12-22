@@ -7,7 +7,7 @@ source of truth: src/lessons/module-13.ts (the app reads this file). Regenerate 
 
 # Module 13: Hip and pelvis
 
-Three lessons: the pelvic girdle; the hip joint; muscles of the hip. Each idea has a plain explanation, a silly picture, a memory aid tied to the topic and a massage example, then a short check with a "why" for every answer. Pass mark 80 per cent. Every fact was checked against the sources listed under each lesson. Claims that could not be checked were left out.
+Three lessons: the pelvic girdle; the hip joint; muscles of the hip. Each idea has a plain explanation, a silly picture, a memory aid tied to the topic and a massage example, then a short check with a "why" for every answer. Pass mark 75 per cent. Every fact was checked against the sources listed under each lesson. Claims that could not be checked were left out.
 ## Lesson 13.1: The pelvic girdle (about 15 minutes)
 
 ### Three bones welded into one

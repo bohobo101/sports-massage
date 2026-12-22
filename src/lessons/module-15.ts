@@ -154,7 +154,7 @@ export const MODULE_15_LESSONS: Lesson[] = [
         prompt: 'What is the correct order of stance?',
         options: ['Toe off, heel off, foot flat, heel strike, mid-stance', 'Heel strike, foot flat, mid-stance, heel off, toe off', 'Mid-stance, heel strike, toe off, foot flat, heel off', 'Foot flat, heel strike, heel off, mid-stance, toe off'],
         answer: 1,
-        explanation: 'Heel hits, foot flats, middle stands, heel lifts, toe leaves. The first option is the same list backwards, and the others are jumbled.',
+        explanation: 'Heel hits, foot flats, middle stands, heel lifts, toe leaves. Toe leaves first is the same list backwards, and the others are jumbled.',
       },
       {
         id: 'm15-q2-3',
