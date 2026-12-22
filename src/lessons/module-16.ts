@@ -8,6 +8,7 @@ import type { Lesson } from './types';
 const INNATE = { title: 'OpenStax Anatomy and Physiology, 21.2 Barrier Defenses and the Innate Immune Response', url: 'https://openstax.org/books/anatomy-and-physiology/pages/21-2-barrier-defenses-and-the-innate-immune-response' };
 const HEALING = { title: 'Physiopedia, Soft Tissue Healing', url: 'https://www.physio-pedia.com/Soft_Tissue_Healing' };
 const PEACE = { title: 'Dubois and Esculier, Soft-tissue injuries simply need PEACE and LOVE, British Journal of Sports Medicine', url: 'https://bjsm.bmj.com/content/54/2/72.full' };
+const NHS_SPRAINS = { title: 'NHS, Sprains and strains', url: 'https://www.nhs.uk/conditions/sprains-and-strains/' };
 
 export const MODULE_16_LESSONS: Lesson[] = [
   {
@@ -86,7 +87,7 @@ export const MODULE_16_LESSONS: Lesson[] = [
         prompt: 'Which cells arrive early, and which come in to clear the debris?',
         options: ['Macrophages first, then neutrophils', 'Neutrophils first, then macrophages', 'Red blood cells, then platelets', 'Fibroblasts, then neutrophils'],
         answer: 1,
-        explanation: 'Neutrophils first, macrophages mop up: N before M. The first option is the same pair in the wrong order. Red cells and platelets aren’t the clean-up crew, and fibroblasts are the builders of the next lesson.',
+        explanation: 'Neutrophils first, macrophages mop up: N before M. Macrophages first is the same pair in the wrong order. Red cells and platelets aren’t the clean-up crew, and fibroblasts are the builders of the next lesson.',
       },
     ],
   },
@@ -165,7 +166,7 @@ export const MODULE_16_LESSONS: Lesson[] = [
     title: 'Helping healing: PEACE and LOVE',
     minutes: 15,
     reviewed: true,
-    sources: [PEACE, HEALING],
+    sources: [PEACE, HEALING, NHS_SPRAINS],
     sections: [
       {
         id: 'm16-l3-peace',
@@ -174,13 +175,14 @@ export const MODULE_16_LESSONS: Lesson[] = [
           'Blaise Dubois and Jean-Francois Esculier wrote **PEACE** and **LOVE** for soft tissue injuries in the British Journal of Sports Medicine. Many people still learned the older **RICE** (rest, ice, compression, elevation).',
           'P is **Protect**: limit movement for about 1 to 3 days, letting pain guide you.',
           'E is **Elevate**: raise the limb above the heart. The evidence is weak, but the risk is low.',
-          'A is Avoid anti-inflammatories. Inflammation is part of healing, and the authors say there is no high-quality evidence for ice on soft tissue injuries.',
+          'A is Avoid anti-inflammatories. Inflammation is part of healing, and the authors say there is no high-quality evidence for ice on soft tissue injuries. Never tell a client to stop prescribed medicine.',
+          'PEACE is a newer approach. The NHS still advises ice for up to 20 minutes every 2 to 3 hours, so know both. It also says to avoid massage for the first couple of days.',
           'C is **Compress**, with tape or bandages, to limit swelling. E is Educate: active recovery beats passive treatment, and realistic expectations matter.',
         ],
         picture: 'A peace sign held up over a freshly sprained ankle resting on a cushion, wrapped in a bandage, with a little sign saying “let the crew work”.',
         memoryAid: { title: 'PEACE first, while the crew works', text: 'Protect, Elevate, Avoid anti-inflammatories, Compress, Educate. Keep the peace while inflammation does its job.' },
         onTheCouch: 'PEACE says to protect a fresh injury and avoid treatments that switch off inflammation. That means no deep work on a fresh injury. Educate the client, and refer if the injury looks serious.',
-        simpler: 'For a fresh injury, PEACE: protect it, raise it, avoid anti-inflammatories, compress it and learn what to expect. It replaces the older RICE advice.',
+        simpler: 'For a fresh injury, PEACE: protect it, raise it, avoid anti-inflammatories, compress it and learn what to expect. It is a newer approach than RICE. The NHS still advises ice, so know both.',
       },
       {
         id: 'm16-l3-love',
@@ -203,7 +205,7 @@ export const MODULE_16_LESSONS: Lesson[] = [
         prompt: 'In PEACE, what does the A stand for?',
         options: ['Apply ice', 'Avoid anti-inflammatories', 'Always rest', 'Assess'],
         answer: 1,
-        explanation: 'Avoid anti-inflammatories, because inflammation is part of healing. “Apply ice” is the tempting one from the old RICE habit, but the authors found no high-quality evidence for ice. “Always rest” goes against loading early.',
+        explanation: 'Avoid anti-inflammatories, because inflammation is part of healing. “Apply ice” is the tempting one from RICE. The NHS still advises ice, but it isn’t part of PEACE. “Always rest” goes against loading early.',
       },
       {
         id: 'm16-q3-2',
@@ -217,7 +219,7 @@ export const MODULE_16_LESSONS: Lesson[] = [
         prompt: 'A client sprained their ankle yesterday and it is hot and swollen. What fits best?',
         options: ['Deep friction massage on the ligament', 'PEACE: protect, elevate, compress, educate, and avoid deep work on the area', 'Ice for an hour, then run', 'Ignore it'],
         answer: 1,
-        explanation: 'PEACE, and no deep work on a fresh injury. Deep friction on an acutely inflamed ligament goes against protect. Long icing isn’t backed by good evidence, and ignoring it misses the chance to educate.',
+        explanation: 'PEACE, and no deep work on a fresh injury. Deep friction on an acutely inflamed ligament goes against protect. An hour is far longer than the 20 minutes the NHS advises for ice, running is too soon, and ignoring it misses the chance to educate.',
       },
       {
         id: 'm16-q3-4',

@@ -58,6 +58,6 @@ export const questionById = (id: string): { question: Question; lesson: Lesson }
   return undefined;
 };
 
-/** Pass mark for a lesson check (PLAYBOOK section 15). */
-export const PASS_MARK = 0.8;
+/** Pass mark for a lesson check. B3x chose 75% on 22 Dec 2026 instead of the playbook's 80%, because most checks have four questions and 80% meant getting all four right. */
+export const PASS_MARK = 0.75;
 export const passed = (score: number, total: number): boolean => score / total >= PASS_MARK;

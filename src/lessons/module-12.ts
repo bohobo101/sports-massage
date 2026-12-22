@@ -139,7 +139,7 @@ export const MODULE_12_LESSONS: Lesson[] = [
         prompt: 'Which four muscles make up the rotator cuff?',
         options: ['Supraspinatus, infraspinatus, teres minor, subscapularis', 'Deltoid, trapezius, rhomboids, teres major', 'Biceps, triceps, brachialis, deltoid', 'Supraspinatus, infraspinatus, teres major, serratus anterior'],
         answer: 0,
-        explanation: 'SITS: supraspinatus, infraspinatus, teres minor, subscapularis. The last option is the sneaky one: teres major is not in the cuff (it’s teres minor), and serratus anterior moves the scapula. The others are big movers, not the cuff.',
+        explanation: 'SITS: supraspinatus, infraspinatus, teres minor, subscapularis. The sneaky answer swaps in teres major, which is not in the cuff (it’s teres minor), and serratus anterior, which moves the scapula. The others are big movers, not the cuff.',
       },
       {
         id: 'm12-q2-3',

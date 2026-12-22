@@ -10,6 +10,7 @@ const CYRIAX = { title: 'Wikipedia, James Cyriax', url: 'https://en.wikipedia.or
 const HANCHARD = { title: 'Hanchard, Howe and Gilbert, Diagnosis of shoulder pain by history and selective tissue tension: agreement between assessors (Teesside University)', url: 'https://research.tees.ac.uk/en/publications/diagnosis-of-shoulder-pain-by-history-and-selective-tissue-tensio/' };
 const RED_FLAGS = { title: 'Physiopedia, Red Flags in Spinal Conditions', url: 'https://www.physio-pedia.com/Red_Flags_in_Spinal_Conditions' };
 const NIGHT_PAIN = { title: 'Night pain and red flags in back pain (PubMed 29509613)', url: 'https://pubmed.ncbi.nlm.nih.gov/29509613/' };
+const CANCER_FLAG = { title: 'Downie and others, Red flags to screen for malignancy and fracture in patients with low back pain: systematic review, BMJ', url: 'https://repub.eur.nl/pub/72777' };
 const CES = { title: 'Torbay and South Devon NHS Foundation Trust, Cauda Equina Syndrome', url: 'https://www.torbayandsouthdevon.nhs.uk/services/specialist-spinal-orthopaedic-physiotherapy-service/common-spinal-conditions/cauda-equina-syndrome/' };
 const DVT = { title: 'NHS, Deep vein thrombosis (DVT)', url: 'https://www.nhs.uk/conditions/deep-vein-thrombosis-dvt/' };
 
@@ -124,7 +125,7 @@ export const MODULE_18_LESSONS: Lesson[] = [
         prompt: 'In a resisted test, what happens?',
         options: ['The client relaxes and you move the joint', 'The client pushes against your hand while the joint stays still', 'The client moves the joint on their own', 'You stretch the joint as far as it goes'],
         answer: 1,
-        explanation: 'Push me: the client pushes and nothing moves (isometric). The first option is passive, the third is active, and stretching to the end of range isn’t a resisted test.',
+        explanation: 'Push me: the client pushes and nothing moves (isometric). If the client relaxes while you move the joint, that’s passive. If they move it on their own, that’s active, and stretching to the end of range isn’t a resisted test.',
       },
       {
         id: 'm18-q2-2',
@@ -156,7 +157,7 @@ export const MODULE_18_LESSONS: Lesson[] = [
     title: 'Red flags: when to stop and refer',
     minutes: 15,
     reviewed: true,
-    sources: [RED_FLAGS, NIGHT_PAIN, CES, DVT],
+    sources: [RED_FLAGS, CANCER_FLAG, NIGHT_PAIN, CES, DVT],
     sections: [
       {
         id: 'm18-l3-what',
@@ -164,12 +165,12 @@ export const MODULE_18_LESSONS: Lesson[] = [
         paragraphs: [
           '**Red flags** are signs and symptoms that might mean something serious, such as cancer, infection, a fracture or nerve compression, is behind the pain.',
           'Examples include a history of cancer, unexplained weight loss, fever or chills, and pain that doesn’t improve. Age over 50 adds to concern when combined with others.',
-          'Red flags are screening aids, not a diagnosis. One on its own often means little: in one study night pain wasn’t linked to any particular diagnosis. Several together should raise your suspicion.',
+          'Red flags are screening aids, not a diagnosis. Some matter on their own: past cancer was the strongest single flag for spinal cancer in a BMJ review. Others mean less alone: in one study night pain wasn’t linked to any particular diagnosis. Several together should raise your suspicion.',
         ],
-        picture: 'A football linesman raising a red flag. One flag might be offside by a whisker. Three flags waving at once and the referee definitely stops the game.',
-        memoryAid: { title: 'One flag, ask more. Lots of flags, stop the game', text: 'A single red flag means ask more questions. Several together means stop and refer to a doctor.' },
+        picture: 'A football linesman raising a red flag. For a small flag, the referee takes a closer look. For a big one, the whistle blows and the game stops, even if it’s the only flag up.',
+        memoryAid: { title: 'Big flags stop the game', text: 'Some flags stop the game alone: numb saddle, new bladder or bowel changes, suspected DVT. Back pain with past cancer: GP before treatment. Other flags: ask more, and refer if unsure.' },
         onTheCouch: 'A client over 50 with back pain who mentions they’ve lost weight without trying, and had cancer in the past, needs to see their GP before you treat. You’re not diagnosing: you’re noticing and referring.',
-        simpler: 'Red flags are warning signs of something serious, like a history of cancer, unexplained weight loss or fever. Several together means stop and refer.',
+        simpler: 'Red flags are warning signs of something serious, like a history of cancer, unexplained weight loss or fever. Some mean stop and refer even on their own. For others, ask more, and refer if unsure.',
       },
       {
         id: 'm18-l3-emergencies',
@@ -189,9 +190,9 @@ export const MODULE_18_LESSONS: Lesson[] = [
       {
         id: 'm18-q3-1',
         prompt: 'What is the best way to think about red flags?',
-        options: ['Each one proves serious disease', 'They are screening aids: several together raise concern', 'They don’t matter for massage therapists', 'Only doctors need to know them'],
+        options: ['Each one proves serious disease', 'They are screening aids: some stop treatment alone, others mean ask more', 'They don’t matter for massage therapists', 'Only doctors need to know them'],
         answer: 1,
-        explanation: 'Screening aids: one flag, ask more; lots of flags, stop the game. A single flag doesn’t prove disease, and massage therapists are often the first to notice, so they matter to you.',
+        explanation: 'Big flags stop the game: a numb saddle, new bladder or bowel changes or a suspected DVT is enough alone. For others, ask more, and refer if unsure. A flag doesn’t prove disease, and massage therapists are often the first to notice, so they matter to you.',
       },
       {
         id: 'm18-q3-2',

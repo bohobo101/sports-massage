@@ -7,7 +7,7 @@ source of truth: src/lessons/module-20.ts (the app reads this file). Regenerate 
 
 # Module 20: Treatment planning
 
-Three lessons: setting goals with the client; timing before, after and between events; matching treatment to the healing stage. Each idea has a plain explanation, a silly picture, a memory aid tied to the topic and a massage example, then a short check with a "why" for every answer. Pass mark 80 per cent. Every fact was checked against the sources listed under each lesson. Claims that could not be checked were left out.
+Three lessons: setting goals with the client; timing before, after and between events; matching treatment to the healing stage. Each idea has a plain explanation, a silly picture, a memory aid tied to the topic and a massage example, then a short check with a "why" for every answer. Pass mark 75 per cent. Every fact was checked against the sources listed under each lesson. Claims that could not be checked were left out.
 ## Lesson 20.1: Setting goals with the client (about 15 minutes)
 
 ### Why goals come first
@@ -164,17 +164,17 @@ The healing phases from Module 16 are your best guide to what to do.
 
 In the first days (bleeding and **inflammation**, peaking at 1 to 3 days), follow **PEACE**: protect the area, and avoid deep work on it. You can still work on other areas.
 
-During **proliferation** (from about 24 to 48 hours up to 2 to 3 weeks), new tissue is being laid down. It is still the weaker type III collagen, so work gently around the area.
+During **proliferation** (from about 24 to 48 hours up to 2 to 3 weeks), new tissue is being laid down. It is still the weaker type III collagen, so work gently around the area. A few days after the injury, start **LOVE** gently: pain-free movement and exercise.
 
-**Remodelling** then carries on for a long time. This is when the tissue is ready for more work, alongside the **LOVE** approach of load and exercise.
+**Remodelling** then carries on for a long time. This is when the tissue is ready for firmer hands-on work, while the load and exercise of LOVE carry on.
 
 **Picture this.** A building site. In the first days, there’s a “keep out” sign round the wet concrete. Later the builders are working and you can help carefully. Months on, the decorators are in and you can get stuck in.
 
-**Memory aid: Wet concrete, keep off.** Days old: keep off the wet concrete (PEACE, no deep work). Weeks to months: help with the LOVE (load, exercise, more hands-on work).
+**Memory aid: Wet concrete, keep off.** First days: PEACE. After a few days: start LOVE gently. Weeks to months: firmer hands-on work.
 
 **On the couch.** Always ask when an injury happened. A hamstring strain from yesterday means no deep work on it. One from three months ago, now in remodelling, can be treated more firmly alongside their strengthening.
 
-**Simpler version (shown on "I don't understand").** Use the healing stage to choose treatment. Fresh injuries: protect and avoid deep work. Older injuries in remodelling: more hands-on work alongside exercise.
+**Simpler version (shown on "I don't understand").** Use the healing stage to choose treatment. Fresh injuries: protect and avoid deep work. After a few days: start gentle movement. Older injuries in remodelling: more hands-on work alongside exercise.
 
 ### Treat, review, adjust
 

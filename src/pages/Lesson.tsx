@@ -1,7 +1,7 @@
 import { useState, type FormEvent } from 'react';
 import { usePath, normalise } from '../router';
 import { LESSONS, lessonById, passed, PASS_MARK } from '../lessons';
-import { buildRetest } from '../lessons/retest';
+import { buildRetest, reorderOptions } from '../lessons/retest';
 import FavouriteToggle from '../components/FavouriteToggle';
 import { sectionKey } from '../lessons/favourites';
 import { recordQuiz, updateExplanation, useLearning, type Vote } from '../lessons/store';
@@ -112,7 +112,7 @@ function Check({ lesson }: { lesson: Lesson }) {
   const { quizzes } = useLearning();
   const saved = quizzes[lesson.id];
   /** The questions on the screen: the lesson's own check, or a "Test me again" retest */
-  const [active, setActive] = useState<Question[]>(() => lesson.questions);
+  const [active, setActive] = useState<Question[]>(() => lesson.questions.map((q) => reorderOptions(q)));
   const [answers, setAnswers] = useState<(number | undefined)[]>(() => lesson.questions.map(() => undefined));
   const [result, setResult] = useState<{ score: number; checked: boolean[] } | null>(null);
   const [missing, setMissing] = useState(0);
@@ -237,7 +237,7 @@ export function LessonView({ lesson }: { lesson: Lesson }) {
       <section className="lesson-section" aria-labelledby="check-h">
         <h2 id="check-h">Check your learning</h2>
         <p>Pick one answer for each question. You need {Math.round(PASS_MARK * 100)} per cent to pass.</p>
-        <Check lesson={lesson} />
+        <Check key={lesson.id} lesson={lesson} />
       </section>
       <section className="lesson-section" aria-labelledby="sources-h">
         <h2 id="sources-h" className="sources-heading">Sources</h2>

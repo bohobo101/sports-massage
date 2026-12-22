@@ -7,7 +7,7 @@ source of truth: src/lessons/module-14.ts (the app reads this file). Regenerate 
 
 # Module 14: Knee and ankle
 
-Three lessons: the knee joint; muscles that move the knee; ankle and foot. Each idea has a plain explanation, a silly picture, a memory aid tied to the topic and a massage example, then a short check with a "why" for every answer. Pass mark 80 per cent. Every fact was checked against the sources listed under each lesson. Claims that could not be checked were left out.
+Three lessons: the knee joint; muscles that move the knee; ankle and foot. Each idea has a plain explanation, a silly picture, a memory aid tied to the topic and a massage example, then a short check with a "why" for every answer. Pass mark 75 per cent. Every fact was checked against the sources listed under each lesson. Claims that could not be checked were left out.
 ## Lesson 14.1: The knee joint (about 20 minutes)
 
 ### Four bones meet at the knee

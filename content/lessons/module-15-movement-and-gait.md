@@ -7,7 +7,7 @@ source of truth: src/lessons/module-15.ts (the app reads this file). Regenerate 
 
 # Module 15: Movement and gait
 
-Three lessons: posture; the walking cycle; running, and muscle patterns. Each idea has a plain explanation, a silly picture, a memory aid tied to the topic and a massage example, then a short check with a "why" for every answer. Pass mark 80 per cent. Every fact was checked against the sources listed under each lesson. Claims that could not be checked were left out.
+Three lessons: posture; the walking cycle; running, and muscle patterns. Each idea has a plain explanation, a silly picture, a memory aid tied to the topic and a massage example, then a short check with a "why" for every answer. Pass mark 75 per cent. Every fact was checked against the sources listed under each lesson. Claims that could not be checked were left out.
 ## Lesson 15.1: Posture (about 15 minutes)
 
 ### What posture really is
@@ -166,7 +166,7 @@ This is the waiter’s tray from Module 13. If gluteus medius is weak, the oppos
    - C. Mid-stance, heel strike, toe off, foot flat, heel off
    - D. Foot flat, heel strike, heel off, mid-stance, toe off
 
-   Why: Heel hits, foot flats, middle stands, heel lifts, toe leaves. The first option is the same list backwards, and the others are jumbled.
+   Why: Heel hits, foot flats, middle stands, heel lifts, toe leaves. Toe leaves first is the same list backwards, and the others are jumbled.
 
 3. What do the dorsiflexors do at heel strike?
 

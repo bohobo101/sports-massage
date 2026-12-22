@@ -6,7 +6,7 @@ reviewed: false
 
 # Sports Massage Anatomy and Physiology
 
-A course in 6 phases and 21 modules. Each module has lessons. Each lesson ends with a short check (pass mark 80 per cent). Missed questions come back in the app's review queue.
+A course in 6 phases and 21 modules. Each module has lessons. Each lesson ends with a short check (pass mark 75 per cent). Missed questions come back in the app's review queue.
 
 Time: 20 to 45 minutes a day. Progress is in content/PROGRESS.md, which is shared with the teacher.
 

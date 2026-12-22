@@ -177,13 +177,13 @@ export const MODULE_19_LESSONS: Lesson[] = [
         heading: 'Deep friction: popular, but unproven',
         paragraphs: [
           '**Deep friction** massage, made famous by James Cyriax (Module 18), is used on tendons and ligaments. The idea is to keep tissue mobile and stop scar tissue sticking where it shouldn’t.',
-          'A systematic review of deep friction for tendinopathy found only anecdotal support. The studies were too different to combine, and therapists don’t all apply it the same way.',
+          'A systematic review of deep friction for tendinopathy found some benefit alongside other treatments, but nobody has shown that friction works on its own. The studies were too different to combine, and therapists don’t all apply it the same way.',
           'That doesn’t mean never use it. It means be honest that the evidence is limited, and use it as one part of a plan alongside loading exercise.',
         ],
-        picture: 'A shiny bottle labelled “Deep Friction: works wonders!” with a tiny print underneath reading “based on anecdotes”.',
+        picture: 'A shiny bottle labelled “Deep Friction: works wonders!” with a tiny print underneath reading “not proven on its own”.',
         memoryAid: { title: 'Popular is not proven', text: 'Lots of therapists use deep friction, but popularity isn’t evidence. Check the label before you make the claim.' },
         onTheCouch: 'If you use friction on an old tennis elbow, tell the client it may help as part of their plan, alongside the loading exercises from their physio, rather than promising it will fix it.',
-        simpler: 'Deep friction is widely used on tendons and ligaments, but good evidence that it works is lacking. Use it honestly, as one part of a plan.',
+        simpler: 'Deep friction is widely used on tendons and ligaments, but nobody has shown that it works on its own. Use it honestly, as one part of a plan.',
       },
     ],
     questions: [
@@ -204,9 +204,9 @@ export const MODULE_19_LESSONS: Lesson[] = [
       {
         id: 'm19-q3-3',
         prompt: 'What did a systematic review say about deep friction massage for tendinopathy?',
-        options: ['Strong evidence that it works', 'Only anecdotal support, and the studies were too different to combine', 'It is dangerous and banned', 'It works better than exercise'],
+        options: ['Strong evidence that it works', 'Some benefit alongside other treatments, but not shown to work on its own', 'It is dangerous and banned', 'It works better than exercise'],
         answer: 1,
-        explanation: 'Popular is not proven: support was anecdotal. There is no strong evidence, it isn’t banned, and there is no evidence it beats loading exercise.',
+        explanation: 'Popular is not proven: there was some benefit at the elbow and shoulder alongside other treatments, but friction hasn’t been shown to work on its own. That isn’t strong evidence, it isn’t banned, and the review didn’t show it beats exercise.',
       },
       {
         id: 'm19-q3-4',

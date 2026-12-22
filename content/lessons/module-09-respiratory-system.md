@@ -7,7 +7,7 @@ source of truth: src/lessons/module-09.ts (the app reads this file). Regenerate 
 
 # Module 9: Respiratory system
 
-Two lessons: airways and lungs; the breathing muscles. Each idea has a plain explanation, a silly picture, a memory aid and a massage example, then a short check with a "why" for every answer. Pass mark 80 per cent. Every fact was checked against the sources listed under each lesson. Claims that could not be checked were left out.
+Two lessons: airways and lungs; the breathing muscles. Each idea has a plain explanation, a silly picture, a memory aid and a massage example, then a short check with a "why" for every answer. Pass mark 75 per cent. Every fact was checked against the sources listed under each lesson. Claims that could not be checked were left out.
 
 ## Lesson 9.1: Airways and lungs (about 15 minutes)
 

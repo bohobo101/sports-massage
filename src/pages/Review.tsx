@@ -1,10 +1,15 @@
 import { useState, type FormEvent } from 'react';
 import { questionById } from '../lessons';
+import { reorderOptions } from '../lessons/retest';
 import { dueQuestionIds } from '../lessons/review';
 import { readLearning, recordReview } from '../lessons/store';
 
 function ReviewItem({ id }: { id: string }) {
-  const found = questionById(id);
+  // Answers are shuffled once, when the question first appears
+  const [found] = useState(() => {
+    const f = questionById(id);
+    return f && { ...f, question: reorderOptions(f.question) };
+  });
   const [choice, setChoice] = useState<number | undefined>(undefined);
   const [checked, setChecked] = useState<boolean | null>(null);
   if (!found) return null;
