@@ -74,6 +74,8 @@ Share this page with the teacher. Status key: done, in progress, next, not start
 | 17.2 | Ligament sprains and the rolled ankle | written | in app |
 | 17.3 | Tendinopathy | written | in app |
 | 17.4 | Muscle soreness after exercise (DOMS) | written | in app |
+| 17.5 | Shin, bone and heel pain | written | in app |
+| 17.6 | Achilles rupture, frozen shoulder and concussion | written | in app |
 | 18 | Assessment and clinical reasoning (content/lessons/module-18-assessment-and-clinical-reasoning.md) | written, waiting for B3x's review (9 Dec 2026) | not yet taken |
 | 18.1 | The consultation and SOAP notes | written | in app |
 | 18.2 | Testing movement: active, passive, resisted | written | in app |
@@ -102,7 +104,7 @@ Share this page with the teacher. Status key: done, in progress, next, not start
 - Module 7 memory aids: atria arrive, ventricles vent; right to the lungs, left to the lot; Try Pulling My Aorta (valve order); A for Away; systolic squeezes, diastolic dozes; squeeze and seal (muscle pump); one hot, swollen leg? Not on my couch (DVT).
 - Module 8 memory aids: 20, 17, 3 (litres leaked, returned, drained as lymph); no pump, so jump; right takes a quarter, thoracic takes the rest; neck, pits and bits (node sites); hard, growing or stuck? Get it checked.
 - Module 9 memory aids: No Posh Lady Takes Buses Before Afternoon (airway route); crowded to roomy (gas exchange); down and out, air comes in; scalenes lift, abs squeeze; CO2 is the boss.
-- Module 17 memory aids: T for Tug, P for Pivot (strain or sprain); frayed, half, snapped (strain grades); does the gate still shut? (sprain grades); ATFL Always Tears First; no fire, just fraying (tendinopathy); react, fray, decay (tendon continuum); DOMS: Delayed, and Downhill; lactate has an alibi.
+- Module 17 memory aids: T for Tug, P for Pivot (strain or sprain); frayed, half, snapped (strain grades); does the gate still shut? (sprain grades); ATFL Always Tears First; no fire, just fraying (tendinopathy); react, fray, decay (tendon continuum); DOMS: Delayed, and Downhill; lactate has an alibi; stripe or spot? (shin splints or stress fracture); first steps hurt most (plantar heel pain); kicked by a ghost (Achilles rupture); freezing, frozen, thawing (frozen shoulder); if in doubt, sit them out (concussion).
 - Module 18 memory aids: detective questions (where, when, how); SOAP: say, find, think, do; they move, you move, nobody moves (active, passive, resisted); same way ligament, opposite way muscle; one flag ask more, lots of flags stop the game; saddle, bladder, legs: A&E now, hot calf: hands off.
 - Module 19 memory aids: effleurage glides, petrissage kneads (French roots); Every Player Feels Tension Vanish (the five strokes); body, blood, brain, mood (how massage may work); sore? massage scores; massage doesn't flush; popular is not proven.
 - Module 20 memory aids: destination before route; SMART hits the bullseye; before the race, short and pacey; after the race is massage's place; wet concrete, keep off; recalculating (assess, plan, treat, review).

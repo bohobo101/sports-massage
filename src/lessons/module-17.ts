@@ -15,6 +15,19 @@ const KHAN = { title: 'Khan and others, Histopathology of common tendinopathies,
 const DOMS = { title: 'Wikipedia, Delayed onset muscle soreness', url: 'https://en.wikipedia.org/wiki/Delayed_onset_muscle_soreness' };
 const GUO = { title: 'Guo and others, Massage alleviates delayed onset muscle soreness after strenuous exercise, Frontiers in Physiology', url: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC5623674/' };
 
+const NHS_SHIN = { title: 'NHS, Shin splints', url: 'https://www.nhs.uk/conditions/shin-splints/' };
+const MTSS = { title: 'Physiopedia, Medial Tibial Stress Syndrome', url: 'https://www.physio-pedia.com/Medial_Tibial_Stress_Syndrome' };
+const RADIO_MTSS = { title: 'Radiopaedia, Medial tibial stress syndrome', url: 'https://radiopaedia.org/articles/10776' };
+const GLOS_SF = { title: 'Gloucestershire Hospitals NHS, Caring for a stress fracture', url: 'https://www.gloshospitals.nhs.uk/documents/26002/Caring_for_a_stress_fracture_GHPI1576_03_26.pdf' };
+const NHS_PF = { title: 'NHS, Plantar fasciitis', url: 'https://www.nhs.uk/conditions/plantar-fasciitis/' };
+const CUH_ACH = { title: 'Cambridge University Hospitals NHS, Achilles tendon rupture', url: 'https://www.cuh.nhs.uk/patient-information/achilles-tendon-rupture/' };
+const STG_ACH = { title: 'St George’s University Hospitals NHS, Achilles tendon rupture leaflet', url: 'https://www.stgeorges.nhs.uk/wp-content/uploads/2023/12/AAE_ATR_LP.pdf' };
+const OUH_ACH = { title: 'Oxford University Hospitals NHS, Achilles tendon rupture leaflet', url: 'https://ulive.ouh.nhs.uk/media/u4ymsqg2/86567pachilles.pdf' };
+const NHS_FS = { title: 'NHS, Frozen shoulder', url: 'https://www.nhs.uk/conditions/frozen-shoulder/' };
+const PMC_FS = { title: 'Frozen shoulder: overview of clinical presentation and review of the current evidence base for management strategies (PMC)', url: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC7720362/' };
+const PP_FS = { title: 'Physiopedia, Frozen Shoulder', url: 'https://www.physio-pedia.com/Frozen_Shoulder' };
+const GOV_CONC = { title: 'GOV.UK, Landmark concussion guidance for grassroots sport published', url: 'https://www.gov.uk/government/news/landmark-concussion-guidance-for-grassroots-sport-published' };
+const NHS_HEAD = { title: 'NHS, Head injury and concussion', url: 'https://www.nhs.uk/conditions/head-injury-and-concussion/' };
 export const MODULE_17_LESSONS: Lesson[] = [
   {
     id: 'm17-l1-strains',
@@ -281,6 +294,155 @@ export const MODULE_17_LESSONS: Lesson[] = [
         options: ['Massage made soreness worse', 'Massage was linked with less soreness at 24 to 72 hours', 'Massage had no effect', 'Massage cured DOMS straight away'],
         answer: 1,
         explanation: 'Less soreness at 24, 48 and 72 hours, plus better strength. It didn’t find massage made things worse or did nothing, and “cured straight away” overstates a “could be effective” finding.',
+      },
+    ],
+  },
+  {
+    id: 'm17-l5-shin-heel',
+    module: 17,
+    code: '17.5',
+    title: 'Shin, bone and heel pain',
+    minutes: 15,
+    reviewed: true,
+    sources: [NHS_SHIN, MTSS, RADIO_MTSS, GLOS_SF, NHS_PF],
+    sections: [
+      {
+        id: 'm17-l5-shin',
+        heading: 'Shin splints or stress fracture?',
+        paragraphs: [
+          '**Shin splints** is pain and tenderness along the shin, usually caused by exercise. Its medical name is **medial tibial stress syndrome (MTSS)**, because the pain sits along the inner (medial) edge of the lower part of the tibia.',
+          'It’s more likely when someone starts exercising after a break, runs or jumps on hard surfaces, or has poor running technique. It isn’t serious and usually gets better within a few weeks.',
+          'A **stress fracture** is a tiny crack in a bone from repeated stress. The tibia and the metatarsals in the foot are common sites. Physiopedia describes MTSS as an early stage on the same path towards a tibial stress fracture.',
+          'The clue is how spread out the pain is. Shin splints hurt along a long strip of bone, more than 5 cm. A stress fracture hurts in one small spot, and pressing that spot hurts. Its pain gets worse with running or jumping and eases with rest. Stress fractures don’t always show on an X-ray.',
+        ],
+        picture: 'Shin splints: a long, sore stripe painted down the inside of the shin with a paint roller. Stress fracture: one angry red dot made with a marker pen.',
+        memoryAid: { title: 'Stripe or spot?', text: 'Shin splints are a stripe, a stress fracture is a spot. If the client can put one fingertip on the pain, think bone and refer.' },
+        onTheCouch: 'A runner says their shin hurts. Ask them to show you. If they run their hand along a long stretch of the inner shin, that fits shin splints. If they point to one tender spot on the bone, stop and send them to their GP.',
+        simpler: 'Shin splints: pain along a long stretch of the inner shin, from too much running. Stress fracture: a tiny crack, so the pain is in one spot that hurts to press. Spot pain means refer.',
+      },
+      {
+        id: 'm17-l5-heel',
+        heading: 'Plantar heel pain',
+        paragraphs: [
+          'The **plantar fascia** is the tough band under the foot that joins the heel bone to the toes. Straining it gives **plantar fasciitis**: pain on the bottom of the foot, around the heel and arch.',
+          'The pain is usually worst with the first steps after sleeping or resting, and eases as you move about. Stretching the sole hurts too, such as raising the toes or climbing stairs.',
+          'It’s more likely in people aged about 40 to 60, those who’ve just started exercising on hard surfaces, and those with tight calves. Standing a lot, poorly cushioned shoes and being overweight add to the risk.',
+          'The NHS says to see a GP if it hasn’t improved after 2 weeks of self-care, if it’s severe or keeps coming back, if the foot tingles or goes numb, or if someone with diabetes has foot pain.',
+        ],
+        picture: 'A bowstring strung under the foot from heel to toes. First thing in the morning it’s stiff and twangs painfully, then loosens up as you walk.',
+        memoryAid: { title: 'First steps hurt most', text: 'Plantar heel pain is a morning grump: worst on the first steps out of bed, better once it gets going.' },
+        onTheCouch: 'Tight calves are a risk factor, so check the calves of a client with heel pain. If their foot tingles or feels numb, or they have diabetes, send them to their GP.',
+        simpler: 'The plantar fascia runs under the foot from heel to toes. When it’s strained, the heel hurts most on the first steps in the morning. Tingling, numbness or diabetes means see a GP.',
+      },
+    ],
+    questions: [
+      {
+        id: 'm17-q5-1',
+        prompt: 'A runner points to one small spot on their shin bone that hurts when pressed. What should you think of first?',
+        options: ['A stress fracture, so refer them', 'Shin splints, so massage the spot firmly', 'Plantar fasciitis', 'DOMS from their last run'],
+        answer: 0,
+        explanation: 'Stripe or spot: one tender spot on the bone suggests a stress fracture. Shin splints hurt along a long strip, more than 5 cm. Plantar fasciitis is under the heel, and DOMS is muscle soreness, not bone pain.',
+      },
+      {
+        id: 'm17-q5-2',
+        prompt: 'What is the medical name for shin splints?',
+        options: ['Plantar fasciitis', 'Medial tibial stress syndrome', 'Lateral ankle sprain', 'Achilles tendinopathy'],
+        answer: 1,
+        explanation: 'The pain is on the inner (medial) edge of the tibia, from stress. A lateral ankle sprain is a ligament injury, and the other two are the heel and sole.',
+      },
+      {
+        id: 'm17-q5-3',
+        prompt: 'When is plantar heel pain usually at its worst?',
+        options: ['Only when swimming', 'Only at night in bed', 'The first steps after sleeping or resting', 'Late in a long run, then gone by morning'],
+        answer: 2,
+        explanation: 'First steps hurt most, and it eases as you move about. Swimming is suggested as a gentle option, not a trigger, and night pain in bed isn’t its typical pattern.',
+      },
+      {
+        id: 'm17-q5-4',
+        prompt: 'A client with heel pain says their foot has started tingling. What should you do?',
+        options: ['Massage deeper to break up the tissue', 'Tell them it’s normal for plantar fasciitis', 'Ask them to walk barefoot on hard floors', 'Suggest they see their GP'],
+        answer: 3,
+        explanation: 'The NHS lists tingling or loss of feeling in the foot as a reason to see a GP. Deeper massage won’t answer the question, tingling isn’t a normal sign, and walking barefoot on hard floors is one of the things to avoid.',
+      },
+    ],
+  },
+  {
+    id: 'm17-l6-red-flags',
+    module: 17,
+    code: '17.6',
+    title: 'Achilles rupture, frozen shoulder and concussion',
+    minutes: 15,
+    reviewed: true,
+    sources: [CUH_ACH, STG_ACH, OUH_ACH, NHS_FS, PMC_FS, PP_FS, GOV_CONC, NHS_HEAD],
+    sections: [
+      {
+        id: 'm17-l6-achilles',
+        heading: 'Achilles tendon rupture',
+        paragraphs: [
+          'An **Achilles tendon rupture** is a tear right through the tendon at the back of the ankle. It often happens with a sudden push of the calf, such as sprinting.',
+          'People often say it felt as if someone had kicked or hit them in the back of the heel or calf, and they turn round to find nobody there. There may be a snap or pop. Afterwards they struggle to walk and can’t stand on tiptoe.',
+          'This needs the same day: A&E or an urgent care centre. Hospitals usually put the leg in a boot or cast with the toes pointing down.',
+        ],
+        picture: 'A footballer spins round to tell off whoever kicked them, and the pitch behind them is empty.',
+        memoryAid: { title: 'Kicked by a ghost', text: 'If a client says “someone kicked me” and nobody did, think Achilles rupture. Can’t tiptoe? Off to A&E.' },
+        onTheCouch: 'If a client limps in saying they felt a kick at the back of the ankle and can’t rise onto tiptoe, don’t massage. Send them to A&E straight away.',
+        simpler: 'A ruptured Achilles feels like a kick in the back of the leg, sometimes with a snap. The client can’t stand on tiptoe. Send them to A&E the same day.',
+      },
+      {
+        id: 'm17-l6-frozen',
+        heading: 'Frozen shoulder',
+        paragraphs: [
+          '**Frozen shoulder** (adhesive capsulitis) makes the shoulder painful and stiff for months, sometimes years. The capsule around the glenohumeral joint (Module 12) thickens and tightens.',
+          'It tends to move through stages. First it’s mainly painful (the freezing stage), then mainly stiff (frozen), then movement slowly comes back (thawing). Most people improve within 6 to 18 months, though thawing can take up to 2 years.',
+          'It’s most common between 40 and 70, more common in women, and linked with diabetes. Pain is often worse at night. Both the movements the client does and the ones you do for them are reduced.',
+        ],
+        picture: 'A shoulder that goes through the weather: freezing (ow, it’s getting cold), frozen (solid ice, can’t move), thawing (dripping slowly back to life).',
+        memoryAid: { title: 'Freezing, frozen, thawing', text: 'Hurts, then stuck, then slowly better. Like a winter pond.' },
+        onTheCouch: 'A woman in her fifties with diabetes says her shoulder has been stiff and painful for months and keeps her awake. If she hasn’t seen her GP, suggest she does. Work gently within the movement she has, and don’t force the stiff joint.',
+        simpler: 'Frozen shoulder is a painful, stiff shoulder that lasts months. It hurts first, then stiffens, then slowly frees up. It’s most common from 40 to 70, more in women and people with diabetes.',
+      },
+      {
+        id: 'm17-l6-concussion',
+        heading: 'Concussion',
+        paragraphs: [
+          '**Concussion** is a brain injury from a knock to the head or body. UK guidance for grassroots sport sums it up as “If in doubt, sit them out”.',
+          'Anyone who might be concussed should be taken out of play straight away. Nobody should go back to sport within 24 hours of a suspected concussion, and they should call NHS 111 within 24 hours. A gradual return to work, school and sport is advised.',
+          'Call 999 if they were knocked out and haven’t woken up, can’t stay awake, have a fit, have trouble walking, balancing, understanding or speaking, or their behaviour has changed. The NHS says not to play contact sport for at least 3 weeks after a head injury.',
+        ],
+        picture: 'A referee holding up a big sign: “If in doubt, sit them out”, while the player sits on the bench with an ice lolly.',
+        memoryAid: { title: 'If in doubt, sit them out', text: 'It rhymes, and it’s the real slogan. Out today, no sport for 24 hours, and no contact sport for 3 weeks.' },
+        onTheCouch: 'At a pitch-side event, a player who took a knock to the head wants a quick rub to get back on. Don’t treat them to send them back. Make sure they’re taken out of play and the team’s medical lead knows.',
+        simpler: 'Concussion is a brain injury from a knock. If in doubt, sit them out: off the pitch now, no sport for 24 hours, call NHS 111, and 999 for red flags like a fit or not waking.',
+      },
+    ],
+    questions: [
+      {
+        id: 'm17-q6-1',
+        prompt: 'A client says it felt like someone kicked the back of their ankle, but nobody was there. They can’t stand on tiptoe. What should you do?',
+        options: ['Send them to A&E the same day', 'Use deep friction on the tendon', 'Book them in again in a week', 'Tell them it’s just DOMS'],
+        answer: 0,
+        explanation: 'Kicked by a ghost and can’t tiptoe suggests an Achilles rupture, which needs A&E the same day. Friction or waiting a week would delay care, and DOMS doesn’t cause a sudden kick-like pain.',
+      },
+      {
+        id: 'm17-q6-2',
+        prompt: 'In frozen shoulder, which stage is mainly stiffness rather than pain?',
+        options: ['Reactive', 'Frozen', 'Freezing', 'Thawing'],
+        answer: 1,
+        explanation: 'Freezing is mainly painful, frozen is mainly stiff, and thawing is when movement comes back. Reactive is a stage of the tendon continuum from lesson 17.3, not frozen shoulder.',
+      },
+      {
+        id: 'm17-q6-3',
+        prompt: 'What does “If in doubt, sit them out” mean in UK grassroots sport?',
+        options: ['Only players who were knocked out need to stop', 'A quick massage can clear concussion', 'Anyone who might be concussed comes off straight away and doesn’t return within 24 hours', 'Players can return after a 10-minute rest'],
+        answer: 2,
+        explanation: 'Remove at once and no sport for 24 hours. A short rest isn’t enough, you don’t have to be knocked out to be concussed, and massage doesn’t treat a brain injury.',
+      },
+      {
+        id: 'm17-q6-4',
+        prompt: 'Which client is most typical of frozen shoulder?',
+        options: ['A 20-year-old sprinter with a snap at the back of the ankle', 'A runner with one tender spot on the shin', 'A rugby player who was knocked out', 'A 55-year-old woman with diabetes and a stiff, painful shoulder for months'],
+        answer: 3,
+        explanation: 'Frozen shoulder is most common from 40 to 70, more in women and linked with diabetes. The others are an Achilles rupture, a possible stress fracture and a concussion.',
       },
     ],
   },
