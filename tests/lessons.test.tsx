@@ -81,7 +81,7 @@ describe('lesson content', () => {
     expect(LESSONS.filter((l) => l.module === 14).map((l) => l.code)).toEqual(['14.1', '14.2', '14.3']);
     expect(LESSONS.filter((l) => l.module === 15).map((l) => l.code)).toEqual(['15.1', '15.2', '15.3']);
     expect(LESSONS.filter((l) => l.module === 16).map((l) => l.code)).toEqual(['16.1', '16.2', '16.3']);
-    expect(LESSONS.filter((l) => l.module === 17).map((l) => l.code)).toEqual(['17.1', '17.2', '17.3', '17.4']);
+    expect(LESSONS.filter((l) => l.module === 17).map((l) => l.code)).toEqual(['17.1', '17.2', '17.3', '17.4', '17.5', '17.6']);
     expect(LESSONS.filter((l) => l.module === 18).map((l) => l.code)).toEqual(['18.1', '18.2', '18.3']);
     expect(LESSONS.filter((l) => l.module === 19).map((l) => l.code)).toEqual(['19.1', '19.2', '19.3']);
     expect(LESSONS.filter((l) => l.module === 20).map((l) => l.code)).toEqual(['20.1', '20.2', '20.3']);
