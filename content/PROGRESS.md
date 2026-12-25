@@ -84,6 +84,7 @@ Share this page with the teacher. Status key: done, in progress, next, not start
 | 19.1 | The five classic strokes | written | in app |
 | 19.2 | What massage does to the body | written | in app |
 | 19.3 | Massage myths and honest claims | written | in app |
+| 19.4 | Advanced techniques | written | in app |
 | 20 | Treatment planning (content/lessons/module-20-treatment-planning.md) | written, waiting for B3x's review (9 Dec 2026) | not yet taken |
 | 20.1 | Setting goals with the client | written | in app |
 | 20.2 | Timing: pre-event, post-event and between events | written | in app |
@@ -106,6 +107,6 @@ Share this page with the teacher. Status key: done, in progress, next, not start
 - Module 9 memory aids: No Posh Lady Takes Buses Before Afternoon (airway route); crowded to roomy (gas exchange); down and out, air comes in; scalenes lift, abs squeeze; CO2 is the boss.
 - Module 17 memory aids: T for Tug, P for Pivot (strain or sprain); frayed, half, snapped (strain grades); does the gate still shut? (sprain grades); ATFL Always Tears First; no fire, just fraying (tendinopathy); react, fray, decay (tendon continuum); DOMS: Delayed, and Downhill; lactate has an alibi; stripe or spot? (shin splints or stress fracture); first steps hurt most (plantar heel pain); kicked by a ghost (Achilles rupture); freezing, frozen, thawing (frozen shoulder); if in doubt, sit them out (concussion).
 - Module 18 memory aids: detective questions (where, when, how); SOAP: say, find, think, do; they move, you move, nobody moves (active, passive, resisted); same way ligament, opposite way muscle; one flag ask more, lots of flags stop the game; saddle, bladder, legs: A&E now, hot calf: hands off.
-- Module 19 memory aids: effleurage glides, petrissage kneads (French roots); Every Player Feels Tension Vanish (the five strokes); body, blood, brain, mood (how massage may work); sore? massage scores; massage doesn't flush; popular is not proven.
+- Module 19 memory aids: effleurage glides, petrissage kneads (French roots); Every Player Feels Tension Vanish (the five strokes); body, blood, brain, mood (how massage may work); sore? massage scores; massage doesn't flush; popular is not proven; lock, then stretch (STR and MFR); Make Effort, Then stretch and Push, Nap, Further (MET and PNF).
 - Module 20 memory aids: destination before route; SMART hits the bullseye; before the race, short and pacey; after the race is massage's place; wet concrete, keep off; recalculating (assess, plan, treat, review).
 - Module 21 memory aids: the VIC stool (voluntary, informed, capacity); health notes get the gold lock; red couch, red patch, amber (contraindications); don't shake the pipe (DVT); know your map, use the signposts; story, test, flags, stage, plan.

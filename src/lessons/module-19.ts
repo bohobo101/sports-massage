@@ -11,6 +11,12 @@ const GUO = { title: 'Guo and others, Massage alleviates delayed onset muscle so
 const WILTSHIRE = { title: 'Wiltshire and others, Massage impairs postexercise muscle blood flow and “lactic acid” removal, Medicine and Science in Sports and Exercise (PubMed)', url: 'https://pubmed.ncbi.nlm.nih.gov/19997015/' };
 const DFM = { title: 'Physiopedia, Deep Friction Massage', url: 'https://www.physio-pedia.com/Deep_Friction_Massage' };
 const DFM_REVIEW = { title: 'Systematic review of deep friction massage for tendinopathy (PubMed 22234925)', url: 'https://pubmed.ncbi.nlm.nih.gov/22234925/' };
+const HK_STR = { title: 'Human Kinetics, How soft tissue release works (excerpt from Sanderson, Soft Tissue Release)', url: 'https://us.humankinetics.com/blogs/excerpt/how-soft-tissue-release-works' };
+const HK_STR_FACTORS = { title: 'Human Kinetics, Factors to consider for soft tissue release treatments', url: 'https://us.humankinetics.com/blogs/excerpt/factors-to-consider-for-soft-tissue-release-str-treatments' };
+const AJIMSHA = { title: 'Ajimsha and others, Effectiveness of myofascial release: systematic review of randomized controlled trials (PubMed)', url: 'https://pubmed.ncbi.nlm.nih.gov/25603749/' };
+const FRANKE = { title: 'Franke and others, Muscle energy technique for non-specific low back pain, Cochrane', url: 'https://www.cochrane.org/evidence/CD009852_muscle-energy-technique-met-non-specific-low-back-pain' };
+const WIKI_MET = { title: 'Wikipedia, Muscle energy technique', url: 'https://en.wikipedia.org/wiki/Muscle_energy_technique' };
+const HINDLE = { title: 'Hindle and others, Proprioceptive neuromuscular facilitation (PNF): its mechanisms and effects on range of motion and muscular function, Journal of Human Kinetics', url: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC3588663/' };
 
 export const MODULE_19_LESSONS: Lesson[] = [
   {
@@ -214,6 +220,75 @@ export const MODULE_19_LESSONS: Lesson[] = [
         options: ['It used thousands of people', 'It was a small forearm study that measured blood flow and lactate, not how people felt or performed', 'It didn’t use massage', 'It was done on horses'],
         answer: 1,
         explanation: 'Twelve people, forearm handgrip exercise, and it measured blood flow and lactate. It certainly used massage (effleurage and petrissage), on people, not horses.',
+      },
+    ],
+  },
+  {
+    id: 'm19-l4-advanced',
+    module: 19,
+    code: '19.4',
+    title: 'Advanced techniques',
+    minutes: 15,
+    reviewed: true,
+    sources: [HK_STR, HK_STR_FACTORS, AJIMSHA, FRANKE, WIKI_MET, HINDLE],
+    sections: [
+      {
+        id: 'm19-l4-str-mfr',
+        heading: 'Soft tissue release and myofascial release',
+        paragraphs: [
+          '**Soft tissue release (STR)** targets one tight part of a muscle. When you stretch a whole muscle, the bendier parts do most of the stretching, and the tight spot may hardly change.',
+          'So you **lock** part of the muscle: press it against the structures underneath with your thumbs, fingers, upper body or a massage tool. The lock acts like a **false insertion point**, so only the tissue between your lock and the end of the muscle stretches.',
+          'Then the joint moves to take that tissue into stretch. In passive STR, you move the client’s body. In active STR, the client makes the movement themselves.',
+          '**Myofascial release (MFR)** is slower and gentler: a low-load, long-duration stretch of the muscle and its fascia (Module 10). A 2015 review of trials found the research mixed in quality and results, though newer studies looked encouraging.',
+        ],
+        picture: 'STR: pinning a long elastic band to the table with your thumb, then pulling one end. Only the bit past your thumb stretches. MFR: easing cling film off a bowl, slowly, so it doesn’t tear.',
+        memoryAid: { title: 'Lock, then stretch', text: 'STR is like a guitarist pressing one string onto a fret, so only that short length plays. Lock, then stretch. MFR is the slow one: low load, long time.' },
+        onTheCouch: 'For a tight lower calf, lock the soleus low on the leg, then bring the client’s foot up towards their shin. Move the lock further down and repeat to work along the muscle.',
+        simpler: 'STR: press and hold one part of the muscle, then stretch it, so only the bit past your lock stretches. MFR: a gentle, slow, long stretch of muscle and fascia. The evidence for MFR is mixed.',
+      },
+      {
+        id: 'm19-l4-met-pnf',
+        heading: 'Muscle energy and PNF: the client helps',
+        paragraphs: [
+          'Some techniques use the client’s own muscles. In **muscle energy technique (MET)**, which came from osteopathy, the client contracts a muscle against your resistance. Then you help stretch and relax it.',
+          'There are two main types. In **post-isometric relaxation**, the tight muscle itself pushes against you without moving. In **reciprocal inhibition**, the opposite muscle (the antagonist) does the work, which helps the tight one relax.',
+          '**PNF stretching** (proprioceptive neuromuscular facilitation) works in a similar way. In **contract-relax**, you take the muscle into stretch, the client pushes against the stretch without moving, then relaxes while you stretch it a little further. **Contract-relax-antagonist-contract** adds a push with the opposite muscle at the end.',
+          'Be honest about the science. A Cochrane review found no convincing evidence that MET works on its own for low back pain. A review of PNF found it does improve range of motion, but why it works is still unproven. Done just before exercise, PNF can lower muscle performance, so it suits after training better than pre-event.',
+        ],
+        picture: 'A gentle tug of war: the client pulls for a few seconds, lets go, and the rope (their muscle) gives you a little more slack.',
+        memoryAid: { title: 'Make Effort, Then stretch; Push, Nap, Further', text: 'MET: the client Makes Effort, Then you stretch. PNF: they Push, the muscle has a little Nap (relaxes), then you stretch it Further.' },
+        onTheCouch: 'After a match, raise a client’s straight leg until they feel a hamstring stretch. Ask them to push their heel gently down into your shoulder for a few seconds, then relax and breathe out while you ease the leg a little higher.',
+        simpler: 'MET and PNF both ask the client to push against you, then relax, so you can stretch a bit further. There’s little evidence that MET works on its own, and PNF just before exercise can lower performance.',
+      },
+    ],
+    questions: [
+      {
+        id: 'm19-q4-1',
+        prompt: 'In soft tissue release, what does your lock do?',
+        options: ['It creates a false insertion point, so only part of the muscle stretches', 'It makes the whole muscle stretch evenly', 'It stops the joint moving at all', 'It warms the muscle like effleurage'],
+        answer: 0,
+        explanation: 'Lock, then stretch: only the tissue past your lock stretches. Stretching the whole muscle is the problem STR solves, the joint has to move for the stretch to happen, and warming is effleurage’s job.',
+      },
+      {
+        id: 'm19-q4-2',
+        prompt: 'In post-isometric relaxation, which muscle pushes against you?',
+        options: ['The tight muscle itself', 'The opposite muscle (the antagonist)', 'No muscle: the client stays fully relaxed', 'A muscle on the other side of the body'],
+        answer: 0,
+        explanation: 'In post-isometric relaxation the tight muscle contracts without moving. The antagonist is tempting, but that’s reciprocal inhibition. MET always uses the client’s own effort, so it isn’t fully passive.',
+      },
+      {
+        id: 'm19-q4-3',
+        prompt: 'Which technique uses a low-load, long-duration stretch of muscle and fascia?',
+        options: ['Soft tissue release', 'Myofascial release', 'Contract-relax', 'Tapotement'],
+        answer: 1,
+        explanation: 'MFR is the slow one: low load, long time. STR is tempting because it also stretches, but it uses a lock. Contract-relax uses a push from the client, and tapotement is quick tapping.',
+      },
+      {
+        id: 'm19-q4-4',
+        prompt: 'A sprinter asks for PNF stretching just before their race. Why might you suggest after training instead?',
+        options: ['PNF flushes out the lactate they need for the race', 'PNF only works on cold muscles', 'PNF just before exercise can lower muscle performance', 'PNF must always follow deep friction'],
+        answer: 2,
+        explanation: 'A review found PNF before exercise reduced muscle performance, but not when done after. Massage and stretching don’t flush lactate (lesson 19.3), and PNF needs neither cold muscles nor friction first.',
       },
     ],
   },
