@@ -12,6 +12,8 @@ const DVT = { title: 'NHS, Deep vein thrombosis (DVT)', url: 'https://www.nhs.uk
 const CNHC = { title: 'CNHC, Code of Conduct, Ethics and Performance', url: 'https://www.cnhc.org.uk/code-conduct-registrants' };
 const HEALING = { title: 'Physiopedia, Soft Tissue Healing', url: 'https://www.physio-pedia.com/Soft_Tissue_Healing' };
 
+const SHOULDER_PRO = { title: 'Patient.info (for professionals), Shoulder pain', url: 'https://patient.info/doctor/shoulder-pain-pro' };
+const RCRSP = { title: 'Physiotutors, Rotator cuff related shoulder pain', url: 'https://www.physiotutors.com/lectures/rotator-cuff-related-shoulder-pain' };
 export const MODULE_21_LESSONS: Lesson[] = [
   {
     id: 'm21-l1-consent',
@@ -212,6 +214,75 @@ export const MODULE_21_LESSONS: Lesson[] = [
         options: ['Plan, consent, story and red flags, test, healing stage', 'Story and red flags, consent, test, healing stage, plan', 'Story, test, red flags, healing stage, plan, consent', 'Test, story, consent, plan, red flags'],
         answer: 1,
         explanation: 'Story and red flags, consent, test, healing stage, plan. The other orders test or plan before checking red flags and getting consent, which isn’t safe.',
+      },
+    ],
+  },
+  {
+    id: 'm21-l4-more-cases',
+    module: 21,
+    code: '21.4',
+    title: 'Two more cases: a calf and a shoulder',
+    minutes: 15,
+    reviewed: true,
+    sources: [DVT, SHOULDER_PRO, RCRSP],
+    sections: [
+      {
+        id: 'm21-l4-calf',
+        heading: 'Case: a sore calf after a long flight',
+        paragraphs: [
+          'Jo, 45, is a keen runner. Three days ago they got back from a 9-hour flight. Now their left calf aches and throbs, it looks a bit swollen and darker than the right, and it feels warm. Jo thinks it’s a cramp and asks you to “rub it out”.',
+          'Story first (Module 18). Ask about the flight, surgery, medicines and breathing. Jo takes the combined contraceptive pill. The NHS lists journeys over 4 hours by plane, car or train, and the combined pill, as things that raise the risk of a **DVT**.',
+          'Compare it with what you know. DOMS follows hard or unfamiliar training, especially downhill running (Module 17), and Jo hasn’t run since before the trip. Jo’s pain is in one leg, with swelling, warmth and darker skin, which are the NHS’s DVT signs.',
+          'Plan: no massage on that leg (Module 21.2). Explain calmly why, and advise Jo to ask for an urgent GP appointment or call 111. If Jo becomes short of breath or has chest pain, that’s 999, because the clot may have reached the lungs. Write down what you saw and what you advised.',
+        ],
+        picture: 'Jo’s suitcase still by the door with a luggage tag that says “9 hours”, and one red, puffy, glowing calf next to a normal one.',
+        memoryAid: { title: 'Long trip, one hot calf, hands off', text: 'One hot calf after a long trip is a stop sign, not a knot. Ring 111, and 999 if breathing goes wrong.' },
+        onTheCouch: 'Even when a client is sure it’s a cramp, you can say: “I’m not going to work on this leg today, because these signs need checking by a doctor first. I’d rather be safe and see you once you’ve been checked.”',
+        simpler: 'One swollen, warm, throbbing calf after a long flight could be a clot. Don’t massage it. Send the client to an urgent GP appointment or 111, and 999 if they’re breathless or have chest pain.',
+      },
+      {
+        id: 'm21-l4-shoulder',
+        heading: 'Case: a swimmer’s shoulder',
+        paragraphs: [
+          'Priya, 34, swims with a club four times a week. Over two months a pain has crept into the outside of her right shoulder. It hurts as she lifts her arm out to the side, partway up, and when she reaches overhead. There was no fall or injury.',
+          'Red flags first. The shoulder isn’t hot or swollen, Priya has no fever, no night sweats or weight loss, and no chest pain or breathlessness. She can still lift her arm. Shoulder pain can come from the heart or neck, so these questions matter.',
+          'What fits? Pain that builds slowly in an overhead athlete, with a **painful arc** partway up the side lift, makes a **rotator cuff** problem more likely (Module 12). Today this is often called **rotator cuff related shoulder pain**. Evidence that the tendon is being “pinched” is lacking, so don’t promise to free a trapped tendon.',
+          'Plan: the main treatment is exercise, so refer Priya to a physio for strengthening of the rotator cuff and the muscles around the shoulder blade. Massage can support that plan, for example on the upper back and shoulder muscles, within what’s comfortable. Agree a SMART goal, such as swimming her usual sets without pain.',
+        ],
+        picture: 'A rainbow drawn in the air as Priya lifts her arm out to the side, with a little cartoon “ouch” cloud sitting in the middle of the rainbow.',
+        memoryAid: { title: 'Arc means cuff; fever, fall or chest means refer', text: 'A painful arc points to the rotator cuff. A hot shoulder with fever, a fall followed by weakness, or chest pain means refer, not treat.' },
+        onTheCouch: 'If a client with shoulder pain suddenly can’t lift their arm after a fall, or the joint is red, hot and they feel unwell, stop and send them for medical help the same day.',
+        simpler: 'Slow-building shoulder pain in a swimmer, which hurts partway up a side lift, suggests a rotator cuff problem. Check for red flags, refer to a physio for strengthening, and use massage to support the plan.',
+      },
+    ],
+    questions: [
+      {
+        id: 'm21-q4-1',
+        prompt: 'Jo has one warm, swollen, throbbing calf three days after a 9-hour flight. What do you do?',
+        options: ['Don’t massage the leg, and advise an urgent GP appointment or 111', 'Massage gently to ease the cramp', 'Use deep friction to break up the knot', 'Wait and see how it feels next week'],
+        answer: 0,
+        explanation: 'Long trip, one hot calf, hands off: these are DVT signs, so refer urgently and don’t treat. Gentle massage or friction could be dangerous, and waiting a week delays care.',
+      },
+      {
+        id: 'm21-q4-2',
+        prompt: 'When should Jo call 999 rather than 111?',
+        options: ['If they need a sick note', 'If they become short of breath or have chest pain', 'If the calf is still sore tomorrow', 'If their legs ache after a hard downhill run'],
+        answer: 1,
+        explanation: 'The NHS says call 999 for DVT symptoms with breathlessness or chest pain, as the clot may have reached the lungs. A sore calf alone is an urgent GP or 111 matter, legs aching after a hard downhill run fits DOMS, and a sick note isn’t an emergency.',
+      },
+      {
+        id: 'm21-q4-3',
+        prompt: 'Priya has slow-building shoulder pain that hurts partway up a side lift. What fits best?',
+        options: ['A DVT in the arm', 'Concussion', 'Rotator cuff related shoulder pain', 'Achilles tendinopathy'],
+        answer: 2,
+        explanation: 'A painful arc in an overhead athlete points to the rotator cuff. Achilles tendinopathy is at the ankle, a DVT causes throbbing pain and swelling, not a painful arc, and concussion is a head injury.',
+      },
+      {
+        id: 'm21-q4-4',
+        prompt: 'What is the main treatment for rotator cuff related shoulder pain?',
+        options: ['Deep friction on its own', 'Complete rest in a sling for months', 'Massage to free the “trapped” tendon', 'Strengthening exercise, often with a physio'],
+        answer: 3,
+        explanation: 'Exercise is the main treatment, and massage can support it. Friction hasn’t been shown to work on its own (Module 19), months of rest isn’t the plan, and evidence that the tendon is trapped is lacking.',
       },
     ],
   },
