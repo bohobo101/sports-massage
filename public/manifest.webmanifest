@@ -22,6 +22,6 @@
   ],
   "screenshots": [
     { "src": "/screenshot-narrow.png", "sizes": "1080x1920", "type": "image/png", "form_factor": "narrow", "label": "Home screen on a phone" },
-    { "src": "/screenshot-wide.png", "sizes": "1920x1080", "type": "image/png", "form_factor": "wide", "label": "Home screen on a computer" }
+    { "src": "/screenshot-wide.png", "sizes": "1280x720", "type": "image/png", "form_factor": "wide", "label": "Home screen on a computer" }
   ]
 }
