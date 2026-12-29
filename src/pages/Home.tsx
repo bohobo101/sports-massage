@@ -42,13 +42,13 @@ export default function Home() {
             : <p>You have passed every lesson</p>}
           {toRevisit > 0 && <p><a href="/review">Questions to revisit: {toRevisit}</a></p>}
           <p>Lessons passed: {passedCount} of {LESSONS.length}</p>
-          <p><a href="/lessons">See all the lessons</a></p>
+          <p><a className="see-all-link" href="/lessons">See all the lessons</a></p>
         </section>
       ) : (
         <section className="kit-card" aria-labelledby="soon-h">
           <h2 id="soon-h">Start learning</h2>
           <p><a className="kit-btn kit-primary" href="/lessons/m1-l1-anatomical-position">Start lesson 1: Foundations</a></p>
-          <p><a href="/lessons">See all the lessons</a></p>
+          <p><a className="see-all-link" href="/lessons">See all the lessons</a></p>
         </section>
       )}
       {!user && <SavePrompt />}
