@@ -99,7 +99,7 @@ Prone and supine only tell you how the client is lying. They don’t change any 
 
    Why: Supine: lying on your spine, holding soup. Prone is face down, flat on your nose. Side-lying is lying on one side. The anatomical position is standing, so it’s not a way of lying on the couch at all.
 
-Sources: [OpenStax Anatomy and Physiology 2e, section 1.3 Anatomical Terminology](https://openstax.org/books/anatomy-and-physiology-2e/pages/1-3-anatomical-terminology); [Britannica: supination](https://www.britannica.com/science/supination)
+Sources: [OpenStax Anatomy and Physiology 2e, section 1.6 Anatomical Terminology](https://openstax.org/books/anatomy-and-physiology-2e/pages/1-6-anatomical-terminology); [Britannica: supination](https://www.britannica.com/science/supination)
 
 ## Lesson 1.2: Directional terms (about 12 minutes)
 
@@ -204,7 +204,7 @@ Each limb bone has a proximal end and a distal end too. The **femur**, your thig
 
    Why: The distal end. The lemur’s tail dangles down towards the knee, far from where the leg joins the trunk at the hip. The proximal end is up at the hip, by the lemur’s face. Posterior means the back and contralateral means the other side, and neither names an end of a bone.
 
-Sources: [OpenStax Anatomy and Physiology 2e, section 1.3 Anatomical Terminology](https://openstax.org/books/anatomy-and-physiology-2e/pages/1-3-anatomical-terminology)
+Sources: [OpenStax Anatomy and Physiology 2e, section 1.6 Anatomical Terminology](https://openstax.org/books/anatomy-and-physiology-2e/pages/1-6-anatomical-terminology)
 
 ## Lesson 1.3: Planes and movements (about 15 minutes)
 
@@ -328,4 +328,4 @@ The test: could I do this pressed flat against the glass door? If yes, it’s fr
 
    Why: Transverse: your head twists round inside the hula hoop. Nodding yes is sagittal, and tilting an ear to your shoulder (maybe) is frontal.
 
-Sources: [OpenStax Anatomy and Physiology 2e, section 1.3 Anatomical Terminology](https://openstax.org/books/anatomy-and-physiology-2e/pages/1-3-anatomical-terminology); [OpenStax Anatomy and Physiology 2e, section 9.5 Types of Body Movements](https://openstax.org/books/anatomy-and-physiology-2e/pages/9-5-types-of-body-movements); [Merriam-Webster: sagittal (from Latin sagitta, arrow)](https://www.merriam-webster.com/dictionary/sagittal); [Britannica: Sagittarius constellation (the archer)](https://www.britannica.com/place/Sagittarius-constellation); [Mt Hood CC, Describing Motion and Movements (scapular elevation is a frontal plane movement)](https://mhcc.pressbooks.pub/hpe172/chapter/describing-motion-and-movements/); [CrossFit: Anatomical Planes and Axes (cartwheel frontal, somersault sagittal)](https://www.crossfit.com/essentials/anatomical-planes-axes)
+Sources: [OpenStax Anatomy and Physiology 2e, section 1.6 Anatomical Terminology](https://openstax.org/books/anatomy-and-physiology-2e/pages/1-6-anatomical-terminology); [OpenStax Anatomy and Physiology 2e, section 9.5 Types of Body Movements](https://openstax.org/books/anatomy-and-physiology-2e/pages/9-5-types-of-body-movements); [Merriam-Webster: sagittal (from Latin sagitta, arrow)](https://www.merriam-webster.com/dictionary/sagittal); [Britannica: Sagittarius constellation (the archer)](https://www.britannica.com/place/Sagittarius-constellation); [Mt Hood CC, Describing Motion and Movements (scapular elevation is a frontal plane movement)](https://mhcc.pressbooks.pub/hpe172/chapter/describing-motion-and-movements/); [CrossFit: Anatomical Planes and Axes (cartwheel frontal, somersault sagittal)](https://www.crossfit.com/essentials/anatomical-planes-axes)

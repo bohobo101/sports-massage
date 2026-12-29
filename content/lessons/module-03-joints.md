@@ -208,7 +208,7 @@ At the shoulder, every forward movement of the arm counts as flexion, even raisi
 
 In the forearm, turning the palm up (forwards, in the anatomical position) is **supination**, and the radius and ulna lie side by side. Turning it down is **pronation**, and the radius crosses over the ulna.
 
-**Hyperextension** means extending a joint past its normal range. It often goes with injury, especially at hinge joints like the knee and elbow.
+**Hyperextension** means extending a joint past its normal range. It can go with injury, especially at hinge joints like the knee and elbow.
 
 **Picture this.** Holding a bowl of soup in your upturned palm (supination). Tip your hand over and the soup goes everywhere: palm down, pronation.
 

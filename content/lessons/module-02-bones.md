@@ -55,7 +55,7 @@ Bone changes its shape and strength to match the load you put through it. More s
 
 Regular exercise increases bone density, and resistance training (lifting, pushing, carrying) has a bigger effect than cardio such as cycling.
 
-Take the load away and the clearers win. A broken bone held in a cast thins, while the same bone on the other side keeps its strength. Astronauts in space can lose about 1 to 2 per cent of their bone mass each month.
+Take the load away and the clearers win. A broken bone held in a cast thins. Astronauts in space can lose about 1 per cent of their bone density each month.
 
 **Picture this.** A leg in a plaster cast with tiny wrecking-ball osteoclasts partying inside, because the builders have gone home: nobody is asking the bone to carry anything.
 
@@ -103,7 +103,7 @@ Take the load away and the clearers win. A broken bone held in a cast thins, whi
 
    Why: Peri means around: the periosteum is the fibrous skin around the bone, where tendons and ligaments attach. Marrow is inside the bone, the bone cells are osteoblasts, osteoclasts and osteocytes, and joint cartilage is a separate tissue.
 
-Sources: [OpenStax Anatomy and Physiology, 6.3 Bone Structure](https://openstax.org/books/anatomy-and-physiology/pages/6-3-bone-structure); [OpenStax Anatomy and Physiology, 6.6 Exercise, Nutrition, Hormones, and Bone Tissue](https://openstax.org/books/anatomy-and-physiology/pages/6-6-exercise-nutrition-hormones-and-bone-tissue); [OpenStax Anatomy and Physiology, 7.1 Divisions of the Skeletal System](https://openstax.org/books/anatomy-and-physiology/pages/7-1-divisions-of-the-skeletal-system)
+Sources: [OpenStax Anatomy and Physiology, 6.3 Bone Structure](https://openstax.org/books/anatomy-and-physiology/pages/6-3-bone-structure); [OpenStax Anatomy and Physiology, 6.6 Exercise, Nutrition, Hormones, and Bone Tissue](https://openstax.org/books/anatomy-and-physiology/pages/6-6-exercise-nutrition-hormones-and-bone-tissue); [OpenStax Anatomy and Physiology, 7.1 Divisions of the Skeletal System](https://openstax.org/books/anatomy-and-physiology/pages/7-1-divisions-of-the-skeletal-system); [NASA technical report 20170004597, bone density in spaceflight](https://ntrs.nasa.gov/api/citations/20170004597/downloads/20170004597.pdf)
 
 ## Lesson 2.2: The axial and appendicular skeleton (about 20 minutes)
 
@@ -151,11 +151,11 @@ The **femur** is the thigh bone, the longest and strongest bone in the body.
 
 The **patella** (kneecap) sits inside the tendon of the quadriceps, the big muscle at the front of the thigh.
 
-The lower leg has two bones. The **tibia** (shin bone) is on the inside and carries the weight. The **fibula** is on the outside and is much thinner. Estimates say it carries only about 5 to 17 per cent of body weight.
+The lower leg has two bones. The **tibia** (shin bone) is on the inside and carries the weight. The **fibula** is on the outside and is much thinner. It carries only a small share of body weight.
 
 **Picture this.** A lemur sitting on your thigh, hugging your femur. Below it, a thick tree trunk (tibia) with a thin twig (fibula) leaning on its outside.
 
-**Memory aid: Femur, lemur; fibula fibs.** Femur rhymes with lemur, and a lemur clings to your thigh. The fibula tells a little fib: it looks like a leg bone but carries hardly any weight.
+**Memory aid: Femur, lemur; fibula fibs.** Femur rhymes with lemur, and a lemur clings to your thigh. The fibula tells a little fib: it looks like a leg bone but carries very little weight.
 
 **On the couch.** The front of the shin is tibia with very little muscle over it. Keep pressure off the bone and work the muscle beside it instead.
 
@@ -197,7 +197,7 @@ The lower leg has two bones. The **tibia** (shin bone) is on the inside and carr
    - C. Patella
    - D. Fibula (right answer)
 
-   Why: The fibula fibs: it looks like a leg bone but carries only about 5 to 17 per cent of body weight. The tibia is the main weight-bearer, the femur is the thigh bone, and the patella is the kneecap.
+   Why: The fibula fibs: it looks like a leg bone but carries only a small share of body weight. The tibia is the main weight-bearer, the femur is the thigh bone, and the patella is the kneecap.
 
 Sources: [OpenStax Anatomy and Physiology, 7.1 Divisions of the Skeletal System](https://openstax.org/books/anatomy-and-physiology/pages/7-1-divisions-of-the-skeletal-system); [OpenStax Anatomy and Physiology, 8.1 The Pectoral Girdle](https://openstax.org/books/anatomy-and-physiology/pages/8-1-the-pectoral-girdle); [OpenStax Anatomy and Physiology, 8.2 Bones of the Upper Limb](https://openstax.org/books/anatomy-and-physiology/pages/8-2-bones-of-the-upper-limb); [OpenStax Anatomy and Physiology, 8.4 Bones of the Lower Limb](https://openstax.org/books/anatomy-and-physiology/pages/8-4-bones-of-the-lower-limb); [Physiopedia: Fibular Fracture](https://www.physio-pedia.com/Fibular_Fracture)
 
