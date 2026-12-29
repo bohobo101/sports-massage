@@ -20,10 +20,16 @@ import { MODULE_19_LESSONS } from './module-19';
 import { MODULE_20_LESSONS } from './module-20';
 import { MODULE_21_LESSONS } from './module-21';
 import { MODULE_22_LESSONS } from './module-22';
+import { MODULE_23_LESSONS } from './module-23';
+import { MODULE_24_LESSONS } from './module-24';
+import { MODULE_25_LESSONS } from './module-25';
+import { MODULE_26_LESSONS } from './module-26';
+import { MODULE_27_LESSONS } from './module-27';
+import { MODULE_28_LESSONS } from './module-28';
 import type { Lesson, Module, Question } from './types';
 
 /** Every lesson that is written and checked for the app. Other modules are in content/SYLLABUS.md. */
-export const LESSONS: Lesson[] = [...MODULE_1_LESSONS, ...MODULE_2_LESSONS, ...MODULE_3_LESSONS, ...MODULE_4_LESSONS, ...MODULE_5_LESSONS, ...MODULE_6_LESSONS, ...MODULE_7_LESSONS, ...MODULE_8_LESSONS, ...MODULE_9_LESSONS, ...MODULE_10_LESSONS, ...MODULE_11_LESSONS, ...MODULE_12_LESSONS, ...MODULE_13_LESSONS, ...MODULE_14_LESSONS, ...MODULE_15_LESSONS, ...MODULE_16_LESSONS, ...MODULE_17_LESSONS, ...MODULE_18_LESSONS, ...MODULE_19_LESSONS, ...MODULE_20_LESSONS, ...MODULE_21_LESSONS, ...MODULE_22_LESSONS];
+export const LESSONS: Lesson[] = [...MODULE_1_LESSONS, ...MODULE_2_LESSONS, ...MODULE_3_LESSONS, ...MODULE_4_LESSONS, ...MODULE_5_LESSONS, ...MODULE_6_LESSONS, ...MODULE_7_LESSONS, ...MODULE_8_LESSONS, ...MODULE_9_LESSONS, ...MODULE_10_LESSONS, ...MODULE_11_LESSONS, ...MODULE_12_LESSONS, ...MODULE_13_LESSONS, ...MODULE_14_LESSONS, ...MODULE_15_LESSONS, ...MODULE_16_LESSONS, ...MODULE_17_LESSONS, ...MODULE_18_LESSONS, ...MODULE_19_LESSONS, ...MODULE_20_LESSONS, ...MODULE_21_LESSONS, ...MODULE_22_LESSONS, ...MODULE_23_LESSONS, ...MODULE_24_LESSONS, ...MODULE_25_LESSONS, ...MODULE_26_LESSONS, ...MODULE_27_LESSONS, ...MODULE_28_LESSONS];
 
 export const MODULES: Module[] = [
   { number: 1, title: 'Foundations', lessons: MODULE_1_LESSONS.map((l) => l.id) },
@@ -48,6 +54,12 @@ export const MODULES: Module[] = [
   { number: 20, title: 'Treatment planning', lessons: MODULE_20_LESSONS.map((l) => l.id) },
   { number: 21, title: 'Case studies and professional practice', lessons: MODULE_21_LESSONS.map((l) => l.id) },
   { number: 22, title: 'Functional movements', lessons: MODULE_22_LESSONS.map((l) => l.id) },
+  { number: 23, title: 'Palpation and special tests', lessons: MODULE_23_LESSONS.map((l) => l.id) },
+  { number: 24, title: 'Spinal and pelvic-hip conditions', lessons: MODULE_24_LESSONS.map((l) => l.id) },
+  { number: 25, title: 'Shoulder, elbow, wrist and hand conditions', lessons: MODULE_25_LESSONS.map((l) => l.id) },
+  { number: 26, title: 'Knee and ankle conditions', lessons: MODULE_26_LESSONS.map((l) => l.id) },
+  { number: 27, title: 'Soft tissue techniques', lessons: MODULE_27_LESSONS.map((l) => l.id) },
+  { number: 28, title: 'Corrective exercise', lessons: MODULE_28_LESSONS.map((l) => l.id) },
 ];
 
 export const lessonById = (id: string): Lesson | undefined => LESSONS.find((l) => l.id === id);
