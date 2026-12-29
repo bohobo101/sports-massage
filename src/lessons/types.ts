@@ -9,6 +9,8 @@ export type Section = {
   picture?: string;
   /** A short rhyme or mnemonic to remember the hard part */
   memoryAid?: { title: string; text: string };
+  /** Muscle sections only: where these muscles work, or lengthen, in daily life and in common yoga poses */
+  movements?: { everyday: string; yoga: string };
   /** How this shows up on the massage couch */
   onTheCouch?: string;
   /** Shown beside the original when the learner presses "I don't understand" */

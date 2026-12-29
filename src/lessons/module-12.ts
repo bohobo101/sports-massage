@@ -55,6 +55,10 @@ export const MODULE_12_LESSONS: Lesson[] = [
         ],
         picture: 'Rowing a boat. Pulling the oars back, the trapezius and rhomboids squeeze your shoulder blades together. Pushing the oars forward to reach for the next stroke, serratus anterior slides them forwards around your ribs.',
         memoryAid: { title: 'Row back, reach forward', text: 'Trapezius and rhomboids row back (squeeze blades together). Serratus anterior reaches forward (slides them apart, round the ribs).' },
+        movements: {
+          everyday: 'Trapezius and rhomboids: opening a heavy drawer. Serratus anterior: pushing a door or reaching forwards for a cup.',
+          yoga: 'Serratus anterior holds the shoulder blades against the ribs in Plank. The trapezius and rhomboids draw them together when you clasp your hands behind your back.',
+        },
         onTheCouch: 'The trapezius and rhomboids sit between the shoulder blades and the spine, a favourite spot for clients who sit hunched at a desk. Ask about work and training posture when this area feels tight.',
         simpler: 'The trapezius and rhomboids pull the shoulder blades back together. Serratus anterior pulls them forward around the ribs. Pectoralis minor pulls the shoulder forward and down.',
       },
@@ -122,6 +126,10 @@ export const MODULE_12_LESSONS: Lesson[] = [
         ],
         picture: 'Four friends sitting round the shoulder ball having a picnic, each holding onto it so it can’t roll away. Three sit on the back (supraspinatus, infraspinatus, teres minor) and one sits on the front (subscapularis).',
         memoryAid: { title: 'The cuff SITS on the shoulder', text: 'Supraspinatus, Infraspinatus, Teres minor, Subscapularis. The last S, subscapularis, sits on the front and turns the arm in. The I and T sit at the back and turn it out.' },
+        movements: {
+          everyday: 'Throwing, combing the back of your hair and tucking in your shirt behind you.',
+          yoga: 'Steadying the ball in the socket in Downward Dog and Side Plank. Infraspinatus and teres minor roll the upper arms outwards in Mountain pose with the palms facing forwards.',
+        },
         onTheCouch: 'You can reach infraspinatus and teres minor below the spine of the scapula on a prone client. Supraspinatus sits above the spine under the trapezius, and subscapularis is hidden on the front of the blade against the ribs.',
         simpler: 'Four muscles, the rotator cuff, hold the ball of the shoulder in its socket. Supraspinatus lifts the arm out to the side, infraspinatus and teres minor turn it outwards, and subscapularis turns it inwards.',
       },
@@ -196,6 +204,10 @@ export const MODULE_12_LESSONS: Lesson[] = [
         ],
         picture: 'Lifting a pint glass to your mouth. The biceps bends the elbow and turns the glass upright, ready to drink. Push the glass away across the bar and the triceps straightens the arm.',
         memoryAid: { title: 'Flexors face in, extensors face out', text: 'Wrist flexors start on the medial (inside) epicondyle. Wrist extensors start on the lateral (outside) epicondyle. Golfer’s elbow hurts on the inside bump (flexors), tennis elbow on the outside bump (extensors).' },
+        movements: {
+          everyday: 'Bending: lifting a mug. Straightening: pushing a trolley. Wrist muscles: typing, gripping and opening jars.',
+          yoga: 'The triceps straightens the elbows in Downward Dog. The wrist flexors lengthen when your weight is on flat hands in Plank.',
+        },
         onTheCouch: 'Racket players and climbers use their wrist and finger muscles heavily. Tracing those muscles back to their common starting points on the epicondyles helps you understand where clients feel tightness around the elbow.',
         simpler: 'Biceps, brachialis and brachioradialis bend the elbow. Triceps straightens it. Forearm muscles that bend the wrist start on the inner elbow bump; ones that straighten it start on the outer bump.',
       },

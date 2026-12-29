@@ -127,6 +127,8 @@ Rectus femoris is the only one of the four that starts on the pelvis, so it cros
 
 **Memory aid: Quad bike: four wheels, one goes up.** Quad means four. Three vastus (lateral, medial, intermedius) stay on the femur. Rectus femoris goes straight (“rectus”) up to the pelvis and crosses two joints.
 
+**Functional movements.** Everyday: Getting up from the floor, walking downhill and pedalling a bike. Yoga: Holding Chair and Warrior poses. Rectus femoris lengthens at both ends in Dancer pose, with the knee bent and the hip extended.
+
 **On the couch.** Runners and cyclists load their quads heavily. Because rectus femoris crosses the hip, a stretch for it needs the hip extended as well as the knee bent.
 
 **Simpler version (shown on "I don't understand").** The quadriceps are four muscles on the front of the thigh that straighten the knee. Rectus femoris also crosses the hip. They attach through the kneecap to the top of the shin.
@@ -145,6 +147,8 @@ Their tendons frame the **popliteal fossa**, the diamond-shaped hollow at the ba
 
 **Memory aid: Two semis and a bicep.** Two “semi” twins (semitendinosus, semimembranosus) turn the leg in. One biceps femoris turns it out. All three hang from the iSIT-chium (the short head of biceps femoris also grabs the femur).
 
+**Functional movements.** Everyday: Bending to load the dishwasher, and slowing the leg down as you run. Yoga: Lengthening in Forward Fold and in the front leg of Pyramid pose. Working in the standing leg of Warrior 3.
+
 **On the couch.** Work the hamstring bellies above the knee and keep pressure gentle in the popliteal fossa itself. Tight hamstrings are common in runners and in clients who sit all day.
 
 **Simpler version (shown on "I don't understand").** The three hamstrings on the back of the thigh bend the knee and help straighten the hip. They start at the sit bones. The hollow at the back of the knee is the popliteal fossa.
@@ -158,6 +162,8 @@ Their tendons frame the **popliteal fossa**, the diamond-shaped hollow at the ba
 **Picture this.** A tailor sitting cross-legged on the floor sewing. Every part of that position, hip bent, turned out and knee bent, is sartorius at work.
 
 **Memory aid: The tailor’s muscle.** Sartor is Latin for tailor. Old-time tailors sat cross-legged on the floor to sew, and sartorius is the muscle that puts you in that pose. Gracilis is graceful and slim, a thin strap on the inside of the thigh.
+
+**Functional movements.** Everyday: Sartorius: crossing your ankle over your knee to tie a shoelace. Gracilis: squeezing the knees together. Yoga: Sartorius helps place the lifted leg in Tree and sit you in Easy pose, cross-legged. Gracilis lengthens in wide-legged folds.
 
 **On the couch.** Sartorius runs diagonally over the front of the thigh, so your strokes along the quads cross over it. Gracilis sits with the adductors, so the inner thigh needs clear consent and draping.
 
@@ -252,6 +258,8 @@ The back (posterior) compartment is mainly responsible for plantar flexion. Its 
 **Picture this.** Pressing the accelerator pedal: toes down is the calf (posterior compartment). Lifting your foot off to hover over the brake is tibialis anterior at the front.
 
 **Memory aid: Front lifts, back presses, side kicks out.** Anterior compartment lifts the toes. Posterior compartment presses the pedal. Lateral (fibularis, on the fibula side) kicks the sole outwards.
+
+**Functional movements.** Everyday: Front: clearing a kerb. Back: standing on tiptoe. Side: staying upright on cobbles or a rocky path. Yoga: Side and front muscles keep the ankle steady in Tree. The back muscles lengthen in Downward Dog.
 
 **On the couch.** Runners often have very tight calves. Because gastrocnemius crosses the knee and soleus doesn’t, stretch gastrocnemius with the knee straight and soleus with the knee bent.
 

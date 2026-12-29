@@ -94,6 +94,9 @@ Share this page with the teacher. Status key: done, in progress, next, not start
 | 21.2 | Contraindications: when not to massage | written | in app |
 | 21.3 | Professional practice and a case to put it all together | written | in app |
 | 21.4 | Two more cases: a calf and a shoulder | written | in app |
+| 22 | Functional movements (content/lessons/module-22-functional-movements.md) | written, waiting for B3x's review (29 Dec 2026) | not yet taken |
+| 22.1 | Movement groups: hips and legs | written | in app |
+| 22.2 | Movement groups: trunk and arms | written | in app |
 
 ## Notes for the teacher
 
@@ -111,3 +114,4 @@ Share this page with the teacher. Status key: done, in progress, next, not start
 - Module 19 memory aids: effleurage glides, petrissage kneads (French roots); Every Player Feels Tension Vanish (the five strokes); body, blood, brain, mood (how massage may work); sore? massage scores; massage doesn't flush; popular is not proven; lock, then stretch (STR and MFR); Make Effort, Then stretch and Push, Nap, Further (MET and PNF).
 - Module 20 memory aids: destination before route; SMART hits the bullseye; before the race, short and pacey; after the race is massage's place; wet concrete, keep off; recalculating (assess, plan, treat, review).
 - Module 21 memory aids: the VIC stool (voluntary, informed, capacity); health notes get the gold lock; red couch, red patch, amber (contraindications); don't shake the pipe (DVT); know your map, use the signposts; story, test, flags, stage, plan; long trip, one hot calf, hands off (DVT case); arc means cuff, fever, fall or chest means refer (shoulder case).
+- Module 22 memory aids: Queens Get Seats (squat); Hinge Every Gate (forward fold); front leg fights, back hip unfolds (lunge); hip holds, ankle wobbles (one-leg stand); the floor gets PATS (push); lift and swivel, lats let go (reach); same side inside, other side outside (twist); back works, front unrolls (backbend).

@@ -99,6 +99,8 @@ A resting adult breathes about 12 to 18 times a minute, moving about 500 millili
 
 **Memory aid: Down and out, air comes in.** Diaphragm goes down, ribs go up and out, air comes in. Let go, it all springs back, air goes out.
 
+**Functional movements.** Everyday: Every breath you take at rest, including while you sleep. Yoga: Slow belly breathing in Corpse pose, where the belly rises as the diaphragm moves down.
+
 **On the couch.** Watch a client’s back rise and fall when they lie prone. Counting breaths for a minute is a quick way to see whether they’re resting at the usual 12 to 18.
 
 **Simpler version (shown on "I don't understand").** To breathe in, the diaphragm moves down and the rib muscles lift the ribs. The chest gets bigger and air flows in. Breathing out at rest needs no effort: the lungs spring back on their own.
@@ -112,6 +114,8 @@ Forced breathing in: neck muscles, including the **scalenes**, lift the chest wa
 **Picture this.** A rowing crew. On a gentle paddle, one rower (the diaphragm) does it all. In a race, the cox yells and everyone else grabs an oar: the scalenes heaving from the neck, the abs and internal intercostals pulling hard on the way out.
 
 **Memory aid: Externals expand, internals pull in.** Forced in: scalenes lift the top ribs. Forced out: abs and internal intercostals squeeze. For the rib muscles: Externals Expand the chest (breathing in), Internals pull it In (forced breathing out).
+
+**Functional movements.** Everyday: Getting your breath back after running for the bus, or blowing out candles. Yoga: Strong, active breathing out, as in Skull-Shining Breath (Kapalabhati), uses the abdominal muscles.
 
 **On the couch.** Remember the obliques from Module 5? They aren’t just for twisting. After a hard race, your client’s neck and abdominal muscles may have been working as breathing muscles too, so ask about breathing when you ask about training.
 

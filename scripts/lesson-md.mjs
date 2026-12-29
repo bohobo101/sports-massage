@@ -15,6 +15,7 @@ for (const l of mod[exportName]) {
     out.push(`### ${s.heading}`, '', ...s.paragraphs.flatMap((p) => [p, '']));
     if (s.picture) out.push(`**Picture this.** ${s.picture}`, '');
     if (s.memoryAid) out.push(`**Memory aid: ${s.memoryAid.title}.** ${s.memoryAid.text}`, '');
+    if (s.movements) out.push(`**Functional movements.** Everyday: ${s.movements.everyday} Yoga: ${s.movements.yoga}`, '');
     if (s.onTheCouch) out.push(`**On the couch.** ${s.onTheCouch}`, '');
     out.push(`**Simpler version (shown on "I don't understand").** ${s.simpler}`, '');
   }
