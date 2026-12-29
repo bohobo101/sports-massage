@@ -1,4 +1,4 @@
-<!-- Drafted 29 Dec 2026. Facts not yet checked against the sources; reviewed: false. -->
+<!-- Drafted 29 Dec 2026. OpenStax claims checked; Physiopedia pages unavailable (HTTP 403), so reviewed: false. -->
 
 ## Lesson 24.1: Disc herniation: the slipped disc (about 20 minutes)
 
@@ -189,11 +189,11 @@ Sources: [Physiopedia, Lower Crossed Syndrome](https://www.physio-pedia.com/Lowe
 
 **Sciatica** is the name for pain that follows the sciatic nerve, down the back of the thigh and sometimes into the leg. The cause may be a disc, the spine, or tightness and irritation around the hip.
 
-The sciatic nerve is the thickest nerve in the body, made from spinal nerve roots at the lower back. Pain along its path is a clue that the nerve is involved, not proof of where the problem started.
+OpenStax describes the sciatic nerve as formed from the lower lumbar and sacral nerves (L4 to S4), and as a combination of the tibial and fibular nerves. Pain along its path is a clue that the nerve is involved, not proof of where the problem started.
 
 **Picture this.** A long garden hose with a kink somewhere along its length. The water backs up, and the pressure is felt far from the kink.
 
-**Memory aid: Thickest nerve, longest route.** Sciatic starts low in the spine and runs the length of the leg.
+**Memory aid: Low roots, long route.** Sciatic starts low in the spine, from the lower lumbar and sacral nerves, and runs the length of the leg.
 
 **On the couch.** Note the route of the pain, from the buttock to the foot, and whether it changes with sitting, bending or standing.
 

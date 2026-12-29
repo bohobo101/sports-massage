@@ -2,7 +2,7 @@ import type { Lesson } from './types';
 
 /**
  * Module 24: Spinal and pelvic-hip conditions. Drafted 29 Dec 2026 from the Level 4 learner manual's topics (Unit 1 conditions),
- * written in our own words. Facts are NOT yet checked against the sources below: reviewed is false until Claude checks each one.
+ * written in our own words. Partly checked on 29 Dec 2026: the OpenStax claims are confirmed; the Physiopedia pages returned HTTP 403, so those claims are unchecked. reviewed stays false.
  */
 const DISC = { title: 'Physiopedia, Disc Herniation', url: 'https://www.physio-pedia.com/Disc_Herniation' };
 const WAD = { title: 'Physiopedia, Whiplash Associated Disorders', url: 'https://www.physio-pedia.com/Whiplash_Associated_Disorders' };
@@ -200,10 +200,10 @@ export const MODULE_24_LESSONS: Lesson[] = [
         heading: 'Sciatic irritation',
         paragraphs: [
           '**Sciatica** is the name for pain that follows the sciatic nerve, down the back of the thigh and sometimes into the leg. The cause may be a disc, the spine, or tightness and irritation around the hip.',
-          'The sciatic nerve is the thickest nerve in the body, made from spinal nerve roots at the lower back. Pain along its path is a clue that the nerve is involved, not proof of where the problem started.',
+          'OpenStax describes the sciatic nerve as formed from the lower lumbar and sacral nerves (L4 to S4), and as a combination of the tibial and fibular nerves. Pain along its path is a clue that the nerve is involved, not proof of where the problem started.',
         ],
         picture: 'A long garden hose with a kink somewhere along its length. The water backs up, and the pressure is felt far from the kink.',
-        memoryAid: { title: 'Thickest nerve, longest route', text: 'Sciatic starts low in the spine and runs the length of the leg.' },
+        memoryAid: { title: 'Low roots, long route', text: 'Sciatic starts low in the spine, from the lower lumbar and sacral nerves, and runs the length of the leg.' },
         onTheCouch: 'Note the route of the pain, from the buttock to the foot, and whether it changes with sitting, bending or standing.',
         simpler: 'Sciatica is pain that follows the sciatic nerve down the back of the leg. It can come from the spine or from tightness and irritation around the hip.',
       },
