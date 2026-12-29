@@ -218,11 +218,11 @@ Without ATP, the heads can’t let go. That’s why muscles stiffen after death 
 
 A “knot” is usually what therapists call a **trigger point**: a very sensitive spot within a **taut band** of muscle. Pressing it hurts, and it can send pain somewhere else, called **referred pain**.
 
-You may feel a small nodule, often 2 to 10 mm across. Causes include overload, injury, stress, lack of exercise and poor posture.
+You may feel a small nodule. Causes include overload, injury, stress, lack of exercise and poor posture.
 
 One leading idea is an energy crisis: a patch of sarcomeres stays contracted, squeezes its own small blood vessels and runs short of fuel, so it can’t let go. This is still debated, so be wary of anyone who claims certainty.
 
-Massage is one of the treatments used. Sustained pressure on the spot, often called **ischaemic compression**, has been studied with holds of about 30 to 90 seconds. There’s no agreed best time.
+Massage is one of the treatments used. Sustained pressure on the spot, often called **ischaemic compression**, has been studied with holds of about 30 to 90 seconds. The evidence on the best length is mixed: one small study favoured 90 seconds over 30, while another found no difference between 30 and 60 seconds.
 
 **Picture this.** A small group of rowers who have run out of energy drink and are stuck with their oars jammed in the water, while the rest of the crew rows on.
 
@@ -280,7 +280,7 @@ Skeletal muscle fibres come in three main types, sorted by how fast they contrac
 
 **Slow oxidative** fibres contract slowly and use oxygen. They have lots of mitochondria, lots of blood vessels and plenty of **myoglobin** (an oxygen store), which makes them dark red. They resist fatigue, so they suit posture and holding joints steady.
 
-**Fast oxidative** fibres contract quickly but still mainly use oxygen. They’re paler, stronger than slow fibres and tire less than fast glycolytic ones. They suit movements like walking.
+**Fast oxidative** fibres contract quickly but still mainly use oxygen. They’re paler, stronger than slow fibres and tire less than fast glycolytic ones. They suit fairly quick efforts that need some stamina. Everyday walking mainly uses slow oxidative fibres.
 
 **Fast glycolytic** fibres contract quickly and burn fuel without oxygen. They’re large, pale, powerful and tire fast, so they suit short, forceful bursts.
 
@@ -292,7 +292,7 @@ Most muscles contain all three, in different mixes depending on the muscle’s m
 
 **On the couch.** Every muscle is a mix, and you can’t tell a client’s fibre mix by looking at them. What you can say is that postural work leans on the slow, tireless fibres.
 
-**Simpler version (shown on "I don't understand").** Slow oxidative fibres are red, slow and tireless (posture). Fast oxidative are in between (walking). Fast glycolytic are white, powerful and tire quickly (bursts).
+**Simpler version (shown on "I don't understand").** Slow oxidative fibres are red, slow and tireless (posture). Fast oxidative are in between (quick efforts with some stamina). Fast glycolytic are white, powerful and tire quickly (bursts).
 
 ### Lifting, lowering and holding
 
@@ -300,7 +300,7 @@ A **concentric** contraction shortens the muscle as it works, like biceps liftin
 
 An **eccentric** contraction lengthens the muscle while it still works, lowering the load slowly and under control, like biceps letting the same weight down.
 
-Concentric and eccentric together are called **isotonic** contractions. Tonic means tension: the tension stays about the same while the muscle changes length to move the load.
+Concentric and eccentric together are often called **isotonic** contractions, but strictly isotonic means constant tension, which muscles rarely produce. A curl, where the tension changes as the muscle shortens, is more accurately called **auxotonic**.
 
 An **isometric** contraction makes tension without moving the joint, like pushing against a weight that’s too heavy to shift. Iso means same: the muscle length and joint angle stay the same.
 
@@ -321,7 +321,7 @@ An **isometric** contraction makes tension without moving the joint, like pushin
    - C. Fast oxidative
    - D. Smooth muscle
 
-   Why: Slow oxidative fibres are red, fatigue-resistant and suit posture. Fast glycolytic tire quickly, fast oxidative suit movements like walking, and smooth muscle isn’t a skeletal fibre type at all.
+   Why: Slow oxidative fibres are red, fatigue-resistant and suit posture. Fast glycolytic tire quickly, fast oxidative suit quick efforts that need some stamina, and smooth muscle isn’t a skeletal fibre type at all.
 
 2. Why are slow oxidative fibres dark red?
 

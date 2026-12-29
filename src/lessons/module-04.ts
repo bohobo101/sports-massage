@@ -204,9 +204,9 @@ export const MODULE_4_LESSONS: Lesson[] = [
         heading: 'What is a muscle knot?',
         paragraphs: [
           'A “knot” is usually what therapists call a **trigger point**: a very sensitive spot within a **taut band** of muscle. Pressing it hurts, and it can send pain somewhere else, called **referred pain**.',
-          'You may feel a small nodule, often 2 to 10 mm across. Causes include overload, injury, stress, lack of exercise and poor posture.',
+          'You may feel a small nodule. Causes include overload, injury, stress, lack of exercise and poor posture.',
           'One leading idea is an energy crisis: a patch of sarcomeres stays contracted, squeezes its own small blood vessels and runs short of fuel, so it can’t let go. This is still debated, so be wary of anyone who claims certainty.',
-          'Massage is one of the treatments used. Sustained pressure on the spot, often called **ischaemic compression**, has been studied with holds of about 30 to 90 seconds. There’s no agreed best time.',
+          'Massage is one of the treatments used. Sustained pressure on the spot, often called **ischaemic compression**, has been studied with holds of about 30 to 90 seconds. The evidence on the best length is mixed: one small study favoured 90 seconds over 30, while another found no difference between 30 and 60 seconds.',
         ],
         picture: 'A small group of rowers who have run out of energy drink and are stuck with their oars jammed in the water, while the rest of the crew rows on.',
         memoryAid: { title: 'Stuck oars, steady pressure', text: 'A knot may be a patch of stuck oars that’s run out of fuel. Steady pressure, not pummelling, is the classic way to ask it to let go.' },
@@ -260,14 +260,14 @@ export const MODULE_4_LESSONS: Lesson[] = [
         paragraphs: [
           'Skeletal muscle fibres come in three main types, sorted by how fast they contract and how they make their fuel.',
           '**Slow oxidative** fibres contract slowly and use oxygen. They have lots of mitochondria, lots of blood vessels and plenty of **myoglobin** (an oxygen store), which makes them dark red. They resist fatigue, so they suit posture and holding joints steady.',
-          '**Fast oxidative** fibres contract quickly but still mainly use oxygen. They’re paler, stronger than slow fibres and tire less than fast glycolytic ones. They suit movements like walking.',
+          '**Fast oxidative** fibres contract quickly but still mainly use oxygen. They’re paler, stronger than slow fibres and tire less than fast glycolytic ones. They suit fairly quick efforts that need some stamina. Everyday walking mainly uses slow oxidative fibres.',
           '**Fast glycolytic** fibres contract quickly and burn fuel without oxygen. They’re large, pale, powerful and tire fast, so they suit short, forceful bursts.',
           'Most muscles contain all three, in different mixes depending on the muscle’s main job.',
         ],
         picture: 'A race between a tortoise (slow oxidative), a steady jogger (fast oxidative) and a hare that sprints, then collapses after a minute (fast glycolytic).',
         memoryAid: { title: 'Red runs long, white burns out', text: 'Slow oxidative fibres are red and keep going. Fast glycolytic fibres are white and burn out fast. Fast oxidative sits in between.' },
         onTheCouch: 'Every muscle is a mix, and you can’t tell a client’s fibre mix by looking at them. What you can say is that postural work leans on the slow, tireless fibres.',
-        simpler: 'Slow oxidative fibres are red, slow and tireless (posture). Fast oxidative are in between (walking). Fast glycolytic are white, powerful and tire quickly (bursts).',
+        simpler: 'Slow oxidative fibres are red, slow and tireless (posture). Fast oxidative are in between (quick efforts with some stamina). Fast glycolytic are white, powerful and tire quickly (bursts).',
       },
       {
         id: 'm4-l4-contraction-types',
@@ -275,7 +275,7 @@ export const MODULE_4_LESSONS: Lesson[] = [
         paragraphs: [
           'A **concentric** contraction shortens the muscle as it works, like biceps lifting a weight.',
           'An **eccentric** contraction lengthens the muscle while it still works, lowering the load slowly and under control, like biceps letting the same weight down.',
-          'Concentric and eccentric together are called **isotonic** contractions. Tonic means tension: the tension stays about the same while the muscle changes length to move the load.',
+          'Concentric and eccentric together are often called **isotonic** contractions, but strictly isotonic means constant tension, which muscles rarely produce. A curl, where the tension changes as the muscle shortens, is more accurately called **auxotonic**.',
           'An **isometric** contraction makes tension without moving the joint, like pushing against a weight that’s too heavy to shift. Iso means same: the muscle length and joint angle stay the same.',
         ],
         picture: 'One dumbbell, three moments: curling it up (concentric), lowering it slowly (eccentric), and straining against a dumbbell glued to the table (isometric).',
@@ -290,7 +290,7 @@ export const MODULE_4_LESSONS: Lesson[] = [
         prompt: 'Which fibre type is best for holding your posture all day?',
         options: ['Fast glycolytic', 'Slow oxidative', 'Fast oxidative', 'Smooth muscle'],
         answer: 1,
-        explanation: 'Slow oxidative fibres are red, fatigue-resistant and suit posture. Fast glycolytic tire quickly, fast oxidative suit movements like walking, and smooth muscle isn’t a skeletal fibre type at all.',
+        explanation: 'Slow oxidative fibres are red, fatigue-resistant and suit posture. Fast glycolytic tire quickly, fast oxidative suit quick efforts that need some stamina, and smooth muscle isn’t a skeletal fibre type at all.',
       },
       {
         id: 'm4-q4-2',

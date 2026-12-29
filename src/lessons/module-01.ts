@@ -5,7 +5,7 @@ import type { Lesson } from './types';
  * a memory aid and a massage example for each idea, and a "why" for every answer.
  * Every fact was checked by Claude against the sources below on 9 Dec 2026. Claims that could not be checked were left out.
  */
-const TERMS = { title: 'OpenStax Anatomy and Physiology 2e, section 1.3 Anatomical Terminology', url: 'https://openstax.org/books/anatomy-and-physiology-2e/pages/1-3-anatomical-terminology' };
+const TERMS = { title: 'OpenStax Anatomy and Physiology 2e, section 1.6 Anatomical Terminology', url: 'https://openstax.org/books/anatomy-and-physiology-2e/pages/1-6-anatomical-terminology' };
 const MOVEMENTS = { title: 'OpenStax Anatomy and Physiology 2e, section 9.5 Types of Body Movements', url: 'https://openstax.org/books/anatomy-and-physiology-2e/pages/9-5-types-of-body-movements' };
 const SUPINATION = { title: 'Britannica: supination', url: 'https://www.britannica.com/science/supination' };
 const FRONTAL = { title: 'Mt Hood CC, Describing Motion and Movements (scapular elevation is a frontal plane movement)', url: 'https://mhcc.pressbooks.pub/hpe172/chapter/describing-motion-and-movements/' };

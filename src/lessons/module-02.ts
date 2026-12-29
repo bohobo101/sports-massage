@@ -13,6 +13,7 @@ const UPPER = { title: 'OpenStax Anatomy and Physiology, 8.2 Bones of the Upper 
 const LOWER = { title: 'OpenStax Anatomy and Physiology, 8.4 Bones of the Lower Limb', url: 'https://openstax.org/books/anatomy-and-physiology/pages/8-4-bones-of-the-lower-limb' };
 const FIBULA = { title: 'Physiopedia: Fibular Fracture', url: 'https://www.physio-pedia.com/Fibular_Fracture' };
 const SPINE = { title: 'OpenStax Anatomy and Physiology, 7.3 The Vertebral Column', url: 'https://openstax.org/books/anatomy-and-physiology/pages/7-3-the-vertebral-column' };
+const ASTRO = { title: 'NASA technical report 20170004597, bone density in spaceflight', url: 'https://ntrs.nasa.gov/api/citations/20170004597/downloads/20170004597.pdf' };
 
 export const MODULE_2_LESSONS: Lesson[] = [
   {
@@ -22,7 +23,7 @@ export const MODULE_2_LESSONS: Lesson[] = [
     title: 'Bone is alive',
     minutes: 15,
     reviewed: true,
-    sources: [STRUCTURE, EXERCISE, DIVISIONS],
+    sources: [STRUCTURE, EXERCISE, DIVISIONS, ASTRO],
     sections: [
       {
         id: 'm2-l1-not-scaffolding',
@@ -59,7 +60,7 @@ export const MODULE_2_LESSONS: Lesson[] = [
         paragraphs: [
           'Bone changes its shape and strength to match the load you put through it. More stress, stronger bone. Less stress, weaker bone. This idea is often called **Wolff’s law**.',
           'Regular exercise increases bone density, and resistance training (lifting, pushing, carrying) has a bigger effect than cardio such as cycling.',
-          'Take the load away and the clearers win. A broken bone held in a cast thins, while the same bone on the other side keeps its strength. Astronauts in space can lose about 1 to 2 per cent of their bone mass each month.',
+          'Take the load away and the clearers win. A broken bone held in a cast thins. Astronauts in space can lose about 1 per cent of their bone density each month.',
         ],
         picture: 'A leg in a plaster cast with tiny wrecking-ball osteoclasts partying inside, because the builders have gone home: nobody is asking the bone to carry anything.',
         memoryAid: { title: 'Load it to keep it', text: 'Load bone and the builders win. Leave it idle and the clearers win. Load it to keep it.' },
@@ -142,10 +143,10 @@ export const MODULE_2_LESSONS: Lesson[] = [
           'The **pelvis** is the hip girdle that joins the legs to the spine.',
           'The **femur** is the thigh bone, the longest and strongest bone in the body.',
           'The **patella** (kneecap) sits inside the tendon of the quadriceps, the big muscle at the front of the thigh.',
-          'The lower leg has two bones. The **tibia** (shin bone) is on the inside and carries the weight. The **fibula** is on the outside and is much thinner. Estimates say it carries only about 5 to 17 per cent of body weight.',
+          'The lower leg has two bones. The **tibia** (shin bone) is on the inside and carries the weight. The **fibula** is on the outside and is much thinner. It carries only a small share of body weight.',
         ],
         picture: 'A lemur sitting on your thigh, hugging your femur. Below it, a thick tree trunk (tibia) with a thin twig (fibula) leaning on its outside.',
-        memoryAid: { title: 'Femur, lemur; fibula fibs', text: 'Femur rhymes with lemur, and a lemur clings to your thigh. The fibula tells a little fib: it looks like a leg bone but carries hardly any weight.' },
+        memoryAid: { title: 'Femur, lemur; fibula fibs', text: 'Femur rhymes with lemur, and a lemur clings to your thigh. The fibula tells a little fib: it looks like a leg bone but carries very little weight.' },
         onTheCouch: 'The front of the shin is tibia with very little muscle over it. Keep pressure off the bone and work the muscle beside it instead.',
         simpler: 'Pelvis joins the legs to the spine. Femur is the thigh bone. Patella is the kneecap. Tibia is the thick shin bone. Fibula is the thin one on the outside.',
       },
@@ -177,7 +178,7 @@ export const MODULE_2_LESSONS: Lesson[] = [
         prompt: 'Which lower-leg bone is thin and carries only a small share of body weight?',
         options: ['Tibia', 'Femur', 'Patella', 'Fibula'],
         answer: 3,
-        explanation: 'The fibula fibs: it looks like a leg bone but carries only about 5 to 17 per cent of body weight. The tibia is the main weight-bearer, the femur is the thigh bone, and the patella is the kneecap.',
+        explanation: 'The fibula fibs: it looks like a leg bone but carries only a small share of body weight. The tibia is the main weight-bearer, the femur is the thigh bone, and the patella is the kneecap.',
       },
     ],
   },
