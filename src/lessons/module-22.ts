@@ -38,7 +38,7 @@ export const MODULE_22_LESSONS: Lesson[] = [
         paragraphs: [
           'You have met these muscles by where they live. Now meet them again by what they do together. A **movement group** is a team of muscles that share one job, even when they live in different places.',
           'A **squat** bends the hips, knees and ankles at the same time. In yoga it’s Chair pose. In life it’s sitting down, standing up and getting off the loo.',
-          'On the way down, the **quadriceps** and **gluteus maximus** lengthen while they work, like brakes. That’s the eccentric contraction from Module 4. On the way up they shorten and push: the quads straighten the knees and gluteus maximus straightens the hips.',
+          'On the way down, the **quadriceps** and **gluteus maximus** lengthen while they work, like brakes. That’s an eccentric contraction (a muscle lengthening while it works), from Module 4. On the way up they shorten and push: the quads straighten the knees and gluteus maximus straightens the hips.',
           'The **erector spinae** stop your trunk from folding forwards. Pause halfway, as in Chair pose, and the whole team holds still but keeps working: an isometric contraction.',
         ],
         picture: 'The Queen, lowering herself onto a throne in a very heavy gown. She can’t flop. Her quads and glutes lower her slowly, and her back stays regal and upright all the way down.',
@@ -68,7 +68,7 @@ export const MODULE_22_LESSONS: Lesson[] = [
           'The back leg is stretched out behind you, so that hip is extended. That lengthens the hip flexors at the front, mainly **iliopsoas**.',
           '**Rectus femoris** crosses the hip and the knee. In Low Lunge, bending the back knee as well stretches it at both ends.',
         ],
-        picture: 'A fencer lunging. The front leg takes the fight, bent and braced. The back leg trails behind, and the front of that hip opens out like a letter being unfolded.',
+        picture: 'A fencer lunging. The front leg takes the fight, bent and braced. The back leg trails behind, and the front of that hip opens up like a door.',
         memoryAid: { title: 'Front leg fights, back hip unfolds', text: 'Front leg: quads and glutes are working. Back hip: iliopsoas and rectus femoris are lengthening.' },
         onTheCouch: 'Clients who sit all day may feel a strong stretch at the front of the back hip in a lunge. That’s the iliopsoas and rectus femoris area from Module 13. When a client says “lunges hurt”, always ask which leg, and whether it was in front or behind.',
         simpler: 'In a lunge, the front leg works like a squat, using the thigh and buttock muscles. The back leg is stretched behind you, which lengthens the muscles at the front of that hip.',
@@ -79,7 +79,7 @@ export const MODULE_22_LESSONS: Lesson[] = [
         paragraphs: [
           'Standing on one leg looks like doing nothing. It isn’t. In yoga it’s Tree pose, and in life it’s half of every step you take.',
           '**Gluteus medius** on the standing leg keeps the pelvis level. You met it as the waiter’s tray in Lesson 15.2.',
-          'Lower down, the ankle makes tiny corrections. **Fibularis longus**, on the outside of the lower leg, helps stop the ankle from rolling, along with muscles such as **tibialis anterior**.',
+          'Lower down, the ankle makes tiny corrections. **Fibularis longus**, on the outside of the lower leg, helps stop the ankle from rolling, with its partner **fibularis brevis**.',
           'The lifted leg in Tree is bent at the hip, turned out and bent at the knee. That’s the tailor’s position from Module 14, so **sartorius** helps to put it there.',
         ],
         picture: 'A flamingo in a waiter’s waistcoat. The hip holds the drinks tray dead level while the ankle wobbles about underneath, making constant tiny corrections.',
@@ -94,14 +94,14 @@ export const MODULE_22_LESSONS: Lesson[] = [
         prompt: 'Squat: what do the quadriceps do as you lower yourself slowly into Chair pose?',
         options: ['Shorten to pull you down', 'Lengthen while working, like a brake', 'Switch off and let gravity do it', 'Bend the knees'],
         answer: 1,
-        explanation: 'They lengthen while working, an eccentric contraction. The quads straighten the knee, so they can’t pull you down or bend it. Gravity does the bending, but if the quads switched off you would drop onto the floor.',
+        explanation: 'They lengthen while working, an eccentric contraction. The quads can only straighten the knee, not bend it. Gravity does the lowering; the quads control how fast. If they switched off, you would drop onto the floor.',
       },
       {
         id: 'm22-q1-2',
         prompt: 'Squat: which team does “Queens Get Seats” stand for?',
         options: ['Quadriceps, gracilis, soleus', 'Quadratus lumborum, gluteus medius, sartorius', 'Quadriceps, gluteus maximus, spinal erectors', 'Quadriceps, gastrocnemius, semitendinosus'],
         answer: 2,
-        explanation: 'Quads for the knees, gluteus maximus for the hips, spinal erectors for the trunk. The other lists fit the letters, but gracilis and sartorius are slim strap muscles, and quadratus lumborum mainly side-bends and steadies the lower back.',
+        explanation: 'Quads for the knees, gluteus maximus for the hips, spinal erectors for the trunk. Three other lists also start with Q, G and S, so the letters alone don’t settle it. The muscle team does. Gracilis and sartorius are slim strap muscles, and quadratus lumborum mainly side-bends and steadies the lower back.',
       },
       {
         id: 'm22-q1-3',
@@ -136,7 +136,7 @@ export const MODULE_22_LESSONS: Lesson[] = [
         prompt: 'One-leg stand: you’re in Tree pose on your left leg. Which muscle keeps your pelvis level?',
         options: ['Right gluteus medius', 'Left gluteus medius', 'Right sartorius', 'Left biceps femoris'],
         answer: 1,
-        explanation: 'The left one: the standing side holds the tray. Right gluteus medius is the classic mix-up, because the right side is where the drop would show. Right sartorius helps position the lifted leg, and biceps femoris bends the knee and helps extend the hip.',
+        explanation: 'The left one: the standing side holds the tray. Right gluteus medius is the classic mix-up. The lifted right side is the one that drops, so people look there. Right sartorius helps position the lifted leg, and biceps femoris bends the knee and helps extend the hip.',
       },
       {
         id: 'm22-q1-8',
@@ -190,8 +190,8 @@ export const MODULE_22_LESSONS: Lesson[] = [
         paragraphs: [
           'A **twist** turns the trunk in the transverse plane. In yoga it’s a Seated Twist. In life it’s looking over your shoulder to reverse the car.',
           'The obliques work as a diagonal pair. To turn to the right, the right **internal oblique** works with the left **external oblique**. To turn left, swap them over.',
-          'So the internal oblique turns you towards its own side, and the external oblique turns you towards the opposite side. The fibres of the two line up into one long diagonal across the belly.',
-          'The back helps as well: the **erector spinae** also help to control twisting.',
+          'So the internal oblique turns you towards its own side, and the external oblique turns you towards the opposite side. Their fibres run at different angles, but they work together as one diagonal pair across the belly.',
+          'The back helps as well: the **erector spinae** mainly extend the spine, so they play a smaller part in turning.',
         ],
         picture: 'A sash across a pageant winner, running from the left ribs down to the right hip. Tighten the sash and the left shoulder is pulled round to the right.',
         memoryAid: { title: 'Same side inside, other side outside', text: 'Turning right? The right (same side) internal oblique and the left (other side) external oblique do it. Internal is inside, external is outside.' },
