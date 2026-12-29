@@ -326,3 +326,6 @@ main .kit-card, main section.kit-card {
 .report-fact .report-toggle:focus-visible { outline: 3px solid var(--kit-focus); outline-offset: 0; box-shadow: 0 0 0 6px var(--kit-ink); }
 .report-fact fieldset { border: 0; padding: 0; margin: 0 0 16px; }
 .report-fact .kit-radio { margin: 0; }
+
+/* Green tick on passed lessons and completed modules. The word "Passed" stays beside it, so colour is not the only signal. */
+.passed-tick { color: #1B5E20; font-weight: 700; }
