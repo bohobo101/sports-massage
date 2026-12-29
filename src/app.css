@@ -168,6 +168,7 @@ legend { font-weight: 700; margin-bottom: 8px; }
 .label-disc svg { width: 1.4em; height: 1.4em; display: block; }
 .label-disc-picture { background: #cfe8f5; }
 .label-disc-memory { background: var(--tert-saffron); }
+.label-disc-movements { background: #d5ead2; }
 .label-disc-couch { background: var(--sec-plum); color: var(--glaze-cream); }
 .vote-row, .understand-row, .actions { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; margin: 12px 0; }
 /* Leave room so the score bar never covers the last buttons */

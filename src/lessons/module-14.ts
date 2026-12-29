@@ -123,6 +123,10 @@ export const MODULE_14_LESSONS: Lesson[] = [
         ],
         picture: 'A quad bike: four wheels, one engine. The three vastus muscles are wheels bolted to the femur. Rectus femoris is the one wheel that reaches up and hooks onto the pelvis.',
         memoryAid: { title: 'Quad bike: four wheels, one goes up', text: 'Quad means four. Three vastus (lateral, medial, intermedius) stay on the femur. Rectus femoris goes straight (“rectus”) up to the pelvis and crosses two joints.' },
+        movements: {
+          everyday: 'Getting up from the floor, walking downhill and pedalling a bike.',
+          yoga: 'Holding Chair and Warrior poses. Rectus femoris lengthens at both ends in Dancer pose, with the knee bent and the hip extended.',
+        },
         onTheCouch: 'Runners and cyclists load their quads heavily. Because rectus femoris crosses the hip, a stretch for it needs the hip extended as well as the knee bent.',
         simpler: 'The quadriceps are four muscles on the front of the thigh that straighten the knee. Rectus femoris also crosses the hip. They attach through the kneecap to the top of the shin.',
       },
@@ -137,6 +141,10 @@ export const MODULE_14_LESSONS: Lesson[] = [
         ],
         picture: 'A three-string hammock hung from the sit bones down to just below the knee. Sit down hard and you tug all three strings at once.',
         memoryAid: { title: 'Two semis and a bicep', text: 'Two “semi” twins (semitendinosus, semimembranosus) turn the leg in. One biceps femoris turns it out. All three hang from the iSIT-chium (the short head of biceps femoris also grabs the femur).' },
+        movements: {
+          everyday: 'Bending to load the dishwasher, and slowing the leg down as you run.',
+          yoga: 'Lengthening in Forward Fold and in the front leg of Pyramid pose. Working in the standing leg of Warrior 3.',
+        },
         onTheCouch: 'Work the hamstring bellies above the knee and keep pressure gentle in the popliteal fossa itself. Tight hamstrings are common in runners and in clients who sit all day.',
         simpler: 'The three hamstrings on the back of the thigh bend the knee and help straighten the hip. They start at the sit bones. The hollow at the back of the knee is the popliteal fossa.',
       },
@@ -149,6 +157,10 @@ export const MODULE_14_LESSONS: Lesson[] = [
         ],
         picture: 'A tailor sitting cross-legged on the floor sewing. Every part of that position, hip bent, turned out and knee bent, is sartorius at work.',
         memoryAid: { title: 'The tailor’s muscle', text: 'Sartor is Latin for tailor. Old-time tailors sat cross-legged on the floor to sew, and sartorius is the muscle that puts you in that pose. Gracilis is graceful and slim, a thin strap on the inside of the thigh.' },
+        movements: {
+          everyday: 'Sartorius: crossing your ankle over your knee to tie a shoelace. Gracilis: squeezing the knees together.',
+          yoga: 'Sartorius helps place the lifted leg in Tree and sit you in Easy pose, cross-legged. Gracilis lengthens in wide-legged folds.',
+        },
         onTheCouch: 'Sartorius runs diagonally over the front of the thigh, so your strokes along the quads cross over it. Gracilis sits with the adductors, so the inner thigh needs clear consent and draping.',
         simpler: 'Sartorius runs across the front of the thigh and lets you sit cross-legged. Gracilis is a thin strap on the inner thigh that pulls the legs together and helps bend the knee.',
       },
@@ -231,6 +243,10 @@ export const MODULE_14_LESSONS: Lesson[] = [
         ],
         picture: 'Pressing the accelerator pedal: toes down is the calf (posterior compartment). Lifting your foot off to hover over the brake is tibialis anterior at the front.',
         memoryAid: { title: 'Front lifts, back presses, side kicks out', text: 'Anterior compartment lifts the toes. Posterior compartment presses the pedal. Lateral (fibularis, on the fibula side) kicks the sole outwards.' },
+        movements: {
+          everyday: 'Front: clearing a kerb. Back: standing on tiptoe. Side: staying upright on cobbles or a rocky path.',
+          yoga: 'Side and front muscles keep the ankle steady in Tree. The back muscles lengthen in Downward Dog.',
+        },
         onTheCouch: 'Runners often have very tight calves. Because gastrocnemius crosses the knee and soleus doesn’t, stretch gastrocnemius with the knee straight and soleus with the knee bent.',
         simpler: 'Front leg muscles lift the toes. Side muscles (fibularis) turn the sole outwards. Back muscles, gastrocnemius and soleus, point the toes through the Achilles tendon.',
       },

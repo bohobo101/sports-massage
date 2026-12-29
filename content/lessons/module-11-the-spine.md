@@ -220,6 +220,8 @@ Each column has regional parts named after where they work, such as iliocostalis
 
 **Memory aid: I Love Spaghetti.** Iliocostalis, Longissimus, Spinalis: outside to inside. Three long strands running up the back. And they make you stand erect, hence erector.
 
+**Functional movements.** Everyday: Standing up straight after tying your shoes, and holding your trunk steady while you carry something. Yoga: Lifting the chest in Cobra and Locust, and stopping the trunk from folding forwards in Chair.
+
 **On the couch.** The thick ropes you feel on either side of the lumbar spinous processes are the erector spinae. After long runs or heavy lifting they have been working hard to keep the trunk upright, so they’re a common place for clients to feel tight.
 
 **Simpler version (shown on "I don't understand").** The erector spinae are the big back muscles that straighten the spine. There are three columns on each side: iliocostalis on the outside, longissimus in the middle, spinalis next to the spine.
@@ -238,6 +240,8 @@ In the neck, the **splenius** muscles extend, side-bend and rotate the head.
 
 **Memory aid: Transverse to spinous, side to middle.** The transversospinales say what they do: transverse process to spinous process. Quadratus lumborum is a square (quadratus) in the lumbar region that tips you sideways.
 
+**Functional movements.** Everyday: Leaning sideways to pick up a suitcase, then coming back up straight. Yoga: Quadratus lumborum works on the upper side as you come up out of a standing side bend. On that same side, it lengthens as you lean over.
+
 **On the couch.** Quadratus lumborum sits deep in the lower back between the ribs and the pelvis. A client who has been leaning to one side, such as carrying a heavy bag on one hip, has been asking it to work hard.
 
 **Simpler version (shown on "I don't understand").** Under the big back muscles are smaller ones that run between the bony points of the vertebrae and keep the spine stable. Quadratus lumborum, in the lower back, bends you to the side.
@@ -251,6 +255,8 @@ Their fibres run in different directions, which lets the trunk move and rotate i
 **Picture this.** A tent with guy ropes on every side. The back muscles pull from behind, the abdominal muscles pull from the front, and the obliques pull on the diagonals. With every rope pulling, the pole (the spine) stays upright.
 
 **Memory aid: Back straightens, front bends.** Erector spinae extend (straighten). Rectus abdominis flexes (sits you up). Obliques twist and side-bend. Quadratus lumborum side-bends from behind.
+
+**Functional movements.** Everyday: Sitting up in bed, twisting to reach the back seat, and bracing before you lift. Yoga: Holding the trunk level in Plank, and turning it in a Seated Twist.
 
 **On the couch.** When a client has a sore lower back, remember the guy ropes: the abdominals are part of the same system, and you met the obliques in Module 5 and as breathing helpers in Module 9.
 

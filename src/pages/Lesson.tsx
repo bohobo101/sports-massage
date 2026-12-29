@@ -37,6 +37,8 @@ const ICON_PATHS = {
   // Beach: sun, palm tree and sand line
   picture: 'M19.5 6.5a2.5 2.5 0 1 1-5 0a2.5 2.5 0 1 1 5 0 M8.5 21C9.5 16.5 10.3 13 11 9.5 M11 9.5C8.8 7.6 6.2 7.8 4.2 9.2 M11 9.5C12.9 7.7 15.5 7.8 17.3 9.6 M11 9.5C10.4 6.8 10.9 4.7 12.6 3.4 M11 9.5C9.2 8.4 7.9 6.2 8.5 3.9 M2.5 21.5h19',
   memory: 'M12 3a6 6 0 0 0-3 11.2V17h6v-2.8A6 6 0 0 0 12 3z M9 21h6',
+  // Person with arms up in a lunge
+  movements: 'M14 4.5a2 2 0 1 1-4 0a2 2 0 1 1 4 0 M12 8v6 M6 5l6 4l6-4 M12 14l-5 2v5 M12 14l7 7',
   couch: 'M4 11V8a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v3 M2 11h20v5H2z M4 16v3 M20 16v3',
 } as const;
 
@@ -223,6 +225,13 @@ export function LessonView({ lesson }: { lesson: Lesson }) {
               <h3 id={`${s.id}-aid`}><LabelIcon name="memory" />Memory aid: {s.memoryAid.title}</h3>
               {s.memoryAid.text.split('\n').map((t) => <p key={t}>{t}</p>)}
             </aside>
+          )}
+          {s.movements && (
+            <div className="kit-card memory-aid">
+              <h3 id={`${s.id}-moves`}><LabelIcon name="movements" />Functional movements</h3>
+              <p><strong>Everyday:</strong> {s.movements.everyday}</p>
+              <p><strong>Yoga:</strong> {s.movements.yoga}</p>
+            </div>
           )}
           {s.onTheCouch && (
             <div className="kit-card memory-aid">

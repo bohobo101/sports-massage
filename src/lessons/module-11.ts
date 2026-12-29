@@ -203,6 +203,10 @@ export const MODULE_11_LESSONS: Lesson[] = [
         ],
         picture: 'Three strands of spaghetti stuck in a row up each side of the back, from the outside in. The outer one is called I, the middle one L, and the one nearest the spine S.',
         memoryAid: { title: 'I Love Spaghetti', text: 'Iliocostalis, Longissimus, Spinalis: outside to inside. Three long strands running up the back. And they make you stand erect, hence erector.' },
+        movements: {
+          everyday: 'Standing up straight after tying your shoes, and holding your trunk steady while you carry something.',
+          yoga: 'Lifting the chest in Cobra and Locust, and stopping the trunk from folding forwards in Chair.',
+        },
         onTheCouch: 'The thick ropes you feel on either side of the lumbar spinous processes are the erector spinae. After long runs or heavy lifting they have been working hard to keep the trunk upright, so they’re a common place for clients to feel tight.',
         simpler: 'The erector spinae are the big back muscles that straighten the spine. There are three columns on each side: iliocostalis on the outside, longissimus in the middle, spinalis next to the spine.',
       },
@@ -217,6 +221,10 @@ export const MODULE_11_LESSONS: Lesson[] = [
         ],
         picture: 'A scaffold. The erector spinae are the long poles running the full height. The transversospinales are the diagonal braces going from side to middle. The tiny segmental muscles are the short clips between each level, keeping every joint snug.',
         memoryAid: { title: 'Transverse to spinous, side to middle', text: 'The transversospinales say what they do: transverse process to spinous process. Quadratus lumborum is a square (quadratus) in the lumbar region that tips you sideways.' },
+        movements: {
+          everyday: 'Leaning sideways to pick up a suitcase, then coming back up straight.',
+          yoga: 'Quadratus lumborum works on the upper side as you come up out of a standing side bend. On that same side, it lengthens as you lean over.',
+        },
         onTheCouch: 'Quadratus lumborum sits deep in the lower back between the ribs and the pelvis. A client who has been leaning to one side, such as carrying a heavy bag on one hip, has been asking it to work hard.',
         simpler: 'Under the big back muscles are smaller ones that run between the bony points of the vertebrae and keep the spine stable. Quadratus lumborum, in the lower back, bends you to the side.',
       },
@@ -229,6 +237,10 @@ export const MODULE_11_LESSONS: Lesson[] = [
         ],
         picture: 'A tent with guy ropes on every side. The back muscles pull from behind, the abdominal muscles pull from the front, and the obliques pull on the diagonals. With every rope pulling, the pole (the spine) stays upright.',
         memoryAid: { title: 'Back straightens, front bends', text: 'Erector spinae extend (straighten). Rectus abdominis flexes (sits you up). Obliques twist and side-bend. Quadratus lumborum side-bends from behind.' },
+        movements: {
+          everyday: 'Sitting up in bed, twisting to reach the back seat, and bracing before you lift.',
+          yoga: 'Holding the trunk level in Plank, and turning it in a Seated Twist.',
+        },
         onTheCouch: 'When a client has a sore lower back, remember the guy ropes: the abdominals are part of the same system, and you met the obliques in Module 5 and as breathing helpers in Module 9.',
         simpler: 'The stomach muscles help support the spine from the front. Rectus abdominis bends you forward, the obliques twist and bend you sideways, and transversus abdominis squeezes the belly.',
       },

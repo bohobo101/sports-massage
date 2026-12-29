@@ -3,7 +3,7 @@
 Start a fresh chat with: "Read CLAUDE.md and docs/HANDOVER.md, then carry on."
 
 ## State of main
-- Lessons for all 21 modules (56 lessons) in `src/lessons/`, each with cited sources and `reviewed: true` (checked by Claude, not yet by the teacher). Teacher copies in `content/lessons/`
+- Lessons for all 22 modules (71 lessons) in `src/lessons/`, each with cited sources and `reviewed: true` (checked by Claude, not yet by the teacher). Teacher copies in `content/lessons/`
 - Pages: home, lessons and lesson pages, review queue (spaced repetition in `src/lessons/srs.ts`), muscle cards, mnemonic bank, settings, account (sign-in, sign-out, delete account), feedback, privacy, 404
 - Install button and 'Update now' banner, service worker (version stamped on every build), manifest, icons and install screenshots
 - Slim cookie bar with cello wording; GA4 loads only after "Yep, fine with me"; footer with Ko-fi line and "Change cookie settings"

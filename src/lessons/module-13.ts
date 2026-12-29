@@ -186,6 +186,10 @@ export const MODULE_13_LESSONS: Lesson[] = [
         ],
         picture: 'Marching in a band, knees lifting high. Every knee lift is iliopsoas pulling the femur up from deep inside your belly and pelvis.',
         memoryAid: { title: 'Ilio from the ilium, psoas from the spine', text: 'The name tells you where it lives: ilio- from the ilium, psoas from the lumbar spine. Together they lift the knee.' },
+        movements: {
+          everyday: 'Climbing stairs, getting out of a car and sprinting.',
+          yoga: 'Holding the legs up in Boat pose, and lifting the knee in Tree. It lengthens on the back leg of Low Lunge.',
+        },
         onTheCouch: 'Clients who sit all day or cycle a lot keep their hips flexed for hours. Iliopsoas lies deep in the abdomen, so you work it with great care, or ease it with stretches rather than deep pressure.',
         simpler: 'Iliopsoas is the main muscle that lifts your knee up (hip flexion). It is made of psoas major, from the lower spine, and iliacus, from inside the pelvis.',
       },
@@ -200,6 +204,10 @@ export const MODULE_13_LESSONS: Lesson[] = [
         ],
         picture: 'A waiter carrying a tray of drinks while walking. Gluteus medius is the waiter’s steady hand, keeping the tray (your pelvis) level with every step. A weak hand and the drinks slide off the far side.',
         memoryAid: { title: 'Max pushes, Medius balances', text: 'Maximus is the maximum power for pushing back (stairs, squats). Medius sits in the middle of your side and keeps the tray level when you walk.' },
+        movements: {
+          everyday: 'Maximus: stairs, hills and standing up. Medius and minimus: walking, side-stepping and standing on one leg.',
+          yoga: 'Maximus lifts the hips in Bridge. Medius and minimus steady the pelvis in Tree and Warrior 3.',
+        },
         onTheCouch: 'Watch a client walk before treatment. If one side of the pelvis dips each step, gluteus medius on the standing leg may be weak. Note it for referral or exercise advice. The IT band itself is tough fascia, so work the muscles that pull on it rather than scrubbing the band.',
         simpler: 'Gluteus maximus pushes the leg back. Gluteus medius and minimus move the leg out to the side and keep the pelvis level when you walk. TFL and gluteus maximus pull on the IT band down the outside of the thigh.',
       },
@@ -213,6 +221,10 @@ export const MODULE_13_LESSONS: Lesson[] = [
         ],
         picture: 'A pear sitting on top of a thick rope. The pear is piriformis, the rope is the sciatic nerve. If the pear gets tight and heavy, it can squash the rope underneath.',
         memoryAid: { title: 'The pear on the rope', text: 'Piriformis means pear-shaped. The sciatic nerve runs just under the pear, so a tight piriformis can press on it and send symptoms into the buttock and leg.' },
+        movements: {
+          everyday: 'Rotators: turning your foot out to step out of a car. Adductors: gripping with the knees when you ride a horse.',
+          yoga: 'The deep rotators help turn the front thigh out in Warrior 2. The adductors lengthen in Bound Angle pose and wide-legged folds.',
+        },
         onTheCouch: 'Buttock pain that gets worse with sitting can come from piriformis irritating the sciatic nerve. Pins and needles, numbness or weakness down the leg are signs to stop and refer, as they need a medical check.',
         simpler: 'Six small deep muscles under the glutes turn the thigh out. The biggest is piriformis, and the sciatic nerve runs just under it. The adductors on the inner thigh pull the legs together.',
       },

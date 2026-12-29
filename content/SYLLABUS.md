@@ -1,12 +1,12 @@
 ---
 course: Sports Massage Anatomy and Physiology (Level 4 study plan)
-status: all 21 modules in the app (56 lessons), updated 15 Dec 2026; teacher check pending
+status: all 22 modules in the app (71 lessons), updated 29 Dec 2026; teacher check pending
 reviewed: false
 ---
 
 # Sports Massage Anatomy and Physiology
 
-A course in 6 phases and 21 modules. Each module has lessons. Each lesson ends with a short check (pass mark 75 per cent). Missed questions come back in the app's review queue.
+A course in 6 phases and 22 modules. Each module has lessons. Each lesson ends with a short check (pass mark 75 per cent). Missed questions come back in the app's review queue.
 
 Time: 20 to 45 minutes a day. Progress is in content/PROGRESS.md, which is shared with the teacher.
 
@@ -31,7 +31,7 @@ The module list is a proposal. Check it against the Level 4 course specification
 
 ## Phase 2: Systems that matter for massage (Modules 5 to 10)
 
-Module 5 became the muscular system map, so the nervous system moved to Module 6 and every later module moved down one. The course now has 21 modules.
+Module 5 became the muscular system map, so the nervous system moved to Module 6 and every later module moved down one. The course then had 21 modules. Module 22 (Functional movements) was added on 29 Dec 2026 after yoga-teacher feedback, and the muscle lessons in Modules 5, 9 and 11 to 14 now list the functional movements for each muscle.
 
 | Module | Title | Planned lessons | Status |
 |---|---|---|---|
@@ -67,11 +67,12 @@ Module 5 became the muscular system map, so the nervous system moved to Module 6
 | 19 | Massage techniques and physiology | The five classic strokes; what massage does; myths and honest claims; advanced techniques (STR, MFR, MET, PNF) | In app, sourced; teacher check pending |
 | 20 | Treatment planning | Goals with the client; pre-event, post-event and between; matching treatment to healing | In app, sourced; teacher check pending |
 
-## Phase 6: Integration (Module 21)
+## Phase 6: Integration (Modules 21 to 22)
 
 | Module | Title | Planned lessons | Status |
 |---|---|---|---|
 | 21 | Case studies and professional practice | Consent and records; contraindications; professional practice and a worked case; two more cases (a calf and a shoulder) | In app, sourced; teacher check pending |
+| 22 | Functional movements | Movement groups for the hips and legs (squat, hinge, lunge, one-leg stand); movement groups for the trunk and arms (push, reach, twist, backbend) | In app, sourced; teacher check pending |
 
 ## Rhythm
 

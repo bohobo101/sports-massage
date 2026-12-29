@@ -38,6 +38,8 @@ Remember **contralateral** from Module 1? The SCM is your first contralateral mu
 
 **Memory aid: Contrary cable.** Sterno, cleido, mastoid: breastbone, collarbone, behind the ear. The SCM is contrary: the left one looks right.
 
+**Functional movements.** Everyday: Looking over your shoulder before you change lanes, or lifting your head off the pillow. Yoga: Turning your head in Triangle or a Seated Twist. The SCM on the opposite side to the turn does the work.
+
 **On the couch.** Here’s the trick for finding any muscle: ask it to do its job. Ask your client to turn their head away from you, and the SCM on your side stands out like a rope. Just underneath the SCM runs the carotid sheath, which carries the big arteries to the head. So never press deeply into the front of the neck.
 
 **Simpler version (shown on "I don't understand").** The SCM is a strap muscle on each side of the neck. It runs from the breastbone and collarbone up to the bump behind the ear. One side turns the head to the opposite side. Both sides together bend the head forwards.
@@ -54,6 +56,8 @@ Remember the shrug from Module 1? A frontal plane movement, and the trapezius is
 
 **Memory aid: Up, squeeze, down.** Upper traps go up, middle traps squeeze, lower traps pull down. The kite lifts, pinches and drops.
 
+**Functional movements.** Everyday: Shrugging, carrying shopping bags and reaching up to a high shelf. Yoga: Drawing the shoulder blades together in Cobra, and turning them upwards when your arms go overhead in Warrior 1.
+
 **On the couch.** Here’s the trick for finding any muscle: ask it to do its job. Rest your hands on the tops of your client’s shoulders and ask them to shrug. The upper trapezius firms up under your fingers.
 
 **Simpler version (shown on "I don't understand").** The trapezius is a large flat muscle on the back of the neck and upper back. It lifts the shoulder blades (shrugging), pulls them together and lowers them. It also tilts the head back.
@@ -67,6 +71,8 @@ It’s the main muscle for lifting your arm out to the side (**abduction**). It 
 **Picture this.** A triangular shoulder pad from a 1980s power suit, sewn straight onto your shoulder. Strike a power pose, arms out to the side: that’s your deltoids lifting.
 
 **Memory aid: Delta, triangle.** Delta is a triangle, so the deltoid is your triangle shoulder pad. Front lifts forwards, middle lifts out, back pulls back.
+
+**Functional movements.** Everyday: Putting a coat on, lifting a child or reaching for a cupboard. Yoga: Holding your arms out to the sides in Warrior 2, where the middle part has to keep working to hold them up.
 
 **On the couch.** Here’s the trick for finding any muscle: ask it to do its job. Ask your client to lift their arm out to the side against a little resistance from your hand, and you’ll feel the middle of the deltoid tighten.
 
@@ -84,6 +90,8 @@ Pecs work on the front, lats on the back. Both pull the arm in towards the body.
 
 **Memory aid: Pecs hug, lats tug.** Pecs hug at the front. Lats tug at the back.
 
+**Functional movements.** Everyday: Pecs: pushing a heavy door or giving a hug. Lats: pulling yourself up, or starting a lawnmower with a cord. Yoga: Pecs work as you lower from Plank to Low Plank. Lats lengthen when your arms go overhead in Downward Dog.
+
 **On the couch.** Swimmers, rowers and climbers ask a lot of their lats. When a client tells you their sport, you can already picture which roads on the muscle map are carrying the most traffic.
 
 **Simpler version (shown on "I don't understand").** The pecs are on the chest. They pull the arm across the front of the body, as in a hug. The lats are on the lower back. They pull the arm down and back, as in climbing or rowing.
@@ -99,6 +107,8 @@ They’re partners on opposite sides: when one bends the elbow, the other straig
 **Picture this.** In the pub, your biceps lifts the pint to your mouth (elbow bends, palm up). Your triceps pushes the empty glass back across the bar for a refill (elbow straightens).
 
 **Memory aid: Bring it, push it.** Biceps brings it in, triceps pushes it away. Two heads at the front, three at the back.
+
+**Functional movements.** Everyday: Biceps: lifting a shopping bag or turning a screwdriver palm up. Triceps: pushing up out of an armchair. Yoga: Triceps keep the elbows straight in Plank and control the bend as you lower to Low Plank. Biceps help when you pull yourself deeper into a Forward Fold with your hands.
 
 **On the couch.** Here’s the trick for finding any muscle: ask it to do its job. Ask your client to bend their elbow against your hand and the biceps pops up. Ask them to push your hand away by straightening it and the triceps takes over.
 
@@ -167,6 +177,8 @@ Its job is to curl the trunk forwards, as in a sit-up. That’s flexion of the s
 
 **Memory aid: Rectus is straight.** Rectus is straight, like a ruler, right down the middle. Curl up, sit up, six-pack.
 
+**Functional movements.** Everyday: Sitting up in bed, or curling forwards to reach your toes in the bath. Yoga: Working in Boat pose and Plank to steady the trunk. It lengthens in Cobra.
+
 **On the couch.** You’ll see ‘rectus abdominis’ on training plans and in physio reports. Now you know it simply means the straight belly muscle that does sit-ups.
 
 **Simpler version (shown on "I don't understand").** Rectus abdominis is a long, straight muscle down the front of the belly. Bands of tissue split it into blocks, which make the six-pack look. It curls the trunk forwards, as in a sit-up.
@@ -183,6 +195,8 @@ Together they twist the trunk and bend it to the side.
 
 **Memory aid: Hands in pockets.** External obliques: hands in pockets, fingers down and in. Internal obliques cross them at right angles. Obliques twist and side-bend.
 
+**Functional movements.** Everyday: Twisting to grab a seat belt, or leaning over to pick up a bag at your side. Yoga: Turning the trunk in a Seated Twist, and holding the body up in Side Plank.
+
 **On the couch.** When a client twists or bends sideways to reach something, the obliques do the work. If a client says it hurts to twist, the obliques are one of the roads on your map to think about, along with the back muscles.
 
 **Simpler version (shown on "I don't understand").** The obliques are on the sides of the belly, with fibres running at an angle. The outer layer runs down and in, like hands sliding into pockets. The inner layer crosses it. They twist the trunk and bend it sideways.
@@ -196,6 +210,8 @@ Its job is to squeeze the abdomen. It works hard whenever you breathe out forcef
 **Picture this.** A Victorian lady being laced into a corset. Every tug on the laces is transversus abdominis pulling the belly in.
 
 **Memory aid: Transverse goes across.** Transverse goes across, like a belt. Deepest layer, big squeeze.
+
+**Functional movements.** Everyday: Coughing, laughing hard or blowing up a balloon. Yoga: Drawing the belly in as you breathe out strongly, in any pose.
 
 **On the couch.** It’s too deep to massage directly, but you’ll hear trainers and clients talk about it all the time as part of the ‘core’. Now you know it’s the belt-like muscle that squeezes the abdomen.
 
@@ -244,6 +260,8 @@ It’s the main hip flexor: it lifts the thigh forwards and raises the knee.
 
 **Memory aid: Silent P, knees up.** Psoas has a silent P, like psychic, so say “SO-as”. Iliopsoas is the marching muscle: it lifts the knee, march, soldier, march.
 
+**Functional movements.** Everyday: Climbing stairs, marching and lifting your leg into the car. Yoga: Holding the legs up in Boat pose. On the back leg of Warrior 1 or Low Lunge, it lengthens.
+
 **On the couch.** It lies deep inside the abdomen and pelvis, so it’s not a muscle you just press into. Your teacher will show you if and how to work near it. For now, know that ‘hip flexor’ in a client’s story usually means iliopsoas.
 
 **Simpler version (shown on "I don't understand").** Iliopsoas is the main hip flexor. It is made of two muscles, psoas major and iliacus, which join and attach to the top of the thigh bone. It lifts the knee up and forwards.
@@ -259,6 +277,8 @@ Gluteus medius has a second, very important job: when you stand on one leg, it s
 **Picture this.** Gluteus maximus: the big engine in your back pocket, swinging your leg back to boot a ball. Gluteus medius: a waiter standing on one leg carrying a tray of drinks on their hip. If glute med switches off, the tray tips and the drinks go everywhere.
 
 **Memory aid: Max and med.** Maximus is largest, the big kicker. Medius is medium, the spirit level that keeps your hips flat.
+
+**Functional movements.** Everyday: Maximus: getting up from a chair and climbing stairs. Medius: every step you take, and standing on one leg to put on a sock. Yoga: Maximus lifts the hips in Bridge and works in Chair. Medius keeps the pelvis level on the standing leg in Tree.
 
 **On the couch.** A simple check you’ll see physios use: ask the client to stand on one leg. If the pelvis stays level, gluteus medius is doing its job. If the other side drops, make a note and tell your teacher.
 
@@ -276,6 +296,8 @@ Vastus lateralis is on the outside, vastus medialis on the inside, rectus femori
 
 **Memory aid: Squad positions.** Lateralis on the outside, medialis on the inside, rectus straight down the middle, intermedius in the middle underneath. Four mates, one kick.
 
+**Functional movements.** Everyday: Standing up, going downstairs and kicking a ball. Yoga: Holding the knees bent in Chair, and controlling the front knee in Warrior 1 and Warrior 2.
+
 **On the couch.** Here’s the trick for finding any muscle: ask it to do its job. Ask your client, lying supine, to tighten their thigh as if pushing the back of the knee into the couch. You’ll feel the whole quad squad firm up.
 
 **Simpler version (shown on "I don't understand").** The quadriceps is four muscles on the front of the thigh. Together they straighten the knee. Rectus femoris is in the middle on top. Vastus lateralis is outside, vastus medialis is inside, and vastus intermedius is underneath.
@@ -291,6 +313,8 @@ They’re the quads’ partners on the opposite side: quads straighten the knee,
 **Picture this.** Two semi-detached houses on the inside of the street (the two semis) and one detached house on the outside (biceps femoris). All three have bungee cords tied to your knee, pulling your heel up towards your bum.
 
 **Memory aid: Two semis inside.** Two semis on the inside, biceps femoris on the outside. Quads straighten, hammies bend.
+
+**Functional movements.** Everyday: Leaning forwards to pick something up, and walking or running. Yoga: Lengthening in Forward Fold and Downward Dog. Working to help lift the hips in Bridge.
 
 **On the couch.** Ask any footballer about their hamstrings, because strains are common in their sport. With the client prone, ask them to bend the knee gently against your hand and you’ll feel the hamstrings tighten.
 
@@ -357,6 +381,8 @@ It’s the main muscle that lifts the foot up towards the shin (**dorsiflexion**
 
 **Memory aid: Toe tapper.** Tibialis anterior sits at the front of the shin and pulls the front of the foot up, like tapping your toes while stuck in a queue.
 
+**Functional movements.** Everyday: Lifting your toes to clear a kerb, and lowering your foot gently after each heel strike. Yoga: Pulling the toes towards the shins in Staff pose, and helping with the small ankle corrections in Tree.
+
 **On the couch.** Here’s the trick for finding any muscle: ask it to do its job. With the client supine, ask them to pull their toes up towards their nose against your hand. Tibialis anterior firms up on the outer side of the shin bone.
 
 **Simpler version (shown on "I don't understand").** Tibialis anterior is on the front of the lower leg, next to the shin bone. It lifts the foot up towards the shin and turns the sole inwards.
@@ -372,6 +398,8 @@ Both join the **Achilles tendon** (also called the **calcaneal tendon**), which 
 **Picture this.** Gastrocnemius is a big chicken drumstick on show at the back of your leg. Soleus is the flat plate it’s sitting on. Both pour into one rope, the Achilles tendon, which yanks your heel up so you can reach the top shelf.
 
 **Memory aid: Belly on show, soleus below.** Gastrocnemius means belly of the leg: the bulge on show. Soleus is named after the sole, a flat fish, and lies flat underneath. Both pull on the Achilles to point the toes.
+
+**Functional movements.** Everyday: Standing on tiptoe, pushing off when you walk, and jumping. Yoga: Lengthening in Downward Dog as the heels reach for the floor. Working when you rise onto the balls of your feet.
 
 **On the couch.** Here’s the trick for finding any muscle: ask it to do its job. With the client prone, ask them to press the ball of the foot into your hand, like pressing a car pedal. The calf tightens and you can trace it down into the Achilles tendon.
 

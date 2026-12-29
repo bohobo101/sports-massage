@@ -52,6 +52,8 @@ On the front: **serratus anterior** pulls the scapula forwards around the ribs, 
 
 **Memory aid: Row back, reach forward.** Trapezius and rhomboids row back (squeeze blades together). Serratus anterior reaches forward (slides them apart, round the ribs).
 
+**Functional movements.** Everyday: Trapezius and rhomboids: opening a heavy drawer. Serratus anterior: pushing a door or reaching forwards for a cup. Yoga: Serratus anterior holds the shoulder blades against the ribs in Plank. The trapezius and rhomboids draw them together when you clasp your hands behind your back.
+
 **On the couch.** The trapezius and rhomboids sit between the shoulder blades and the spine, a favourite spot for clients who sit hunched at a desk. Ask about work and training posture when this area feels tight.
 
 **Simpler version (shown on "I don't understand").** The trapezius and rhomboids pull the shoulder blades back together. Serratus anterior pulls them forward around the ribs. Pectoralis minor pulls the shoulder forward and down.
@@ -125,6 +127,8 @@ Bigger muscles do the heavy lifting: the **deltoid** is the main abductor of the
 **Picture this.** Four friends sitting round the shoulder ball having a picnic, each holding onto it so it can’t roll away. Three sit on the back (supraspinatus, infraspinatus, teres minor) and one sits on the front (subscapularis).
 
 **Memory aid: The cuff SITS on the shoulder.** Supraspinatus, Infraspinatus, Teres minor, Subscapularis. The last S, subscapularis, sits on the front and turns the arm in. The I and T sit at the back and turn it out.
+
+**Functional movements.** Everyday: Throwing, combing the back of your hair and tucking in your shirt behind you. Yoga: Steadying the ball in the socket in Downward Dog and Side Plank. Infraspinatus and teres minor roll the upper arms outwards in Mountain pose with the palms facing forwards.
 
 **On the couch.** You can reach infraspinatus and teres minor below the spine of the scapula on a prone client. Supraspinatus sits above the spine under the trapezius, and subscapularis is hidden on the front of the blade against the ribs.
 
@@ -208,6 +212,8 @@ In the forearm, the superficial muscles on the front, which bend the wrist and f
 **Picture this.** Lifting a pint glass to your mouth. The biceps bends the elbow and turns the glass upright, ready to drink. Push the glass away across the bar and the triceps straightens the arm.
 
 **Memory aid: Flexors face in, extensors face out.** Wrist flexors start on the medial (inside) epicondyle. Wrist extensors start on the lateral (outside) epicondyle. Golfer’s elbow hurts on the inside bump (flexors), tennis elbow on the outside bump (extensors).
+
+**Functional movements.** Everyday: Bending: lifting a mug. Straightening: pushing a trolley. Wrist muscles: typing, gripping and opening jars. Yoga: The triceps straightens the elbows in Downward Dog. The wrist flexors lengthen when your weight is on flat hands in Plank.
 
 **On the couch.** Racket players and climbers use their wrist and finger muscles heavily. Tracing those muscles back to their common starting points on the epicondyles helps you understand where clients feel tightness around the elbow.
 
