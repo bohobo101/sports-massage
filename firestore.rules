@@ -1,32 +1,57 @@
 rules_version = '2';
 // Deny by default. Each person reads and writes only their own data.
-// ADMIN_EMAIL_HERE is a placeholder: replace it only in the Firebase console, never in git.
+// Superuser: a superusers/{uid} document added by hand in the Firebase console (no email in this file).
 service cloud.firestore {
   match /databases/{db}/documents {
-    function isAdmin() {
-      return request.auth != null && request.auth.token.email == 'ADMIN_EMAIL_HERE'
-        && request.auth.token.email_verified == true;
+    function isSuperuser() {
+      return request.auth != null
+        && (exists(/databases/$(database)/documents/superusers/$(request.auth.uid))
+          || isOldTeacher());
+    }
+
+    // Temporary: keeps existing teachers (Alice Grayson) working until they are re-added as superusers. Remove once done.
+    function isOldTeacher() {
+      return exists(/databases/$(database)/documents/roles/$(request.auth.uid))
+        && get(/databases/$(database)/documents/roles/$(request.auth.uid)).data.teacher == true;
+    }
+
+    // Kept read-only for the same reason: the app checks your own entry only.
+    match /roles/{uid} {
+      allow read: if request.auth != null && request.auth.uid == uid;
+      allow write: if false;
     }
 
     match /users/{uid}/{doc=**} {
       allow read, write: if request.auth != null && request.auth.uid == uid;
     }
 
-    // Teacher role: a roles/{uid} document with teacher == true. Only the admin can write it (in the Firebase console).
-    function isTeacher() {
+    // An owner is a superuser whose document has owner == true. B3x sets that by hand in the console, once. The app can never set it.
+    function isOwner() {
       return request.auth != null
-        && exists(/databases/$(database)/documents/roles/$(request.auth.uid))
-        && get(/databases/$(database)/documents/roles/$(request.auth.uid)).data.teacher == true;
+        && exists(/databases/$(database)/documents/superusers/$(request.auth.uid))
+        && get(/databases/$(database)/documents/superusers/$(request.auth.uid)).data.get('owner', false) == true;
     }
 
-    match /roles/{uid} {
-      allow read: if request.auth != null && request.auth.uid == uid;
-      allow write: if isAdmin();
+    // Owners add and remove other superusers from the Superusers page. They can't change their own entry or set owner.
+    match /superusers/{uid} {
+      allow read: if request.auth != null && (request.auth.uid == uid || isOwner());
+      allow create, update: if isOwner() && request.auth.uid != uid
+        && request.resource.data.keys().hasOnly(['role', 'addedBy', 'createdAt'])
+        && request.resource.data.addedBy == request.auth.uid;
+      allow delete: if isOwner() && request.auth.uid != uid;
+    }
+
+    // Who has signed in: email and name, so an owner can pick someone to make a superuser. Written only by the person themselves.
+    match /profiles/{uid} {
+      allow read: if request.auth != null && (request.auth.uid == uid || isOwner());
+      allow create, update: if request.auth != null && request.auth.uid == uid
+        && request.resource.data.keys().hasOnly(['email', 'name', 'lastSeen']);
+      allow delete: if request.auth != null && request.auth.uid == uid;
     }
 
     // Teacher notes: prioritised, separate from learner feedback. Only teachers can create them.
     match /teacherFeedback/{id} {
-      allow create: if isTeacher()
+      allow create: if isSuperuser()
         && request.resource.data.keys().hasOnly(['message', 'page', 'lessonId', 'uid', 'createdAt'])
         && request.resource.data.keys().hasAll(['message', 'page', 'uid', 'createdAt'])
         && request.resource.data.uid == request.auth.uid
@@ -36,8 +61,8 @@ service cloud.firestore {
         && request.resource.data.page is string
         && request.resource.data.page.size() <= 200
         && (!('lessonId' in request.resource.data.keys()) || (request.resource.data.lessonId is string && request.resource.data.lessonId.size() <= 100));
-      allow read: if isAdmin() || (request.auth != null && resource.data.uid == request.auth.uid);
-      allow update, delete: if isAdmin();
+      allow read: if isSuperuser() || (request.auth != null && resource.data.uid == request.auth.uid);
+      allow update, delete: if isSuperuser();
     }
 
     // Only signed-in people can send feedback (stops bot spam), and only as themselves.
@@ -50,8 +75,8 @@ service cloud.firestore {
         && request.resource.data.message.size() > 0
         && request.resource.data.message.size() <= 2000
         && request.resource.data.kind in ['fix', 'nice'];
-      allow read: if isAdmin() || (request.auth != null && resource.data.uid == request.auth.uid);
-      allow update, delete: if isAdmin();
+      allow read: if isSuperuser() || (request.auth != null && resource.data.uid == request.auth.uid);
+      allow update, delete: if isSuperuser();
     }
 
     match /{document=**} {

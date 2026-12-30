@@ -27,8 +27,9 @@ import Home from './pages/Home';
 import NotFound from './pages/NotFound';
 import Privacy from './pages/Privacy';
 import Settings from './pages/Settings';
+import Superusers from './pages/Superusers';
 
-/** Teacher feedback button: only rendered for the teacher role (`roles/{uid}` in Firestore). */
+/** Teacher feedback button: only rendered for superusers (`superusers/{uid}` in Firestore). */
 function TeacherSlot({ path }: { path: string }) {
   const { user, api } = useAuth();
   const { teacherMode } = useSettings();
@@ -51,6 +52,7 @@ export const ROUTES: Record<string, { title: string; Page: ComponentType }> = {
   '/mnemonics': { title: `Memory aids: ${APP_NAME}`, Page: Mnemonics },
   '/privacy': { title: `Privacy notice: ${APP_NAME}`, Page: Privacy },
   '/settings': { title: `Settings: ${APP_NAME}`, Page: Settings },
+  '/superusers': { title: `Superusers: ${APP_NAME}`, Page: Superusers },
 };
 const NOT_FOUND = { title: pageTitle('Page not found', APP_NAME), Page: NotFound };
 
