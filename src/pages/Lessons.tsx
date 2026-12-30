@@ -1,3 +1,4 @@
+import { Fragment } from 'react';
 import { MODULES, lessonById, passed } from '../lessons';
 import { dueQuestionIds } from '../lessons/review';
 import { useLearning } from '../lessons/store';
@@ -15,7 +16,9 @@ export default function Lessons() {
         {toRevisit > 0 && (<><a href="/review">Questions to revisit: {toRevisit}</a> · </>)}
         <a href="/favourites"><NavIcon name="favourite" /> Favourites</a> · <a href="/muscle-cards"><NavIcon name="cards" /> Muscle cards</a> · <a href="/mnemonics"><NavIcon name="memory" /> Memory aids</a>
       </p>
-      {MODULES.map((m) => (
+      {MODULES.map((m, i) => (
+        <Fragment key={m.number}>
+        {m.practice && !MODULES[i - 1]?.practice && (<h2 className="practice-heading">Massage practice (not anatomy)</h2>)}
         <section key={m.number} className="kit-card" aria-labelledby={`m${m.number}-h`}>
           <h2 id={`m${m.number}-h`}>Module {m.number}: {m.title}</h2>
           <ul className="kit-stripes">
@@ -34,6 +37,7 @@ export default function Lessons() {
             })}
           </ul>
         </section>
+        </Fragment>
       ))}
     </>
   );

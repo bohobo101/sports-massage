@@ -9,6 +9,7 @@ const COSHH_REG7 = { title: 'Legislation.gov.uk, COSHH 2002, regulation 7 (preve
 const MHOR_REG4 = { title: 'Legislation.gov.uk, Manual Handling Operations Regulations 1992, regulation 4', url: 'https://www.legislation.gov.uk/uksi/1992/2793/regulation/4' };
 const HSE_INDG143 = { title: 'HSE, Manual handling at work: a brief guide (INDG143)', url: 'https://www.hse.gov.uk/pubns/indg143.htm' };
 const HSE_COSHH = { title: 'HSE, COSHH basics', url: 'https://www.hse.gov.uk/coshh/basics/index.htm' };
+const PUWER_REG5 = { title: 'Legislation.gov.uk, Provision and Use of Work Equipment Regulations 1998, regulation 5 (maintenance)', url: 'https://www.legislation.gov.uk/uksi/1998/2306/regulation/5' };
 const CARE_ACT_42 = { title: 'Legislation.gov.uk, Care Act 2014, section 42 (enquiries into adults at risk)', url: 'https://www.legislation.gov.uk/ukpga/2014/23/section/42' };
 const UK_GDPR_5 = { title: 'Legislation.gov.uk, UK GDPR, Article 5 (principles)', url: 'https://www.legislation.gov.uk/eur/2016/679/article/5' };
 const CNHC = { title: 'CNHC, Code of Conduct, Ethics and Performance', url: 'https://www.cnhc.org.uk/code-conduct-registrants' };
@@ -198,6 +199,71 @@ export const MODULE_30_LESSONS: Lesson[] = [
         options: ['Argue back', 'Listen, stay calm and write it down', 'Delete the client from your book', 'Post the complaint online'],
         answer: 1,
         explanation: 'Listening calmly and recording the complaint is the best first response.',
+      },
+    ],
+  },
+  {
+    id: 'm30-l4-equipment',
+    module: 30,
+    code: '30.4',
+    title: 'Your equipment and your products',
+    minutes: 15,
+    reviewed: true,
+    sources: [PUWER_REG5, HSE_COSHH],
+    sections: [
+      {
+        id: 'm30-l4-kit',
+        heading: 'Keeping equipment safe',
+        paragraphs: [
+          'Work equipment, such as a massage couch, trolley or electrical device, must be kept in good working order and repaired. The Provision and Use of Work Equipment Regulations say that machinery maintenance must be recorded in a log.',
+          'Before each client, check that the couch is stable and the adjusters work. Report any fault and take broken equipment out of use until it is repaired.',
+        ],
+        picture: 'A couch with a wobbly leg is a trip waiting to happen. Fix it before the client arrives.',
+        memoryAid: { title: 'Check, report, repair', text: 'Check before use, report faults, repair before reuse.' },
+        onTheCouch: 'Test the couch height and locking before the client gets on. If it slips, do not use it.',
+        simpler: 'Check your equipment before each client. If it is broken, report it and take it out of use until it is fixed.',
+      },
+      {
+        id: 'm30-l4-products',
+        heading: 'Products that are hazardous',
+        paragraphs: [
+          'Cleaning products and some massage products can be hazardous to health. The HSE COSHH guidance covers risk assessment, protective equipment, safety data sheets and staff training for these products.',
+          'Keep a list of the products you use, store them safely, and read the safety data sheet for each one.',
+        ],
+        memoryAid: { title: 'Assess, protect, train', text: 'Assess the risk, protect yourself, train anyone who uses the product.' },
+        picture: 'A bottle label is a warning sign, not a design feature.',
+        onTheCouch: 'Check the label of each cleaner and massage product, and keep the safety data sheets where you can reach them.',
+        simpler: 'Some products can harm you. Make a list, check the safety sheet for each, store them safely, and wear protection where the sheet says so.',
+      },
+    ],
+    questions: [
+      {
+        id: 'm30-q4-1',
+        prompt: 'What should you do with a massage couch that wobbles or slips?',
+        options: ['Use it carefully', 'Report it and take it out of use until repaired', 'Put a book under the leg', 'Tell the client to hold on'],
+        answer: 1,
+        explanation: 'Broken equipment must be taken out of use and repaired. Making do with it puts the client and you at risk.',
+      },
+      {
+        id: 'm30-q4-2',
+        prompt: 'What does the regulation say about machinery maintenance records?',
+        options: ['They are not needed', 'They must be kept in a log up to date', 'Only the client keeps them', 'They are burned weekly'],
+        answer: 1,
+        explanation: 'Maintenance of machinery must be recorded in a log that is kept up to date.',
+      },
+      {
+        id: 'm30-q4-3',
+        prompt: 'What document gives the health and safety information for a product?',
+        options: ['The receipt', 'The safety data sheet', 'The price list', 'The client form'],
+        answer: 1,
+        explanation: 'The safety data sheet holds the health and safety information for a product.',
+      },
+      {
+        id: 'm30-q4-4',
+        prompt: 'What does the HSE COSHH guidance cover for hazardous products?',
+        options: ['Only the price', 'Risk assessment, protective equipment, safety data sheets and training', 'Nothing about products', 'Only the colour of the label'],
+        answer: 1,
+        explanation: 'COSHH guidance covers risk assessment, protection, safety data sheets and training.',
       },
     ],
   },
