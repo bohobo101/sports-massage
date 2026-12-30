@@ -36,7 +36,7 @@ export default function AppHeader({ appName, logoSrc, homeHref = '/', tabs = [],
       <div className="kit-bar-wrap" ref={box}>
         <div className="kit-bar-in">
           {renderLink({ href: homeHref, className: 'kit-brand', children: <>
-            <img src={logoSrc} alt="" width={36} height={36} /><span>{appName}</span><span className="kit-sr-only">, home</span></> })}
+            <img src={logoSrc} alt="" width={40} height={40} /><span>{appName}</span><span className="kit-sr-only">, home</span></> })}
           {tabs.length > 0 && (
             <nav aria-label="Main"><ul className="kit-top-links">
               {tabs.map((t) => <li key={t.href}>{renderLink({ href: t.href, current: t.current, children: <><NavIcon name={t.icon} /><span>{t.label}</span></> })}</li>)}
