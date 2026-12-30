@@ -16,10 +16,16 @@ export type LearningState = {
   quizzes: Record<string, QuizResult>;
   /** Keyed by question id */
   cards: Record<string, Card>;
+  /** Keyed by lesson id: when it was first opened. Gives the first mark. */
+  opened: Record<string, number>;
+  /** Keyed by lesson id: how many times its check was taken all the way through. Gives marks 2 and 3. */
+  runs: Record<string, number>;
+  /** The lesson opened last, so the app can take the learner straight back. */
+  last?: string;
 };
 
 const KEY = 'sm:learning';
-const EMPTY: LearningState = { explanations: {}, quizzes: {}, cards: {} };
+const EMPTY: LearningState = { explanations: {}, quizzes: {}, cards: {}, opened: {}, runs: {} };
 const listeners = new Set<() => void>();
 let cache: LearningState | null = null;
 
@@ -32,7 +38,7 @@ export function readLearning(): LearningState {
     // Saved before FSRS: the old Leitner shape has a `box` field
     cards[id] = 'box' in c ? migrateLegacyCard(c as unknown as { box: number; due: number; missed: boolean }) : c as Card;
   }
-  cache = { explanations: saved.explanations ?? {}, quizzes: saved.quizzes ?? {}, cards };
+  cache = { explanations: saved.explanations ?? {}, quizzes: saved.quizzes ?? {}, cards, opened: saved.opened ?? {}, runs: saved.runs ?? {}, last: saved.last };
   return cache;
 }
 
@@ -52,7 +58,22 @@ export function recordQuiz(lessonId: string, result: QuizResult, answers: { ques
   const s = readLearning();
   const cards = { ...s.cards };
   for (const a of answers) cards[a.questionId] = gradeCard(cards[a.questionId], a.correct, now);
-  write({ ...s, quizzes: { ...s.quizzes, [lessonId]: result }, cards });
+  write({ ...s, quizzes: { ...s.quizzes, [lessonId]: result }, cards, runs: { ...s.runs, [lessonId]: (s.runs[lessonId] ?? 0) + 1 } });
+}
+
+/** Note that a lesson was opened. Writes only when something changes. */
+export function markOpened(lessonId: string, now = Date.now()): void {
+  const s = readLearning();
+  if (s.opened[lessonId] && s.last === lessonId) return;
+  write({ ...s, opened: { ...s.opened, [lessonId]: s.opened[lessonId] ?? now }, last: lessonId });
+}
+
+/** Lesson marks: 1 opened, 2 check taken all the way through, 3 taken all the way through twice. */
+export function lessonMarks(s: Pick<LearningState, 'opened' | 'runs' | 'quizzes'>, lessonId: string): 0 | 1 | 2 | 3 {
+  const runs = s.runs[lessonId] ?? (s.quizzes[lessonId] ? 1 : 0);
+  if (runs >= 2) return 3;
+  if (runs >= 1) return 2;
+  return s.opened[lessonId] ? 1 : 0;
 }
 
 /** Answer a question again from the review page. */

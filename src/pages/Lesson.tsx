@@ -1,10 +1,10 @@
-import { useState, type FormEvent } from 'react';
+import { useEffect, useState, type FormEvent } from 'react';
 import { usePath, normalise } from '../router';
 import { LESSONS, lessonById, passed, PASS_MARK } from '../lessons';
 import { buildRetest, reorderOptions } from '../lessons/retest';
 import FavouriteToggle from '../components/FavouriteToggle';
 import { sectionKey } from '../lessons/favourites';
-import { recordQuiz, updateExplanation, useLearning, type Vote } from '../lessons/store';
+import { markOpened, recordQuiz, updateExplanation, useLearning, type Vote } from '../lessons/store';
 import type { Lesson, Question, Section } from '../lessons/types';
 import { APP_NAME } from '../config';
 import ReportFact from '../../components/ReportFact';
@@ -202,6 +202,7 @@ function Check({ lesson }: { lesson: Lesson }) {
 
 export function LessonView({ lesson }: { lesson: Lesson }) {
   const { quizzes } = useLearning();
+  useEffect(() => { markOpened(lesson.id); }, [lesson.id]);
   const result = quizzes[lesson.id];
   const status = !result ? 'Not started' : result.passed ? 'Passed' : 'Revise and try again';
   return (

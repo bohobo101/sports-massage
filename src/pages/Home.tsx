@@ -10,9 +10,10 @@ export default function Home() {
   const { user } = useAuth();
   const learning = useLearning();
   const passedCount = Object.values(learning.quizzes).filter((r) => r.passed).length;
-  const started = Object.keys(learning.quizzes).length > 0;
+  const started = Object.keys(learning.quizzes).length > 0 || Object.keys(learning.opened).length > 0;
   // Next lesson = the first one, in course order, not yet passed.
-  const next = LESSONS.find((l) => !learning.quizzes[l.id]?.passed);
+  const last = LESSONS.find((l) => l.id === learning.last);
+  const next = last && !learning.quizzes[last.id]?.passed ? last : LESSONS.find((l) => !learning.quizzes[l.id]?.passed);
   const toRevisit = dueQuestionIds(learning.cards, Date.now()).length;
   return (
     <>
@@ -36,7 +37,7 @@ export default function Home() {
       )}
       {started ? (
         <section className="kit-card" aria-labelledby="soon-h">
-          <h2 id="soon-h">Pick up where you left off</h2>
+          <h2 id="soon-h">Continue where you left off</h2>
           {next
             ? <p><a className="kit-btn kit-primary" href={`/lessons/${next.id}`}>Continue: {next.code} {next.title}</a></p>
             : <p>You have passed every lesson</p>}
