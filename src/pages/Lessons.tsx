@@ -27,7 +27,10 @@ export default function Lessons() {
         <Fragment key={m.number}>
         {m.practice && !MODULES[i - 1]?.practice && (<h2 className="practice-heading">Massage practice (not anatomy)</h2>)}
         <section key={m.number} className="kit-card" aria-labelledby={`m${m.number}-h`}>
-          <h2 id={`m${m.number}-h`}>Module {m.number}: {m.title}</h2>
+          <h2 id={`m${m.number}-h`}>
+            {m.lessons.length > 0 && m.lessons.every((id) => learning.quizzes[id]?.passed) && <span className="passed-tick" aria-hidden="true">✓ </span>}
+            Module {m.number}: {m.title}
+          </h2>
           <p className="scale-line">{counts[i].lessons} {counts[i].lessons === 1 ? 'lesson' : 'lessons'} · {counts[i].questions} check {counts[i].questions === 1 ? 'question' : 'questions'}</p>
           <ul className="kit-stripes">
             {m.lessons.map((id) => {
@@ -37,7 +40,7 @@ export default function Lessons() {
               const status = !result ? 'Not started' : result.passed ? 'Passed' : 'Revise and try again';
               return (
                 <li key={id} className="kit-stripe-row">
-                  <a className="kit-stripe-title" href={`/lessons/${id}`}>{lesson.code} {lesson.title}</a>
+                  <a className="kit-stripe-title" href={`/lessons/${id}`}>{result?.passed && <span className="passed-tick" aria-hidden="true">✓ </span>}{lesson.code} {lesson.title}</a>
                   <span className="kit-time">{lesson.minutes} minutes · {status}</span>
                   <span className="kit-stripe-action"><FavouriteToggle kind="lessons" id={id} label={`${lesson.code} ${lesson.title}`} /></span>
                 </li>
