@@ -10,17 +10,17 @@ import '@fontsource/atkinson-hyperlegible/latin-400.css';
 import '@fontsource/atkinson-hyperlegible/latin-700.css';
 import '../components/kit.css';
 import './app.css';
+import './kit-shared/components/kofi.css';
 import './print.css';
 import { loadAnalytics } from '../lib/analytics';
 import { registerServiceWorker } from '../lib/pwa';
-import { startActiveTimer } from '../lib/kofi';
 import App from './App';
-import TipRedirect from '../components/TipRedirect';
-import { tipSpotFromPath } from '../lib/kofi';
+import TipRedirect from './kit-shared/components/TipRedirect';
+import { startActiveTimer, tipSpotFromPath } from './kit-shared/lib/kofi';
 import { applySettings } from './settings';
 import { CF_BEACON_TOKEN } from './config';
 
-startActiveTimer(); // counts active use for the Ko-fi card (lib/kofi.ts)
+startActiveTimer(); // counts active use for the Ko-fi card (kit-shared/lib/kofi.ts)
 applySettings(); // before the first paint, so there is no flash of the wrong font or background
 loadAnalytics(CF_BEACON_TOKEN); // cookieless Cloudflare beacon; does nothing without a token
 

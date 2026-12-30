@@ -4,7 +4,7 @@ import DeleteAccountPage from './pages/DeleteAccountPage';
 import { UpdateBanner } from '../components/UpdateBanner';
 import AppHeader, { TabBar, type MenuItem, type NavItem } from '../components/AppHeader';
 import { pageTitle } from '../lib/standard';
-import { tipPath, recordClick } from '../lib/kofi';
+import { tipPath, recordClick } from './kit-shared/lib/kofi';
 import { trackEvent } from '../lib/analytics';
 import { trackPage } from '../lib/analytics';
 import { canInstall, install, isIos, subscribe } from '../lib/pwa';

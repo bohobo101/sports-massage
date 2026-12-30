@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { canShowCard, emptyState, kofiUrl, RULES, tipPath, tipSpotFromPath } from '../lib/kofi';
+import { canShowCard, emptyState, kofiUrl, RULES, tipPath, tipSpotFromPath } from '../src/kit-shared/lib/kofi';
 
 const DAY = 86_400_000;
 const NOW = Date.UTC(2026, 11, 8);

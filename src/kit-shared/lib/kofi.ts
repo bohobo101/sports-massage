@@ -90,19 +90,33 @@ export function startActiveTimer(): () => void {
   return () => window.clearInterval(id);
 }
 
-/** Wording. The ☕ and 😔 are decorative: render them with aria-hidden. */
+/** Keeps the ❤ on the same line as the last word. */
+export const NBSP = '\u00a0';
+
+/**
+ * All Ko-fi wording, for every app. B3x approves every line (PLAYBOOK section 1).
+ * The table in PLAYBOOK section 5.10 is made from this list: after a change, run `npm run playbook:wording`.
+ * The ☕, 😔, 😇 and ❤ are decoration and live in the components, hidden from screen readers.
+ */
 export const WORDING = {
-  heading: 'I hope you’re finding this app useful',
-  /** Signed note in Becks' voice (B3x, 15 Dec): same as supportNote, so "I" is Becks here. */
-  cardBody: 'Hey there, I’m Becks. This app is free with no ads, so if you like it, a £3 tip helps Becks cover the running costs. ❤',
-  /** Static Support section only: B3x's signed note, the one place "I" means Becks (PLAYBOOK section 4.1). */
-  supportNote: 'Hey there, I’m Becks. This app is free with no ads, so if you like it, a £3 tip helps Becks cover the running costs. ❤',
+  /** Footer box. */
   footerHeading: 'Boost your good karma by leaving a tip',
   footer: 'Please help Becks keep this app free for everyone by leaving a tip.',
   footerLink: 'Leave a tip',
+  /** Pill under the first intro text. */
+  pillLink: 'Leave a tip',
+  /** Timed card. */
+  heading: 'I hope you’re finding this app useful',
+  cardBody: 'Hey there, I’m Becks. This app is free with no ads, so if you like it, a £3 tip helps Becks cover the running costs.',
   cardButton: 'Treat Becks to a cup of tea',
   dismiss: 'I can’t afford it right now',
   donated: 'I’ve already donated',
+  dismissNote: 'Message hidden.',
+  donatedNote: 'Thank you. You won’t see this message again.',
+  /** Support section on the Account or Settings page: B3x's signed note, so "me" is Becks here (PLAYBOOK section 4.1). */
+  supportHeading: 'Psst, do you like this app?',
+  supportNote: 'Hey there, I’m Becks. This app is free with no ads, so if you like it, a £3 tip helps me cover the running costs.',
+  /** Read out by screen readers after every Ko-fi link. */
   newTab: ' (opens Ko-fi in a new tab)',
   /** SUGGESTION ONLY, B3x to approve or reword: shown for a moment on the /tip pages. */
   redirecting: 'Taking you to Ko-fi.',
