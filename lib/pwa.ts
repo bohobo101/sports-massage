@@ -20,13 +20,18 @@ export function registerServiceWorker(url = '/sw.js'): void {
         if (w.state === 'installed' && navigator.serviceWorker.controller) { waiting = w; notify(); }
       });
     };
-    if (reg.waiting && navigator.serviceWorker.controller) { waiting = reg.waiting; notify(); }
+    // A version left waiting from an earlier visit is applied now, at the start of a visit, where nothing is in progress.
+    if (reg.waiting && navigator.serviceWorker.controller) { waiting = reg.waiting; notify(); applyUpdate(); }
     reg.addEventListener('updatefound', () => check(reg.installing));
   }).catch(() => { /* offline support is a bonus; the app still works */ });
-  // Reload only after the person tapped 'Update now'. The first install also fires controllerchange
+  // Reload only when this page asked for the new version (at the start of a visit, or 'Update now'). The first install also fires controllerchange
   // (clients.claim), and reloading then would throw away whatever they had started.
   let reloaded = false;
   navigator.serviceWorker.addEventListener('controllerchange', () => { if (updateRequested && !reloaded) { reloaded = true; location.reload(); } });
+  // Check for a new version each time the app comes back to the front (PLAYBOOK 7.4).
+  document.addEventListener('visibilitychange', () => {
+    if (document.visibilityState === 'visible') void navigator.serviceWorker.getRegistration().then((r) => r?.update());
+  });
 }
 
 let updateRequested = false;
