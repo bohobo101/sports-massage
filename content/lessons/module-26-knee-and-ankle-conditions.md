@@ -1,34 +1,34 @@
-<!-- Drafted 29 Dec 2026. Facts not yet checked against the sources; reviewed: false. -->
+<!-- Facts checked by Claude against the listed sources on 30 Dec 2026. Generated from src/lessons/module-26.ts. -->
 
 ## Lesson 26.1: Patellofemoral pain: pain at the front of the knee (about 20 minutes)
 
-### The kneecap that does not track well
+### The kneecap and its groove
 
-The **patella**, or kneecap, glides in a groove at the front of the femur. It has to stay in the middle of that groove as the knee bends and straightens.
+The **patella**, or kneecap, slides up and down in a groove at the front of the femur as the knee bends and straightens.
 
-**Patellofemoral pain** is ache at the front or around the kneecap, often when going up or down stairs, squatting or sitting with the knee bent for a long time. It is linked to load and to how the kneecap tracks.
+**Patellofemoral pain** is a dull ache at the front of the knee. It often comes on with stairs, squatting, running, or sitting for a long time with the knees bent. Overuse or a sudden increase in activity is a common cause, and sometimes the kneecap does not track well in its groove.
 
-**Picture this.** A train on a track that is slightly off-centre. Each time it runs, the wheels rub the side of the rail.
+**Picture this.** A train on its track. Run too many trains too soon, or let one sit slightly off-centre, and the track gets sore.
 
-**Memory aid: Kneecap in the groove.** The patella should glide in the femur groove. Off-centre gliding hurts at the front.
+**Memory aid: Stairs, squats, cinema seats.** Climbing, squatting and long sitting with bent knees are the classic triggers.
 
-**On the couch.** Ask about stairs and sitting. Note any knee-cap tenderness on palpation, and compare with the other side.
+**On the couch.** Ask about stairs, long sitting, and any recent change in training, shoes or running surface.
 
-**Simpler version (shown on "I don't understand").** Patellofemoral pain is an ache at the front of the knee, linked to the kneecap not gliding smoothly. It often hurts on stairs, squatting and sitting for a long time.
+**Simpler version (shown on "I don't understand").** Patellofemoral pain is an ache at the front of the knee, around the kneecap. Stairs, squats and long sitting often bring it on, and doing too much too soon is a common cause.
 
 ### Load and strength
 
-Care usually focuses on managing load and strengthening the hip and thigh muscles, which help keep the kneecap tracking well. Massage can ease the tissue around the knee, but it does not change how the kneecap glides on its own.
+Easing back on painful activities and building strength are the usual plan. A Cochrane review found that exercise may reduce pain and improve function, and that working the hips as well as the knees may help more than the knees alone. The evidence is low quality, so no single exercise is best.
 
-Refer if there is swelling, locking, the knee giving way, or pain after a twist or a fall.
+Get urgent advice if the knee is very painful or badly swollen, has changed shape, locks or gives way, cannot take weight, or is hot and red with a fever. Suggest a GP if it does not improve within a few weeks.
 
-**Picture this.** A steering wheel that pulls to one side. The whole car needs a check, not just the wheel.
+**Picture this.** A puppet’s knee on two strings, one from the thigh and one from the hip. Both need to pull well.
 
-**Memory aid: Strengthen the hip to steer the knee.** Hip and thigh strength help keep the kneecap on track.
+**Memory aid: Hip and thigh, share the load.** Strengthen the hips as well as the front of the thigh.
 
-**On the couch.** Ask about the hip as well as the knee, because weak hips are often part of the picture.
+**On the couch.** Look at the hip as well as the knee. Hip and thigh muscles both help to control where the kneecap sits.
 
-**Simpler version (shown on "I don't understand").** Care for patellofemoral pain focuses on the load and on strengthening the hip and thigh. Refer if the knee locks, gives way or swells after a twist or fall.
+**Simpler version (shown on "I don't understand").** Ease back on what hurts, then strengthen the hips and thighs. Get urgent advice if the knee locks, gives way, cannot take weight or is badly swollen.
 
 ### Knowledge check 26.1
 
@@ -59,7 +59,16 @@ Refer if there is swelling, locking, the knee giving way, or pain after a twist 
 
    Why: Locking and giving way need a medical check. The other options are part of the usual pattern for this condition.
 
-Sources: [Physiopedia, Patellofemoral Pain Syndrome](https://www.physio-pedia.com/Patellofemoral_Pain_Syndrome); [OpenStax Anatomy and Physiology, 9.6 Anatomy of Selected Synovial Joints](https://openstax.org/books/anatomy-and-physiology/pages/9-6-anatomy-of-selected-synovial-joints)
+4. Which exercise plan has some evidence of helping patellofemoral pain most?
+
+   - A. Hips and knees together (right answer)
+   - B. Knees only
+   - C. Neck stretches
+   - D. Complete rest
+
+   Why: A Cochrane review found that hip and knee exercise together may reduce pain more than knee exercise alone. The evidence is low quality, but complete rest or neck stretches have no support here.
+
+Sources: [American Academy of Orthopaedic Surgeons, Patellofemoral pain syndrome](https://orthoinfo.aaos.org/en/diseases--conditions/patellofemoral-pain-syndrome/); [Exercise for treating patellofemoral pain syndrome: Cochrane review, 2015 (PubMed)](https://pubmed.ncbi.nlm.nih.gov/25603546/); [NHS, Knee pain](https://www.nhs.uk/symptoms/knee-pain/); [OpenStax Anatomy and Physiology, 9.6 Anatomy of Selected Synovial Joints](https://openstax.org/books/anatomy-and-physiology/pages/9-6-anatomy-of-selected-synovial-joints)
 
 ## Lesson 26.2: Iliotibial band: the outside of the knee (about 20 minutes)
 
@@ -67,29 +76,29 @@ Sources: [Physiopedia, Patellofemoral Pain Syndrome](https://www.physio-pedia.co
 
 The **iliotibial band (ITB)** is a thick band of fascia running down the outside of the thigh, from the hip to just below the knee. The tensor fasciae latae and gluteus maximus both feed into it.
 
-ITB pain is felt on the outside of the knee, often in runners and cyclists. The band itself does not stretch much, so the pain is usually about load and friction rather than a tight band.
+ITB pain is felt on the outside of the knee, often in runners and cyclists. It used to be blamed on the band rubbing over the bone. A study of cadavers and scans suggests that the band is pressed against a layer of sensitive fat instead, at about 30 degrees of knee bend.
 
-**Picture this.** A long elastic strap down the side of a bag. Pull it over and over, and it rubs where it bends.
+**Picture this.** A seat belt over a soft cushion. The belt does not slide much, but every time it tightens, the cushion gets squashed.
 
-**Memory aid: Outside band, outside knee.** The band runs down the outside, and the pain is on the outside.
+**Memory aid: Outside band, squashed not rubbed.** The band runs down the outside, and pressure on the tissue beneath it is the leading idea.
 
-**On the couch.** Ask about the client’s training and where they feel it. Compare the two sides, and check the hip as well as the knee.
+**On the couch.** Ask about training, especially running and cycling, and where exactly it hurts. Compare the two sides, and check the hip as well as the knee.
 
-**Simpler version (shown on "I don't understand").** The iliotibial band is a strong band of tissue down the outside of the thigh. Pain on the outside of the knee often comes from load and rubbing, not just a tight band.
+**Simpler version (shown on "I don't understand").** The iliotibial band is a strong band down the outside of the thigh. Pain on the outside of the knee may come from the band pressing on sensitive tissue as the knee bends again and again.
 
 ### Managing ITB pain
 
-Care usually includes reducing the load, strengthening the hip muscles, especially gluteus medius, and adjusting training. Massage can ease the surrounding tissue.
+Easing back on the activity that brings it on is a sensible start. Hip abductor strength was lower in female runners with ITB pain in one review, so hip strengthening is often included. That shows a link, not a proven cause.
 
-Refer if the knee is swollen, if there is a locking feeling, or if pain does not ease with changes to load.
+You will not stretch the band itself much. In one study it lengthened by less than half of one per cent when the muscle feeding it contracted. Work on the muscles around the hip instead. Get urgent advice if the knee locks, gives way or is badly swollen.
 
-**Picture this.** A bicycle chain that is rubbing. Adjust the gears, and the rubbing eases.
+**Picture this.** Trying to stretch a leather belt by hand. You will not get far, but you can move the buckle.
 
-**Memory aid: Hip holds, band eases.** Strong gluteus medius and less load help the band rub less.
+**Memory aid: Leave the belt, work the muscles.** The band hardly stretches. The muscles at the hip are the part you can change.
 
 **On the couch.** Ask the client to show you their usual route or movement, then suggest one change to try before the next session.
 
-**Simpler version (shown on "I don't understand").** Pain on the outside of the knee is often from the band rubbing. Easing the load and strengthening the hip usually helps, and a swollen or locking knee needs a referral.
+**Simpler version (shown on "I don't understand").** Ease the running or cycling that brings it on, and strengthen the hip. The band itself hardly stretches, so work on the muscles that pull on it. A locking or badly swollen knee needs urgent advice.
 
 ### Knowledge check 26.2
 
@@ -111,46 +120,55 @@ Refer if the knee is swollen, if there is a locking feeling, or if pain does not
 
    Why: Tensor fasciae latae feeds into the band, along with gluteus maximus. Soleus, tibialis posterior and platysma are not part of it.
 
-3. Why is ITB pain often treated as a load problem rather than a tight band?
+3. Why is trying to stretch the band itself unlikely to help much?
 
-   - A. The band does not stretch much, so pain is usually about rubbing and load (right answer)
-   - B. The band is made of bone
-   - C. The band has no nerves
-   - D. The band is always torn
+   - A. It hardly lengthens (right answer)
+   - B. It is made of bone
+   - C. It is part of the calf
+   - D. It is always torn
 
-   Why: The band stretches only a little, so pain is more often about load and friction. It is not made of bone, and a torn band is not the usual pattern.
+   Why: In one study it lengthened by less than half of one per cent. It is tough fascia, not bone, and a tear is not the usual problem.
 
-Sources: [Physiopedia, Iliotibial Band Syndrome](https://www.physio-pedia.com/Iliotibial_Band_Syndrome); [OpenStax Anatomy and Physiology, 11.6 Appendicular Muscles of the Pelvic Girdle and Lower Limbs](https://openstax.org/books/anatomy-and-physiology/pages/11-6-appendicular-muscles-of-the-pelvic-girdle-and-lower-limbs)
+4. What does the anatomy study suggest causes ITB pain?
+
+   - A. The band pressing on a layer of sensitive fat (right answer)
+   - B. A broken kneecap
+   - C. A trapped nerve in the foot
+   - D. Too much stretching of the calf
+
+   Why: The band seems to press on sensitive fat at about 30 degrees of knee bend. The older idea was rubbing over the bone, which the study questioned.
+
+Sources: [Physiopedia, Iliotibial Band Syndrome](https://www.physio-pedia.com/Iliotibial_Band_Syndrome); [Fairclough and others (2006), The functional anatomy of the iliotibial band (PubMed)](https://pubmed.ncbi.nlm.nih.gov/16533314/); [Falvey and others (2010), Iliotibial band syndrome: the evidence behind treatment options (PubMed)](https://pubmed.ncbi.nlm.nih.gov/19706004/); [NHS, Knee pain](https://www.nhs.uk/symptoms/knee-pain/); [OpenStax Anatomy and Physiology, 11.6 Appendicular Muscles of the Pelvic Girdle and Lower Limbs](https://openstax.org/books/anatomy-and-physiology/pages/11-6-appendicular-muscles-of-the-pelvic-girdle-and-lower-limbs)
 
 ## Lesson 26.3: Plantar fascia: the pain under the heel (about 20 minutes)
 
 ### The sole’s tough sheet
 
-The **plantar fascia** is a thick sheet of tissue along the sole of the foot, from the heel to the toes. It supports the arch and helps the foot spring during walking.
+The **plantar fascia** is a strong band of tissue along the sole of the foot, from the heel to the front of the foot. It supports the arch and absorbs the stresses of walking and running.
 
-Pain under the heel, often worst on the first steps in the morning, is linked to load and irritation at the heel where the fascia attaches.
+**Plantar fasciitis** is pain under the heel and arch. It is often worst on the first steps after sleep or rest, eases as the client gets moving, and comes back after long standing, walking or running.
 
 **Picture this.** A bowstring along the sole. Tension holds the arch up, and too much pull makes it sore at the heel.
 
 **Memory aid: First steps hurt.** Morning pain under the heel is a classic plantar sign.
 
-**On the couch.** Ask about first steps in the morning, and compare with pain after a long walk. Note where the pain is, from the heel or further along the sole.
+**On the couch.** Ask about the first steps in the morning, hours spent standing on hard floors, and any new activity. Find the tender spot, which is usually just in front of the heel bone.
 
-**Simpler version (shown on "I don't understand").** The plantar fascia is a strong band under the foot that supports the arch. Pain under the heel, especially on first steps in the morning, is often from load on that band.
+**Simpler version (shown on "I don't understand").** The plantar fascia is a strong band under the foot that supports the arch. When it is sore, the heel hurts most on the first steps after rest.
 
 ### Care and referral
 
-Care usually includes managing load, footwear and calf flexibility, with gentle work on the sole and calf. Strengthening the foot and calf builds up the tissue over time.
+Cushioned shoes with good arch support, less time standing, and regular stretches for the calf and the sole are the usual start. In one small trial, slow heel raises with a towel under the toes gave better results than stretching at three months, although both groups were similar by a year.
 
-Refer if there is numbness, swelling, a sudden loss of function, or pain that does not improve after several weeks of appropriate care.
+Suggest a GP if the pain is severe, getting worse, or no better after two weeks of self-care. Tingling or loss of feeling in the foot also needs a GP, and so does any foot pain in a client with diabetes.
 
 **Picture this.** A rubber band that has been stretched too often. Rest it and build it up slowly, rather than snapping it hard.
 
 **Memory aid: Calf, sole, shoes.** Check the calf, treat the sole gently, and look at the shoes.
 
-**On the couch.** Ask what shoes the client wears most, and whether they have a flat or cushioned sole. Note any change.
+**On the couch.** Ask which shoes the client wears most. Flip-flops, high heels and bare feet on hard floors can all make it worse.
 
-**Simpler version (shown on "I don't understand").** For plantar fascia pain, care includes shoes, calf stretching and gentle work on the sole. Refer if there is numbness, swelling, or no improvement after several weeks.
+**Simpler version (shown on "I don't understand").** Good shoes, less standing, and stretches for the calf and sole are the usual start. See a GP if it is no better after two weeks, if the foot tingles or feels numb, or if the client has diabetes.
 
 ### Knowledge check 26.3
 
@@ -172,38 +190,47 @@ Refer if there is numbness, swelling, a sudden loss of function, or pain that do
 
    Why: First steps in the morning are a classic time for plantar fascia pain. Sitting with feet up and swimming ease the load, and sleep does not load the sole.
 
-3. Which of these is a referral sign?
+3. Which of these means the client should see a GP?
 
-   - A. Pain on first steps
-   - B. Numbness, swelling or sudden loss of function (right answer)
+   - A. Pain on the first steps in the morning
+   - B. Tingling or loss of feeling in the foot (right answer)
    - C. Mild tenderness at the heel
-   - D. Tight calves
+   - D. Discomfort after a long walk
 
-   Why: Numbness, swelling and sudden loss of function need a medical check. The other options are part of the usual pattern.
+   Why: Tingling or loss of feeling needs a GP. The other three are part of the usual pattern of plantar fasciitis.
 
-Sources: [Physiopedia, Plantar Fasciitis](https://www.physio-pedia.com/Plantar_Fasciitis); [OpenStax Anatomy and Physiology, 11.6 Appendicular Muscles of the Pelvic Girdle and Lower Limbs](https://openstax.org/books/anatomy-and-physiology/pages/11-6-appendicular-muscles-of-the-pelvic-girdle-and-lower-limbs)
+4. A client with diabetes has mild heel pain. What do you suggest?
+
+   - A. Ignore it, because it is mild
+   - B. See a GP (right answer)
+   - C. Walk barefoot to toughen the foot
+   - D. Wait six months
+
+   Why: Foot problems can be more serious with diabetes, so even mild pain should be checked. Waiting or walking barefoot could let a problem get worse.
+
+Sources: [NHS, Plantar fasciitis](https://www.nhs.uk/conditions/plantar-fasciitis/); [American Academy of Orthopaedic Surgeons, Plantar fasciitis and bone spurs](https://orthoinfo.aaos.org/en/diseases--conditions/plantar-fasciitis-and-bone-spurs/); [High-load strength training for plantar fasciitis: randomised trial, 2015 (PubMed)](https://pubmed.ncbi.nlm.nih.gov/25145882/)
 
 ## Lesson 26.4: Ankle and foot: sprains and what to check (about 20 minutes)
 
 ### The ankle as a hinge
 
-The ankle is a hinge joint that mainly moves up and down. The outside ligaments hold it steady, and the muscles of the lower leg control the foot.
+The ankle is a hinge joint, so it only points the foot up and down. Tilting the foot in and out happens at the joints just below it. Ligaments on both sides hold the ankle steady.
 
-A common ankle problem is a sprain, where the outer ligaments are stretched or torn when the foot rolls inwards. Module 17 covers the rolled ankle in detail, and this lesson adds how to check the ankle and foot.
+About nine in ten ankle sprains happen when the foot rolls inwards and strains the ligaments on the outside, mainly the **anterior talofibular** and **calcaneofibular** ligaments. Module 17 covers the rolled ankle in detail, and this lesson adds how to check it.
 
 **Picture this.** A door hinge with a loose pin on one side. Push it the wrong way, and the loose side gives.
 
 **Memory aid: Roll in, outside tears.** The foot rolls in, and the outer ligaments take the strain.
 
-**On the couch.** Ask how the injury happened and whether the client heard a pop. Check swelling, and compare the two ankles, from the toes up.
+**On the couch.** Ask how it happened, whether the client heard a pop or a crack, and whether they could walk afterwards. Previous sprains matter too, because they raise the risk of another.
 
-**Simpler version (shown on "I don't understand").** The ankle is a hinge that mainly moves up and down. A common injury is when the foot rolls in and stretches or tears the outer ligaments.
+**Simpler version (shown on "I don't understand").** The ankle is a hinge that moves the foot up and down. Most sprains happen when the foot rolls in and strains the ligaments on the outside.
 
 ### A simple check, and referral
 
-Look at the swelling, bruising and how the client walks. Compare the two ankles for range and tenderness, from the toes upwards.
+Compare the two ankles for swelling, bruising and tenderness, and watch how the client walks. In a sprain, the tenderness is often right over the injured ligaments. Tenderness on the bone is a reason to check for a fracture.
 
-Refer if the client cannot bear weight, if there is a deformity, or if there are numbness or pins and needles in the foot. These are signs of a possible fracture or nerve involvement.
+Send the client to A&E, or call 999, for a crack at the time of injury, a changed shape, numbness or pins and needles, or skin that is blue, grey or cold. Call NHS 111 if they cannot put weight on it. Avoid massage for the first couple of days, because it can add to the swelling.
 
 **Picture this.** A checklist on a clipboard, with each box ticked from toes to shin.
 
@@ -211,18 +238,18 @@ Refer if the client cannot bear weight, if there is a deformity, or if there are
 
 **On the couch.** Ask the client to walk a few steps, and note any limp or pain on weight bearing.
 
-**Simpler version (shown on "I don't understand").** Look at the ankle and foot, and compare the two sides. Refer if the client cannot put weight on it, or has numbness or a deformity.
+**Simpler version (shown on "I don't understand").** Compare both ankles and watch the client walk. A crack, a changed shape, numbness or cold skin means A&E. Do not massage a new sprain for the first couple of days.
 
 ### Knowledge check 26.4
 
-1. What type of joint is the ankle mainly?
+1. What type of joint is the ankle?
 
    - A. A hinge joint (right answer)
    - B. A ball and socket joint
    - C. A pivot joint
    - D. A fixed joint
 
-   Why: The ankle is a hinge that mainly moves up and down. Ball and socket joints move in all directions, which the ankle does not.
+   Why: The ankle is a hinge, moving the foot up and down. The tilting movement can make it seem like more, but that happens at the joints below the ankle.
 
 2. A client cannot put any weight on the ankle and has a visible deformity. What do you do?
 
@@ -242,4 +269,13 @@ Refer if the client cannot bear weight, if there is a deformity, or if there are
 
    Why: The outer ligaments are usually stretched when the foot rolls in. The other ligaments are not the usual site of the rolled ankle.
 
-Sources: [Physiopedia, Management of Lateral Ankle Sprains](https://www.physio-pedia.com/Management_of_Lateral_Ankle_Sprains); [OpenStax Anatomy and Physiology, 11.6 Appendicular Muscles of the Pelvic Girdle and Lower Limbs](https://openstax.org/books/anatomy-and-physiology/pages/11-6-appendicular-muscles-of-the-pelvic-girdle-and-lower-limbs)
+4. A client sprained an ankle yesterday. Should you massage it today?
+
+   - A. Yes, as deeply as possible
+   - B. No, massage can add to the swelling in the first couple of days (right answer)
+   - C. Yes, but only with hot stones
+   - D. Only if they cannot stand on it
+
+   Why: The NHS advises against massage and heat for the first couple of days. If the client cannot stand on it, they need medical advice, not massage.
+
+Sources: [OpenStax Anatomy and Physiology, 9.6 Anatomy of Selected Synovial Joints](https://openstax.org/books/anatomy-and-physiology/pages/9-6-anatomy-of-selected-synovial-joints); [American Academy of Orthopaedic Surgeons, Sprained ankle](https://orthoinfo.aaos.org/en/diseases--conditions/sprained-ankle/); [NHS, Sprains and strains](https://www.nhs.uk/conditions/sprains-and-strains/)

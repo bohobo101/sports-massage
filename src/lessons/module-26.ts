@@ -1,14 +1,22 @@
 import type { Lesson } from './types';
 
 /**
- * Module 26: Knee and ankle conditions. Drafted 29 Dec 2026 from the Level 4 learner manual's topics (Unit 1 conditions),
- * written in our own words. Facts are NOT yet checked against the sources below: reviewed is false until Claude checks each one.
+ * Module 26: Knee and ankle conditions.
+ * Topics from the Level 4 learner manual, written in our own words. Facts checked by Claude against the sources below on 30 Dec 2026.
+ * Claims with no source found were removed or are worded as practice advice.
  */
-const PFPS = { title: 'Physiopedia, Patellofemoral Pain Syndrome', url: 'https://www.physio-pedia.com/Patellofemoral_Pain_Syndrome' };
+const AAOS_PFPS = { title: 'American Academy of Orthopaedic Surgeons, Patellofemoral pain syndrome', url: 'https://orthoinfo.aaos.org/en/diseases--conditions/patellofemoral-pain-syndrome/' };
+const COCHRANE_PFPS = { title: 'Exercise for treating patellofemoral pain syndrome: Cochrane review, 2015 (PubMed)', url: 'https://pubmed.ncbi.nlm.nih.gov/25603546/' };
+const NHS_KNEE = { title: 'NHS, Knee pain', url: 'https://www.nhs.uk/symptoms/knee-pain/' };
 const ITB = { title: 'Physiopedia, Iliotibial Band Syndrome', url: 'https://www.physio-pedia.com/Iliotibial_Band_Syndrome' };
-const PLANTAR = { title: 'Physiopedia, Plantar Fasciitis', url: 'https://www.physio-pedia.com/Plantar_Fasciitis' };
-const ANKLE = { title: 'Physiopedia, Management of Lateral Ankle Sprains', url: 'https://www.physio-pedia.com/Management_of_Lateral_Ankle_Sprains' };
-const OPENSTAX_KNEE = { title: 'OpenStax Anatomy and Physiology, 9.6 Anatomy of Selected Synovial Joints', url: 'https://openstax.org/books/anatomy-and-physiology/pages/9-6-anatomy-of-selected-synovial-joints' };
+const FAIRCLOUGH = { title: 'Fairclough and others (2006), The functional anatomy of the iliotibial band (PubMed)', url: 'https://pubmed.ncbi.nlm.nih.gov/16533314/' };
+const FALVEY = { title: 'Falvey and others (2010), Iliotibial band syndrome: the evidence behind treatment options (PubMed)', url: 'https://pubmed.ncbi.nlm.nih.gov/19706004/' };
+const NHS_PLANTAR = { title: 'NHS, Plantar fasciitis', url: 'https://www.nhs.uk/conditions/plantar-fasciitis/' };
+const AAOS_PLANTAR = { title: 'American Academy of Orthopaedic Surgeons, Plantar fasciitis and bone spurs', url: 'https://orthoinfo.aaos.org/en/diseases--conditions/plantar-fasciitis-and-bone-spurs/' };
+const RATHLEFF = { title: 'High-load strength training for plantar fasciitis: randomised trial, 2015 (PubMed)', url: 'https://pubmed.ncbi.nlm.nih.gov/25145882/' };
+const AAOS_ANKLE = { title: 'American Academy of Orthopaedic Surgeons, Sprained ankle', url: 'https://orthoinfo.aaos.org/en/diseases--conditions/sprained-ankle/' };
+const NHS_SPRAIN = { title: 'NHS, Sprains and strains', url: 'https://www.nhs.uk/conditions/sprains-and-strains/' };
+const OPENSTAX_JOINTS = { title: 'OpenStax Anatomy and Physiology, 9.6 Anatomy of Selected Synovial Joints', url: 'https://openstax.org/books/anatomy-and-physiology/pages/9-6-anatomy-of-selected-synovial-joints' };
 const OPENSTAX_LEG = { title: 'OpenStax Anatomy and Physiology, 11.6 Appendicular Muscles of the Pelvic Girdle and Lower Limbs', url: 'https://openstax.org/books/anatomy-and-physiology/pages/11-6-appendicular-muscles-of-the-pelvic-girdle-and-lower-limbs' };
 
 export const MODULE_26_LESSONS: Lesson[] = [
@@ -18,32 +26,32 @@ export const MODULE_26_LESSONS: Lesson[] = [
     code: '26.1',
     title: 'Patellofemoral pain: pain at the front of the knee',
     minutes: 20,
-    reviewed: false,
-    sources: [PFPS, OPENSTAX_KNEE],
+    reviewed: true,
+    sources: [AAOS_PFPS, COCHRANE_PFPS, NHS_KNEE, OPENSTAX_JOINTS],
     sections: [
       {
         id: 'm26-l1-what',
-        heading: 'The kneecap that does not track well',
+        heading: 'The kneecap and its groove',
         paragraphs: [
-          'The **patella**, or kneecap, glides in a groove at the front of the femur. It has to stay in the middle of that groove as the knee bends and straightens.',
-          '**Patellofemoral pain** is ache at the front or around the kneecap, often when going up or down stairs, squatting or sitting with the knee bent for a long time. It is linked to load and to how the kneecap tracks.',
+          'The **patella**, or kneecap, slides up and down in a groove at the front of the femur as the knee bends and straightens.',
+          '**Patellofemoral pain** is a dull ache at the front of the knee. It often comes on with stairs, squatting, running, or sitting for a long time with the knees bent. Overuse or a sudden increase in activity is a common cause, and sometimes the kneecap does not track well in its groove.',
         ],
-        picture: 'A train on a track that is slightly off-centre. Each time it runs, the wheels rub the side of the rail.',
-        memoryAid: { title: 'Kneecap in the groove', text: 'The patella should glide in the femur groove. Off-centre gliding hurts at the front.' },
-        onTheCouch: 'Ask about stairs and sitting. Note any knee-cap tenderness on palpation, and compare with the other side.',
-        simpler: 'Patellofemoral pain is an ache at the front of the knee, linked to the kneecap not gliding smoothly. It often hurts on stairs, squatting and sitting for a long time.',
+        picture: 'A train on its track. Run too many trains too soon, or let one sit slightly off-centre, and the track gets sore.',
+        memoryAid: { title: 'Stairs, squats, cinema seats', text: 'Climbing, squatting and long sitting with bent knees are the classic triggers.' },
+        onTheCouch: 'Ask about stairs, long sitting, and any recent change in training, shoes or running surface.',
+        simpler: 'Patellofemoral pain is an ache at the front of the knee, around the kneecap. Stairs, squats and long sitting often bring it on, and doing too much too soon is a common cause.',
       },
       {
         id: 'm26-l1-care',
         heading: 'Load and strength',
         paragraphs: [
-          'Care usually focuses on managing load and strengthening the hip and thigh muscles, which help keep the kneecap tracking well. Massage can ease the tissue around the knee, but it does not change how the kneecap glides on its own.',
-          'Refer if there is swelling, locking, the knee giving way, or pain after a twist or a fall.',
+          'Easing back on painful activities and building strength are the usual plan. A Cochrane review found that exercise may reduce pain and improve function, and that working the hips as well as the knees may help more than the knees alone. The evidence is low quality, so no single exercise is best.',
+          'Get urgent advice if the knee is very painful or badly swollen, has changed shape, locks or gives way, cannot take weight, or is hot and red with a fever. Suggest a GP if it does not improve within a few weeks.',
         ],
-        picture: 'A steering wheel that pulls to one side. The whole car needs a check, not just the wheel.',
-        memoryAid: { title: 'Strengthen the hip to steer the knee', text: 'Hip and thigh strength help keep the kneecap on track.' },
-        onTheCouch: 'Ask about the hip as well as the knee, because weak hips are often part of the picture.',
-        simpler: 'Care for patellofemoral pain focuses on the load and on strengthening the hip and thigh. Refer if the knee locks, gives way or swells after a twist or fall.',
+        picture: 'A puppet’s knee on two strings, one from the thigh and one from the hip. Both need to pull well.',
+        memoryAid: { title: 'Hip and thigh, share the load', text: 'Strengthen the hips as well as the front of the thigh.' },
+        onTheCouch: 'Look at the hip as well as the knee. Hip and thigh muscles both help to control where the kneecap sits.',
+        simpler: 'Ease back on what hurts, then strengthen the hips and thighs. Get urgent advice if the knee locks, gives way, cannot take weight or is badly swollen.',
       },
     ],
     questions: [
@@ -68,6 +76,13 @@ export const MODULE_26_LESSONS: Lesson[] = [
         answer: 1,
         explanation: 'Locking and giving way need a medical check. The other options are part of the usual pattern for this condition.',
       },
+      {
+        id: 'm26-q1-4',
+        prompt: 'Which exercise plan has some evidence of helping patellofemoral pain most?',
+        options: ['Hips and knees together', 'Knees only', 'Neck stretches', 'Complete rest'],
+        answer: 0,
+        explanation: 'A Cochrane review found that hip and knee exercise together may reduce pain more than knee exercise alone. The evidence is low quality, but complete rest or neck stretches have no support here.',
+      },
     ],
   },
   {
@@ -76,32 +91,32 @@ export const MODULE_26_LESSONS: Lesson[] = [
     code: '26.2',
     title: 'Iliotibial band: the outside of the knee',
     minutes: 20,
-    reviewed: false,
-    sources: [ITB, OPENSTAX_LEG],
+    reviewed: true,
+    sources: [ITB, FAIRCLOUGH, FALVEY, NHS_KNEE, OPENSTAX_LEG],
     sections: [
       {
         id: 'm26-l2-what',
         heading: 'What the band is',
         paragraphs: [
           'The **iliotibial band (ITB)** is a thick band of fascia running down the outside of the thigh, from the hip to just below the knee. The tensor fasciae latae and gluteus maximus both feed into it.',
-          'ITB pain is felt on the outside of the knee, often in runners and cyclists. The band itself does not stretch much, so the pain is usually about load and friction rather than a tight band.',
+          'ITB pain is felt on the outside of the knee, often in runners and cyclists. It used to be blamed on the band rubbing over the bone. A study of cadavers and scans suggests that the band is pressed against a layer of sensitive fat instead, at about 30 degrees of knee bend.',
         ],
-        picture: 'A long elastic strap down the side of a bag. Pull it over and over, and it rubs where it bends.',
-        memoryAid: { title: 'Outside band, outside knee', text: 'The band runs down the outside, and the pain is on the outside.' },
-        onTheCouch: 'Ask about the client’s training and where they feel it. Compare the two sides, and check the hip as well as the knee.',
-        simpler: 'The iliotibial band is a strong band of tissue down the outside of the thigh. Pain on the outside of the knee often comes from load and rubbing, not just a tight band.',
+        picture: 'A seat belt over a soft cushion. The belt does not slide much, but every time it tightens, the cushion gets squashed.',
+        memoryAid: { title: 'Outside band, squashed not rubbed', text: 'The band runs down the outside, and pressure on the tissue beneath it is the leading idea.' },
+        onTheCouch: 'Ask about training, especially running and cycling, and where exactly it hurts. Compare the two sides, and check the hip as well as the knee.',
+        simpler: 'The iliotibial band is a strong band down the outside of the thigh. Pain on the outside of the knee may come from the band pressing on sensitive tissue as the knee bends again and again.',
       },
       {
         id: 'm26-l2-care',
         heading: 'Managing ITB pain',
         paragraphs: [
-          'Care usually includes reducing the load, strengthening the hip muscles, especially gluteus medius, and adjusting training. Massage can ease the surrounding tissue.',
-          'Refer if the knee is swollen, if there is a locking feeling, or if pain does not ease with changes to load.',
+          'Easing back on the activity that brings it on is a sensible start. Hip abductor strength was lower in female runners with ITB pain in one review, so hip strengthening is often included. That shows a link, not a proven cause.',
+          'You will not stretch the band itself much. In one study it lengthened by less than half of one per cent when the muscle feeding it contracted. Work on the muscles around the hip instead. Get urgent advice if the knee locks, gives way or is badly swollen.',
         ],
-        picture: 'A bicycle chain that is rubbing. Adjust the gears, and the rubbing eases.',
-        memoryAid: { title: 'Hip holds, band eases', text: 'Strong gluteus medius and less load help the band rub less.' },
+        picture: 'Trying to stretch a leather belt by hand. You will not get far, but you can move the buckle.',
+        memoryAid: { title: 'Leave the belt, work the muscles', text: 'The band hardly stretches. The muscles at the hip are the part you can change.' },
         onTheCouch: 'Ask the client to show you their usual route or movement, then suggest one change to try before the next session.',
-        simpler: 'Pain on the outside of the knee is often from the band rubbing. Easing the load and strengthening the hip usually helps, and a swollen or locking knee needs a referral.',
+        simpler: 'Ease the running or cycling that brings it on, and strengthen the hip. The band itself hardly stretches, so work on the muscles that pull on it. A locking or badly swollen knee needs urgent advice.',
       },
     ],
     questions: [
@@ -121,10 +136,17 @@ export const MODULE_26_LESSONS: Lesson[] = [
       },
       {
         id: 'm26-q2-3',
-        prompt: 'Why is ITB pain often treated as a load problem rather than a tight band?',
-        options: ['The band does not stretch much, so pain is usually about rubbing and load', 'The band is made of bone', 'The band has no nerves', 'The band is always torn'],
+        prompt: 'Why is trying to stretch the band itself unlikely to help much?',
+        options: ['It hardly lengthens', 'It is made of bone', 'It is part of the calf', 'It is always torn'],
         answer: 0,
-        explanation: 'The band stretches only a little, so pain is more often about load and friction. It is not made of bone, and a torn band is not the usual pattern.',
+        explanation: 'In one study it lengthened by less than half of one per cent. It is tough fascia, not bone, and a tear is not the usual problem.',
+      },
+      {
+        id: 'm26-q2-4',
+        prompt: 'What does the anatomy study suggest causes ITB pain?',
+        options: ['The band pressing on a layer of sensitive fat', 'A broken kneecap', 'A trapped nerve in the foot', 'Too much stretching of the calf'],
+        answer: 0,
+        explanation: 'The band seems to press on sensitive fat at about 30 degrees of knee bend. The older idea was rubbing over the bone, which the study questioned.',
       },
     ],
   },
@@ -134,32 +156,32 @@ export const MODULE_26_LESSONS: Lesson[] = [
     code: '26.3',
     title: 'Plantar fascia: the pain under the heel',
     minutes: 20,
-    reviewed: false,
-    sources: [PLANTAR, OPENSTAX_LEG],
+    reviewed: true,
+    sources: [NHS_PLANTAR, AAOS_PLANTAR, RATHLEFF],
     sections: [
       {
         id: 'm26-l3-what',
         heading: 'The sole’s tough sheet',
         paragraphs: [
-          'The **plantar fascia** is a thick sheet of tissue along the sole of the foot, from the heel to the toes. It supports the arch and helps the foot spring during walking.',
-          'Pain under the heel, often worst on the first steps in the morning, is linked to load and irritation at the heel where the fascia attaches.',
+          'The **plantar fascia** is a strong band of tissue along the sole of the foot, from the heel to the front of the foot. It supports the arch and absorbs the stresses of walking and running.',
+          '**Plantar fasciitis** is pain under the heel and arch. It is often worst on the first steps after sleep or rest, eases as the client gets moving, and comes back after long standing, walking or running.',
         ],
         picture: 'A bowstring along the sole. Tension holds the arch up, and too much pull makes it sore at the heel.',
         memoryAid: { title: 'First steps hurt', text: 'Morning pain under the heel is a classic plantar sign.' },
-        onTheCouch: 'Ask about first steps in the morning, and compare with pain after a long walk. Note where the pain is, from the heel or further along the sole.',
-        simpler: 'The plantar fascia is a strong band under the foot that supports the arch. Pain under the heel, especially on first steps in the morning, is often from load on that band.',
+        onTheCouch: 'Ask about the first steps in the morning, hours spent standing on hard floors, and any new activity. Find the tender spot, which is usually just in front of the heel bone.',
+        simpler: 'The plantar fascia is a strong band under the foot that supports the arch. When it is sore, the heel hurts most on the first steps after rest.',
       },
       {
         id: 'm26-l3-care',
         heading: 'Care and referral',
         paragraphs: [
-          'Care usually includes managing load, footwear and calf flexibility, with gentle work on the sole and calf. Strengthening the foot and calf builds up the tissue over time.',
-          'Refer if there is numbness, swelling, a sudden loss of function, or pain that does not improve after several weeks of appropriate care.',
+          'Cushioned shoes with good arch support, less time standing, and regular stretches for the calf and the sole are the usual start. In one small trial, slow heel raises with a towel under the toes gave better results than stretching at three months, although both groups were similar by a year.',
+          'Suggest a GP if the pain is severe, getting worse, or no better after two weeks of self-care. Tingling or loss of feeling in the foot also needs a GP, and so does any foot pain in a client with diabetes.',
         ],
         picture: 'A rubber band that has been stretched too often. Rest it and build it up slowly, rather than snapping it hard.',
         memoryAid: { title: 'Calf, sole, shoes', text: 'Check the calf, treat the sole gently, and look at the shoes.' },
-        onTheCouch: 'Ask what shoes the client wears most, and whether they have a flat or cushioned sole. Note any change.',
-        simpler: 'For plantar fascia pain, care includes shoes, calf stretching and gentle work on the sole. Refer if there is numbness, swelling, or no improvement after several weeks.',
+        onTheCouch: 'Ask which shoes the client wears most. Flip-flops, high heels and bare feet on hard floors can all make it worse.',
+        simpler: 'Good shoes, less standing, and stretches for the calf and sole are the usual start. See a GP if it is no better after two weeks, if the foot tingles or feels numb, or if the client has diabetes.',
       },
     ],
     questions: [
@@ -179,10 +201,17 @@ export const MODULE_26_LESSONS: Lesson[] = [
       },
       {
         id: 'm26-q3-3',
-        prompt: 'Which of these is a referral sign?',
-        options: ['Pain on first steps', 'Numbness, swelling or sudden loss of function', 'Mild tenderness at the heel', 'Tight calves'],
+        prompt: 'Which of these means the client should see a GP?',
+        options: ['Pain on the first steps in the morning', 'Tingling or loss of feeling in the foot', 'Mild tenderness at the heel', 'Discomfort after a long walk'],
         answer: 1,
-        explanation: 'Numbness, swelling and sudden loss of function need a medical check. The other options are part of the usual pattern.',
+        explanation: 'Tingling or loss of feeling needs a GP. The other three are part of the usual pattern of plantar fasciitis.',
+      },
+      {
+        id: 'm26-q3-4',
+        prompt: 'A client with diabetes has mild heel pain. What do you suggest?',
+        options: ['Ignore it, because it is mild', 'See a GP', 'Walk barefoot to toughen the foot', 'Wait six months'],
+        answer: 1,
+        explanation: 'Foot problems can be more serious with diabetes, so even mild pain should be checked. Waiting or walking barefoot could let a problem get worse.',
       },
     ],
   },
@@ -192,41 +221,41 @@ export const MODULE_26_LESSONS: Lesson[] = [
     code: '26.4',
     title: 'Ankle and foot: sprains and what to check',
     minutes: 20,
-    reviewed: false,
-    sources: [ANKLE, OPENSTAX_LEG],
+    reviewed: true,
+    sources: [OPENSTAX_JOINTS, AAOS_ANKLE, NHS_SPRAIN],
     sections: [
       {
         id: 'm26-l4-what',
         heading: 'The ankle as a hinge',
         paragraphs: [
-          'The ankle is a hinge joint that mainly moves up and down. The outside ligaments hold it steady, and the muscles of the lower leg control the foot.',
-          'A common ankle problem is a sprain, where the outer ligaments are stretched or torn when the foot rolls inwards. Module 17 covers the rolled ankle in detail, and this lesson adds how to check the ankle and foot.',
+          'The ankle is a hinge joint, so it only points the foot up and down. Tilting the foot in and out happens at the joints just below it. Ligaments on both sides hold the ankle steady.',
+          'About nine in ten ankle sprains happen when the foot rolls inwards and strains the ligaments on the outside, mainly the **anterior talofibular** and **calcaneofibular** ligaments. Module 17 covers the rolled ankle in detail, and this lesson adds how to check it.',
         ],
         picture: 'A door hinge with a loose pin on one side. Push it the wrong way, and the loose side gives.',
         memoryAid: { title: 'Roll in, outside tears', text: 'The foot rolls in, and the outer ligaments take the strain.' },
-        onTheCouch: 'Ask how the injury happened and whether the client heard a pop. Check swelling, and compare the two ankles, from the toes up.',
-        simpler: 'The ankle is a hinge that mainly moves up and down. A common injury is when the foot rolls in and stretches or tears the outer ligaments.',
+        onTheCouch: 'Ask how it happened, whether the client heard a pop or a crack, and whether they could walk afterwards. Previous sprains matter too, because they raise the risk of another.',
+        simpler: 'The ankle is a hinge that moves the foot up and down. Most sprains happen when the foot rolls in and strains the ligaments on the outside.',
       },
       {
         id: 'm26-l4-check',
         heading: 'A simple check, and referral',
         paragraphs: [
-          'Look at the swelling, bruising and how the client walks. Compare the two ankles for range and tenderness, from the toes upwards.',
-          'Refer if the client cannot bear weight, if there is a deformity, or if there are numbness or pins and needles in the foot. These are signs of a possible fracture or nerve involvement.',
+          'Compare the two ankles for swelling, bruising and tenderness, and watch how the client walks. In a sprain, the tenderness is often right over the injured ligaments. Tenderness on the bone is a reason to check for a fracture.',
+          'Send the client to A&E, or call 999, for a crack at the time of injury, a changed shape, numbness or pins and needles, or skin that is blue, grey or cold. Call NHS 111 if they cannot put weight on it. Avoid massage for the first couple of days, because it can add to the swelling.',
         ],
         picture: 'A checklist on a clipboard, with each box ticked from toes to shin.',
         memoryAid: { title: 'Toes up, both sides', text: 'Check the foot first, then move up the leg, and always compare both sides.' },
         onTheCouch: 'Ask the client to walk a few steps, and note any limp or pain on weight bearing.',
-        simpler: 'Look at the ankle and foot, and compare the two sides. Refer if the client cannot put weight on it, or has numbness or a deformity.',
+        simpler: 'Compare both ankles and watch the client walk. A crack, a changed shape, numbness or cold skin means A&E. Do not massage a new sprain for the first couple of days.',
       },
     ],
     questions: [
       {
         id: 'm26-q4-1',
-        prompt: 'What type of joint is the ankle mainly?',
+        prompt: 'What type of joint is the ankle?',
         options: ['A hinge joint', 'A ball and socket joint', 'A pivot joint', 'A fixed joint'],
         answer: 0,
-        explanation: 'The ankle is a hinge that mainly moves up and down. Ball and socket joints move in all directions, which the ankle does not.',
+        explanation: 'The ankle is a hinge, moving the foot up and down. The tilting movement can make it seem like more, but that happens at the joints below the ankle.',
       },
       {
         id: 'm26-q4-2',
@@ -241,6 +270,13 @@ export const MODULE_26_LESSONS: Lesson[] = [
         options: ['The outer ligaments', 'The inner ligaments only', 'The skull ligaments', 'The knee ligaments only'],
         answer: 0,
         explanation: 'The outer ligaments are usually stretched when the foot rolls in. The other ligaments are not the usual site of the rolled ankle.',
+      },
+      {
+        id: 'm26-q4-4',
+        prompt: 'A client sprained an ankle yesterday. Should you massage it today?',
+        options: ['Yes, as deeply as possible', 'No, massage can add to the swelling in the first couple of days', 'Yes, but only with hot stones', 'Only if they cannot stand on it'],
+        answer: 1,
+        explanation: 'The NHS advises against massage and heat for the first couple of days. If the client cannot stand on it, they need medical advice, not massage.',
       },
     ],
   },

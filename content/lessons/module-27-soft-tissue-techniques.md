@@ -1,34 +1,34 @@
-<!-- Drafted 29 Dec 2026. Facts not yet checked against the sources; reviewed: false. -->
+<!-- Facts checked by Claude against the listed sources on 30 Dec 2026. Generated from src/lessons/module-27.ts. -->
 
 ## Lesson 27.1: Trigger point theory: the knot that hurts (about 20 minutes)
 
 ### What a trigger point is
 
-A **trigger point** is a small, very tender spot in a band of muscle. Pressing it can cause a local ache, and sometimes pain that is felt somewhere else, which is called **referred pain**.
+A **trigger point** is described as a small, very tender spot in a taut band of muscle. Pressing it can hurt there, and sometimes somewhere else, which is called **referred pain**.
 
-Module 4 introduced the idea of a muscle “knot”. Trigger point theory says these spots are tight, sensitive areas within a taut band of muscle fibres. The theory is still debated, so treat it as a useful model, not settled fact.
+The tenderness is real, but the explanation is argued over. A 2015 review said that the trigger point theory has been disproved, although the pain people feel has not. A review of hands-on testing also found that examiners often disagree about where the spots are.
 
 **Picture this.** A tight guitar string with one knot in it. Pluck the knot and the whole string twangs, and the sound travels further than the knot.
 
 **Memory aid: Tender spot, far-off ache.** A trigger point is tender where you press, and can ache somewhere else.
 
-**On the couch.** Press gently, then ask the client whether the pain stays put or travels. Record what you found and whether it matched the client’s complaint.
+**On the couch.** Press gently, then ask whether the pain stays put or travels, and whether it is the pain they came in with. Write down what they say.
 
-**Simpler version (shown on "I don't understand").** A trigger point is a tender spot in a tight band of muscle. Pressing it can hurt there and sometimes somewhere else.
+**Simpler version (shown on "I don't understand").** A trigger point is a tender spot in a tight band of muscle. Pressing it can hurt there and sometimes somewhere else. Experts disagree about what causes it.
 
 ### Using the idea safely
 
-Trigger point work is usually gentle, held pressure, with the client breathing slowly and telling you what they feel. Stop if the pain is sharp, spreads, or brings on numbness.
+The usual method is steady pressure, built up to a level the client can tolerate and held until the pain eases. A review of 15 studies found that this can reduce neck pain in the short term. There is less to say about lasting results.
 
-Do not use trigger point work over a suspected fracture, a clot, or any area where a referral is needed first.
+Referred pain can be expected, so warn the client. Stop if the pain is sharp or too much, or if there is numbness or tingling. Never press over a suspected fracture or blood clot. Pain and swelling in one calf or thigh needs urgent medical advice, not massage.
 
-**Picture this.** Turning a dial slowly, not kicking it. Hold steady and let the muscle soften in its own time.
+**Picture this.** Turning a dimmer switch, not flicking it. Build up slowly, hold, and let the brightness fade.
 
-**Memory aid: Hold, breathe, tell me.** Hold gently, breathe slowly, and the client tells you what they feel.
+**Memory aid: Build, hold, ease.** Build the pressure slowly, hold it, and wait for the pain to ease.
 
 **On the couch.** Agree a stop word or hand signal before you start, so the client can stop you at any point.
 
-**Simpler version (shown on "I don't understand").** Trigger point work is gentle, held pressure, and the client tells you what they feel. Stop if the pain is sharp or spreads, or if there is numbness.
+**Simpler version (shown on "I don't understand").** Press slowly and hold until the pain eases. It may be felt somewhere else, so warn the client. Stop if it is sharp or too much, or if there is numbness or tingling.
 
 ### Knowledge check 27.1
 
@@ -41,116 +41,134 @@ Do not use trigger point work over a suspected fracture, a clot, or any area whe
 
    Why: Referred pain is felt somewhere other than its source. The other options describe different things.
 
-2. How should you describe trigger point theory in a clinic?
+2. How should you describe trigger point theory to a client?
 
    - A. As proven fact
-   - B. As a useful model that is still debated (right answer)
-   - C. As a myth with no use
+   - B. As an idea that experts still disagree about, although the soreness is real (right answer)
+   - C. As proof that the pain is imaginary
    - D. As a diagnosis
 
-   Why: It is a useful model that is still debated, so it is not settled fact. It is not a diagnosis, and it is not without use.
+   Why: The soreness is real, but the explanation is disputed. Saying it is proven goes too far one way, and saying the pain is imaginary goes too far the other.
 
-3. When should you stop trigger point work?
+3. When should you stop trigger point pressure?
 
    - A. When the client breathes slowly
-   - B. When the pain is sharp, spreads or brings numbness (right answer)
-   - C. When the client asks a question
-   - D. After one minute
+   - B. When there is numbness, tingling or sharp pain (right answer)
+   - C. When a dull ache is felt nearby
+   - D. When the client asks a question
 
-   Why: Sharp, spreading pain or numbness means stop. Slow breathing, a question, or a set time are not reasons to stop.
+   Why: Numbness, tingling or sharp pain means stop. A dull ache nearby can be ordinary referred pain, so warn the client about it and check that it is tolerable.
 
-Sources: [Physiopedia, Trigger Points](https://www.physio-pedia.com/Trigger_Points); [OpenStax Anatomy and Physiology, 10.2 Skeletal Muscle](https://openstax.org/books/anatomy-and-physiology/pages/10-2-skeletal-muscle)
+4. A client has throbbing pain and swelling in one calf. What do you do?
+
+   - A. Press the sore spot firmly
+   - B. Do not massage, and tell them to get urgent medical advice (right answer)
+   - C. Use lighter pressure
+   - D. Stretch the calf and review next week
+
+   Why: These can be signs of a blood clot, which needs urgent medical advice. No massage or stretching is safe until a clot has been ruled out, however light.
+
+Sources: [Physiopedia, Trigger Points](https://www.physio-pedia.com/Trigger_Points); [A critical evaluation of the trigger point phenomenon, 2015 (PubMed)](https://pubmed.ncbi.nlm.nih.gov/25477053/); [Reliability of physical examination for trigger points: systematic review, 2009 (PubMed)](https://pubmed.ncbi.nlm.nih.gov/19158550/); [Ischaemic compression for neck pain: systematic review and meta-analysis, 2023 (PubMed)](https://pubmed.ncbi.nlm.nih.gov/36872769/); [NHS, Deep vein thrombosis (DVT)](https://www.nhs.uk/conditions/deep-vein-thrombosis-dvt/)
 
 ## Lesson 27.2: Positional Release Technique: finding the easy position (about 20 minutes)
 
 ### Moving the body into a comfortable spot
 
-The **Positional Release Technique (PRT)** places the body into a position that shortens the sore tissue, then holds it there until the tenderness eases. The aim is for the tissue to relax on its own.
+**Positional Release Technique (PRT)** is closely related to **strain-counterstrain**, which the osteopath Lawrence Jones developed in 1955. You find a tender point, then move the body passively into a position of ease, where the tissue is shortened and the tenderness drops.
 
-Once the pain is comfortable at the new position, the therapist brings the body back slowly. Each step is taken with the client’s feedback.
+Hold that position, often for about 90 seconds in counterstrain, then return the client slowly to neutral and test the point again. It is called an indirect technique, because you move away from the tightness and not into it.
 
 **Picture this.** Settling a tangled necklace. Hold it in the position where the knots loosen, then ease it out slowly.
 
-**Memory aid: Shorten, hold, let go.** Shorten the sore tissue, hold until it eases, then come back slowly.
+**Memory aid: Find, fold, hold, return.** Find the tender point, fold the body around it, hold, and return slowly.
 
 **On the couch.** Ask the client to rate the tenderness before and after. A change of a few points on a simple scale is worth writing down.
 
-**Simpler version (shown on "I don't understand").** Positional release moves the body into a position that shortens the sore tissue, holds it until it eases, and then brings the body back slowly.
+**Simpler version (shown on "I don't understand").** Find a sore spot, then move the client into a position where it stops hurting. Hold it for about a minute and a half, bring them back slowly, and check the spot again.
 
-### When it suits, and when not
+### What the evidence says, and when to stop
 
-It suits tender spots that are easier in one position. It is gentle and often comfortable for clients who cannot tolerate deeper work.
+A review of five small trials found low-quality evidence that counterstrain can reduce tenderness when a point is pressed. For low back pain, the evidence that PRT adds to other treatment is very uncertain, and it has not been shown to work on its own.
 
-It is not right where the position causes new pain, numbness or weakness, or where a referral is needed first.
+It is gentle, so it may suit a client who does not want firm pressure. Stop if the position brings on new pain, numbness, tingling or dizziness, and refer first if anything in the history worries you.
 
 **Picture this.** A cushion that fits a wobbly chair. You find the spot where it stops rocking.
 
 **Memory aid: Find the easy spot.** The easy spot is where the tenderness settles.
 
-**On the couch.** Test the position first with a small movement, and check the client’s face and breath as well as their words.
+**On the couch.** Ask the client to score the tender point out of ten before, during and after. Tell them honestly that it helps some people and that the research is still thin.
 
-**Simpler version (shown on "I don't understand").** Positional release is useful when a spot is easier in one position. Do not use it if the position brings new pain, numbness or weakness.
+**Simpler version (shown on "I don't understand").** This is a gentle method that may ease a sore spot, but the research is weak. Stop if the position causes new pain, numbness, tingling or dizziness.
 
 ### Knowledge check 27.2
 
-1. What does the Positional Release Technique aim to do?
+1. What position are you looking for in positional release?
 
-   - A. Stretch the tissue as far as it goes
-   - B. Shorten the sore tissue in a position until it relaxes (right answer)
-   - C. Crack the joint
-   - D. Remove the pain completely in one session
+   - A. The furthest stretch
+   - B. A position of ease, where the tenderness drops (right answer)
+   - C. A position that hurts most
+   - D. Standing upright
 
-   Why: The aim is to shorten the sore tissue in a position until it relaxes. Stretching to the limit, cracking joints and instant cures are not the method.
+   Why: You shorten the tissue until the tenderness drops. A strong stretch does the opposite, because it moves into the tightness.
 
-2. When is positional release not right?
+2. When should you stop a positional release?
 
-   - A. When the tenderness eases in position
-   - B. When the position brings new pain or numbness (right answer)
-   - C. When the client prefers gentle work
-   - D. When the spot is easier in one position
+   - A. When the tenderness eases
+   - B. When the position brings on new pain, numbness or tingling (right answer)
+   - C. When the client relaxes
+   - D. When you have held it for ten seconds
 
-   Why: New pain or numbness in the position means it is not right. The other options describe when it suits.
+   Why: New symptoms mean stop. Easing tenderness and a relaxed client are what you want, and ten seconds is shorter than the usual hold.
 
-3. What should you do before you start the position?
+3. What should you do after holding the position?
 
-   - A. Test it with a small movement and check with the client (right answer)
-   - B. Hold the position for ten minutes
-   - C. Turn off the lights
-   - D. Ask the client to hold their breath
+   - A. Return the client slowly, then test the point again (right answer)
+   - B. Pull them back quickly
+   - C. Press the point as hard as you can
+   - D. Finish without checking
 
-   Why: A small test and a check with the client keep it safe. Long holds, lights and breath holding are not part of the method.
+   Why: Return slowly to neutral, then test again to see what changed. A quick return or hard pressure could bring the soreness back, and without a check you learn nothing.
 
-Sources: [Physiopedia, Positional Release Technique](https://www.physio-pedia.com/Positional_Release_Technique); [OpenStax Anatomy and Physiology, 10.2 Skeletal Muscle](https://openstax.org/books/anatomy-and-physiology/pages/10-2-skeletal-muscle)
+4. How strong is the evidence for positional release?
+
+   - A. Very strong
+   - B. Limited, with small and low-quality studies (right answer)
+   - C. It has been proved useless
+   - D. Nobody has ever studied it
+
+   Why: Reviews found some benefit for tenderness, but the studies were small and low in quality. That is not proof that it works, or that it does not.
+
+Sources: [StatPearls, Physiology, Counterstrain and Facilitated Positional Release](https://www.ncbi.nlm.nih.gov/books/NBK562152/); [Strain counterstrain and tender point pain: systematic review and meta-analysis, 2014 (PubMed)](https://pubmed.ncbi.nlm.nih.gov/24725782/); [Positional release technique for low back pain: systematic review and meta-analysis (PubMed)](https://pubmed.ncbi.nlm.nih.gov/40954594/); [Osteopathic counterstrain for incisional pain: a case report that describes the method, 2026](https://pmc.ncbi.nlm.nih.gov/articles/PMC13716539/)
 
 ## Lesson 27.3: Transverse frictions: working across the fibres (about 20 minutes)
 
 ### What a transverse friction is
 
-A **transverse friction** moves across the line of the fibres, not along them. The aim is to break up adhesions, which are sticky bonds that form between tissues after injury, and to help the tissue heal in a more flexible way.
+A **transverse friction** is a small, deep movement across the line of the fibres, not along them. It is linked with James Cyriax and is used mostly on tendons and ligaments. Your finger and the client’s skin move together, so you do not slide over the skin.
 
-The movement is small and firm, usually with the thumb or fingertips, and it can be uncomfortable. The client should always say if it becomes too sharp.
+The traditional aim is to prevent or break down **adhesions**, which are bands of scar-like tissue that stick layers together. That has not been proved. A Cochrane review found only two small trials, with 57 people, and not enough evidence to say whether it helps.
 
-**Picture this.** Brushing across the grain of a wooden board, not along it, to lift the splinters that have stuck together.
+**Picture this.** Playing a guitar string by rocking it from side to side with one fingertip, and never sliding along it.
 
-**Memory aid: Across, not along.** Move across the fibres to free the sticky bits.
+**Memory aid: Across, not along.** Move across the fibres, with your finger and the skin moving as one.
 
-**On the couch.** Ask the client to rate the discomfort, and keep it in a comfortable range. Note the area and the duration.
+**On the couch.** Stay within what the client can tolerate. Tell them the evidence is limited, and agree how you will both judge whether it is helping.
 
-**Simpler version (shown on "I don't understand").** A transverse friction is a small, firm movement across the muscle fibres, not along them. It is used to help free sticky tissue after injury.
+**Simpler version (shown on "I don't understand").** A transverse friction is a small, deep movement across the fibres of a tendon or ligament. People have used it to loosen scar tissue, but research has not shown that it works.
 
 ### Timing, and when not to use it
 
-Transverse frictions are usually used once the early inflammation has settled, and their timing depends on the stage of healing. Using them too early can irritate the tissue again.
+Leave a new injury alone. The NHS advises against massage for the first couple of days after a sprain or strain, because it can add to the swelling.
 
-Avoid them over broken skin, a suspected fracture, or any area where a referral is needed first.
+Do not use frictions over broken, infected or diseased skin, inflamed joints such as in rheumatoid arthritis, bursitis, calcium deposits in soft tissue, or a trapped nerve such as in carpal tunnel syndrome.
 
-**Picture this.** Waiting for the paint to dry before you sand it. Sand too soon and you smudge the work.
+**Picture this.** A wet-paint sign on a bench. Come back when it has dried, and never sit on the bit marked broken.
 
-**Memory aid: Settle first, then rub.** Early inflammation first, friction later.
+**Memory aid: Skin, joints, sacs, nerves.** Check for skin problems, inflamed joints, bursitis and trapped nerves before you start.
 
 **On the couch.** Ask how the area felt after the last session, and whether the swelling has gone down.
 
-**Simpler version (shown on "I don't understand").** Transverse frictions are usually used after early inflammation has settled. Avoid them on broken skin, a suspected fracture, or where a referral is needed first.
+**Simpler version (shown on "I don't understand").** Do not massage a new injury for the first couple of days. Avoid frictions on bad skin, inflamed joints, bursitis or a trapped nerve.
 
 ### Knowledge check 27.3
 
@@ -165,81 +183,99 @@ Avoid them over broken skin, a suspected fracture, or any area where a referral 
 
 2. What are adhesions?
 
-   - A. Sticky bonds between tissues that form after injury (right answer)
+   - A. Bands of scar-like tissue that stick layers together (right answer)
    - B. Bones that have fused
    - C. Extra blood cells
    - D. Skin tags
 
-   Why: Adhesions are sticky bonds between tissues after injury. They are not fused bones, blood cells or skin tags.
+   Why: Adhesions are bands of tissue that make layers stick together. They are not bone, blood or skin growths.
 
 3. When should you avoid transverse frictions?
 
-   - A. Once early inflammation has settled
-   - B. Over broken skin (right answer)
-   - C. When the client is calm
-   - D. During a routine session with no injury
+   - A. On a long-standing tendon problem with healthy skin
+   - B. Over bursitis or a trapped nerve (right answer)
+   - C. When the client is relaxed
+   - D. When you have explained the limits of the evidence
 
-   Why: Broken skin is a reason to avoid them. Settled inflammation and calm clients are the usual time to use them, and routine sessions without injury are not the target.
+   Why: Bursitis and trapped nerves are both reasons to avoid frictions. A long-standing tendon problem is where they have traditionally been used.
 
-Sources: [Physiopedia, Friction Massage](https://www.physio-pedia.com/Friction_Massage); [OpenStax Anatomy and Physiology, 10.2 Skeletal Muscle](https://openstax.org/books/anatomy-and-physiology/pages/10-2-skeletal-muscle)
+4. What did the Cochrane review say about deep transverse friction for tendons?
 
-## Lesson 27.4: Connective tissue massage: slow work on the skin and fascia (about 20 minutes)
+   - A. It breaks down all adhesions
+   - B. There is not enough evidence to know whether it helps (right answer)
+   - C. It should replace exercise
+   - D. It works for everyone
 
-### Working on the layer under the skin
+   Why: Only two small trials were found, so the honest answer is that we do not know. The claim about breaking down adhesions is traditional and has not been proved.
 
-**Connective tissue massage** uses slow, gentle strokes on the skin and the layer just beneath it. The aim is to influence the connective tissue, and to help the skin and tissue glide more freely.
+Sources: [Physiopedia, Friction Massage](https://www.physio-pedia.com/Friction_Massage); [Deep transverse friction massage for tendinitis: Cochrane review, 2014](https://pmc.ncbi.nlm.nih.gov/articles/PMC7154576/); [NHS, Sprains and strains](https://www.nhs.uk/conditions/sprains-and-strains/)
 
-Module 10 covers the skin layers and fascia. Here you use that knowledge: the skin moves over the tissue below, and the strokes are slow enough for the tissue to respond.
+## Lesson 27.4: Connective tissue massage: hooking and pulling under the skin (about 20 minutes)
 
-**Picture this.** Smoothing a crumpled bedsheet with slow hands, letting each fold relax under your palms.
+### Hooking and pulling the tissue under the skin
 
-**Memory aid: Slow strokes, glide below.** Slow on the skin, and the tissue below starts to glide.
+**Connective tissue massage (CTM)** came from Germany, where it is called Bindegewebsmassage. It works on the skin and the tissue just beneath it. The therapist uses the bent middle finger to hook the tissue and make short and long pulling strokes.
 
-**On the couch.** Use a slow speed, and ask the client to say if it feels too deep or too quick. Note what changes in the skin’s glide.
+In the trials we read, the client sat upright, and treatment began at the base of the spine before moving up the back. The idea is that pulling on this layer triggers reflexes that affect blood flow and pain, even in other parts of the body. That remains a theory.
 
-**Simpler version (shown on "I don't understand").** Connective tissue massage uses slow, gentle strokes on the skin and the layer below. It aims to help the skin and tissue glide more freely.
+**Picture this.** Hooking a finger under the edge of a fitted sheet and pulling it, so a crease moves on the far side of the bed.
 
-### Where it fits, and what to watch for
+**Memory aid: Hook, pull, start low.** Hook with the middle finger, pull the tissue, and begin at the base of the spine.
 
-It suits clients who cannot tolerate deeper pressure, and it often fits well alongside other techniques. Check the skin first for any cuts, rashes or changes.
+**On the couch.** This is a hands-on skill, so learn it with your teacher before you use it. Warn the client that it feels like pulling and is not like an ordinary massage.
 
-Refer if the skin shows redness, heat or swelling that does not settle, or if the client has a skin condition you are unsure about.
+**Simpler version (shown on "I don't understand").** Connective tissue massage hooks and pulls the layer just under the skin with a bent finger. It often starts at the base of the spine.
 
-**Picture this.** A gentle tide washing over sand, slowly, and leaving the surface smoother each time.
+### What the evidence says, and what to check
+
+The research is small. In one trial of long-lasting low back pain, CTM and classical massage both helped by a similar amount. In a trial of 40 people with migraine, CTM did more for neck pain and disability, while manual lymphatic drainage did more for pain relief and well-being.
+
+Check the skin first for cuts, rashes, infection or anything you do not recognise. Do not treat over problem skin, or if the client has a fever or a suspected fracture.
+
+**Picture this.** Two different buses that arrive at the same stop. For back pain, CTM and classical massage did about equally well.
 
 **Memory aid: Check the skin first.** Look for cuts, rashes and changes before you begin.
 
-**On the couch.** Note the skin colour and temperature before and after. Changes in the skin are part of the record.
+**On the couch.** Note the skin colour before and after. Ask about conditions and medicines that affect the skin, and check with a GP if you are unsure.
 
-**Simpler version (shown on "I don't understand").** Check the skin before you start. Connective tissue massage suits people who prefer gentle work. Refer if the skin is red, hot or swollen and it does not settle.
+**Simpler version (shown on "I don't understand").** Small studies suggest it helps some people about as much as ordinary massage. Check the skin first, and do not treat over cuts, rashes or infection.
 
 ### Knowledge check 27.4
 
 1. What does connective tissue massage work on?
 
-   - A. The skin and the layer just beneath it (right answer)
-   - B. Only bones
-   - C. Only the blood
-   - D. Only the teeth
+   - A. The skin and the tissue just beneath it (right answer)
+   - B. The bones
+   - C. The deepest muscles only
+   - D. The joints only
 
-   Why: It works on the skin and the layer just beneath it. Bones, blood and teeth are not its target.
+   Why: It works on the skin and the tissue just under it. It does not press deep into muscle, and it does not move joints or bones.
 
-2. What is the feature of the strokes in connective tissue massage?
+2. Which stroke is typical of connective tissue massage?
 
-   - A. Fast and deep
-   - B. Slow and gentle (right answer)
-   - C. Hard and sharp
-   - D. Random and quick
+   - A. Fast chopping
+   - B. Hooking and pulling with a bent finger (right answer)
+   - C. Long gliding strokes with oil
+   - D. Kneading with both hands
 
-   Why: The strokes are slow and gentle, so the tissue can respond. Fast, deep or sharp strokes are not the method.
+   Why: The bent finger hooks the tissue and pulls. Chopping, gliding with oil and kneading all belong to classical massage.
 
-3. What should you check on the skin first?
+3. What should you check first?
 
-   - A. Cuts, rashes and changes (right answer)
+   - A. The skin, for cuts, rashes or infection (right answer)
    - B. The client’s shoe size
-   - C. The colour of their car
-   - D. Whether they have a pet
+   - C. Their grip strength
+   - D. Their balance
 
-   Why: Check for cuts, rashes and changes before you begin. The other options are not relevant to the skin check.
+   Why: The strokes pull directly on the skin, so it must be healthy. Grip strength and balance are useful in other assessments, but they do not tell you whether this is safe.
 
-Sources: [Physiopedia, Connective Tissue Massage](https://www.physio-pedia.com/Connective_Tissue_Massage); [OpenStax Anatomy and Physiology, 5.1 Layers of the Skin](https://openstax.org/books/anatomy-and-physiology/pages/5-1-layers-of-the-skin)
+4. For long-lasting low back pain, how did CTM compare with classical massage in a 2023 trial?
+
+   - A. CTM was far better
+   - B. The two were similar (right answer)
+   - C. CTM made people worse
+   - D. Only classical massage helped
+
+   Why: Both groups improved by a similar amount. It was one small trial, so it is a guide and not the final word.
+
+Sources: [Goats and Keir (1991), Connective tissue massage, British Journal of Sports Medicine](https://pmc.ncbi.nlm.nih.gov/articles/PMC1478845/); [Connective tissue massage and classical massage for chronic low back pain: trial, 2023](https://pmc.ncbi.nlm.nih.gov/articles/PMC10101266/); [Connective tissue massage and manual lymphatic drainage for migraine: trial, 2025](https://pmc.ncbi.nlm.nih.gov/articles/PMC12520417/); [OpenStax Anatomy and Physiology, 5.1 Layers of the Skin](https://openstax.org/books/anatomy-and-physiology/pages/5-1-layers-of-the-skin)

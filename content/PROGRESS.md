@@ -97,6 +97,35 @@ Share this page with the teacher. Status key: done, in progress, next, not start
 | 22 | Functional movements (content/lessons/module-22-functional-movements.md) | written, waiting for B3x's review (29 Dec 2026) | not yet taken |
 | 22.1 | Movement groups: hips and legs | written | in app |
 | 22.2 | Movement groups: trunk and arms | written | in app |
+| 23 | Palpation and special tests (content/lessons/module-23-palpation-and-special-tests.md) | facts checked, waiting for B3x's review (30 Dec 2026) | not yet taken |
+| 23.1 | Palpation | facts checked | not yet taken |
+| 23.2 | Nerve tension tests | facts checked | not yet taken |
+| 23.3 | Muscle and joint tests | facts checked | not yet taken |
+| 24 | Spinal and pelvic-hip conditions (content/lessons/module-24-spinal-and-pelvic-hip-conditions.md) | facts checked, waiting for B3x's review (30 Dec 2026) | not yet taken |
+| 24.1 | Disc herniation | facts checked | not yet taken |
+| 24.2 | Whiplash | facts checked | not yet taken |
+| 24.3 | Lower cross pattern | facts checked | not yet taken |
+| 24.4 | Sciatic irritation | facts checked | not yet taken |
+| 25 | Shoulder, elbow, wrist and hand conditions (content/lessons/module-25-shoulder-elbow-wrist-hand-conditions.md) | facts checked, waiting for B3x's review (30 Dec 2026) | not yet taken |
+| 25.1 | Shoulder impingement | facts checked | not yet taken |
+| 25.2 | Frozen shoulder | facts checked | not yet taken |
+| 25.3 | Tennis elbow | facts checked | not yet taken |
+| 25.4 | Carpal tunnel | facts checked | not yet taken |
+| 26 | Knee and ankle conditions (content/lessons/module-26-knee-and-ankle-conditions.md) | facts checked, waiting for B3x's review (30 Dec 2026) | not yet taken |
+| 26.1 | Patellofemoral pain | facts checked | not yet taken |
+| 26.2 | Iliotibial band | facts checked | not yet taken |
+| 26.3 | Plantar fascia | facts checked | not yet taken |
+| 26.4 | Ankle and foot | facts checked | not yet taken |
+| 27 | Soft tissue techniques (content/lessons/module-27-soft-tissue-techniques.md) | facts checked, waiting for B3x's review (30 Dec 2026) | not yet taken |
+| 27.1 | Trigger point theory | facts checked | not yet taken |
+| 27.2 | Positional Release | facts checked | not yet taken |
+| 27.3 | Transverse frictions | facts checked | not yet taken |
+| 27.4 | Connective tissue massage | facts checked | not yet taken |
+| 28 | Corrective exercise (content/lessons/module-28-corrective-exercise.md) | facts checked, waiting for B3x's review (30 Dec 2026) | not yet taken |
+| 28.1 | Principles | facts checked | not yet taken |
+| 28.2 | Spine and hip | facts checked | not yet taken |
+| 28.3 | Shoulder and knee | facts checked | not yet taken |
+| 28.4 | Ankle, elbow, wrist and hand | facts checked | not yet taken |
 
 ## Notes for the teacher
 
@@ -115,38 +144,3 @@ Share this page with the teacher. Status key: done, in progress, next, not start
 - Module 20 memory aids: destination before route; SMART hits the bullseye; before the race, short and pacey; after the race is massage's place; wet concrete, keep off; recalculating (assess, plan, treat, review).
 - Module 21 memory aids: the VIC stool (voluntary, informed, capacity); health notes get the gold lock; red couch, red patch, amber (contraindications); don't shake the pipe (DVT); know your map, use the signposts; story, test, flags, stage, plan; long trip, one hot calf, hands off (DVT case); arc means cuff, fever, fall or chest means refer (shoulder case).
 - Module 22 memory aids: Queens Get Seats (squat); Hinge Every Gate (forward fold); front leg fights, back hip unfolds (lunge); hip holds, ankle wobbles (one-leg stand); the floor gets PATS (push); lift and swivel, lats let go (reach); same side inside, other side outside (twist); back works, front unrolls (backbend).
-| 23 | Palpation and special tests (content/lessons/module-23-palpation-and-special-tests.md) | drafted, facts not yet checked (29 Dec 2026) | not yet taken |
-| 24 | Spinal and pelvic-hip conditions (content/lessons/module-24-spinal-and-pelvic-hip-conditions.md) | drafted, facts not yet checked (29 Dec 2026) | not yet taken |
-| 25 | Shoulder, elbow, wrist and hand conditions (content/lessons/module-25-shoulder-elbow-wrist-hand-conditions.md) | drafted, facts not yet checked (29 Dec 2026) | not yet taken |
-| 26 | Knee and ankle conditions (content/lessons/module-26-knee-and-ankle-conditions.md) | drafted, facts not yet checked (29 Dec 2026) | not yet taken |
-| 27 | Soft tissue techniques (content/lessons/module-27-soft-tissue-techniques.md) | drafted, facts not yet checked (29 Dec 2026) | not yet taken |
-| 28 | Corrective exercise (content/lessons/module-28-corrective-exercise.md) | drafted, facts not yet checked (29 Dec 2026) | not yet taken |
-| 23 | Palpation and special tests | drafted, facts not yet checked (29 Dec 2026) | not yet taken |
-| 23.1 | Palpation | drafted | not yet taken |
-| 23.2 | Nerve tension tests | drafted | not yet taken |
-| 23.3 | Muscle and joint tests | drafted | not yet taken |
-| 24 | Spinal and pelvic-hip conditions | drafted, facts not yet checked (29 Dec 2026) | not yet taken |
-| 24.1 | Disc herniation | drafted | not yet taken |
-| 24.2 | Whiplash | drafted | not yet taken |
-| 24.3 | Lower cross pattern | drafted | not yet taken |
-| 24.4 | Sciatic irritation | drafted | not yet taken |
-| 25 | Shoulder, elbow, wrist and hand conditions | drafted, facts not yet checked (29 Dec 2026) | not yet taken |
-| 25.1 | Shoulder impingement | drafted | not yet taken |
-| 25.2 | Frozen shoulder | drafted | not yet taken |
-| 25.3 | Tennis elbow | drafted | not yet taken |
-| 25.4 | Carpal tunnel | drafted | not yet taken |
-| 26 | Knee and ankle conditions | drafted, facts not yet checked (29 Dec 2026) | not yet taken |
-| 26.1 | Patellofemoral pain | drafted | not yet taken |
-| 26.2 | Iliotibial band | drafted | not yet taken |
-| 26.3 | Plantar fascia | drafted | not yet taken |
-| 26.4 | Ankle and foot | drafted | not yet taken |
-| 27 | Soft tissue techniques | drafted, facts not yet checked (29 Dec 2026) | not yet taken |
-| 27.1 | Trigger point theory | drafted | not yet taken |
-| 27.2 | Positional Release | drafted | not yet taken |
-| 27.3 | Transverse frictions | drafted | not yet taken |
-| 27.4 | Connective tissue massage | drafted | not yet taken |
-| 28 | Corrective exercise | drafted, facts not yet checked (29 Dec 2026) | not yet taken |
-| 28.1 | Principles | drafted | not yet taken |
-| 28.2 | Spine and hip | drafted | not yet taken |
-| 28.3 | Shoulder and knee | drafted | not yet taken |
-| 28.4 | Ankle, elbow, wrist and hand | drafted | not yet taken |

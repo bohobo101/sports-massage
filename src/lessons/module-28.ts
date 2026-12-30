@@ -1,15 +1,27 @@
 import type { Lesson } from './types';
 
 /**
- * Module 28: Corrective exercise prescription. Drafted 29 Dec 2026 from the Level 4 learner manual's topics (Unit 3),
- * written in our own words, building on Module 22. Facts are NOT yet checked against the sources below: reviewed is false until Claude checks each one.
- * Note: prescribing exercise is in scope for B3x's qualification (B3x, 29 Dec 2026), and the teacher's spec still needs checking.
+ * Module 28: Corrective exercise.
+ * Topics from the Level 4 learner manual, written in our own words. Facts checked by Claude against the sources below on 30 Dec 2026.
+ * Claims with no source found were removed or are worded as practice advice.
+ * Prescribing exercise is in scope for the qualification (B3x, 29 Dec 2026).
  */
-const PRESCRIBE = { title: 'Physiopedia, Exercise Prescription', url: 'https://www.physio-pedia.com/Exercise_Prescription' };
-const CORE = { title: 'Physiopedia, Core Stability', url: 'https://www.physio-pedia.com/Core_Stability' };
-const OPENSTAX_BACK = { title: 'OpenStax Anatomy and Physiology, 11.3 Axial Muscles of the Head, Neck, and Back', url: 'https://openstax.org/books/anatomy-and-physiology/pages/11-3-axial-muscles-of-the-head-neck-and-back' };
-const OPENSTAX_ARM = { title: 'OpenStax Anatomy and Physiology, 11.5 Muscles of the Pectoral Girdle and Upper Limbs', url: 'https://openstax.org/books/anatomy-and-physiology/pages/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs' };
-const OPENSTAX_LEG = { title: 'OpenStax Anatomy and Physiology, 11.6 Appendicular Muscles of the Pelvic Girdle and Lower Limbs', url: 'https://openstax.org/books/anatomy-and-physiology/pages/11-6-appendicular-muscles-of-the-pelvic-girdle-and-lower-limbs' };
+const AAOS_SPINE = { title: 'American Academy of Orthopaedic Surgeons, Spine conditioning program', url: 'https://orthoinfo.aaos.org/en/recovery/spine-conditioning-program/' };
+const AAOS_HIP = { title: 'American Academy of Orthopaedic Surgeons, Hip conditioning program', url: 'https://orthoinfo.aaos.org/en/recovery/hip-conditioning-program/' };
+const AAOS_SHOULDER = { title: 'American Academy of Orthopaedic Surgeons, Rotator cuff and shoulder conditioning program', url: 'https://orthoinfo.aaos.org/en/recovery/rotator-cuff-and-shoulder-conditioning-program/' };
+const AAOS_KNEE = { title: 'American Academy of Orthopaedic Surgeons, Knee conditioning program', url: 'https://orthoinfo.aaos.org/en/recovery/knee-conditioning-program/' };
+const AAOS_FOOT = { title: 'American Academy of Orthopaedic Surgeons, Foot and ankle conditioning program', url: 'https://orthoinfo.aaos.org/en/recovery/foot-and-ankle-conditioning-program/' };
+const HENRY = { title: 'Henry and others (1999), Effect of number of home exercises on compliance and performance in adults over 65 (PubMed)', url: 'https://pubmed.ncbi.nlm.nih.gov/10078770/' };
+const COCHRANE_MCE = { title: 'Motor control exercise for chronic low back pain: Cochrane review, 2016 (PubMed)', url: 'https://pubmed.ncbi.nlm.nih.gov/26742533/' };
+const NHS_DISC = { title: 'NHS, Slipped disc', url: 'https://www.nhs.uk/conditions/slipped-disc/' };
+const HIP_STRETCH = { title: 'Stretching the hip flexors and performance: systematic review, 2021', url: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC7922112/' };
+const NHS_IMPINGE = { title: 'NHS, Shoulder impingement', url: 'https://www.nhs.uk/conditions/shoulder-impingement-syndrome/' };
+const COCHRANE_PFPS = { title: 'Exercise for treating patellofemoral pain syndrome: Cochrane review, 2015 (PubMed)', url: 'https://pubmed.ncbi.nlm.nih.gov/25603546/' };
+const AAOS_PFPS = { title: 'American Academy of Orthopaedic Surgeons, Patellofemoral pain syndrome', url: 'https://orthoinfo.aaos.org/en/diseases--conditions/patellofemoral-pain-syndrome/' };
+const AAOS_ANKLE = { title: 'American Academy of Orthopaedic Surgeons, Sprained ankle', url: 'https://orthoinfo.aaos.org/en/diseases--conditions/sprained-ankle/' };
+const BALANCE = { title: 'Bracing and balance training for ankle sprains in athletes: systematic review, 2018', url: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC6044595/' };
+const AAOS_TENNIS = { title: 'American Academy of Orthopaedic Surgeons, Tennis elbow', url: 'https://orthoinfo.aaos.org/en/diseases--conditions/tennis-elbow-lateral-epicondylitis/' };
+const NHS_CARPAL = { title: 'NHS, Carpal tunnel syndrome', url: 'https://www.nhs.uk/conditions/carpal-tunnel-syndrome/' };
 
 export const MODULE_28_LESSONS: Lesson[] = [
   {
@@ -18,18 +30,18 @@ export const MODULE_28_LESSONS: Lesson[] = [
     code: '28.1',
     title: 'Corrective exercise: the principles',
     minutes: 20,
-    reviewed: false,
-    sources: [PRESCRIBE, CORE],
+    reviewed: true,
+    sources: [AAOS_SPINE, HENRY],
     sections: [
       {
         id: 'm28-l1-what',
         heading: 'What a corrective exercise is for',
         paragraphs: [
-          'A **corrective exercise** is a simple, planned movement the client does between sessions to support the treatment. It aims to restore movement, build strength where it is weak, and help the client keep the gains.',
-          'It is not a workout. It starts small, uses movement the client can manage, and builds slowly as the pain allows. You choose it from what you found in the assessment in Modules 18 and 23.',
+          'A **corrective exercise** is a simple, planned movement the client does between sessions to support the treatment. Strengthening helps to support a joint, and stretching helps to keep its range of movement.',
+          'It is not a workout. It starts small, uses movement the client can manage, and builds slowly. You choose it from what you found in the assessment in Modules 18 and 23.',
         ],
-        picture: 'A personal trainer who only handles one small weight at a time, and who knows exactly which muscle they are building next.',
-        memoryAid: { title: 'Small, planned, pain-aware', text: 'Start small, plan each step, stop when the pain says so.' },
+        picture: 'Watering a plant a little and often. One big bucket on Sunday does not do the same job.',
+        memoryAid: { title: 'Small, planned, comfortable', text: 'Start small, plan each step, and keep it free of pain.' },
         onTheCouch: 'Ask the client to show you the exercise before they go home. Check the form, and note how many reps and how often.',
         simpler: 'A corrective exercise is a small, planned movement the client does between sessions. It helps movement and strength come back. It starts small and grows slowly.',
       },
@@ -37,13 +49,13 @@ export const MODULE_28_LESSONS: Lesson[] = [
         id: 'm28-l1-rules',
         heading: 'Three rules before any prescription',
         paragraphs: [
-          'First, **check safety**: no exercise over a suspected fracture, a clot, or any red flag from earlier modules. Second, **match the stage**: pain-free range comes before load. Third, **teach and review**: the client does it with you first, and you check it at the next session.',
-          'Write each exercise in plain words, with the number of sets, reps, and what the client should feel. Keep it to two or three exercises at a time.',
+          'Start by **checking safety**: give no exercise if there is a red flag from earlier modules. Next, **warm up**, with five to ten minutes of easy movement such as walking. Then **show and watch**: the client does it with you, and you check it again next time.',
+          'Exercise should not hurt. Keep the list short. In a small study of adults over 65, people given two exercises did them better than people given eight. Write down the sets, the repetitions, how often, and where the client should feel it.',
         ],
-        picture: 'A recipe card with three steps: check it is safe, cook at the right heat, taste and adjust.',
-        memoryAid: { title: 'Safe, stage, show', text: 'Check safety, match the stage, show it and review it.' },
-        onTheCouch: 'Write the exercise on a card, and send a copy home with the client. A list of two or three is easier to follow than ten.',
-        simpler: 'Before you prescribe, check it is safe, match it to how the client is healing, and show it to them. Keep the list short and write it down.',
+        picture: 'A shopping list. Two items and you remember both. Eight items and you come home without the milk.',
+        memoryAid: { title: 'Safe, warm, show', text: 'Check it is safe, warm up, then show it and watch it.' },
+        onTheCouch: 'Ask the client to teach the exercise back to you before they leave. If they can teach it, they can do it at home.',
+        simpler: 'Check it is safe, warm up, and watch the client do it. Give only a few exercises and write them down. Exercise should not hurt.',
       },
     ],
     questions: [
@@ -56,17 +68,24 @@ export const MODULE_28_LESSONS: Lesson[] = [
       },
       {
         id: 'm28-q1-2',
-        prompt: 'Which comes first when building a corrective exercise?',
-        options: ['Heavy loading', 'Pain-free range', 'Maximum reps', 'Speed'],
+        prompt: 'What should come before the exercises themselves?',
+        options: ['Heavy loading', 'Five to ten minutes of easy movement to warm up', 'Maximum repetitions', 'A long static hold until it hurts'],
         answer: 1,
-        explanation: 'Pain-free range comes first, then load. Heavy loading, maximum reps and speed come later, if at all.',
+        explanation: 'Warm up with something easy, such as walking. Heavy loading and maximum repetitions are not a starting point, and exercise should not hurt.',
       },
       {
         id: 'm28-q1-3',
-        prompt: 'What is a sensible limit for the number of exercises at once?',
-        options: ['Ten or more', 'Two or three', 'One hundred', 'As many as the client likes'],
+        prompt: 'In a small study of adults over 65, who performed their exercises best?',
+        options: ['People given two', 'People given eight', 'People given none', 'There was no difference between any groups'],
+        answer: 0,
+        explanation: 'People given two exercises did them better than those given eight. More can look more thorough, but a short list is easier to do well.',
+      },
+      {
+        id: 'm28-q1-4',
+        prompt: 'The client says the exercise hurts. What do you do?',
+        options: ['Tell them to push through', 'Stop, and make it easier or change it', 'Double the repetitions', 'Ignore it, because pain means it is working'],
         answer: 1,
-        explanation: 'Two or three is manageable and easy to follow. Ten or more and unlimited lists overwhelm the client.',
+        explanation: 'These exercises should not hurt, so stop and adapt. “No pain, no gain” is a tempting idea, but it does not apply here.',
       },
     ],
   },
@@ -76,41 +95,41 @@ export const MODULE_28_LESSONS: Lesson[] = [
     code: '28.2',
     title: 'Corrective exercise for the spine and hip',
     minutes: 20,
-    reviewed: false,
-    sources: [CORE, OPENSTAX_BACK, OPENSTAX_LEG],
+    reviewed: true,
+    sources: [AAOS_SPINE, AAOS_HIP, COCHRANE_MCE, NHS_DISC, HIP_STRETCH],
     sections: [
       {
         id: 'm28-l2-spine',
-        heading: 'Spine: steady the trunk, then move it',
+        heading: 'Spine: pick something the client will do',
         paragraphs: [
-          'For the spine, start with **trunk stability**: small, controlled work for the deep abdominals and the muscles around the spine. Module 11 has the spine muscles, and Module 22 has the plank and bird-dog patterns.',
-          'Move on to controlled movement once the client can hold a steady trunk. Keep the range within what is comfortable, and stop if the pain spreads or brings new symptoms.',
+          '**Bird dog** and **plank** are two common choices. Bird dog, on hands and knees with the opposite arm and leg reaching out, works the back extensors and gluteal muscles. Plank also works the abdominals. Module 22 has more on Plank.',
+          'You may hear that everyone with back pain needs special core exercises. A Cochrane review found that they are about as good as other kinds of exercise, so choose what the client likes, can do safely and will keep up. Stop if pain spreads or new symptoms appear.',
         ],
-        picture: 'A ship with a steady keel. Build the keel first, and then the ship can sail without rolling.',
-        memoryAid: { title: 'Keel first, then sail', text: 'Stable trunk first, then controlled movement.' },
-        onTheCouch: 'Ask the client to hold a plank-style position for a few seconds, then describe what they felt. Note the time and how it changed.',
-        simpler: 'For the back, start by training a steady trunk with small, controlled exercises. Add movement once it feels steady, and stop if pain spreads.',
+        picture: 'A dog pointing at a bird: one paw forward, the opposite back leg stretched out behind, perfectly still.',
+        memoryAid: { title: 'The best one is the one they do', text: 'No exercise type is clearly better for long-lasting back pain, so pick one that will get done.' },
+        onTheCouch: 'Start with a few seconds in bird dog and watch for wobbling or a sagging back. Make it easier by moving only the leg.',
+        simpler: 'Bird dog and plank both work the back and trunk. No type of exercise is clearly best for back pain, so choose one the client likes and will keep doing.',
       },
       {
         id: 'm28-l2-hip',
-        heading: 'Hip: strengthen the side, stretch the front',
+        heading: 'Hip: strengthen the side, stretch the front gently',
         paragraphs: [
-          'For the hip, a common plan is to strengthen the gluteal muscles, especially gluteus medius, and stretch the hip flexors gently. Module 13 has the hip muscles, and Module 22 has the one-leg stand.',
-          'A side step with a band, and a gentle hip flexor stretch, are simple starting points. Keep the pelvis level, and avoid forcing the stretch.',
+          '**Hip abduction**, which means lifting the leg out to the side, works gluteus medius and the other muscles on the outside of the hip. The client can do it lying on their side. Add a small weight only when it becomes easy.',
+          'If the front of the hip feels tight, add a short, gentle hip flexor stretch. In a review of studies, stretches of 30 to 90 seconds did not reduce performance, while very long ones reduced it very slightly. Keep the pelvis steady in both exercises.',
         ],
-        picture: 'A lamp with a short cord that you move carefully, keeping the base level so it does not tip over.',
-        memoryAid: { title: 'Side step strong, front stretch gentle', text: 'Strengthen the side and stretch the front, without tipping the pelvis.' },
-        onTheCouch: 'Watch the pelvis during the side step. If it tips, the client needs a smaller range or a simpler version.',
-        simpler: 'For the hip, strengthen the muscles on the side of the hip and gently stretch the front. Keep the pelvis level, and never force the stretch.',
+        picture: 'A drawbridge, lifting slowly and lowering slowly, while the castle stays still.',
+        memoryAid: { title: 'Lift the bridge, still the castle', text: 'The leg moves and the pelvis stays put.' },
+        onTheCouch: 'Put the client’s hand on their own hip bone so they can feel whether the pelvis rolls. If it does, make the lift smaller.',
+        simpler: 'Lift the leg out to the side to strengthen the outside of the hip. Stretch the front of the hip gently and briefly. Keep the pelvis still.',
       },
     ],
     questions: [
       {
         id: 'm28-q2-1',
-        prompt: 'For the spine, what should come first?',
-        options: ['Heavy lifting', 'Trunk stability', 'Fast twisting', 'Deep back bends'],
+        prompt: 'Which exercise type is clearly best for long-lasting low back pain?',
+        options: ['Core stability exercises', 'None is clearly better, so choose what suits the client', 'Heavy lifting', 'Bed rest'],
         answer: 1,
-        explanation: 'A steady trunk comes first. Heavy lifting, fast twisting and deep back bends are not the starting point.',
+        explanation: 'A Cochrane review found that core-style exercise gives similar results to other exercise. It is a fine choice, but it is not special, and bed rest is not advised.',
       },
       {
         id: 'm28-q2-2',
@@ -121,10 +140,17 @@ export const MODULE_28_LESSONS: Lesson[] = [
       },
       {
         id: 'm28-q2-3',
-        prompt: 'During a side step, the client’s pelvis tips. What should you do?',
-        options: ['Carry on at the same range', 'Use a smaller range or a simpler version', 'Ask them to push through', 'Stop the session'],
+        prompt: 'During a side leg lift, the client’s pelvis rolls backwards. What should you do?',
+        options: ['Add a weight', 'Make the lift smaller', 'Ask them to push through', 'Speed it up'],
         answer: 1,
-        explanation: 'A smaller range or simpler version keeps the pelvis level. Pushing through risks harm, and stopping the whole session is not needed.',
+        explanation: 'A smaller lift lets the client keep the pelvis still, so the right muscles work. Extra weight or speed would make the control harder.',
+      },
+      {
+        id: 'm28-q2-4',
+        prompt: 'Which muscles does bird dog mainly work?',
+        options: ['Back extensors and gluteal muscles', 'Biceps and triceps', 'Calf muscles', 'Neck flexors'],
+        answer: 0,
+        explanation: 'Bird dog works the muscles along the back and the buttocks. The arm reaches out, but the biceps and triceps are not the main target.',
       },
     ],
   },
@@ -134,41 +160,41 @@ export const MODULE_28_LESSONS: Lesson[] = [
     code: '28.3',
     title: 'Corrective exercise for the shoulder and knee',
     minutes: 20,
-    reviewed: false,
-    sources: [OPENSTAX_ARM, OPENSTAX_LEG, PRESCRIBE],
+    reviewed: true,
+    sources: [AAOS_SHOULDER, NHS_IMPINGE, AAOS_KNEE, AAOS_PFPS, COCHRANE_PFPS],
     sections: [
       {
         id: 'm28-l3-shoulder',
-        heading: 'Shoulder: control first, then load',
+        heading: 'Shoulder: swing first, then strengthen',
         paragraphs: [
-          'For the shoulder, start with **controlled range** and gentle rotator cuff work, then add strength as the pain allows. Module 22 has the push and reach patterns, and Module 25 has the rotator cuff.',
-          'Keep the arm below the painful arc at first, and build up towards overhead as the client gains comfort and control. Stop if the shoulder feels unstable or catches.',
+          'The **pendulum** is a gentle place to start. The client leans forwards with one hand on a table, lets the sore arm hang, and swings it lightly forwards and back, side to side, and in circles.',
+          'Next come stretches and strengthening for the rotator cuff and the muscles around the shoulder blade, all without pain. Keep the shoulder moving, but cut down on repeated overhead work while it is irritated.',
         ],
-        picture: 'A kite on a short string. Learn to hold it steady close to you, before you let it fly high.',
-        memoryAid: { title: 'Short string, then high flight', text: 'Control close to the body first, then build height.' },
-        onTheCouch: 'Note the angle where the arm starts to catch, and check it again at each session.',
-        simpler: 'For the shoulder, start with small, controlled movements below the painful point. Build up to higher movement as it gets easier, and stop if it catches.',
+        picture: 'A grandfather clock. The body is the case, standing still, and the arm is the pendulum, swinging with no effort.',
+        memoryAid: { title: 'Swing, stretch, strengthen', text: 'Gentle swings to begin with, then stretches, then strength.' },
+        onTheCouch: 'Check that the client’s back is not rounded, their knees are not locked, and the arm hangs freely. The swing should look lazy.',
+        simpler: 'Start with gentle pendulum swings, letting the arm hang and sway. Then add stretches and strengthening that do not hurt. Go easy on overhead work for now.',
       },
       {
         id: 'm28-l3-knee',
-        heading: 'Knee: quads and hips, in a safe range',
+        heading: 'Knee: half squats and hips',
         paragraphs: [
-          'For the knee, common work includes gentle quadriceps strengthening and hip strengthening, within a pain-free range. Module 14 has the knee muscles, and Module 26 has the kneecap and band.',
-          'Start with short-range movements, and increase the range as the knee tolerates it. Avoid deep squats if the knee is painful on stairs or sitting.',
+          'A **half squat** works the quadriceps, gluteals and hamstrings. The client lowers the hips by about 25 cm, as if sitting into a chair, with the weight in the heels, then stands up. A chair back or wall helps with balance.',
+          'Add hip abduction from Lesson 28.2, because hip and knee exercises together may help kneecap pain more than knee exercises alone. Squatting can bring on kneecap pain, so use a smaller range, or a different exercise, if it hurts.',
         ],
-        picture: 'A see-saw with a small weight at one end. Start with a short, steady swing and lengthen it only when the balance feels safe.',
-        memoryAid: { title: 'Short range, then wider', text: 'Start short, lengthen the range when the knee is ready.' },
-        onTheCouch: 'Ask the client to show you their usual stairs or sit-to-stand. Use the same movement to check progress.',
-        simpler: 'For the knee, strengthen the thigh and hip muscles in a small, safe range. Increase the range slowly, and avoid deep squats if stairs hurt.',
+        picture: 'Lowering yourself on to a cold toilet seat. Slowly, with control, and ready to stand straight back up.',
+        memoryAid: { title: 'Hover over the chair', text: 'Go down as if to sit, stop well before a full squat, and stand up through the heels.' },
+        onTheCouch: 'Watch from the front and the side. If it hurts, try a smaller range before you give up on the exercise.',
+        simpler: 'A half squat strengthens the thighs and buttocks. Lower a little, as if sitting on a chair, then stand. Make it smaller if it hurts, and strengthen the hips too.',
       },
     ],
     questions: [
       {
         id: 'm28-q3-1',
-        prompt: 'For a painful shoulder, where should controlled work start?',
-        options: ['Above the painful arc, at full speed', 'Below the painful point, with small movements', 'Only with weights', 'Only while lying in bed'],
+        prompt: 'Which is a gentle way to start shoulder exercise?',
+        options: ['Overhead press with weights', 'Pendulum swings', 'Pull-ups', 'Throwing a ball hard'],
         answer: 1,
-        explanation: 'Starting below the painful point with small controlled movements is safer. Full speed, heavy weights and bed rest are not the right start.',
+        explanation: 'Pendulum swings let the arm hang and move without much effort. The others load the shoulder heavily or work overhead, which can irritate it.',
       },
       {
         id: 'm28-q3-2',
@@ -179,10 +205,17 @@ export const MODULE_28_LESSONS: Lesson[] = [
       },
       {
         id: 'm28-q3-3',
-        prompt: 'When is it sensible to avoid deep squats for a knee?',
-        options: ['When the knee is painful on stairs or sitting', 'Never', 'Only on Tuesdays', 'When the client is young'],
+        prompt: 'A half squat brings on kneecap pain. What do you try?',
+        options: ['A deeper squat', 'A smaller range, or a different exercise', 'More repetitions', 'A heavier weight'],
+        answer: 1,
+        explanation: 'Squatting can bring on kneecap pain, so reduce the range or change the exercise. Going deeper, heavier or longer adds more of what is causing the pain.',
+      },
+      {
+        id: 'm28-q3-4',
+        prompt: 'Why add hip exercises for kneecap pain?',
+        options: ['They may help more than knee exercises alone', 'They replace the need for assessment', 'They straighten the kneecap at once', 'The knee has no muscles'],
         answer: 0,
-        explanation: 'Pain on stairs or sitting is a reason to keep the range short. The other options are not reasons.',
+        explanation: 'Hip and knee exercises together may reduce pain more than knee work alone. The evidence is low quality, and nothing changes the kneecap at once.',
       },
     ],
   },
@@ -192,32 +225,32 @@ export const MODULE_28_LESSONS: Lesson[] = [
     code: '28.4',
     title: 'Corrective exercise for the ankle, elbow, wrist and hand',
     minutes: 20,
-    reviewed: false,
-    sources: [OPENSTAX_LEG, OPENSTAX_ARM, PRESCRIBE],
+    reviewed: true,
+    sources: [AAOS_FOOT, AAOS_ANKLE, BALANCE, AAOS_TENNIS, NHS_CARPAL],
     sections: [
       {
         id: 'm28-l4-ankle',
-        heading: 'Ankle: balance and gentle loading',
+        heading: 'Ankle: balance and heel raises',
         paragraphs: [
-          'For the ankle and foot, a common plan is gentle balance work, calf strengthening within a pain-free range, and mobility for the ankle joint. Module 22 has the one-leg stand, and Module 26 has the ankle and foot.',
-          'Start with support, such as holding a wall, and remove the support as the client gains control.',
+          'Balance training matters after a sprain, because poor balance often leads to another one. Start by standing on one leg next to a wall. When that is steady, take the support away, and later try it with the eyes closed. In athletes, balance training cut the risk of a sprain by almost half.',
+          '**Heel raises** strengthen the calf. Begin on both feet with a hand on a chair, and move to one foot as strength improves.',
         ],
         picture: 'A tightrope walker with a pole. Use the pole at first, then put it down.',
-        memoryAid: { title: 'Support first, then let go', text: 'Hold support at the start, and remove it as balance grows.' },
+        memoryAid: { title: 'Wall, no wall, eyes closed', text: 'Three steps for balance: with support, without support, then without looking.' },
         onTheCouch: 'Note how long the client can balance on each leg, and compare the two sides at each session.',
-        simpler: 'For the ankle, practise balance while holding something, then gently strengthen the calf. Let go of the support when you feel steady.',
+        simpler: 'Practise standing on one leg, with a wall nearby at the start. Add heel raises on both feet, then on one. Good balance helps to prevent another sprain.',
       },
       {
         id: 'm28-l4-arm',
-        heading: 'Elbow, wrist and hand: load and grip',
+        heading: 'Elbow, wrist and hand',
         paragraphs: [
-          'For the elbow, wrist and hand, the focus is often on managing load, gentle strengthening of the forearm and wrist, and grip work when the client is ready. Module 25 has tennis elbow and carpal tunnel.',
-          'Keep the wrist in a comfortable position, and build up grip strength slowly. Stop if numbness, tingling or sharp pain appears.',
+          'For tennis elbow, exercises that strengthen the forearm muscles can help, once the client has cut down on what makes it worse. Build up slowly over weeks.',
+          'For carpal tunnel syndrome, there is a small amount of evidence that hand exercises ease the symptoms. A night splint and less forceful gripping come first. Stop any hand exercise that brings on numbness, tingling or sharp pain.',
         ],
-        picture: 'Holding a cup with a full handle, gently at first, then with a little more weight as the hand gets stronger.',
-        memoryAid: { title: 'Grip gently, build slowly', text: 'A comfortable grip, then a little more load each week.' },
+        picture: 'Learning a scale on the piano. Slow, light and regular beats loud and once a month.',
+        memoryAid: { title: 'Less strain, then more strength', text: 'Cut the irritation down, then build the muscle up.' },
         onTheCouch: 'Ask the client to show you how they grip a bag or a phone. Change one habit at a time.',
-        simpler: 'For the elbow, wrist and hand, manage the load and gently build up the forearm and grip. Stop if there is numbness, tingling or sharp pain.',
+        simpler: 'For tennis elbow, ease the load and then strengthen the forearm. For carpal tunnel, hand exercises may help a little. Stop if there is numbness, tingling or sharp pain.',
       },
     ],
     questions: [
@@ -230,10 +263,10 @@ export const MODULE_28_LESSONS: Lesson[] = [
       },
       {
         id: 'm28-q4-2',
-        prompt: 'For the elbow and wrist, what is the main focus in the early stages?',
-        options: ['Maximum grip strength straight away', 'Managing load and gentle strengthening', 'Ignoring the load', 'Cracking the wrist'],
+        prompt: 'For carpal tunnel syndrome, how strong is the evidence for hand exercises?',
+        options: ['Very strong', 'There is a small amount', 'They always make it worse', 'They replace a night splint'],
         answer: 1,
-        explanation: 'Managing load and gentle strengthening come first. Maximum grip straight away, ignoring load and cracking the wrist are not the plan.',
+        explanation: 'The NHS says there is a small amount of evidence. They can be tried alongside a night splint, but they do not replace it.',
       },
       {
         id: 'm28-q4-3',
@@ -241,6 +274,13 @@ export const MODULE_28_LESSONS: Lesson[] = [
         options: ['When they feel a comfortable stretch', 'When numbness, tingling or sharp pain appears', 'Never', 'When they feel bored'],
         answer: 1,
         explanation: 'Numbness, tingling or sharp pain are reasons to stop. A comfortable stretch and boredom are not reasons to stop.',
+      },
+      {
+        id: 'm28-q4-4',
+        prompt: 'What did research in athletes find about balance training?',
+        options: ['It cut the risk of ankle sprains by almost half', 'It caused more sprains', 'It only helps swimmers', 'It made no difference'],
+        answer: 0,
+        explanation: 'A review found that balance training reduced the risk by 46 per cent. It is simple, needs no equipment, and suits almost anyone who can stand safely.',
       },
     ],
   },
