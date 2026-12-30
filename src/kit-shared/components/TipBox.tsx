@@ -21,7 +21,7 @@ export default function TipBox({ photoSrc }: { photoSrc: string }) {
             <p>{WORDING.footer}</p>
           </div>
         </div>
-        <KofiLink spot="footer" look="outline" label={WORDING.footerLink} />
+        <KofiLink spot="footer" look="filled" label={WORDING.footerLink} />
         <svg className="kofi-wave kofi-wave-bottom" viewBox="0 0 390 14" preserveAspectRatio="none" aria-hidden="true"><path d={WAVE} /></svg>
       </div>
     </section>
