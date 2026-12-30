@@ -1,6 +1,6 @@
 ---
 course: Sports Massage Anatomy and Physiology (Level 4 study plan)
-status: all 22 modules in the app (71 lessons), updated 29 Dec 2026; teacher check pending
+status: all 28 modules in the app, updated 29 Dec 2026; modules 23 to 28 drafted and not yet fact-checked; teacher check pending
 reviewed: false
 ---
 
@@ -73,6 +73,19 @@ Module 5 became the muscular system map, so the nervous system moved to Module 6
 |---|---|---|---|
 | 21 | Case studies and professional practice | Consent and records; contraindications; professional practice and a worked case; two more cases (a calf and a shoulder) | In app, sourced; teacher check pending |
 | 22 | Functional movements | Movement groups for the hips and legs (squat, hinge, lunge, one-leg stand); movement groups for the trunk and arms (push, reach, twist, backbend) | In app, sourced; teacher check pending |
+
+## Phase 7: Practical application (Modules 23 to 28, drafted 29 Dec 2026)
+
+Added to cover the practical content in the Level 4 learner manual: assessment tests, the regional conditions the manual covers, soft tissue techniques, and corrective exercise. The facts were checked against the sources listed in each lesson on 30 Dec 2026. They still need B3x’s review.
+
+| Module | Title | Planned lessons | Status |
+|---|---|---|---|
+| 23 | Palpation and special tests | Palpation; nerve tension tests; resisted, active and passive tests | Facts checked against sources; waiting for review |
+| 24 | Spinal and pelvic-hip conditions | Disc herniation; whiplash grades; lower cross pattern; sciatic irritation | Facts checked against sources; waiting for review |
+| 25 | Shoulder, elbow, wrist and hand conditions | Shoulder impingement; frozen shoulder; tennis elbow; carpal tunnel | Facts checked against sources; waiting for review |
+| 26 | Knee and ankle conditions | Patellofemoral pain; iliotibial band; plantar fascia; ankle and foot | Facts checked against sources; waiting for review |
+| 27 | Soft tissue techniques | Trigger point theory; Positional Release; transverse frictions; connective tissue massage | Facts checked against sources; waiting for review |
+| 28 | Corrective exercise | Principles; spine and hip; shoulder and knee; ankle, elbow, wrist and hand | Facts checked against sources; waiting for review |
 
 ## Rhythm
 
