@@ -13,6 +13,11 @@ const DAKIC = { title: 'Dakić and others, The effects of massage therapy on spo
 const HEALING = { title: 'Physiopedia, Soft Tissue Healing', url: 'https://www.physio-pedia.com/Soft_Tissue_Healing' };
 const PEACE = { title: 'Dubois and Esculier, Soft-tissue injuries simply need PEACE and LOVE, British Journal of Sports Medicine', url: 'https://bjsm.bmj.com/content/54/2/72.full' };
 
+const GOAL_REVIEW = { title: 'Levack and others, Goal setting for adults with acquired disability participating in rehabilitation, Cochrane review (PubMed 26189709)', url: 'https://pubmed.ncbi.nlm.nih.gov/26189709/' };
+const SMART_GUIDE = { title: 'Bovend’Eerdt and others, Writing SMART rehabilitation goals: a practical guide (PubMed 19237435)', url: 'https://pubmed.ncbi.nlm.nih.gov/19237435/' };
+const SOAP_WIKI = { title: 'Wikipedia, SOAP note', url: 'https://en.wikipedia.org/wiki/SOAP_note' };
+const MUSCLE_HEALING = { title: 'Treatment of Skeletal Muscle Injury: A Review (2012), ISRN Orthopedics', url: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC4063193/' };
+
 export const MODULE_20_LESSONS: Lesson[] = [
   {
     id: 'm20-l1-goals',
@@ -21,13 +26,13 @@ export const MODULE_20_LESSONS: Lesson[] = [
     title: 'Setting goals with the client',
     minutes: 15,
     reviewed: true,
-    sources: [GOALS, SMART],
+    sources: [GOALS, SMART, GOAL_REVIEW, SMART_GUIDE, SOAP_WIKI],
     sections: [
       {
         id: 'm20-l1-why-goals',
         heading: 'Why goals come first',
         paragraphs: [
-          'A **treatment plan** starts with a goal. Goal setting points treatment towards a specific outcome, and it can lead to better recovery and happier clients.',
+          'A **treatment plan** starts with a goal. Goal setting points treatment towards a specific outcome. It may help people feel better and more confident, though a large review rated that evidence as very low quality, and it couldn’t say whether goals speed up physical recovery.',
           'Goal setting is a negotiation between you and the client (and sometimes their family or coach). It isn’t something you decide for them.',
           'Your assessment from Module 18 feeds straight into this: the client’s story and your findings tell you what is realistic.',
         ],
@@ -155,7 +160,7 @@ export const MODULE_20_LESSONS: Lesson[] = [
     title: 'Matching treatment to the healing stage',
     minutes: 15,
     reviewed: true,
-    sources: [HEALING, PEACE],
+    sources: [HEALING, PEACE, MUSCLE_HEALING],
     sections: [
       {
         id: 'm20-l3-stage',
