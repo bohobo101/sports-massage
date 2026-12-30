@@ -7,7 +7,7 @@
   --kit-display: Georgia, "Times New Roman", serif;
 }
 .kit-sr-only { position:absolute !important; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; }
-.kit-btn { display:inline-flex; align-items:center; gap:8px; min-height:44px; padding:8px 16px; border:2px solid var(--kit-accent); border-radius:999px; background:var(--kit-bg); color:var(--kit-accent); font:inherit; text-decoration:none; cursor:pointer; }
+.kit-btn { display:inline-flex; align-items:center; gap:8px; min-height:44px; padding:8px 16px; border:2px solid var(--kit-accent); border-radius:8px; background:var(--kit-bg); color:var(--kit-accent); font:inherit; text-decoration:none; cursor:pointer; }
 .kit-btn.kit-primary { background:var(--kit-accent); color:#fff; }
 .kit-btn.kit-quiet { border-color:transparent; text-decoration:underline; }
 .kit-btn.kit-grey { background:var(--kit-tint, #e6e6e6); border-color:var(--kit-tint, #e6e6e6); color:var(--kit-ink); text-decoration:none; }
