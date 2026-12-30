@@ -196,3 +196,73 @@ Keep a written note of the complaint and what you did about it. The full Code se
    Why: Listening calmly and recording the complaint is the best first response.
 
 Sources: [Legislation.gov.uk, UK GDPR, Article 5 (principles)](https://www.legislation.gov.uk/eur/2016/679/article/5); [CNHC, Code of Conduct, Ethics and Performance](https://www.cnhc.org.uk/code-conduct-registrants)
+
+## Lesson 30.4: Your equipment and your products (about 15 minutes)
+
+### Keeping equipment safe
+
+Work equipment, such as a massage couch, trolley or electrical device, must be kept in good working order and repaired. The Provision and Use of Work Equipment Regulations say that machinery maintenance must be recorded in a log.
+
+Before each client, check that the couch is stable and the adjusters work. Report any fault and take broken equipment out of use until it is repaired.
+
+**Picture this.** A couch with a wobbly leg is a trip waiting to happen. Fix it before the client arrives.
+
+**Memory aid: Check, report, repair.** Check before use, report faults, repair before reuse.
+
+**On the couch.** Test the couch height and locking before the client gets on. If it slips, do not use it.
+
+**Simpler version (shown on "I don't understand").** Check your equipment before each client. If it is broken, report it and take it out of use until it is fixed.
+
+### Products that are hazardous
+
+Cleaning products and some massage products can be hazardous to health. The HSE COSHH guidance covers risk assessment, protective equipment, safety data sheets and staff training for these products.
+
+Keep a list of the products you use, store them safely, and read the safety data sheet for each one.
+
+**Picture this.** A bottle label is a warning sign, not a design feature.
+
+**Memory aid: Assess, protect, train.** Assess the risk, protect yourself, train anyone who uses the product.
+
+**On the couch.** Check the label of each cleaner and massage product, and keep the safety data sheets where you can reach them.
+
+**Simpler version (shown on "I don't understand").** Some products can harm you. Make a list, check the safety sheet for each, store them safely, and wear protection where the sheet says so.
+
+### Knowledge check 30.4
+
+1. What should you do with a massage couch that wobbles or slips?
+
+   - A. Use it carefully
+   - B. Report it and take it out of use until repaired (right answer)
+   - C. Put a book under the leg
+   - D. Tell the client to hold on
+
+   Why: Broken equipment must be taken out of use and repaired. Making do with it puts the client and you at risk.
+
+2. What does the regulation say about machinery maintenance records?
+
+   - A. They are not needed
+   - B. They must be kept in a log up to date (right answer)
+   - C. Only the client keeps them
+   - D. They are burned weekly
+
+   Why: Maintenance of machinery must be recorded in a log that is kept up to date.
+
+3. What document gives the health and safety information for a product?
+
+   - A. The receipt
+   - B. The safety data sheet (right answer)
+   - C. The price list
+   - D. The client form
+
+   Why: The safety data sheet holds the health and safety information for a product.
+
+4. What does the HSE COSHH guidance cover for hazardous products?
+
+   - A. Only the price
+   - B. Risk assessment, protective equipment, safety data sheets and training (right answer)
+   - C. Nothing about products
+   - D. Only the colour of the label
+
+   Why: COSHH guidance covers risk assessment, protection, safety data sheets and training.
+
+Sources: [Legislation.gov.uk, Provision and Use of Work Equipment Regulations 1998, regulation 5 (maintenance)](https://www.legislation.gov.uk/uksi/1998/2306/regulation/5); [HSE, COSHH basics](https://www.hse.gov.uk/coshh/basics/index.htm)
