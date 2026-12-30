@@ -25,7 +25,6 @@ export default function Lessons() {
           <p><a className="kit-btn kit-primary" href={`/lessons/${resume.id}`}>{resume.code} {resume.title}</a></p>
         </section>
       )}
-      <p className="marks-key">Marks on each lesson: <LessonMarks marks={1} /> started, <LessonMarks marks={2} /> check taken all the way through, <LessonMarks marks={3} /> check taken all the way through twice</p>
       <p className="lessons-tools">
         {toRevisit > 0 && (<><a href="/review">Questions to revisit: {toRevisit}</a> · </>)}
         <a href="/favourites"><NavIcon name="favourite" /> Favourites</a> · <a href="/muscle-cards"><NavIcon name="cards" /> Muscle cards</a> · <a href="/mnemonics"><NavIcon name="memory" /> Memory aids</a>
