@@ -2,7 +2,7 @@ rules_version = '2';
 // Deny by default. Each person reads and writes only their own data.
 // Superuser: a superusers/{uid} document added by hand in the Firebase console (no email in this file).
 service cloud.firestore {
-  match /databases/{db}/documents {
+  match /databases/{database}/documents {
     function isSuperuser() {
       return request.auth != null
         && (exists(/databases/$(database)/documents/superusers/$(request.auth.uid))
