@@ -142,7 +142,7 @@ export const MODULE_24_LESSONS: Lesson[] = [
         heading: 'The pattern, not a single muscle',
         paragraphs: [
           'The **lower crossed pattern** describes a common set of muscle imbalances around the pelvis and lower back: the hip flexors and lower back extensors tend to be tight, while the deep abdominals and gluteal muscles tend to be weak.',
-          'It is a pattern to look for, not a diagnosis. Many people have some of it and feel no pain, so you judge it alongside the client’s symptoms and movement.',
+          'It is a pattern to look for, not a diagnosis. Physiopedia notes there are no validated diagnostic criteria, and postural variation is common in people with no pain, so judge it alongside the client’s symptoms and movement.',
         ],
         picture: 'A seesaw. One side is full of heavy tight muscles, the other side is wobbly and weak, and the pelvis tips over in the middle.',
         memoryAid: { title: 'Tight front and back, weak middle', text: 'Hip flexors and lower back tight. Deep belly and glutes weak. The pelvis tips.' },
@@ -153,7 +153,7 @@ export const MODULE_24_LESSONS: Lesson[] = [
         id: 'm24-l3-pelvis',
         heading: 'Why the pelvis matters for the back',
         paragraphs: [
-          'The pelvis sits between the spine and the legs, so when it tips, the lower back has to make up the difference. The lumbar spine is then more loaded, and the sciatic nerve may be stretched or squeezed more at the hip.',
+          'The pelvis sits between the spine and the legs, so when it tips, the lower back has to make up the difference. The lumbar spine is then more loaded. Physiopedia describes this pattern as a theory, not a proven cause of pain.',
           'Module 13 has the bones and joints. Here, remember that a tipped pelvis is a clue about the whole chain, not only about the lower back.',
         ],
         picture: 'A stack of blocks. Tip the bottom one, and the top ones lean and wobble.',

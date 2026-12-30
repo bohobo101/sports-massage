@@ -1,4 +1,4 @@
-<!-- Drafted 29 Dec 2026. OpenStax claims checked; Physiopedia pages unavailable (HTTP 403), so reviewed: false. -->
+<!-- Drafted 29 Dec 2026. OpenStax claims checked; Physiopedia pages partly checked, reviewed: false. -->
 
 ## Lesson 24.1: Disc herniation: the slipped disc (about 20 minutes)
 
@@ -128,7 +128,7 @@ Sources: [Physiopedia, Whiplash Associated Disorders](https://www.physio-pedia.c
 
 The **lower crossed pattern** describes a common set of muscle imbalances around the pelvis and lower back: the hip flexors and lower back extensors tend to be tight, while the deep abdominals and gluteal muscles tend to be weak.
 
-It is a pattern to look for, not a diagnosis. Many people have some of it and feel no pain, so you judge it alongside the client’s symptoms and movement.
+It is a pattern to look for, not a diagnosis. Physiopedia notes there are no validated diagnostic criteria, and postural variation is common in people with no pain, so judge it alongside the client’s symptoms and movement.
 
 **Picture this.** A seesaw. One side is full of heavy tight muscles, the other side is wobbly and weak, and the pelvis tips over in the middle.
 
@@ -140,7 +140,7 @@ It is a pattern to look for, not a diagnosis. Many people have some of it and fe
 
 ### Why the pelvis matters for the back
 
-The pelvis sits between the spine and the legs, so when it tips, the lower back has to make up the difference. The lumbar spine is then more loaded, and the sciatic nerve may be stretched or squeezed more at the hip.
+The pelvis sits between the spine and the legs, so when it tips, the lower back has to make up the difference. The lumbar spine is then more loaded. Physiopedia describes this pattern as a theory, not a proven cause of pain.
 
 Module 13 has the bones and joints. Here, remember that a tipped pelvis is a clue about the whole chain, not only about the lower back.
 
