@@ -37,7 +37,7 @@ describe('app shell', () => {
   it('home follows progress once a lesson is tried, and Practise is in the menu', async () => {
     recordQuiz('m1-l1-anatomical-position', { score: 4, total: 4, passed: true, at: 0 }, []);
     render(<App />);
-    expect(screen.getByRole('heading', { name: 'Pick up where you left off' })).toBeTruthy();
+    expect(screen.getByRole('heading', { name: 'Continue where you left off' })).toBeTruthy();
     expect(screen.getByRole('link', { name: /^Continue: 1\.2 / }).getAttribute('href')).toBe('/lessons/m1-l2-directional-terms');
     expect(screen.getByText(/Lessons passed: 1 of \d+/)).toBeTruthy();
     await act(async () => navigate('/practise'));

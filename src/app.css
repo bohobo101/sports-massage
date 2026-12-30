@@ -362,3 +362,10 @@ main p > a:only-child { display:inline-flex; align-items:center; min-height:44px
   --kofi-fill: var(--midnight-blue); --kofi-fill-hover: var(--kit-accent);
   --kofi-focus: var(--kit-focus); --kofi-focus-ink: var(--kit-ink); --kofi-display: var(--kit-display); --kofi-max: var(--kit-page-max); --kofi-gutter: var(--kit-gutter);
 }
+
+/* Lesson marks: three small pips, filled as a lesson is started and its check taken through once and twice. */
+.marks { display: inline-flex; gap: 4px; align-items: center; vertical-align: middle; }
+.marks .pip { width: 16px; height: 8px; border-radius: 4px; border: 2px solid #1d5c2e; box-sizing: border-box; background: transparent; }
+.marks .pip.on { background: #1d5c2e; }
+.marks-key { font-size: 1rem; }
+@media (forced-colors: active) { .marks .pip { border-color: CanvasText; } .marks .pip.on { background: CanvasText; } }
