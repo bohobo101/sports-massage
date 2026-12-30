@@ -36,7 +36,7 @@ export default function SupportCard({ actionsDone, photoSrc, className = '', blo
         <p>{WORDING.cardBody}{NBSP}<span aria-hidden="true">❤</span></p>
       </div>
       <div className="kofi-actions">
-        <KofiLink spot="card" look="filled" cup label={WORDING.cardButton} onClick={() => setShow(false)} />
+        <KofiLink spot="card" look="filled" label={WORDING.cardButton} onClick={() => setShow(false)} />
         <button type="button" className="kofi-text-btn" onClick={() => hide(false)}><span aria-hidden="true">😔</span> <span className="kofi-label">{WORDING.dismiss}</span></button>
         <button type="button" className="kofi-text-btn" onClick={() => hide(true)}><span aria-hidden="true">😇</span> <span className="kofi-label">{WORDING.donated}</span></button>
       </div>
