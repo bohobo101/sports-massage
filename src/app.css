@@ -226,8 +226,8 @@ mark.term { background: var(--tert-saffron); color: var(--deep-cobalt); font-wei
 .teacher-note-panel textarea { width: 100%; box-sizing: border-box; font: inherit; }
 
 /* Footer tip box (PLAYBOOK section 5): line and button together */
-.kit-footer-tip { display: flex; flex-direction: column; align-items: center; gap:8px; max-width: 40rem; margin: 6px auto; padding:12px 16px; background:#fbeef6; border:0; border-radius:8px; }
-@media (min-width: 640px) { .kit-footer-tip { flex-direction: row; justify-content:space-between; gap:16px; text-align: left; } }
+.kit-footer-tip { display: flex; flex-direction: column; align-items: flex-start; gap:8px; max-width: 40rem; margin: 6px auto; padding:12px 16px; background:#fbeef6; border:0; border-radius:8px; }
+@media (min-width: 640px) { .kit-footer-tip { flex-direction: row; align-items: center; justify-content:space-between; gap:16px; text-align: left; } }
 .kit-footer-tip p { color:#000; margin: 0; font-size: 1rem; }
 .kit-footer .kit-footer-tip a.kit-kofi { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; padding: 2px 12px; font-size: 1rem; border-radius:8px; background: #fff; color:#000; border:2px solid #970c64; font-weight:600; text-decoration: none; }
 .kit-footer-tip .kit-kofi-label { text-decoration: none; }
@@ -242,7 +242,7 @@ mark.term { background: var(--tert-saffron); color: var(--deep-cobalt); font-wei
 @media (min-width: 1100px) { .kit-header-tip-full { display: inline; } }
 
 /* Phones: the header tip is a full-width pill, and the footer tip button centres its text. */
-@media (max-width: 640px) { .kit-header-tip { justify-content: center; text-align: center; } .kit-footer .kit-footer-tip a.kit-kofi { width: 100%; justify-content: center; text-align: center; white-space: normal; } }
+@media (max-width: 640px) { .kit-header-tip { justify-content: center; text-align: center; } .kit-footer .kit-footer-tip a.kit-kofi { width: 100%; justify-content: flex-start; text-align: left; white-space: normal; } }
 
 /* Topaz and pearl look (PALETTE.md). Header and bottom bar: indigo to teal, white text 7.03:1 or better along the gradient. */
 .home-drop { background: linear-gradient(135deg, var(--topaz-from) 0%, var(--topaz-to) 100%); }
@@ -337,3 +337,10 @@ main p > a:only-child { display:inline-flex; align-items:center; min-height:44px
   .home-drop { width: 96px; height: 125px; }
   .home-figure { height: 86px; bottom: 11px; }
 }
+
+/* Wide screens: the tea button keeps its label on one line. */
+@media (min-width: 640px) { .kit-footer .kit-footer-tip a.kit-kofi { flex: none; } }
+
+/* Left aligned: the tip box spans the footer column and starts where the links do (PLAYBOOK 3.3). */
+.kit-footer .kit-footer-tip { max-width: var(--kit-page-max); margin-left: auto; margin-right: auto; justify-content: flex-start; }
+.kit-footer > p { max-width: var(--kit-page-max); margin-left: auto; margin-right: auto; } /* same left edge as the tip box */
