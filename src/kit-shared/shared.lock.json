@@ -2,13 +2,13 @@
   "note": "Written by scripts/sync.mjs in bohobo101/add-pwa-kit. Do not edit these files here.",
   "files": {
     "check-shared.mjs": "592521e4d9e8ccc29ebec47dbccd53054e173d156a3993486a77f1e2b664838a",
-    "components/KofiLink.tsx": "2827f059f39693a0d7672f841b3255c0b1cc8701066b5696f5900f9f719ef8d8",
+    "components/KofiLink.tsx": "d04e829e3b4658b2498cee13a02b0d5c5692265922d91fdf0a58a00b50ac8d5c",
     "components/SupportCard.tsx": "0d9ba08145a778125e62211eadffae75de221b7ce7b24735802c8d94ed17c7c9",
     "components/SupportSection.tsx": "a2cdaec31b656430b6e480ce0b6c54d89f7289cd99f4bd08872d7b6580d6edab",
-    "components/TipBox.tsx": "5b21a1555c39af48f681a1782474cc95c6dbd710572a21cad91c16f414c8477a",
+    "components/TipBox.tsx": "4b2d48206e1046109cb2e1e7d615c607e71c63f2af4d93148032f84a1ca7fa0c",
     "components/TipPill.tsx": "40f47c880e816fd55c0f6d22c9141060e314b42b7469c54ff79b716539257b04",
     "components/TipRedirect.tsx": "99e62b77688e64edd56be11f78bc7892f8a18942c216d70375f4a320eb83a4dc",
-    "components/kofi.css": "e9d43cd1b15666c63d9cb93f122ae77aafcba7458490a131fa2227bc4070d1c5",
+    "components/kofi.css": "4a8ebdaa4880031b43ba302a6605a8a1a7e75498f5e87f9b7044fee1a4bfac8d",
     "lib/kofi.ts": "f53b6ce3cd679fa2854e0d4052d5c7417ea6a52e0f9a232a593ec0b42d0404f7"
   }
 }

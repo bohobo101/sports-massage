@@ -3,10 +3,10 @@ import { tipPath, recordClick, WORDING, type TipSpot } from '../lib/kofi';
 
 /**
  * Every Ko-fi link in every app (PLAYBOOK section 5.10). Opens the app's own `/tip/<spot>` page in a new tab, so clicks are counted.
- * `look`: "outline" (footer box), "pill" (under the first intro text) or "filled" (the card and the Support section). Web only.
+ * `look`: "pill" (under the first intro text) or "filled" (everywhere else). Web only.
  */
 export default function KofiLink({ spot, look, label, onClick }:
-  { spot: TipSpot; look: 'outline' | 'pill' | 'filled'; label: string; onClick?: () => void }) {
+  { spot: TipSpot; look: 'pill' | 'filled'; label: string; onClick?: () => void }) {
   return (
     <a className={`kofi-link kofi-${look}`} href={tipPath(spot)} target="_blank" rel="noopener" data-placement={spot}
       onClick={() => { recordClick(); onClick?.(); }}>
