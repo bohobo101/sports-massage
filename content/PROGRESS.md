@@ -97,6 +97,133 @@ Share this page with the teacher. Status key: done, in progress, next, not start
 | 22 | Functional movements (content/lessons/module-22-functional-movements.md) | written, waiting for B3x's review (29 Dec 2026) | not yet taken |
 | 22.1 | Movement groups: hips and legs | written | in app |
 | 22.2 | Movement groups: trunk and arms | written | in app |
+| 23 | Palpation and special tests (content/lessons/module-23-palpation-and-special-tests.md) | facts checked, waiting for B3x's review (30 Dec 2026) | not yet taken |
+| 23.1 | Palpation | facts checked | not yet taken |
+| 23.2 | Nerve tension tests | facts checked | not yet taken |
+| 23.3 | Muscle and joint tests | facts checked | not yet taken |
+| 24 | Spinal and pelvic-hip conditions (content/lessons/module-24-spinal-and-pelvic-hip-conditions.md) | facts checked, waiting for B3x's review (30 Dec 2026) | not yet taken |
+| 24.1 | Disc herniation | facts checked | not yet taken |
+| 24.2 | Whiplash | facts checked | not yet taken |
+| 24.3 | Lower cross pattern | facts checked | not yet taken |
+| 24.4 | Sciatic irritation | facts checked | not yet taken |
+| 25 | Shoulder, elbow, wrist and hand conditions (content/lessons/module-25-shoulder-elbow-wrist-hand-conditions.md) | facts checked, waiting for B3x's review (30 Dec 2026) | not yet taken |
+| 25.1 | Shoulder impingement | facts checked | not yet taken |
+| 25.2 | Frozen shoulder | facts checked | not yet taken |
+| 25.3 | Tennis elbow | facts checked | not yet taken |
+| 25.4 | Carpal tunnel | facts checked | not yet taken |
+| 26 | Knee and ankle conditions (content/lessons/module-26-knee-and-ankle-conditions.md) | facts checked, waiting for B3x's review (30 Dec 2026) | not yet taken |
+| 26.1 | Patellofemoral pain | facts checked | not yet taken |
+| 26.2 | Iliotibial band | facts checked | not yet taken |
+| 26.3 | Plantar fascia | facts checked | not yet taken |
+| 26.4 | Ankle and foot | facts checked | not yet taken |
+| 27 | Soft tissue techniques (content/lessons/module-27-soft-tissue-techniques.md) | facts checked, waiting for B3x's review (30 Dec 2026) | not yet taken |
+| 27.1 | Trigger point theory | facts checked | not yet taken |
+| 27.2 | Positional Release | facts checked | not yet taken |
+| 27.3 | Transverse frictions | facts checked | not yet taken |
+| 27.4 | Connective tissue massage | facts checked | not yet taken |
+| 28 | Corrective exercise (content/lessons/module-28-corrective-exercise.md) | facts checked, waiting for B3x's review (30 Dec 2026) | not yet taken |
+| 28.1 | Principles | facts checked | not yet taken |
+| 28.2 | Spine and hip | facts checked | not yet taken |
+| 28.3 | Shoulder and knee | facts checked | not yet taken |
+| 28.4 | Ankle, elbow, wrist and hand | facts checked | not yet taken |
+| 29 | Hand and chest conditions (content/lessons/module-29-hand-and-chest-conditions.md) | facts checked (30 Dec 2026) | not yet taken |
+| 29.1 | Trigger finger: the catch and the click | facts checked | not yet taken |
+| 29.2 | Dupuytren’s contracture: the palm that pulls | facts checked | not yet taken |
+| 29.3 | Thoracic outlet syndrome: the squeezed nerves | facts checked | not yet taken |
+| 30 | Working as a massage therapist (content/lessons/module-30-working-as-a-massage-therapist.md) | facts checked (30 Dec 2026) | not yet taken |
+| 30.1 | Health, safety and manual handling | facts checked | not yet taken |
+| 30.2 | Safeguarding, chaperones and vulnerable adults | facts checked | not yet taken |
+| 30.3 | Client records, data and complaints | facts checked | not yet taken |
+| 30.4 | Your equipment and your products | facts checked | not yet taken |
+| 30.5 | Hygiene: your hands and your kit | facts checked | not yet taken |
+| 30.6 | After the massage: what clients may feel | facts checked | not yet taken |
+| 31 | Wrist and knee conditions (content/lessons/module-31-wrist-and-knee-conditions.md) | facts checked (30 Dec 2026) | not yet taken |
+| 31.1 | De Quervain’s tenosynovitis: the thumb side of the wrist | facts checked | not yet taken |
+| 31.2 | Osgood-Schlatter: the bump below the kneecap | facts checked | not yet taken |
+| 32 | Posture patterns, and more spine and hip conditions (content/lessons/module-32-posture-spine-and-hip.md) | facts checked (30 Dec 2026) | not yet taken |
+| 32.1 | Posture from the side: hollow, flat and sway back | facts checked | not yet taken |
+| 32.2 | Rounded, twisted and crossed: kyphosis, scoliosis and upper cross | facts checked | not yet taken |
+| 32.3 | Facet joints, slipped vertebrae and everyday back pain | facts checked | not yet taken |
+| 32.4 | Buttock pain: the sacroiliac joint and piriformis | facts checked | not yet taken |
+| 32.5 | Groin strain, hernia, snapping hip and hip bursitis | facts checked | not yet taken |
+| 33 | More shoulder, elbow, forearm and finger injuries (content/lessons/module-33-shoulder-elbow-forearm-and-finger.md) | facts checked (30 Dec 2026) | not yet taken |
+| 33.1 | Shoulder rhythm, dislocation and the AC joint | facts checked | not yet taken |
+| 33.2 | Biceps tendon tears: the Popeye arm | facts checked | not yet taken |
+| 33.3 | Golfer’s elbow and the swollen elbow tip | facts checked | not yet taken |
+| 33.4 | Forearm pressure and finger injuries | facts checked | not yet taken |
+| 34 | Knee ligaments and cartilage, lower leg and toes (content/lessons/module-34-knee-lower-leg-and-toes.md) | facts checked (30 Dec 2026) | not yet taken |
+| 34.1 | The four knee ligaments: ACL, PCL, MCL and LCL | facts checked | not yet taken |
+| 34.2 | Torn cartilage and loose bodies: the knee that locks | facts checked | not yet taken |
+| 34.3 | The front of the knee: cartilage, tendon, bursa and wasting | facts checked | not yet taken |
+| 34.4 | Calf pain: strain, clot or compartment? | facts checked | not yet taken |
+| 34.5 | Big toes and toenails | facts checked | not yet taken |
+| 35 | Assessment toolkit (content/lessons/module-35-assessment-toolkit.md) | facts checked (30 Dec 2026) | not yet taken |
+| 35.1 | ARTS, the plumb line and end feel | facts checked | not yet taken |
+| 35.2 | Everyday movement tests | facts checked | not yet taken |
+| 35.3 | Movement screening: the seven FMS tests and common faults | facts checked | not yet taken |
+| 35.4 | Special tests: ankle and foot | facts checked | not yet taken |
+| 35.5 | Special tests: the knee | facts checked | not yet taken |
+| 35.6 | Special tests: hip and spine | facts checked | not yet taken |
+| 35.7 | Special tests: shoulder, elbow and wrist | facts checked | not yet taken |
+| 35.8 | The ten-second press test and trigger point release | facts checked | not yet taken |
+| 35.9 | McKenzie and Williams exercises | facts checked | not yet taken |
+| 36 | Face muscles, muscle shapes and tissue feel (content/lessons/module-36-face-muscles-shapes-and-feel.md) | facts checked (30 Dec 2026) | not yet taken |
+| 36.1 | Face muscles: scalp, eyes and nose | facts checked | not yet taken |
+| 36.2 | Face muscles: smile, frown and chew | facts checked | not yet taken |
+| 36.3 | Muscle shapes, tone and repair | facts checked | not yet taken |
+| 36.4 | What problem tissue feels like | facts checked | not yet taken |
+| 37 | Hormones, digestion, kidneys and what massage really does (content/lessons/module-37-other-body-systems.md) | facts checked (30 Dec 2026) | not yet taken |
+| 37.1 | Hormones and stress | facts checked | not yet taken |
+| 37.2 | Digestion and the tummy | facts checked | not yet taken |
+| 37.3 | Kidneys and bladder | facts checked | not yet taken |
+| 37.4 | Periods, pregnancy and the pelvis | facts checked | not yet taken |
+| 37.5 | What massage really does to each system | facts checked | not yet taken |
+| 40 | Your room, your couch and your oils (content/lessons/module-40-room-couch-and-oils.md) | facts checked (30 Dec 2026) | not yet taken |
+| 40.1 | Setting up the treatment room | facts checked | not yet taken |
+| 40.2 | Choosing and caring for your couch | facts checked | not yet taken |
+| 40.3 | Oils, creams, powders, gels and waxes | facts checked | not yet taken |
+| 40.4 | Patch tests, allergy, storage and towels | facts checked | not yet taken |
+| 41 | Reading the skin, and when not to massage (content/lessons/module-41-skin-and-contraindications.md) | facts checked (30 Dec 2026) | not yet taken |
+| 41.1 | Skin types and skin colour | facts checked | not yet taken |
+| 41.2 | Naming what you see: skin marks | facts checked | not yet taken |
+| 41.3 | Skin conditions: can I massage this? | facts checked | not yet taken |
+| 41.4 | Local, total, caution: the full set | facts checked | not yet taken |
+| 41.5 | Heart, blood and circulation | facts checked | not yet taken |
+| 41.6 | Nerves, bones and joints | facts checked | not yet taken |
+| 41.7 | Cancer, infections, pregnancy and the GP letter | facts checked | not yet taken |
+| 42 | Meeting, planning and treating the client (content/lessons/module-42-consult-plan-and-treat.md) | facts checked (30 Dec 2026) | not yet taken |
+| 42.1 | The first conversation | facts checked | not yet taken |
+| 42.2 | Personal questions, consent and confidentiality | facts checked | not yet taken |
+| 42.3 | Planning a treatment and adapting it | facts checked | not yet taken |
+| 42.4 | Getting the client ready: towels and supports | facts checked | not yet taken |
+| 42.5 | Strokes in detail: glides and kneads | facts checked | not yet taken |
+| 42.6 | Friction, percussion, vibration, compression and flow | facts checked | not yet taken |
+| 43 | Aftercare, records and growing as a therapist (content/lessons/module-43-aftercare-records-and-reflection.md) | facts checked (30 Dec 2026) | not yet taken |
+| 43.1 | What can happen during a massage | facts checked | not yet taken |
+| 43.2 | After the treatment, and the “healing crisis” | facts checked | not yet taken |
+| 43.3 | Aftercare and home care | facts checked | not yet taken |
+| 43.4 | Writing and keeping records | facts checked | not yet taken |
+| 43.5 | Reflective practice: learning from every client | facts checked | not yet taken |
+| 43.6 | Goals, CPD and your career | facts checked | not yet taken |
+| 38 | Becoming a massage therapist (content/lessons/module-38-becoming-a-massage-therapist.md) | facts checked (30 Dec 2026) | not yet taken |
+| 38.1 | What massage is, and where it came from | facts checked | not yet taken |
+| 38.2 | Holistic, Swedish and sports massage | facts checked | not yet taken |
+| 38.3 | What you can say, and working with others | facts checked | not yet taken |
+| 38.4 | Professional bodies, standards and how you present yourself | facts checked | not yet taken |
+| 38.5 | Looking after your own body | facts checked | not yet taken |
+| 38.6 | Working alone and staying safe | facts checked | not yet taken |
+| 39 | Law, risk and germs (content/lessons/module-39-law-risk-and-germs.md) | facts checked (30 Dec 2026) | not yet taken |
+| 39.1 | Who is responsible for what | facts checked | not yet taken |
+| 39.2 | How to do a risk assessment | facts checked | not yet taken |
+| 39.3 | Accidents, first aid, fire and electricity | facts checked | not yet taken |
+| 39.4 | Insurance, licences and fair treatment | facts checked | not yet taken |
+| 39.5 | Germs, cleaning levels and warning labels | facts checked | not yet taken |
+| 44 | Hands, feet, exercise extras and textbook words (content/lessons/module-44-hands-feet-skin-and-words.md) | facts checked (30 Dec 2026) | not yet taken |
+| 44.1 | Forearm and hand muscles | facts checked | not yet taken |
+| 44.2 | Toe movers and other small leg muscles | facts checked | not yet taken |
+| 44.3 | Skin extras: oil, goosebumps and redness | facts checked | not yet taken |
+| 44.4 | Textbook words and claims to handle with care | facts checked | not yet taken |
+| 44.5 | Exercise extras: progressions, stretches and the foam roller | facts checked | not yet taken |
 
 ## Notes for the teacher
 

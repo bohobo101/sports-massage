@@ -23,6 +23,7 @@ function SignedIn() {
       <p>You’re signed in as <strong>{user!.email ?? user!.name ?? 'a guest'}</strong></p>
       <p>Your progress is saved to your account, so you can use it on any device.</p>
       <button type="button" className="kit-btn" onClick={() => void api.signOut()}>Sign out</button>
+      {user!.owner && <p><a href="/superusers">Manage superusers</a></p>}
 
       <SupportSection photoSrc={becks} />
 

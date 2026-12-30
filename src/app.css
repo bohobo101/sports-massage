@@ -226,11 +226,21 @@ mark.term { background: var(--tert-saffron); color: var(--deep-cobalt); font-wei
 .teacher-note-panel textarea { width: 100%; box-sizing: border-box; font: inherit; }
 
 /* Footer tip box (PLAYBOOK section 5): line and button together */
-.kit-footer-tip { display: flex; flex-direction: column; align-items: center; gap:8px; max-width: 40rem; margin: 6px auto; padding:12px 16px; background:#fbeef6; border:0; border-radius:8px; }
-@media (min-width: 640px) { .kit-footer-tip { flex-direction: row; justify-content:space-between; gap:16px; text-align: left; } }
-.kit-footer-tip p { color:#000; margin: 0; font-size: 1rem; }
-.kit-footer .kit-footer-tip a.kit-kofi { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; padding: 2px 12px; font-size: 1rem; border-radius:8px; background: #fff; color:#000; border:2px solid #970c64; font-weight:600; text-decoration: none; }
+/* Footer tip box (PLAYBOOK 5.10, as Mauritian Creole PR 141): midnight-blue wavy edges, hearts, photo, heading and line, then one outlined button centred in the box. Text left-aligned. */
+.kit-footer-tip { position: relative; display: flex; flex-direction: column; align-items: center; gap: 12px; max-width: 40rem; margin: 1.5rem auto 0.5rem; padding: 28px 16px; text-align: left; }
+.kit-footer-wave { position: absolute; left: 0; width: 100%; height: 14px; fill: var(--midnight-blue); pointer-events: none; }
+.kit-footer-wave.top { top: 0; }
+.kit-footer-wave.bottom { bottom: 0; transform: scaleY(-1); }
+.kit-footer-tip .kit-footer-hearts { margin: 0; color: var(--midnight-blue); letter-spacing: .35em; font-size: .875rem; white-space: nowrap; }
+.kit-footer-tip-body { display: flex; align-items: center; gap: 16px; width: 100%; }
+.kit-footer-tip-body > div { display: flex; flex-direction: column; gap: 6px; }
+.kit-footer-avatar { width: 64px; height: 64px; flex: 0 0 64px; border-radius: 9999px; object-fit: cover; border: 2px solid var(--midnight-blue); }
+.kit-footer-tip-heading { margin: 0; font-size: 1.0625rem; font-weight: 400; color: var(--kit-accent); }
+.kit-footer-tip p { color: var(--kit-ink); margin: 0; font-size: 1rem; }
+.kit-footer .kit-footer-tip a.kit-kofi { display: inline-flex; align-items: center; justify-content: center; gap: 6px; min-height: 44px; padding: 4px 16px; box-sizing: border-box; font-size: 1rem; border-radius: 8px; background: #fff; color: var(--kit-ink); border: 2px solid var(--midnight-blue); font-weight: 500; text-decoration: none; white-space: nowrap; }
+.kit-footer .kit-footer-tip a.kit-kofi:hover { background: var(--kit-tint); }
 .kit-footer-tip .kit-kofi-label { text-decoration: none; }
+@media (max-width: 480px) { .kit-footer .kit-footer-tip a.kit-kofi { width: 100%; white-space: normal; } }
 
 /* Header Ko-fi link: in the flow, top right, small */
 .header-tip-row { display: flex; justify-content: flex-end; margin: 8px 0 0; }
@@ -242,7 +252,7 @@ mark.term { background: var(--tert-saffron); color: var(--deep-cobalt); font-wei
 @media (min-width: 1100px) { .kit-header-tip-full { display: inline; } }
 
 /* Phones: the header tip is a full-width pill, and the footer tip button centres its text. */
-@media (max-width: 640px) { .kit-header-tip { justify-content: center; text-align: center; } .kit-footer .kit-footer-tip a.kit-kofi { width: 100%; justify-content: center; text-align: center; white-space: normal; } }
+@media (max-width: 640px) { .kit-header-tip { justify-content: center; text-align: center; } }
 
 /* Topaz and pearl look (PALETTE.md). Header and bottom bar: indigo to teal, white text 7.03:1 or better along the gradient. */
 .home-drop { background: linear-gradient(135deg, var(--topaz-from) 0%, var(--topaz-to) 100%); }
@@ -262,7 +272,7 @@ main .kit-card, main section.kit-card {
 .kit-bar-wrap { position:relative; max-width:var(--kit-page-max); margin:0 auto; }
 .kit-bar-in { min-height:64px; padding:8px var(--kit-gutter); display:flex; align-items:center; gap:16px; }
 .kit-brand { display:flex; align-items:center; gap:10px; min-height:44px; margin-right:auto; color:#fff; text-decoration:none; font-family:var(--kit-display); font-size:1.125rem; font-weight:var(--kit-fw-semibold); line-height:1.2; }
-.kit-brand img { width:36px; height:36px; border-radius:50%; object-fit:contain; background:var(--kit-logo-bg, transparent); }
+.kit-brand img { width:40px; height:40px; flex:none; aspect-ratio:1; border-radius:50%; object-fit:contain; background:var(--kit-logo-bg, transparent); box-shadow:0 0 0 var(--kit-logo-ring, 0px) #fff; } /* PLAYBOOK 5.13a: 40px circle, never shrinks; use the maskable icon so the art keeps its safe-zone space */
 .kit-top-links { display:none; list-style:none; margin:0; padding:0; gap:4px; }
 .kit-top-links a { display:flex; align-items:center; gap:6px; min-height:44px; padding:0 10px; border-radius:999px; color:#fff; text-decoration:none; font-size:1rem; }
 .kit-top-links a:hover span, .kit-menu a:hover span, .kit-menu button:hover span { text-decoration:underline; text-decoration-thickness:2px; text-underline-offset:.3em; }
@@ -303,6 +313,12 @@ main .kit-card, main section.kit-card {
 /* Tea link at the foot of the Menu card (web only) */
 .kit-menu-tip { margin:8px 16px 4px; padding-top:8px; border-top:1px solid var(--kit-menu-line); }
 .kit-menu .kit-menu-tip a { justify-content:center; gap:8px; min-height:44px; width:100%; padding:4px 12px; border:2px solid var(--kit-teal); border-radius:999px; font-size:1rem; font-weight:var(--kit-fw-semibold); text-align:center; }
+/* Header links keep their colour in every state (PLAYBOOK 5.13): an app's own a:hover or a:visited rule must never win on the gradient bar */
+.kit-bar a.kit-brand:is(:link,:visited,:hover,:active,:focus-visible),
+.kit-bar .kit-top-links a:not([aria-current]):is(:link,:visited,:hover,:active,:focus-visible),
+.kit-tabs a:is(:link,:visited,:hover,:active,:focus-visible) { color:#fff; }
+.kit-bar .kit-top-links a[aria-current]:is(:link,:visited,:hover,:active,:focus-visible) { color:var(--kit-bar-btn-ink); }
+.kit-menu a:is(:link,:visited,:hover,:active,:focus-visible) { color:var(--kit-menu-ink); }
 
 @media (forced-colors: active) {
   .home-drop, .kit-bar, .kit-tabs { background: Canvas; }
@@ -331,3 +347,48 @@ main .kit-card, main section.kit-card {
 .passed-tick { color: #1B5E20; font-weight: 700; }
 /* Standalone link on its own line: a 44px target (playbook 3.1, AAA 2.5.5). */
 .see-all-link { display:inline-flex; align-items:center; min-height:44px; }
+/* Standalone link alone in its paragraph (Back to lessons, Questions to revisit): 44px target. */
+main p > a:only-child { display:inline-flex; align-items:center; min-height:44px; }
+
+/* Phones: a smaller drop logo, so the lessons start higher on the home page. */
+@media (max-width: 600px) {
+  .home-drop { width: 96px; height: 125px; }
+  .home-figure { height: 86px; bottom: 11px; }
+}
+
+/* Wide screens: the tea button keeps its label on one line. */
+@media (min-width: 640px) { .kit-footer .kit-footer-tip a.kit-kofi { flex: none; } }
+
+/* Left aligned: the tip box spans the footer column and starts where the links do (PLAYBOOK 3.3). */
+.kit-footer .kit-footer-tip { max-width: var(--kit-page-max); margin-left: auto; margin-right: auto; justify-content: flex-start; }
+.kit-footer > p { max-width: var(--kit-page-max); margin-left: auto; margin-right: auto; } /* same left edge as the tip box */
+
+/* Footer order (PLAYBOOK 5.10): a Footer heading, then the faded section with Show more (suggestion, 30 Dec). */
+.kit-footer-heading { margin:12px 0 4px; font-size:1.0625rem; font-weight:400; color:var(--kit-accent); }
+.footer-fold { margin:0; }
+.footer-fold-body { position:relative; max-height:4.5em; overflow:hidden; }
+.footer-fold-body.open { max-height:none; overflow:visible; }
+.footer-fold-body:not(.open)::after { content:""; position:absolute; inset:auto 0 0 0; height:2em; background:linear-gradient(to bottom, transparent, var(--panel)); pointer-events:none; }
+.footer-fold-btn { display:inline-flex; align-items:center; min-height:44px; margin-top:4px; padding:0; border:0; background:none; color:var(--link-on-panel); font:inherit; text-decoration:underline; text-decoration-thickness:2px; text-underline-offset:.3em; cursor:pointer; }
+.footer-fold-chevron { margin-left:6px; transition:transform .2s; }
+.footer-fold-chevron.up { transform:rotate(180deg); }
+@media (prefers-reduced-motion: reduce) { .footer-fold-chevron { transition:none; } }
+
+/* Footer card (suggestion, 30 Dec): the whole footer sits in a soft card, like the lesson cards, so it reads as a footer. */
+.kit-footer-card { max-width: var(--kit-page-max); margin: 24px auto 0; padding: 24px 16px 16px; border-radius: 12px; background: linear-gradient(90deg, var(--band-from) 0%, var(--band-to) 100%) top / 100% 8px no-repeat, #EFEFEF; box-shadow: 0 2px 8px rgba(74, 40, 120, 0.12); }
+.kit-footer-card .footer-fold-body:not(.open)::after { background: linear-gradient(to bottom, transparent, #EFEFEF); }
+
+/* Ko-fi box sits ABOVE the footer card, never inside it (PLAYBOOK 5.10, 30 Dec 2026) */
+.footer-kofi-box { width: 100%; box-sizing: border-box; max-width: var(--kit-page-max, 1100px); margin: 24px auto 0; padding: 0 var(--kit-gutter, 16px); }
+
+/* Compact sign-in (B3x, 30 Dec): tight 8px-grid gaps, all text left-aligned */
+.kit-google-btn { justify-content: flex-start; text-align: left; width: auto; align-self: flex-start; justify-self: start; }
+.kit-google-btn ~ h2 { margin: 16px 0 8px; font-size: 1.125rem; }
+.kit-google-btn ~ form .kit-field { margin-bottom: 8px; }
+.kit-google-btn ~ form .kit-field label { margin-bottom: 4px; }
+.kit-google-btn ~ .kit-row { margin-top: 8px; gap: 4px 24px; align-items: center; }
+.kit-google-btn ~ .kit-details p { margin: 4px 0 8px; }
+.kit-google-btn ~ .kit-status:empty { margin: 0; min-height: 0; }
+
+/* Course scale (Lessons page): counts per module and in total */
+.scale-line { margin: 0 0 8px; }

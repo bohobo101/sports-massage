@@ -253,3 +253,12 @@ Approved by B3x on 16 Dec 2026. First written after sports massage quizzes showe
 - Wording. Short, plain sentences. Name the thing being asked about in the prompt only where the question needs it. Never give the answer away in the prompt. Copy is approved by B3x before it ships.
 - Feedback. Show the right answer, a tick or cross with words, and the reason in one or two sentences.
 - Tests. Each app has tests that fail when two cards in a row share a topic, or a wrong answer comes from an unrelated area.
+
+## 20. Validation and verification rules for lesson content [KIT]
+Run these before any lesson change is marked ready. A failure blocks the pull request until it is fixed or listed for B3x in the PR description.
+- Links. Every source URL in `src/lessons` and `content/lessons` is opened and confirmed before the lesson is written, and again by `tests/source-links.test.ts`. A 404, 410 or missing host fails the test. 401, 403, 429, 5xx and timeouts are listed as "to confirm by hand" and checked in a real browser, because many sites block automated clients.
+- Fact sources. Each lesson cites at least one source, every source is https, and no source is listed twice. Each source supports the exact claim it sits under. A lesson is `reviewed: true` only after B3x's teacher has checked it. Never set `reviewed: true` to make a test pass.
+- Quiz answers. Each question has 2 to 4 options, no two options are the same, the answer index is in range, and each question has an explanation. No wrong answer is also right. In a lesson with three or more questions, the right answers must not all sit in one position.
+- Wording. No em dashes in lesson text. No closing full stop on a word or short phrase. UK English.
+- Accessibility. Lesson pages pass axe-core with Playwright (WCAG 2.2 AAA) at phone and desktop widths. Every picture has a text description.
+- Record. The pull request lists which rules ran, the counts, and every failure with its file and lesson code.

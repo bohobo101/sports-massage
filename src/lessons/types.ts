@@ -43,4 +43,10 @@ export type Lesson = {
   reviewed: boolean;
 };
 
-export type Module = { number: number; title: string; lessons: string[] };
+export type Module = {
+  number: number;
+  title: string;
+  lessons: string[];
+  /** Massage practice, not anatomy: listed under its own heading so anatomy learners can skip it */
+  practice?: boolean;
+};
