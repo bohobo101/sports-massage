@@ -365,3 +365,7 @@ main p > a:only-child { display:inline-flex; align-items:center; min-height:44px
 .footer-fold-chevron { margin-left:6px; transition:transform .2s; }
 .footer-fold-chevron.up { transform:rotate(180deg); }
 @media (prefers-reduced-motion: reduce) { .footer-fold-chevron { transition:none; } }
+
+/* Footer card (suggestion, 30 Dec): the whole footer sits in a soft card, like the lesson cards, so it reads as a footer. */
+.kit-footer-card { max-width: var(--kit-page-max); margin: 24px auto 0; padding: 24px 16px 16px; border-radius: 12px; background: linear-gradient(90deg, var(--band-from) 0%, var(--band-to) 100%) top / 100% 8px no-repeat, #EFEFEF; box-shadow: 0 2px 8px rgba(74, 40, 120, 0.12); }
+.kit-footer-card .footer-fold-body:not(.open)::after { background: linear-gradient(to bottom, transparent, #EFEFEF); }

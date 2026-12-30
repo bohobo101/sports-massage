@@ -15,30 +15,32 @@ export default function Footer({ contactEmail, feedbackHref, privacyHref = '/pri
   { contactEmail?: string; feedbackHref?: string; privacyHref?: string; web?: boolean; iosHint?: boolean; termsHref?: string; credits?: ReactNode; children?: ReactNode }) {
   return (
     <footer className="kit-footer">
-      {web && (
-        <div className="kit-footer-tip">
-          <svg className="kit-footer-wave top" viewBox="0 0 390 14" preserveAspectRatio="none" aria-hidden="true"><path d={WAVE} /></svg>
-          <p className="kit-footer-hearts" aria-hidden="true">♥ ♥ ♥</p>
-          <div className="kit-footer-tip-body">
-            <img src="/images/bex-avatar.jpg" alt="Becks" width={64} height={64} className="kit-footer-avatar" />
-            <div>
-              <h2 className="kit-footer-tip-heading">{WORDING.footerHeading}</h2>
-              <p>{WORDING.footer}</p>
+      <div className="kit-footer-card">
+        {web && (
+          <div className="kit-footer-tip">
+            <svg className="kit-footer-wave top" viewBox="0 0 390 14" preserveAspectRatio="none" aria-hidden="true"><path d={WAVE} /></svg>
+            <p className="kit-footer-hearts" aria-hidden="true">♥ ♥ ♥</p>
+            <div className="kit-footer-tip-body">
+              <img src="/images/bex-avatar.jpg" alt="Becks" width={64} height={64} className="kit-footer-avatar" />
+              <div>
+                <h2 className="kit-footer-tip-heading">{WORDING.footerHeading}</h2>
+                <p>{WORDING.footer}</p>
+              </div>
             </div>
+            <KofiLink placement="footer" label={WORDING.footerLink} />
+            <svg className="kit-footer-wave bottom" viewBox="0 0 390 14" preserveAspectRatio="none" aria-hidden="true"><path d={WAVE} /></svg>
           </div>
-          <KofiLink placement="footer" label={WORDING.footerLink} />
-          <svg className="kit-footer-wave bottom" viewBox="0 0 390 14" preserveAspectRatio="none" aria-hidden="true"><path d={WAVE} /></svg>
-        </div>
-      )}
-      {feedbackHref && <p><a href={feedbackHref}>{STANDARD.links.feedback}</a></p>}
-      {credits && <><h2 className="kit-footer-heading">Footer</h2><FooterFold>{credits}</FooterFold></>}
-      <p>
-        <a href={privacyHref}>{STANDARD.links.privacy}</a>
-        {contactEmail && <> <span aria-hidden="true">·</span> <a href={`mailto:${contactEmail}`}>{STANDARD.links.contact}</a></>}
-        {termsHref && <> <span aria-hidden="true">·</span> <a href={termsHref}>{STANDARD.links.terms}</a></>}
-      </p>
-      {iosHint && <p>{STANDARD.iosHint}</p>}
-      {children}
+        )}
+        {feedbackHref && <p><a href={feedbackHref}>{STANDARD.links.feedback}</a></p>}
+        {credits && <><h2 className="kit-footer-heading">Footer</h2><FooterFold>{credits}</FooterFold></>}
+        <p>
+          <a href={privacyHref}>{STANDARD.links.privacy}</a>
+          {contactEmail && <> <span aria-hidden="true">·</span> <a href={`mailto:${contactEmail}`}>{STANDARD.links.contact}</a></>}
+          {termsHref && <> <span aria-hidden="true">·</span> <a href={termsHref}>{STANDARD.links.terms}</a></>}
+        </p>
+        {iosHint && <p>{STANDARD.iosHint}</p>}
+        {children}
+      </div>
     </footer>
   );
 }
