@@ -102,7 +102,7 @@ export default function App() {
       </main>
       <TabBar tabs={tabs} />
       <TeacherSlot path={path} />
-      <Footer feedbackHref="/feedback" contactEmail={CONTACT_EMAIL || undefined} iosHint={isIos()}><p>This app is dedicated to my sports massage anatomy teacher, the inimitable oracle of anatomy, Alice Grayson</p></Footer>
+      <Footer feedbackHref="/feedback" contactEmail={CONTACT_EMAIL || undefined} iosHint={isIos()} credits={<p>This app is dedicated to my sports massage anatomy teacher, the inimitable oracle of anatomy, Alice Grayson</p>} />
     </AuthProvider>
   );
 }
