@@ -80,7 +80,7 @@ The hamstrings are a classic example. In sprinters, the long head of **biceps fe
 
    Why: A gap suggests a grade 3 tear, which needs medical assessment. Deep massage and hard stretching could make a fresh tear worse. DOMS comes on gradually after exercise, not as a sudden sharp pain.
 
-Sources: [NHS, Sprains and strains](https://www.nhs.uk/conditions/sprains-and-strains/); [Physiopedia, Hamstring Strain](https://www.physio-pedia.com/Hamstring_Muscle_Strain)
+Sources: [NHS, Sprains and strains](https://www.nhs.uk/conditions/sprains-and-strains/); [Physiopedia, Hamstring Strain](https://www.physio-pedia.com/Hamstring_Muscle_Strain); [An update on the grading of muscle injuries: a narrative review (2016), Joints](https://pmc.ncbi.nlm.nih.gov/articles/PMC4914372/)
 
 ## Lesson 17.2: Ligament sprains and the rolled ankle (about 15 minutes)
 
@@ -154,7 +154,7 @@ The **anterior talofibular ligament** (**ATFL**) is the most commonly injured li
 
    Why: Not being able to bear weight is a reason the NHS gives to seek help. Deep work and stretching into inversion would stress a fresh injury, and running it off ignores a warning sign.
 
-Sources: [Physiopedia, Ligament Sprain](https://www.physio-pedia.com/Ligament_Sprain); [Physiopedia, Anterior Talo-Fibular Ligament (ATFL)](https://www.physio-pedia.com/Anterior_Talo-Fibular_Ligament_(ATFL)); [Physiopedia, Management of Lateral Ankle Sprains](https://www.physio-pedia.com/Management_of_Lateral_Ankle_Sprains); [NHS, Sprains and strains](https://www.nhs.uk/conditions/sprains-and-strains/)
+Sources: [Physiopedia, Ligament Sprain](https://www.physio-pedia.com/Ligament_Sprain); [Physiopedia, Anterior Talo-Fibular Ligament (ATFL)](https://www.physio-pedia.com/Anterior_Talo-Fibular_Ligament_(ATFL)); [Physiopedia, Management of Lateral Ankle Sprains](https://www.physio-pedia.com/Management_of_Lateral_Ankle_Sprains); [NHS, Sprains and strains](https://www.nhs.uk/conditions/sprains-and-strains/); [Return to Play After a Lateral Ligament Ankle Sprain (2020), Current Reviews in Musculoskeletal Medicine](https://pmc.ncbi.nlm.nih.gov/articles/PMC7251008/)
 
 ## Lesson 17.3: Tendinopathy (about 15 minutes)
 
@@ -228,7 +228,7 @@ Later the authors added that one tendon can have areas at different stages at on
 
    Why: The patellar tendon runs just below the kneecap, and jumping loads it heavily. The Achilles is at the back of the ankle, supraspinatus is in the shoulder, and biceps femoris is at the back of the knee.
 
-Sources: [Khan and others, Histopathology of common tendinopathies, Sports Medicine (PubMed)](https://pubmed.ncbi.nlm.nih.gov/10418074/); [Cook and Purdam, Is tendon pathology a continuum?, British Journal of Sports Medicine](https://bjsm.bmj.com/content/43/6/409)
+Sources: [Khan and others, Histopathology of common tendinopathies, Sports Medicine (PubMed)](https://pubmed.ncbi.nlm.nih.gov/10418074/); [Cook and Purdam, Is tendon pathology a continuum?, British Journal of Sports Medicine](https://bjsm.bmj.com/content/43/6/409); [Continuum model of tendon pathology: where are we now? (2013), International Journal of Experimental Pathology](https://pmc.ncbi.nlm.nih.gov/articles/PMC3721455/)
 
 ## Lesson 17.4: Muscle soreness after exercise (DOMS) (about 15 minutes)
 
@@ -312,7 +312,7 @@ Sources: [Wikipedia, Delayed onset muscle soreness](https://en.wikipedia.org/wik
 
 It’s more likely when someone starts exercising after a break, runs or jumps on hard surfaces, or has poor running technique. It isn’t serious and usually gets better within a few weeks.
 
-A **stress fracture** is a tiny crack in a bone from repeated stress. The tibia and the metatarsals in the foot are common sites. Physiopedia describes MTSS as an early stage on the same path towards a tibial stress fracture.
+A **stress fracture** is a tiny crack in a bone from repeated stress. The tibia and the metatarsals in the foot are common sites. Researchers often describe MTSS as an early stage on the same path towards a tibial stress fracture.
 
 The clue is how spread out the pain is. Shin splints hurt along a long strip of bone, more than 5 cm. A stress fracture hurts in one small spot, and pressing that spot hurts. Its pain gets worse with running or jumping and eases with rest. Stress fractures don’t always show on an X-ray.
 
@@ -380,13 +380,13 @@ The NHS says to see a GP if it hasn’t improved after 2 weeks of self-care, if 
 
    Why: The NHS lists tingling or loss of feeling in the foot as a reason to see a GP. Deeper massage won’t answer the question, tingling isn’t a normal sign, and walking barefoot on hard floors is one of the things to avoid.
 
-Sources: [NHS, Shin splints](https://www.nhs.uk/conditions/shin-splints/); [Physiopedia, Medial Tibial Stress Syndrome](https://www.physio-pedia.com/Medial_Tibial_Stress_Syndrome); [Radiopaedia, Medial tibial stress syndrome](https://radiopaedia.org/articles/10776); [Gloucestershire Hospitals NHS, Caring for a stress fracture](https://www.gloshospitals.nhs.uk/documents/26002/Caring_for_a_stress_fracture_GHPI1576_03_26.pdf); [NHS, Plantar fasciitis](https://www.nhs.uk/conditions/plantar-fasciitis/)
+Sources: [NHS, Shin splints](https://www.nhs.uk/conditions/shin-splints/); [Physiopedia, Medial Tibial Stress Syndrome](https://www.physio-pedia.com/Medial_Tibial_Stress_Syndrome); [Radiopaedia, Medial tibial stress syndrome](https://radiopaedia.org/articles/10776); [Medial Tibial Stress Syndrome: A Scoping Review (2025), Cureus](https://pmc.ncbi.nlm.nih.gov/articles/PMC11958822/); [Gloucestershire Hospitals NHS, Caring for a stress fracture](https://www.gloshospitals.nhs.uk/documents/26002/Caring_for_a_stress_fracture_GHPI1576_03_26.pdf); [Stress fractures (2022), Archives of Endocrinology and Metabolism](https://pmc.ncbi.nlm.nih.gov/articles/PMC10118812/); [NHS, Plantar fasciitis](https://www.nhs.uk/conditions/plantar-fasciitis/)
 
 ## Lesson 17.6: Achilles rupture, frozen shoulder and concussion (about 15 minutes)
 
 ### Achilles tendon rupture
 
-An **Achilles tendon rupture** is a tear right through the tendon at the back of the ankle. It often happens with a sudden push of the calf, such as sprinting.
+An **Achilles tendon rupture** is a partial or complete tear of the tendon at the back of the ankle. It often happens with a sudden push of the calf, such as sprinting.
 
 People often say it felt as if someone had kicked or hit them in the back of the heel or calf, and they turn round to find nobody there. There may be a snap or pop. Afterwards they struggle to walk and can’t stand on tiptoe.
 
