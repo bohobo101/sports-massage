@@ -167,6 +167,62 @@ Share this page with the teacher. Status key: done, in progress, next, not start
 | 35.7 | Special tests: shoulder, elbow and wrist | facts checked | not yet taken |
 | 35.8 | The ten-second press test and trigger point release | facts checked | not yet taken |
 | 35.9 | McKenzie and Williams exercises | facts checked | not yet taken |
+| 36 | Face muscles, muscle shapes and tissue feel (content/lessons/module-36-face-muscles-shapes-and-feel.md) | facts checked (30 Dec 2026) | not yet taken |
+| 36.1 | Face muscles: scalp, eyes and nose | facts checked | not yet taken |
+| 36.2 | Face muscles: smile, frown and chew | facts checked | not yet taken |
+| 36.3 | Muscle shapes, tone and repair | facts checked | not yet taken |
+| 36.4 | What problem tissue feels like | facts checked | not yet taken |
+| 37 | Hormones, digestion, kidneys and what massage really does (content/lessons/module-37-other-body-systems.md) | facts checked (30 Dec 2026) | not yet taken |
+| 37.1 | Hormones and stress | facts checked | not yet taken |
+| 37.2 | Digestion and the tummy | facts checked | not yet taken |
+| 37.3 | Kidneys and bladder | facts checked | not yet taken |
+| 37.4 | Periods, pregnancy and the pelvis | facts checked | not yet taken |
+| 37.5 | What massage really does to each system | facts checked | not yet taken |
+| 40 | Your room, your couch and your oils (content/lessons/module-40-room-couch-and-oils.md) | facts checked (30 Dec 2026) | not yet taken |
+| 40.1 | Setting up the treatment room | facts checked | not yet taken |
+| 40.2 | Choosing and caring for your couch | facts checked | not yet taken |
+| 40.3 | Oils, creams, powders, gels and waxes | facts checked | not yet taken |
+| 40.4 | Patch tests, allergy, storage and towels | facts checked | not yet taken |
+| 41 | Reading the skin, and when not to massage (content/lessons/module-41-skin-and-contraindications.md) | facts checked (30 Dec 2026) | not yet taken |
+| 41.1 | Skin types and skin colour | facts checked | not yet taken |
+| 41.2 | Naming what you see: skin marks | facts checked | not yet taken |
+| 41.3 | Skin conditions: can I massage this? | facts checked | not yet taken |
+| 41.4 | Local, total, caution: the full set | facts checked | not yet taken |
+| 41.5 | Heart, blood and circulation | facts checked | not yet taken |
+| 41.6 | Nerves, bones and joints | facts checked | not yet taken |
+| 41.7 | Cancer, infections, pregnancy and the GP letter | facts checked | not yet taken |
+| 42 | Meeting, planning and treating the client (content/lessons/module-42-consult-plan-and-treat.md) | facts checked (30 Dec 2026) | not yet taken |
+| 42.1 | The first conversation | facts checked | not yet taken |
+| 42.2 | Personal questions, consent and confidentiality | facts checked | not yet taken |
+| 42.3 | Planning a treatment and adapting it | facts checked | not yet taken |
+| 42.4 | Getting the client ready: towels and supports | facts checked | not yet taken |
+| 42.5 | Strokes in detail: glides and kneads | facts checked | not yet taken |
+| 42.6 | Friction, percussion, vibration, compression and flow | facts checked | not yet taken |
+| 43 | Aftercare, records and growing as a therapist (content/lessons/module-43-aftercare-records-and-reflection.md) | facts checked (30 Dec 2026) | not yet taken |
+| 43.1 | What can happen during a massage | facts checked | not yet taken |
+| 43.2 | After the treatment, and the “healing crisis” | facts checked | not yet taken |
+| 43.3 | Aftercare and home care | facts checked | not yet taken |
+| 43.4 | Writing and keeping records | facts checked | not yet taken |
+| 43.5 | Reflective practice: learning from every client | facts checked | not yet taken |
+| 43.6 | Goals, CPD and your career | facts checked | not yet taken |
+| 38 | Becoming a massage therapist (content/lessons/module-38-becoming-a-massage-therapist.md) | facts checked (30 Dec 2026) | not yet taken |
+| 38.1 | What massage is, and where it came from | facts checked | not yet taken |
+| 38.2 | Holistic, Swedish and sports massage | facts checked | not yet taken |
+| 38.3 | What you can say, and working with others | facts checked | not yet taken |
+| 38.4 | Professional bodies, standards and how you present yourself | facts checked | not yet taken |
+| 38.5 | Looking after your own body | facts checked | not yet taken |
+| 38.6 | Working alone and staying safe | facts checked | not yet taken |
+| 39 | Law, risk and germs (content/lessons/module-39-law-risk-and-germs.md) | facts checked (30 Dec 2026) | not yet taken |
+| 39.1 | Who is responsible for what | facts checked | not yet taken |
+| 39.2 | How to do a risk assessment | facts checked | not yet taken |
+| 39.3 | Accidents, first aid, fire and electricity | facts checked | not yet taken |
+| 39.4 | Insurance, licences and fair treatment | facts checked | not yet taken |
+| 39.5 | Germs, cleaning levels and warning labels | facts checked | not yet taken |
+| 44 | Hands, feet, skin extras and textbook words (content/lessons/module-44-hands-feet-skin-and-words.md) | facts checked (30 Dec 2026) | not yet taken |
+| 44.1 | Forearm and hand muscles | facts checked | not yet taken |
+| 44.2 | Toe movers and other small leg muscles | facts checked | not yet taken |
+| 44.3 | Skin extras: oil, goosebumps and redness | facts checked | not yet taken |
+| 44.4 | Textbook words and claims to handle with care | facts checked | not yet taken |
 
 ## Notes for the teacher
 
