@@ -14,7 +14,7 @@ export default function SupportSection({ photoSrc, className = '' }: { photoSrc:
         <h2 id="kofi-support-heading" className="kofi-card-heading">{WORDING.supportHeading}</h2>
         <p>{WORDING.supportNote}{NBSP}<span aria-hidden="true">❤</span></p>
       </div>
-      <div className="kofi-actions"><KofiLink spot="support" look="filled" cup label={WORDING.cardButton} /></div>
+      <div className="kofi-actions"><KofiLink spot="support" look="filled" label={WORDING.cardButton} /></div>
     </section>
   );
 }
