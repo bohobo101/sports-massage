@@ -375,3 +375,6 @@ main p > a:only-child { display:inline-flex; align-items:center; min-height:44px
 /* Footer card (suggestion, 30 Dec): the whole footer sits in a soft card, like the lesson cards, so it reads as a footer. */
 .kit-footer-card { max-width: var(--kit-page-max); margin: 24px auto 0; padding: 24px 16px 16px; border-radius: 12px; background: linear-gradient(90deg, var(--band-from) 0%, var(--band-to) 100%) top / 100% 8px no-repeat, #EFEFEF; box-shadow: 0 2px 8px rgba(74, 40, 120, 0.12); }
 .kit-footer-card .footer-fold-body:not(.open)::after { background: linear-gradient(to bottom, transparent, #EFEFEF); }
+
+/* Ko-fi box sits ABOVE the footer card, never inside it (PLAYBOOK 5.10, 30 Dec 2026) */
+.footer-kofi-box { width: 100%; box-sizing: border-box; max-width: var(--kit-page-max, 1100px); margin: 24px auto 0; padding: 0 var(--kit-gutter, 16px); }
