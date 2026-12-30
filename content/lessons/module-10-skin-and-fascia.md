@@ -40,7 +40,7 @@ From the surface down, the layers are: corneum, lucidum (thick skin only), granu
 
 **Memory aid: Come, Let’s Get Sun Burnt.** Corneum, Lucidum, Granulosum, Spinosum, Basale: surface to deep. Lucidum only turns up on palms and soles, like a guest who only comes to the hands-and-feet party.
 
-**On the couch.** The skin flakes on your towel after a session are stratum corneum cells: dead, keratin-filled and ready to come off. And because the epidermis has no blood vessels, a tiny scrape that doesn’t bleed has only touched the epidermis.
+**On the couch.** The skin flakes on your towel after a session are stratum corneum cells: dead, keratin-filled and ready to come off. And because the epidermis has no blood vessels, a tiny scrape that doesn’t bleed has probably only touched the epidermis.
 
 **Simpler version (shown on "I don't understand").** The top layer of skin has no blood vessels. New cells are made at the bottom and move up, toughening with keratin and dying as they go. The dead top layer is replaced about every 4 weeks. Palms and soles have one extra layer.
 
@@ -87,7 +87,7 @@ The **reticular layer**, deeper and much thicker, is dense irregular connective 
    - C. The hypodermis
    - D. The deep fascia
 
-   Why: Only the epidermis, because it has no blood vessels. The dermis, hypodermis and fascia all have a blood supply, so damage reaching any of them would usually bleed.
+   Why: Only the epidermis, because it has no blood vessels. The dermis and hypodermis both have a good blood supply, so damage that deep would usually bleed.
 
 4. Where would you find the stratum lucidum?
 
@@ -107,7 +107,7 @@ The **reticular layer**, deeper and much thicker, is dense irregular connective 
 
    Why: Elastin, the springs in the reticular dermis. Keratin toughens the epidermis but doesn’t recoil, fat cushions and insulates, and melanin is skin pigment that protects against UV light.
 
-Sources: [OpenStax Anatomy and Physiology, 5.1 Layers of the Skin](https://openstax.org/books/anatomy-and-physiology/pages/5-1-layers-of-the-skin)
+Sources: [OpenStax Anatomy and Physiology, 5.1 Layers of the Skin](https://openstax.org/books/anatomy-and-physiology/pages/5-1-layers-of-the-skin); [OpenStax Anatomy and Physiology, 4.2 Epithelial Tissue](https://openstax.org/books/anatomy-and-physiology/pages/4-2-epithelial-tissue)
 
 ## Lesson 10.2: What skin feels and does (about 15 minutes)
 
@@ -123,7 +123,7 @@ Meissner corpuscles sit in the papillary dermis and detect light touch. They are
 
 **Picture this.** A three-piece band in your client’s skin. Meissner is the light-fingered harpist near the top who notices the softest brush. Pacinian is the bass player down in the basement who only feels the buzz of vibration. Merkel is the drummer sitting right at the bottom of the epidermis keeping touch time.
 
-**Memory aid: Meissner is mild, Pacinian is percussion.** Meissner: mild, light touch, near the top. Pacinian: pulsing vibration and deep pressure, down deep. Merkel marks the spot: steady touch, at the base of the epidermis.
+**Memory aid: Meissner is mild, Pacinian is percussion.** Meissner: mild, light touch, near the top. Pacinian: pulsing vibration and deep pressure, down deep. Merkel marks the spot: touch, at the base of the epidermis.
 
 **On the couch.** A feather-light first stroke still gets noticed, thanks to Meissner corpuscles, which is why a calm, confident first touch matters so much. Vibration techniques are talking mainly to the Pacinian corpuscles further down.
 
@@ -188,7 +188,7 @@ Skin also makes vitamin D when UV light hits it.
    - C. Melanin is released
    - D. Arterioles narrow to save heat
 
-   Why: Dermal arterioles widen so more warm blood comes to the surface: red to shed. Arterioles narrowing is the opposite, keeping heat in, which makes skin pale. The epidermis doesn’t thicken in a workout, and melanin is brown pigment for sun protection.
+   Why: Dermal arterioles widen so more warm blood comes to the surface: red to shed. Arterioles narrowing is the opposite, keeping heat in, which makes skin pale. The epidermis doesn’t thicken in a workout, and melanin is a pigment that protects against UV light.
 
 4. Which part of the nervous system steers sweating and skin blood flow?
 
@@ -208,7 +208,7 @@ Skin also makes vitamin D when UV light hits it.
 
    Why: It protects against UV damage: the sunshade. Vibration is the Pacinian corpuscle’s job, stretch comes from elastin, and waterproofing comes from keratin and fatty molecules in the stratum corneum.
 
-Sources: [OpenStax Anatomy and Physiology, 5.3 Functions of the Integumentary System](https://openstax.org/books/anatomy-and-physiology/pages/5-3-functions-of-the-integumentary-system); [OpenStax Anatomy and Physiology, 5.1 Layers of the Skin](https://openstax.org/books/anatomy-and-physiology/pages/5-1-layers-of-the-skin)
+Sources: [OpenStax Anatomy and Physiology, 5.3 Functions of the Integumentary System](https://openstax.org/books/anatomy-and-physiology/pages/5-3-functions-of-the-integumentary-system); [OpenStax Anatomy and Physiology, 5.1 Layers of the Skin](https://openstax.org/books/anatomy-and-physiology/pages/5-1-layers-of-the-skin); [OpenStax Anatomy and Physiology, 14.1 Sensory Perception](https://openstax.org/books/anatomy-and-physiology/pages/14-1-sensory-perception)
 
 ## Lesson 10.3: Fascia and tissue glide (about 20 minutes)
 
@@ -232,7 +232,7 @@ Fascia protects and supports deeper structures, reduces friction between muscles
 
 ### Tissue glide: why layers slide
 
-Healthy tissues need to slide over each other when you move. Deep fascia is built in 2 to 3 layers of collagen fibres, each layer running at a different angle, with a very thin layer of loose connective tissue between them so they can slide.
+Healthy tissues need to slide over each other when you move. Deep fascia is built in 2 to 3 layers of collagen fibres, and the fibres in neighbouring layers may run in different directions, with a very thin layer of loose connective tissue between them so they can slide.
 
 A slippery substance called **hyaluronan** (also called hyaluronic acid) sits between the deep fascia and the muscle, and in the loose tissue between the fascial layers. It acts as a lubricant so the layers can glide.
 
@@ -295,4 +295,4 @@ Researchers have suggested that massage and warmth might help loosen sticky hyal
 
    Why: The fascia lata, around the thigh. The stratum basale is the bottom layer of the epidermis, the Meissner corpuscle is a touch receptor, and the papillary dermis is the top part of the dermis.
 
-Sources: [Kenhub, Fascia](https://www.kenhub.com/en/library/anatomy/fascia); [Radiopaedia, Fascia](https://radiopaedia.org/articles/fascia); [Pratt (2021), Hyaluronan and the Fascial Frontier, International Journal of Molecular Sciences 22(13): 6845](https://pmc.ncbi.nlm.nih.gov/articles/PMC8269293); [Fede and others (2018), Quantification of hyaluronan in human fasciae, Journal of Anatomy 233(4): 552 to 556](https://pmc.ncbi.nlm.nih.gov/articles/PMC6131966); [OpenStax Anatomy and Physiology, 5.1 Layers of the Skin](https://openstax.org/books/anatomy-and-physiology/pages/5-1-layers-of-the-skin)
+Sources: [Kenhub, Fascia](https://www.kenhub.com/en/library/anatomy/fascia); [Radiopaedia, Fascia](https://radiopaedia.org/articles/fascia); [Pratt (2021), Hyaluronan and the Fascial Frontier, International Journal of Molecular Sciences 22(13): 6845](https://pmc.ncbi.nlm.nih.gov/articles/PMC8269293); [Fede and others (2018), Quantification of hyaluronan in human fasciae, Journal of Anatomy 233(4): 552 to 556](https://pmc.ncbi.nlm.nih.gov/articles/PMC6131966); [Fede and others (2021), A Closer Look at the Cellular and Molecular Components of the Deep/Muscular Fasciae, International Journal of Molecular Sciences](https://pmc.ncbi.nlm.nih.gov/articles/PMC7866861/); [OpenStax Anatomy and Physiology, 5.1 Layers of the Skin](https://openstax.org/books/anatomy-and-physiology/pages/5-1-layers-of-the-skin)
