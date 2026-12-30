@@ -3,6 +3,9 @@ import KofiLink from './KofiLink';
 import { WORDING } from '../lib/kofi';
 import { STANDARD } from '../lib/standard';
 
+/** Wavy edge for the tip box (PLAYBOOK 5.10). */
+const WAVE = 'M0 7Q24 0 49 7T98 7T147 7T196 7T245 7T294 7T343 7T390 7V14H0Z';
+
 /**
  * Quiet footer (PLAYBOOK section 7): one support line, then privacy and contact. No cookie settings: analytics is cookieless (PLAYBOOK section 4).
  * Set `web={false}` in an Android build: Ko-fi is web only.
@@ -13,8 +16,17 @@ export default function Footer({ contactEmail, feedbackHref, privacyHref = '/pri
     <footer className="kit-footer">
       {web && (
         <div className="kit-footer-tip">
-          <p>{WORDING.footer}</p>
-          <KofiLink placement="footer" />
+          <svg className="kit-footer-wave top" viewBox="0 0 390 14" preserveAspectRatio="none" aria-hidden="true"><path d={WAVE} /></svg>
+          <p className="kit-footer-hearts" aria-hidden="true">♥ ♥ ♥</p>
+          <div className="kit-footer-tip-body">
+            <img src="/images/bex-avatar.jpg" alt="Becks" width={64} height={64} className="kit-footer-avatar" />
+            <div>
+              <h2 className="kit-footer-tip-heading">{WORDING.footerHeading}</h2>
+              <p>{WORDING.footer}</p>
+            </div>
+          </div>
+          <KofiLink placement="footer" label={WORDING.footerLink} />
+          <svg className="kit-footer-wave bottom" viewBox="0 0 390 14" preserveAspectRatio="none" aria-hidden="true"><path d={WAVE} /></svg>
         </div>
       )}
       <p>

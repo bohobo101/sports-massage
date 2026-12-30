@@ -226,11 +226,21 @@ mark.term { background: var(--tert-saffron); color: var(--deep-cobalt); font-wei
 .teacher-note-panel textarea { width: 100%; box-sizing: border-box; font: inherit; }
 
 /* Footer tip box (PLAYBOOK section 5): line and button together */
-.kit-footer-tip { display: flex; flex-direction: column; align-items: flex-start; gap:8px; max-width: 40rem; margin: 6px auto; padding:12px 16px; background:#fbeef6; border:0; border-radius:8px; }
-@media (min-width: 640px) { .kit-footer-tip { flex-direction: row; align-items: center; justify-content:space-between; gap:16px; text-align: left; } }
-.kit-footer-tip p { color:#000; margin: 0; font-size: 1rem; }
-.kit-footer .kit-footer-tip a.kit-kofi { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; padding: 2px 12px; font-size: 1rem; border-radius:8px; background: #fff; color:#000; border:2px solid #970c64; font-weight:600; text-decoration: none; }
+/* Footer tip box (PLAYBOOK 5.10, as Mauritian Creole PR 141): midnight-blue wavy edges, hearts, photo, heading and line, then one outlined button centred in the box. Text left-aligned. */
+.kit-footer-tip { position: relative; display: flex; flex-direction: column; align-items: center; gap: 12px; max-width: 40rem; margin: 1.5rem auto 0.5rem; padding: 28px 16px; text-align: left; }
+.kit-footer-wave { position: absolute; left: 0; width: 100%; height: 14px; fill: var(--midnight-blue); pointer-events: none; }
+.kit-footer-wave.top { top: 0; }
+.kit-footer-wave.bottom { bottom: 0; transform: scaleY(-1); }
+.kit-footer-tip .kit-footer-hearts { margin: 0; color: var(--midnight-blue); letter-spacing: .35em; font-size: .875rem; white-space: nowrap; }
+.kit-footer-tip-body { display: flex; align-items: center; gap: 16px; width: 100%; }
+.kit-footer-tip-body > div { display: flex; flex-direction: column; gap: 6px; }
+.kit-footer-avatar { width: 64px; height: 64px; flex: 0 0 64px; border-radius: 9999px; object-fit: cover; border: 2px solid var(--midnight-blue); }
+.kit-footer-tip-heading { margin: 0; font-size: 1.0625rem; font-weight: 400; color: var(--kit-accent); }
+.kit-footer-tip p { color: var(--kit-ink); margin: 0; font-size: 1rem; }
+.kit-footer .kit-footer-tip a.kit-kofi { display: inline-flex; align-items: center; justify-content: center; gap: 6px; min-height: 44px; padding: 4px 16px; box-sizing: border-box; font-size: 1rem; border-radius: 8px; background: #fff; color: var(--kit-ink); border: 2px solid var(--midnight-blue); font-weight: 500; text-decoration: none; white-space: nowrap; }
+.kit-footer .kit-footer-tip a.kit-kofi:hover { background: var(--kit-tint); }
 .kit-footer-tip .kit-kofi-label { text-decoration: none; }
+@media (max-width: 480px) { .kit-footer .kit-footer-tip a.kit-kofi { width: 100%; white-space: normal; } }
 
 /* Header Ko-fi link: in the flow, top right, small */
 .header-tip-row { display: flex; justify-content: flex-end; margin: 8px 0 0; }
@@ -242,7 +252,7 @@ mark.term { background: var(--tert-saffron); color: var(--deep-cobalt); font-wei
 @media (min-width: 1100px) { .kit-header-tip-full { display: inline; } }
 
 /* Phones: the header tip is a full-width pill, and the footer tip button centres its text. */
-@media (max-width: 640px) { .kit-header-tip { justify-content: center; text-align: center; } .kit-footer .kit-footer-tip a.kit-kofi { width: 100%; justify-content: flex-start; text-align: left; white-space: normal; } }
+@media (max-width: 640px) { .kit-header-tip { justify-content: center; text-align: center; } }
 
 /* Topaz and pearl look (PALETTE.md). Header and bottom bar: indigo to teal, white text 7.03:1 or better along the gradient. */
 .home-drop { background: linear-gradient(135deg, var(--topaz-from) 0%, var(--topaz-to) 100%); }
