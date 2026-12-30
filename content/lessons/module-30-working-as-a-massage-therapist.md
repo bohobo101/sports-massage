@@ -285,15 +285,15 @@ Wash your hands before and after each client.
 
 ### Cleaning your kit
 
-This is Australian guidance, not UK guidance. For items you can wash, such as tweezers, scissors and face brushes, wash in warm water and detergent, rinse in hot running water, and dry with a lint-free cloth. For items that cannot be immersed, such as electrical devices, wipe with warm detergent water, rinse with hot water, dry, then wipe with 70 per cent alcohol and let it dry.
+Council licence conditions for massage premises set the baseline. Greenwich’s 2023 terms say couches must be wiped with a suitable disinfectant between clients, towels changed between clients, and couch roll changed between clients. Richmond’s conditions say equipment must be serviced and maintained to the maker’s advice with records kept, and bench-top sterilisers must be calibrated. These rules apply in those boroughs, so check your own council’s conditions.
 
 **Picture this.** A clean tool is a tool you can trust. Wash it, then dry it.
 
-**Memory aid: Wash, rinse, dry, wipe.** Warm soapy water, hot rinse, dry well, then alcohol if it cannot be dunked.
+**Memory aid: Wipe, change, record.** Wipe the couch, change the towels and couch roll, and keep the records.
 
 **On the couch.** Clean the couch surface and the bolster after every client, and wash towels hot between clients.
 
-**Simpler version (shown on "I don't understand").** Wash what you can in soapy water, rinse, dry. Wipe electrical kit with soapy water and then alcohol. This guide is from Australia, so check UK guidance before you rely on it.
+**Simpler version (shown on "I don't understand").** Wipe the couch between clients, change the towels and couch roll, and keep the equipment serviced. Your council may have its own rules, so check them.
 
 ### Knowledge check 30.5
 
@@ -315,25 +315,25 @@ This is Australian guidance, not UK guidance. For items you can wash, such as tw
 
    Why: The method uses the elbow so that clean hands do not touch the tap.
 
-3. For an electrical device that cannot be dunked, what is the final step in the Australian guide?
+3. Under the Greenwich licence terms, what must happen to the couch between clients?
 
-   - A. Wipe with 70 per cent alcohol and let it dry (right answer)
-   - B. Leave it wet overnight
-   - C. Spray with air freshener
-   - D. Put it in a drawer straight away
+   - A. Nothing
+   - B. It must be wiped with a suitable disinfectant (right answer)
+   - C. It must be covered in plastic
+   - D. It must be left in the sun
 
-   Why: After washing and drying, the guide says to wipe with 70 per cent alcohol and let it dry.
+   Why: The terms say couches must be wiped with a suitable disinfectant between clients.
 
-4. How often should you wash your hands with a client?
+4. When must your hands be washed, according to the Richmond licence conditions?
 
    - A. Only at the start of the day
-   - B. Before and after each client (right answer)
+   - B. Immediately before carrying out each treatment (right answer)
    - C. Only if they look dirty
-   - D. Never with gloves on
+   - D. Never while wearing gloves
 
-   Why: Hands should be washed before and after each client, as the Australian guide advises.
+   Why: Richmond’s conditions say hands must be kept clean and washed immediately before carrying out any treatment.
 
-Sources: [NHS Scotland National Infection Prevention and Control Manual, Appendix 1: how to hand wash](https://www.nipcm.hps.scot.nhs.uk/appendices/appendix-1-how-to-hand-wash/); [Western Australia Department of Health, Guide to cleaning and disinfecting equipment for the body art, beauty and nail industries (Australian guidance)](https://www.health.wa.gov.au/en/Articles/F_I/Guide-to-cleaning-and-disinfecting-equipment-for-the-body-art-beauty-and-nail-industries)
+Sources: [NHS Scotland National Infection Prevention and Control Manual, Appendix 1: how to hand wash](https://www.nipcm.hps.scot.nhs.uk/appendices/appendix-1-how-to-hand-wash/); [Royal Borough of Greenwich, Special Treatment Licence Terms and Conditions 2023](https://www.royalgreenwich.gov.uk/download/downloads/id/2770/sc1_massage_and_reflexology_licence_terms_and_conditions.pdf); [London Borough of Richmond upon Thames, Massage and special treatment standard conditions](https://richmond.gov.uk/media/2564/mst_-_standard_conditions.pdf)
 
 ## Lesson 30.6: After the massage: what clients may feel (about 15 minutes)
 
@@ -349,7 +349,7 @@ Tell the client what to expect before you start, so the first few hours are not 
 
 **On the couch.** Before the client gets dressed, tell them which after-effects to expect and when to contact you or their doctor.
 
-**Simpler version (shown on "I don't understand").** After a sports massage, a client may feel bruised, sore or tired. Tell them this in advance.
+**Simpler version (shown on "I don't understand").** After a sports massage, a client may feel bruised, sore or tired. Tell them this in advance. Greenwich’s licence says you must give aftercare advice after every treatment, including what to do if a bad reaction happens, and give it in writing if you can.
 
 ### When to get advice
 
@@ -401,4 +401,4 @@ The Healthdirect page says that if you want to use sports massage for a health c
 
    Why: Explaining what to expect helps the client know whether their feelings are normal.
 
-Sources: [Healthdirect Australia, Sports massage (Australian government health information)](https://www.healthdirect.gov.au/treatments-and-self-care/sports-massage)
+Sources: [Royal Borough of Greenwich, Special Treatment Licence Terms and Conditions 2023](https://www.royalgreenwich.gov.uk/download/downloads/id/2770/sc1_massage_and_reflexology_licence_terms_and_conditions.pdf); [Healthdirect Australia, Sports massage (Australian government health information)](https://www.healthdirect.gov.au/treatments-and-self-care/sports-massage)
