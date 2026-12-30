@@ -101,7 +101,7 @@ Added to cover the practical content in the Level 4 learner manual: assessment t
 | 43 | Aftercare, records and growing as a therapist | What can happen during a massage; After the treatment, and the “healing crisis”; Aftercare and home care; Writing and keeping records; Reflective practice: learning from every client; Goals, CPD and your career | Facts checked against sources; in the app |
 | 38 | Becoming a massage therapist | What massage is, and where it came from; Holistic, Swedish and sports massage; What you can say, and working with others; Professional bodies, standards and how you present yourself; Looking after your own body; Working alone and staying safe | Facts checked against sources; in the app |
 | 39 | Law, risk and germs | Who is responsible for what; How to do a risk assessment; Accidents, first aid, fire and electricity; Insurance, licences and fair treatment; Germs, cleaning levels and warning labels | Facts checked against sources; in the app |
-| 44 | Hands, feet, skin extras and textbook words | Forearm and hand muscles; Toe movers and other small leg muscles; Skin extras: oil, goosebumps and redness; Textbook words and claims to handle with care | Facts checked against sources; in the app |
+| 44 | Hands, feet, exercise extras and textbook words | Forearm and hand muscles; Toe movers and other small leg muscles; Skin extras: oil, goosebumps and redness; Textbook words and claims to handle with care; Exercise extras: progressions, stretches and the foam roller | Facts checked against sources; in the app |
 
 ## Rhythm
 

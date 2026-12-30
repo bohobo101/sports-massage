@@ -105,7 +105,7 @@ describe('lesson content', () => {
     expect(LESSONS.filter((l) => l.module === 41).map((l) => l.code)).toEqual(['41.1', '41.2', '41.3', '41.4', '41.5', '41.6', '41.7']);
     expect(LESSONS.filter((l) => l.module === 42).map((l) => l.code)).toEqual(['42.1', '42.2', '42.3', '42.4', '42.5', '42.6']);
     expect(LESSONS.filter((l) => l.module === 43).map((l) => l.code)).toEqual(['43.1', '43.2', '43.3', '43.4', '43.5', '43.6']);
-    expect(LESSONS.filter((l) => l.module === 44).map((l) => l.code)).toEqual(['44.1', '44.2', '44.3', '44.4']);
+    expect(LESSONS.filter((l) => l.module === 44).map((l) => l.code)).toEqual(['44.1', '44.2', '44.3', '44.4', '44.5']);
     for (const l of LESSONS) {
       expect(l.questions.length).toBeGreaterThan(0);
       expect(l.sources.length).toBeGreaterThan(0);

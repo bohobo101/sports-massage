@@ -218,11 +218,12 @@ Share this page with the teacher. Status key: done, in progress, next, not start
 | 39.3 | Accidents, first aid, fire and electricity | facts checked | not yet taken |
 | 39.4 | Insurance, licences and fair treatment | facts checked | not yet taken |
 | 39.5 | Germs, cleaning levels and warning labels | facts checked | not yet taken |
-| 44 | Hands, feet, skin extras and textbook words (content/lessons/module-44-hands-feet-skin-and-words.md) | facts checked (30 Dec 2026) | not yet taken |
+| 44 | Hands, feet, exercise extras and textbook words (content/lessons/module-44-hands-feet-skin-and-words.md) | facts checked (30 Dec 2026) | not yet taken |
 | 44.1 | Forearm and hand muscles | facts checked | not yet taken |
 | 44.2 | Toe movers and other small leg muscles | facts checked | not yet taken |
 | 44.3 | Skin extras: oil, goosebumps and redness | facts checked | not yet taken |
 | 44.4 | Textbook words and claims to handle with care | facts checked | not yet taken |
+| 44.5 | Exercise extras: progressions, stretches and the foam roller | facts checked | not yet taken |
 
 ## Notes for the teacher
 

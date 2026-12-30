@@ -317,3 +317,99 @@ Your workbook says massage releases **endorphins**, the body’s own painkillers
    Why: One small study found a modest rise for about an hour and another found no change. Give the textbook answer in the exam and be careful with clients.
 
 Sources: [Wikipedia, Lordosis](https://en.wikipedia.org/wiki/Hyperlordosis); [Wikipedia, Genu valgum](https://en.wikipedia.org/wiki/Genu_valgum); [Wikipedia, Genu varum](https://en.wikipedia.org/wiki/Genu_varum); [Wikipedia, Neck pain](https://en.wikipedia.org/wiki/Neck_pain); [Wikipedia, Low back pain](https://en.wikipedia.org/wiki/Low_back_pain); [Wikipedia, Neurapraxia](https://en.wikipedia.org/wiki/Neurapraxia); [NHS, Joint hypermobility syndrome](https://www.nhs.uk/conditions/joint-hypermobility-syndrome/); [Wikipedia, Ground substance](https://en.wikipedia.org/wiki/Ground_substance); [Wikipedia, Viscoelasticity](https://en.wikipedia.org/wiki/Viscoelasticity); [Wikipedia, Craniosacral therapy](https://en.wikipedia.org/wiki/Craniosacral_therapy); [Kaada and Torsteinbø 1989, Beta-endorphins in connective tissue massage (PubMed)](https://pubmed.ncbi.nlm.nih.gov/2526775/); [Day and colleagues 1987, Effect of massage on beta-endorphin (PubMed)](https://pubmed.ncbi.nlm.nih.gov/2954166/)
+
+## Lesson 44.5: Exercise extras: progressions, stretches and the foam roller (about 20 minutes)
+
+### Making an exercise easier or harder
+
+To **progress** an exercise is to make it harder. To **regress** it is to make it easier. Your manual gives three ways to progress: still to moving, one muscle to the whole body, and simple exercise to real-life task.
+
+It also gives an order: get **stability** before movement, then good quality movement, then strength. For balance, start on a firm floor with two feet and support. Then take the support away and go to one foot.
+
+To regress a push-up, use the knees, a box or a wall. To regress a lunge, hold a wall or step backwards.
+
+**Picture this.** A ladder: step up when it is easy, step down when it hurts or wobbles.
+
+**Memory aid: Still, whole, real.** Hold it still, use the whole body, then make it real life.
+
+**On the couch.** Watch the client do three repeats before they leave. If the third looks worse than the first, step down a rung.
+
+**Simpler version (shown on "I don't understand").** Make exercises harder a little at a time. If one is too hard, there is always an easier version.
+
+### The exercises your manual names
+
+**Inner unit** is your manual’s name for the deep trunk muscles. They include **transversus abdominis**, **multifidus**, the pelvic floor and the diaphragm.
+
+**Setting the shoulder blade** means holding the blade steady against the ribs first, then adding arm movement.
+
+**Band side step:** loop a small band above the ankles and step sideways. Moving the leg out to the side works **gluteus medius**.
+
+**Hip flexor stretch:** in a split stance with the back straight, reach one leg behind until the front of that hip stretches.
+
+**Upper back stretch:** link the fingers in front at shoulder height, round the upper back and draw the blades apart. This is for the trapezius and rhomboids.
+
+**Chinese plank**, as your manual teaches it: lie on your back with one leg nearly straight, press that heel down and hold, with the other knee drawn to the chest. It works the hamstrings and gluteal muscles without moving.
+
+**Picture this.** A crab walking sideways with a rubber band round its ankles: that is gluteus medius at work.
+
+**Memory aid: Blade before arm.** Set the shoulder blade, then move the arm.
+
+**On the couch.** Choose one or two, not all six. No exercise should cause pain. If it does, stop and suggest a physiotherapist or GP.
+
+**Simpler version (shown on "I don't understand").** These are simple home exercises for the hip, back and shoulder. Pick one or two.
+
+### Foam rollers and running in water
+
+**SMR** in your manual stands for **self-myofascial release**, which usually means a foam roller. A review of 32 studies found that rolling increases range of movement and seems useful for recovery after hard exercise. Long-term benefits are not known.
+
+Your manual says it lengthens the iliotibial band. That band is very tough, so say “it may feel looser” instead.
+
+**Deep water running** means running with a float belt without touching the bottom. It takes load off the legs, and a review found it builds fitness about as well as running on land.
+
+**Picture this.** A rolling pin for people, and a cartoon runner whose feet never reach the ground.
+
+**Memory aid: Roll for range.** Foam rolling gives short-term range. It is not a cure.
+
+**On the couch.** For an injured runner who is worried about fitness, suggest asking their physiotherapist about deep water running. A client who can’t swim well needs supervision.
+
+**Simpler version (shown on "I don't understand").** A foam roller can help you move more freely for a while. Running in deep water keeps you fit without pounding your legs.
+
+### Knowledge check 44.5
+
+1. What does it mean to regress an exercise?
+
+   - A. Make it harder
+   - B. Make it easier (right answer)
+   - C. Stop exercising for good
+   - D. Do it faster
+
+   Why: Regress means step back to an easier version. Making it harder is progressing it.
+
+2. Which muscle is the band side step mainly for?
+
+   - A. Rhomboids
+   - B. Biceps
+   - C. Tibialis anterior
+   - D. Gluteus medius (right answer)
+
+   Why: Stepping out to the side is hip abduction, and gluteus medius does it. The upper back stretch is the one for the rhomboids.
+
+3. What comes before arm movements when you train an unsteady shoulder?
+
+   - A. Holding the shoulder blade steady (right answer)
+   - B. Lifting the heaviest weight
+   - C. Running in deep water
+   - D. Stretching the calf
+
+   Why: Your manual teaches the blade first and the arm after, because the arm moves from the blade.
+
+4. What does the research say about foam rolling?
+
+   - A. It permanently lengthens the iliotibial band
+   - B. It heals torn ligaments
+   - C. It increases range of movement, but long-term benefits are not known (right answer)
+   - D. It has no effect on movement
+
+   Why: Reviews find more range after rolling. A lasting change is not shown, and the iliotibial band is very tough.
+
+Sources: [Wikipedia, Core stability](https://en.wikipedia.org/wiki/Core_stability); [OrthoInfo, Hip Conditioning Program](https://www.orthoinfo.org/en/recovery/hip-conditioning-program/); [OrthoInfo, Rotator Cuff and Shoulder Conditioning Program](https://orthoinfo.aaos.org/en/recovery/rotator-cuff-and-shoulder-conditioning-program/); [Skinner and others 2020, Foam rolling review (PubMed)](https://pubmed.ncbi.nlm.nih.gov/32825976/); [Wikipedia, Foam roller](https://en.wikipedia.org/wiki/Foam_roller); [Kwok and others 2022, Deep water running review (PubMed)](https://pubmed.ncbi.nlm.nih.gov/35954790/)

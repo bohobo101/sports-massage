@@ -35,6 +35,12 @@ const VISCO = { title: 'Wikipedia, Viscoelasticity', url: 'https://en.wikipedia.
 const CST = { title: 'Wikipedia, Craniosacral therapy', url: 'https://en.wikipedia.org/wiki/Craniosacral_therapy' };
 const ENDO1 = { title: 'Kaada and Torsteinbø 1989, Beta-endorphins in connective tissue massage (PubMed)', url: 'https://pubmed.ncbi.nlm.nih.gov/2526775/' };
 const ENDO2 = { title: 'Day and colleagues 1987, Effect of massage on beta-endorphin (PubMed)', url: 'https://pubmed.ncbi.nlm.nih.gov/2954166/' };
+const CORE = { title: 'Wikipedia, Core stability', url: 'https://en.wikipedia.org/wiki/Core_stability' };
+const HIPEX = { title: 'OrthoInfo, Hip Conditioning Program', url: 'https://www.orthoinfo.org/en/recovery/hip-conditioning-program/' };
+const SHEX = { title: 'OrthoInfo, Rotator Cuff and Shoulder Conditioning Program', url: 'https://orthoinfo.aaos.org/en/recovery/rotator-cuff-and-shoulder-conditioning-program/' };
+const FOAM = { title: 'Skinner and others 2020, Foam rolling review (PubMed)', url: 'https://pubmed.ncbi.nlm.nih.gov/32825976/' };
+const FOAMW = { title: 'Wikipedia, Foam roller', url: 'https://en.wikipedia.org/wiki/Foam_roller' };
+const WATER = { title: 'Kwok and others 2022, Deep water running review (PubMed)', url: 'https://pubmed.ncbi.nlm.nih.gov/35954790/' };
 
 export const MODULE_44_LESSONS: Lesson[] = [
   {
@@ -324,6 +330,89 @@ export const MODULE_44_LESSONS: Lesson[] = [
         options: ['A large rise every time', 'That endorphins do not exist', 'Small studies with mixed results', 'That massage blocks pain for a month'],
         answer: 2,
         explanation: 'One small study found a modest rise for about an hour and another found no change. Give the textbook answer in the exam and be careful with clients.',
+      },
+    ],
+  },
+  {
+    id: 'm44-l5-exercise-extras',
+    module: 44,
+    code: '44.5',
+    title: 'Exercise extras: progressions, stretches and the foam roller',
+    minutes: 20,
+    reviewed: true,
+    sources: [CORE, HIPEX, SHEX, FOAM, FOAMW, WATER],
+    sections: [
+      {
+        id: 'm44-l5-ladder',
+        heading: 'Making an exercise easier or harder',
+        paragraphs: [
+          'To **progress** an exercise is to make it harder. To **regress** it is to make it easier. Your manual gives three ways to progress: still to moving, one muscle to the whole body, and simple exercise to real-life task.',
+          'It also gives an order: get **stability** before movement, then good quality movement, then strength. For balance, start on a firm floor with two feet and support. Then take the support away and go to one foot.',
+          'To regress a push-up, use the knees, a box or a wall. To regress a lunge, hold a wall or step backwards.',
+        ],
+        picture: 'A ladder: step up when it is easy, step down when it hurts or wobbles.',
+        memoryAid: { title: 'Still, whole, real', text: 'Hold it still, use the whole body, then make it real life.' },
+        onTheCouch: 'Watch the client do three repeats before they leave. If the third looks worse than the first, step down a rung.',
+        simpler: 'Make exercises harder a little at a time. If one is too hard, there is always an easier version.',
+      },
+      {
+        id: 'm44-l5-examples',
+        heading: 'The exercises your manual names',
+        paragraphs: [
+          '**Inner unit** is your manual’s name for the deep trunk muscles. They include **transversus abdominis**, **multifidus**, the pelvic floor and the diaphragm.',
+          '**Setting the shoulder blade** means holding the blade steady against the ribs first, then adding arm movement.',
+          '**Band side step:** loop a small band above the ankles and step sideways. Moving the leg out to the side works **gluteus medius**.',
+          '**Hip flexor stretch:** in a split stance with the back straight, reach one leg behind until the front of that hip stretches.',
+          '**Upper back stretch:** link the fingers in front at shoulder height, round the upper back and draw the blades apart. This is for the trapezius and rhomboids.',
+          '**Chinese plank**, as your manual teaches it: lie on your back with one leg nearly straight, press that heel down and hold, with the other knee drawn to the chest. It works the hamstrings and gluteal muscles without moving.',
+        ],
+        picture: 'A crab walking sideways with a rubber band round its ankles: that is gluteus medius at work.',
+        memoryAid: { title: 'Blade before arm', text: 'Set the shoulder blade, then move the arm.' },
+        onTheCouch: 'Choose one or two, not all six. No exercise should cause pain. If it does, stop and suggest a physiotherapist or GP.',
+        simpler: 'These are simple home exercises for the hip, back and shoulder. Pick one or two.',
+      },
+      {
+        id: 'm44-l5-roller',
+        heading: 'Foam rollers and running in water',
+        paragraphs: [
+          '**SMR** in your manual stands for **self-myofascial release**, which usually means a foam roller. A review of 32 studies found that rolling increases range of movement and seems useful for recovery after hard exercise. Long-term benefits are not known.',
+          'Your manual says it lengthens the iliotibial band. That band is very tough, so say “it may feel looser” instead.',
+          '**Deep water running** means running with a float belt without touching the bottom. It takes load off the legs, and a review found it builds fitness about as well as running on land.',
+        ],
+        picture: 'A rolling pin for people, and a cartoon runner whose feet never reach the ground.',
+        memoryAid: { title: 'Roll for range', text: 'Foam rolling gives short-term range. It is not a cure.' },
+        onTheCouch: 'For an injured runner who is worried about fitness, suggest asking their physiotherapist about deep water running. A client who can’t swim well needs supervision.',
+        simpler: 'A foam roller can help you move more freely for a while. Running in deep water keeps you fit without pounding your legs.',
+      },
+    ],
+    questions: [
+      {
+        id: 'm44-q5-1',
+        prompt: 'What does it mean to regress an exercise?',
+        options: ['Make it harder', 'Make it easier', 'Stop exercising for good', 'Do it faster'],
+        answer: 1,
+        explanation: 'Regress means step back to an easier version. Making it harder is progressing it.',
+      },
+      {
+        id: 'm44-q5-2',
+        prompt: 'Which muscle is the band side step mainly for?',
+        options: ['Rhomboids', 'Biceps', 'Tibialis anterior', 'Gluteus medius'],
+        answer: 3,
+        explanation: 'Stepping out to the side is hip abduction, and gluteus medius does it. The upper back stretch is the one for the rhomboids.',
+      },
+      {
+        id: 'm44-q5-3',
+        prompt: 'What comes before arm movements when you train an unsteady shoulder?',
+        options: ['Holding the shoulder blade steady', 'Lifting the heaviest weight', 'Running in deep water', 'Stretching the calf'],
+        answer: 0,
+        explanation: 'Your manual teaches the blade first and the arm after, because the arm moves from the blade.',
+      },
+      {
+        id: 'm44-q5-4',
+        prompt: 'What does the research say about foam rolling?',
+        options: ['It permanently lengthens the iliotibial band', 'It heals torn ligaments', 'It increases range of movement, but long-term benefits are not known', 'It has no effect on movement'],
+        answer: 2,
+        explanation: 'Reviews find more range after rolling. A lasting change is not shown, and the iliotibial band is very tough.',
       },
     ],
   },
