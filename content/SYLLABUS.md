@@ -1,12 +1,12 @@
 ---
 course: Sports Massage Anatomy and Physiology (Level 4 study plan)
-status: all 28 modules in the app, updated 29 Dec 2026; modules 23 to 28 drafted and not yet fact-checked; teacher check pending
+status: modules 1 to 35 in the app, updated 30 Dec 2026; facts checked against the sources in each lesson; teacher check pending
 reviewed: false
 ---
 
 # Sports Massage Anatomy and Physiology
 
-A course in 6 phases and 22 modules. Each module has lessons. Each lesson ends with a short check (pass mark 75 per cent). Missed questions come back in the app's review queue.
+A course in 7 phases and 35 modules. Each module has lessons. Each lesson ends with a short check (pass mark 75 per cent). Missed questions come back in the app's review queue.
 
 Time: 20 to 45 minutes a day. Progress is in content/PROGRESS.md, which is shared with the teacher.
 
@@ -74,7 +74,7 @@ Module 5 became the muscular system map, so the nervous system moved to Module 6
 | 21 | Case studies and professional practice | Consent and records; contraindications; professional practice and a worked case; two more cases (a calf and a shoulder) | In app, sourced; teacher check pending |
 | 22 | Functional movements | Movement groups for the hips and legs (squat, hinge, lunge, one-leg stand); movement groups for the trunk and arms (push, reach, twist, backbend) | In app, sourced; teacher check pending |
 
-## Phase 7: Practical application (Modules 23 to 28, drafted 29 Dec 2026)
+## Phase 7: Practical application (Modules 23 onwards)
 
 Added to cover the practical content in the Level 4 learner manual: assessment tests, the regional conditions the manual covers, soft tissue techniques, and corrective exercise. The facts were checked against the sources listed in each lesson on 30 Dec 2026. They still need B3x’s review.
 
@@ -86,6 +86,13 @@ Added to cover the practical content in the Level 4 learner manual: assessment t
 | 26 | Knee and ankle conditions | Patellofemoral pain; iliotibial band; plantar fascia; ankle and foot | Facts checked against sources; waiting for review |
 | 27 | Soft tissue techniques | Trigger point theory; Positional Release; transverse frictions; connective tissue massage | Facts checked against sources; waiting for review |
 | 28 | Corrective exercise | Principles; spine and hip; shoulder and knee; ankle, elbow, wrist and hand | Facts checked against sources; waiting for review |
+| 29 | Hand and chest conditions | Trigger finger: the catch and the click; Dupuytren’s contracture: the palm that pulls; Thoracic outlet syndrome: the squeezed nerves | Facts checked against sources; in the app |
+| 30 | Working as a massage therapist | Health, safety and manual handling; Safeguarding, chaperones and vulnerable adults; Client records, data and complaints; Your equipment and your products; Hygiene: your hands and your kit; After the massage: what clients may feel | Facts checked against sources; in the app |
+| 31 | Wrist and knee conditions | De Quervain’s tenosynovitis: the thumb side of the wrist; Osgood-Schlatter: the bump below the kneecap | Facts checked against sources; in the app |
+| 32 | Posture patterns, and more spine and hip conditions | Posture from the side: hollow, flat and sway back; Rounded, twisted and crossed: kyphosis, scoliosis and upper cross; Facet joints, slipped vertebrae and everyday back pain; Buttock pain: the sacroiliac joint and piriformis; Groin strain, hernia, snapping hip and hip bursitis | Facts checked against sources; in the app |
+| 33 | More shoulder, elbow, forearm and finger injuries | Shoulder rhythm, dislocation and the AC joint; Biceps tendon tears: the Popeye arm; Golfer’s elbow and the swollen elbow tip; Forearm pressure and finger injuries | Facts checked against sources; in the app |
+| 34 | Knee ligaments and cartilage, lower leg and toes | The four knee ligaments: ACL, PCL, MCL and LCL; Torn cartilage and loose bodies: the knee that locks; The front of the knee: cartilage, tendon, bursa and wasting; Calf pain: strain, clot or compartment?; Big toes and toenails | Facts checked against sources; in the app |
+| 35 | Assessment toolkit | ARTS, the plumb line and end feel; Everyday movement tests; Movement screening: the seven FMS tests and common faults; Special tests: ankle and foot; Special tests: the knee; Special tests: hip and spine; Special tests: shoulder, elbow and wrist; The ten-second press test and trigger point release; McKenzie and Williams exercises | Facts checked against sources; in the app |
 
 ## Rhythm
 
