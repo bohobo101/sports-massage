@@ -4,10 +4,13 @@ import { dueQuestionIds } from '../lessons/review';
 import { useLearning } from '../lessons/store';
 import FavouriteToggle from '../components/FavouriteToggle';
 import NavIcon from '../components/NavIcon';
+import { sectionCounts, scaleTotals } from '../lessons/scale';
 
 export default function Lessons() {
   const learning = useLearning();
   const toRevisit = dueQuestionIds(learning.cards, Date.now()).length;
+  const counts = sectionCounts();
+  const totals = scaleTotals();
   return (
     <>
       <h1>Lessons</h1>
@@ -16,11 +19,16 @@ export default function Lessons() {
         {toRevisit > 0 && (<><a href="/review">Questions to revisit: {toRevisit}</a> · </>)}
         <a href="/favourites"><NavIcon name="favourite" /> Favourites</a> · <a href="/muscle-cards"><NavIcon name="cards" /> Muscle cards</a> · <a href="/mnemonics"><NavIcon name="memory" /> Memory aids</a>
       </p>
+      <section className="kit-card course-scale" aria-labelledby="scale-h">
+        <h2 id="scale-h">How much there is</h2>
+        <p>{totals.sections} sections, {totals.lessons} lessons and {totals.questions} check questions.</p>
+      </section>
       {MODULES.map((m, i) => (
         <Fragment key={m.number}>
         {m.practice && !MODULES[i - 1]?.practice && (<h2 className="practice-heading">Massage practice (not anatomy)</h2>)}
         <section key={m.number} className="kit-card" aria-labelledby={`m${m.number}-h`}>
           <h2 id={`m${m.number}-h`}>Module {m.number}: {m.title}</h2>
+          <p className="scale-line">{counts[i].lessons} {counts[i].lessons === 1 ? 'lesson' : 'lessons'} · {counts[i].questions} check {counts[i].questions === 1 ? 'question' : 'questions'}</p>
           <ul className="kit-stripes">
             {m.lessons.map((id) => {
               const lesson = lessonById(id);
