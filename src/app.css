@@ -380,7 +380,7 @@ main p > a:only-child { display:inline-flex; align-items:center; min-height:44px
 .footer-kofi-box { width: 100%; box-sizing: border-box; max-width: var(--kit-page-max, 1100px); margin: 24px auto 0; padding: 0 var(--kit-gutter, 16px); }
 
 /* Compact sign-in (B3x, 30 Dec): tight 8px-grid gaps, all text left-aligned */
-.kit-google-btn { justify-content: flex-start; text-align: left; }
+.kit-google-btn { justify-content: flex-start; text-align: left; width: auto; align-self: flex-start; justify-self: start; }
 .kit-google-btn ~ h2 { margin: 16px 0 8px; font-size: 1.125rem; }
 .kit-google-btn ~ form .kit-field { margin-bottom: 8px; }
 .kit-google-btn ~ form .kit-field label { margin-bottom: 4px; }
