@@ -137,9 +137,9 @@ The cervical and lumbar curves are secondary curves. They develop after birth: t
 
 **Memory aid: Low, keyboard, S.** Same hook as Module 2. LOrdosis is the hollow in the LOw back, like the lord leaning back. Kyphosis is the upper-back hunch you get bent over a Keyboard. Scoliosis bends Sideways like the letter S.
 
-**On the couch.** You don’t diagnose these: you notice and refer. But knowing the words lets you understand a client’s doctor’s letter, and a client with scoliosis may feel one side of the back working harder than the other.
+**On the couch.** You don’t diagnose these: you notice and refer. But knowing the words helps you understand a client’s doctor’s letter and explain why the two sides of their back may not sit level.
 
-**Simpler version (shown on "I don't understand").** Kyphosis is a hunched upper back. Lordosis is a deep hollow in the lower back. Scoliosis is a sideways S-shaped curve.
+**Simpler version (shown on "I don't understand").** Kyphosis is a hunched upper back. Lordosis is a deep hollow in the lower back. Scoliosis is a sideways curve, with some twisting.
 
 ### Discs and ligaments
 
@@ -204,7 +204,7 @@ Ligaments hold the column together. The **anterior longitudinal ligament** runs 
 
    Why: The anterior longitudinal ligament: it’s at the front, so it stops you leaning back, away from it. The posterior longitudinal ligament does the opposite, resisting bending forwards. The ligamentum flavum and supraspinous ligament are at the back too, so leaning back doesn’t stretch them.
 
-Sources: [OpenStax Anatomy and Physiology, 7.3 The Vertebral Column](https://openstax.org/books/anatomy-and-physiology/pages/7-3-the-vertebral-column)
+Sources: [OpenStax Anatomy and Physiology, 7.3 The Vertebral Column](https://openstax.org/books/anatomy-and-physiology/pages/7-3-the-vertebral-column); [NHS, Sciatica](https://www.nhs.uk/conditions/sciatica/)
 
 ## Lesson 11.3: The muscles that hold you up (about 15 minutes)
 
