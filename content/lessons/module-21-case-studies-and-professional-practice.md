@@ -14,7 +14,7 @@ Four lessons: consent and client records; contraindications; professional practi
 
 Before you treat anyone, you need their **consent**. The NHS sets out three things that make consent valid.
 
-**Voluntary**: the decision is the client’s own, without pressure from you, friends or family. **Informed**: they know what the treatment involves, including its benefits and risks. **Capacity**: they can understand the information and use it to make a decision.
+**Voluntary**: the decision is the client’s own, without pressure from you, friends or family. **Informed**: they know what the treatment involves, including its benefits and risks, and whether there are other options. **Capacity**: they can understand the information and use it to make a decision.
 
 An adult with capacity can refuse treatment, and that decision must be respected.
 
@@ -80,7 +80,7 @@ So keep notes secure, only collect what you need, and be clear with clients abou
 
    Why: Stop: an adult with capacity can refuse, and consent can be withdrawn. Finishing, persuading or carrying on more gently all ignore what they said.
 
-Sources: [NHS, Consent to treatment](https://www.nhs.uk/conditions/consent-to-treatment/); [Sprintlaw, Special category data under UK GDPR explained](https://www.sprintlaw.co.uk/articles/special-category-data-under-uk-gdpr-explained)
+Sources: [NHS, Consent to treatment](https://www.nhs.uk/conditions/consent-to-treatment/); [Sprintlaw, Special category data under UK GDPR explained](https://www.sprintlaw.co.uk/articles/special-category-data-under-uk-gdpr-explained); [Information Commissioner’s Office (ICO), What is special category data?](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/lawful-basis/special-category-data/what-is-special-category-data/)
 
 ## Lesson 21.2: Contraindications: when not to massage (about 15 minutes)
 
@@ -230,7 +230,7 @@ Plan (Modules 16 and 20): at four days, Sam is between the inflammation peak and
 
    Why: Story and red flags, consent, test, healing stage, plan. The other orders test or plan before checking red flags and getting consent, which isn’t safe.
 
-Sources: [CNHC, Code of Conduct, Ethics and Performance](https://www.cnhc.org.uk/code-conduct-registrants); [Physiopedia, Soft Tissue Healing](https://www.physio-pedia.com/Soft_Tissue_Healing)
+Sources: [CNHC, Code of Conduct, Ethics and Performance](https://www.cnhc.org.uk/code-conduct-registrants); [CNHC, Code of Conduct, Ethics and Performance (full code, PDF)](https://www.cnhc.org.uk/assets/code-of-conduct-ethics-and-performance); [Physiopedia, Soft Tissue Healing](https://www.physio-pedia.com/Soft_Tissue_Healing); [Treatment of Skeletal Muscle Injury: A Review (2012), ISRN Orthopedics](https://pmc.ncbi.nlm.nih.gov/articles/PMC4063193/)
 
 ## Lesson 21.4: Two more cases: a calf and a shoulder (about 15 minutes)
 
@@ -308,4 +308,4 @@ Plan: the main treatment is exercise, so refer Priya to a physio for strengtheni
 
    Why: Exercise is the main treatment, and massage can support it. Friction hasn’t been shown to work on its own (Module 19), months of rest isn’t the plan, and evidence that the tendon is trapped is lacking.
 
-Sources: [NHS, Deep vein thrombosis (DVT)](https://www.nhs.uk/conditions/deep-vein-thrombosis-dvt/); [Patient.info (for professionals), Shoulder pain](https://patient.info/doctor/shoulder-pain-pro); [Physiotutors, Rotator cuff related shoulder pain](https://www.physiotutors.com/lectures/rotator-cuff-related-shoulder-pain)
+Sources: [NHS, Deep vein thrombosis (DVT)](https://www.nhs.uk/conditions/deep-vein-thrombosis-dvt/); [Patient.info (for professionals), Shoulder pain](https://patient.info/doctor/shoulder-pain-pro); [Physiotutors, Rotator cuff related shoulder pain](https://www.physiotutors.com/lectures/rotator-cuff-related-shoulder-pain); [Exercise interventions for rotator cuff-related shoulder pain: systematic review (2026), BMC Musculoskeletal Disorders](https://pmc.ncbi.nlm.nih.gov/articles/PMC13471655/)

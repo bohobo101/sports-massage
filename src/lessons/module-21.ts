@@ -14,6 +14,11 @@ const HEALING = { title: 'Physiopedia, Soft Tissue Healing', url: 'https://www.p
 
 const SHOULDER_PRO = { title: 'Patient.info (for professionals), Shoulder pain', url: 'https://patient.info/doctor/shoulder-pain-pro' };
 const RCRSP = { title: 'Physiotutors, Rotator cuff related shoulder pain', url: 'https://www.physiotutors.com/lectures/rotator-cuff-related-shoulder-pain' };
+const ICO = { title: 'Information Commissioner’s Office (ICO), What is special category data?', url: 'https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/lawful-basis/special-category-data/what-is-special-category-data/' };
+const CNHC_CODE = { title: 'CNHC, Code of Conduct, Ethics and Performance (full code, PDF)', url: 'https://www.cnhc.org.uk/assets/code-of-conduct-ethics-and-performance' };
+const MUSCLE_HEALING = { title: 'Treatment of Skeletal Muscle Injury: A Review (2012), ISRN Orthopedics', url: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC4063193/' };
+const RCRSP_REVIEW = { title: 'Exercise interventions for rotator cuff-related shoulder pain: systematic review (2026), BMC Musculoskeletal Disorders', url: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC13471655/' };
+
 export const MODULE_21_LESSONS: Lesson[] = [
   {
     id: 'm21-l1-consent',
@@ -22,14 +27,14 @@ export const MODULE_21_LESSONS: Lesson[] = [
     title: 'Consent and client records',
     minutes: 15,
     reviewed: true,
-    sources: [CONSENT, SPECIAL],
+    sources: [CONSENT, SPECIAL, ICO],
     sections: [
       {
         id: 'm21-l1-valid',
         heading: 'What makes consent valid',
         paragraphs: [
           'Before you treat anyone, you need their **consent**. The NHS sets out three things that make consent valid.',
-          '**Voluntary**: the decision is the client’s own, without pressure from you, friends or family. **Informed**: they know what the treatment involves, including its benefits and risks. **Capacity**: they can understand the information and use it to make a decision.',
+          '**Voluntary**: the decision is the client’s own, without pressure from you, friends or family. **Informed**: they know what the treatment involves, including its benefits and risks, and whether there are other options. **Capacity**: they can understand the information and use it to make a decision.',
           'An adult with capacity can refuse treatment, and that decision must be respected.',
         ],
         picture: 'A three-legged stool labelled Voluntary, Informed and Capacity. Take away any leg and the stool, and your consent, falls over.',
@@ -157,7 +162,7 @@ export const MODULE_21_LESSONS: Lesson[] = [
     title: 'Professional practice and a case to put it all together',
     minutes: 20,
     reviewed: true,
-    sources: [CNHC, HEALING],
+    sources: [CNHC, CNHC_CODE, HEALING, MUSCLE_HEALING],
     sections: [
       {
         id: 'm21-l3-code',
@@ -224,7 +229,7 @@ export const MODULE_21_LESSONS: Lesson[] = [
     title: 'Two more cases: a calf and a shoulder',
     minutes: 15,
     reviewed: true,
-    sources: [DVT, SHOULDER_PRO, RCRSP],
+    sources: [DVT, SHOULDER_PRO, RCRSP, RCRSP_REVIEW],
     sections: [
       {
         id: 'm21-l4-calf',
