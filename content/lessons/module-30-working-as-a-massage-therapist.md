@@ -266,3 +266,139 @@ Keep a list of the products you use, store them safely, and read the safety data
    Why: COSHH guidance covers risk assessment, protection, safety data sheets and training.
 
 Sources: [Legislation.gov.uk, Provision and Use of Work Equipment Regulations 1998, regulation 5 (maintenance)](https://www.legislation.gov.uk/uksi/1998/2306/regulation/5); [HSE, COSHH basics](https://www.hse.gov.uk/coshh/basics/index.htm)
+
+## Lesson 30.5: Hygiene: your hands and your kit (about 15 minutes)
+
+### Washing your hands
+
+Wash your hands with water and enough soap to cover all surfaces, then rub palms, backs of hands, between the fingers, thumbs and fingertips. The Scottish infection control manual says the washing steps should take at least 15 seconds. Rinse, dry with a towel, and turn the tap off with your elbow.
+
+Wash your hands before and after each client.
+
+**Picture this.** A 15-second song in your head while your hands do the work.
+
+**Memory aid: Fifteen seconds, every hand.** Soap, scrub all the surfaces, rinse, dry, elbow the tap.
+
+**On the couch.** Wash before you touch the client and again when you finish, so the client never meets your last client’s germs.
+
+**Simpler version (shown on "I don't understand").** Wash your hands with soap for at least 15 seconds, cover every surface, rinse, dry, and turn the tap off with your elbow. Do this before and after every client.
+
+### Cleaning your kit
+
+This is Australian guidance, not UK guidance. For items you can wash, such as tweezers, scissors and face brushes, wash in warm water and detergent, rinse in hot running water, and dry with a lint-free cloth. For items that cannot be immersed, such as electrical devices, wipe with warm detergent water, rinse with hot water, dry, then wipe with 70 per cent alcohol and let it dry.
+
+**Picture this.** A clean tool is a tool you can trust. Wash it, then dry it.
+
+**Memory aid: Wash, rinse, dry, wipe.** Warm soapy water, hot rinse, dry well, then alcohol if it cannot be dunked.
+
+**On the couch.** Clean the couch surface and the bolster after every client, and wash towels hot between clients.
+
+**Simpler version (shown on "I don't understand").** Wash what you can in soapy water, rinse, dry. Wipe electrical kit with soapy water and then alcohol. This guide is from Australia, so check UK guidance before you rely on it.
+
+### Knowledge check 30.5
+
+1. How long should the washing steps of hand washing take, according to the Scottish infection control manual?
+
+   - A. Two seconds
+   - B. At least 15 seconds (right answer)
+   - C. Exactly one minute
+   - D. Until the water runs cold
+
+   Why: The manual says steps 3 to 8 should take at least 15 seconds.
+
+2. How should you turn off the tap after washing your hands?
+
+   - A. With your wet hands
+   - B. With your elbow (right answer)
+   - C. With a dirty towel
+   - D. Leave it running
+
+   Why: The method uses the elbow so that clean hands do not touch the tap.
+
+3. For an electrical device that cannot be dunked, what is the final step in the Australian guide?
+
+   - A. Wipe with 70 per cent alcohol and let it dry (right answer)
+   - B. Leave it wet overnight
+   - C. Spray with air freshener
+   - D. Put it in a drawer straight away
+
+   Why: After washing and drying, the guide says to wipe with 70 per cent alcohol and let it dry.
+
+4. How often should you wash your hands with a client?
+
+   - A. Only at the start of the day
+   - B. Before and after each client (right answer)
+   - C. Only if they look dirty
+   - D. Never with gloves on
+
+   Why: Hands should be washed before and after each client, as the Australian guide advises.
+
+Sources: [NHS Scotland National Infection Prevention and Control Manual, Appendix 1: how to hand wash](https://www.nipcm.hps.scot.nhs.uk/appendices/appendix-1-how-to-hand-wash/); [Western Australia Department of Health, Guide to cleaning and disinfecting equipment for the body art, beauty and nail industries (Australian guidance)](https://www.health.wa.gov.au/en/Articles/F_I/Guide-to-cleaning-and-disinfecting-equipment-for-the-body-art-beauty-and-nail-industries)
+
+## Lesson 30.6: After the massage: what clients may feel (about 15 minutes)
+
+### Expected after-effects
+
+The Healthdirect page lists bruising, soreness and tiredness as possible side effects of sports massage, depending on the techniques used. It says some discomfort during a session is possible, and clients should say if they are in pain.
+
+Tell the client what to expect before you start, so the first few hours are not a surprise.
+
+**Picture this.** A good workout leaves you tired and a bit stiff. Massage can do the same.
+
+**Memory aid: Bruise, sore, tired.** The three things most clients notice afterwards.
+
+**On the couch.** Before the client gets dressed, tell them which after-effects to expect and when to contact you or their doctor.
+
+**Simpler version (shown on "I don't understand").** After a sports massage, a client may feel bruised, sore or tired. Tell them this in advance.
+
+### When to get advice
+
+The Healthdirect page says that if you want to use sports massage for a health condition or after an injury, you should talk to a doctor or physiotherapist first. Tell your therapist about any injury or condition, so they can adjust the treatment.
+
+**Picture this.** A doctor’s note on the couch: check first, then treat.
+
+**Memory aid: Ask first, tell always.** Check with a doctor or physio first, and always tell the therapist about injuries.
+
+**On the couch.** If a client has a health condition or injury you did not know about, stop, explain, and suggest they check with their doctor or physiotherapist before continuing.
+
+**Simpler version (shown on "I don't understand").** If a client has an injury or condition, they should check with a doctor or physio first. They should also tell their therapist about it.
+
+### Knowledge check 30.6
+
+1. Which of these is listed as a possible side effect of sports massage?
+
+   - A. Bruising (right answer)
+   - B. Permanent weight gain
+   - C. Loss of hearing
+   - D. Better eyesight
+
+   Why: Bruising, soreness and tiredness are listed as possible side effects.
+
+2. What should a client with an injury do before sports massage?
+
+   - A. Book the longest session
+   - B. Talk to a doctor or physiotherapist first (right answer)
+   - C. Skip the consultation
+   - D. Ask a friend
+
+   Why: The page advises talking to a doctor or physiotherapist first, especially after an injury.
+
+3. Why should the therapist be told about an injury or condition?
+
+   - A. So the therapist can adjust the treatment (right answer)
+   - B. So the price can go up
+   - C. So the client can skip the consultation
+   - D. It makes no difference
+
+   Why: Telling the therapist lets them adjust the treatment to keep the client safe.
+
+4. What should you do before the client gets dressed?
+
+   - A. Nothing
+   - B. Explain what after-effects to expect (right answer)
+   - C. Charge them twice
+   - D. Tell them to run a race
+
+   Why: Explaining what to expect helps the client know whether their feelings are normal.
+
+Sources: [Healthdirect Australia, Sports massage (Australian government health information)](https://www.healthdirect.gov.au/treatments-and-self-care/sports-massage)
