@@ -1,7 +1,7 @@
 import { STANDARD } from '../../lib/standard';
 import { useEffect, useId, useRef, useState, type FormEvent } from 'react';
 import DeleteAccount from '../../components/DeleteAccount';
-import SupportSection from '../../components/SupportSection';
+import SupportSection from '../kit-shared/components/SupportSection';
 import becks from '../../assets/becks.jpg';
 import PasswordField from '../../components/PasswordField';
 import { passwordProblem } from '../../lib/password';
@@ -25,7 +25,7 @@ function SignedIn() {
       <button type="button" className="kit-btn" onClick={() => void api.signOut()}>Sign out</button>
       {user!.owner && <p><a href="/superusers">Manage superusers</a></p>}
 
-      <SupportSection photoSrc={becks} />
+      <SupportSection photoSrc={becks} className="kit-card" />
 
       <h2>Delete your account</h2>
       <p>This deletes your account and everything saved to it.</p>
@@ -145,7 +145,7 @@ function SignIn() {
       </details>
 
       <p role="status" className="kit-status">{status}</p>
-      <SupportSection photoSrc={becks} />
+      <SupportSection photoSrc={becks} className="kit-card" />
     </>
   );
 }

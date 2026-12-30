@@ -42,11 +42,9 @@ p, li { max-width: 70ch; }
 /* Link underline (PLAYBOOK section 7): drawn as a background line under padding, so it sits clear of descenders (p, g, j, q, y) on body text and headings alike. */
 a { color: var(--kit-accent); text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 0.3em; text-decoration-skip-ink: auto; }
 a:hover { background-size: 100% 3px; }
-.kit-kofi, .vote-btn, .skip-link, .kit-ext, .kit-link-btn { background-image: none; padding-bottom: 0; }
+.vote-btn, .skip-link, .kit-ext, .kit-link-btn { background-image: none; padding-bottom: 0; }
 .kit-btn { background-image: none; }
 .kit-link-btn { text-decoration: underline; text-underline-offset: 0.3em; }
-/* Ko-fi link: underline the words only (2px, 0.3em offset), so the ↗ arrow is not underlined. */
-.kit-kofi-label { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 0.3em; text-decoration-skip-ink: auto; }
 .lead { font-size: 1.25rem; }
 
 /* Page width (PLAYBOOK 3.3): same column and gutter as the kit. */
@@ -79,10 +77,10 @@ main > .kit-card, main > section { margin: 24px 0; }
 
 .kit-footer { background: var(--panel); }
 .kit-footer a, .kit-footer .kit-link-btn { color: var(--link-on-panel); }
-.kit-footer a:not(.kit-kofi), .kit-footer .kit-link-btn { background-image: none; padding-bottom: 0; text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 0.3em; }
+.kit-footer a, .kit-footer .kit-link-btn { background-image: none; padding-bottom: 0; text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 0.3em; }
 .kit-footer p { margin: 4px auto; }
 /* 44px tap area for footer links (PLAYBOOK 5.1) */
-.kit-footer a:not(.kit-kofi) { display: inline-flex; align-items: center; min-height: 44px; }
+.kit-footer a { display: inline-flex; align-items: center; min-height: 44px; }
 .kit-footer { padding: 12px var(--kit-gutter); font-size: 1rem; line-height: 1.4; }
 /* Leave room so the fixed cookie bar never hides the footer */
 body:has(.kit-cookie) .kit-footer { padding-bottom: 160px; }
@@ -225,34 +223,7 @@ mark.term { background: var(--tert-saffron); color: var(--deep-cobalt); font-wei
 .teacher-note-panel h2 { margin-top: 0; font-size: 1.25rem; color: #4B1E7A; }
 .teacher-note-panel textarea { width: 100%; box-sizing: border-box; font: inherit; }
 
-/* Footer tip box (PLAYBOOK section 5): line and button together */
-/* Footer tip box (PLAYBOOK 5.10, as Mauritian Creole PR 141): midnight-blue wavy edges, hearts, photo, heading and line, then one outlined button centred in the box. Text left-aligned. */
-.kit-footer-tip { position: relative; display: flex; flex-direction: column; align-items: center; gap: 12px; max-width: 40rem; margin: 1.5rem auto 0.5rem; padding: 28px 16px; text-align: left; }
-.kit-footer-wave { position: absolute; left: 0; width: 100%; height: 14px; fill: var(--midnight-blue); pointer-events: none; }
-.kit-footer-wave.top { top: 0; }
-.kit-footer-wave.bottom { bottom: 0; transform: scaleY(-1); }
-.kit-footer-tip .kit-footer-hearts { margin: 0; color: var(--midnight-blue); letter-spacing: .35em; font-size: .875rem; white-space: nowrap; }
-.kit-footer-tip-body { display: flex; align-items: center; gap: 16px; width: 100%; }
-.kit-footer-tip-body > div { display: flex; flex-direction: column; gap: 6px; }
-.kit-footer-avatar { width: 64px; height: 64px; flex: 0 0 64px; border-radius: 9999px; object-fit: cover; border: 2px solid var(--midnight-blue); }
-.kit-footer-tip-heading { margin: 0; font-size: 1.0625rem; font-weight: 400; color: var(--kit-accent); }
-.kit-footer-tip p { color: var(--kit-ink); margin: 0; font-size: 1rem; }
-.kit-footer .kit-footer-tip a.kit-kofi { display: inline-flex; align-items: center; justify-content: center; gap: 6px; min-height: 44px; padding: 4px 16px; box-sizing: border-box; font-size: 1rem; border-radius: 8px; background: #fff; color: var(--kit-ink); border: 2px solid var(--midnight-blue); font-weight: 500; text-decoration: none; white-space: nowrap; }
-.kit-footer .kit-footer-tip a.kit-kofi:hover { background: var(--kit-tint); }
-.kit-footer-tip .kit-kofi-label { text-decoration: none; }
-@media (max-width: 480px) { .kit-footer .kit-footer-tip a.kit-kofi { width: 100%; white-space: normal; } }
-
-/* Header Ko-fi link: in the flow, top right, small */
-.header-tip-row { display: flex; justify-content: flex-end; margin: 8px 0 0; }
-.header-tip-row .kit-header-tip { color: var(--kit-accent); border-color: #006179; white-space: nowrap; }
-.kit-header-tip { display: inline-flex; align-items: center; justify-content: center; gap: 6px; width: fit-content; min-height: 44px; margin: 0; padding: 4px 12px; border: 2px solid #fff; border-radius: 999px; color: #fff; font-size: 1rem; text-decoration: none; }
-.kit-header-tip:hover { text-decoration: underline; }
-.kit-header-tip:focus-visible { outline: 3px solid var(--kit-focus); outline-offset: 0; box-shadow: 0 0 0 6px var(--kit-ink); }
-.kit-header-tip-full { display: none; }
-@media (min-width: 1100px) { .kit-header-tip-full { display: inline; } }
-
 /* Phones: the header tip is a full-width pill, and the footer tip button centres its text. */
-@media (max-width: 640px) { .kit-header-tip { justify-content: center; text-align: center; } }
 
 /* Topaz and pearl look (PALETTE.md). Header and bottom bar: indigo to teal, white text 7.03:1 or better along the gradient. */
 .home-drop { background: linear-gradient(135deg, var(--topaz-from) 0%, var(--topaz-to) 100%); }
@@ -354,11 +325,6 @@ main p > a:only-child { display:inline-flex; align-items:center; min-height:44px
   .home-figure { height: 86px; bottom: 11px; }
 }
 
-/* Wide screens: the tea button keeps its label on one line. */
-@media (min-width: 640px) { .kit-footer .kit-footer-tip a.kit-kofi { flex: none; } }
-
-/* Left aligned: the tip box spans the footer column and starts where the links do (PLAYBOOK 3.3). */
-.kit-footer .kit-footer-tip { max-width: var(--kit-page-max); margin-left: auto; margin-right: auto; justify-content: flex-start; }
 .kit-footer > p { max-width: var(--kit-page-max); margin-left: auto; margin-right: auto; } /* same left edge as the tip box */
 
 /* Footer order (PLAYBOOK 5.10): a Footer heading, then the faded section with Show more (suggestion, 30 Dec). */
@@ -376,9 +342,6 @@ main p > a:only-child { display:inline-flex; align-items:center; min-height:44px
 .kit-footer-card { max-width: var(--kit-page-max); margin: 24px auto 0; padding: 24px 16px 16px; border-radius: 12px; background: linear-gradient(90deg, var(--band-from) 0%, var(--band-to) 100%) top / 100% 8px no-repeat, #EFEFEF; box-shadow: 0 2px 8px rgba(74, 40, 120, 0.12); }
 .kit-footer-card .footer-fold-body:not(.open)::after { background: linear-gradient(to bottom, transparent, #EFEFEF); }
 
-/* Ko-fi box sits ABOVE the footer card, never inside it (PLAYBOOK 5.10, 30 Dec 2026) */
-.footer-kofi-box { width: 100%; box-sizing: border-box; max-width: var(--kit-page-max, 1100px); margin: 24px auto 0; padding: 0 var(--kit-gutter, 16px); }
-
 /* Compact sign-in (B3x, 30 Dec): tight 8px-grid gaps, all text left-aligned */
 .kit-google-btn { justify-content: flex-start; text-align: left; width: auto; align-self: flex-start; justify-self: start; }
 .kit-google-btn ~ h2 { margin: 16px 0 8px; font-size: 1.125rem; }
@@ -391,7 +354,9 @@ main p > a:only-child { display:inline-flex; align-items:center; min-height:44px
 /* Course scale (Lessons page): counts per module and in total */
 .scale-line { margin: 0 0 8px; }
 
-/* Footer Ko-fi button (PLAYBOOK 5.10, 3.1): outlined button, 44px target. Unscoped: the footer wrapper is not .kit-footer. */
-.kit-footer-tip a.kit-kofi { display: inline-flex; align-items: center; justify-content: center; gap: 6px; min-height: 44px; padding: 4px 16px; box-sizing: border-box; font-size: 1rem; border-radius: 8px; background: #fff; color: #0a1f44; border: 2px solid #006179; font-weight: 500; text-decoration: none; white-space: nowrap; }
-.kit-footer-tip a.kit-kofi:hover { background: #e9eef8; }
-@media (max-width: 480px) { .kit-footer-tip a.kit-kofi { width: 100%; white-space: normal; } }
+/* Shared Ko-fi pieces (src/kit-shared, PLAYBOOK 7.10): this app's colours. Doubled :root so they win over the shared defaults. */
+:root:root {
+  --kofi-ink: var(--kit-ink); --kofi-heading: var(--kit-accent); --kofi-decor: var(--midnight-blue); --kofi-line: var(--midnight-blue); --kofi-surface-hover: var(--kit-tint);
+  --kofi-pill-ink: var(--kit-accent); --kofi-pill-line: var(--midnight-blue); --kofi-fill: var(--midnight-blue); --kofi-fill-hover: var(--kit-accent);
+  --kofi-focus: var(--kit-focus); --kofi-focus-ink: var(--kit-ink); --kofi-display: var(--kit-display); --kofi-max: var(--kit-page-max); --kofi-gutter: var(--kit-gutter);
+}

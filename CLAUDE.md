@@ -29,3 +29,5 @@ Before changing anything in this app, read `PLAYBOOK.md` in the private repo [bo
 - UK English, no em dashes.
 - One branch and one draft pull request per change. Merge only when B3x says "merge". Never publish or deploy without asking.
 
+
+- `src/kit-shared/` is copied from the kit (Ko-fi pieces). Never edit it here: change it in `bohobo101/add-pwa-kit`, then run the kit's `scripts/sync.mjs` (PLAYBOOK section 7.10). This app's Ko-fi colours are the `--kofi-*` tokens in its own CSS.
