@@ -106,7 +106,7 @@ The shoulder joint proper is the **glenohumeral joint**: the ball-shaped head of
 
 That freedom costs stability. The socket is shallow, deepened a little by a lip of fibrocartilage called the **glenoid labrum**. The main support comes from the muscles crossing the joint, not from bone or ligaments.
 
-Most shoulder dislocations happen downwards (inferiorly). Two **bursae**, the subacromial and subscapular bursae, help prevent friction.
+Most shoulder dislocations happen forwards (anteriorly), often when the arm is raised away from the body. Two **bursae**, the subacromial and subscapular bursae, help prevent friction.
 
 **Picture this.** A golf ball sitting on a tee. It can roll in any direction, which is brilliant for movement, but it would fall off in a breeze. The labrum is a little rubber ring round the tee, and the rotator cuff is a hand cupped round the ball holding it on.
 
@@ -166,11 +166,11 @@ Bigger muscles do the heavy lifting: the **deltoid** is the main abductor of the
 4. In which direction do most shoulder dislocations happen?
 
    - A. Upwards
-   - B. Downwards (inferiorly) (right answer)
+   - B. Forwards (anteriorly) (right answer)
    - C. Backwards
    - D. They never dislocate
 
-   Why: Downwards (inferiorly), according to OpenStax. Upwards and backwards aren’t the usual direction, and “never” is wrong: the shoulder’s huge range of movement is exactly what makes it less stable.
+   Why: Forwards (anteriorly): the ball slides out of the front of the socket, often when the arm is raised away from the body. Upwards and backwards aren’t the usual direction, and “never” is wrong: the shoulder’s huge range of movement is exactly what makes it less stable.
 
 5. What is the main abductor of the arm?
 
@@ -181,7 +181,7 @@ Bigger muscles do the heavy lifting: the **deltoid** is the main abductor of the
 
    Why: The deltoid, with supraspinatus helping. Subscapularis medially rotates, latissimus dorsi moves the arm back, and the rhomboids move the scapula.
 
-Sources: [OpenStax Anatomy and Physiology, 9.6 Anatomy of Selected Synovial Joints](https://openstax.org/books/anatomy-and-physiology/pages/9-6-anatomy-of-selected-synovial-joints); [OpenStax Anatomy and Physiology, 11.5 Muscles of the Pectoral Girdle and Upper Limbs](https://openstax.org/books/anatomy-and-physiology/pages/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs)
+Sources: [OpenStax Anatomy and Physiology, 9.6 Anatomy of Selected Synovial Joints](https://openstax.org/books/anatomy-and-physiology/pages/9-6-anatomy-of-selected-synovial-joints); [OpenStax Anatomy and Physiology, 11.5 Muscles of the Pectoral Girdle and Upper Limbs](https://openstax.org/books/anatomy-and-physiology/pages/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs); [OrthoInfo (American Academy of Orthopaedic Surgeons), Dislocated Shoulder](https://orthoinfo.aaos.org/en/diseases--conditions/dislocated-shoulder/)
 
 ## Lesson 12.3: Elbow, forearm, wrist and hand (about 15 minutes)
 
@@ -282,4 +282,4 @@ The carpal bones form the walls and floor of the **carpal tunnel**, and a band c
 
    Why: Eight, one for each word of So Long To Pinky, Here Comes The Thumb. 5 is the metacarpals, 14 the phalanges, and 27 is the total for the wrist and hand together.
 
-Sources: [OpenStax Anatomy and Physiology, 9.6 Anatomy of Selected Synovial Joints](https://openstax.org/books/anatomy-and-physiology/pages/9-6-anatomy-of-selected-synovial-joints); [OpenStax Anatomy and Physiology, 8.2 Bones of the Upper Limb](https://openstax.org/books/anatomy-and-physiology/pages/8-2-bones-of-the-upper-limb); [OpenStax Anatomy and Physiology, 11.5 Muscles of the Pectoral Girdle and Upper Limbs](https://openstax.org/books/anatomy-and-physiology/pages/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs)
+Sources: [OpenStax Anatomy and Physiology, 9.6 Anatomy of Selected Synovial Joints](https://openstax.org/books/anatomy-and-physiology/pages/9-6-anatomy-of-selected-synovial-joints); [OpenStax Anatomy and Physiology, 8.2 Bones of the Upper Limb](https://openstax.org/books/anatomy-and-physiology/pages/8-2-bones-of-the-upper-limb); [OpenStax Anatomy and Physiology, 11.5 Muscles of the Pectoral Girdle and Upper Limbs](https://openstax.org/books/anatomy-and-physiology/pages/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs); [NHS, Tennis elbow](https://www.nhs.uk/conditions/tennis-elbow/); [OrthoInfo (American Academy of Orthopaedic Surgeons), Medial Epicondylitis (Golfer’s Elbow)](https://orthoinfo.aaos.org/en/diseases--conditions/medial-epicondylitis-golfers-elbow/)
