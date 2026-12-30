@@ -36,7 +36,7 @@ export default function Superusers() {
       <p role="status">{status}</p>
       {people === null && !failed && <p>Loading, please wait</p>}
       {people?.length === 0 && <p>Nobody has signed in yet</p>}
-      <ul className="kit-list">
+      <ul style={{ listStyle: "none", padding: 0, display: "grid", gap: 16 }}>
         {people?.map((p) => {
           const label = p.name ?? p.email ?? p.uid;
           return (
