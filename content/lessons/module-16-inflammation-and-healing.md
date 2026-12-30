@@ -52,7 +52,7 @@ If the cause isn’t sorted out, inflammation can become chronic. **Chronic infl
 
 **Picture this.** After a party, the first friends to arrive grab the mess quickly (neutrophils). Then the professional cleaners turn up with hoovers and bin bags to finish the job (macrophages).
 
-**Memory aid: Neutrophils first, macrophages mop up.** N comes before M in the alphabet and in the clean-up: neutrophils first, then macrophages (“macro” means big) for the big tidy.
+**Memory aid: Neutrophils first, macrophages mop up.** Neutrophils are the nimble ones, in first. Macrophages (“macro” means big) follow for the big tidy.
 
 **On the couch.** A client with rheumatoid arthritis may have flare-ups. During a flare, affected joints are inflamed, so avoid working on them and follow their doctor’s advice.
 
@@ -94,7 +94,7 @@ If the cause isn’t sorted out, inflammation can become chronic. **Chronic infl
    - C. Red blood cells, then platelets
    - D. Fibroblasts, then neutrophils
 
-   Why: Neutrophils first, macrophages mop up: N before M. Macrophages first is the same pair in the wrong order. Red cells and platelets aren’t the clean-up crew, and fibroblasts are the builders of the next lesson.
+   Why: Neutrophils first, macrophages mop up. Macrophages first is the same pair in the wrong order. Red cells and platelets aren’t the clean-up crew, and fibroblasts are the builders of the next lesson.
 
 Sources: [OpenStax Anatomy and Physiology, 21.2 Barrier Defenses and the Innate Immune Response](https://openstax.org/books/anatomy-and-physiology/pages/21-2-barrier-defenses-and-the-innate-immune-response)
 
@@ -186,7 +186,7 @@ E is **Elevate**: raise the limb above the heart. The evidence is weak, but the 
 
 A is Avoid anti-inflammatories. Inflammation is part of healing, and the authors say there is no high-quality evidence for ice on soft tissue injuries. Never tell a client to stop prescribed medicine.
 
-PEACE is a newer approach. The NHS still advises ice for up to 20 minutes every 2 to 3 hours, so know both. It also says to avoid massage for the first couple of days.
+PEACE is a newer approach, and doctors don’t all agree on avoiding ice and anti-inflammatories. The NHS still advises ice for up to 20 minutes every 2 to 3 hours, and says ibuprofen can bring down swelling, so know both. It also says to avoid massage for the first couple of days.
 
 C is **Compress**, with tape or bandages, to limit swelling. E is Educate: active recovery beats passive treatment, and realistic expectations matter.
 
@@ -254,4 +254,4 @@ E is Exercise: rebuild mobility, strength and balance.
 
    Why: The authors note that fear, catastrophising and low mood can slow recovery. It’s not filler, it doesn’t act on swelling directly, and it works alongside exercise rather than replacing it.
 
-Sources: [Dubois and Esculier, Soft-tissue injuries simply need PEACE and LOVE, British Journal of Sports Medicine](https://bjsm.bmj.com/content/54/2/72.full); [Physiopedia, Soft Tissue Healing](https://www.physio-pedia.com/Soft_Tissue_Healing); [NHS, Sprains and strains](https://www.nhs.uk/conditions/sprains-and-strains/)
+Sources: [Dubois and Esculier, Soft-tissue injuries simply need PEACE and LOVE, British Journal of Sports Medicine](https://bjsm.bmj.com/content/54/2/72.full); [Review of PEACE and LOVE, the new era of RICE in acute soft tissue injury management? A narrative review (2025)](https://pmc.ncbi.nlm.nih.gov/articles/PMC12489226/); [Physiopedia, Soft Tissue Healing](https://www.physio-pedia.com/Soft_Tissue_Healing); [NHS, Sprains and strains](https://www.nhs.uk/conditions/sprains-and-strains/)

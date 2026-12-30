@@ -9,6 +9,7 @@ const INNATE = { title: 'OpenStax Anatomy and Physiology, 21.2 Barrier Defenses 
 const HEALING = { title: 'Physiopedia, Soft Tissue Healing', url: 'https://www.physio-pedia.com/Soft_Tissue_Healing' };
 const PEACE = { title: 'Dubois and Esculier, Soft-tissue injuries simply need PEACE and LOVE, British Journal of Sports Medicine', url: 'https://bjsm.bmj.com/content/54/2/72.full' };
 const NHS_SPRAINS = { title: 'NHS, Sprains and strains', url: 'https://www.nhs.uk/conditions/sprains-and-strains/' };
+const PEACE_REVIEW = { title: 'Review of PEACE and LOVE, the new era of RICE in acute soft tissue injury management? A narrative review (2025)', url: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC12489226/' };
 
 export const MODULE_16_LESSONS: Lesson[] = [
   {
@@ -55,7 +56,7 @@ export const MODULE_16_LESSONS: Lesson[] = [
           'If the cause isn’t sorted out, inflammation can become chronic. **Chronic inflammation** is linked with tissue destruction and **fibrosis** (extra scar-like tissue). Causes include persisting irritants and **autoimmune** conditions such as rheumatoid arthritis.',
         ],
         picture: 'After a party, the first friends to arrive grab the mess quickly (neutrophils). Then the professional cleaners turn up with hoovers and bin bags to finish the job (macrophages).',
-        memoryAid: { title: 'Neutrophils first, macrophages mop up', text: 'N comes before M in the alphabet and in the clean-up: neutrophils first, then macrophages (“macro” means big) for the big tidy.' },
+        memoryAid: { title: 'Neutrophils first, macrophages mop up', text: 'Neutrophils are the nimble ones, in first. Macrophages (“macro” means big) follow for the big tidy.' },
         onTheCouch: 'A client with rheumatoid arthritis may have flare-ups. During a flare, affected joints are inflamed, so avoid working on them and follow their doctor’s advice.',
         simpler: 'Neutrophils arrive first, then macrophages clear up. Acute inflammation is short-term. Chronic inflammation goes on too long and can damage tissue.',
       },
@@ -87,7 +88,7 @@ export const MODULE_16_LESSONS: Lesson[] = [
         prompt: 'Which cells arrive early, and which come in to clear the debris?',
         options: ['Macrophages first, then neutrophils', 'Neutrophils first, then macrophages', 'Red blood cells, then platelets', 'Fibroblasts, then neutrophils'],
         answer: 1,
-        explanation: 'Neutrophils first, macrophages mop up: N before M. Macrophages first is the same pair in the wrong order. Red cells and platelets aren’t the clean-up crew, and fibroblasts are the builders of the next lesson.',
+        explanation: 'Neutrophils first, macrophages mop up. Macrophages first is the same pair in the wrong order. Red cells and platelets aren’t the clean-up crew, and fibroblasts are the builders of the next lesson.',
       },
     ],
   },
@@ -166,7 +167,7 @@ export const MODULE_16_LESSONS: Lesson[] = [
     title: 'Helping healing: PEACE and LOVE',
     minutes: 15,
     reviewed: true,
-    sources: [PEACE, HEALING, NHS_SPRAINS],
+    sources: [PEACE, PEACE_REVIEW, HEALING, NHS_SPRAINS],
     sections: [
       {
         id: 'm16-l3-peace',
@@ -176,7 +177,7 @@ export const MODULE_16_LESSONS: Lesson[] = [
           'P is **Protect**: limit movement for about 1 to 3 days, letting pain guide you.',
           'E is **Elevate**: raise the limb above the heart. The evidence is weak, but the risk is low.',
           'A is Avoid anti-inflammatories. Inflammation is part of healing, and the authors say there is no high-quality evidence for ice on soft tissue injuries. Never tell a client to stop prescribed medicine.',
-          'PEACE is a newer approach. The NHS still advises ice for up to 20 minutes every 2 to 3 hours, so know both. It also says to avoid massage for the first couple of days.',
+          'PEACE is a newer approach, and doctors don’t all agree on avoiding ice and anti-inflammatories. The NHS still advises ice for up to 20 minutes every 2 to 3 hours, and says ibuprofen can bring down swelling, so know both. It also says to avoid massage for the first couple of days.',
           'C is **Compress**, with tape or bandages, to limit swelling. E is Educate: active recovery beats passive treatment, and realistic expectations matter.',
         ],
         picture: 'A peace sign held up over a freshly sprained ankle resting on a cushion, wrapped in a bandage, with a little sign saying “let the crew work”.',
