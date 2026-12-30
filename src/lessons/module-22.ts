@@ -14,13 +14,17 @@ const SQUAT = { title: 'Straub and Powers (2024), A Biomechanical Review of the 
 const LUNGE = { title: 'Muyor and others (2020), Muscle activity in the monopodal squat, forward lunge and lateral step-up', url: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC7112217/' };
 const FOLD = { title: 'Colloca and Hinrichs (2005), The lumbar erector spinae flexion-relaxation phenomenon: a review of literature', url: 'https://read.qxmd.com/read/16226632/the-biomechanical-and-clinical-significance-of-the-lumbar-erector-spinae-flexion-relaxation-phenomenon-a-review-of-literature' };
 const ANKLE = { title: 'A preliminary study of ankle muscular strategy during single leg stance', url: 'https://eprints.um.edu.my/43446/' };
-const YOGA = { title: 'Ni and others (2014), Core muscle function during specific yoga poses', url: 'https://scholarship.miami.edu/esploro/outputs/journalArticle/Core-muscle-function-during-specific-yoga/991031576452002976' };
+const YOGA = { title: 'Ni and others (2014), Core muscle function during specific yoga poses', url: 'https://pubmed.ncbi.nlm.nih.gov/24731894/' };
 const PUSH = { title: 'Frontiers in Sports and Active Living (2024), systematic review of push-up muscle activity', url: 'https://www.frontiersin.org/journals/sports-and-active-living/articles/10.3389/fspor.2024.1385693/full' };
 const SERRATUS = { title: 'Kenhub, Serratus anterior muscle', url: 'https://www.kenhub.com/en/library/anatomy/serratus-anterior-muscle' };
 const COUPLE = { title: 'Physiopedia, Torque and Force Couples', url: 'https://www.physio-pedia.com/Torque_and_Force_Couples' };
 const LATS = { title: 'Kenhub, Latissimus dorsi muscle', url: 'https://www.kenhub.com/en/library/anatomy/latissimus-dorsi-muscle' };
 const OBLIQUE = { title: 'Kenhub, External abdominal oblique muscle', url: 'https://www.kenhub.com/en/library/anatomy/external-abdominal-oblique-muscle' };
 const GMED = { title: 'Physiopedia, Gluteus Medius', url: 'https://www.physio-pedia.com/Gluteus_Medius' };
+
+const BALANCE = { title: 'Borghi and others (2023), Involvement of myofascial spiral chains of the lower limb in semi-unipodal balance: a pilot study', url: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC10457133/' };
+const ABDUCTORS = { title: 'Optimizing Hip Abductor Strengthening for Lower Extremity Rehabilitation: A Narrative Review', url: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC12372021/' };
+const TRAPEZIUS = { title: 'Kenhub, Trapezius muscle', url: 'https://www.kenhub.com/en/library/anatomy/trapezius-muscle' };
 
 export const MODULE_22_LESSONS: Lesson[] = [
   {
@@ -30,7 +34,7 @@ export const MODULE_22_LESSONS: Lesson[] = [
     title: 'Movement groups: hips and legs',
     minutes: 20,
     reviewed: true,
-    sources: [HIP_LEG, BACK, SQUAT, YOGA, FOLD, LUNGE, GMED, ANKLE],
+    sources: [HIP_LEG, BACK, SQUAT, YOGA, FOLD, LUNGE, GMED, ABDUCTORS, ANKLE, BALANCE],
     sections: [
       {
         id: 'm22-l1-squat',
@@ -154,7 +158,7 @@ export const MODULE_22_LESSONS: Lesson[] = [
     title: 'Movement groups: trunk and arms',
     minutes: 20,
     reviewed: true,
-    sources: [ARM, BACK, ABDO, HIP_LEG, PUSH, SERRATUS, YOGA, COUPLE, LATS, OBLIQUE],
+    sources: [ARM, BACK, ABDO, HIP_LEG, PUSH, SERRATUS, TRAPEZIUS, YOGA, COUPLE, LATS, OBLIQUE],
     sections: [
       {
         id: 'm22-l2-push',
