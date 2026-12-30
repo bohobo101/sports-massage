@@ -26,10 +26,6 @@ loadAnalytics(CF_BEACON_TOKEN); // cookieless Cloudflare beacon; does nothing wi
 
 if (import.meta.env.PROD) {
   registerServiceWorker('/sw.js');
-  // Check for a new version whenever the app is reopened. It never reloads by itself: the banner asks first.
-  document.addEventListener('visibilitychange', () => {
-    if (document.visibilityState === 'visible') void navigator.serviceWorker?.getRegistration().then((r) => r?.update());
-  });
 }
 
 const tipSpot = tipSpotFromPath(location.pathname);
