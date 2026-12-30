@@ -1,0 +1,63 @@
+/* Print and print-button styles (PLAYBOOK 5.1 and 5.2, sports massage print pilot, 30 Dec 2026).
+   Screen: one content-width button style, 8px radius, 44px target, underline on hover. */
+
+.print-link,
+.print-btn {
+  display: inline-flex; align-items: center; justify-content: flex-start; width: fit-content;
+  min-height: 44px; padding: 8px 16px; box-sizing: border-box;
+  border: 2px solid var(--kit-accent); border-radius: 8px;
+  background: var(--kit-bg); color: var(--kit-accent);
+  font: inherit; font-weight: 700; cursor: pointer; text-decoration: none;
+}
+.print-btn-main { background: var(--kit-accent); color: #fff; }
+.print-link:hover, .print-btn:hover { text-decoration: underline; }
+.print-link:focus-visible, .print-btn:focus-visible {
+  outline: 3px solid var(--kit-focus); outline-offset: 0; box-shadow: 0 0 0 6px var(--kit-ink);
+}
+
+.print-tools { display: flex; flex-wrap: wrap; gap: 8px; margin: 16px 0; }
+.print-module { border: 0; padding: 0; margin: 8px 0 0; min-width: 0; }
+.print-module legend { padding: 0; margin: 0; width: 100%; }
+.print-tick { display: flex; align-items: flex-start; gap: 12px; min-height: 44px; padding: 8px 0; cursor: pointer; }
+.print-tick input { width: 24px; height: 24px; margin: 2px 0 0; flex: none; accent-color: var(--kit-accent); }
+.print-lessons { list-style: none; margin: 0; padding: 0 0 0 36px; }
+.print-lessons li { margin: 0; }
+
+/* Shown only while printing the chosen lessons; on screen they stay out of the way. */
+.print-batch, .print-credit { display: none; }
+
+@media print {
+  @page { margin: 18mm 16mm; }
+
+  /* Chosen lessons: the app shell goes, the batch shows. */
+  body.printing-batch #root { display: none !important; }
+  #root > :not(main) { display: none !important; }
+  .print-batch { display: block !important; }
+  .lesson-print + .lesson-print { break-before: page; }
+
+  body { background: #fff !important; color: #000 !important; font-size: 12pt; line-height: 1.5; }
+  main.wrap { background: #fff !important; padding: 0 !important; max-width: none; margin: 0; }
+  main.wrap > * { margin-left: 0; margin-right: 0; }
+
+  /* Chrome, controls and answers never print. */
+  .print-hide, .explain-feedback, .check-result, .answers, .report-fact, .fav-toggle,
+  .print-tools, .print-module, main button, .print-link, .print-btn { display: none !important; }
+
+  .print-credit { display: block; font-size: 10pt; margin: 0 0 12pt; color: #000; }
+
+  h1, h2, h3, h4 { color: #000; break-after: avoid; page-break-after: avoid; }
+  h1 { font-size: 20pt; margin-top: 0; }
+  h2 { font-size: 16pt; }
+  h3 { font-size: 13pt; }
+  p, li { orphans: 3; widows: 3; }
+  .lead { font-size: 12pt; }
+
+  .kit-card, .memory-aid, .print-section, .quiz-q, figure, img { break-inside: avoid; }
+  .kit-card, .memory-aid { background: #fff !important; border: 1px solid #000 !important; box-shadow: none !important; color: #000 !important; }
+  img { max-width: 100%; height: auto; }
+  .quiz-q { margin: 0 0 12pt; }
+  .quiz-q legend { padding: 0; }
+
+  a { color: #000 !important; text-decoration: underline; }
+  section[aria-labelledby="sources-h"] li a::after { content: " (" attr(href) ")"; font-size: 10pt; }
+}

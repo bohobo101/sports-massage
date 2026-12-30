@@ -10,6 +10,7 @@ import '@fontsource/atkinson-hyperlegible/latin-400.css';
 import '@fontsource/atkinson-hyperlegible/latin-700.css';
 import '../components/kit.css';
 import './app.css';
+import './print.css';
 import { loadAnalytics } from '../lib/analytics';
 import { registerServiceWorker } from '../lib/pwa';
 import { startActiveTimer } from '../lib/kofi';
