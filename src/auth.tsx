@@ -6,7 +6,9 @@ import { appError } from './errors';
 
 export type SignInMethod = 'google' | 'password' | 'emailLink';
 /** `teacher` (the superuser role) comes from the `superusers/{uid}` document, which is added only in the Firebase console, never by the app. */
-export interface AppUser { uid: string; email: string | null; name: string | null; method: SignInMethod; teacher?: boolean }
+export interface AppUser { uid: string; email: string | null; name: string | null; method: SignInMethod; teacher?: boolean; owner?: boolean }
+
+export interface PersonRow { uid: string; email: string | null; name: string | null; superuser: boolean }
 
 export interface TeacherNoteData { message: string; page: string; lessonId?: string; uid: string }
 
@@ -25,6 +27,10 @@ export interface AuthBackend {
   sendFeedback(d: FeedbackData): Promise<void>;
   /** Teacher-only. Goes to `teacherFeedback/`, which the rules reject for everyone else. */
   sendTeacherNote(d: TeacherNoteData): Promise<void>;
+  /** Owner-only. Everyone who has signed in, with whether they are a superuser. */
+  listPeople(): Promise<PersonRow[]>;
+  /** Owner-only. Adds or removes a superuser entry. */
+  setSuperuser(uid: string, on: boolean): Promise<void>;
 }
 
 // How the person last signed in on this device, so delete account knows which identity check to ask for.
@@ -63,8 +69,10 @@ function firebaseBackend(): AuthBackend {
         stop = a.onAuthStateChanged(auth, async (u) => {
           if (!u) return cb(null);
           // Reading your own superusers document is allowed by the rules. Anything else counts as not a teacher.
-          const teacher = await Promise.all([f.getDoc(f.doc(db, 'superusers', u.uid)).then((s) => s.exists(), () => false), f.getDoc(f.doc(db, 'roles', u.uid)).then((s) => s.data()?.teacher === true, () => false)]).then(([a, b]) => a || b);
-          if (live) cb({ ...toUser(u), teacher });
+          const [su, old] = await Promise.all([f.getDoc(f.doc(db, 'superusers', u.uid)).then((s) => ({ yes: s.exists(), owner: s.data()?.owner === true }), () => ({ yes: false, owner: false })), f.getDoc(f.doc(db, 'roles', u.uid)).then((s) => s.data()?.teacher === true, () => false)]);
+          // Best effort: lets an owner find this person on the Superusers page. Never blocks sign-in.
+          void f.setDoc(f.doc(db, 'profiles', u.uid), { email: u.email ?? null, name: u.displayName ?? null, lastSeen: f.serverTimestamp() }).catch(() => {});
+          if (live) cb({ ...toUser(u), teacher: su.yes || old, owner: su.owner });
         });
       });
       return () => { live = false; stop(); };
@@ -118,6 +126,7 @@ function firebaseBackend(): AuthBackend {
       else if (password && u.email) await a.reauthenticateWithCredential(u, a.EmailAuthProvider.credential(u.email, password));
       // Delete saved data first, while the rules still recognise the person. Add new collections here as they are built.
       await f.deleteDoc(f.doc(db, 'users', u.uid)).catch(() => { /* nothing saved yet */ });
+      await f.deleteDoc(f.doc(db, 'profiles', u.uid)).catch(() => { /* none yet */ });
       await a.deleteUser(u);
       store.del(METHOD_KEY);
     },
@@ -131,6 +140,18 @@ function firebaseBackend(): AuthBackend {
       if (d.lessonId) data.lessonId = d.lessonId;
       await f.addDoc(f.collection(db, 'teacherFeedback'), data);
     },
+    async listPeople() {
+      const { f, db } = await load();
+      const [people, supers] = await Promise.all([f.getDocs(f.collection(db, 'profiles')), f.getDocs(f.collection(db, 'superusers'))]);
+      const ids = new Set(supers.docs.map((d) => d.id));
+      return people.docs.map((d) => ({ uid: d.id, email: (d.data().email as string | null) ?? null, name: (d.data().name as string | null) ?? null, superuser: ids.has(d.id) }));
+    },
+    async setSuperuser(uid, on) {
+      const { f, auth, db } = await load();
+      const ref = f.doc(db, 'superusers', uid);
+      if (on) await f.setDoc(ref, { role: 'superuser', addedBy: auth.currentUser?.uid ?? '', createdAt: f.serverTimestamp() });
+      else await f.deleteDoc(ref);
+    },
   };
 }
 
@@ -140,7 +161,7 @@ function notConfiguredBackend(): AuthBackend {
   return {
     watch: (cb) => { cb(null); return () => {}; },
     signInGoogle: no, signInPassword: no, createAccount: no, resetPassword: no, sendLink: no,
-    completeLink: async () => 'none', signOut: async () => {}, deleteAccount: no, sendFeedback: no, sendTeacherNote: no,
+    completeLink: async () => 'none', signOut: async () => {}, deleteAccount: no, sendFeedback: no, sendTeacherNote: no, listPeople: no, setSuperuser: no,
   };
 }
 
@@ -157,6 +178,7 @@ function fakeBackend(): AuthBackend {
     signInPassword: (e) => as(e, 'password')(), createAccount: (e) => as(e, 'password')(),
     resetPassword: async () => {}, sendLink: async () => {}, completeLink: async () => 'none',
     signOut: async () => set(null), deleteAccount: async () => set(null), sendFeedback: async () => {}, sendTeacherNote: async () => {},
+    listPeople: async () => [{ uid: 'a', email: 'alice@example.com', name: 'Alice Test', superuser: false }], setSuperuser: async () => {},
   };
 }
 

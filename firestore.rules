@@ -25,10 +25,28 @@ service cloud.firestore {
       allow read, write: if request.auth != null && request.auth.uid == uid;
     }
 
-    // Nobody can write this from the app. Each person can only check their own entry.
+    // An owner is a superuser whose document has owner == true. B3x sets that by hand in the console, once. The app can never set it.
+    function isOwner() {
+      return request.auth != null
+        && exists(/databases/$(database)/documents/superusers/$(request.auth.uid))
+        && get(/databases/$(database)/documents/superusers/$(request.auth.uid)).data.get('owner', false) == true;
+    }
+
+    // Owners add and remove other superusers from the Superusers page. They can't change their own entry or set owner.
     match /superusers/{uid} {
-      allow read: if request.auth != null && request.auth.uid == uid;
-      allow write: if false;
+      allow read: if request.auth != null && (request.auth.uid == uid || isOwner());
+      allow create, update: if isOwner() && request.auth.uid != uid
+        && request.resource.data.keys().hasOnly(['role', 'addedBy', 'createdAt'])
+        && request.resource.data.addedBy == request.auth.uid;
+      allow delete: if isOwner() && request.auth.uid != uid;
+    }
+
+    // Who has signed in: email and name, so an owner can pick someone to make a superuser. Written only by the person themselves.
+    match /profiles/{uid} {
+      allow read: if request.auth != null && (request.auth.uid == uid || isOwner());
+      allow create, update: if request.auth != null && request.auth.uid == uid
+        && request.resource.data.keys().hasOnly(['email', 'name', 'lastSeen']);
+      allow delete: if request.auth != null && request.auth.uid == uid;
     }
 
     // Teacher notes: prioritised, separate from learner feedback. Only teachers can create them.
