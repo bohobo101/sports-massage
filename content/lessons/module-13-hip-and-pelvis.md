@@ -186,7 +186,7 @@ Sources: [OpenStax Anatomy and Physiology, 9.6 Anatomy of Selected Synovial Join
 
 **Iliopsoas** is two muscles, **psoas major** and **iliacus**, which join and attach by one tendon to the **lesser trochanter** of the femur. It is the strongest flexor of the hip.
 
-Psoas major starts on the lower thoracic and lumbar vertebrae (T12 to L4). Iliacus starts inside the bowl of the ilium.
+Psoas major starts on the last thoracic vertebra and all five lumbar vertebrae (T12 to L5). Iliacus starts inside the bowl of the ilium.
 
 Because psoas attaches to the spine, it also helps hold the natural curve of the lower back when standing, and can bend the trunk.
 
@@ -208,7 +208,7 @@ Because psoas attaches to the spine, it also helps hold the natural curve of the
 
 Their most important job is keeping the pelvis level. When you stand on one leg, gluteus medius on that side stops the pelvis dropping on the other side. If it’s weak, the opposite hip drops with each step, called a **Trendelenburg gait**.
 
-**Tensor fasciae latae** (**TFL**) sits at the front of the hip. Together with gluteus maximus it pulls on the **iliotibial (IT) band**, a long strip of tough fascia down the outside of the thigh to the tibia.
+**Tensor fasciae latae** (**TFL**) sits at the front and outer side of the hip. Together with gluteus maximus it pulls on the **iliotibial (IT) band**, a long strip of tough fascia down the outside of the thigh to the tibia.
 
 **Picture this.** A waiter carrying a tray of drinks while walking. Gluteus medius is the waiter’s steady hand, keeping the tray (your pelvis) level with every step. A weak hand and the drinks slide off the far side.
 
@@ -236,7 +236,7 @@ On the inside of the thigh, the **adductors** (adductor longus, brevis and magnu
 
 **On the couch.** Buttock pain that gets worse with sitting can come from piriformis irritating the sciatic nerve. Pins and needles, numbness or weakness down the leg are signs to stop and refer, as they need a medical check.
 
-**Simpler version (shown on "I don't understand").** Six small deep muscles under the glutes turn the thigh out. The biggest is piriformis, and the sciatic nerve runs just under it. The adductors on the inner thigh pull the legs together.
+**Simpler version (shown on "I don't understand").** Six small deep muscles under the glutes turn the thigh out. One of them is piriformis, and the sciatic nerve usually runs just under it. The adductors on the inner thigh pull the legs together.
 
 ### Knowledge check 13.3
 
