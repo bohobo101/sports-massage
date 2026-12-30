@@ -46,7 +46,8 @@ a:hover, .kit-link-btn:hover, .kit-btn.kit-quiet:hover { text-decoration-thickne
 .kit-error-summary { padding:16px; border:4px solid var(--kit-error); margin:0 0 24px; }
 .kit-pw-row { display:flex; flex-wrap:wrap; gap:8px; align-items:flex-start; }
 .kit-pw-row input { flex:1 1 12rem; min-width:0; }
-.kit-pw-toggle { display:inline-flex; align-items:center; gap:8px; min-height:48px; padding:8px 12px; background:var(--kit-bg, #fff); border:2px solid var(--kit-ink); border-radius:8px; color:var(--kit-ink); font:inherit; font-weight:600; cursor:pointer; }
+.kit-pw-toggle { display:inline-flex; align-items:center; gap:4px; min-height:44px; padding:4px 8px; background:transparent; border:0; border-radius:8px; color:var(--kit-ink); font:inherit; font-size:1rem; font-weight:600; cursor:pointer; }
+.kit-pw-toggle svg { width:20px; height:20px; flex:none; }
 .kit-pw-toggle[aria-pressed='true'] { background:var(--kit-tint, #e9eef8); }
 .kit-pw-toggle:focus-visible { outline:3px solid #ffdd00; outline-offset:0; box-shadow:inset 0 0 0 2px var(--kit-ink); }
 .kit-show-pw, .kit-radio { display:flex; align-items:center; gap:12px; min-height:44px; cursor:pointer; }
