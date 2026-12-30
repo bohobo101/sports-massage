@@ -387,3 +387,6 @@ main p > a:only-child { display:inline-flex; align-items:center; min-height:44px
 .kit-google-btn ~ .kit-row { margin-top: 8px; gap: 4px 24px; align-items: center; }
 .kit-google-btn ~ .kit-details p { margin: 4px 0 8px; }
 .kit-google-btn ~ .kit-status:empty { margin: 0; min-height: 0; }
+
+/* Course scale (Lessons page): counts per module and in total */
+.scale-line { margin: 0 0 8px; }
