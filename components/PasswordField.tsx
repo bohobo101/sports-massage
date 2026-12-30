@@ -1,7 +1,7 @@
 import { useId, useState } from 'react';
 
 /**
- * Password field (PLAYBOOK section 13). Shown by default, with a "Hide password" eye button beside the field. The label stays the same and aria-pressed carries the state.
+ * Password field (PLAYBOOK section 13). Shown by default, with a small eye button at the right of the field, labelled Show or Hide. The label stays the same and aria-pressed carries the state.
  * Use inside a real <form> with an email or username field so password managers can save it.
  * `mode="new"` for sign-up and reset, `"current"` for sign-in.
  */
@@ -31,7 +31,7 @@ export default function PasswordField({ value, onChange, mode = 'current', error
             <path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z" /><circle cx="12" cy="12" r="3" />
           </svg>
         )}
-        <span>Hide password</span>
+        <span>{hidden ? 'Show' : 'Hide'}</span>
       </button>
       </div>
     </div>
