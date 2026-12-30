@@ -10,7 +10,8 @@ const MHOR_REG4 = { title: 'Legislation.gov.uk, Manual Handling Operations Regul
 const HSE_INDG143 = { title: 'HSE, Manual handling at work: a brief guide (INDG143)', url: 'https://www.hse.gov.uk/pubns/indg143.htm' };
 const HSE_COSHH = { title: 'HSE, COSHH basics', url: 'https://www.hse.gov.uk/coshh/basics/index.htm' };
 const NIPCM_HANDWASH = { title: 'NHS Scotland National Infection Prevention and Control Manual, Appendix 1: how to hand wash', url: 'https://www.nipcm.hps.scot.nhs.uk/appendices/appendix-1-how-to-hand-wash/' };
-const WA_HYGIENE = { title: 'Western Australia Department of Health, Guide to cleaning and disinfecting equipment for the body art, beauty and nail industries (Australian guidance)', url: 'https://www.health.wa.gov.au/en/Articles/F_I/Guide-to-cleaning-and-disinfecting-equipment-for-the-body-art-beauty-and-nail-industries' };
+const GREENWICH_LICENCE = { title: 'Royal Borough of Greenwich, Special Treatment Licence Terms and Conditions 2023', url: 'https://www.royalgreenwich.gov.uk/download/downloads/id/2770/sc1_massage_and_reflexology_licence_terms_and_conditions.pdf' };
+const RICHMOND_LICENCE = { title: 'London Borough of Richmond upon Thames, Massage and special treatment standard conditions', url: 'https://richmond.gov.uk/media/2564/mst_-_standard_conditions.pdf' };
 const HEALTHDIRECT_SPORTS = { title: 'Healthdirect Australia, Sports massage (Australian government health information)', url: 'https://www.healthdirect.gov.au/treatments-and-self-care/sports-massage' };
 const PUWER_REG5 = { title: 'Legislation.gov.uk, Provision and Use of Work Equipment Regulations 1998, regulation 5 (maintenance)', url: 'https://www.legislation.gov.uk/uksi/1998/2306/regulation/5' };
 const CARE_ACT_42 = { title: 'Legislation.gov.uk, Care Act 2014, section 42 (enquiries into adults at risk)', url: 'https://www.legislation.gov.uk/ukpga/2014/23/section/42' };
@@ -276,8 +277,8 @@ export const MODULE_30_LESSONS: Lesson[] = [
     code: '30.5',
     title: 'Hygiene: your hands and your kit',
     minutes: 15,
-    reviewed: false,
-    sources: [NIPCM_HANDWASH, WA_HYGIENE],
+    reviewed: true,
+    sources: [NIPCM_HANDWASH, GREENWICH_LICENCE, RICHMOND_LICENCE],
     sections: [
       {
         id: 'm30-l5-hands',
@@ -295,12 +296,12 @@ export const MODULE_30_LESSONS: Lesson[] = [
         id: 'm30-l5-kit',
         heading: 'Cleaning your kit',
         paragraphs: [
-          'This is Australian guidance, not UK guidance. For items you can wash, such as tweezers, scissors and face brushes, wash in warm water and detergent, rinse in hot running water, and dry with a lint-free cloth. For items that cannot be immersed, such as electrical devices, wipe with warm detergent water, rinse with hot water, dry, then wipe with 70 per cent alcohol and let it dry.',
+          'Council licence conditions for massage premises set the baseline. Greenwich’s 2023 terms say couches must be wiped with a suitable disinfectant between clients, towels changed between clients, and couch roll changed between clients. Richmond’s conditions say equipment must be serviced and maintained to the maker’s advice with records kept, and bench-top sterilisers must be calibrated. These rules apply in those boroughs, so check your own council’s conditions.',
         ],
-        memoryAid: { title: 'Wash, rinse, dry, wipe', text: 'Warm soapy water, hot rinse, dry well, then alcohol if it cannot be dunked.' },
+        memoryAid: { title: 'Wipe, change, record', text: 'Wipe the couch, change the towels and couch roll, and keep the records.' },
         onTheCouch: 'Clean the couch surface and the bolster after every client, and wash towels hot between clients.',
         picture: 'A clean tool is a tool you can trust. Wash it, then dry it.',
-        simpler: 'Wash what you can in soapy water, rinse, dry. Wipe electrical kit with soapy water and then alcohol. This guide is from Australia, so check UK guidance before you rely on it.',
+        simpler: 'Wipe the couch between clients, change the towels and couch roll, and keep the equipment serviced. Your council may have its own rules, so check them.',
       },
     ],
     questions: [
@@ -320,18 +321,18 @@ export const MODULE_30_LESSONS: Lesson[] = [
       },
       {
         id: 'm30-q5-3',
-        prompt: 'For an electrical device that cannot be dunked, what is the final step in the Australian guide?',
-        options: ['Wipe with 70 per cent alcohol and let it dry', 'Leave it wet overnight', 'Spray with air freshener', 'Put it in a drawer straight away'],
-        answer: 0,
-        explanation: 'After washing and drying, the guide says to wipe with 70 per cent alcohol and let it dry.',
+        prompt: 'Under the Greenwich licence terms, what must happen to the couch between clients?',
+        options: ['Nothing', 'It must be wiped with a suitable disinfectant', 'It must be covered in plastic', 'It must be left in the sun'],
+        answer: 1,
+        explanation: 'The terms say couches must be wiped with a suitable disinfectant between clients.',
       },
       {
         id: 'm30-q5-4',
-        prompt: 'How often should you wash your hands with a client?',
-        options: ['Only at the start of the day', 'Before and after each client', 'Only if they look dirty', 'Never with gloves on'],
+        prompt: 'When must your hands be washed, according to the Richmond licence conditions?',
+        options: ['Only at the start of the day', 'Immediately before carrying out each treatment', 'Only if they look dirty', 'Never while wearing gloves'],
         answer: 1,
-        explanation: 'Hands should be washed before and after each client, as the Australian guide advises.',
-      },
+        explanation: 'Richmond’s conditions say hands must be kept clean and washed immediately before carrying out any treatment.',
+          },
     ],
   },
   {
@@ -341,7 +342,7 @@ export const MODULE_30_LESSONS: Lesson[] = [
     title: 'After the massage: what clients may feel',
     minutes: 15,
     reviewed: false,
-    sources: [HEALTHDIRECT_SPORTS],
+    sources: [GREENWICH_LICENCE, HEALTHDIRECT_SPORTS],
     sections: [
       {
         id: 'm30-l6-after',
@@ -353,7 +354,7 @@ export const MODULE_30_LESSONS: Lesson[] = [
         picture: 'A good workout leaves you tired and a bit stiff. Massage can do the same.',
         memoryAid: { title: 'Bruise, sore, tired', text: 'The three things most clients notice afterwards.' },
         onTheCouch: 'Before the client gets dressed, tell them which after-effects to expect and when to contact you or their doctor.',
-        simpler: 'After a sports massage, a client may feel bruised, sore or tired. Tell them this in advance.',
+        simpler: 'After a sports massage, a client may feel bruised, sore or tired. Tell them this in advance. Greenwich’s licence says you must give aftercare advice after every treatment, including what to do if a bad reaction happens, and give it in writing if you can.',
       },
       {
         id: 'm30-l6-refer',
