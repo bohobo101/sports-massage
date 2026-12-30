@@ -8,6 +8,7 @@
   "start_url": "/",
   "scope": "/",
   "display": "standalone",
+  "orientation": "any",
   "background_color": "#FDFBF7",
   "theme_color": "#0A2A5E",
   "categories": ["education", "health"],
