@@ -182,7 +182,7 @@ function Check({ lesson }: { lesson: Lesson }) {
 
   return (
     <form onSubmit={submit} noValidate>
-      {saved && <p className="kit-hint">Last check: {saved.score} out of {saved.total}, {saved.passed ? 'passed' : 'not passed'}.</p>}
+      {saved && <p className="kit-hint print-hide">Last check: {saved.score} out of {saved.total}, {saved.passed ? 'passed' : 'not passed'}.</p>}
       {missing > 0 && <p role="alert" className="kit-error">Answer every question. {missing} still to answer.</p>}
       {active.map((q, qi) => (
         <fieldset key={q.id} className="quiz-q">
@@ -206,9 +206,11 @@ export function LessonView({ lesson }: { lesson: Lesson }) {
   const status = !result ? 'Not started' : result.passed ? 'Passed' : 'Revise and try again';
   return (
     <>
-      <p><a href="/lessons">Back to lessons</a></p>
+      <p className="print-hide"><a href="/lessons">Back to lessons</a></p>
       <h1>{lesson.code} {lesson.title}</h1>
       <p className="lead">Module {lesson.module} · about {lesson.minutes} minutes · {status}</p>
+      <p className="print-hide"><button type="button" className="print-link" onClick={() => window.print()}>Print this lesson</button></p>
+      <p className="print-credit">{APP_NAME}, lesson {lesson.code} {lesson.title}. The sources are listed at the end.</p>
       {!lesson.reviewed && <p className="kit-card" role="note">The facts in this lesson are still being checked against their sources.</p>}
       {lesson.sections.map((s) => (
         <section key={s.id} className="lesson-section" aria-labelledby={`${s.id}-h`}>

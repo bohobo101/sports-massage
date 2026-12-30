@@ -6,6 +6,7 @@ import { LESSONS } from '../lessons';
 import { useLearning } from '../lessons/store';
 import { buildProgressPdf, progressLines, ukDate } from '../lessons/progressPdf';
 import { APP_NAME } from '../config';
+import PrintChooser from '../components/PrintChooser';
 
 /** Saves a progress PDF to this device. Nothing is sent anywhere; the learner shares the file with their teacher. */
 function ProgressReport() {
@@ -80,6 +81,8 @@ export default function Settings() {
       </section>
 
       <ProgressReport />
+
+      <PrintChooser />
 
       <section aria-labelledby="preview-h">
         <h2 id="preview-h">Preview</h2>
