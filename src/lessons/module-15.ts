@@ -10,6 +10,15 @@ const GAIT = { title: 'Physiopedia, The Gait Cycle', url: 'https://www.physio-pe
 const RUNNING = { title: 'Physiopedia, Running Biomechanics', url: 'https://www.physio-pedia.com/Running_Biomechanics' };
 const UCS = { title: 'Physiopedia, Upper-Crossed Syndrome', url: 'https://www.physio-pedia.com/Upper-Crossed_Syndrome' };
 const GMED = { title: 'Physiopedia, Gluteus Medius', url: 'https://www.physio-pedia.com/Gluteus_Medius' };
+const SAGITTAL = { title: 'Czaprowski and others (2018), Non-structural misalignments of body posture in the sagittal plane, Scoliosis and Spinal Disorders', url: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC5836359/' };
+const HEAD_NECK = { title: 'Mahmoud and others (2019), The Relationship Between Forward Head Posture and Neck Pain, Current Reviews in Musculoskeletal Medicine', url: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC6942109/' };
+const GAIT_REVIEW = { title: 'Step-by-step insight into gait analysis (2025), Knee Surgery, Sports Traumatology, Arthroscopy', url: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC13418446/' };
+const GAIT_SPINE = { title: 'Natarajan and others (2022), Analysing gait patterns in degenerative lumbar spine diseases, Journal of Spine Surgery', url: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC8990405/' };
+const ABDUCTORS = { title: 'Optimizing Hip Abductor Strengthening for Lower Extremity Rehabilitation (2025), Journal of Functional Morphology and Kinesiology', url: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC12372021/' };
+const LEG_BONES = { title: 'OpenStax Anatomy and Physiology, 8.4 Bones of the Lower Limb', url: 'https://openstax.org/books/anatomy-and-physiology/pages/8-4-bones-of-the-lower-limb' };
+const RUN_MUSCLES = { title: 'Muscle contributions to propulsion and support during running (2010), Journal of Biomechanics', url: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC2973845/' };
+const UCS_REVIEW = { title: 'Chaudhuri and others (2023), Physiotherapeutic Interventions for Upper Cross Syndrome, Cureus', url: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC10583860/' };
+const LCS_TRIAL = { title: 'NASM-based corrective exercises in women with lower cross syndrome (2026), PLOS One', url: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC12959714/' };
 
 export const MODULE_15_LESSONS: Lesson[] = [
   {
@@ -19,7 +28,7 @@ export const MODULE_15_LESSONS: Lesson[] = [
     title: 'Posture',
     minutes: 15,
     reviewed: true,
-    sources: [POSTURE],
+    sources: [POSTURE, SAGITTAL, HEAD_NECK],
     sections: [
       {
         id: 'm15-l1-what',
@@ -38,7 +47,7 @@ export const MODULE_15_LESSONS: Lesson[] = [
         heading: 'The plumb line',
         paragraphs: [
           'One common way to check standing posture from the side is a **plumb line**: an imaginary vertical line.',
-          'In the standard model, the line passes through the earlobe, the tip of the shoulder (**acromion**), the **greater trochanter** of the hip, just past the outer side of the knee, and the **lateral malleolus** of the ankle.',
+          'In the standard model, the line passes through the earlobe, the tip of the shoulder (**acromion**), the **greater trochanter** of the hip, just in front of the middle of the knee, and the **lateral malleolus** of the ankle.',
           'This ideal is a reference point, not a rule. Physiopedia notes that the standard is debated, and almost nobody lines up perfectly.',
         ],
         picture: 'A soldier standing to attention beside a builder’s plumb line hanging from the ceiling. The string falls past the ear, shoulder, hip, knee and ankle, top to bottom.',
@@ -52,8 +61,8 @@ export const MODULE_15_LESSONS: Lesson[] = [
         paragraphs: [
           '**Forward head posture**: the chin juts forward, with the neck bent low down and tipped back at the top.',
           'Kyphosis: an exaggerated rounding of the upper back. Lordosis: an exaggerated inward curve of the lower back, with the pelvis tipped forwards (**anterior tilt**).',
-          'Flat back: the lower back curve is flattened and the pelvis tips backwards (**posterior tilt**). **Sway back**: the pelvis tips backwards and the hips and knees push back into **hyperextension**.',
-          'The honest bit: research on whether posture causes pain is unclear and inconsistent. Some weak links exist, such as forward head posture with neck pain, but a posture is not a diagnosis.',
+          'Flat back: the lower back curve is flattened and the pelvis sits level or tips backwards (**posterior tilt**). **Sway back**: the hips and pelvis shift forwards and the upper body leans back behind them.',
+          'The honest bit: research on whether posture causes pain is unclear and inconsistent. Some weak links exist, such as forward head posture with neck pain in adults, but a posture is not a diagnosis.',
         ],
         picture: 'A line-up of characters at a bus stop: a tortoise poking its head forward (forward head), a typist hunched over a keyboard (kyphosis), a duck sticking its bottom out (lordosis), a stiff ironing board (flat back) and a teenager slouching with their hips pushed forward (sway back).',
         memoryAid: { title: 'Tortoise, typist, duck, ironing board, slouching teen', text: 'Forward head is the tortoise. Kyphosis is the typist hunched over a keyboard. Lordosis is the duck’s bottom. Flat back is the ironing board. Sway back is the slouching teen.' },
@@ -74,7 +83,7 @@ export const MODULE_15_LESSONS: Lesson[] = [
         prompt: 'Which posture has an exaggerated inward curve of the lower back with the pelvis tipped forward?',
         options: ['Flat back', 'Sway back', 'Lordosis', 'Kyphosis'],
         answer: 2,
-        explanation: 'Lordosis, the duck’s bottom. Flat back and sway back both have the pelvis tipped backwards, the opposite. Kyphosis is rounding of the upper back.',
+        explanation: 'Lordosis, the duck’s bottom. Flat back and sway back don’t have the extra forward tip: the pelvis is level, or tipped back a little. Kyphosis is rounding of the upper back.',
       },
       {
         id: 'm15-q1-3',
@@ -99,7 +108,7 @@ export const MODULE_15_LESSONS: Lesson[] = [
     title: 'The walking cycle',
     minutes: 15,
     reviewed: true,
-    sources: [GAIT, GMED],
+    sources: [GAIT, GMED, GAIT_REVIEW, GAIT_SPINE, ABDUCTORS],
     sections: [
       {
         id: 'm15-l2-phases',
@@ -154,7 +163,7 @@ export const MODULE_15_LESSONS: Lesson[] = [
         prompt: 'What is the correct order of stance?',
         options: ['Toe off, heel off, foot flat, heel strike, mid-stance', 'Heel strike, foot flat, mid-stance, heel off, toe off', 'Mid-stance, heel strike, toe off, foot flat, heel off', 'Foot flat, heel strike, heel off, mid-stance, toe off'],
         answer: 1,
-        explanation: 'Heel hits, foot flats, middle stands, heel lifts, toe leaves. Toe leaves first is the same list backwards, and the others are jumbled.',
+        explanation: 'Heel hits, foot flats, middle stands, heel lifts, toe leaves. The other three are the same moments in a jumbled order.',
       },
       {
         id: 'm15-q2-3',
@@ -179,7 +188,7 @@ export const MODULE_15_LESSONS: Lesson[] = [
     title: 'Running, and muscle patterns',
     minutes: 15,
     reviewed: true,
-    sources: [RUNNING, POSTURE, UCS],
+    sources: [RUNNING, POSTURE, UCS, LEG_BONES, RUN_MUSCLES, UCS_REVIEW, LCS_TRIAL],
     sections: [
       {
         id: 'm15-l3-flip',
