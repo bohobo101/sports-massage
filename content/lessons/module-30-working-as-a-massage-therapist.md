@@ -1,0 +1,198 @@
+## Lesson 30.1: Health, safety and manual handling (about 15 minutes)
+
+### Products you can harm yourself with
+
+Oils, creams, cleaning sprays and bleach are all **substances hazardous to health** under COSHH. The law says an employer must **prevent** exposure to them or, where that is not reasonably practicable, **control** it adequately.
+
+In practice that means keeping a record of the products you use, storing them safely, using gloves or an apron when you need them, and making sure anyone who uses them has been trained.
+
+**Picture this.** A cleaning bottle with a skull on it is a warning label, not decoration. Read it before you open it.
+
+**Memory aid: Prevent first, then control.** If you can stop the exposure, do. If you cannot, control it.
+
+**On the couch.** Check the label of every oil, cream and cleaner before you use it, and keep a list of the products in your room.
+
+**Simpler version (shown on "I don't understand").** Some products can hurt you. The law says stop people being exposed to them, and if you cannot stop it, control it. Store them safely and read the labels.
+
+### Lifting, moving and your couch
+
+Manual handling injuries are common in massage work. The law says an employer must **avoid** risky manual handling so far as is reasonably practicable. If it cannot be avoided, the task must be **assessed** and the risk **reduced**, and the assessment reviewed if the work changes.
+
+For you, that means using a trolley for heavy equipment, moving the couch with the right tool or with help, and carrying kit in more than one trip rather than overloading yourself.
+
+**Picture this.** A trolley is a helper with wheels. Let it do the heavy lifting.
+
+**Memory aid: Avoid, assess, reduce.** Avoid the risky lift, assess what is left, reduce the risk.
+
+**On the couch.** If you work at a mobile or sports event, plan how you will carry your kit before you leave home.
+
+**Simpler version (shown on "I don't understand").** Try not to lift anything risky. If you must lift, check the risk, make it smaller, and use a trolley or two trips.
+
+### Knowledge check 30.1
+
+1. Under COSHH, what must an employer do about exposure to a hazardous substance?
+
+   - A. Ignore it if the product is popular
+   - B. Prevent it, or where that is not reasonably practicable, control it adequately (right answer)
+   - C. Only tell the client about it
+   - D. Remove the label
+
+   Why: COSHH requires exposure to be prevented or, where that is not reasonably practicable, adequately controlled.
+
+2. Which step comes first under the Manual Handling Operations Regulations?
+
+   - A. Lift it quickly
+   - B. Avoid hazardous manual handling so far as is reasonably practicable (right answer)
+   - C. Buy a bigger couch
+   - D. Ask the client to carry it
+
+   Why: The first duty is to avoid hazardous manual handling so far as is reasonably practicable. Only then do you assess and reduce any risk that remains.
+
+3. Which is the best way to carry a heavy load of equipment to a sports event?
+
+   - A. One big trip with everything
+   - B. Use the correct technique and several journeys (right answer)
+   - C. Drag it along the floor
+   - D. Ask a stranger to carry the lot
+
+   Why: Splitting the load into several journeys and using a trolley reduces the risk of injury.
+
+4. What is the main purpose of the HSE manual handling leaflet INDG143?
+
+   - A. To sell trolleys
+   - B. To help employers meet their duties under the Manual Handling Operations Regulations (right answer)
+   - C. To replace the regulations
+   - D. To set couch heights
+
+   Why: INDG143 is aimed at employers and helps them meet their manual handling duties. It does not replace the regulations.
+
+Sources: [Legislation.gov.uk, COSHH 2002, regulation 7 (prevent or control exposure)](https://www.legislation.gov.uk/uksi/2002/2677/regulation/7); [Legislation.gov.uk, Manual Handling Operations Regulations 1992, regulation 4](https://www.legislation.gov.uk/uksi/1992/2793/regulation/4); [HSE, Manual handling at work: a brief guide (INDG143)](https://www.hse.gov.uk/pubns/indg143.htm)
+
+## Lesson 30.2: Safeguarding, chaperones and vulnerable adults (about 15 minutes)
+
+### What to do if you are worried about an adult
+
+When a local authority has reason to suspect that an adult with care and support needs is at risk of abuse or neglect and cannot protect themselves, it must carry out, or arrange, enquiries. **Abuse** includes financial abuse.
+
+Your job is not to investigate. Write down what you saw and heard, and pass your concern to the person responsible for safeguarding in your workplace or to the local authority.
+
+**Picture this.** You are the smoke alarm, not the firefighter. Raise the alarm and let the people whose job it is come in.
+
+**Memory aid: Notice, note, notify.** Notice the worry, note the facts, notify the safeguarding lead.
+
+**On the couch.** If a client seems frightened, bruised or unable to speak for themselves, stop, do not discuss it in front of others, and follow your safeguarding procedure.
+
+**Simpler version (shown on "I don't understand").** If you are worried about an adult, write down what you saw, and tell the person in charge of safeguarding or the council. You do not investigate.
+
+### Chaperones
+
+The course workbook teaches that you should not work alone with a child or a vulnerable adult, and that a chaperone can protect both the client and you. This is course guidance, and the public source for it is still to be checked, so this lesson is not yet marked as reviewed.
+
+**Picture this.** A second pair of eyes in the room, looking out for both of you.
+
+**Memory aid: Never alone.** With a child or a vulnerable adult, a second person stays in the room.
+
+**On the couch.** Ask the chaperone to stay in the room for the whole session and to sign the record.
+
+**Simpler version (shown on "I don't understand").** With children or vulnerable adults, bring a chaperone. You should not be alone with them.
+
+### Knowledge check 30.2
+
+1. If you are worried about an adult client, what is your first job?
+
+   - A. Investigate it yourself
+   - B. Write down what you saw and tell the safeguarding lead or the council (right answer)
+   - C. Post about it online
+   - D. Ignore it if the client says nothing
+
+   Why: Record the facts and pass the concern on. Investigating is not the therapist’s role.
+
+2. Under the Care Act 2014, who must make enquiries into an adult at risk of abuse or neglect?
+
+   - A. The massage therapist
+   - B. The local authority (right answer)
+   - C. The client’s family
+   - D. The client’s GP only
+
+   Why: Section 42 places the enquiry duty on the local authority.
+
+3. Does “abuse” in the Care Act include financial abuse?
+
+   - A. No, only physical abuse
+   - B. Yes (right answer)
+   - C. Only for children
+   - D. Only if the client is in hospital
+
+   Why: The Act says abuse includes financial abuse.
+
+4. What does the course workbook say about working with a child or a vulnerable adult?
+
+   - A. Work alone so they relax
+   - B. Never work alone, use a chaperone (right answer)
+   - C. Only work when a parent is in the next room
+   - D. Skip the consultation
+
+   Why: The workbook says never work with a child or vulnerable adult without a chaperone.
+
+Sources: [Legislation.gov.uk, Care Act 2014, section 42 (enquiries into adults at risk)](https://www.legislation.gov.uk/ukpga/2014/23/section/42)
+
+## Lesson 30.3: Client records, data and complaints (about 15 minutes)
+
+### Keeping client records lawfully
+
+Client records contain health information, which is sensitive. UK GDPR sets out six principles, including that data is used fairly and lawfully, kept accurate, kept no longer than necessary, and kept safe and secure.
+
+Practically: store records securely, do not share them without consent, and keep only what you need.
+
+**Picture this.** A client file is a locked diary, not a noticeboard.
+
+**Memory aid: Six principles, one locked drawer.** Lawful, fair, purposeful, minimal, accurate, time-limited, secure.
+
+**On the couch.** Ask the client to confirm their details at each visit, and check nothing has changed.
+
+**Simpler version (shown on "I don't understand").** Keep client records safe and private. Only keep what you need, keep it accurate, and do not share it without permission.
+
+### When a client complains
+
+Registered therapists agree to be bound by the CNHC Code of Conduct, Ethics and Performance. The course workbook advises listening, staying calm, and dealing with negative feedback positively.
+
+Keep a written note of the complaint and what you did about it. The full Code sets out the detail, and it should be read before you deal with a formal complaint.
+
+**Picture this.** A complaint is feedback in a rough coat.
+
+**Memory aid: Listen, note, respond.** Hear them out, write it down, then respond calmly.
+
+**On the couch.** Thank the client for telling you, then write down what they said in their own words.
+
+**Simpler version (shown on "I don't understand").** If someone complains, listen, write it down, and reply calmly. Check the professional code for the detail.
+
+### Knowledge check 30.3
+
+1. Which of these is one of the UK GDPR principles?
+
+   - A. Keep data for as long as you like
+   - B. Data is kept accurate (right answer)
+   - C. Share data with anyone who asks
+   - D. Store records on a public noticeboard
+
+   Why: Accuracy is one of the principles. The others include lawfulness, data minimisation and storage limitation.
+
+2. What does the CNHC code require of registrants?
+
+   - A. Nothing, it is advice only
+   - B. That registrants agree to be bound by the Code of Conduct, Ethics and Performance (right answer)
+   - C. That all massages are free
+   - D. That they never see clients at home
+
+   Why: Registrants agree to be bound by the Code before they join the register.
+
+3. What is a sensible first response to a client complaint?
+
+   - A. Argue back
+   - B. Listen, stay calm and write it down (right answer)
+   - C. Delete the client from your book
+   - D. Post the complaint online
+
+   Why: Listening calmly and recording the complaint is the best first response.
+
+Sources: [Legislation.gov.uk, UK GDPR, Article 5 (principles)](https://www.legislation.gov.uk/eur/2016/679/article/5); [CNHC, Code of Conduct, Ethics and Performance](https://www.cnhc.org.uk/code-conduct-registrants)
