@@ -28,7 +28,7 @@ import NotFound from './pages/NotFound';
 import Privacy from './pages/Privacy';
 import Settings from './pages/Settings';
 
-/** Teacher feedback button: only rendered for the teacher role (`roles/{uid}` in Firestore). */
+/** Teacher feedback button: only rendered for superusers (`superusers/{uid}` in Firestore). */
 function TeacherSlot({ path }: { path: string }) {
   const { user, api } = useAuth();
   const { teacherMode } = useSettings();

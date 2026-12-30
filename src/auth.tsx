@@ -5,7 +5,7 @@ import { FAKE_AUTH, firebaseConfig, firebaseReady, SITE_URL } from './config';
 import { appError } from './errors';
 
 export type SignInMethod = 'google' | 'password' | 'emailLink';
-/** `teacher` comes from the `roles/{uid}` document, which only the admin sets in the Firebase console, never the app. */
+/** `teacher` (the superuser role) comes from the `superusers/{uid}` document, which is added only in the Firebase console, never by the app. */
 export interface AppUser { uid: string; email: string | null; name: string | null; method: SignInMethod; teacher?: boolean }
 
 export interface TeacherNoteData { message: string; page: string; lessonId?: string; uid: string }
@@ -62,8 +62,8 @@ function firebaseBackend(): AuthBackend {
         if (!live) return;
         stop = a.onAuthStateChanged(auth, async (u) => {
           if (!u) return cb(null);
-          // Reading your own roles document is allowed by the rules. Anything else counts as not a teacher.
-          const teacher = await f.getDoc(f.doc(db, 'roles', u.uid)).then((s) => s.data()?.teacher === true, () => false);
+          // Reading your own superusers document is allowed by the rules. Anything else counts as not a teacher.
+          const teacher = await f.getDoc(f.doc(db, 'superusers', u.uid)).then((s) => s.exists(), () => false);
           if (live) cb({ ...toUser(u), teacher });
         });
       });

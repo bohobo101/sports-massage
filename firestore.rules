@@ -1,32 +1,26 @@
 rules_version = '2';
 // Deny by default. Each person reads and writes only their own data.
-// ADMIN_EMAIL_HERE is a placeholder: replace it only in the Firebase console, never in git.
+// Superuser: a superusers/{uid} document added by hand in the Firebase console (no email in this file).
 service cloud.firestore {
   match /databases/{db}/documents {
-    function isAdmin() {
-      return request.auth != null && request.auth.token.email == 'ADMIN_EMAIL_HERE'
-        && request.auth.token.email_verified == true;
+    function isSuperuser() {
+      return request.auth != null
+        && exists(/databases/$(database)/documents/superusers/$(request.auth.uid));
     }
 
     match /users/{uid}/{doc=**} {
       allow read, write: if request.auth != null && request.auth.uid == uid;
     }
 
-    // Teacher role: a roles/{uid} document with teacher == true. Only the admin can write it (in the Firebase console).
-    function isTeacher() {
-      return request.auth != null
-        && exists(/databases/$(database)/documents/roles/$(request.auth.uid))
-        && get(/databases/$(database)/documents/roles/$(request.auth.uid)).data.teacher == true;
-    }
-
-    match /roles/{uid} {
+    // Nobody can write this from the app. Each person can only check their own entry.
+    match /superusers/{uid} {
       allow read: if request.auth != null && request.auth.uid == uid;
-      allow write: if isAdmin();
+      allow write: if false;
     }
 
     // Teacher notes: prioritised, separate from learner feedback. Only teachers can create them.
     match /teacherFeedback/{id} {
-      allow create: if isTeacher()
+      allow create: if isSuperuser()
         && request.resource.data.keys().hasOnly(['message', 'page', 'lessonId', 'uid', 'createdAt'])
         && request.resource.data.keys().hasAll(['message', 'page', 'uid', 'createdAt'])
         && request.resource.data.uid == request.auth.uid
@@ -36,8 +30,8 @@ service cloud.firestore {
         && request.resource.data.page is string
         && request.resource.data.page.size() <= 200
         && (!('lessonId' in request.resource.data.keys()) || (request.resource.data.lessonId is string && request.resource.data.lessonId.size() <= 100));
-      allow read: if isAdmin() || (request.auth != null && resource.data.uid == request.auth.uid);
-      allow update, delete: if isAdmin();
+      allow read: if isSuperuser() || (request.auth != null && resource.data.uid == request.auth.uid);
+      allow update, delete: if isSuperuser();
     }
 
     // Only signed-in people can send feedback (stops bot spam), and only as themselves.
@@ -50,8 +44,8 @@ service cloud.firestore {
         && request.resource.data.message.size() > 0
         && request.resource.data.message.size() <= 2000
         && request.resource.data.kind in ['fix', 'nice'];
-      allow read: if isAdmin() || (request.auth != null && resource.data.uid == request.auth.uid);
-      allow update, delete: if isAdmin();
+      allow read: if isSuperuser() || (request.auth != null && resource.data.uid == request.auth.uid);
+      allow update, delete: if isSuperuser();
     }
 
     match /{document=**} {

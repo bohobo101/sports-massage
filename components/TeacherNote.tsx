@@ -21,7 +21,7 @@ function Kitten() {
 /**
  * Teacher feedback (teacher role only). A button stays on every page. It opens a short form that
  * records the page, the lesson (if any) and the text. The app only hides it for everyone else:
- * `teacherFeedback/` is protected by `firestore.rules`, which check the `roles/{uid}` document.
+ * `teacherFeedback/` is protected by `firestore.rules`, which check the `superusers/{uid}` document.
  */
 export default function TeacherNote({ page, lessonId, uid, send }:
   { page: string; lessonId?: string; uid: string; send: (d: { message: string; page: string; lessonId?: string; uid: string }) => Promise<void> }) {
