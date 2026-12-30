@@ -329,6 +329,8 @@ main .kit-card, main section.kit-card {
 
 /* Standalone link on its own line: a 44px target (playbook 3.1, AAA 2.5.5). */
 .see-all-link { display:inline-flex; align-items:center; min-height:44px; }
+/* Standalone link alone in its paragraph (Back to lessons, Questions to revisit): 44px target. */
+main p > a:only-child { display:inline-flex; align-items:center; min-height:44px; }
 
 /* Phones: a smaller drop logo, so the lessons start higher on the home page. */
 @media (max-width: 600px) {
