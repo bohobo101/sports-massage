@@ -126,6 +126,47 @@ Share this page with the teacher. Status key: done, in progress, next, not start
 | 28.2 | Spine and hip | facts checked | not yet taken |
 | 28.3 | Shoulder and knee | facts checked | not yet taken |
 | 28.4 | Ankle, elbow, wrist and hand | facts checked | not yet taken |
+| 29 | Hand and chest conditions (content/lessons/module-29-hand-and-chest-conditions.md) | facts checked (30 Dec 2026) | not yet taken |
+| 29.1 | Trigger finger: the catch and the click | facts checked | not yet taken |
+| 29.2 | Dupuytren’s contracture: the palm that pulls | facts checked | not yet taken |
+| 29.3 | Thoracic outlet syndrome: the squeezed nerves | facts checked | not yet taken |
+| 30 | Working as a massage therapist (content/lessons/module-30-working-as-a-massage-therapist.md) | facts checked (30 Dec 2026) | not yet taken |
+| 30.1 | Health, safety and manual handling | facts checked | not yet taken |
+| 30.2 | Safeguarding, chaperones and vulnerable adults | facts checked | not yet taken |
+| 30.3 | Client records, data and complaints | facts checked | not yet taken |
+| 30.4 | Your equipment and your products | facts checked | not yet taken |
+| 30.5 | Hygiene: your hands and your kit | facts checked | not yet taken |
+| 30.6 | After the massage: what clients may feel | facts checked | not yet taken |
+| 31 | Wrist and knee conditions (content/lessons/module-31-wrist-and-knee-conditions.md) | facts checked (30 Dec 2026) | not yet taken |
+| 31.1 | De Quervain’s tenosynovitis: the thumb side of the wrist | facts checked | not yet taken |
+| 31.2 | Osgood-Schlatter: the bump below the kneecap | facts checked | not yet taken |
+| 32 | Posture patterns, and more spine and hip conditions (content/lessons/module-32-posture-spine-and-hip.md) | facts checked (30 Dec 2026) | not yet taken |
+| 32.1 | Posture from the side: hollow, flat and sway back | facts checked | not yet taken |
+| 32.2 | Rounded, twisted and crossed: kyphosis, scoliosis and upper cross | facts checked | not yet taken |
+| 32.3 | Facet joints, slipped vertebrae and everyday back pain | facts checked | not yet taken |
+| 32.4 | Buttock pain: the sacroiliac joint and piriformis | facts checked | not yet taken |
+| 32.5 | Groin strain, hernia, snapping hip and hip bursitis | facts checked | not yet taken |
+| 33 | More shoulder, elbow, forearm and finger injuries (content/lessons/module-33-shoulder-elbow-forearm-and-finger.md) | facts checked (30 Dec 2026) | not yet taken |
+| 33.1 | Shoulder rhythm, dislocation and the AC joint | facts checked | not yet taken |
+| 33.2 | Biceps tendon tears: the Popeye arm | facts checked | not yet taken |
+| 33.3 | Golfer’s elbow and the swollen elbow tip | facts checked | not yet taken |
+| 33.4 | Forearm pressure and finger injuries | facts checked | not yet taken |
+| 34 | Knee ligaments and cartilage, lower leg and toes (content/lessons/module-34-knee-lower-leg-and-toes.md) | facts checked (30 Dec 2026) | not yet taken |
+| 34.1 | The four knee ligaments: ACL, PCL, MCL and LCL | facts checked | not yet taken |
+| 34.2 | Torn cartilage and loose bodies: the knee that locks | facts checked | not yet taken |
+| 34.3 | The front of the knee: cartilage, tendon, bursa and wasting | facts checked | not yet taken |
+| 34.4 | Calf pain: strain, clot or compartment? | facts checked | not yet taken |
+| 34.5 | Big toes and toenails | facts checked | not yet taken |
+| 35 | Assessment toolkit (content/lessons/module-35-assessment-toolkit.md) | facts checked (30 Dec 2026) | not yet taken |
+| 35.1 | ARTS, the plumb line and end feel | facts checked | not yet taken |
+| 35.2 | Everyday movement tests | facts checked | not yet taken |
+| 35.3 | Movement screening: the seven FMS tests and common faults | facts checked | not yet taken |
+| 35.4 | Special tests: ankle and foot | facts checked | not yet taken |
+| 35.5 | Special tests: the knee | facts checked | not yet taken |
+| 35.6 | Special tests: hip and spine | facts checked | not yet taken |
+| 35.7 | Special tests: shoulder, elbow and wrist | facts checked | not yet taken |
+| 35.8 | The ten-second press test and trigger point release | facts checked | not yet taken |
+| 35.9 | McKenzie and Williams exercises | facts checked | not yet taken |
 
 ## Notes for the teacher
 
