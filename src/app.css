@@ -313,6 +313,12 @@ main .kit-card, main section.kit-card {
 /* Tea link at the foot of the Menu card (web only) */
 .kit-menu-tip { margin:8px 16px 4px; padding-top:8px; border-top:1px solid var(--kit-menu-line); }
 .kit-menu .kit-menu-tip a { justify-content:center; gap:8px; min-height:44px; width:100%; padding:4px 12px; border:2px solid var(--kit-teal); border-radius:999px; font-size:1rem; font-weight:var(--kit-fw-semibold); text-align:center; }
+/* Header links keep their colour in every state (PLAYBOOK 5.13): an app's own a:hover or a:visited rule must never win on the gradient bar */
+.kit-bar a.kit-brand:is(:link,:visited,:hover,:active,:focus-visible),
+.kit-bar .kit-top-links a:not([aria-current]):is(:link,:visited,:hover,:active,:focus-visible),
+.kit-tabs a:is(:link,:visited,:hover,:active,:focus-visible) { color:#fff; }
+.kit-bar .kit-top-links a[aria-current]:is(:link,:visited,:hover,:active,:focus-visible) { color:var(--kit-bar-btn-ink); }
+.kit-menu a:is(:link,:visited,:hover,:active,:focus-visible) { color:var(--kit-menu-ink); }
 
 @media (forced-colors: active) {
   .home-drop, .kit-bar, .kit-tabs { background: Canvas; }
