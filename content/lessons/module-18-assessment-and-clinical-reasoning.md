@@ -80,7 +80,7 @@ Vague notes such as “client improving” or “continue treatment” are commo
 
    Why: Where, when, how: “How did it happen?” is a key clue. Choosing a technique comes after you’ve gathered clues, oil or lotion is a comfort question, and asking only about previous massage misses the injury story.
 
-Sources: [Physiopedia, SOAP Notes](https://www.physio-pedia.com/SOAP_Notes)
+Sources: [Physiopedia, SOAP Notes](https://www.physio-pedia.com/SOAP_Notes); [Wikipedia, SOAP note](https://en.wikipedia.org/wiki/SOAP_note)
 
 ## Lesson 18.2: Testing movement: active, passive, resisted (about 15 minutes)
 
@@ -108,7 +108,7 @@ Pain on active and passive movement in the same direction points to **inert tiss
 
 Pain on active movement in one direction and passive movement in the opposite direction points to contractile tissue: the muscle hurts when it works, and again when you stretch it.
 
-A health warning: studies haven’t proved this system is valid, and how reliably different therapists agree is still debated. Use it as a guide alongside the client’s story, not as a final answer.
+A health warning: studies of this system give mixed results. It did well for some shoulder problems and poorly for others, and different therapists testing the same person often don’t agree. Use it as a guide alongside the client’s story, not as a final answer.
 
 **Picture this.** A hamstring that groans twice: once when the client bends the knee against your hand (working), and again when you lift the straight leg up (stretching, the opposite direction).
 
@@ -150,13 +150,13 @@ A health warning: studies haven’t proved this system is valid, and how reliabl
 4. How certain is the Cyriax pattern system?
 
    - A. It is proven and always right
-   - B. It is a useful guide, but its validity hasn’t been proved (right answer)
+   - B. It is a useful guide, but studies give mixed results (right answer)
    - C. It has been banned
    - D. It only works on the knee
 
-   Why: A guide, not proof: studies haven’t shown it is valid, and reliability is debated. It isn’t always right, it hasn’t been banned, and it is used for many joints, including the shoulder.
+   Why: A guide, not proof: studies of its accuracy are mixed, and different therapists often don’t agree on the results. It isn’t always right, it hasn’t been banned, and it is used for many joints, including the shoulder.
 
-Sources: [Wikipedia, James Cyriax](https://en.wikipedia.org/wiki/James_Cyriax); [Hanchard, Howe and Gilbert, Diagnosis of shoulder pain by history and selective tissue tension: agreement between assessors (Teesside University)](https://research.tees.ac.uk/en/publications/diagnosis-of-shoulder-pain-by-history-and-selective-tissue-tensio/)
+Sources: [Wikipedia, James Cyriax](https://en.wikipedia.org/wiki/James_Cyriax); [Hanchard, Howe and Gilbert, Diagnosis of shoulder pain by history and selective tissue tension: agreement between assessors (Teesside University)](https://research.tees.ac.uk/en/publications/diagnosis-of-shoulder-pain-by-history-and-selective-tissue-tensio/); [Hayes and Petersen, Reliability of classifications derived from Cyriax’s resisted testing (PubMed 12774998)](https://pubmed.ncbi.nlm.nih.gov/12774998/); [Kuo and Hsieh, Validity of Cyriax’s functional examination for diagnosing shoulder pain (PubMed 31345419)](https://pubmed.ncbi.nlm.nih.gov/31345419/)
 
 ## Lesson 18.3: Red flags: when to stop and refer (about 15 minutes)
 
@@ -230,4 +230,4 @@ Never massage a leg you suspect has a DVT.
 
    Why: Call 999: the clot may have travelled to the lungs. A GP next week is far too slow, massaging could make things worse, and waiting is dangerous.
 
-Sources: [Physiopedia, Red Flags in Spinal Conditions](https://www.physio-pedia.com/Red_Flags_in_Spinal_Conditions); [Downie and others, Red flags to screen for malignancy and fracture in patients with low back pain: systematic review, BMJ](https://repub.eur.nl/pub/72777); [Night pain and red flags in back pain (PubMed 29509613)](https://pubmed.ncbi.nlm.nih.gov/29509613/); [Torbay and South Devon NHS Foundation Trust, Cauda Equina Syndrome](https://www.torbayandsouthdevon.nhs.uk/services/specialist-spinal-orthopaedic-physiotherapy-service/common-spinal-conditions/cauda-equina-syndrome/); [NHS, Deep vein thrombosis (DVT)](https://www.nhs.uk/conditions/deep-vein-thrombosis-dvt/)
+Sources: [Physiopedia, Red Flags in Spinal Conditions](https://www.physio-pedia.com/Red_Flags_in_Spinal_Conditions); [Downie and others, Red flags to screen for malignancy and fracture in patients with low back pain: systematic review, BMJ](https://repub.eur.nl/pub/72777); [Night pain and red flags in back pain (PubMed 29509613)](https://pubmed.ncbi.nlm.nih.gov/29509613/); [Torbay and South Devon NHS Foundation Trust, Cauda Equina Syndrome](https://www.torbayandsouthdevon.nhs.uk/services/specialist-spinal-orthopaedic-physiotherapy-service/common-spinal-conditions/cauda-equina-syndrome/); [NHS, Sciatica](https://www.nhs.uk/conditions/sciatica/); [NHS, Deep vein thrombosis (DVT)](https://www.nhs.uk/conditions/deep-vein-thrombosis-dvt/)
