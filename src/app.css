@@ -378,3 +378,12 @@ main p > a:only-child { display:inline-flex; align-items:center; min-height:44px
 
 /* Ko-fi box sits ABOVE the footer card, never inside it (PLAYBOOK 5.10, 30 Dec 2026) */
 .footer-kofi-box { width: 100%; box-sizing: border-box; max-width: var(--kit-page-max, 1100px); margin: 24px auto 0; padding: 0 var(--kit-gutter, 16px); }
+
+/* Compact sign-in (B3x, 30 Dec): tight 8px-grid gaps, all text left-aligned */
+.kit-google-btn { justify-content: flex-start; text-align: left; }
+.kit-google-btn ~ h2 { margin: 16px 0 8px; font-size: 1.125rem; }
+.kit-google-btn ~ form .kit-field { margin-bottom: 8px; }
+.kit-google-btn ~ form .kit-field label { margin-bottom: 4px; }
+.kit-google-btn ~ .kit-row { margin-top: 8px; gap: 4px 24px; align-items: center; }
+.kit-google-btn ~ .kit-details p { margin: 4px 0 8px; }
+.kit-google-btn ~ .kit-status:empty { margin: 0; min-height: 0; }
