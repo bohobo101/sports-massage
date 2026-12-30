@@ -357,6 +357,6 @@ main p > a:only-child { display:inline-flex; align-items:center; min-height:44px
 /* Shared Ko-fi pieces (src/kit-shared, PLAYBOOK 7.10): this app's colours. Doubled :root so they win over the shared defaults. */
 :root:root {
   --kofi-ink: var(--kit-ink); --kofi-heading: var(--kit-accent); --kofi-decor: var(--midnight-blue); --kofi-line: var(--midnight-blue); --kofi-surface-hover: var(--kit-tint);
-  --kofi-pill-ink: var(--kit-accent); --kofi-pill-line: var(--midnight-blue); --kofi-fill: var(--midnight-blue); --kofi-fill-hover: var(--kit-accent);
+  --kofi-fill: var(--midnight-blue); --kofi-fill-hover: var(--kit-accent);
   --kofi-focus: var(--kit-focus); --kofi-focus-ink: var(--kit-ink); --kofi-display: var(--kit-display); --kofi-max: var(--kit-page-max); --kofi-gutter: var(--kit-gutter);
 }
