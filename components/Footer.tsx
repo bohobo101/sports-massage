@@ -35,14 +35,17 @@ export default function Footer({ contactEmail, feedbackHref, privacyHref = '/pri
       <footer className="kit-footer">
       <div className="kit-footer-card">
         {feedbackHref && <p><a href={feedbackHref}>{STANDARD.links.feedback}</a></p>}
-        {credits && <><h2 className="kit-footer-heading">Footer</h2><FooterFold>{credits}</FooterFold></>}
-        <p>
-          <a href={privacyHref}>{STANDARD.links.privacy}</a>
-          {contactEmail && <> <span aria-hidden="true">·</span> <a href={`mailto:${contactEmail}`}>{STANDARD.links.contact}</a></>}
-          {termsHref && <> <span aria-hidden="true">·</span> <a href={termsHref}>{STANDARD.links.terms}</a></>}
-        </p>
-        {iosHint && <p>{STANDARD.iosHint}</p>}
-        {children}
+        <h2 className="kit-footer-heading">Footer</h2>
+        <FooterFold>
+          {credits}
+          <p>
+            <a href={privacyHref}>{STANDARD.links.privacy}</a>
+            {contactEmail && <> <span aria-hidden="true">·</span> <a href={`mailto:${contactEmail}`}>{STANDARD.links.contact}</a></>}
+            {termsHref && <> <span aria-hidden="true">·</span> <a href={termsHref}>{STANDARD.links.terms}</a></>}
+          </p>
+          {iosHint && <p>{STANDARD.iosHint}</p>}
+          {children}
+        </FooterFold>
       </div>
     </footer>
     </>
