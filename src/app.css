@@ -347,3 +347,10 @@ main p > a:only-child { display:inline-flex; align-items:center; min-height:44px
   .home-drop { width: 96px; height: 125px; }
   .home-figure { height: 86px; bottom: 11px; }
 }
+
+/* Wide screens: the tea button keeps its label on one line. */
+@media (min-width: 640px) { .kit-footer .kit-footer-tip a.kit-kofi { flex: none; } }
+
+/* Left aligned: the tip box spans the footer column and starts where the links do (PLAYBOOK 3.3). */
+.kit-footer .kit-footer-tip { max-width: var(--kit-page-max); margin-left: auto; margin-right: auto; justify-content: flex-start; }
+.kit-footer > p { max-width: var(--kit-page-max); margin-left: auto; margin-right: auto; } /* same left edge as the tip box */

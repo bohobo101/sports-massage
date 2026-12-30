@@ -9,6 +9,9 @@ const COSHH_REG7 = { title: 'Legislation.gov.uk, COSHH 2002, regulation 7 (preve
 const MHOR_REG4 = { title: 'Legislation.gov.uk, Manual Handling Operations Regulations 1992, regulation 4', url: 'https://www.legislation.gov.uk/uksi/1992/2793/regulation/4' };
 const HSE_INDG143 = { title: 'HSE, Manual handling at work: a brief guide (INDG143)', url: 'https://www.hse.gov.uk/pubns/indg143.htm' };
 const HSE_COSHH = { title: 'HSE, COSHH basics', url: 'https://www.hse.gov.uk/coshh/basics/index.htm' };
+const NIPCM_HANDWASH = { title: 'NHS Scotland National Infection Prevention and Control Manual, Appendix 1: how to hand wash', url: 'https://www.nipcm.hps.scot.nhs.uk/appendices/appendix-1-how-to-hand-wash/' };
+const WA_HYGIENE = { title: 'Western Australia Department of Health, Guide to cleaning and disinfecting equipment for the body art, beauty and nail industries (Australian guidance)', url: 'https://www.health.wa.gov.au/en/Articles/F_I/Guide-to-cleaning-and-disinfecting-equipment-for-the-body-art-beauty-and-nail-industries' };
+const HEALTHDIRECT_SPORTS = { title: 'Healthdirect Australia, Sports massage (Australian government health information)', url: 'https://www.healthdirect.gov.au/treatments-and-self-care/sports-massage' };
 const PUWER_REG5 = { title: 'Legislation.gov.uk, Provision and Use of Work Equipment Regulations 1998, regulation 5 (maintenance)', url: 'https://www.legislation.gov.uk/uksi/1998/2306/regulation/5' };
 const CARE_ACT_42 = { title: 'Legislation.gov.uk, Care Act 2014, section 42 (enquiries into adults at risk)', url: 'https://www.legislation.gov.uk/ukpga/2014/23/section/42' };
 const UK_GDPR_5 = { title: 'Legislation.gov.uk, UK GDPR, Article 5 (principles)', url: 'https://www.legislation.gov.uk/eur/2016/679/article/5' };
@@ -264,6 +267,134 @@ export const MODULE_30_LESSONS: Lesson[] = [
         options: ['Only the price', 'Risk assessment, protective equipment, safety data sheets and training', 'Nothing about products', 'Only the colour of the label'],
         answer: 1,
         explanation: 'COSHH guidance covers risk assessment, protection, safety data sheets and training.',
+      },
+    ],
+  },
+  {
+    id: 'm30-l5-hygiene',
+    module: 30,
+    code: '30.5',
+    title: 'Hygiene: your hands and your kit',
+    minutes: 15,
+    reviewed: false,
+    sources: [NIPCM_HANDWASH, WA_HYGIENE],
+    sections: [
+      {
+        id: 'm30-l5-hands',
+        heading: 'Washing your hands',
+        paragraphs: [
+          'Wash your hands with water and enough soap to cover all surfaces, then rub palms, backs of hands, between the fingers, thumbs and fingertips. The Scottish infection control manual says the washing steps should take at least 15 seconds. Rinse, dry with a towel, and turn the tap off with your elbow.',
+          'Wash your hands before and after each client.',
+        ],
+        picture: 'A 15-second song in your head while your hands do the work.',
+        memoryAid: { title: 'Fifteen seconds, every hand', text: 'Soap, scrub all the surfaces, rinse, dry, elbow the tap.' },
+        onTheCouch: 'Wash before you touch the client and again when you finish, so the client never meets your last client’s germs.',
+        simpler: 'Wash your hands with soap for at least 15 seconds, cover every surface, rinse, dry, and turn the tap off with your elbow. Do this before and after every client.',
+      },
+      {
+        id: 'm30-l5-kit',
+        heading: 'Cleaning your kit',
+        paragraphs: [
+          'This is Australian guidance, not UK guidance. For items you can wash, such as tweezers, scissors and face brushes, wash in warm water and detergent, rinse in hot running water, and dry with a lint-free cloth. For items that cannot be immersed, such as electrical devices, wipe with warm detergent water, rinse with hot water, dry, then wipe with 70 per cent alcohol and let it dry.',
+        ],
+        memoryAid: { title: 'Wash, rinse, dry, wipe', text: 'Warm soapy water, hot rinse, dry well, then alcohol if it cannot be dunked.' },
+        onTheCouch: 'Clean the couch surface and the bolster after every client, and wash towels hot between clients.',
+        picture: 'A clean tool is a tool you can trust. Wash it, then dry it.',
+        simpler: 'Wash what you can in soapy water, rinse, dry. Wipe electrical kit with soapy water and then alcohol. This guide is from Australia, so check UK guidance before you rely on it.',
+      },
+    ],
+    questions: [
+      {
+        id: 'm30-q5-1',
+        prompt: 'How long should the washing steps of hand washing take, according to the Scottish infection control manual?',
+        options: ['Two seconds', 'At least 15 seconds', 'Exactly one minute', 'Until the water runs cold'],
+        answer: 1,
+        explanation: 'The manual says steps 3 to 8 should take at least 15 seconds.',
+      },
+      {
+        id: 'm30-q5-2',
+        prompt: 'How should you turn off the tap after washing your hands?',
+        options: ['With your wet hands', 'With your elbow', 'With a dirty towel', 'Leave it running'],
+        answer: 1,
+        explanation: 'The method uses the elbow so that clean hands do not touch the tap.',
+      },
+      {
+        id: 'm30-q5-3',
+        prompt: 'For an electrical device that cannot be dunked, what is the final step in the Australian guide?',
+        options: ['Wipe with 70 per cent alcohol and let it dry', 'Leave it wet overnight', 'Spray with air freshener', 'Put it in a drawer straight away'],
+        answer: 0,
+        explanation: 'After washing and drying, the guide says to wipe with 70 per cent alcohol and let it dry.',
+      },
+      {
+        id: 'm30-q5-4',
+        prompt: 'How often should you wash your hands with a client?',
+        options: ['Only at the start of the day', 'Before and after each client', 'Only if they look dirty', 'Never with gloves on'],
+        answer: 1,
+        explanation: 'Hands should be washed before and after each client, as the Australian guide advises.',
+      },
+    ],
+  },
+  {
+    id: 'm30-l6-aftercare',
+    module: 30,
+    code: '30.6',
+    title: 'After the massage: what clients may feel',
+    minutes: 15,
+    reviewed: false,
+    sources: [HEALTHDIRECT_SPORTS],
+    sections: [
+      {
+        id: 'm30-l6-after',
+        heading: 'Expected after-effects',
+        paragraphs: [
+          'The Healthdirect page lists bruising, soreness and tiredness as possible side effects of sports massage, depending on the techniques used. It says some discomfort during a session is possible, and clients should say if they are in pain.',
+          'Tell the client what to expect before you start, so the first few hours are not a surprise.',
+        ],
+        picture: 'A good workout leaves you tired and a bit stiff. Massage can do the same.',
+        memoryAid: { title: 'Bruise, sore, tired', text: 'The three things most clients notice afterwards.' },
+        onTheCouch: 'Before the client gets dressed, tell them which after-effects to expect and when to contact you or their doctor.',
+        simpler: 'After a sports massage, a client may feel bruised, sore or tired. Tell them this in advance.',
+      },
+      {
+        id: 'm30-l6-refer',
+        heading: 'When to get advice',
+        paragraphs: [
+          'The Healthdirect page says that if you want to use sports massage for a health condition or after an injury, you should talk to a doctor or physiotherapist first. Tell your therapist about any injury or condition, so they can adjust the treatment.',
+        ],
+        picture: 'A doctor’s note on the couch: check first, then treat.',
+        memoryAid: { title: 'Ask first, tell always', text: 'Check with a doctor or physio first, and always tell the therapist about injuries.' },
+        onTheCouch: 'If a client has a health condition or injury you did not know about, stop, explain, and suggest they check with their doctor or physiotherapist before continuing.',
+        simpler: 'If a client has an injury or condition, they should check with a doctor or physio first. They should also tell their therapist about it.',
+      },
+    ],
+    questions: [
+      {
+        id: 'm30-q6-1',
+        prompt: 'Which of these is listed as a possible side effect of sports massage?',
+        options: ['Bruising', 'Permanent weight gain', 'Loss of hearing', 'Better eyesight'],
+        answer: 0,
+        explanation: 'Bruising, soreness and tiredness are listed as possible side effects.',
+      },
+      {
+        id: 'm30-q6-2',
+        prompt: 'What should a client with an injury do before sports massage?',
+        options: ['Book the longest session', 'Talk to a doctor or physiotherapist first', 'Skip the consultation', 'Ask a friend'],
+        answer: 1,
+        explanation: 'The page advises talking to a doctor or physiotherapist first, especially after an injury.',
+      },
+      {
+        id: 'm30-q6-3',
+        prompt: 'Why should the therapist be told about an injury or condition?',
+        options: ['So the therapist can adjust the treatment', 'So the price can go up', 'So the client can skip the consultation', 'It makes no difference'],
+        answer: 0,
+        explanation: 'Telling the therapist lets them adjust the treatment to keep the client safe.',
+      },
+      {
+        id: 'm30-q6-4',
+        prompt: 'What should you do before the client gets dressed?',
+        options: ['Nothing', 'Explain what after-effects to expect', 'Charge them twice', 'Tell them to run a race'],
+        answer: 1,
+        explanation: 'Explaining what to expect helps the client know whether their feelings are normal.',
       },
     ],
   },
