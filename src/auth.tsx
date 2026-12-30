@@ -63,7 +63,7 @@ function firebaseBackend(): AuthBackend {
         stop = a.onAuthStateChanged(auth, async (u) => {
           if (!u) return cb(null);
           // Reading your own superusers document is allowed by the rules. Anything else counts as not a teacher.
-          const teacher = await f.getDoc(f.doc(db, 'superusers', u.uid)).then((s) => s.exists(), () => false);
+          const teacher = await Promise.all([f.getDoc(f.doc(db, 'superusers', u.uid)).then((s) => s.exists(), () => false), f.getDoc(f.doc(db, 'roles', u.uid)).then((s) => s.data()?.teacher === true, () => false)]).then(([a, b]) => a || b);
           if (live) cb({ ...toUser(u), teacher });
         });
       });

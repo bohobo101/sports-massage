@@ -5,7 +5,20 @@ service cloud.firestore {
   match /databases/{db}/documents {
     function isSuperuser() {
       return request.auth != null
-        && exists(/databases/$(database)/documents/superusers/$(request.auth.uid));
+        && (exists(/databases/$(database)/documents/superusers/$(request.auth.uid))
+          || isOldTeacher());
+    }
+
+    // Temporary: keeps existing teachers (Alice Grayson) working until they are re-added as superusers. Remove once done.
+    function isOldTeacher() {
+      return exists(/databases/$(database)/documents/roles/$(request.auth.uid))
+        && get(/databases/$(database)/documents/roles/$(request.auth.uid)).data.teacher == true;
+    }
+
+    // Kept read-only for the same reason: the app checks your own entry only.
+    match /roles/{uid} {
+      allow read: if request.auth != null && request.auth.uid == uid;
+      allow write: if false;
     }
 
     match /users/{uid}/{doc=**} {
