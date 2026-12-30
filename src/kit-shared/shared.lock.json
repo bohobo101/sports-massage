@@ -8,7 +8,7 @@
     "components/TipBox.tsx": "4b2d48206e1046109cb2e1e7d615c607e71c63f2af4d93148032f84a1ca7fa0c",
     "components/TipPill.tsx": "40f47c880e816fd55c0f6d22c9141060e314b42b7469c54ff79b716539257b04",
     "components/TipRedirect.tsx": "99e62b77688e64edd56be11f78bc7892f8a18942c216d70375f4a320eb83a4dc",
-    "components/kofi.css": "a8b6c7bb735fcf7604c2f31daf6ccc034a07e15fe38479befc39f8ae7ffd33a6",
+    "components/kofi.css": "6db59f2f17c46aadf7ead13cfe77f50bd2ec73233074873b724838f1d7744d85",
     "lib/kofi.ts": "f53b6ce3cd679fa2854e0d4052d5c7417ea6a52e0f9a232a593ec0b42d0404f7"
   }
 }
