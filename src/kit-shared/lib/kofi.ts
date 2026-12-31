@@ -79,6 +79,22 @@ export function recordShown(now = Date.now()): void {
 export function recordClick(now = Date.now()): void { save({ ...load(), lastClickAt: now }); }
 export function recordDonated(): void { save({ ...load(), donated: true }); }
 
+/** The page view that counts each time the timed card is shown. No personal data, no cookies. */
+export const SHOWN_PATH = '/shown/card';
+/**
+ * Makes one page view for `/shown/card` so Cloudflare Web Analytics can compare card views with `/tip/card` clicks.
+ * Cloudflare counts SPA route changes made with pushState, so this pushes the path, then puts the address back as it was,
+ * so the app and its router never see a different page. Web only; if the browser blocks it, nothing else changes.
+ */
+export function countCardView(): void {
+  if (typeof window === 'undefined') return;
+  try {
+    const here = window.location.pathname + window.location.search + window.location.hash;
+    window.history.pushState(window.history.state, '', SHOWN_PATH);
+    window.history.replaceState(window.history.state, '', here);
+  } catch { /* blocked: the view is not counted */ }
+}
+
 /** Adds active time. Pure storage step, so it can be tested. */
 export function addActiveTime(ms: number): void { const s = load(); save({ ...s, activeMs: s.activeMs + ms }); }
 
@@ -107,7 +123,7 @@ export const WORDING = {
   pillLink: 'Leave a tip',
   /** Timed card. */
   heading: 'I hope you’re finding this app useful',
-  cardBody: 'Hey there, I’m Becks. This app is free with no ads, so if you like it, a £5 tip helps Becks cover the running costs.',
+  cardBody: 'Hey there, I’m Becks. This app is free with no ads, so if you like it, a £3 tip helps Becks cover the running costs.',
   cardButton: 'Treat Becks to a cup of tea',
   dismiss: 'I can’t afford it right now',
   donated: 'I’ve already donated',
@@ -115,7 +131,7 @@ export const WORDING = {
   donatedNote: 'Thank you. You won’t see this message again.',
   /** Support section on the Account or Settings page: B3x's signed note, so "me" is Becks here (PLAYBOOK section 4.1). */
   supportHeading: 'Psst, do you like this app?',
-  supportNote: 'Hey there, I’m Becks. This app is free with no ads, so if you like it, a £5 tip helps me cover the running costs.',
+  supportNote: 'Hey there, I’m Becks. This app is free with no ads, so if you like it, a £3 tip helps me cover the running costs.',
   /** Read out by screen readers after every Ko-fi link. */
   newTab: ' (opens Ko-fi in a new tab)',
   /** SUGGESTION ONLY, B3x to approve or reword: shown for a moment on the /tip pages. */
