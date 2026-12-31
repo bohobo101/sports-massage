@@ -1,6 +1,6 @@
 'use client';
 import { useEffect, useState } from 'react';
-import { canShowCard, load, recordDonated, recordShown, shownThisSession, NBSP, WORDING } from '../lib/kofi';
+import { canShowCard, countCardView, load, recordDonated, recordShown, shownThisSession, NBSP, WORDING } from '../lib/kofi';
 import KofiLink from './KofiLink';
 
 /**
@@ -17,6 +17,7 @@ export default function SupportCard({ actionsDone, photoSrc, className = '', blo
   useEffect(() => {
     if (blocked || !canShowCard(load(), actionsDone, shownThisSession())) return;
     recordShown();
+    countCardView();
     setShow(true);
   }, [actionsDone, blocked]);
 
