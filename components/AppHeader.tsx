@@ -74,7 +74,7 @@ export default function AppHeader({ appName, logoSrc, homeHref = '/', tabs = [],
 export function TabBar({ tabs, renderLink = plainLink }: { tabs: NavItem[]; renderLink?: LinkRender }) {
   if (!tabs.length) return null;
   return (
-    <nav className="kit-tabs" aria-label="Main, phone">
+    <nav className="kit-tabs" aria-label="Main menu">
       <ul>{tabs.map((t) => <li key={t.href}>{renderLink({ href: t.href, current: t.current, children: <><NavIcon name={t.icon} /><span>{t.label}</span></> })}</li>)}</ul>
     </nav>
   );
