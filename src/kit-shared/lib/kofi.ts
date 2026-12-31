@@ -107,7 +107,7 @@ export const WORDING = {
   pillLink: 'Leave a tip',
   /** Timed card. */
   heading: 'I hope you’re finding this app useful',
-  cardBody: 'Hey there, I’m Becks. This app is free with no ads, so if you like it, a £3 tip helps Becks cover the running costs.',
+  cardBody: 'Hey there, I’m Becks. This app is free with no ads, so if you like it, a £5 tip helps Becks cover the running costs.',
   cardButton: 'Treat Becks to a cup of tea',
   dismiss: 'I can’t afford it right now',
   donated: 'I’ve already donated',
@@ -115,7 +115,7 @@ export const WORDING = {
   donatedNote: 'Thank you. You won’t see this message again.',
   /** Support section on the Account or Settings page: B3x's signed note, so "me" is Becks here (PLAYBOOK section 4.1). */
   supportHeading: 'Psst, do you like this app?',
-  supportNote: 'Hey there, I’m Becks. This app is free with no ads, so if you like it, a £3 tip helps me cover the running costs.',
+  supportNote: 'Hey there, I’m Becks. This app is free with no ads, so if you like it, a £5 tip helps me cover the running costs.',
   /** Read out by screen readers after every Ko-fi link. */
   newTab: ' (opens Ko-fi in a new tab)',
   /** SUGGESTION ONLY, B3x to approve or reword: shown for a moment on the /tip pages. */
