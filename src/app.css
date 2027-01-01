@@ -402,3 +402,15 @@ main > .tile-group { margin:32px 0 0; }
 .next-step .lesson-search { margin:32px 0 0; }
 .search-row { display:flex; gap:8px; max-width:560px; }
 .search-row input { flex:1; min-width:0; }
+
+/* Language choice (kit `lang` bundle, PLAYBOOK section 4.8) */
+.lang-ask { margin: 0 0 1.5rem; }
+.lang-ask h2 { font-size: 1.25rem; }
+.lang-ask-buttons { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 1rem; }
+.lang-ask-buttons button { min-height: 48px; padding: .6rem 1.2rem; border: 2px solid #0a5f73; border-radius: 8px; background: #fff; color: #0a1f2e; font: inherit; cursor: pointer; }
+.lang-ask-buttons button:first-child { background: #0a5f73; color: #fff; }
+.lang-choice { border: 0; padding: 0; margin: 0 0 1rem; }
+.lang-choice legend { font-weight: 700; margin-bottom: .5rem; }
+.lang-choice label { display: flex; align-items: center; gap: .5rem; min-height: 44px; }
+.lang-ask-buttons button:focus-visible, .lang-choice input:focus-visible { outline: 3px solid #ffdd00; outline-offset: 2px; box-shadow: 0 0 0 5px #0a1f2e; }
+.kit-tabs span { overflow-wrap: anywhere; hyphens: auto; }

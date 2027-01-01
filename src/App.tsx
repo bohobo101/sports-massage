@@ -30,6 +30,7 @@ import Home from './pages/Home';
 import NotFound from './pages/NotFound';
 import Privacy from './pages/Privacy';
 import Settings from './pages/Settings';
+import { useT, LanguageAsk, ASK_HEADINGS } from './i18n';
 import Superusers from './pages/Superusers';
 
 /** Teacher feedback button: only rendered for superusers (`superusers/{uid}` in Firestore). */
@@ -79,6 +80,7 @@ function moduleRoute(path: string): { title: string; Page: ComponentType } | und
 const TABS = [['/', 'Home', 'home'], ['/lessons', 'Lessons', 'book'], ['/practise', 'Practise', 'check'], ['/settings', 'Settings', 'tune'], ['/account', 'Account', 'person']] as const;
 
 export default function App() {
+  const t = useT();
   const path = normalise(usePath());
   const route = ROUTES[path] ?? lessonRoute(path) ?? moduleRoute(path) ?? NOT_FOUND;
   const main = useRef<HTMLElement>(null);
@@ -99,23 +101,24 @@ export default function App() {
   }, [path, route.title]);
 
   const canInst = useSyncExternalStore(subscribe, canInstall, () => false);
-  const tabs: NavItem[] = TABS.map(([href, label, icon]) => ({ href, label, icon, current: path === href || (href === '/lessons' && /^\/(lessons|modules)\//.test(path)) }));
+  const tabs: NavItem[] = TABS.map(([href, label, icon]) => ({ href, label: t(label), icon, current: path === href || (href === '/lessons' && /^\/(lessons|modules)\//.test(path)) }));
   const menuItems: MenuItem[] = [
-    { label: 'Feedback', icon: 'feedback', href: '/feedback' },
-    ...(canInst ? [{ label: 'Install app', icon: 'install', onClick: () => void install() } as MenuItem] : []),
-    { label: 'Privacy', icon: 'lock', href: '/privacy' },
+    { label: t('Feedback'), icon: 'feedback', href: '/feedback' },
+    ...(canInst ? [{ label: t('Install app'), icon: 'install', onClick: () => void install() } as MenuItem] : []),
+    { label: t('Privacy'), icon: 'lock', href: '/privacy' },
   ];
   useEffect(() => { document.body.classList.add('kit-has-tabs'); }, []);
   const { Page } = route;
   return (
     <AuthProvider>
-      <a className="skip-link" href="#main">Skip to main content</a>
+      <a className="skip-link" href="#main">{t('Skip to main content')}</a>
       <UpdateBanner appName={APP_NAME} />
       <AppHeader appName={APP_NAME} logoSrc="/logo-white.png" tabs={tabs} menuItems={menuItems}
         tip={{ href: tipPath('menu'), onClick: () => { recordClick(); trackEvent('kofi_click', { placement: 'menu' }); } }} />
       <main id="main" ref={main} tabIndex={-1} className="wrap">
+        <LanguageAsk headings={ASK_HEADINGS} />
         <CrashGuard key={path} title={STANDARD.crash.title} body={`${STANDARD.crash.saved} ${STANDARD.crash.body}`} action={STANDARD.crash.action}
-          others={[{ label: 'All lessons', href: '/lessons' }, { label: 'Home', href: '/' }, { label: STANDARD.crash.tell, href: '/feedback' }]}><Page /></CrashGuard>
+          others={[{ label: t('All lessons'), href: '/lessons' }, { label: t('Home'), href: '/' }, { label: STANDARD.crash.tell, href: '/feedback' }]}><Page /></CrashGuard>
       </main>
       <TabBar tabs={tabs} />
       <TeacherSlot path={path} />

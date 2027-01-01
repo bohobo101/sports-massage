@@ -7,6 +7,7 @@ import { buildProgressPdf, progressLines, ukDate } from '../lessons/progressPdf'
 import { APP_NAME } from '../config';
 import PrintChooser from '../components/PrintChooser';
 import { loadLessonData } from '../lessons';
+import { useT, LanguageChoice } from '../i18n';
 
 /** Saves a progress PDF to this device. Nothing is sent anywhere; the learner shares the file with their teacher. */
 function ProgressReport() {
@@ -53,10 +54,12 @@ function Switch({ id, label, hint, setting }: { id: string; label: string; hint:
 }
 
 export default function Settings() {
+  const t = useT();
   const { user } = useAuth();
   return (
     <>
       <h1>Settings</h1>
+      <div className="card"><LanguageChoice legend={t('Language')} name="lang" /></div>
       <p className="lead">Make the app easier to read and use. Changes save on this device straight away</p>
 
       {user?.teacher && (

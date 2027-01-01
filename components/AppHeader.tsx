@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState, type ReactNode } from 'react';
 import { NAV_ICONS } from '../lib/navIcons';
+import { useT } from '../src/i18n';
 
 export type NavItem = { href: string; label: string; icon: keyof typeof NAV_ICONS; current?: boolean };
 export type MenuItem = { label: string; icon: keyof typeof NAV_ICONS; href?: string; onClick?: () => void };
@@ -20,6 +21,7 @@ const plainLink: LinkRender = ({ href, className, current, children, onClick }) 
  */
 export default function AppHeader({ appName, logoSrc, homeHref = '/', tabs = [], menuItems, renderLink = plainLink, tip }:
   { appName: string; logoSrc: string; homeHref?: string; tabs?: NavItem[]; menuItems: MenuItem[]; renderLink?: LinkRender; tip?: { href: string; onClick?: () => void } }) {
+  const t = useT();
   const [open, setOpen] = useState(false);
   const btn = useRef<HTMLButtonElement>(null);
   const box = useRef<HTMLDivElement>(null);
@@ -38,15 +40,15 @@ export default function AppHeader({ appName, logoSrc, homeHref = '/', tabs = [],
           {renderLink({ href: homeHref, className: 'kit-brand', children: <>
             <img src={logoSrc} alt="" width={40} height={40} /><span>{appName}</span><span className="kit-sr-only">, home</span></> })}
           {tabs.length > 0 && (
-            <nav aria-label="Main"><ul className="kit-top-links">
+            <nav aria-label={t('Main')}><ul className="kit-top-links">
               {tabs.map((t) => <li key={t.href}>{renderLink({ href: t.href, current: t.current, children: <><NavIcon name={t.icon} /><span>{t.label}</span></> })}</li>)}
             </ul></nav>
           )}
           <button ref={btn} type="button" className="kit-menu-btn" aria-expanded={open} aria-controls="kit-menu" onClick={() => setOpen(!open)}>
-            <NavIcon name={open ? 'close' : 'menu'} /><span>{open ? 'Close' : 'Menu'}</span>
+            <NavIcon name={open ? 'close' : 'menu'} /><span>{open ? t('Close') : t('Menu')}</span>
           </button>
         </div>
-        <nav className="kit-menu" id="kit-menu" aria-label="More" hidden={!open}>
+        <nav className="kit-menu" id="kit-menu" aria-label={t('More')} hidden={!open}>
           <ul>
             {tabs.map((t) => <li key={t.href} className="kit-narrow-only">{renderLink({ href: t.href, current: t.current, onClick: close, children: <><NavIcon name={t.icon} /><span>{t.label}</span></> })}</li>)}
             {tabs.length > 0 && <li className="kit-narrow-only"><hr /></li>}
@@ -72,9 +74,10 @@ export default function AppHeader({ appName, logoSrc, homeHref = '/', tabs = [],
 
 /** Phone tab bar (up to five tabs, icon plus 1rem label). Gradient bar; the current tab has a dark overlay and an underline. Hidden from 768px and under 360px. */
 export function TabBar({ tabs, renderLink = plainLink }: { tabs: NavItem[]; renderLink?: LinkRender }) {
+  const t = useT();
   if (!tabs.length) return null;
   return (
-    <nav className="kit-tabs" aria-label="Main menu">
+    <nav className="kit-tabs" aria-label={t('Main menu')}>
       <ul>{tabs.map((t) => <li key={t.href}>{renderLink({ href: t.href, current: t.current, children: <><NavIcon name={t.icon} /><span>{t.label}</span></> })}</li>)}</ul>
     </nav>
   );
