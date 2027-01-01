@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { buildRetest, reorderOptions } from '../src/lessons/retest';
-import { LESSONS } from '../src/lessons';
+import { loadLessonData } from '../src/lessons';
+const { LESSONS } = await loadLessonData();
 import type { Lesson } from '../src/lessons/types';
 
 const lesson = LESSONS.find((l) => l.questions.length >= 2) as Lesson;

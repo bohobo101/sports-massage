@@ -1,13 +1,18 @@
-import { lessonById } from '../lessons';
+import LessonsLoading from '../components/LessonsLoading';
+import { lessonById, useLessonData, type LessonData } from '../lessons';
 import { sectionKey, useFavourites } from '../lessons/favourites';
-import { LESSONS } from '../lessons';
 import FavouriteToggle from '../components/FavouriteToggle';
 import EmptyState from '../../components/EmptyState';
 
 /** Suggested copy, for B3x to rewrite or approve. */
 export default function Favourites() {
+  const data = useLessonData();
+  return data ? <FavouritesView {...data} /> : <LessonsLoading />;
+}
+
+function FavouritesView({ LESSONS, MODULES }: LessonData) {
   const favourites = useFavourites();
-  const lessons = favourites.lessons.map((id) => lessonById(id)).filter((l) => l !== undefined);
+  const lessons = favourites.lessons.map((id) => lessonById(id, LESSONS)).filter((l) => l !== undefined);
   const sections = LESSONS.flatMap((lesson) => lesson.sections
     .filter((s) => favourites.sections.includes(sectionKey(lesson.id, s.id)))
     .map((s) => ({ lesson, section: s })));

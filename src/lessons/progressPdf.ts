@@ -1,6 +1,6 @@
 import { APP_NAME } from '../config';
-import { MODULES, PASS_MARK } from './index';
-import type { Lesson } from './types';
+import { PASS_MARK } from './index';
+import type { Lesson, Module } from './types';
 import type { QuizResult } from './store';
 
 /**
@@ -40,7 +40,7 @@ export function wrap(text: string, width = WRAP): string[] {
 
 type Line = { text: string; bold?: boolean; size?: number; gap?: number };
 
-export function progressLines(lessons: Lesson[], quizzes: Record<string, QuizResult>, date: string): Line[] {
+export function progressLines(lessons: Lesson[], quizzes: Record<string, QuizResult>, date: string, modules: Module[]): Line[] {
   const out: Line[] = [];
   const add = (text: string, opts: Omit<Line, 'text'> = {}) => { for (const t of wrap(text)) out.push({ text: t, ...opts }); };
   const done = lessons.filter((l) => quizzes[l.id]?.passed).length;
@@ -50,7 +50,7 @@ export function progressLines(lessons: Lesson[], quizzes: Record<string, QuizRes
   add(`Passed ${done} of ${lessons.length} lessons. The pass mark for each check is ${Math.round(PASS_MARK * 100)} per cent.`, { gap: 12 });
   add('Each lesson ends with a check. "Passed" means the last check met the pass mark. "Not yet" means it was taken but not passed. "Not started" means no check has been taken on this device.', { gap: 12 });
 
-  for (const mod of MODULES) {
+  for (const mod of modules) {
     const group = lessons.filter((l) => l.module === mod.number);
     if (!group.length) continue;
     add(`Module ${mod.number}: ${mod.title}`, { bold: true, size: 12, gap: 6 });

@@ -2,18 +2,20 @@ import BodyMap from '../anatomy/BodyMap';
 import { useAuth } from '../auth';
 import { useState } from 'react';
 import { updateSettings, useSettings, type Settings as S } from '../settings';
-import { LESSONS } from '../lessons';
 import { useLearning } from '../lessons/store';
 import { buildProgressPdf, progressLines, ukDate } from '../lessons/progressPdf';
 import { APP_NAME } from '../config';
 import PrintChooser from '../components/PrintChooser';
+import { loadLessonData } from '../lessons';
 
 /** Saves a progress PDF to this device. Nothing is sent anywhere; the learner shares the file with their teacher. */
 function ProgressReport() {
   const { quizzes } = useLearning();
   const [message, setMessage] = useState('');
-  const download = () => {
-    const bytes = buildProgressPdf(progressLines(LESSONS, quizzes, ukDate()));
+  const download = async () => {
+    // The lesson text loads only now, when the learner asks for the report.
+    const { LESSONS, MODULES } = await loadLessonData();
+    const bytes = buildProgressPdf(progressLines(LESSONS, quizzes, ukDate(), MODULES));
     const url = URL.createObjectURL(new Blob([Uint8Array.from(bytes)], { type: 'application/pdf' }));
     const a = document.createElement('a');
     a.href = url;

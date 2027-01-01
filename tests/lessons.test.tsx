@@ -6,7 +6,8 @@ import { navigate } from '../src/router';
 import { gradeCard, isDue, migrateLegacyCard } from '../src/lessons/srs';
 import { State } from 'ts-fsrs';
 import { dueQuestionIds } from '../src/lessons/review';
-import { LESSONS, lessonById, passed } from '../src/lessons';
+import { loadLessonData, lessonById, passed } from '../src/lessons';
+const { LESSONS, MODULES } = await loadLessonData();
 import { readLearning, resetLearningCache } from '../src/lessons/store';
 import type { Question } from '../src/lessons/types';
 import { nextLessonAfter } from '../src/pages/Lesson';
@@ -158,7 +159,7 @@ describe('lesson pages', () => {
   it('shows the simpler explanation beside the original after "I don’t understand"', () => {
     render(<App />);
     act(() => navigate(`/lessons/${LESSONS[0].id}`));
-    const section = lessonById(LESSONS[0].id)!.sections[0];
+    const section = lessonById(LESSONS[0].id, LESSONS)!.sections[0];
     expect(screen.queryByText(section.simpler)).toBeNull();
     fireEvent.click(screen.getAllByRole('button', { name: 'I don’t understand' })[0]);
     expect(screen.getByText(section.simpler)).toBeTruthy();
@@ -169,7 +170,7 @@ describe('lesson pages', () => {
   it('asks for a reason only after a down vote, and saves it', () => {
     render(<App />);
     act(() => navigate(`/lessons/${LESSONS[0].id}`));
-    const sectionId = lessonById(LESSONS[0].id)!.sections[0].id;
+    const sectionId = lessonById(LESSONS[0].id, LESSONS)!.sections[0].id;
     fireEvent.click(screen.getAllByRole('button', { name: /Not helpful/ })[0]);
     expect(readLearning().explanations[sectionId].vote).toBe('down');
     fireEvent.change(screen.getByLabelText('Tell us why it didn’t help (optional)'), { target: { value: 'Too long' } });
@@ -179,7 +180,7 @@ describe('lesson pages', () => {
 
   it('passes at 4 out of 5 (80 per cent) and keeps the wrong answer for review', () => {
     const { container } = render(<App />);
-    const lesson = lessonById(LESSONS[1].id)!;
+    const lesson = lessonById(LESSONS[1].id, LESSONS)!;
     act(() => navigate(`/lessons/${lesson.id}`));
     // Get one question wrong out of five: 80 per cent, which is a pass.
     lesson.questions.forEach((q, i) => {
@@ -193,7 +194,7 @@ describe('lesson pages', () => {
 
   it('shows one retest button, a Next part link and a score bar after a check', () => {
     const { container } = render(<App />);
-    const lesson = lessonById(LESSONS[1].id)!;
+    const lesson = lessonById(LESSONS[1].id, LESSONS)!;
     act(() => navigate(`/lessons/${lesson.id}`));
     lesson.questions.forEach((q, i) => {
       choose(container, q, i !== 0);
@@ -209,7 +210,7 @@ describe('lesson pages', () => {
 
   it('shows a full score as the summary headline', () => {
     const { container } = render(<App />);
-    const lesson = lessonById(LESSONS[1].id)!;
+    const lesson = lessonById(LESSONS[1].id, LESSONS)!;
     act(() => navigate(`/lessons/${lesson.id}`));
     lesson.questions.forEach((q) => {
       choose(container, q, true);
@@ -220,7 +221,7 @@ describe('lesson pages', () => {
 
   it('reassures the learner that they can retake the test', () => {
     const { container } = render(<App />);
-    const lesson = lessonById(LESSONS[1].id)!;
+    const lesson = lessonById(LESSONS[1].id, LESSONS)!;
     act(() => navigate(`/lessons/${lesson.id}`));
     lesson.questions.forEach((q) => {
       choose(container, q, true);
@@ -253,7 +254,7 @@ describe('lesson pages', () => {
   });
 
   it('has no next part after the last lesson', () => {
-    expect(nextLessonAfter(LESSONS[LESSONS.length - 1])).toBeUndefined();
-    expect(nextLessonAfter(LESSONS[0])?.id).toBe(LESSONS[1].id);
+    expect(nextLessonAfter(LESSONS[LESSONS.length - 1], LESSONS)).toBeUndefined();
+    expect(nextLessonAfter(LESSONS[0], LESSONS)?.id).toBe(LESSONS[1].id);
   });
 });

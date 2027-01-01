@@ -1,6 +1,7 @@
+import LessonsLoading from './LessonsLoading';
+import { useLessonData, type LessonData } from '../lessons';
 import { useEffect, useRef, useState, type ReactNode } from 'react';
 import { createPortal } from 'react-dom';
-import { LESSONS, MODULES } from '../lessons';
 import type { Lesson } from '../lessons/types';
 import { PrintLesson } from './PrintLesson';
 
@@ -18,6 +19,11 @@ function Tick({ label, checked, mixed, onChange }: { label: ReactNode; checked: 
 
 /** Pick lessons by module, then print them together (browser print; "Save as PDF" in the print window keeps a file). Works offline. */
 export default function PrintChooser() {
+  const data = useLessonData();
+  return data ? <PrintChooserView {...data} /> : <LessonsLoading />;
+}
+
+function PrintChooserView({ LESSONS, MODULES }: LessonData) {
   const [picked, setPicked] = useState<Set<string>>(() => new Set());
   const [message, setMessage] = useState('');
   const [batch, setBatch] = useState<Lesson[] | null>(null);

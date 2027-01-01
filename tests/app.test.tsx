@@ -26,20 +26,20 @@ describe('app errors', () => {
 });
 
 describe('app shell', () => {
-  it('shows the home page and the footer, with no cookie bar (analytics is cookieless)', () => {
+  it('shows the home page and the footer, with no cookie bar (analytics is cookieless)', async () => {
     render(<App />);
-    expect(screen.getByRole('heading', { level: 1, name: /Sports Massage Anatomy/ })).toBeTruthy();
+    expect(await screen.findByRole('heading', { level: 1, name: /Sports Massage Anatomy/ })).toBeTruthy();
     expect(screen.queryByRole('button', { name: 'Yep, fine with me' })).toBeNull();
     expect(screen.queryByRole('button', { name: 'Change cookie settings' })).toBeNull();
-    expect(screen.getAllByRole('link', { name: /Leave a tip/ }).map((a) => a.getAttribute('href'))).toContain('/tip/footer');
+    expect((await screen.findAllByRole('link', { name: /Leave a tip/ })).map((a) => a.getAttribute('href'))).toContain('/tip/footer');
   });
 
   it('home follows progress once a lesson is tried, and Practise is in the menu', async () => {
     recordQuiz('m1-l1-anatomical-position', { score: 4, total: 4, passed: true, at: 0 }, []);
     render(<App />);
-    expect(screen.getByRole('heading', { name: 'Continue where you left off' })).toBeTruthy();
-    expect(screen.getByRole('link', { name: /^Continue: 1\.2 / }).getAttribute('href')).toBe('/lessons/m1-l2-directional-terms');
-    expect(screen.getByText(/Lessons passed: 1 of \d+/)).toBeTruthy();
+    expect(await screen.findByRole('heading', { name: 'Continue where you left off' })).toBeTruthy();
+    expect((await screen.findByRole('link', { name: /^Continue: 1\.2 / })).getAttribute('href')).toBe('/lessons/m1-l2-directional-terms');
+    expect(await screen.findByText(/Lessons passed: 1 of \d+/)).toBeTruthy();
     await act(async () => navigate('/practise'));
     expect(document.title).toBe('Practise: Sports Massage Anatomy');
     expect(screen.getByRole('link', { name: 'Muscle cards' })).toBeTruthy();
@@ -51,7 +51,7 @@ describe('app shell', () => {
     expect(document.title).toBe('Privacy notice: Sports Massage Anatomy');
     expect(document.activeElement?.textContent).toBe('Privacy notice');
     await act(async () => navigate('/nowhere'));
-    expect(screen.getByRole('heading', { level: 1, name: /^404\. This is not the page/ })).toBeTruthy();
+    expect(await screen.findByRole('heading', { level: 1, name: /^404\. This is not the page/ })).toBeTruthy();
   });
 
 
