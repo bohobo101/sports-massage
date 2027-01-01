@@ -1,3 +1,257 @@
 {
-  "lessons": []
+  "lessons": [
+    {
+      "id": "m20-l1-goals",
+      "title": "Fixer des objectifs avec le client",
+      "sections": [
+        {
+          "id": "m20-l1-why-goals",
+          "heading": "Pourquoi les objectifs viennent en premier",
+          "paragraphs": [
+            "Un **plan de traitement** part d’un objectif. Fixer un objectif oriente le traitement vers un résultat précis, et peut mener à une meilleure récupération et à des clients plus satisfaits.",
+            "Fixer un objectif est une négociation entre vous et le client (et parfois sa famille ou son entraîneur). Ce n’est pas une décision que vous prenez à sa place.",
+            "Votre évaluation du module 18 alimente directement cette étape : le récit du client et vos constatations vous disent ce qui est réaliste."
+          ],
+          "picture": "Un GPS. Avant de calculer un itinéraire, il faut taper une destination. Pas de destination, pas d’itinéraire.",
+          "memoryAid": {
+            "title": "La destination avant l’itinéraire",
+            "text": "Convenez avec le client du lieu où vous allez (l’objectif) avant de planifier comment y arriver (le traitement)."
+          },
+          "onTheCouch": "Demandez : « Qu’aimeriez-vous pouvoir faire que vous ne pouvez pas faire maintenant ? » Un footballeur pourrait répondre « jouer 90 minutes sans que mon ischio-jambier se raidisse ». Voilà sa destination.",
+          "simpler": "Convenez d’un objectif avec le client avant de planifier le traitement. Les objectifs se fixent ensemble, on ne les impose pas au client."
+        },
+        {
+          "id": "m20-l1-smart",
+          "heading": "Rendre les objectifs SMART",
+          "paragraphs": [
+            "Une façon courante de formuler un objectif est la méthode **SMART** : Spécifique, Mesurable, Atteignable, Réaliste et Temporellement défini (Time-bound).",
+            "Une méthode pratique construit un objectif en quatre parties au maximum : l’activité, le soutien nécessaire, une mesure de la performance, et le délai pour y parvenir.",
+            "« Se sentir mieux » est un souhait. « Courir 5 km sans douleur au mollet d’ici 6 semaines » est un objectif SMART."
+          ],
+          "picture": "Une cible de fléchettes avec une fléchette étiquetée « courir 5 km sans douleur en 6 semaines » en plein centre, pendant que « se sentir mieux » a complètement raté la cible.",
+          "memoryAid": {
+            "title": "SMART touche la cible",
+            "text": "Spécifique, Mesurable, Atteignable, Réaliste, limité dans le Temps. Si vous ne savez pas dire quand c’est atteint, ce n’est pas un objectif SMART."
+          },
+          "onTheCouch": "Notez l’objectif SMART dans la partie Plan de vos notes SOAP, et vérifiez les progrès par rapport à lui à chaque séance.",
+          "simpler": "Les objectifs SMART sont Spécifiques, Mesurables, Atteignables, Réalistes et limités dans le temps, comme « courir 5 km sans douleur au mollet d’ici 6 semaines »."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m20-q1-1",
+          "prompt": "Que signifie le M dans SMART ?",
+          "options": [
+            "Massage",
+            "Mesurable",
+            "Muscle",
+            "Motivant"
+          ],
+          "explanation": "Mesurable : vous savez quand c’est atteint. Motivant semble plausible mais ne figure pas dans SMART, et massage et muscle ne sont que des thèmes."
+        },
+        {
+          "id": "m20-q1-2",
+          "prompt": "Lequel est un objectif SMART ?",
+          "options": [
+            "Se sentir mieux",
+            "Être en meilleure forme bientôt",
+            "Courir 5 km sans douleur au mollet d’ici 6 semaines",
+            "Avoir beaucoup de massages"
+          ],
+          "explanation": "Il est spécifique, mesurable et a une limite de temps. « Se sentir mieux » et « être en meilleure forme bientôt » ne se mesurent pas, et « avoir beaucoup de massages » est un traitement, pas un résultat."
+        },
+        {
+          "id": "m20-q1-3",
+          "prompt": "Qui fixe les objectifs dans la planification du traitement ?",
+          "options": [
+            "Le thérapeute seul",
+            "Le client et le thérapeute ensemble",
+            "L’entraîneur du client seul",
+            "Personne : les objectifs ne sont pas nécessaires"
+          ],
+          "explanation": "Fixer un objectif est une négociation entre le thérapeute et le client, parfois avec la famille ou un entraîneur. Décider seul, dans un sens comme dans l’autre, laisse de côté le point de vue de l’autre, et les objectifs comptent bel et bien."
+        },
+        {
+          "id": "m20-q1-4",
+          "prompt": "Dans les notes SOAP, où l’objectif du client trouve-t-il le mieux sa place ?",
+          "options": [
+            "Dans le subjectif seulement",
+            "Dans l’objectif",
+            "Dans le plan",
+            "Il ne doit pas être écrit"
+          ],
+          "explanation": "Le plan décrit ce qui se passe ensuite et ce que vous visez. L’objectif peut venir de ce que dit le client (subjectif), mais il appartient au plan. L’objectif sert à vos constatations."
+        }
+      ]
+    },
+    {
+      "id": "m20-l2-timing",
+      "title": "Le timing : avant l’épreuve, après l’épreuve et entre les épreuves",
+      "sections": [
+        {
+          "id": "m20-l2-pre",
+          "heading": "Avant l’épreuve",
+          "paragraphs": [
+            "Les recherches sur le massage sportif sont en général regroupées selon le moment : avant une épreuve, pendant la performance, la récupération après l’effort, et la rééducation des blessures.",
+            "Une revue de 2018 menée par Mine et ses collègues n’a trouvé aucune preuve que le massage avant l’activité améliore la **force maximale**, la performance au sprint ou au saut chez des jeunes en bonne santé.",
+            "Un massage **avant l’épreuve** plus long (plus d’environ 9 minutes) avait tendance à dégrader les résultats de force, de sprint et de saut. Le massage d’avant-épreuve doit donc être court, et il ne faut pas compter dessus pour améliorer la performance."
+          ],
+          "picture": "Un sprinteur sur la ligne de départ, à moitié endormi sur une table de massage après un massage long, lent et détendant, pendant que les autres sont déjà partis sur la piste.",
+          "memoryAid": {
+            "title": "Avant la course, court et vif",
+            "text": "Avant l’épreuve : restez court. Les longs massages avant un sprint ou un saut avaient tendance à dégrader la performance."
+          },
+          "onTheCouch": "Sur une compétition, un massage d’avant-épreuve doit être bref et vif, jamais une longue séance profonde et détendante. N’essayez pas de nouvelles techniques sur un athlète juste avant sa compétition.",
+          "simpler": "Le massage avant une épreuve ne semble pas améliorer la force, le sprint ou le saut, et les longs massages peuvent les dégrader. Gardez le massage d’avant-épreuve court."
+        },
+        {
+          "id": "m20-l2-post",
+          "heading": "Après l’épreuve et entre les épreuves",
+          "paragraphs": [
+            "Après un effort intense, c’est là que le massage a le plus de soutien : moins de courbatures (Guo, module 17).",
+            "Une revue de 2023 menée par Dakić et ses collègues conclut que l’usage du massage pour améliorer directement la performance est discutable. Il peut aider plus indirectement, en favorisant la récupération, la détente et la concentration.",
+            "Une ancienne revue de Brummitt a montré que les preuves en faveur du massage sportif sont rares. Les plans doivent donc reposer sur ce dont le client a besoin et sur sa réponse, et non sur de grandes promesses."
+          ],
+          "picture": "Un coureur qui franchit la ligne d’arrivée et se laisse tomber dans un fauteuil confortable, avec un panneau : « zone de récupération : c’est là que le massage brille ».",
+          "memoryAid": {
+            "title": "Après la course, c’est la place du massage",
+            "text": "Les meilleures preuves concernent les courbatures après un effort intense. Le massage aide davantage les athlètes à récupérer et à se détendre qu’à améliorer la performance."
+          },
+          "onTheCouch": "Pour un client régulier qui s’entraîne chaque semaine, réservez des séances de récupération après ses journées les plus dures. Demandez comment il s’est senti ensuite, et adaptez la fois suivante.",
+          "simpler": "Le massage est le plus utile après un effort intense, pour les courbatures et la détente. Il n’améliore pas beaucoup la performance directement."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m20-q2-1",
+          "prompt": "Qu’a trouvé la revue de Mine à propos du massage avant l’activité chez des jeunes en bonne santé ?",
+          "options": [
+            "Il améliore fortement la vitesse de sprint",
+            "Aucune preuve qu’il améliore la force, le sprint ou le saut",
+            "Il double la hauteur du saut",
+            "Il prévient toutes les blessures"
+          ],
+          "explanation": "Aucune preuve d’amélioration, et les longs massages avaient tendance à tout dégrader. Les autres options sont des affirmations optimistes que la revue ne soutient pas."
+        },
+        {
+          "id": "m20-q2-2",
+          "prompt": "Que tendait-il à se passer avec un massage d’avant-épreuve de plus d’environ 9 minutes ?",
+          "options": [
+            "De meilleurs résultats",
+            "Des résultats de force, de sprint et de saut plus faibles",
+            "Aucun changement",
+            "Moins de blessures"
+          ],
+          "explanation": "Le massage d’avant-épreuve plus long tendait à avoir des effets négatifs. C’est pourquoi « avant la course, court et vif ». La revue n’a trouvé ni de meilleurs résultats ni moins de blessures."
+        },
+        {
+          "id": "m20-q2-3",
+          "prompt": "Selon Dakić et ses collègues, de quelle façon le massage aide-t-il le plus les athlètes ?",
+          "options": [
+            "En améliorant directement la performance",
+            "Indirectement, en favorisant la récupération, la détente et la concentration",
+            "En développant le muscle",
+            "En remplaçant l’entraînement"
+          ],
+          "explanation": "Indirectement : récupération, détente et concentration. Améliorer directement la performance a été jugé discutable, et le massage ne développe pas le muscle et ne remplace pas l’entraînement."
+        },
+        {
+          "id": "m20-q2-4",
+          "prompt": "Un sprinteur demande un massage profond de 30 minutes juste avant sa course. Qu’est-ce qui correspond le mieux aux preuves ?",
+          "options": [
+            "Faites-le : plus long est meilleur",
+            "Proposez plutôt une séance courte et vive, et gardez le travail long pour après",
+            "Utilisez une friction profonde sur l’ischio-jambier",
+            "Refusez tout massage"
+          ],
+          "explanation": "Court et vif avant, travail plus long après. Un long massage d’avant-épreuve tendait à dégrader les résultats du sprint, la friction profonde avant une course n’est pas raisonnable, et une séance brève convient."
+        }
+      ]
+    },
+    {
+      "id": "m20-l3-putting-together",
+      "title": "Adapter le traitement au stade de la guérison",
+      "sections": [
+        {
+          "id": "m20-l3-stage",
+          "heading": "Laissez le stade de guérison décider",
+          "paragraphs": [
+            "Les phases de guérison du module 16 sont votre meilleur guide pour savoir quoi faire.",
+            "Dans les premiers jours (saignement et **inflammation**, qui culmine entre 1 et 3 jours), suivez **PEACE** : protégez la zone, et évitez le travail profond dessus. Vous pouvez toujours travailler d’autres zones.",
+            "Pendant la **prolifération** (d’environ 24 à 48 heures jusqu’à 2 ou 3 semaines), du nouveau tissu se dépose. Il s’agit encore du collagène de type III, plus faible, donc travaillez doucement autour de la zone. Quelques jours après la blessure, commencez doucement **LOVE** : mouvement et exercice sans douleur.",
+            "Le **remodelage** se poursuit ensuite pendant longtemps. C’est le moment où le tissu est prêt pour un travail manuel plus ferme, pendant que la charge et l’exercice de LOVE se poursuivent."
+          ],
+          "picture": "Un chantier. Dans les premiers jours, un panneau « accès interdit » entoure le béton frais. Plus tard, les maçons travaillent et vous pouvez les aider avec précaution. Des mois après, les décorateurs sont là et vous pouvez vous y mettre.",
+          "memoryAid": {
+            "title": "Béton frais, on ne marche pas dessus",
+            "text": "Premiers jours : PEACE. Après quelques jours : commencez doucement LOVE. Semaines à mois : travail manuel plus ferme."
+          },
+          "onTheCouch": "Demandez toujours quand la blessure est survenue. Une élongation des ischio-jambiers d’hier signifie pas de travail profond dessus. Une blessure vieille de trois mois, maintenant en remodelage, peut être traitée plus fermement en parallèle du renforcement.",
+          "simpler": "Utilisez le stade de guérison pour choisir le traitement. Blessures récentes : protégez et évitez le travail profond. Après quelques jours : mouvement doux. Blessures plus anciennes en remodelage : travail manuel plus soutenu, en parallèle de l’exercice."
+        },
+        {
+          "id": "m20-l3-review",
+          "heading": "Traiter, évaluer, ajuster",
+          "paragraphs": [
+            "Un plan n’est jamais figé. À chaque séance, vérifiez les progrès par rapport à l’objectif SMART et réévaluez.",
+            "Si les choses s’améliorent, continuez et progressez. Si elles ne s’améliorent pas, modifiez le plan ou orientez.",
+            "Cette boucle d’évaluation, de planification, de traitement et de bilan est ce qui fait d’un massage un traitement."
+          ],
+          "picture": "Un GPS qui recalcule : « Vous vous êtes écarté de l’itinéraire prévu. Recalcul en cours. » La destination reste la même, mais l’itinéraire change.",
+          "memoryAid": {
+            "title": "Recalcul en cours",
+            "text": "Évaluer, planifier, traiter, faire le bilan. Si vous vous écartez de la route, recalculez : modifiez le plan ou orientez, mais gardez la même destination."
+          },
+          "onTheCouch": "Si la douleur au mollet d’un client ne s’améliore pas après quelques séances, ne refaites pas simplement le même massage. Réévaluez, pensez à la charge et aux signaux d’alerte, et orientez vers un kinésithérapeute ou un médecin si besoin.",
+          "simpler": "Vérifiez les progrès à chaque séance. Si cela fonctionne, continuez. Sinon, modifiez le plan ou orientez."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m20-q3-1",
+          "prompt": "Un client s’est élongé le mollet hier. Qu’est-ce qui convient le mieux ?",
+          "options": [
+            "Un travail profond directement sur l’élongation",
+            "PEACE, pas de travail profond sur la zone, et vous pouvez travailler ailleurs",
+            "Du tapotement sur le mollet",
+            "Lui dire de le faire passer en sprintant"
+          ],
+          "explanation": "Béton frais, on ne marche pas dessus : une blessure de la veille doit être protégée. Le travail profond et le tapotement sur elle vont à l’encontre de PEACE, et sprinter la chargerait bien trop tôt."
+        },
+        {
+          "id": "m20-q3-2",
+          "prompt": "Quand le tissu est-il prêt pour un travail manuel plus ferme, en parallèle de l’exercice ?",
+          "options": [
+            "Dans la première heure",
+            "Au maximum de l’inflammation",
+            "Pendant le remodelage, des semaines à des mois plus tard",
+            "Jamais"
+          ],
+          "explanation": "Le remodelage est le moment où les décorateurs arrivent. La première heure et le maximum d’inflammation entre 1 et 3 jours relèvent du stade PEACE, et « jamais » ignore que les anciennes blessures bénéficient d’un travail."
+        },
+        {
+          "id": "m20-q3-3",
+          "prompt": "Après plusieurs séances, un client ne s’améliore pas. Que faites-vous ?",
+          "options": [
+            "Refaire exactement le même massage",
+            "Réévaluer, modifier le plan ou orienter",
+            "Appuyer plus fort",
+            "Arrêter de le voir sans explication"
+          ],
+          "explanation": "Recalcul en cours : réévaluez, puis modifiez le plan ou orientez. Répéter ou appuyer plus fort ignore le signal d’alerte, et laisser tomber le client le prive d’aide."
+        },
+        {
+          "id": "m20-q3-4",
+          "prompt": "Quel est le bon ordre de la boucle de traitement ?",
+          "options": [
+            "Traiter, évaluer, planifier, faire le bilan",
+            "Évaluer, planifier, traiter, faire le bilan",
+            "Planifier, traiter, évaluer, faire le bilan",
+            "Faire le bilan, traiter, planifier, évaluer"
+          ],
+          "explanation": "Évaluer, planifier, traiter, faire le bilan. Traiter avant d’évaluer est le raccourci tentant, mais il faut les indices avant de choisir l’itinéraire."
+        }
+      ]
+    }
+  ]
 }
