@@ -109,7 +109,7 @@
           "heading": "Tests fonctionnels : reprendre la vie quotidienne du client",
           "paragraphs": [
             "Un **test fonctionnel** reproduit un geste de la vie de tous les jours. Il montre ce que le problème empêche le client de faire, vous donne un objectif, et un élément à reproduire plus tard pour montrer les progrès.",
-            "Adaptez le test à la tâche. Monter les escaliers ou entrer dans la baignoire : monter sur une marche, ou essayer un petit squat sur une jambe. Se lever d’une chaise : passer de assis à debout. Atteindre une étagère ou se brosser les cheveux : lever le bras au-dessus de la tête, ou le **test de grattage d’Apley**, une main par-dessus l’épaule et l’autre remontant le long du dos.",
+            "Adaptez le test à la tâche. Monter les escaliers ou entrer dans la baignoire : monter sur une marche, ou essayer un petit squat sur une jambe. Se lever d’une chaise : passer de la position assise à debout. Atteindre une étagère ou se brosser les cheveux : lever le bras au-dessus de la tête, ou le **test de grattage d’Apley**, une main par-dessus l’épaule et l’autre remontant le long du dos.",
             "Observez le fléchissement de la cheville, l’alignement du genou, si le bassin bascule, et si le corps se penche pour éviter la partie difficile. « Je peux maintenant mettre mes chaussettes debout » est un meilleur résultat que « je me sens plus souple »."
           ],
           "picture": "Un examen de conduite sur les routes que vous conduisez vraiment, et non sur un circuit de course.",
