@@ -138,3 +138,18 @@ export const WORDING = {
   redirecting: 'Taking you to Ko-fi.',
   redirectFallback: 'Open Ko-fi',
 } as const;
+
+/**
+ * SUGGESTION ONLY, for B3x to approve or reword (PLAYBOOK section 3.1 and 4.7): the French wording of the footer tip box,
+ * used on pages in French. Same keys as WORDING. Kept in step with WORDING by the playbook wording table.
+ */
+export const WORDING_FR = {
+  footerHeading: 'Faites une bonne action et laissez un pourboire',
+  footer: 'Aidez Becks à garder cette appli gratuite pour tout le monde en laissant un pourboire.',
+  footerLink: 'Laisser un pourboire',
+  pillLink: 'Laisser un pourboire',
+  newTab: ' (ouvre Ko-fi dans un nouvel onglet)',
+} as const;
+
+/** The Ko-fi wording for a page language. Falls back to English. */
+export const wordingFor = (lang: 'en' | 'fr' = 'en') => (lang === 'fr' ? { ...WORDING, ...WORDING_FR } : WORDING);
