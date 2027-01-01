@@ -20,12 +20,12 @@ import Lessons from './pages/Lessons';
 import CrashGuard from './kit-shared/components/CrashGuard';
 import ModulePage from './pages/ModulePage';
 import { moduleByNumber } from './lessons/groups';
+import { lessonDataNow } from './lessons';
 import Review from './pages/Review';
 import Practise from './pages/Practise';
 import MuscleCards from './pages/MuscleCards';
 import Mnemonics from './pages/Mnemonics';
 import { LessonRoute, lessonTitle } from './pages/Lesson';
-import { lessonById } from './lessons';
 import Home from './pages/Home';
 import NotFound from './pages/NotFound';
 import Privacy from './pages/Privacy';
@@ -62,12 +62,18 @@ const NOT_FOUND = { title: pageTitle('Page not found', APP_NAME), Page: NotFound
 /** /lessons/<id> routes: one page component, a title from the lesson itself. */
 function lessonRoute(path: string): { title: string; Page: ComponentType } | undefined {
   if (!path.startsWith('/lessons/')) return undefined;
-  const lesson = lessonById(path.slice('/lessons/'.length));
+  // The lesson text loads on demand: until it has, the page sets the real title itself.
+  const data = lessonDataNow();
+  if (!data) return { title: pageTitle('Lesson', APP_NAME), Page: LessonRoute };
+  const lesson = data.LESSONS.find((l) => l.id === path.slice('/lessons/'.length));
   return lesson ? { title: lessonTitle(lesson), Page: LessonRoute } : undefined;
 }
 /** /modules/<number> routes: one page per module. */
 function moduleRoute(path: string): { title: string; Page: ComponentType } | undefined {
-  const m = path.startsWith('/modules/') ? moduleByNumber(Number(path.slice('/modules/'.length))) : undefined;
+  if (!path.startsWith('/modules/')) return undefined;
+  const data = lessonDataNow();
+  if (!data) return { title: pageTitle('Module', APP_NAME), Page: ModulePage };
+  const m = moduleByNumber(Number(path.slice('/modules/'.length)), data.MODULES);
   return m && { title: pageTitle(m.title, APP_NAME), Page: ModulePage };
 }
 const TABS = [['/', 'Home', 'home'], ['/lessons', 'Lessons', 'book'], ['/practise', 'Practise', 'check'], ['/settings', 'Settings', 'tune'], ['/account', 'Account', 'person']] as const;

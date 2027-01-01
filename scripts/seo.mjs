@@ -6,7 +6,7 @@ import { writePages, esc, short, faq } from '../src/kit-shared/scripts/seo-pages
 const site = 'https://sports-massage.afterdarkdesigns.co.uk';
 const app = 'Sports Massage Anatomy';
 const vite = await createServer({ server: { middlewareMode: true, hmr: false, watch: null }, appType: 'custom', logLevel: 'error' });
-const { LESSONS, MODULES } = await vite.ssrLoadModule('/src/lessons/index.ts');
+const { LESSONS, MODULES } = await vite.ssrLoadModule('/src/lessons/content.ts');
 const { MNEMONICS } = await vite.ssrLoadModule('/src/anatomy/mnemonics.ts');
 await vite.close();
 

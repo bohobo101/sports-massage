@@ -1,12 +1,18 @@
+import LessonsLoading from '../components/LessonsLoading';
+import { useLessonData, type LessonData } from '../lessons';
 import SavePrompt from '../../components/SavePrompt';
 import TipPill from '../kit-shared/components/TipPill';
 import { APP_NAME } from '../config';
 import { useAuth } from '../auth';
 import { useLearning } from '../lessons/store';
-import { LESSONS } from '../lessons';
 import { dueQuestionIds } from '../lessons/review';
 
 export default function Home() {
+  const data = useLessonData();
+  return data ? <HomeView {...data} /> : <LessonsLoading />;
+}
+
+function HomeView({ LESSONS, MODULES }: LessonData) {
   const { user } = useAuth();
   const learning = useLearning();
   const passedCount = Object.values(learning.quizzes).filter((r) => r.passed).length;

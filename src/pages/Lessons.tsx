@@ -1,5 +1,6 @@
+import LessonsLoading from '../components/LessonsLoading';
+import { useLessonData, type LessonData } from '../lessons';
 import { useState } from 'react';
-import { LESSONS } from '../lessons';
 import { dueQuestionIds } from '../lessons/review';
 import { useLearning } from '../lessons/store';
 import { GROUPS, moduleByNumber, tileColour } from '../lessons/groups';
@@ -13,10 +14,15 @@ const TILES = GROUPS.reduce((n, g) => n + g.modules.length, 0);
 
 /** Lessons: search first, then a tile per module (PLAYBOOK 5.32), in groups. Wording approved by B3x (1 Jan 2027). */
 export default function Lessons() {
+  const data = useLessonData();
+  return data ? <LessonsView {...data} /> : <LessonsLoading />;
+}
+
+function LessonsView({ LESSONS, MODULES }: LessonData) {
   const learning = useLearning();
   const [query, setQuery] = useState(() => new URLSearchParams(location.search).get('q') ?? '');
   const toRevisit = dueQuestionIds(learning.cards, Date.now()).length;
-  const totals = scaleTotals();
+  const totals = scaleTotals(LESSONS, MODULES);
   const last = LESSONS.find((l) => l.id === learning.last);
   const next = last && !learning.quizzes[last.id]?.passed ? last : LESSONS.find((l) => !learning.quizzes[l.id]?.passed);
 
@@ -60,7 +66,7 @@ export default function Lessons() {
               <h2 id={`g${i}-h`}>{g.title}</h2>
               <ul className="kit-tiles">
                 {g.modules.map((num) => {
-                  const m = moduleByNumber(num);
+                  const m = moduleByNumber(num, MODULES);
                   n += 1;
                   if (!m) return null;
                   const done = m.lessons.filter((id) => learning.quizzes[id]?.passed).length;

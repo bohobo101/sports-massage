@@ -1,12 +1,18 @@
+import LessonsLoading from '../components/LessonsLoading';
+import { useLessonData, type LessonData } from '../lessons';
 import { useState } from 'react';
 import { STANDARD } from '../../lib/standard';
 import Problem from '../kit-shared/components/Problem';
-import { LESSONS } from '../lessons';
 import { useLearning } from '../lessons/store';
 import { navigate } from '../router';
 
 /** Page not found: home first, then a search, then the next lesson and other places to go. */
 export default function NotFoundPage() {
+  const data = useLessonData();
+  return data ? <NotFoundPageView {...data} /> : <LessonsLoading />;
+}
+
+function NotFoundPageView({ LESSONS, MODULES }: LessonData) {
   const learning = useLearning();
   const [q, setQ] = useState('');
   const started = Object.keys(learning.opened).length > 0;

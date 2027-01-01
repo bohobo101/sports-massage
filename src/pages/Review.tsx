@@ -1,13 +1,15 @@
 import { useState, type FormEvent } from 'react';
-import { questionById } from '../lessons';
+import { questionById, useLessonData } from '../lessons';
+import type { Lesson } from '../lessons/types';
+import LessonsLoading from '../components/LessonsLoading';
 import { reorderOptions } from '../lessons/retest';
 import { dueQuestionIds } from '../lessons/review';
 import { readLearning, recordReview } from '../lessons/store';
 
-function ReviewItem({ id }: { id: string }) {
+function ReviewItem({ id, lessons }: { id: string; lessons: Lesson[] }) {
   // Answers are shuffled once, when the question first appears
   const [found] = useState(() => {
-    const f = questionById(id);
+    const f = questionById(id, lessons);
     return f && { ...f, question: reorderOptions(f.question) };
   });
   const [choice, setChoice] = useState<number | undefined>(undefined);
@@ -52,6 +54,11 @@ function ReviewItem({ id }: { id: string }) {
 }
 
 export default function Review() {
+  const data = useLessonData();
+  return data ? <ReviewView lessons={data.LESSONS} /> : <LessonsLoading />;
+}
+
+function ReviewView({ lessons }: { lessons: Lesson[] }) {
   // Fixed when the page opens, so an answered question stays on screen until the learner leaves.
   const [ids] = useState(() => dueQuestionIds(readLearning().cards, Date.now()));
   return (
@@ -62,7 +69,7 @@ export default function Review() {
         <p className="kit-card">Nothing to revisit right now. You can carry on with the next lesson.</p>
       ) : (
         <ol className="review-list">
-          {ids.map((id) => <ReviewItem key={id} id={id} />)}
+          {ids.map((id) => <ReviewItem key={id} id={id} lessons={lessons} />)}
         </ol>
       )}
       <p><a href="/lessons">Back to lessons</a></p>

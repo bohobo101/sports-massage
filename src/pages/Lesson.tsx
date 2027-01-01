@@ -1,6 +1,7 @@
 import { useEffect, useState, type FormEvent } from 'react';
 import { usePath, normalise } from '../router';
-import { LESSONS, lessonById, passed, PASS_MARK } from '../lessons';
+import { lessonById, passed, PASS_MARK, useLessonData } from '../lessons';
+import LessonsLoading from '../components/LessonsLoading';
 import { buildRetest, reorderOptions } from '../lessons/retest';
 import FavouriteToggle from '../components/FavouriteToggle';
 import { sectionKey } from '../lessons/favourites';
@@ -17,17 +18,21 @@ export function withTerms(text: string) {
 }
 
 /** The lesson that follows this one in the course, or undefined after the last lesson. */
-export function nextLessonAfter(lesson: Lesson): Lesson | undefined {
-  const i = LESSONS.findIndex((l) => l.id === lesson.id);
-  return i >= 0 ? LESSONS[i + 1] : undefined;
+export function nextLessonAfter(lesson: Lesson, lessons: Lesson[]): Lesson | undefined {
+  const i = lessons.findIndex((l) => l.id === lesson.id);
+  return i >= 0 ? lessons[i + 1] : undefined;
 }
 
 /** Route target for /lessons/<id>. Reads the id from the address so the page stays a plain component. */
 export function LessonRoute() {
   const id = normalise(usePath()).replace(/^\/lessons\//, '');
-  const lesson = lessonById(id);
+  const data = useLessonData();
+  const lesson = data ? lessonById(id, data.LESSONS) : undefined;
+  // The title is set here too, because the lesson text may load after the route is chosen.
+  useEffect(() => { if (lesson) document.title = lessonTitle(lesson); }, [lesson]);
+  if (!data) return <LessonsLoading />;
   if (!lesson) return <h1>Lesson not found</h1>;
-  return <LessonView lesson={lesson} />;
+  return <LessonView lesson={lesson} lessons={data.LESSONS} />;
 }
 
 export const lessonTitle = (lesson: Lesson) => `${lesson.code} ${lesson.title}: ${APP_NAME}`;
@@ -110,7 +115,7 @@ function ExplanationFeedback({ section }: { section: Section }) {
   );
 }
 
-function Check({ lesson }: { lesson: Lesson }) {
+function Check({ lesson, lessons }: { lesson: Lesson; lessons: Lesson[] }) {
   const { quizzes } = useLearning();
   const saved = quizzes[lesson.id];
   /** The questions on the screen: the lesson's own check, or a "Test me again" retest */
@@ -137,7 +142,7 @@ function Check({ lesson }: { lesson: Lesson }) {
   const testAgain = () => {
     if (!result) return;
     const missedIds = active.filter((_, i) => !result.checked[i]).map((q) => q.id);
-    const modulePool = LESSONS.filter((l) => l.module === lesson.module);
+    const modulePool = lessons.filter((l) => l.module === lesson.module);
     const next = buildRetest(lesson, missedIds, modulePool);
     setActive(next);
     setAnswers(next.map(() => undefined));
@@ -149,7 +154,7 @@ function Check({ lesson }: { lesson: Lesson }) {
 
   if (result) {
     const didPass = passed(result.score, total);
-    const nextLesson = nextLessonAfter(lesson);
+    const nextLesson = nextLessonAfter(lesson, lessons);
     return (
       <div aria-live="polite" className="check-result">
         <h3>Your result</h3>
@@ -200,7 +205,7 @@ function Check({ lesson }: { lesson: Lesson }) {
   );
 }
 
-export function LessonView({ lesson }: { lesson: Lesson }) {
+export function LessonView({ lesson, lessons }: { lesson: Lesson; lessons: Lesson[] }) {
   const { quizzes } = useLearning();
   useEffect(() => { markOpened(lesson.id); }, [lesson.id]);
   const result = quizzes[lesson.id];
@@ -249,7 +254,7 @@ export function LessonView({ lesson }: { lesson: Lesson }) {
       <section className="lesson-section" aria-labelledby="check-h">
         <h2 id="check-h">Check your learning</h2>
         <p>Pick one answer for each question. You need {Math.round(PASS_MARK * 100)} per cent to pass.</p>
-        <Check key={lesson.id} lesson={lesson} />
+        <Check key={lesson.id} lesson={lesson} lessons={lessons} />
       </section>
       <section className="lesson-section" aria-labelledby="sources-h">
         <h2 id="sources-h" className="sources-heading">Sources</h2>

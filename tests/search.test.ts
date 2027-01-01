@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest';
-import { MODULES } from '../src/lessons';
+import { loadLessonData } from '../src/lessons';
+const { MODULES } = await loadLessonData();
 import { GROUPS } from '../src/lessons/groups';
 import { MODULE_ICONS } from '../src/lessons/module-icons';
 import { searchLessons } from '../src/lessons/search';
