@@ -1,3 +1,168 @@
 {
-  "lessons": []
+  "lessons": [
+    {
+      "id": "m31-l1-de-quervain",
+      "title": "Ténosynovite de De Quervain : le côté du pouce au poignet",
+      "sections": [
+        {
+          "id": "m31-l1-what",
+          "heading": "Ce que c’est et qui en souffre",
+          "paragraphs": [
+            "La ténosynovite de De Quervain est un problème des tendons situés du côté du pouce, au poignet. Le symptôme principal est une douleur à cet endroit, aggravée par la préhension, la pince et la torsion. Il peut y avoir un gonflement, et une sensation de craquement ou de claquement quand le pouce bouge.",
+            "Elle touche le plus souvent les personnes âgées de 30 à 50 ans, et elle est environ dix fois plus fréquente chez les femmes. La cause est souvent inconnue."
+          ],
+          "picture": "Deux tendons qui passent dans un tunnel étroit du côté du pouce, et frottent à chaque fois que vous saisissez une tasse.",
+          "memoryAid": {
+            "title": "Saisir, pincer, tordre",
+            "text": "Les trois gestes qui la déclenchent."
+          },
+          "onTheCouch": "Interrogez le client sur la préhension et la pince dans les tâches quotidiennes, comme taper au clavier, soulever ou porter un enfant, et notez tout gonflement du côté du pouce au poignet.",
+          "simpler": "La ténosynovite de De Quervain est une douleur du côté du pouce, au poignet. Elle fait plus mal quand on saisit, pince ou tord. Elle est la plus fréquente chez les femmes de 30 à 50 ans."
+        },
+        {
+          "id": "m31-l1-treatment",
+          "heading": "Traitement et conduite à tenir",
+          "paragraphs": [
+            "La première étape est généralement le repos, avec une attelle portée pendant environ 10 à 14 jours. Ensuite, on commence des exercices doux du poignet. Les antidouleurs peuvent aider, et la kinésithérapie peut réduire la douleur et renforcer. Une injection de corticoïdes est parfois proposée. La brochure indique qu’elle soulage 50 à 70 pour cent des patients, et qu’elle met trois à quatre semaines à agir.",
+            "Cela guérit en général spontanément, bien que cela puisse prendre plusieurs semaines ou mois. La chirurgie n’est proposée que dans certains cas, généralement en chirurgie ambulatoire."
+          ],
+          "onTheCouch": "Ne travaillez pas sur la zone douloureuse sans l’avis du médecin traitant ou du kinésithérapeute. Orientez le client si cela ne s’apaise pas.",
+          "picture": "Un poignet foulé à qui l’on laisse du temps, comme un bleu qui guérit lentement.",
+          "memoryAid": {
+            "title": "Repos, attelle, puis mouvement",
+            "text": "Repos et attelle d’abord, puis exercices doux."
+          },
+          "simpler": "Reposez le poignet et portez une attelle pendant quelques semaines, puis faites des exercices doux. Cela s’améliore souvent sans chirurgie. Orientez le client si cela ne s’améliore pas."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m31-q1-1",
+          "prompt": "Où se situe la douleur dans la ténosynovite de De Quervain ?",
+          "options": [
+            "Du côté de l’auriculaire au poignet",
+            "Du côté du pouce au poignet",
+            "À l’arrière du genou",
+            "Au sommet de l’épaule"
+          ],
+          "explanation": "Le problème touche les tendons situés du côté du pouce, au poignet."
+        },
+        {
+          "id": "m31-q1-2",
+          "prompt": "Quel geste aggrave habituellement la ténosynovite de De Quervain ?",
+          "options": [
+            "Se reposer, la main posée sur une table",
+            "Saisir, pincer et tordre",
+            "Monter les escaliers",
+            "Dormir sur le dos"
+          ],
+          "explanation": "Saisir, pincer et tordre aggravent la douleur."
+        },
+        {
+          "id": "m31-q1-3",
+          "prompt": "Qui est le plus susceptible de développer une ténosynovite de De Quervain ?",
+          "options": [
+            "Les enfants de moins de 10 ans",
+            "Les femmes de 30 à 50 ans",
+            "Les hommes de plus de 80 ans",
+            "Seulement les adolescents garçons"
+          ],
+          "explanation": "Elle touche le plus souvent les personnes de 30 à 50 ans, et elle est environ dix fois plus fréquente chez les femmes."
+        },
+        {
+          "id": "m31-q1-4",
+          "prompt": "Quelle est l’étape habituelle du traitement ?",
+          "options": [
+            "La chirurgie tout de suite",
+            "Le repos, souvent avec une attelle pendant 10 à 14 jours",
+            "Des poids lourds",
+            "Un frottement profond sur le tendon"
+          ],
+          "explanation": "Le repos et une attelle pendant environ 10 à 14 jours sont le premier traitement. Les exercices viennent ensuite."
+        }
+      ]
+    },
+    {
+      "id": "m31-l2-osgood",
+      "title": "Maladie d’Osgood-Schlatter : la bosse sous la rotule",
+      "sections": [
+        {
+          "id": "m31-l2-what",
+          "heading": "Ce que c’est",
+          "paragraphs": [
+            "La maladie d’Osgood-Schlatter provoque une douleur et une bosse sensible à l’avant du tibia, juste sous la rotule. Elle est fréquente chez les adolescents qui courent et sautent, comme les footballeurs, les joueurs de rugby et les gymnastes, et elle apparaît souvent pendant une poussée de croissance.",
+            "La douleur vient du tendon des muscles de la cuisse qui tire sur une zone osseuse en croissance. Elle touche généralement un seul genou, et elle disparaît une fois la croissance terminée."
+          ],
+          "picture": "Un cartilage de croissance sous une corde de tir à la corde : tiré fort pendant la croissance, puis il se calme quand la croissance s’arrête.",
+          "memoryAid": {
+            "title": "Grandir, courir, une bosse",
+            "text": "Une poussée de croissance, plus la course et les sauts, donnent une bosse sous le genou."
+          },
+          "onTheCouch": "Pour un jeune client qui a mal au genou sous la rotule, vérifiez le stade de croissance et la charge d’entraînement, et orientez pour un diagnostic avant tout travail en profondeur sur la zone.",
+          "simpler": "La maladie d’Osgood-Schlatter donne une douleur et une bosse sensible juste sous la rotule, chez les jeunes qui courent et sautent pendant leur croissance. Elle disparaît quand ils ont fini de grandir."
+        },
+        {
+          "id": "m31-l2-care",
+          "heading": "Soins et orientation",
+          "paragraphs": [
+            "La brochure indique que le traitement n’est pas chirurgical. Il comprend l’arrêt des activités qui provoquent la douleur, les anti-inflammatoires et les antalgiques simples, la glace, et la kinésithérapie avec étirements. Dans certains cas, des béquilles ou un plâtre de marche sont utilisés pour le repos.",
+            "Une bosse persiste souvent une fois la maladie calmée, et elle affecte rarement le fonctionnement du genou."
+          ],
+          "picture": "Un genou en jour de repos, qui laisse le cartilage de croissance se calmer.",
+          "memoryAid": {
+            "title": "Repos, glace, étirements",
+            "text": "Arrêter l’activité, appliquer de la glace, étirer avec un kinésithérapeute."
+          },
+          "onTheCouch": "Demandez au parent ou au jeune client quelles activités font mal, et convenez d’un plan de repos avec le kinésithérapeute.",
+          "simpler": "Évitez l’activité douloureuse, utilisez de la glace et des antalgiques, et faites des étirements avec un kinésithérapeute. Orientez tout jeune client pour un bilan avant de soigner le genou."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m31-q2-1",
+          "prompt": "Où se trouve la bosse dans la maladie d’Osgood-Schlatter ?",
+          "options": [
+            "Derrière le genou",
+            "À l’avant du tibia, sous la rotule",
+            "Sur le dessus du pied",
+            "À l’intérieur de la hanche"
+          ],
+          "explanation": "La bosse sensible se situe à l’avant du tibia, juste sous la rotule."
+        },
+        {
+          "id": "m31-q2-2",
+          "prompt": "Quand la maladie d’Osgood-Schlatter apparaît-elle le plus souvent ?",
+          "options": [
+            "Dans la vieillesse",
+            "Pendant une poussée de croissance à l’adolescence",
+            "Après 60 ans",
+            "Seulement en hiver"
+          ],
+          "explanation": "Elle apparaît souvent pendant une croissance rapide, comme à la puberté, et elle est fréquente chez les adolescents."
+        },
+        {
+          "id": "m31-q2-3",
+          "prompt": "Quel traitement est utilisé pour la maladie d’Osgood-Schlatter ?",
+          "options": [
+            "Une chirurgie immédiate du genou",
+            "Éviter l’activité douloureuse, la glace, les antalgiques et la kinésithérapie",
+            "Des squats lourds chaque jour",
+            "L’ignorer jusqu’à ce qu’elle disparaisse"
+          ],
+          "explanation": "Le traitement est non chirurgical : repos de l’activité qui aggrave, antalgiques, glace et kinésithérapie."
+        },
+        {
+          "id": "m31-q2-4",
+          "prompt": "Que se passe-t-il habituellement une fois que l’enfant a fini de grandir ?",
+          "options": [
+            "Cela s’aggrave",
+            "Cela disparaît, même si une bosse peut rester",
+            "Cela nécessite une chirurgie",
+            "Cela s’étend à la hanche"
+          ],
+          "explanation": "La maladie se limite d’elle-même et disparaît en général après la croissance. Une bosse sans douleur persiste souvent."
+        }
+      ]
+    }
+  ]
 }
