@@ -1,3 +1,340 @@
 {
-  "lessons": []
+  "lessons": [
+    {
+      "id": "m10-l1-skin-layers",
+      "title": "Die Hautschichten",
+      "sections": [
+        {
+          "id": "m10-l1-three",
+          "heading": "Drei Schichten, von oben nach unten",
+          "paragraphs": [
+            "Die Haut ist das Erste, was deine Hände bei jeder Klientin berühren, also lernen wir sie kennen. Sie hat zwei eigene Schichten: die **Epidermis** oben und die **Dermis** darunter. Darunter liegt die **Subkutis** (Unterhaut). Sie gehört streng genommen nicht zur Haut, wird aber immer zusammen mit ihr gelehrt.",
+            "„Epi“ heißt auf, also liegt die Epidermis auf der Dermis. „Hypo“ heißt unter, also liegt die Subkutis darunter. Die Dermis ist das Füllstück im Sandwich.",
+            "Die Subkutis (auch **Unterhautfettgewebe** genannt) besteht aus lockerem Bindegewebe und Fett. Sie verbindet die Haut mit der **Faszie** um deine Muskeln und Knochen, speichert Fett, hält dich warm und polstert, was darunter liegt."
+          ],
+          "picture": "Ein Biskuitkuchen. Die dünne Glasur oben ist die Epidermis. Der dicke, federnde Biskuit ist die Dermis. Die weiche Schicht aus Marmelade und Sahne darunter, die ihn auf dem Teller hält, ist die Subkutis.",
+          "memoryAid": {
+            "title": "Epi oben, Hypo unten",
+            "text": "Epi heißt auf, hypo heißt unter, die Dermis ist die Füllung. Wie eine Hypodermische Nadel: Sie geht unter die Haut."
+          },
+          "onTheCouch": "Wenn du Öl über den Rücken deiner Klientin gleitest, bewegst du dich über die Epidermis. Der Druck wandert aber durch die Dermis und die weiche Subkutis, bevor er den Muskel erreicht. Eine Klientin mit mehr Unterhautfett hat mehr Polster zwischen deinen Händen und ihren Muskeln.",
+          "simpler": "Die Haut hat eine dünne obere Schicht (Epidermis) und eine dickere Schicht darunter (Dermis). Unter der Haut liegt die Subkutis: Fett und lockeres Gewebe, das die Haut mit den Muskeln darunter verbindet."
+        },
+        {
+          "id": "m10-l1-epidermis",
+          "heading": "Die Epidermis: eine Ziegelmauer, die sich selbst erneuert",
+          "paragraphs": [
+            "Die Epidermis hat keine eigenen Blutgefäße: Sie ist **avaskulär**. Sie bekommt, was sie braucht, aus der darunterliegenden Dermis.",
+            "Neue Zellen entstehen in der untersten Schicht, der **Basalschicht** (Stratum basale), und werden nach oben zur Oberfläche gedrückt. Unterwegs füllen sie sich mit **Keratin**, einem zähen Eiweiß. Wenn sie die oberste Schicht erreichen, der **Hornschicht** (Stratum corneum), sind sie tot, flach und dicht gepackt. Diese oberste Schicht ist meist 15 bis 30 Zellen dick und wird in etwa 4 Wochen vollständig ersetzt.",
+            "Die meiste Haut hat vier Schichten. Dicke Haut, die nur an den Handflächen, den Fußsohlen sowie an Fingern und Zehen vorkommt, hat eine fünfte, die **Glanzschicht** (Stratum lucidum), eine klare Schicht direkt unter der Hornschicht.",
+            "Von der Oberfläche nach unten lauten die Schichten: Hornschicht, Glanzschicht (nur bei dicker Haut), Körnerschicht, Stachelzellschicht, Basalschicht."
+          ],
+          "picture": "Eine Rolltreppe im Einkaufszentrum. Ganz neue Zellen steigen im untersten Stockwerk (Basalschicht) ein. Während sie nach oben fahren, legen sie immer schwerere Keratinrüstungen an, und im obersten Stockwerk (Hornschicht) sind sie in ihrer Rüstung eingeschlafen und werden am Ende abgewischt.",
+          "memoryAid": {
+            "title": "Clevere Lisa Grillt Schnell Brötchen",
+            "text": "Corneum (Hornschicht), Lucidum (Glanzschicht), Granulosum (Körnerschicht), Spinosum (Stachelzellschicht), Basale (Basalschicht): von der Oberfläche in die Tiefe. Die Glanzschicht taucht nur an Handflächen und Fußsohlen auf, wie ein Gast, der nur zur Hand- und Fußparty kommt."
+          },
+          "onTheCouch": "Die Hautschuppen auf deinem Handtuch nach einer Behandlung sind Zellen der Hornschicht: tot, voller Keratin und bereit, abzufallen. Und weil die Epidermis keine Blutgefäße hat, hat ein winziger Kratzer, der nicht blutet, nur die Epidermis berührt.",
+          "simpler": "Die oberste Hautschicht hat keine Blutgefäße. Neue Zellen entstehen unten und wandern nach oben, werden dabei durch Keratin hart und sterben ab. Die tote oberste Schicht wird etwa alle 4 Wochen ersetzt. Handflächen und Fußsohlen haben eine zusätzliche Schicht."
+        },
+        {
+          "id": "m10-l1-dermis",
+          "heading": "Die Dermis: die geschäftige Schicht",
+          "paragraphs": [
+            "Hier spielt sich das meiste ab. Die Dermis hat zwei Schichten.",
+            "Die **Papillarschicht** direkt unter der Epidermis besteht aus lockerem Bindegewebe mit kleinen Blutgefäßen, Lymphkapillaren, Nervenfasern und Tastrezeptoren, den **Meissner-Tastkörperchen**. Sie schiebt kleine Erhebungen (**Papillen**) in die Epidermis hinauf.",
+            "Die **retikuläre Schicht**, tiefer und viel dicker, ist straffes, unregelmäßiges Bindegewebe. Ihr **Kollagen** gibt der Haut Festigkeit, und ihr **Elastin** lässt die Haut sich dehnen und zurückfedern. Sie ist reich an Blutgefäßen und Nerven."
+          ],
+          "picture": "Eine Matratze. Die Papillarschicht ist die weiche Auflage, voller Drähte (Nerven) und kleiner Rohre (Gefäße). Die retikuläre Schicht ist die feste Federkernbasis darunter: Kollagen ist der starke Stoff, Elastin sind die Federn.",
+          "memoryAid": {
+            "title": "Papillar ist Rohre und Tasten, retikulär ist Seil und Federn",
+            "text": "Papillar (oben): Rohre und Tastrezeptoren. Retikulär (unten): Kollagenseil und Elastinfedern."
+          },
+          "onTheCouch": "Kneif die Haut auf dem Handrücken einer Klientin sanft und lass los. Wie sie flach zurückfedert, ist das Elastin in der retikulären Dermis bei der Arbeit, und die Festigkeit, die das Zerreißen verhindert, kommt vom Kollagen.",
+          "simpler": "Die Dermis hat zwei Teile. Der obere Teil (papillär) enthält kleine Blutgefäße, Nerven und Tastrezeptoren. Der tiefere Teil (retikulär) ist durch Kollagen und Elastin stark und dehnbar."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m10-q1-1",
+          "prompt": "Welche Schicht gehört streng genommen NICHT zur Haut?",
+          "options": [
+            "Epidermis",
+            "Dermis",
+            "Subkutis",
+            "Hornschicht"
+          ],
+          "answer": 2,
+          "explanation": "Die Subkutis: Sie liegt unter der Haut und verbindet sie mit der Faszie darunter. Epidermis und Dermis sind die beiden Schichten der Haut selbst, und die Hornschicht ist die oberste Schicht der Epidermis, gehört also ebenfalls zur Haut."
+        },
+        {
+          "id": "m10-q1-2",
+          "prompt": "Wo entstehen neue Zellen der Epidermis?",
+          "options": [
+            "Hornschicht",
+            "Basalschicht",
+            "Retikuläre Dermis",
+            "Subkutis"
+          ],
+          "answer": 1,
+          "explanation": "Die Basalschicht, das unterste Stockwerk der Rolltreppe. Die Hornschicht ist oben, wo die Zellen schon tot sind. Die retikuläre Dermis und die Subkutis liegen unter der Epidermis und bilden deshalb keine Epidermiszellen."
+        },
+        {
+          "id": "m10-q1-3",
+          "prompt": "Eine Klientin schürft sich das Knie, und es blutet nicht. Welche Schicht ist wahrscheinlich betroffen?",
+          "options": [
+            "Nur die Epidermis",
+            "Die retikuläre Dermis",
+            "Die Subkutis",
+            "Die tiefe Faszie"
+          ],
+          "answer": 0,
+          "explanation": "Nur die Epidermis, weil sie keine Blutgefäße hat. Dermis, Subkutis und Faszie haben eine Blutversorgung, deshalb würde eine Verletzung, die eine davon erreicht, meist bluten."
+        },
+        {
+          "id": "m10-q1-4",
+          "prompt": "Wo findest du die Glanzschicht?",
+          "options": [
+            "Überall am Körper",
+            "Nur am Rücken und an den Schultern",
+            "Nur in dicker Haut: Handflächen, Fußsohlen, Finger und Zehen",
+            "Nur in der Dermis"
+          ],
+          "answer": 2,
+          "explanation": "Nur in dicker Haut: Handflächen, Fußsohlen und die Finger und Zehen, der Gast der Hand- und Fußparty. Die meiste Haut ist dünne Haut mit vier Schichten, also nicht überall, und der Rücken ist dünne Haut. Sie ist eine Schicht der Epidermis, nicht der Dermis."
+        },
+        {
+          "id": "m10-q1-5",
+          "prompt": "Was lässt die Haut zurückfedern, nachdem du sie gekniffen hast?",
+          "options": [
+            "Keratin",
+            "Elastin in der Dermis",
+            "Fett in der Subkutis",
+            "Melanin"
+          ],
+          "answer": 1,
+          "explanation": "Elastin, die Federn in der retikulären Dermis. Keratin macht die Epidermis hart, federt aber nicht zurück, Fett polstert und isoliert, und Melanin ist das Hautpigment, das vor UV-Licht schützt."
+        }
+      ]
+    },
+    {
+      "id": "m10-l2-skin-jobs",
+      "title": "Was die Haut fühlt und leistet",
+      "sections": [
+        {
+          "id": "m10-l2-touch",
+          "heading": "Tastrezeptoren: die Haut deiner Klientin hört zu",
+          "paragraphs": [
+            "Jeder Strich, den du machst, wird von Rezeptoren in der Haut deiner Klientin gelesen. Drei solltest du kennen:",
+            "Meissner-Tastkörperchen liegen in der Papillardermis und registrieren leichte Berührung. Sie sind in den Fingerspitzen am dichtesten.",
+            "**Vater-Pacini-Körperchen** liegen in den tieferen Schichten der Haut und registrieren Vibration.",
+            "**Merkel-Zellen** liegen in der Basalschicht, der untersten Schicht der Epidermis, und sind ebenfalls Tastrezeptoren. Haarfollikel haben zusätzlich Nervenenden an ihrer Basis, die spüren, wenn das Haar bewegt wird, und Schmerz- und Temperaturrezeptoren sind über die ganze Haut verteilt."
+          ],
+          "picture": "Eine Band mit drei Musikern in der Haut deiner Klientin. Meissner ist der flinke Harfenist weit oben, der die leiseste Berührung bemerkt. Pacini ist der Bassist ganz unten im Keller, der nur das Brummen der Vibration spürt. Merkel ist der Schlagzeuger direkt unten in der Epidermis, der den Takt der Berührung hält.",
+          "memoryAid": {
+            "title": "Meissner ist mild, Pacini ist Perkussion",
+            "text": "Meissner: mild, leichte Berührung, weit oben. Pacini: pulsierende Vibration und tiefer Druck, weit unten. Merkel markiert die Stelle: gleichmäßige Berührung, an der Basis der Epidermis."
+          },
+          "onTheCouch": "Ein ganz leichter erster Strich wird trotzdem bemerkt, dank der Meissner-Tastkörperchen. Deshalb ist eine ruhige, sichere erste Berührung so wichtig. Vibrationstechniken sprechen vor allem die Vater-Pacini-Körperchen weiter unten an.",
+          "simpler": "Die Haut hat Tastrezeptoren. Meissner-Körperchen nahe der Oberfläche spüren leichte Berührung. Vater-Pacini-Körperchen tiefer unten spüren Vibration. Merkel-Zellen am Grund der Epidermis spüren ebenfalls Berührung."
+        },
+        {
+          "id": "m10-l2-heat",
+          "heading": "Die Haut als Heizkörper des Körpers",
+          "paragraphs": [
+            "Die Haut hilft, die Körpertemperatur zu regeln, gesteuert vom sympathischen Nervensystem aus Modul 6.",
+            "Wenn dir heiß ist, weiten sich kleine Arterien (**Arteriolen**) in der Dermis, sodass mehr Blut nahe an die Oberfläche fließt und Wärme abgibt. Deshalb werden Menschen beim Sport rot. Schweißdrüsen geben außerdem Schweiß ab, der beim Verdunsten kühlt. Eine aktive Person kann etwa 0,7 bis 1,5 Liter pro Stunde schwitzen.",
+            "Wenn dir kalt ist, verengen sich diese Arteriolen, um warmes Blut im Körperkern zu halten, vor allem in den Fingern, Zehen und an der Nasenspitze. Deshalb kann kalte Haut blass aussehen."
+          ],
+          "picture": "Ein Haus mit Heizkörpern unter jedem Fenster. Heißer Tag: Fenster öffnen (weiten), damit die Hitze entweicht, und die Sprinkleranlage laufen lassen (Schweiß). Kalter Tag: Fenster fest schließen (verengen), zuerst die am weitesten entfernten, in Fingern und Zehen.",
+          "memoryAid": {
+            "title": "Rot zum Abgeben, blass zum Festhalten",
+            "text": "Rote Haut: Gefäße weit, Wärme wird abgegeben. Blasse Haut: Gefäße eng, Wärme bleibt drin."
+          },
+          "onTheCouch": "Eine Klientin, die direkt von einem Lauf kommt, ist oft rosig und verschwitzt: Die Arteriolen in der Dermis sind weit geöffnet, um Hitze abzugeben. Eine Klientin mit eiskalten, blassen Händen ist vielleicht einfach kalt. Ein warmer Raum und eine Decke helfen, bevor du beginnst.",
+          "simpler": "Bei Hitze weiten sich die Blutgefäße der Haut, damit Wärme entweichen kann, die Haut wird rot, und Schweiß kühlt. Bei Kälte verengen sie sich, um Wärme zu halten, und Finger und Zehen können blass werden."
+        },
+        {
+          "id": "m10-l2-shield",
+          "heading": "Die Haut als Schutzschild",
+          "paragraphs": [
+            "Die Haut schützt dich vor Keimen, Chemikalien und der Umwelt und verhindert, dass du austrocknest. Keratin und fettartige Moleküle in der Hornschicht halten Wasser im Körper.",
+            "**Melanin**, gebildet von **Melanozyten** in der Basalschicht, schützt vor UV-Schäden. Schweiß enthält sogar **Dermicidin**, ein natürliches Antibiotikum, das hilft, dass sich Mikroben auf der Haut nicht übermäßig vermehren.",
+            "Die Haut bildet außerdem Vitamin D, wenn UV-Licht auf sie trifft."
+          ],
+          "picture": "Eine Burgmauer. Die Steine sind abgestorbene Keratinzellen, der Mörtel ist wasserdichtes Fett, die Bogenschützen auf den Zinnen sind das Dermicidin im Schweiß, und das Sonnensegel oben ist das Melanin.",
+          "memoryAid": {
+            "title": "Mauer, wasserdicht, Sonnenschirm, Vitamin D",
+            "text": "Die Haut hält Keime draußen, Wasser drin, die Sonne draußen, und sie bildet Vitamin D."
+          },
+          "onTheCouch": "Weil die Haut die Barriere deiner Klientin ist, massierst du nie über verletzte oder infizierte Haut. Die vollständige Liste der Bereiche, die du meidest, lernst du in den Modulen zur Pathologie.",
+          "simpler": "Die Haut hält Keime draußen und Wasser drin. Melanin schützt vor der Sonne, Schweiß enthält ein natürliches Keimabwehrmittel, und die Haut bildet im Sonnenlicht Vitamin D."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m10-q2-1",
+          "prompt": "Welcher Rezeptor registriert leichte Berührung und ist in den Fingerspitzen am dichtesten?",
+          "options": [
+            "Vater-Pacini-Körperchen",
+            "Meissner-Tastkörperchen",
+            "Melanozyt",
+            "Schweißdrüse"
+          ],
+          "answer": 1,
+          "explanation": "Das Meissner-Tastkörperchen: mild, leichte Berührung, in der Papillardermis. Vater-Pacini-Körperchen sind die verlockende Antwort, liegen aber tiefer und registrieren Vibration. Melanozyten bilden Pigment und Schweißdrüsen kühlen, keines von beiden ist ein Tastrezeptor."
+        },
+        {
+          "id": "m10-q2-2",
+          "prompt": "Welcher Rezeptor registriert vor allem Vibration?",
+          "options": [
+            "Meissner-Tastkörperchen",
+            "Merkel-Zelle",
+            "Vater-Pacini-Körperchen",
+            "Haarwurzelgeflecht"
+          ],
+          "answer": 2,
+          "explanation": "Das Vater-Pacini-Körperchen, der Bassist im Keller. Meissner-Körperchen und Merkel-Zellen registrieren Berührung, und das Haarwurzelgeflecht spürt, wenn Haare bewegt werden."
+        },
+        {
+          "id": "m10-q2-3",
+          "prompt": "Warum wird die Haut beim Sport rot?",
+          "options": [
+            "Die Arteriolen in der Dermis weiten sich, um Wärme abzugeben",
+            "Die Epidermis wird dicker",
+            "Melanin wird freigesetzt",
+            "Die Arteriolen verengen sich, um Wärme zu sparen"
+          ],
+          "answer": 0,
+          "explanation": "Die Arteriolen in der Dermis weiten sich, sodass mehr warmes Blut an die Oberfläche kommt: rot zum Abgeben. Eine Verengung der Arteriolen ist das Gegenteil, sie hält Wärme drin und macht die Haut blass. Die Epidermis wird im Training nicht dicker, und Melanin ist braunes Pigment zum Sonnenschutz."
+        },
+        {
+          "id": "m10-q2-4",
+          "prompt": "Welcher Teil des Nervensystems steuert Schwitzen und den Blutfluss der Haut?",
+          "options": [
+            "Das somatische Nervensystem",
+            "Das sympathische Nervensystem",
+            "Das Kleinhirn",
+            "Der spinale Reflexbogen"
+          ],
+          "answer": 1,
+          "explanation": "Das sympathische Nervensystem aus Modul 6. Das somatische System steuert willkürliche Muskeln, das Kleinhirn koordiniert Bewegungen, und ein Reflexbogen ist eine schnelle automatische Schleife, kein System zur Temperaturregelung."
+        },
+        {
+          "id": "m10-q2-5",
+          "prompt": "Was bewirkt Melanin?",
+          "options": [
+            "Es registriert Vibration",
+            "Es schützt vor UV-Schäden",
+            "Es lässt die Haut sich dehnen",
+            "Es macht die Hornschicht wasserdicht"
+          ],
+          "answer": 1,
+          "explanation": "Es schützt vor UV-Schäden: das Sonnensegel. Vibration ist Aufgabe des Vater-Pacini-Körperchens, Dehnbarkeit kommt vom Elastin, und die Wasserdichtheit kommt von Keratin und fettartigen Molekülen in der Hornschicht."
+        }
+      ]
+    },
+    {
+      "id": "m10-l3-fascia",
+      "title": "Faszie und Gewebegleiten",
+      "sections": [
+        {
+          "id": "m10-l3-what",
+          "heading": "Was ist Faszie?",
+          "paragraphs": [
+            "Faszie ist der Oberbegriff für Schichten und Hüllen aus Bindegewebe, die die Strukturen unter der Haut umhüllen, verbinden und voneinander trennen.",
+            "Die **oberflächliche Faszie** liegt direkt unter der Dermis. Es ist dasselbe, was du als Subkutis kennengelernt hast: lockeres Bindegewebe und Fett.",
+            "Die **tiefe Faszie** ist dichter und zäher. Sie umhüllt Muskeln und setzt sich nach innen fort, bis zum **Epimysium**, der eigenen äußeren Hülle des Muskels, die du in Modul 4 kennengelernt hast. Bekannte Beispiele sind die **Fascia lata** um den Oberschenkel und die **Plantarfaszie** an der Fußsohle.",
+            "Faszie schützt und stützt tiefer liegende Strukturen, verringert die Reibung zwischen Muskeln, hilft, Bewegung vom Muskel auf den Knochen zu übertragen, und bietet einigen Muskeln einen Ansatzpunkt."
+          ],
+          "picture": "Eine Orange. Die Schale ist die Haut. Das weiche weiße Mark unter der Schale ist die oberflächliche Faszie. Die dünne, zähe Haut um jede Spalte ist die tiefe Faszie, und sie hält jede saftige Spalte (einen Muskel) in ihrem eigenen ordentlichen Beutel.",
+          "memoryAid": {
+            "title": "Mark und Spalthäute",
+            "text": "Die oberflächliche Faszie ist das Mark (weich, fettig, unter der Schale). Die tiefe Faszie sind die Spalthäute (zäh, umhüllt jeden Muskel)."
+          },
+          "onTheCouch": "Leichte, breite Streichungen wirken in den oberflächlichen Schichten. Um die tiefe Faszie zu erreichen, braucht es genug Druck, um bis zur Muskeloberfläche zu gelangen. Deshalb arbeitet man bei tieferer Arbeit mit Unterarmen, Knöcheln oder Ellenbogen statt mit den Fingerspitzen.",
+          "simpler": "Faszie ist Bindegewebe, das die Dinge unter der Haut umhüllt. Die oberflächliche Faszie ist die weiche, fettige Schicht direkt unter der Haut. Die tiefe Faszie ist zäh und umhüllt jeden Muskel."
+        },
+        {
+          "id": "m10-l3-glide",
+          "heading": "Gewebegleiten: warum Schichten gleiten",
+          "paragraphs": [
+            "Gesunde Gewebe müssen beim Bewegen übereinander gleiten können. Die tiefe Faszie besteht aus 2 bis 3 Schichten von Kollagenfasern, wobei jede Schicht in einem anderen Winkel verläuft. Zwischen ihnen liegt eine sehr dünne Schicht aus lockerem Bindegewebe, damit sie gleiten können.",
+            "Eine rutschige Substanz namens **Hyaluronan** (auch Hyaluronsäure genannt) liegt zwischen der tiefen Faszie und dem Muskel sowie im lockeren Gewebe zwischen den Faszienschichten. Sie wirkt als Gleitmittel, damit die Schichten gleiten können.",
+            "Bewegung hilft dem Körper, Hyaluronan zu bilden und wiederzuverwerten. Eine Theorie besagt, dass das Hyaluronan dicker und klebriger wird, wenn ein Körperteil lange still gehalten wird, und die Schichten schlechter gleiten. Forschende nennen das **Verdichtung** (Densifikation).",
+            "Forschende haben vorgeschlagen, dass Massage und Wärme klebriges Hyaluronan lockern könnten, aber das ist bisher nur eine Theorie. Die ehrliche Antwort für eine Klientin lautet: Wir wissen es noch nicht sicher."
+          ],
+          "picture": "Ein Stapel Hemden in einer Schublade, mit einer Schicht Haargel zwischen jedem Hemd. Frisches Gel: Die Hemden gleiten ziemlich leicht. Lässt man die Schublade monatelang zu, wird das Gel schmierig und klebrig, und die Hemden beginnen aneinanderzukleben.",
+          "memoryAid": {
+            "title": "Bewegung ist Gleitmittel",
+            "text": "Bewegung hält das Hyaluronan rutschig. Stillstand macht es vielleicht klebrig. Dass Massage hilft, ist eine Theorie, keine Tatsache (noch nicht)."
+          },
+          "onTheCouch": "Eine Klientin, die die Woche über im Gips war oder am Schreibtisch saß, kann sich steif fühlen, und das ist nicht nur an den Muskeln. Ermutige sie zu regelmäßiger Bewegung zwischen den Sitzungen, und sei ehrlich: Dass Handarbeit die Faszie lockert, ist eine vielversprechende Idee, die noch erforscht wird.",
+          "simpler": "Faszienschichten und Muskeln müssen übereinander gleiten. Eine rutschige Substanz namens Hyaluronan hilft dabei. Bewegung hält sie rutschig. Langes Stillsitzen macht sie vielleicht klebrig, das wird aber noch erforscht."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m10-q3-1",
+          "prompt": "Oberflächliche Faszie ist ein anderer Name für…",
+          "options": [
+            "Die Epidermis",
+            "Die Subkutis",
+            "Das Epimysium",
+            "Die Plantarfaszie"
+          ],
+          "answer": 1,
+          "explanation": "Die Subkutis, das Mark unter der Schale. Die Epidermis ist die oberste Hautschicht, das Epimysium ist die eigene Hülle des Muskels (mit der sich die tiefe Faszie verbindet), und die Plantarfaszie ist ein Beispiel für tiefe Faszie."
+        },
+        {
+          "id": "m10-q3-2",
+          "prompt": "Was beschreibt die tiefe Faszie am besten?",
+          "options": [
+            "Weiches Fettgewebe direkt unter der Haut",
+            "Dichtes Bindegewebe, das Muskeln umhüllt",
+            "Die abgestorbene oberste Hautschicht",
+            "Eine Art Tastrezeptor"
+          ],
+          "answer": 1,
+          "explanation": "Dichtes Bindegewebe, das Muskeln umhüllt: die Spalthäute. Weiches Fettgewebe direkt unter der Haut ist die oberflächliche Faszie, die verlockende Verwechslung. Die abgestorbene oberste Schicht ist die Hornschicht, und Faszie ist kein Rezeptor."
+        },
+        {
+          "id": "m10-q3-3",
+          "prompt": "Was bewirkt Hyaluronan in der Faszie?",
+          "options": [
+            "Es macht das Gewebe wasserdicht",
+            "Es wirkt als Gleitmittel, damit die Schichten gleiten können",
+            "Es registriert Vibration",
+            "Es verleiht dem Gewebe seine Farbe"
+          ],
+          "answer": 1,
+          "explanation": "Es wirkt als Gleitmittel, das Haargel zwischen den Hemden. Wasserdicht machen Keratin und Fett in der Hornschicht, Vibration registriert das Vater-Pacini-Körperchen, und die Farbe kommt vom Melanin."
+        },
+        {
+          "id": "m10-q3-4",
+          "prompt": "Eine Klientin fragt: „Bricht Massage klebrige Faszie auf?“ Was ist die genaueste Antwort?",
+          "options": [
+            "Ja, das ist bewiesen",
+            "Nein, die Faszie kann sich überhaupt nicht verändern",
+            "Es ist eine vielversprechende Theorie, aber noch nicht bewiesen",
+            "Nur mit Öl"
+          ],
+          "answer": 2,
+          "explanation": "Es ist eine vielversprechende Theorie, aber nicht bewiesen. Die Forschungsübersicht, auf die wir uns stützen, sagt, dass die Idee, Massage und Wärme könnten klebriges Hyaluronan umkehren, theoretisch ist. „Bewiesen“ wäre übertrieben. Zu sagen, die Faszie könne sich nicht verändern, geht zu weit in die andere Richtung: Bewegung beeinflusst das Hyaluronan deutlich. Öl verringert nur die Reibung auf der Haut."
+        },
+        {
+          "id": "m10-q3-5",
+          "prompt": "Welches dieser Beispiele ist eine bekannte tiefe Faszie?",
+          "options": [
+            "Fascia lata",
+            "Stratum basale",
+            "Meissner-Tastkörperchen",
+            "Papillardermis"
+          ],
+          "answer": 0,
+          "explanation": "Die Fascia lata um den Oberschenkel. Die Basalschicht ist die unterste Schicht der Epidermis, das Meissner-Tastkörperchen ist ein Tastrezeptor, und die Papillardermis ist der obere Teil der Dermis."
+        }
+      ]
+    }
+  ]
 }
