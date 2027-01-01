@@ -10,11 +10,11 @@ source of truth: src/lessons/module-14.ts (the app reads this file). Regenerate 
 Three lessons: the knee joint; muscles that move the knee; ankle and foot. Each idea has a plain explanation, a silly picture, a memory aid tied to the topic and a massage example, then a short check with a "why" for every answer. Pass mark 75 per cent. Every fact was checked against the sources listed under each lesson. Claims that could not be checked were left out.
 ## Lesson 14.1: The knee joint (about 20 minutes)
 
-### Four bones meet at the knee
+### Three bones make the knee, with a fourth alongside
 
 The **femur** is the longest and strongest bone in the body, about a quarter of your height. At the knee it sits on the **tibia**, the big weight-bearing bone on the medial (inner) side of the leg.
 
-The **fibula** is the thin bone on the lateral (outer) side. It doesn’t carry weight. Its main job is giving muscles somewhere to attach.
+The **fibula** is the thin bone on the lateral (outer) side. It carries little or none of your weight. Its main job is giving muscles somewhere to attach.
 
 The **patella** (kneecap) is the largest **sesamoid bone** in the body: a bone that grows inside a tendon. It sits in the quadriceps tendon and protects it from rubbing.
 
@@ -22,11 +22,11 @@ The knee is the largest joint in the body. It is really three joints sharing one
 
 **Picture this.** A tall chef (the femur) standing on a sturdy table (the tibia). A thin walking stick (the fibula) leans against the outside of the table and takes hardly any of the weight. The chef carries a round dinner plate (the patella) tucked into the front of their apron strings (the quadriceps tendon).
 
-**Memory aid: Fibula is the fib.** The fibula looks like a proper leg bone but tells a fib: it carries only a small share of your weight. The tibia does the real work, on the inside.
+**Memory aid: Fibula is the fib.** The fibula looks like a proper leg bone but tells a fib: it carries little or none of your weight. The tibia does the real work, on the inside.
 
 **On the couch.** With a client supine, you can feel the patella move when the thigh muscles relax. The thin fibula is easy to feel at its head, just below the outer side of the knee.
 
-**Simpler version (shown on "I don't understand").** The knee is where the femur (thigh bone) meets the tibia (shin bone), with the patella (kneecap) at the front. The fibula is the thin outer leg bone and carries only a small share of the weight.
+**Simpler version (shown on "I don't understand").** The knee is where the femur (thigh bone) meets the tibia (shin bone), with the patella (kneecap) at the front. The fibula is the thin outer leg bone and carries little or none of the weight.
 
 ### A hinge with shock absorbers
 
@@ -42,7 +42,7 @@ The **medial meniscus** is anchored to the capsule and the inner ligament, so it
 
 **Memory aid: Medial is stuck, so medial gets struck.** The medial meniscus is tied down to the inner ligament. It can’t dodge out of the way, so it’s the one that tears more.
 
-**On the couch.** A client with an old meniscus tear may feel the knee catch or give way. You work the muscles around the knee, but you don’t try to treat the meniscus itself. Ask about any surgery during consultation.
+**On the couch.** A client with an old meniscus tear may feel the knee click or give way. You work the muscles around the knee, but you don’t try to treat the meniscus itself. Ask about any surgery during consultation.
 
 **Simpler version (shown on "I don't understand").** The knee is mostly a hinge. Two C-shaped cartilage pads, the menisci, cushion it. The inner (medial) one is tied down, so it gets injured more.
 
@@ -60,7 +60,7 @@ A hard blow to the outside of a straight knee can injure three structures in a r
 
 **Memory aid: Crossed in the middle, straps on the sides.** Cruciate means crossed: ACL and PCL cross inside. Collaterals are the side straps: tibial on the inner side (the tibia’s side), fibular on the outer side (the fibula’s side).
 
-**On the couch.** Knee ligament injuries are common in football, rugby and skiing. A client with a recent injury, swelling or a knee that gives way needs a medical assessment first. Massage of the surrounding muscles comes later, in the recovery phase.
+**On the couch.** Knee ligament injuries often happen in sport, for example when a runner twists or changes direction quickly. A client with a recent injury, swelling or a knee that gives way needs a medical assessment first. Massage of the surrounding muscles comes later, in the recovery phase.
 
 **Simpler version (shown on "I don't understand").** The ACL and PCL cross inside the knee and stop it sliding or bending too far. The two collateral ligaments on the sides stop it bending sideways. A blow to the outside of the knee can hurt the inner ligament, the inner meniscus and the ACL together.
 
@@ -73,7 +73,7 @@ A hard blow to the outside of a straight knee can injure three structures in a r
    - C. Patella
    - D. Talus
 
-   Why: The tibia, the table the chef stands on. The fibula tells a fib: it carries only a small share of the weight. The patella is the kneecap, and the talus is in the ankle, below the leg.
+   Why: The tibia, the table the chef stands on. The fibula tells a fib: it carries little or none of the weight. The patella is the kneecap, and the talus is in the ankle, below the leg.
 
 2. What kind of bone is the patella?
 
@@ -111,7 +111,7 @@ A hard blow to the outside of a straight knee can injure three structures in a r
 
    Why: Popliteus, the small key at the back of the knee. Rectus femoris straightens the knee, soleus works at the ankle, and sartorius bends the knee but isn’t the unlocker.
 
-Sources: [OpenStax Anatomy and Physiology, 8.4 Bones of the Lower Limb](https://openstax.org/books/anatomy-and-physiology/pages/8-4-bones-of-the-lower-limb); [OpenStax Anatomy and Physiology, 9.6 Anatomy of Selected Synovial Joints](https://openstax.org/books/anatomy-and-physiology/pages/9-6-anatomy-of-selected-synovial-joints); [Physiopedia, Fibular Fracture](https://www.physio-pedia.com/Fibular_Fracture)
+Sources: [OpenStax Anatomy and Physiology, 8.4 Bones of the Lower Limb](https://openstax.org/books/anatomy-and-physiology/pages/8-4-bones-of-the-lower-limb); [OpenStax Anatomy and Physiology, 9.6 Anatomy of Selected Synovial Joints](https://openstax.org/books/anatomy-and-physiology/pages/9-6-anatomy-of-selected-synovial-joints); [Physiopedia, Fibular Fracture](https://www.physio-pedia.com/Fibular_Fracture); [NHS, Meniscus tear](https://www.nhs.uk/conditions/meniscus-tear/)
 
 ## Lesson 14.2: Muscles that move the knee (about 15 minutes)
 
@@ -207,7 +207,7 @@ Their tendons frame the **popliteal fossa**, the diamond-shaped hollow at the ba
 
    Why: Sartorius: bends the hip and knee and turns the hip out. Gracilis pulls the legs together, semimembranosus is a hamstring, and vastus medialis straightens the knee.
 
-Sources: [OpenStax Anatomy and Physiology, 11.6 Appendicular Muscles of the Pelvic Girdle and Lower Limbs](https://openstax.org/books/anatomy-and-physiology/pages/11-6-appendicular-muscles-of-the-pelvic-girdle-and-lower-limbs); [Britannica, Sartorius muscle](https://www.britannica.com/science/sartorius-muscle)
+Sources: [OpenStax Anatomy and Physiology, 11.6 Appendicular Muscles of the Pelvic Girdle and Lower Limbs](https://openstax.org/books/anatomy-and-physiology/pages/11-6-appendicular-muscles-of-the-pelvic-girdle-and-lower-limbs); [Britannica, Sartorius muscle](https://www.britannica.com/science/sartorius-muscle); [Kenhub, Posterior thigh muscles](https://www.kenhub.com/en/library/anatomy/posterior-thigh-muscles); [Kenhub, Hip and thigh muscles](https://www.kenhub.com/en/library/anatomy/hip-and-thigh-muscles)
 
 ## Lesson 14.3: Ankle and foot (about 20 minutes)
 
@@ -253,7 +253,7 @@ The front (anterior) compartment, including **tibialis anterior**, is mainly res
 
 The outer (lateral) compartment has **fibularis longus** and **fibularis brevis**. Both evert the foot, and fibularis longus also helps plantar flex and supports the arches. Their tendons run behind the lateral malleolus.
 
-The back (posterior) compartment is mainly responsible for plantar flexion. Its superficial muscles, gastrocnemius and soleus, join into the **calcaneal (Achilles) tendon** on the heel. Gastrocnemius starts on the femur, so it crosses the knee too. Soleus helps keep your posture while walking.
+The back (posterior) compartment is mainly responsible for plantar flexion. Its superficial muscles, gastrocnemius and soleus, join into the **calcaneal (Achilles) tendon** on the heel. Gastrocnemius starts on the femur, so it crosses the knee too. Soleus helps keep you steady and upright when you stand.
 
 **Picture this.** Pressing the accelerator pedal: toes down is the calf (posterior compartment). Lifting your foot off to hover over the brake is tibialis anterior at the front.
 
@@ -312,4 +312,4 @@ The back (posterior) compartment is mainly responsible for plantar flexion. Its 
 
    Why: Seven tarsals. Eight is the carpals in the wrist, the classic swap. Five is the metatarsals and 14 the phalanges.
 
-Sources: [OpenStax Anatomy and Physiology, 8.4 Bones of the Lower Limb](https://openstax.org/books/anatomy-and-physiology/pages/8-4-bones-of-the-lower-limb); [OpenStax Anatomy and Physiology, 9.6 Anatomy of Selected Synovial Joints](https://openstax.org/books/anatomy-and-physiology/pages/9-6-anatomy-of-selected-synovial-joints); [OpenStax Anatomy and Physiology, 11.6 Appendicular Muscles of the Pelvic Girdle and Lower Limbs](https://openstax.org/books/anatomy-and-physiology/pages/11-6-appendicular-muscles-of-the-pelvic-girdle-and-lower-limbs); [Kenhub, Fibularis (peroneal) muscles of the lower leg](https://www.kenhub.com/en/library/anatomy/peroneal-muscles-of-the-lower-leg); [Physiopedia, Peroneus (Fibularis) Longus](https://www.physio-pedia.com/Peroneal_(Fibularis)_Longus)
+Sources: [OpenStax Anatomy and Physiology, 8.4 Bones of the Lower Limb](https://openstax.org/books/anatomy-and-physiology/pages/8-4-bones-of-the-lower-limb); [OpenStax Anatomy and Physiology, 9.6 Anatomy of Selected Synovial Joints](https://openstax.org/books/anatomy-and-physiology/pages/9-6-anatomy-of-selected-synovial-joints); [OpenStax Anatomy and Physiology, 11.6 Appendicular Muscles of the Pelvic Girdle and Lower Limbs](https://openstax.org/books/anatomy-and-physiology/pages/11-6-appendicular-muscles-of-the-pelvic-girdle-and-lower-limbs); [Kenhub, Fibularis (peroneal) muscles of the lower leg](https://www.kenhub.com/en/library/anatomy/peroneal-muscles-of-the-lower-leg); [Physiopedia, Peroneus (Fibularis) Longus](https://www.physio-pedia.com/Peroneal_(Fibularis)_Longus); [Kenhub, Triceps surae muscle](https://www.kenhub.com/en/library/anatomy/triceps-surae-muscle)

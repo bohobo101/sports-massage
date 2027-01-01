@@ -28,6 +28,12 @@ const PMC_FS = { title: 'Frozen shoulder: overview of clinical presentation and 
 const PP_FS = { title: 'Physiopedia, Frozen Shoulder', url: 'https://www.physio-pedia.com/Frozen_Shoulder' };
 const GOV_CONC = { title: 'GOV.UK, Landmark concussion guidance for grassroots sport published', url: 'https://www.gov.uk/government/news/landmark-concussion-guidance-for-grassroots-sport-published' };
 const NHS_HEAD = { title: 'NHS, Head injury and concussion', url: 'https://www.nhs.uk/conditions/head-injury-and-concussion/' };
+const MUSCLE_GRADES = { title: 'An update on the grading of muscle injuries: a narrative review (2016), Joints', url: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC4914372/' };
+const ANKLE_RTP = { title: 'Return to Play After a Lateral Ligament Ankle Sprain (2020), Current Reviews in Musculoskeletal Medicine', url: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC7251008/' };
+const CONTINUUM_REVIEW = { title: 'Continuum model of tendon pathology: where are we now? (2013), International Journal of Experimental Pathology', url: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC3721455/' };
+const MTSS_REVIEW = { title: 'Medial Tibial Stress Syndrome: A Scoping Review (2025), Cureus', url: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC11958822/' };
+const SF_REVIEW = { title: 'Stress fractures (2022), Archives of Endocrinology and Metabolism', url: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC10118812/' };
+
 export const MODULE_17_LESSONS: Lesson[] = [
   {
     id: 'm17-l1-strains',
@@ -36,7 +42,7 @@ export const MODULE_17_LESSONS: Lesson[] = [
     title: 'Muscle strains',
     minutes: 15,
     reviewed: true,
-    sources: [NHS, HAMSTRING],
+    sources: [NHS, HAMSTRING, MUSCLE_GRADES],
     sections: [
       {
         id: 'm17-l1-strain-or-sprain',
@@ -103,7 +109,7 @@ export const MODULE_17_LESSONS: Lesson[] = [
     title: 'Ligament sprains and the rolled ankle',
     minutes: 15,
     reviewed: true,
-    sources: [SPRAIN, ATFL, ANKLE, NHS],
+    sources: [SPRAIN, ATFL, ANKLE, NHS, ANKLE_RTP],
     sections: [
       {
         id: 'm17-l2-grades',
@@ -170,7 +176,7 @@ export const MODULE_17_LESSONS: Lesson[] = [
     title: 'Tendinopathy',
     minutes: 15,
     reviewed: true,
-    sources: [KHAN, CONTINUUM],
+    sources: [KHAN, CONTINUUM, CONTINUUM_REVIEW],
     sections: [
       {
         id: 'm17-l3-name',
@@ -304,7 +310,7 @@ export const MODULE_17_LESSONS: Lesson[] = [
     title: 'Shin, bone and heel pain',
     minutes: 15,
     reviewed: true,
-    sources: [NHS_SHIN, MTSS, RADIO_MTSS, GLOS_SF, NHS_PF],
+    sources: [NHS_SHIN, MTSS, RADIO_MTSS, MTSS_REVIEW, GLOS_SF, SF_REVIEW, NHS_PF],
     sections: [
       {
         id: 'm17-l5-shin',
@@ -312,7 +318,7 @@ export const MODULE_17_LESSONS: Lesson[] = [
         paragraphs: [
           '**Shin splints** is pain and tenderness along the shin, usually caused by exercise. Its medical name is **medial tibial stress syndrome (MTSS)**, because the pain sits along the inner (medial) edge of the lower part of the tibia.',
           'It’s more likely when someone starts exercising after a break, runs or jumps on hard surfaces, or has poor running technique. It isn’t serious and usually gets better within a few weeks.',
-          'A **stress fracture** is a tiny crack in a bone from repeated stress. The tibia and the metatarsals in the foot are common sites. Physiopedia describes MTSS as an early stage on the same path towards a tibial stress fracture.',
+          'A **stress fracture** is a tiny crack in a bone from repeated stress. The tibia and the metatarsals in the foot are common sites. Researchers often describe MTSS as an early stage on the same path towards a tibial stress fracture.',
           'The clue is how spread out the pain is. Shin splints hurt along a long strip of bone, more than 5 cm. A stress fracture hurts in one small spot, and pressing that spot hurts. Its pain gets worse with running or jumping and eases with rest. Stress fractures don’t always show on an X-ray.',
         ],
         picture: 'Shin splints: a long, sore stripe painted down the inside of the shin with a paint roller. Stress fracture: one angry red dot made with a marker pen.',
@@ -379,7 +385,7 @@ export const MODULE_17_LESSONS: Lesson[] = [
         id: 'm17-l6-achilles',
         heading: 'Achilles tendon rupture',
         paragraphs: [
-          'An **Achilles tendon rupture** is a tear right through the tendon at the back of the ankle. It often happens with a sudden push of the calf, such as sprinting.',
+          'An **Achilles tendon rupture** is a partial or complete tear of the tendon at the back of the ankle. It often happens with a sudden push of the calf, such as sprinting.',
           'People often say it felt as if someone had kicked or hit them in the back of the heel or calf, and they turn round to find nobody there. There may be a snap or pop. Afterwards they struggle to walk and can’t stand on tiptoe.',
           'This needs the same day: A&E or an urgent care centre. Hospitals usually put the leg in a boot or cast with the toes pointing down.',
         ],

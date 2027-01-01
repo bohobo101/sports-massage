@@ -12,6 +12,10 @@ const FIBULARIS = { title: 'Kenhub, Fibularis (peroneal) muscles of the lower le
 const FIB_FRACTURE = { title: 'Physiopedia, Fibular Fracture', url: 'https://www.physio-pedia.com/Fibular_Fracture' };
 const SARTORIUS = { title: 'Britannica, Sartorius muscle', url: 'https://www.britannica.com/science/sartorius-muscle' };
 const FIB_LONGUS = { title: 'Physiopedia, Peroneus (Fibularis) Longus', url: 'https://www.physio-pedia.com/Peroneal_(Fibularis)_Longus' };
+const HAMSTRINGS = { title: 'Kenhub, Posterior thigh muscles', url: 'https://www.kenhub.com/en/library/anatomy/posterior-thigh-muscles' };
+const HIP_THIGH = { title: 'Kenhub, Hip and thigh muscles', url: 'https://www.kenhub.com/en/library/anatomy/hip-and-thigh-muscles' };
+const CALF = { title: 'Kenhub, Triceps surae muscle', url: 'https://www.kenhub.com/en/library/anatomy/triceps-surae-muscle' };
+const MENISCUS = { title: 'NHS, Meniscus tear', url: 'https://www.nhs.uk/conditions/meniscus-tear/' };
 
 export const MODULE_14_LESSONS: Lesson[] = [
   {
@@ -21,21 +25,21 @@ export const MODULE_14_LESSONS: Lesson[] = [
     title: 'The knee joint',
     minutes: 20,
     reviewed: true,
-    sources: [BONES, JOINTS, FIB_FRACTURE],
+    sources: [BONES, JOINTS, FIB_FRACTURE, MENISCUS],
     sections: [
       {
         id: 'm14-l1-bones',
-        heading: 'Four bones meet at the knee',
+        heading: 'Three bones make the knee, with a fourth alongside',
         paragraphs: [
           'The **femur** is the longest and strongest bone in the body, about a quarter of your height. At the knee it sits on the **tibia**, the big weight-bearing bone on the medial (inner) side of the leg.',
-          'The **fibula** is the thin bone on the lateral (outer) side. It doesn’t carry weight. Its main job is giving muscles somewhere to attach.',
+          'The **fibula** is the thin bone on the lateral (outer) side. It carries little or none of your weight. Its main job is giving muscles somewhere to attach.',
           'The **patella** (kneecap) is the largest **sesamoid bone** in the body: a bone that grows inside a tendon. It sits in the quadriceps tendon and protects it from rubbing.',
           'The knee is the largest joint in the body. It is really three joints sharing one capsule: kneecap on femur, and femur on the tibia on the inner and outer sides.',
         ],
         picture: 'A tall chef (the femur) standing on a sturdy table (the tibia). A thin walking stick (the fibula) leans against the outside of the table and takes hardly any of the weight. The chef carries a round dinner plate (the patella) tucked into the front of their apron strings (the quadriceps tendon).',
-        memoryAid: { title: 'Fibula is the fib', text: 'The fibula looks like a proper leg bone but tells a fib: it carries only a small share of your weight. The tibia does the real work, on the inside.' },
+        memoryAid: { title: 'Fibula is the fib', text: 'The fibula looks like a proper leg bone but tells a fib: it carries little or none of your weight. The tibia does the real work, on the inside.' },
         onTheCouch: 'With a client supine, you can feel the patella move when the thigh muscles relax. The thin fibula is easy to feel at its head, just below the outer side of the knee.',
-        simpler: 'The knee is where the femur (thigh bone) meets the tibia (shin bone), with the patella (kneecap) at the front. The fibula is the thin outer leg bone and carries only a small share of the weight.',
+        simpler: 'The knee is where the femur (thigh bone) meets the tibia (shin bone), with the patella (kneecap) at the front. The fibula is the thin outer leg bone and carries little or none of the weight.',
       },
       {
         id: 'm14-l1-menisci',
@@ -48,7 +52,7 @@ export const MODULE_14_LESSONS: Lesson[] = [
         ],
         picture: 'Two orange slices (the menisci) lying on top of a table (the tibia), with the rounded ends of the femur resting in them like two eggs.',
         memoryAid: { title: 'Medial is stuck, so medial gets struck', text: 'The medial meniscus is tied down to the inner ligament. It can’t dodge out of the way, so it’s the one that tears more.' },
-        onTheCouch: 'A client with an old meniscus tear may feel the knee catch or give way. You work the muscles around the knee, but you don’t try to treat the meniscus itself. Ask about any surgery during consultation.',
+        onTheCouch: 'A client with an old meniscus tear may feel the knee click or give way. You work the muscles around the knee, but you don’t try to treat the meniscus itself. Ask about any surgery during consultation.',
         simpler: 'The knee is mostly a hinge. Two C-shaped cartilage pads, the menisci, cushion it. The inner (medial) one is tied down, so it gets injured more.',
       },
       {
@@ -62,7 +66,7 @@ export const MODULE_14_LESSONS: Lesson[] = [
         ],
         picture: 'Cross your index and middle fingers: those are the cruciates, crossing inside the knee. Now put a strap down each side of the knee like the side straps of a knee brace: those are the collaterals.',
         memoryAid: { title: 'Crossed in the middle, straps on the sides', text: 'Cruciate means crossed: ACL and PCL cross inside. Collaterals are the side straps: tibial on the inner side (the tibia’s side), fibular on the outer side (the fibula’s side).' },
-        onTheCouch: 'Knee ligament injuries are common in football, rugby and skiing. A client with a recent injury, swelling or a knee that gives way needs a medical assessment first. Massage of the surrounding muscles comes later, in the recovery phase.',
+        onTheCouch: 'Knee ligament injuries often happen in sport, for example when a runner twists or changes direction quickly. A client with a recent injury, swelling or a knee that gives way needs a medical assessment first. Massage of the surrounding muscles comes later, in the recovery phase.',
         simpler: 'The ACL and PCL cross inside the knee and stop it sliding or bending too far. The two collateral ligaments on the sides stop it bending sideways. A blow to the outside of the knee can hurt the inner ligament, the inner meniscus and the ACL together.',
       },
     ],
@@ -72,7 +76,7 @@ export const MODULE_14_LESSONS: Lesson[] = [
         prompt: 'Which leg bone carries your body weight?',
         options: ['Fibula', 'Tibia', 'Patella', 'Talus'],
         answer: 1,
-        explanation: 'The tibia, the table the chef stands on. The fibula tells a fib: it carries only a small share of the weight. The patella is the kneecap, and the talus is in the ankle, below the leg.',
+        explanation: 'The tibia, the table the chef stands on. The fibula tells a fib: it carries little or none of the weight. The patella is the kneecap, and the talus is in the ankle, below the leg.',
       },
       {
         id: 'm14-q1-2',
@@ -111,7 +115,7 @@ export const MODULE_14_LESSONS: Lesson[] = [
     title: 'Muscles that move the knee',
     minutes: 15,
     reviewed: true,
-    sources: [MUSCLES, SARTORIUS],
+    sources: [MUSCLES, SARTORIUS, HAMSTRINGS, HIP_THIGH],
     sections: [
       {
         id: 'm14-l2-quads',
@@ -203,7 +207,7 @@ export const MODULE_14_LESSONS: Lesson[] = [
     title: 'Ankle and foot',
     minutes: 20,
     reviewed: true,
-    sources: [BONES, JOINTS, MUSCLES, FIBULARIS, FIB_LONGUS],
+    sources: [BONES, JOINTS, MUSCLES, FIBULARIS, FIB_LONGUS, CALF],
     sections: [
       {
         id: 'm14-l3-bones',
@@ -239,7 +243,7 @@ export const MODULE_14_LESSONS: Lesson[] = [
         paragraphs: [
           'The front (anterior) compartment, including **tibialis anterior**, is mainly responsible for dorsiflexion: lifting the toes up.',
           'The outer (lateral) compartment has **fibularis longus** and **fibularis brevis**. Both evert the foot, and fibularis longus also helps plantar flex and supports the arches. Their tendons run behind the lateral malleolus.',
-          'The back (posterior) compartment is mainly responsible for plantar flexion. Its superficial muscles, gastrocnemius and soleus, join into the **calcaneal (Achilles) tendon** on the heel. Gastrocnemius starts on the femur, so it crosses the knee too. Soleus helps keep your posture while walking.',
+          'The back (posterior) compartment is mainly responsible for plantar flexion. Its superficial muscles, gastrocnemius and soleus, join into the **calcaneal (Achilles) tendon** on the heel. Gastrocnemius starts on the femur, so it crosses the knee too. Soleus helps keep you steady and upright when you stand.',
         ],
         picture: 'Pressing the accelerator pedal: toes down is the calf (posterior compartment). Lifting your foot off to hover over the brake is tibialis anterior at the front.',
         memoryAid: { title: 'Front lifts, back presses, side kicks out', text: 'Anterior compartment lifts the toes. Posterior compartment presses the pedal. Lateral (fibularis, on the fibula side) kicks the sole outwards.' },

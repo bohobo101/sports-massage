@@ -8,6 +8,7 @@ import type { Lesson } from './types';
 const COLUMN = { title: 'OpenStax Anatomy and Physiology, 7.3 The Vertebral Column', url: 'https://openstax.org/books/anatomy-and-physiology/pages/7-3-the-vertebral-column' };
 const BACK_MUSCLES = { title: 'OpenStax Anatomy and Physiology, 11.3 Axial Muscles of the Head, Neck, and Back', url: 'https://openstax.org/books/anatomy-and-physiology/pages/11-3-axial-muscles-of-the-head-neck-and-back' };
 const ABDO = { title: 'OpenStax Anatomy and Physiology, 11.4 Axial Muscles of the Abdominal Wall and Thorax', url: 'https://openstax.org/books/anatomy-and-physiology/pages/11-4-axial-muscles-of-the-abdominal-wall-and-thorax' };
+const SCIATICA = { title: 'NHS, Sciatica', url: 'https://www.nhs.uk/conditions/sciatica/' };
 
 export const MODULE_11_LESSONS: Lesson[] = [
   {
@@ -104,7 +105,7 @@ export const MODULE_11_LESSONS: Lesson[] = [
     title: 'Curves, discs and ligaments',
     minutes: 15,
     reviewed: true,
-    sources: [COLUMN],
+    sources: [COLUMN, SCIATICA],
     sections: [
       {
         id: 'm11-l2-curves',
@@ -129,8 +130,8 @@ export const MODULE_11_LESSONS: Lesson[] = [
         ],
         picture: 'Three characters. Someone hunched over a laptop keyboard (kyphosis). A pompous lord leaning back with his belly sticking out (lordosis). And a snake slithering sideways in an S across the back (scoliosis).',
         memoryAid: { title: 'Low, keyboard, S', text: 'Same hook as Module 2. LOrdosis is the hollow in the LOw back, like the lord leaning back. Kyphosis is the upper-back hunch you get bent over a Keyboard. Scoliosis bends Sideways like the letter S.' },
-        onTheCouch: 'You don’t diagnose these: you notice and refer. But knowing the words lets you understand a client’s doctor’s letter, and a client with scoliosis may feel one side of the back working harder than the other.',
-        simpler: 'Kyphosis is a hunched upper back. Lordosis is a deep hollow in the lower back. Scoliosis is a sideways S-shaped curve.',
+        onTheCouch: 'You don’t diagnose these: you notice and refer. But knowing the words helps you understand a client’s doctor’s letter and explain why the two sides of their back may not sit level.',
+        simpler: 'Kyphosis is a hunched upper back. Lordosis is a deep hollow in the lower back. Scoliosis is a sideways curve, with some twisting.',
       },
       {
         id: 'm11-l2-discs',

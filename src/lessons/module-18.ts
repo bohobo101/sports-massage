@@ -14,6 +14,11 @@ const CANCER_FLAG = { title: 'Downie and others, Red flags to screen for maligna
 const CES = { title: 'Torbay and South Devon NHS Foundation Trust, Cauda Equina Syndrome', url: 'https://www.torbayandsouthdevon.nhs.uk/services/specialist-spinal-orthopaedic-physiotherapy-service/common-spinal-conditions/cauda-equina-syndrome/' };
 const DVT = { title: 'NHS, Deep vein thrombosis (DVT)', url: 'https://www.nhs.uk/conditions/deep-vein-thrombosis-dvt/' };
 
+const SOAP_WIKI = { title: 'Wikipedia, SOAP note', url: 'https://en.wikipedia.org/wiki/SOAP_note' };
+const CYRIAX_RELIABILITY = { title: 'Hayes and Petersen, Reliability of classifications derived from Cyriax’s resisted testing (PubMed 12774998)', url: 'https://pubmed.ncbi.nlm.nih.gov/12774998/' };
+const CYRIAX_ACCURACY = { title: 'Kuo and Hsieh, Validity of Cyriax’s functional examination for diagnosing shoulder pain (PubMed 31345419)', url: 'https://pubmed.ncbi.nlm.nih.gov/31345419/' };
+const SCIATICA = { title: 'NHS, Sciatica', url: 'https://www.nhs.uk/conditions/sciatica/' };
+
 export const MODULE_18_LESSONS: Lesson[] = [
   {
     id: 'm18-l1-consultation',
@@ -22,7 +27,7 @@ export const MODULE_18_LESSONS: Lesson[] = [
     title: 'The consultation and SOAP notes',
     minutes: 15,
     reviewed: true,
-    sources: [SOAP],
+    sources: [SOAP, SOAP_WIKI],
     sections: [
       {
         id: 'm18-l1-story',
@@ -89,7 +94,7 @@ export const MODULE_18_LESSONS: Lesson[] = [
     title: 'Testing movement: active, passive, resisted',
     minutes: 15,
     reviewed: true,
-    sources: [CYRIAX, HANCHARD],
+    sources: [CYRIAX, HANCHARD, CYRIAX_RELIABILITY, CYRIAX_ACCURACY],
     sections: [
       {
         id: 'm18-l2-three-tests',
@@ -111,7 +116,7 @@ export const MODULE_18_LESSONS: Lesson[] = [
           'Pain on resisted testing points to **contractile tissue** (muscle or tendon), because only contracting tissue is working hard while the joint stays still.',
           'Pain on active and passive movement in the same direction points to **inert tissue**, such as a ligament or the capsule, because it is stretched or squeezed either way.',
           'Pain on active movement in one direction and passive movement in the opposite direction points to contractile tissue: the muscle hurts when it works, and again when you stretch it.',
-          'A health warning: studies haven’t proved this system is valid, and how reliably different therapists agree is still debated. Use it as a guide alongside the client’s story, not as a final answer.',
+          'A health warning: studies of this system give mixed results. It did well for some shoulder problems and poorly for others, and different therapists testing the same person often don’t agree. Use it as a guide alongside the client’s story, not as a final answer.',
         ],
         picture: 'A hamstring that groans twice: once when the client bends the knee against your hand (working), and again when you lift the straight leg up (stretching, the opposite direction).',
         memoryAid: { title: 'Same way, ligament. Opposite way, muscle', text: 'Active and passive hurt the same way: suspect the ligament or capsule. Active one way, passive the other way: suspect the muscle. Resisted hurts: muscle again.' },
@@ -144,9 +149,9 @@ export const MODULE_18_LESSONS: Lesson[] = [
       {
         id: 'm18-q2-4',
         prompt: 'How certain is the Cyriax pattern system?',
-        options: ['It is proven and always right', 'It is a useful guide, but its validity hasn’t been proved', 'It has been banned', 'It only works on the knee'],
+        options: ['It is proven and always right', 'It is a useful guide, but studies give mixed results', 'It has been banned', 'It only works on the knee'],
         answer: 1,
-        explanation: 'A guide, not proof: studies haven’t shown it is valid, and reliability is debated. It isn’t always right, it hasn’t been banned, and it is used for many joints, including the shoulder.',
+        explanation: 'A guide, not proof: studies of its accuracy are mixed, and different therapists often don’t agree on the results. It isn’t always right, it hasn’t been banned, and it is used for many joints, including the shoulder.',
       },
     ],
   },
@@ -157,7 +162,7 @@ export const MODULE_18_LESSONS: Lesson[] = [
     title: 'Red flags: when to stop and refer',
     minutes: 15,
     reviewed: true,
-    sources: [RED_FLAGS, CANCER_FLAG, NIGHT_PAIN, CES, DVT],
+    sources: [RED_FLAGS, CANCER_FLAG, NIGHT_PAIN, CES, SCIATICA, DVT],
     sections: [
       {
         id: 'm18-l3-what',

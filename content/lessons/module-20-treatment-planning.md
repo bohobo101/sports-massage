@@ -12,7 +12,7 @@ Three lessons: setting goals with the client; timing before, after and between e
 
 ### Why goals come first
 
-A **treatment plan** starts with a goal. Goal setting points treatment towards a specific outcome, and it can lead to better recovery and happier clients.
+A **treatment plan** starts with a goal. Goal setting points treatment towards a specific outcome. It may help people feel better and more confident, though a large review rated that evidence as very low quality, and it couldn’t say whether goals speed up physical recovery.
 
 Goal setting is a negotiation between you and the client (and sometimes their family or coach). It isn’t something you decide for them.
 
@@ -80,7 +80,7 @@ One practical method builds a goal from up to four parts: the activity, any supp
 
    Why: The Plan sets out what happens next and what you’re aiming for. The goal may come from what the client says (Subjective), but it belongs in the plan. Objective is for your findings.
 
-Sources: [Physiopedia, Goal Setting in Rehabilitation](https://www.physio-pedia.com/Goal_Setting_in_Rehabilitation); [Physiopedia, SMART Goals](https://www.physio-pedia.com/SMART_Goals)
+Sources: [Physiopedia, Goal Setting in Rehabilitation](https://www.physio-pedia.com/Goal_Setting_in_Rehabilitation); [Physiopedia, SMART Goals](https://www.physio-pedia.com/SMART_Goals); [Levack and others, Goal setting for adults with acquired disability participating in rehabilitation, Cochrane review (PubMed 26189709)](https://pubmed.ncbi.nlm.nih.gov/26189709/); [Bovend’Eerdt and others, Writing SMART rehabilitation goals: a practical guide (PubMed 19237435)](https://pubmed.ncbi.nlm.nih.gov/19237435/); [Wikipedia, SOAP note](https://en.wikipedia.org/wiki/SOAP_note)
 
 ## Lesson 20.2: Timing: pre-event, post-event and between events (about 15 minutes)
 
@@ -230,4 +230,4 @@ This loop of assess, plan, treat and review is what turns a massage into a treat
 
    Why: Assess, plan, treat, review. Treating before assessing is the tempting shortcut, but you need the clues before you choose the route.
 
-Sources: [Physiopedia, Soft Tissue Healing](https://www.physio-pedia.com/Soft_Tissue_Healing); [Dubois and Esculier, Soft-tissue injuries simply need PEACE and LOVE, British Journal of Sports Medicine](https://bjsm.bmj.com/content/54/2/72.full)
+Sources: [Physiopedia, Soft Tissue Healing](https://www.physio-pedia.com/Soft_Tissue_Healing); [Dubois and Esculier, Soft-tissue injuries simply need PEACE and LOVE, British Journal of Sports Medicine](https://bjsm.bmj.com/content/54/2/72.full); [Treatment of Skeletal Muscle Injury: A Review (2012), ISRN Orthopedics](https://pmc.ncbi.nlm.nih.gov/articles/PMC4063193/)

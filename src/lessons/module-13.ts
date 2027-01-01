@@ -181,7 +181,7 @@ export const MODULE_13_LESSONS: Lesson[] = [
         heading: 'Iliopsoas: the knee lifter',
         paragraphs: [
           '**Iliopsoas** is two muscles, **psoas major** and **iliacus**, which join and attach by one tendon to the **lesser trochanter** of the femur. It is the strongest flexor of the hip.',
-          'Psoas major starts on the lower thoracic and lumbar vertebrae (T12 to L4). Iliacus starts inside the bowl of the ilium.',
+          'Psoas major starts on the last thoracic vertebra and all five lumbar vertebrae (T12 to L5). Iliacus starts inside the bowl of the ilium.',
           'Because psoas attaches to the spine, it also helps hold the natural curve of the lower back when standing, and can bend the trunk.',
         ],
         picture: 'Marching in a band, knees lifting high. Every knee lift is iliopsoas pulling the femur up from deep inside your belly and pelvis.',
@@ -200,7 +200,7 @@ export const MODULE_13_LESSONS: Lesson[] = [
           '**Gluteus maximus** is the biggest of the three and the main extensor of the hip: it drives the thigh backwards, as in climbing stairs or standing up from a squat.',
           '**Gluteus medius** and **gluteus minimus** sit underneath, on the side of the pelvis. They abduct the thigh (move it out to the side) and turn it inwards.',
           'Their most important job is keeping the pelvis level. When you stand on one leg, gluteus medius on that side stops the pelvis dropping on the other side. If it’s weak, the opposite hip drops with each step, called a **Trendelenburg gait**.',
-          '**Tensor fasciae latae** (**TFL**) sits at the front of the hip. Together with gluteus maximus it pulls on the **iliotibial (IT) band**, a long strip of tough fascia down the outside of the thigh to the tibia.',
+          '**Tensor fasciae latae** (**TFL**) sits at the front and outer side of the hip. Together with gluteus maximus it pulls on the **iliotibial (IT) band**, a long strip of tough fascia down the outside of the thigh to the tibia.',
         ],
         picture: 'A waiter carrying a tray of drinks while walking. Gluteus medius is the waiter’s steady hand, keeping the tray (your pelvis) level with every step. A weak hand and the drinks slide off the far side.',
         memoryAid: { title: 'Max pushes, Medius balances', text: 'Maximus is the maximum power for pushing back (stairs, squats). Medius sits in the middle of your side and keeps the tray level when you walk.' },
@@ -226,7 +226,7 @@ export const MODULE_13_LESSONS: Lesson[] = [
           yoga: 'The deep rotators help turn the front thigh out in Warrior 2. The adductors lengthen in Bound Angle pose and wide-legged folds.',
         },
         onTheCouch: 'Buttock pain that gets worse with sitting can come from piriformis irritating the sciatic nerve. Pins and needles, numbness or weakness down the leg are signs to stop and refer, as they need a medical check.',
-        simpler: 'Six small deep muscles under the glutes turn the thigh out. The biggest is piriformis, and the sciatic nerve runs just under it. The adductors on the inner thigh pull the legs together.',
+        simpler: 'Six small deep muscles under the glutes turn the thigh out. One of them is piriformis, and the sciatic nerve usually runs just under it. The adductors on the inner thigh pull the legs together.',
       },
     ],
     questions: [

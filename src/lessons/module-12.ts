@@ -9,6 +9,9 @@ const GIRDLE = { title: 'OpenStax Anatomy and Physiology, 8.1 The Pectoral Girdl
 const LIMB = { title: 'OpenStax Anatomy and Physiology, 8.2 Bones of the Upper Limb', url: 'https://openstax.org/books/anatomy-and-physiology/pages/8-2-bones-of-the-upper-limb' };
 const JOINTS = { title: 'OpenStax Anatomy and Physiology, 9.6 Anatomy of Selected Synovial Joints', url: 'https://openstax.org/books/anatomy-and-physiology/pages/9-6-anatomy-of-selected-synovial-joints' };
 const MUSCLES = { title: 'OpenStax Anatomy and Physiology, 11.5 Muscles of the Pectoral Girdle and Upper Limbs', url: 'https://openstax.org/books/anatomy-and-physiology/pages/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs' };
+const DISLOCATION = { title: 'OrthoInfo (American Academy of Orthopaedic Surgeons), Dislocated Shoulder', url: 'https://orthoinfo.aaos.org/en/diseases--conditions/dislocated-shoulder/' };
+const TENNIS_ELBOW = { title: 'NHS, Tennis elbow', url: 'https://www.nhs.uk/conditions/tennis-elbow/' };
+const GOLFERS_ELBOW = { title: 'OrthoInfo (American Academy of Orthopaedic Surgeons), Medial Epicondylitis (Golfer’s Elbow)', url: 'https://orthoinfo.aaos.org/en/diseases--conditions/medial-epicondylitis-golfers-elbow/' };
 
 export const MODULE_12_LESSONS: Lesson[] = [
   {
@@ -101,7 +104,7 @@ export const MODULE_12_LESSONS: Lesson[] = [
     title: 'The shoulder joint and rotator cuff',
     minutes: 15,
     reviewed: true,
-    sources: [JOINTS, MUSCLES],
+    sources: [JOINTS, MUSCLES, DISLOCATION],
     sections: [
       {
         id: 'm12-l2-joint',
@@ -109,7 +112,7 @@ export const MODULE_12_LESSONS: Lesson[] = [
         paragraphs: [
           'The shoulder joint proper is the **glenohumeral joint**: the ball-shaped head of the humerus sitting in the glenoid cavity of the scapula. It’s a **ball-and-socket joint** and has the largest range of movement of any joint in the body.',
           'That freedom costs stability. The socket is shallow, deepened a little by a lip of fibrocartilage called the **glenoid labrum**. The main support comes from the muscles crossing the joint, not from bone or ligaments.',
-          'Most shoulder dislocations happen downwards (inferiorly). Two **bursae**, the subacromial and subscapular bursae, help prevent friction.',
+          'Most shoulder dislocations happen forwards (anteriorly), often when the arm is raised away from the body. Two **bursae**, the subacromial and subscapular bursae, help prevent friction.',
         ],
         picture: 'A golf ball sitting on a tee. It can roll in any direction, which is brilliant for movement, but it would fall off in a breeze. The labrum is a little rubber ring round the tee, and the rotator cuff is a hand cupped round the ball holding it on.',
         memoryAid: { title: 'Golf ball on a tee', text: 'Big ball, small tee: lots of movement, little stability. Muscles, not bone, hold it on.' },
@@ -159,9 +162,9 @@ export const MODULE_12_LESSONS: Lesson[] = [
       {
         id: 'm12-q2-4',
         prompt: 'In which direction do most shoulder dislocations happen?',
-        options: ['Upwards', 'Downwards (inferiorly)', 'Backwards', 'They never dislocate'],
+        options: ['Upwards', 'Forwards (anteriorly)', 'Backwards', 'They never dislocate'],
         answer: 1,
-        explanation: 'Downwards (inferiorly), according to OpenStax. Upwards and backwards aren’t the usual direction, and “never” is wrong: the shoulder’s huge range of movement is exactly what makes it less stable.',
+        explanation: 'Forwards (anteriorly): the ball slides out of the front of the socket, often when the arm is raised away from the body. Upwards and backwards aren’t the usual direction, and “never” is wrong: the shoulder’s huge range of movement is exactly what makes it less stable.',
       },
       {
         id: 'm12-q2-5',
@@ -179,7 +182,7 @@ export const MODULE_12_LESSONS: Lesson[] = [
     title: 'Elbow, forearm, wrist and hand',
     minutes: 15,
     reviewed: true,
-    sources: [JOINTS, LIMB, MUSCLES],
+    sources: [JOINTS, LIMB, MUSCLES, TENNIS_ELBOW, GOLFERS_ELBOW],
     sections: [
       {
         id: 'm12-l3-elbow',

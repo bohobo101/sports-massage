@@ -11,12 +11,15 @@ const GUO = { title: 'Guo and others, Massage alleviates delayed onset muscle so
 const WILTSHIRE = { title: 'Wiltshire and others, Massage impairs postexercise muscle blood flow and “lactic acid” removal, Medicine and Science in Sports and Exercise (PubMed)', url: 'https://pubmed.ncbi.nlm.nih.gov/19997015/' };
 const DFM = { title: 'Physiopedia, Deep Friction Massage', url: 'https://www.physio-pedia.com/Deep_Friction_Massage' };
 const DFM_REVIEW = { title: 'Systematic review of deep friction massage for tendinopathy (PubMed 22234925)', url: 'https://pubmed.ncbi.nlm.nih.gov/22234925/' };
-const HK_STR = { title: 'Human Kinetics, How soft tissue release works (excerpt from Sanderson, Soft Tissue Release)', url: 'https://us.humankinetics.com/blogs/excerpt/how-soft-tissue-release-works' };
-const HK_STR_FACTORS = { title: 'Human Kinetics, Factors to consider for soft tissue release treatments', url: 'https://us.humankinetics.com/blogs/excerpt/factors-to-consider-for-soft-tissue-release-str-treatments' };
+const HK_STR = { title: 'Human Kinetics, How soft tissue release works (excerpt from Johnson, Soft Tissue and Trigger Point Release)', url: 'https://us.humankinetics.com/blogs/excerpt/how-soft-tissue-release-works' };
+const HK_STR_FACTORS = { title: 'Human Kinetics, Factors to consider for soft tissue release treatments (excerpt from Sanderson, Soft Tissue Release)', url: 'https://us.humankinetics.com/blogs/excerpt/factors-to-consider-for-soft-tissue-release-str-treatments' };
 const AJIMSHA = { title: 'Ajimsha and others, Effectiveness of myofascial release: systematic review of randomized controlled trials (PubMed)', url: 'https://pubmed.ncbi.nlm.nih.gov/25603749/' };
 const FRANKE = { title: 'Franke and others, Muscle energy technique for non-specific low back pain, Cochrane', url: 'https://www.cochrane.org/evidence/CD009852_muscle-energy-technique-met-non-specific-low-back-pain' };
 const WIKI_MET = { title: 'Wikipedia, Muscle energy technique', url: 'https://en.wikipedia.org/wiki/Muscle_energy_technique' };
 const HINDLE = { title: 'Hindle and others, Proprioceptive neuromuscular facilitation (PNF): its mechanisms and effects on range of motion and muscular function, Journal of Human Kinetics', url: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC3588663/' };
+
+const STROKES = { title: 'Comparing the effects of two Swedish massage techniques on the vital signs and anxiety of healthy women', url: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC4979265/' };
+const MASSAGE_BMJ = { title: 'Massage therapies, BMJ (open access copy)', url: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC1071543/' };
 
 export const MODULE_19_LESSONS: Lesson[] = [
   {
@@ -26,7 +29,7 @@ export const MODULE_19_LESSONS: Lesson[] = [
     title: 'The five classic strokes',
     minutes: 15,
     reviewed: true,
-    sources: [MASSAGE],
+    sources: [MASSAGE, STROKES, MASSAGE_BMJ],
     sections: [
       {
         id: 'm19-l1-glide-knead',
@@ -101,7 +104,7 @@ export const MODULE_19_LESSONS: Lesson[] = [
         paragraphs: [
           'A well-known review by Weerapong, Hume and Kolt sorted the proposed effects of massage into four groups.',
           '**Biomechanical**: pressure may make muscle more compliant (less stiff), increasing **range of motion**.',
-          '**Physiological**: pressure may increase blood flow, and rubbing may warm the muscle.',
+          '**Physiological**: pressure may increase blood flow, rubbing may warm the muscle, and changes in heart rate, blood pressure and stress hormones may bring on a relaxed state.',
           '**Neurological**: depending on the technique, massage may make the nerves to the muscle more or less excitable.',
           '**Psychological**: less anxiety and better mood, which help relaxation.',
           'The authors were honest: many of these mechanisms are proposed rather than proven, and there is little scientific data on massage improving performance.',

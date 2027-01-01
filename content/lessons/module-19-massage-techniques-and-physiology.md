@@ -80,7 +80,7 @@ Vibration is a rapid shaking or trembling of a body part, used for a short time.
 
    Why: Avoid friction on fresh or inflamed injuries, as you learned with PEACE in Module 16. A healthy calf or back can take friction, and following effleurage is the normal order, not a reason to avoid it.
 
-Sources: [Physiopedia, Massage](https://www.physio-pedia.com/Massage)
+Sources: [Physiopedia, Massage](https://www.physio-pedia.com/Massage); [Comparing the effects of two Swedish massage techniques on the vital signs and anxiety of healthy women](https://pmc.ncbi.nlm.nih.gov/articles/PMC4979265/); [Massage therapies, BMJ (open access copy)](https://pmc.ncbi.nlm.nih.gov/articles/PMC1071543/)
 
 ## Lesson 19.2: What massage does to the body (about 15 minutes)
 
@@ -90,7 +90,7 @@ A well-known review by Weerapong, Hume and Kolt sorted the proposed effects of m
 
 **Biomechanical**: pressure may make muscle more compliant (less stiff), increasing **range of motion**.
 
-**Physiological**: pressure may increase blood flow, and rubbing may warm the muscle.
+**Physiological**: pressure may increase blood flow, rubbing may warm the muscle, and changes in heart rate, blood pressure and stress hormones may bring on a relaxed state.
 
 **Neurological**: depending on the technique, massage may make the nerves to the muscle more or less excitable.
 
@@ -312,4 +312,4 @@ Be honest about the science. A Cochrane review found no convincing evidence that
 
    Why: A review found PNF before exercise reduced muscle performance, but not when done after. Massage and stretching don’t flush lactate (lesson 19.3), and PNF needs neither cold muscles nor friction first.
 
-Sources: [Human Kinetics, How soft tissue release works (excerpt from Sanderson, Soft Tissue Release)](https://us.humankinetics.com/blogs/excerpt/how-soft-tissue-release-works); [Human Kinetics, Factors to consider for soft tissue release treatments](https://us.humankinetics.com/blogs/excerpt/factors-to-consider-for-soft-tissue-release-str-treatments); [Ajimsha and others, Effectiveness of myofascial release: systematic review of randomized controlled trials (PubMed)](https://pubmed.ncbi.nlm.nih.gov/25603749/); [Franke and others, Muscle energy technique for non-specific low back pain, Cochrane](https://www.cochrane.org/evidence/CD009852_muscle-energy-technique-met-non-specific-low-back-pain); [Wikipedia, Muscle energy technique](https://en.wikipedia.org/wiki/Muscle_energy_technique); [Hindle and others, Proprioceptive neuromuscular facilitation (PNF): its mechanisms and effects on range of motion and muscular function, Journal of Human Kinetics](https://pmc.ncbi.nlm.nih.gov/articles/PMC3588663/)
+Sources: [Human Kinetics, How soft tissue release works (excerpt from Johnson, Soft Tissue and Trigger Point Release)](https://us.humankinetics.com/blogs/excerpt/how-soft-tissue-release-works); [Human Kinetics, Factors to consider for soft tissue release treatments (excerpt from Sanderson, Soft Tissue Release)](https://us.humankinetics.com/blogs/excerpt/factors-to-consider-for-soft-tissue-release-str-treatments); [Ajimsha and others, Effectiveness of myofascial release: systematic review of randomized controlled trials (PubMed)](https://pubmed.ncbi.nlm.nih.gov/25603749/); [Franke and others, Muscle energy technique for non-specific low back pain, Cochrane](https://www.cochrane.org/evidence/CD009852_muscle-energy-technique-met-non-specific-low-back-pain); [Wikipedia, Muscle energy technique](https://en.wikipedia.org/wiki/Muscle_energy_technique); [Hindle and others, Proprioceptive neuromuscular facilitation (PNF): its mechanisms and effects on range of motion and muscular function, Journal of Human Kinetics](https://pmc.ncbi.nlm.nih.gov/articles/PMC3588663/)

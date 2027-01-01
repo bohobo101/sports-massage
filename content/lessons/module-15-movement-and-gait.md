@@ -28,7 +28,7 @@ Three lessons: posture; the walking cycle; running, and muscle patterns. Each id
 
 One common way to check standing posture from the side is a **plumb line**: an imaginary vertical line.
 
-In the standard model, the line passes through the earlobe, the tip of the shoulder (**acromion**), the **greater trochanter** of the hip, just past the outer side of the knee, and the **lateral malleolus** of the ankle.
+In the standard model, the line passes through the earlobe, the tip of the shoulder (**acromion**), the **greater trochanter** of the hip, just in front of the middle of the knee, and the **lateral malleolus** of the ankle.
 
 This ideal is a reference point, not a rule. Physiopedia notes that the standard is debated, and almost nobody lines up perfectly.
 
@@ -46,9 +46,9 @@ This ideal is a reference point, not a rule. Physiopedia notes that the standard
 
 Kyphosis: an exaggerated rounding of the upper back. Lordosis: an exaggerated inward curve of the lower back, with the pelvis tipped forwards (**anterior tilt**).
 
-Flat back: the lower back curve is flattened and the pelvis tips backwards (**posterior tilt**). **Sway back**: the pelvis tips backwards and the hips and knees push back into **hyperextension**.
+Flat back: the lower back curve is flattened and the pelvis sits level or tips backwards (**posterior tilt**). **Sway back**: the hips and pelvis shift forwards and the upper body leans back behind them.
 
-The honest bit: research on whether posture causes pain is unclear and inconsistent. Some weak links exist, such as forward head posture with neck pain, but a posture is not a diagnosis.
+The honest bit: research on whether posture causes pain is unclear and inconsistent. Some weak links exist, such as forward head posture with neck pain in adults, but a posture is not a diagnosis.
 
 **Picture this.** A line-up of characters at a bus stop: a tortoise poking its head forward (forward head), a typist hunched over a keyboard (kyphosis), a duck sticking its bottom out (lordosis), a stiff ironing board (flat back) and a teenager slouching with their hips pushed forward (sway back).
 
@@ -76,7 +76,7 @@ The honest bit: research on whether posture causes pain is unclear and inconsist
    - C. Lordosis (right answer)
    - D. Kyphosis
 
-   Why: Lordosis, the duck’s bottom. Flat back and sway back both have the pelvis tipped backwards, the opposite. Kyphosis is rounding of the upper back.
+   Why: Lordosis, the duck’s bottom. Flat back and sway back don’t have the extra forward tip: the pelvis is level, or tipped back a little. Kyphosis is rounding of the upper back.
 
 3. What does the research say about posture and pain?
 
@@ -96,7 +96,7 @@ The honest bit: research on whether posture causes pain is unclear and inconsist
 
    Why: Dynamic posture, staying balanced while you move. Static posture is holding still. Kyphosis and flat back are posture types, not kinds of balance.
 
-Sources: [Physiopedia, Posture](https://www.physio-pedia.com/Posture)
+Sources: [Physiopedia, Posture](https://www.physio-pedia.com/Posture); [Czaprowski and others (2018), Non-structural misalignments of body posture in the sagittal plane, Scoliosis and Spinal Disorders](https://pmc.ncbi.nlm.nih.gov/articles/PMC5836359/); [Mahmoud and others (2019), The Relationship Between Forward Head Posture and Neck Pain, Current Reviews in Musculoskeletal Medicine](https://pmc.ncbi.nlm.nih.gov/articles/PMC6942109/)
 
 ## Lesson 15.2: The walking cycle (about 15 minutes)
 
@@ -166,7 +166,7 @@ This is the waiter’s tray from Module 13. If gluteus medius is weak, the oppos
    - C. Mid-stance, heel strike, toe off, foot flat, heel off
    - D. Foot flat, heel strike, heel off, mid-stance, toe off
 
-   Why: Heel hits, foot flats, middle stands, heel lifts, toe leaves. Toe leaves first is the same list backwards, and the others are jumbled.
+   Why: Heel hits, foot flats, middle stands, heel lifts, toe leaves. The other three are the same moments in a jumbled order.
 
 3. What do the dorsiflexors do at heel strike?
 
@@ -186,7 +186,7 @@ This is the waiter’s tray from Module 13. If gluteus medius is weak, the oppos
 
    Why: About 20%, two double-support moments of 10% each. 60% is stance for one leg and 40% is swing. “None” is running, coming up in the next lesson.
 
-Sources: [Physiopedia, The Gait Cycle](https://www.physio-pedia.com/The_Gait_Cycle); [Physiopedia, Gluteus Medius](https://www.physio-pedia.com/Gluteus_Medius)
+Sources: [Physiopedia, The Gait Cycle](https://www.physio-pedia.com/The_Gait_Cycle); [Physiopedia, Gluteus Medius](https://www.physio-pedia.com/Gluteus_Medius); [Step-by-step insight into gait analysis (2025), Knee Surgery, Sports Traumatology, Arthroscopy](https://pmc.ncbi.nlm.nih.gov/articles/PMC13418446/); [Natarajan and others (2022), Analysing gait patterns in degenerative lumbar spine diseases, Journal of Spine Surgery](https://pmc.ncbi.nlm.nih.gov/articles/PMC8990405/); [Optimizing Hip Abductor Strengthening for Lower Extremity Rehabilitation (2025), Journal of Functional Morphology and Kinesiology](https://pmc.ncbi.nlm.nih.gov/articles/PMC12372021/)
 
 ## Lesson 15.3: Running, and muscle patterns (about 15 minutes)
 
@@ -264,4 +264,4 @@ These are not medical diagnoses, and the research does not fully support them. T
 
    Why: As a way to organise what you notice. It isn’t a medical diagnosis and the evidence is incomplete, so don’t present it as one. It can still be useful, so ignoring it completely throws away a handy tool, and it isn’t specific to runners.
 
-Sources: [Physiopedia, Running Biomechanics](https://www.physio-pedia.com/Running_Biomechanics); [Physiopedia, Posture](https://www.physio-pedia.com/Posture); [Physiopedia, Upper-Crossed Syndrome](https://www.physio-pedia.com/Upper-Crossed_Syndrome)
+Sources: [Physiopedia, Running Biomechanics](https://www.physio-pedia.com/Running_Biomechanics); [Physiopedia, Posture](https://www.physio-pedia.com/Posture); [Physiopedia, Upper-Crossed Syndrome](https://www.physio-pedia.com/Upper-Crossed_Syndrome); [OpenStax Anatomy and Physiology, 8.4 Bones of the Lower Limb](https://openstax.org/books/anatomy-and-physiology/pages/8-4-bones-of-the-lower-limb); [Muscle contributions to propulsion and support during running (2010), Journal of Biomechanics](https://pmc.ncbi.nlm.nih.gov/articles/PMC2973845/); [Chaudhuri and others (2023), Physiotherapeutic Interventions for Upper Cross Syndrome, Cureus](https://pmc.ncbi.nlm.nih.gov/articles/PMC10583860/); [NASM-based corrective exercises in women with lower cross syndrome (2026), PLOS One](https://pmc.ncbi.nlm.nih.gov/articles/PMC12959714/)

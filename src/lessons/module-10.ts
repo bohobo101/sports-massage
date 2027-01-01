@@ -7,10 +7,13 @@ import type { Lesson } from './types';
  */
 const SKIN_LAYERS = { title: 'OpenStax Anatomy and Physiology, 5.1 Layers of the Skin', url: 'https://openstax.org/books/anatomy-and-physiology/pages/5-1-layers-of-the-skin' };
 const SKIN_JOBS = { title: 'OpenStax Anatomy and Physiology, 5.3 Functions of the Integumentary System', url: 'https://openstax.org/books/anatomy-and-physiology/pages/5-3-functions-of-the-integumentary-system' };
+const EPITHELIUM = { title: 'OpenStax Anatomy and Physiology, 4.2 Epithelial Tissue', url: 'https://openstax.org/books/anatomy-and-physiology/pages/4-2-epithelial-tissue' };
+const SENSES = { title: 'OpenStax Anatomy and Physiology, 14.1 Sensory Perception', url: 'https://openstax.org/books/anatomy-and-physiology/pages/14-1-sensory-perception' };
 const KENHUB_FASCIA = { title: 'Kenhub, Fascia', url: 'https://www.kenhub.com/en/library/anatomy/fascia' };
 const RADIOPAEDIA_FASCIA = { title: 'Radiopaedia, Fascia', url: 'https://radiopaedia.org/articles/fascia' };
 const PRATT = { title: 'Pratt (2021), Hyaluronan and the Fascial Frontier, International Journal of Molecular Sciences 22(13): 6845', url: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC8269293' };
 const FEDE = { title: 'Fede and others (2018), Quantification of hyaluronan in human fasciae, Journal of Anatomy 233(4): 552 to 556', url: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC6131966' };
+const DEEP_FASCIA = { title: 'Fede and others (2021), A Closer Look at the Cellular and Molecular Components of the Deep/Muscular Fasciae, International Journal of Molecular Sciences', url: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC7866861/' };
 
 export const MODULE_10_LESSONS: Lesson[] = [
   {
@@ -20,7 +23,7 @@ export const MODULE_10_LESSONS: Lesson[] = [
     title: 'The layers of the skin',
     minutes: 15,
     reviewed: true,
-    sources: [SKIN_LAYERS],
+    sources: [SKIN_LAYERS, EPITHELIUM],
     sections: [
       {
         id: 'm10-l1-three',
@@ -46,7 +49,7 @@ export const MODULE_10_LESSONS: Lesson[] = [
         ],
         picture: 'An escalator in a shopping centre. Brand new cells step on at the bottom floor (basale). As they ride up they put on heavier and heavier keratin armour, and by the top floor (corneum) they have fallen asleep in their armour and get brushed off the end.',
         memoryAid: { title: 'Come, Let’s Get Sun Burnt', text: 'Corneum, Lucidum, Granulosum, Spinosum, Basale: surface to deep. Lucidum only turns up on palms and soles, like a guest who only comes to the hands-and-feet party.' },
-        onTheCouch: 'The skin flakes on your towel after a session are stratum corneum cells: dead, keratin-filled and ready to come off. And because the epidermis has no blood vessels, a tiny scrape that doesn’t bleed has only touched the epidermis.',
+        onTheCouch: 'The skin flakes on your towel after a session are stratum corneum cells: dead, keratin-filled and ready to come off. And because the epidermis has no blood vessels, a tiny scrape that doesn’t bleed has probably only touched the epidermis.',
         simpler: 'The top layer of skin has no blood vessels. New cells are made at the bottom and move up, toughening with keratin and dying as they go. The dead top layer is replaced about every 4 weeks. Palms and soles have one extra layer.',
       },
       {
@@ -83,7 +86,7 @@ export const MODULE_10_LESSONS: Lesson[] = [
         prompt: 'A client grazes their knee and it doesn’t bleed. Which layer has probably been damaged?',
         options: ['Only the epidermis', 'The reticular dermis', 'The hypodermis', 'The deep fascia'],
         answer: 0,
-        explanation: 'Only the epidermis, because it has no blood vessels. The dermis, hypodermis and fascia all have a blood supply, so damage reaching any of them would usually bleed.',
+        explanation: 'Only the epidermis, because it has no blood vessels. The dermis and hypodermis both have a good blood supply, so damage that deep would usually bleed.',
       },
       {
         id: 'm10-q1-4',
@@ -108,7 +111,7 @@ export const MODULE_10_LESSONS: Lesson[] = [
     title: 'What skin feels and does',
     minutes: 15,
     reviewed: true,
-    sources: [SKIN_JOBS, SKIN_LAYERS],
+    sources: [SKIN_JOBS, SKIN_LAYERS, SENSES],
     sections: [
       {
         id: 'm10-l2-touch',
@@ -120,7 +123,7 @@ export const MODULE_10_LESSONS: Lesson[] = [
           '**Merkel cells** sit in the stratum basale, the deepest layer of the epidermis, and are touch receptors too. Hair follicles also have nerve endings around their base that sense the hair being moved, and pain and temperature receptors are spread throughout the skin.',
         ],
         picture: 'A three-piece band in your client’s skin. Meissner is the light-fingered harpist near the top who notices the softest brush. Pacinian is the bass player down in the basement who only feels the buzz of vibration. Merkel is the drummer sitting right at the bottom of the epidermis keeping touch time.',
-        memoryAid: { title: 'Meissner is mild, Pacinian is percussion', text: 'Meissner: mild, light touch, near the top. Pacinian: pulsing vibration and deep pressure, down deep. Merkel marks the spot: steady touch, at the base of the epidermis.' },
+        memoryAid: { title: 'Meissner is mild, Pacinian is percussion', text: 'Meissner: mild, light touch, near the top. Pacinian: pulsing vibration and deep pressure, down deep. Merkel marks the spot: touch, at the base of the epidermis.' },
         onTheCouch: 'A feather-light first stroke still gets noticed, thanks to Meissner corpuscles, which is why a calm, confident first touch matters so much. Vibration techniques are talking mainly to the Pacinian corpuscles further down.',
         simpler: 'Skin has touch receptors. Meissner corpuscles near the surface feel light touch. Pacinian corpuscles deeper down feel vibration. Merkel cells at the bottom of the epidermis feel touch too.',
       },
@@ -171,7 +174,7 @@ export const MODULE_10_LESSONS: Lesson[] = [
         prompt: 'Why does skin go red during exercise?',
         options: ['Dermal arterioles widen to release heat', 'The epidermis gets thicker', 'Melanin is released', 'Arterioles narrow to save heat'],
         answer: 0,
-        explanation: 'Dermal arterioles widen so more warm blood comes to the surface: red to shed. Arterioles narrowing is the opposite, keeping heat in, which makes skin pale. The epidermis doesn’t thicken in a workout, and melanin is brown pigment for sun protection.',
+        explanation: 'Dermal arterioles widen so more warm blood comes to the surface: red to shed. Arterioles narrowing is the opposite, keeping heat in, which makes skin pale. The epidermis doesn’t thicken in a workout, and melanin is a pigment that protects against UV light.',
       },
       {
         id: 'm10-q2-4',
@@ -196,7 +199,7 @@ export const MODULE_10_LESSONS: Lesson[] = [
     title: 'Fascia and tissue glide',
     minutes: 20,
     reviewed: true,
-    sources: [KENHUB_FASCIA, RADIOPAEDIA_FASCIA, PRATT, FEDE, SKIN_LAYERS],
+    sources: [KENHUB_FASCIA, RADIOPAEDIA_FASCIA, PRATT, FEDE, DEEP_FASCIA, SKIN_LAYERS],
     sections: [
       {
         id: 'm10-l3-what',
@@ -216,7 +219,7 @@ export const MODULE_10_LESSONS: Lesson[] = [
         id: 'm10-l3-glide',
         heading: 'Tissue glide: why layers slide',
         paragraphs: [
-          'Healthy tissues need to slide over each other when you move. Deep fascia is built in 2 to 3 layers of collagen fibres, each layer running at a different angle, with a very thin layer of loose connective tissue between them so they can slide.',
+          'Healthy tissues need to slide over each other when you move. Deep fascia is built in 2 to 3 layers of collagen fibres, and the fibres in neighbouring layers may run in different directions, with a very thin layer of loose connective tissue between them so they can slide.',
           'A slippery substance called **hyaluronan** (also called hyaluronic acid) sits between the deep fascia and the muscle, and in the loose tissue between the fascial layers. It acts as a lubricant so the layers can glide.',
           'Movement helps the body make and recycle hyaluronan. One theory is that when a body part is kept still for a long time, the hyaluronan gets thicker and stickier and the layers glide less well, which researchers call **densification**.',
           'Researchers have suggested that massage and warmth might help loosen sticky hyaluronan, but this is still a theory. The honest answer for a client is that we don’t know for certain yet.',
