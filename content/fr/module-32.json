@@ -227,7 +227,7 @@
           "paragraphs": [
             "Le mal de dos est très fréquent et s’améliore en général en quelques semaines. Il n’a souvent aucune cause unique et claire. Le traitement du NHS peut comprendre l’exercice et la **thérapie manuelle**, où une personne formée masse et mobilise les muscles et les articulations.",
             "Suggérez un médecin généraliste lorsque la douleur ne s’est pas améliorée après quelques semaines, qu’elle est pire la nuit ou après le repos, qu’elle se situe entre les omoplates, qu’elle s’accompagne d’un changement de forme ou d’une perte de poids inexpliquée, ou qu’elle est pire à la toux ou aux éternuements.",
-            "Orientez la personne vers une aide urgente le jour même si elle a de la fièvre ou se sent malade. Appelez le 15 ou rendez-vous aux urgences pour une faiblesse, des fourmillements ou un engourdissement des deux jambes, une perte de sensibilité autour des organes génitaux ou de l’anus, des troubles nouveaux de la vessie ou de l’intestin, une douleur thoracique, ou une douleur après un accident grave."
+            "Orientez la personne vers une aide urgente le jour même si elle a de la fièvre ou se sent malade. $1 le numéro d’urgence de votre pays ou rendez-vous aux urgences pour une faiblesse, des fourmillements ou un engourdissement des deux jambes, une perte de sensibilité autour des organes génitaux ou de l’anus, des troubles nouveaux de la vessie ou de l’intestin, une douleur thoracique, ou une douleur après un accident grave."
           ],
           "picture": "Un feu de signalisation. Le vert est une douleur ordinaire qui s’apaise. L’orange est un médecin généraliste. Le rouge concerne les deux jambes, l’engourdissement de la selle, la vessie ou l’intestin.",
           "memoryAid": {
@@ -281,7 +281,7 @@
             "Arrêter, et le diriger vers une aide d’urgence",
             "Étirer les ischio-jambiers"
           ],
-          "explanation": "Une faiblesse des deux jambes avec des troubles de la vessie peut signifier une pression sur les nerfs à la base de la colonne. C’est une situation d’urgence, avec appel au 15 ou passage aux urgences."
+          "explanation": "Une faiblesse des deux jambes avec des troubles de la vessie peut signifier une pression sur les nerfs à la base de la colonne. C’est une situation d’urgence, avec appel au numéro d’urgence de votre pays ou passage aux urgences."
         }
       ]
     },

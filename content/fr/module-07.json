@@ -237,16 +237,16 @@
           "paragraphs": [
             "Une **thrombose veineuse profonde** (**TVP**) est un caillot sanguin dans une veine, en général de la jambe. Le NHS précise qu’elle peut être dangereuse et qu’elle nécessite une aide médicale rapide.",
             "Signes, en général dans une seule jambe : douleur pulsatile du mollet ou de la cuisse, gonflement, peau rouge, bleue ou assombrie autour de la zone douloureuse, et veines gonflées.",
-            "Le vrai danger est qu’un caillot migre vers les poumons (une **embolie pulmonaire**). Les symptômes d’une TVP associés à un essoufflement ou à une douleur thoracique imposent d’appeler le 999 ou de se rendre aux urgences.",
+            "Le vrai danger est qu’un caillot migre vers les poumons (une **embolie pulmonaire**). Les symptômes d’une TVP associés à un essoufflement ou à une douleur thoracique imposent d’appel$1 le numéro d’urgence de votre pays ou de se rendre aux urgences.",
             "Le risque augmente avec des facteurs comme l’âge de plus de 60 ans, le tabagisme, une TVP antérieure, une chirurgie récente ou un séjour à l’hôpital, les trajets longs de plus de 4 heures, la grossesse et certains médicaments hormonaux."
           ],
           "picture": "Un embouteillage dans le tunnel profond sous le mollet. Si une voiture se détache et file jusqu’au carrefour des poumons, tout le système s’arrête. C’est pourquoi le tunnel porte un signal d’alarme.",
           "memoryAid": {
             "title": "Une jambe chaude et gonflée ? Pas sur ma table",
-            "text": "Une jambe, qui pulse, gonflée, décolorée : pensez à une TVP. Plus essoufflement ou douleur thoracique : 999."
+            "text": "Une jambe, qui pulse, gonflée, décolorée : pensez à une TVP. Plus essoufflement ou douleur thoracique : appelez le numéro d’urgence de votre pays."
           },
-          "onTheCouch": "Un client de retour d’un long vol avec un mollet douloureux et gonflé doit consulter un médecin, pas venir sur votre table. Ne « masser » jamais un caillot suspecté. S’il a aussi du mal à respirer ou une douleur thoracique, appelez le 999.",
-          "simpler": "Une TVP est un caillot sanguin dans une veine profonde, en général de la jambe. Les signes sont douleur, gonflement et changement de couleur dans une seule jambe. Elle demande une aide médicale urgente, et si la personne a du mal à respirer ou une douleur thoracique, appelez le 999."
+          "onTheCouch": "Un client de retour d’un long vol avec un mollet douloureux et gonflé doit consulter un médecin, pas venir sur votre table. Ne « masser » jamais un caillot suspecté. S’il a aussi du mal à respirer ou une douleur thoracique, appel$1 le numéro d’urgence de votre pays.",
+          "simpler": "Une TVP est un caillot sanguin dans une veine profonde, en général de la jambe. Les signes sont douleur, gonflement et changement de couleur dans une seule jambe. Elle demande une aide médicale urgente, et si la personne a du mal à respirer ou une douleur thoracique, appel$1 le numéro d’urgence de votre pays."
         }
       ],
       "questions": [
@@ -289,10 +289,10 @@
           "options": [
             "Vous massez le mollet pour réduire le gonflement",
             "Vous étirez doucement le mollet",
-            "Vous appelez le 999",
+            "Vous appel$1 le numéro d’urgence de votre pays",
             "Vous lui demandez de se reposer et de revenir demain"
           ],
-          "explanation": "Vous appelez le 999. Le NHS précise que les symptômes d’une TVP associés à un essoufflement ou à une douleur thoracique peuvent signifier qu’un caillot a atteint les poumons. Masser, étirer ou attendre retardent tous les soins d’urgence."
+          "explanation": "Vous appel$1 le numéro d’urgence de votre pays. Le NHS précise que les symptômes d’une TVP associés à un essoufflement ou à une douleur thoracique peuvent signifier qu’un caillot a atteint les poumons. Masser, étirer ou attendre retardent tous les soins d’urgence."
         }
       ]
     }

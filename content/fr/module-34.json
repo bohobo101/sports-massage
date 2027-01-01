@@ -164,7 +164,7 @@
             "Le soutenir dans sa position et orienter vers une aide médicale urgente",
             "Lui demander de sauter dessus"
           ],
-          "explanation": "Forcer un genou bloqué peut causer davantage de dégâts. Ne pas pouvoir plier ni tendre la jambe est une raison de consulter en urgence, ou d’appeler le NHS 111."
+          "explanation": "Forcer un genou bloqué peut causer davantage de dégâts. Ne pas pouvoir plier ni tendre la jambe est une raison de consulter en urgence, ou d’$1 votre ligne locale de conseil santé non urgent."
         }
       ]
     },
@@ -306,8 +306,8 @@
           "heading": "Élongation, phlébite ou syndrome des loges",
           "paragraphs": [
             "Une **phlébite** (thrombose veineuse profonde) est un caillot sanguin dans une veine profonde, en général de la jambe. Elle provoque une douleur pulsatile et un gonflement d’une jambe, une peau rouge, bleue ou plus foncée que d’habitude, et des veines gonflées. Le changement de couleur est plus difficile à voir sur une peau brune ou noire. Ne massez jamais une phlébite possible, car un caillot peut migrer vers les poumons.",
-            "Une personne qui présente des signes de phlébite a besoin d’un rendez-vous urgent chez un médecin généraliste, ou d’appeler le NHS 111. Si elle a aussi un essoufflement ou une douleur thoracique, appelez le 15.",
-            "Le **syndrome des loges aigu** est une douleur intense après une blessure, aggravée par l’étirement, dans un muscle tendu et gonflé. C’est une urgence : appelez le 15. La forme **chronique** survient à un moment similaire de chaque course, et disparaît au repos. Elle nécessite un médecin généraliste.",
+            "Une personne qui présente des signes de phlébite a besoin d’un rendez-vous urgent chez un médecin généraliste, ou d’$1 votre ligne locale de conseil santé non urgent. Si elle a aussi un essoufflement ou une douleur thoracique, $1 le numéro d’urgence de votre pays.",
+            "Le **syndrome des loges aigu** est une douleur intense après une blessure, aggravée par l’étirement, dans un muscle tendu et gonflé. C’est une urgence : $1 le numéro d’urgence de votre pays. La forme **chronique** survient à un moment similaire de chaque course, et disparaît au repos. Elle nécessite un médecin généraliste.",
             "Posez-vous quatre questions. Y a-t-il eu un moment de blessure précis ? Une jambe est-elle gonflée ? Y a-t-il eu un long voyage, une opération, un alitement, une grossesse, un traitement hormonal ou un cancer ? La douleur n’apparaît-elle qu’à l’effort ?"
           ],
           "picture": "Trois personnes qui arrivent en boitant à votre cabinet. L’une a entendu un claquement, une autre sort d’un long vol, et la troisième va bien jusqu’au troisième kilomètre.",
@@ -340,7 +340,7 @@
             "Le fixer pour le lendemain",
             "Ne pas masser, et lui dire de demander un avis médical urgent"
           ],
-          "explanation": "Ce sont des signes d’une phlébite possible. Un caillot peut migrer vers les poumons : un rendez-vous urgent chez le médecin généraliste ou l’appel au NHS 111 est nécessaire, et le 15 en cas d’essoufflement ou de douleur thoracique."
+          "explanation": "Ce sont des signes d’une phlébite possible. Un caillot peut migrer vers les poumons : un rendez-vous urgent chez le médecin généraliste ou l’appel à votre ligne locale de conseil santé non urgent est nécessaire, et le numéro d’urgence de votre pays en cas d’essoufflement ou de douleur thoracique."
         },
         {
           "id": "m34-q4-3",

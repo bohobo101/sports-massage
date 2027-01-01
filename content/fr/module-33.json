@@ -278,7 +278,7 @@
           "paragraphs": [
             "Les muscles sont regroupés dans des loges entourées d’un fascia résistant qui s’étire à peine. Si la pression monte à l’intérieur, la circulation sanguine baisse. C’est le **syndrome des loges**. Il est plus fréquent à la jambe, mais l’avant-bras peut aussi être touché.",
             "La forme **chronique** survient à l’effort et disparaît au repos. Votre cours décrit un avant-bras « gonflé » chez les personnes qui serrent fort pendant de longues périodes, avec un tissu tendu et ferme, et parfois des doigts engourdis.",
-            "La forme **aiguë** suit une blessure, ou un bandage ou un plâtre trop serré. La douleur est bien plus forte qu’on ne l’attendrait, et pire encore lorsque le muscle est étiré. C’est une urgence : appelez le 15 ou rendez-vous aux urgences."
+            "La forme **aiguë** suit une blessure, ou un bandage ou un plâtre trop serré. La douleur est bien plus forte qu’on ne l’attendrait, et pire encore lorsque le muscle est étiré. C’est une urgence : $1 le numéro d’urgence de votre pays ou rendez-vous aux urgences."
           ],
           "picture": "Un boudin qui gonfle à l’intérieur d’une peau qui ne se détend pas.",
           "memoryAid": {
@@ -286,13 +286,13 @@
             "text": "Si la douleur est bien plus grande que la blessure, demandez de l’aide maintenant."
           },
           "onTheCouch": "Ne massez jamais un membre très tendu et très douloureux. Pour la forme liée à l’effort, suggérez un médecin généraliste, et souvenez-vous de vos propres avant-bras : les thérapeutes serrent pour gagner leur vie.",
-          "simpler": "Un gonflement dans un espace serré coupe la circulation. Si cela survient brusquement avec une douleur terrible, appelez le 15. Si cela n’arrive qu’à l’effort, consultez un médecin généraliste."
+          "simpler": "Un gonflement dans un espace serré coupe la circulation. Si cela survient brusquement avec une douleur terrible, $1 le numéro d’urgence de votre pays. Si cela n’arrive qu’à l’effort, consultez un médecin généraliste."
         },
         {
           "id": "m33-l4-fingers",
           "heading": "Blessures des doigts",
           "paragraphs": [
-            "Un **doigt entorsé** est douloureux, gonflé, ecchymosé, et difficile à bouger ou à serrer. Une douleur vive soudaine avec un craquement peut signifier un **doigt cassé**. Ne cherchez pas à savoir lequel c’est en tirant dessus. Appelez le NHS 111 si une fracture est possible.",
+            "Un **doigt entorsé** est douloureux, gonflé, ecchymosé, et difficile à bouger ou à serrer. Une douleur vive soudaine avec un craquement peut signifier un **doigt cassé**. Ne cherchez pas à savoir lequel c’est en tirant dessus. $1 votre ligne locale de conseil santé non urgent si une fracture est possible.",
             "Dans le **doigt en marteau**, un coup sur le bout du doigt déchire le tendon qui le redresse. Le bout pend, et la personne peut le relever avec l’autre main, mais pas toute seule. Il nécessite une attelle, idéalement un traitement dans la semaine. Sans cela, le doigt peut rester raide ou déformé.",
             "Pour une entorse simple, les premiers soins sont le repos, une poche de glace enveloppée pendant 20 minutes au plus, et le retrait des bagues. Après quelques jours, un mouvement doux aide à éviter la raideur."
           ],

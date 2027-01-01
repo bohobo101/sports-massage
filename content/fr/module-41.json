@@ -254,7 +254,7 @@
             "Une élongation musculaire, donc des frictions",
             "Un coup de soleil, donc travailler légèrement"
           ],
-          "explanation": "Le fait que ce soit d’un seul côté est l’indice. Le NHS conseille de consulter un pharmacien ou le 111 dès que possible."
+          "explanation": "Le fait que ce soit d’un seul côté est l’indice. Le NHS conseille de consulter un pharmacien ou votre ligne locale de conseil santé non urgent dès que possible."
         },
         {
           "id": "m41-q3-4",
@@ -336,7 +336,7 @@
             "Une contre-indication absolue",
             "Une contre-indication locale",
             "Pas un problème, donc appuyez dessus",
-            "Une raison d’appeler le 15"
+            "Une raison d’$1 le numéro d’urgence de votre pays"
           ],
           "explanation": "Laissez l’hématome tranquille et travaillez ailleurs. Ce serait différent s’il fait beaucoup de bleus sans raison connue, ce qui demande l’avis d’un médecin."
         },
@@ -400,12 +400,12 @@
         },
         {
           "id": "m41-l5-emergency",
-          "heading": "Quand appeler le 15",
+          "heading": "Quand $1 le numéro d’urgence de votre pays",
           "paragraphs": [
-            "**AVC** : pensez **FAST**. **F**ace qui s’affaisse, **A**rm (bras) faible, **S**peech (parole) qui traîne, **T**ime (temps) : appelez le 15. Appelez même si cela passe.",
+            "**AVC** : pensez **FAST**. **F**ace qui s’affaisse, **A**rm (bras) faible, **S**peech (parole) qui traîne, **T**ime (temps) : $1 le numéro d’urgence de votre pays. Appelez même si cela passe.",
             "**Crise cardiaque** : douleur dans la poitrine qui ne s’arrête pas, qui peut se propager au bras, au cou, à la mâchoire ou au dos, avec sueurs, nausées ou essoufflement.",
             "**Embolie pulmonaire** : essoufflement soudain ou douleur dans la poitrine, peut-être avec une jambe gonflée.",
-            "Arrêtez, appelez le 15, restez avec la personne, et déverrouillez la porte pour les secours. Ne la laissez pas conduire.",
+            "Arrêtez, $1 le numéro d’urgence de votre pays, restez avec la personne, et déverrouillez la porte pour les secours. Ne la laissez pas conduire.",
             "Après un AVC, plusieurs mois plus tard, un massage peut être possible avec l’accord de son équipe médicale. La sensibilité peut être modifiée d’un côté, donc elle ne remarquera peut-être pas si vous appuyez trop fort."
           ],
           "picture": "Un exercice d’incendie. On s’entraîne pour que les mains sachent quoi faire.",
@@ -414,7 +414,7 @@
             "text": "Face, Arm, Speech, Time."
           },
           "onTheCouch": "Écrivez FAST et l’adresse de votre salle sur une carte, et gardez-la sur le chariot.",
-          "simpler": "Un visage qui s’affaisse, un bras faible ou une parole qui traîne : appelez le 15. Une douleur dans la poitrine qui ne passe pas aussi."
+          "simpler": "Un visage qui s’affaisse, un bras faible ou une parole qui traîne : $1 le numéro d’urgence de votre pays. Une douleur dans la poitrine qui ne passe pas aussi."
         }
       ],
       "questions": [
@@ -423,7 +423,7 @@
           "prompt": "Pendant une séance, le bras gauche d’un client s’affaiblit et sa parole devient pâteuse. Cela passe en cinq minutes. Que faites-vous ?",
           "options": [
             "Terminer le massage doucement",
-            "Appeler le 15",
+            "$1 le numéro d’urgence de votre pays",
             "Lui conseiller de voir un médecin la semaine prochaine",
             "Lui donner une boisson sucrée et reprendre rendez-vous"
           ],
@@ -476,7 +476,7 @@
             "**Diabète** : trop de sucre sur la durée peut abîmer les nerfs, souvent dans les pieds. Vérifiez les coupures que le client n’a pas senties, évitez les zones d’injection, et demandez ce qu’il fait si son taux de sucre baisse.",
             "**Sclérose en plaques** : engourdissements, spasmes, fatigue et poussées. Évitez le massage pendant une poussée. En période calme, un travail doux avec l’accord de son équipe.",
             "**Parkinson** : raideur musculaire, tremblements et mouvements lents. Accord médical, travail doux, et aide supplémentaire pour monter et descendre de la table.",
-            "**Épilepsie** : demandez ce qui déclenche une crise, et ce qu’il faut faire si elle survient. Si elle arrive : protégez la personne d’une chute, ne la maintenez pas, chronométrez. Appelez le 15 si elle dure plus longtemps que d’habitude, ou plus de 5 minutes si vous ne savez pas."
+            "**Épilepsie** : demandez ce qui déclenche une crise, et ce qu’il faut faire si elle survient. Si elle arrive : protégez la personne d’une chute, ne la maintenez pas, chronométrez. $1 le numéro d’urgence de votre pays si elle dure plus longtemps que d’habitude, ou plus de 5 minutes si vous ne savez pas."
           ],
           "picture": "Une ligne téléphonique qui grésille. Le message « vous appuyez trop fort » risque de ne pas passer.",
           "memoryAid": {
@@ -551,7 +551,7 @@
             "Le maintenir immobile",
             "Éloigner les objets durs"
           ],
-          "explanation": "Maintenir une personne peut la blesser. Protégez-la, chronométrez, et appelez le 15 si la crise dépasse sa durée habituelle ou cinq minutes."
+          "explanation": "Maintenir une personne peut la blesser. Protégez-la, chronométrez, et $1 le numéro d’urgence de votre pays si la crise dépasse sa durée habituelle ou cinq minutes."
         }
       ]
     },

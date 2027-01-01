@@ -193,7 +193,7 @@
           "heading": "Travailler avec d’autres aides",
           "paragraphs": [
             "Le massage se place à côté des autres soins. Il ne les remplace pas. Votre cahier répartit les options entre soins médicaux, thérapies physiques comme la kinésithérapie, thérapies de la parole, et autres thérapies complémentaires.",
-            "Vers qui orienter : le médecin généraliste ou le 111 pour des symptômes, un kinésithérapeute pour une blessure, une diététicienne pour l’alimentation, un coach sportif pour la forme, un psychologue ou un conseiller pour la détresse.",
+            "Vers qui orienter : le médecin généraliste ou votre ligne locale de conseil santé non urgent pour des symptômes, un kinésithérapeute pour une blessure, une diététicienne pour l’alimentation, un coach sportif pour la forme, un psychologue ou un conseiller pour la détresse.",
             "Ne dites jamais à un client d’arrêter un médicament ou de manquer un rendez-vous. Ne laissez pas le massage retarder une visite chez le médecin.",
             "Demandez l’autorisation du client avant de contacter qui que ce soit d’autre à son sujet."
           ],
@@ -455,7 +455,7 @@
             "Avant : notez le nom complet du client, son numéro de téléphone et son adresse. Parlez aux nouveaux clients au téléphone. Écrivez dans votre annonce que le massage est professionnel et non sexuel, si vous le jugez utile.",
             "Pendant : gardez votre téléphone chargé et à portée de main, et sachez par où sortir. Asseyez-vous plus près de la porte que le client.",
             "Après : contactez votre binôme. Des applications font ce suivi à votre place.",
-            "Vous pouvez mettre fin à toute séance. Si quelqu’un a un comportement sexuel ou menaçant, arrêtez, quittez la pièce, et appelez le 15 si vous êtes en danger. Notez-le et signalez-le.",
+            "Vous pouvez mettre fin à toute séance. Si quelqu’un a un comportement sexuel ou menaçant, arrêtez, quittez la pièce, et $1 le numéro d’urgence de votre pays si vous êtes en danger. Notez-le et signalez-le.",
             "Si un accompagnant rassurerait l’un de vous deux, proposez-en un."
           ],
           "picture": "Un plongeur avec son binôme sur le bateau. Le binôme compte les minutes.",
@@ -499,7 +499,7 @@
             "Travailler plus vite pour finir",
             "Rire et changer de sujet à chaque fois"
           ],
-          "explanation": "Vous pouvez mettre fin à toute séance à tout moment, pour votre sécurité. Ensuite, notez-le et signalez-le, et appelez le 15 si vous êtes en danger."
+          "explanation": "Vous pouvez mettre fin à toute séance à tout moment, pour votre sécurité. Ensuite, notez-le et signalez-le, et $1 le numéro d’urgence de votre pays si vous êtes en danger."
         },
         {
           "id": "m38-q6-4",
