@@ -11,11 +11,23 @@ export function short(text, max = 155) {
   return t.length <= max ? t : `${t.slice(0, t.lastIndexOf(' ', max - 1)).replace(/[,;:.]$/, '')}…`;
 }
 
+/**
+ * Questions and answers, shown on the page and described for search engines and AI search (PLAYBOOK section 7.8).
+ * list: [question, answer] pairs in plain text. Only ask what the app can answer truthfully.
+ */
+export function faq(list, { heading = 'Questions and answers', lang } = {}) {
+  return {
+    body: `<h2>${esc(heading)}</h2>${list.map(([q, a]) => `<h3>${esc(q)}</h3><p>${esc(a)}</p>`).join('')}`,
+    jsonld: { '@context': 'https://schema.org', '@type': 'FAQPage', ...(lang ? { inLanguage: lang } : {}), mainEntity: list.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) },
+  };
+}
+
 const setContent = (html, attr, value) => html.replace(new RegExp(`(<meta\\s+${attr}\\s+content=")[^"]*(")`), (_, a, b) => a + esc(value) + b);
 
 /**
  * dist: the built folder. site: "https://app.example" with no slash at the end.
  * pages: { path: '/lessons/x', title, description, body (trusted HTML), jsonld?, app: false for a page with no app script }.
+ * llms: false keeps a page out of llms.txt (long lists of similar pages).
  * also: other public paths for the sitemap. The page at "/" keeps its own head and only gains the body.
  */
 export function writePages({ dist, site, pages, also = [] }) {
@@ -44,7 +56,7 @@ export function writePages({ dist, site, pages, also = [] }) {
   const urls = [...new Set([...pages.map((p) => p.path), ...also])];
   writeFileSync(join(dist, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map((u) => `  <url><loc>${esc(site + u)}</loc></url>`).join('\n')}\n</urlset>\n`);
   const llms = join(dist, 'llms.txt');
-  const extra = pages.filter((p) => p.path !== '/');
+  const extra = pages.filter((p) => p.path !== '/' && p.llms !== false);
   if (existsSync(llms) && extra.length) appendFileSync(llms, `\n## Guides\n${extra.map((p) => `- [${p.title}](${site}${p.path}): ${p.description}`).join('\n')}\n`);
   return urls.length;
 }

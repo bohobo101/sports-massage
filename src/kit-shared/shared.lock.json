@@ -15,6 +15,6 @@
     "lib/kofi.ts": "9605892fd1ee4580bf6a84d154fc77ce0be5fc6c735a1a9f952269eaa4fdbda7",
     "lib/pwa.ts": "3cc85f7d282d67f82a7088a3cb13079637adebac7795e7ac53e9d442c3aba0d9",
     "lib/standard.ts": "78bdb22c5fa1aae7ecf7e88da97f1eb137854eded89c6edc0e81c68aa6e5f6d8",
-    "scripts/seo-pages.mjs": "2c43b132f8bf07b5296c6a205f47eb89565a2f5b70ebce4d7121c271436c1aa3"
+    "scripts/seo-pages.mjs": "879d2cd523cd028f9f5744be691dc793ab003b106de896111eab09f23658ca16"
   }
 }
