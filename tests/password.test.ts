@@ -13,7 +13,7 @@ describe('password rules', () => {
 import { explainError } from '../lib/errors';
 describe('plain errors', () => {
   it('shows plain words with the code', () => {
-    expect(explainError({ code: 'auth/invalid-credential' })).toBe('That password isn’t right. Please check it and try again. (auth/invalid-credential)');
+    expect(explainError({ code: 'auth/invalid-credential' })).toBe('Hmm, that’s not the right email or password. Have another go, or choose “I’ve forgotten my password” and we’ll sort it (auth/invalid-credential)');
     expect(explainError(new Error('x'))).toBe('Something went wrong. Try again');
   });
 });

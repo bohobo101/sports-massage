@@ -1,0 +1,32 @@
+/* Shared accessibility floor for every app (PLAYBOOK sections 3.1 and 7.10). No colours or fonts: each app keeps its own.
+   Never edit this file inside an app. */
+
+/* Focus is never hidden under the sticky header or the bottom tab bar (WCAG 2.4.11 and 2.4.12). */
+html { scroll-padding-top: var(--base-pad-top, 5rem); scroll-padding-bottom: var(--base-pad-bottom, 6rem); }
+
+/* A lesson or row title that is a link fills a 44px target (WCAG 2.5.5). */
+.kit-stripe-row a.kit-stripe-title { display: flex; align-items: center; min-height: 44px; }
+
+/* Pages written for search engines (section 7.8): links on their own line are 44px targets, and wide tables scroll inside their own box. */
+.seo-page li > a, .seo-page p > a:only-child { display: inline-flex; align-items: center; min-height: 44px; }
+.seo-page { box-sizing: border-box; width: 100%; min-width: 0; max-width: var(--kit-page-max, 1100px); margin: 0 auto; padding: 0 var(--kit-gutter, 16px); overflow-wrap: break-word; }
+.seo-page .seo-scroll { position: relative; max-width: 100%; overflow-x: auto; }
+.seo-page caption { text-align: left; }
+@media (max-width: 599px) { .seo-page .seo-scroll :is(th, td) { padding-right: 8px; padding-left: 0; font-size: 1rem; } }
+
+/* Striped rows fill their box: apps cap p and li at 70ch, which stopped rows short on wide screens. */
+.kit-stripes > li { max-width: none; }
+
+/* Error pages: one next step, then other ways on, one row each. */
+.problem { max-width: 40rem; }
+.problem > h1, .problem > p { margin: 0 0 16px; }
+.problem-ways { list-style: none; margin: 32px 0 0; padding: 0; max-width: 560px; }
+.problem-ways > li { margin: 0; max-width: none; border-top: 1px solid var(--kit-line, var(--line, currentColor)); }
+.problem-ways > li:last-child { border-bottom: 1px solid var(--kit-line, var(--line, currentColor)); }
+.problem-ways a { display: flex; align-items: center; min-height: 48px; }
+
+/* Windows high contrast: focus always shows, and fixed bars never let page text show through. */
+@media (forced-colors: active) {
+  :is(a, button, input, select, textarea, summary, [tabindex="0"]):focus-visible { outline: 3px solid Highlight !important; }
+  .kit-bar, .kit-tabs { background: Canvas; }
+}

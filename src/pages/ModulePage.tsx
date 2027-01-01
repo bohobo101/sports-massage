@@ -1,0 +1,36 @@
+import { lessonById } from '../lessons';
+import { moduleByNumber } from '../lessons/groups';
+import { lessonMarks, useLearning } from '../lessons/store';
+import FavouriteToggle from '../components/FavouriteToggle';
+import LessonMarks from '../components/LessonMarks';
+import { normalise, usePath } from '../router';
+import NotFound from './NotFound';
+
+/** One module: its lessons as full-width rows. */
+export default function ModulePage() {
+  const learning = useLearning();
+  const m = moduleByNumber(Number(normalise(usePath()).slice('/modules/'.length)));
+  if (!m) return <NotFound />;
+  const lessons = m.lessons.map((id) => lessonById(id)).filter((l): l is NonNullable<typeof l> => Boolean(l));
+  const questions = lessons.reduce((n, l) => n + l.questions.length, 0);
+  return (
+    <>
+      <p className="back"><a href="/lessons">Back to lessons</a></p>
+      <h1>{m.title}</h1>
+      <p className="lead">{lessons.length} {lessons.length === 1 ? 'lesson' : 'lessons'} · {questions} check {questions === 1 ? 'question' : 'questions'}</p>
+      <ul className="lesson-rows">
+        {lessons.map((l) => {
+          const r = learning.quizzes[l.id];
+          const status = r ? (r.passed ? 'Passed' : 'Revise and try again') : learning.opened[l.id] ? 'Started' : '';
+          return (
+            <li key={l.id} className="kit-stripe-row">
+              <a className="kit-stripe-title" href={`/lessons/${l.id}`}>{r?.passed && <span className="passed-tick" aria-hidden="true">✓ </span>}{l.title}</a>
+              <span className="kit-time">{l.minutes} minutes{status && ` · ${status}`} <LessonMarks marks={lessonMarks(learning, l.id)} /></span>
+              <span className="kit-stripe-action"><FavouriteToggle kind="lessons" id={l.id} label={l.title} /></span>
+            </li>
+          );
+        })}
+      </ul>
+    </>
+  );
+}

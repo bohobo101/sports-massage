@@ -3,7 +3,7 @@ import Footer from '../components/Footer';
 import DeleteAccountPage from './pages/DeleteAccountPage';
 import { UpdateBanner } from '../components/UpdateBanner';
 import AppHeader, { TabBar, type MenuItem, type NavItem } from '../components/AppHeader';
-import { pageTitle } from '../lib/standard';
+import { pageTitle, STANDARD } from '../lib/standard';
 import { tipPath, recordClick } from './kit-shared/lib/kofi';
 import { trackEvent } from '../lib/analytics';
 import { trackPage } from '../lib/analytics';
@@ -17,6 +17,9 @@ import Account from './pages/Account';
 import Feedback from './pages/Feedback';
 import Favourites from './pages/Favourites';
 import Lessons from './pages/Lessons';
+import CrashGuard from './kit-shared/components/CrashGuard';
+import ModulePage from './pages/ModulePage';
+import { moduleByNumber } from './lessons/groups';
 import Review from './pages/Review';
 import Practise from './pages/Practise';
 import MuscleCards from './pages/MuscleCards';
@@ -62,11 +65,16 @@ function lessonRoute(path: string): { title: string; Page: ComponentType } | und
   const lesson = lessonById(path.slice('/lessons/'.length));
   return lesson ? { title: lessonTitle(lesson), Page: LessonRoute } : undefined;
 }
+/** /modules/<number> routes: one page per module. */
+function moduleRoute(path: string): { title: string; Page: ComponentType } | undefined {
+  const m = path.startsWith('/modules/') ? moduleByNumber(Number(path.slice('/modules/'.length))) : undefined;
+  return m && { title: pageTitle(m.title, APP_NAME), Page: ModulePage };
+}
 const TABS = [['/', 'Home', 'home'], ['/lessons', 'Lessons', 'book'], ['/practise', 'Practise', 'check'], ['/settings', 'Settings', 'tune'], ['/account', 'Account', 'person']] as const;
 
 export default function App() {
   const path = normalise(usePath());
-  const route = ROUTES[path] ?? lessonRoute(path) ?? NOT_FOUND;
+  const route = ROUTES[path] ?? lessonRoute(path) ?? moduleRoute(path) ?? NOT_FOUND;
   const main = useRef<HTMLElement>(null);
   const first = useRef(true);
   useEffect(() => {
@@ -85,7 +93,7 @@ export default function App() {
   }, [path, route.title]);
 
   const canInst = useSyncExternalStore(subscribe, canInstall, () => false);
-  const tabs: NavItem[] = TABS.map(([href, label, icon]) => ({ href, label, icon, current: path === href }));
+  const tabs: NavItem[] = TABS.map(([href, label, icon]) => ({ href, label, icon, current: path === href || (href === '/lessons' && /^\/(lessons|modules)\//.test(path)) }));
   const menuItems: MenuItem[] = [
     { label: 'Feedback', icon: 'feedback', href: '/feedback' },
     ...(canInst ? [{ label: 'Install app', icon: 'install', onClick: () => void install() } as MenuItem] : []),
@@ -100,7 +108,8 @@ export default function App() {
       <AppHeader appName={APP_NAME} logoSrc="/logo-white.png" tabs={tabs} menuItems={menuItems}
         tip={{ href: tipPath('menu'), onClick: () => { recordClick(); trackEvent('kofi_click', { placement: 'menu' }); } }} />
       <main id="main" ref={main} tabIndex={-1} className="wrap">
-        <Page key={path} />
+        <CrashGuard key={path} title={STANDARD.crash.title} body={`${STANDARD.crash.saved} ${STANDARD.crash.body}`} action={STANDARD.crash.action}
+          others={[{ label: 'All lessons', href: '/lessons' }, { label: 'Home', href: '/' }, { label: STANDARD.crash.tell, href: '/feedback' }]}><Page /></CrashGuard>
       </main>
       <TabBar tabs={tabs} />
       <TeacherSlot path={path} />

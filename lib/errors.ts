@@ -2,11 +2,13 @@
  * Plain-words errors (PLAYBOOK section 17). Say what went wrong and what to do, then always add the code
  * in brackets so it can be looked up. Never blame the person.
  */
+import { STANDARD } from './standard';
+
 const PLAIN: Record<string, string> = {
   'auth/invalid-email': 'Enter an email address in the correct format, like name@example.com',
   'auth/missing-password': 'Enter your password',
   'auth/weak-password': 'Password must be at least 10 characters',
-  'auth/invalid-credential': 'That password isn’t right. Please check it and try again.',
+  'auth/invalid-credential': STANDARD.wrongPassword,
   'auth/email-already-in-use': 'An account already exists with this email address. Sign in instead',
   'auth/popup-blocked': 'Your browser blocked the Google window. Allow pop-ups for this page and try again',
   'auth/popup-closed-by-user': 'The Google window was closed before you finished signing in. Try again',

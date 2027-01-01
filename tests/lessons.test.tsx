@@ -150,7 +150,9 @@ describe('lesson pages', () => {
     render(<App />);
     act(() => navigate('/lessons'));
     expect(screen.getByRole('heading', { level: 1, name: 'Lessons' })).toBeTruthy();
-    expect(screen.getByRole('link', { name: /1\.1 The anatomical position/ }).getAttribute('href')).toBe('/lessons/m1-l1-anatomical-position');
+    fireEvent.click(screen.getByRole('link', { name: /Foundations/ }));
+    expect(screen.getByRole('heading', { level: 1, name: 'Foundations' })).toBeTruthy();
+    expect(screen.getByRole('link', { name: /The anatomical position/ })).toBeTruthy();
   });
 
   it('shows the simpler explanation beside the original after "I don’t understand"', () => {
