@@ -3,12 +3,17 @@
   "files": {
     "check-shared.mjs": "592521e4d9e8ccc29ebec47dbccd53054e173d156a3993486a77f1e2b664838a",
     "components/KofiLink.tsx": "d04e829e3b4658b2498cee13a02b0d5c5692265922d91fdf0a58a00b50ac8d5c",
+    "components/Problem.tsx": "95b6cd7d45ea391b11a7f5d7ac7b3b3c77e2257cc2777590a87279773dbf874b",
     "components/SupportCard.tsx": "9f0ee5267d2d0f53136bc9dd7181ddbd1f2157e3778b71d030c1602e97c2edf5",
     "components/SupportSection.tsx": "a2cdaec31b656430b6e480ce0b6c54d89f7289cd99f4bd08872d7b6580d6edab",
     "components/TipBox.tsx": "4b2d48206e1046109cb2e1e7d615c607e71c63f2af4d93148032f84a1ca7fa0c",
     "components/TipPill.tsx": "40f47c880e816fd55c0f6d22c9141060e314b42b7469c54ff79b716539257b04",
     "components/TipRedirect.tsx": "99e62b77688e64edd56be11f78bc7892f8a18942c216d70375f4a320eb83a4dc",
-    "components/kofi.css": "ac394cf62438bb64f74395c4af54fe19c7bfbeb5dd7e19a4dbf4ba6547afefc8",
-    "lib/kofi.ts": "9605892fd1ee4580bf6a84d154fc77ce0be5fc6c735a1a9f952269eaa4fdbda7"
+    "components/base.css": "45ae04a926b56afe04ef2bc63bd00ce693af88829613d5493efb4a4dc37de151",
+    "components/kofi.css": "f4c42f8bbd5b3a30b2c29d1db6795bc21b3d8cb8a13fe604c856e3bf165cf226",
+    "lib/kofi.ts": "9605892fd1ee4580bf6a84d154fc77ce0be5fc6c735a1a9f952269eaa4fdbda7",
+    "lib/pwa.ts": "3cc85f7d282d67f82a7088a3cb13079637adebac7795e7ac53e9d442c3aba0d9",
+    "lib/standard.ts": "35d2c290adecb1d351f00ee75306506f69b18ad53777c6badab741b6fe138780",
+    "scripts/seo-pages.mjs": "2c43b132f8bf07b5296c6a205f47eb89565a2f5b70ebce4d7121c271436c1aa3"
   }
 }

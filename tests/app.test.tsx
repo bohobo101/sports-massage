@@ -21,7 +21,7 @@ describe('router', () => {
 describe('app errors', () => {
   it('explains app codes and falls back to the kit list', () => {
     expect(explainError({ code: 'app/not-configured' })).toBe('Sign-in isn’t set up yet. Please try again later (app/not-configured)');
-    expect(explainError({ code: 'auth/invalid-credential' })).toMatch(/try again\. \(auth\/invalid-credential\)$/);
+    expect(explainError({ code: 'auth/invalid-credential' })).toMatch(/sort it \(auth\/invalid-credential\)$/);
   });
 });
 
@@ -51,7 +51,7 @@ describe('app shell', () => {
     expect(document.title).toBe('Privacy notice: Sports Massage Anatomy');
     expect(document.activeElement?.textContent).toBe('Privacy notice');
     await act(async () => navigate('/nowhere'));
-    expect(screen.getByRole('heading', { level: 1, name: 'Page not found' })).toBeTruthy();
+    expect(screen.getByRole('heading', { level: 1, name: '404' })).toBeTruthy();
   });
 
 

@@ -78,7 +78,7 @@ main > .kit-card, main > section { margin: 24px 0; }
 .kit-footer { background: var(--panel); }
 .kit-footer a, .kit-footer .kit-link-btn { color: var(--link-on-panel); }
 .kit-footer a, .kit-footer .kit-link-btn { background-image: none; padding-bottom: 0; text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 0.3em; }
-.kit-footer p { margin: 4px auto; }
+.kit-footer p { margin: 4px 0; }
 /* 44px tap area for footer links (PLAYBOOK 5.1) */
 .kit-footer a { display: inline-flex; align-items: center; min-height: 44px; }
 .kit-footer { padding: 12px var(--kit-gutter); font-size: 1rem; line-height: 1.4; }
@@ -301,8 +301,8 @@ main .kit-card, main section.kit-card {
 .fav-toggle { min-width: 44px; min-height: 44px; padding: 0; border: 0; border-radius: 50%; background: none; color: var(--kit-ink); cursor: pointer; display: inline-flex; align-items: center; justify-content: center; flex: none; }
 .fav-toggle[aria-pressed=true] { color: var(--sec-plum); }
 .fav-toggle:focus-visible { outline: 3px solid var(--kit-focus); outline-offset: 0; box-shadow: 0 0 0 6px var(--kit-ink); }
+.kit-card + .kit-card { margin-top: 16px; }
 .fav-row { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; justify-content: space-between; }
-.sec-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; }
 .sec-head h2 { margin-right: auto; }
 
 /* The fixed tab bar must not hide the last footer lines on phones (found while standardising the footer). */
@@ -335,13 +335,13 @@ main p > a:only-child { display:inline-flex; align-items:center; min-height:44px
 .footer-fold-body { position:relative; max-height:4.5em; overflow:hidden; }
 .footer-fold-body.open { max-height:none; overflow:visible; }
 .footer-fold-body:not(.open)::after { content:""; position:absolute; inset:auto 0 0 0; height:2em; background:linear-gradient(to bottom, transparent, var(--panel)); pointer-events:none; }
-.footer-fold-btn { display:inline-flex; align-items:center; min-height:44px; margin-top:4px; padding:0; border:0; background:none; color:var(--link-on-panel); font:inherit; text-decoration:underline; text-decoration-thickness:2px; text-underline-offset:.3em; cursor:pointer; }
+.footer-fold-btn { position:relative; z-index:1; display:inline-flex; align-items:center; min-height:44px; margin-top:4px; padding:0; border:0; background:none; color:var(--link-on-panel); font:inherit; text-decoration:underline; text-decoration-thickness:2px; text-underline-offset:.3em; cursor:pointer; }
 .footer-fold-chevron { margin-left:6px; transition:transform .2s; }
 .footer-fold-chevron.up { transform:rotate(180deg); }
 @media (prefers-reduced-motion: reduce) { .footer-fold-chevron { transition:none; } }
 
 /* Footer card (suggestion, 30 Dec): the whole footer sits in a soft card, like the lesson cards, so it reads as a footer. */
-.kit-footer-card { max-width: var(--kit-page-max); margin: 24px auto 0; padding: 24px 16px 16px; border-radius: 12px; background: linear-gradient(90deg, var(--band-from) 0%, var(--band-to) 100%) top / 100% 8px no-repeat, #EFEFEF; box-shadow: 0 2px 8px rgba(74, 40, 120, 0.12); }
+.kit-footer-card { max-width: calc(var(--kit-page-max) - 2 * var(--kit-gutter)); margin: 24px auto 0; padding: 24px 16px 16px; border-radius: 12px; background: linear-gradient(90deg, var(--band-from) 0%, var(--band-to) 100%) top / 100% 8px no-repeat, #EFEFEF; box-shadow: 0 2px 8px rgba(74, 40, 120, 0.12); }
 .kit-footer-card .footer-fold-body:not(.open)::after { background: linear-gradient(to bottom, transparent, #EFEFEF); }
 
 /* Compact sign-in (B3x, 30 Dec): tight 8px-grid gaps, all text left-aligned */
@@ -368,3 +368,6 @@ main p > a:only-child { display:inline-flex; align-items:center; min-height:44px
 .marks .pip { width: 16px; height: 8px; border-radius: 4px; border: 2px solid #1d5c2e; box-sizing: border-box; background: transparent; }
 .marks .pip.on { background: #1d5c2e; }
 @media (forced-colors: active) { .marks .pip { border-color: CanvasText; } .marks .pip.on { background: CanvasText; } }
+/* The heart stays beside a long heading (overrides the wrapping rule above). */
+.sec-head { display: flex; flex-wrap: nowrap; align-items: flex-start; justify-content: space-between; gap: 8px; }
+.sec-head > h2 { flex: 1; min-width: 0; }
