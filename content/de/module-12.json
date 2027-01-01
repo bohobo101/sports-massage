@@ -1,3 +1,335 @@
 {
-  "lessons": []
+  "lessons": [
+    {
+      "id": "m12-l1-girdle",
+      "title": "Der Schultergürtel",
+      "sections": [
+        {
+          "id": "m12-l1-bones",
+          "heading": "Zwei Knochen und ein schwebendes Blatt",
+          "paragraphs": [
+            "Der **Schultergürtel** (Gürtel der oberen Extremität) besteht auf jeder Seite aus zwei Knochen: dem **Schlüsselbein** (Klavikula) und dem **Schulterblatt** (Skapula). Der linke und der rechte Schultergürtel sind nicht miteinander verbunden, deshalb bewegt sich jede Seite für sich.",
+            "Das einzige knöcherne Gelenk zwischen dem ganzen Arm und dem Rumpf ist das **Brustbein-Schlüsselbein-Gelenk** (Articulatio sternoclavicularis), an dem das innere Ende des Schlüsselbeins auf der Oberkante des **Brustbeins** (Sternum) sitzt. Am äußeren Ende trifft das Schlüsselbein auf das **Akromion** des Schulterblatts, im **Schultereckgelenk** (Articulatio acromioclavicularis, AC-Gelenk).",
+            "Das Schulterblatt hat gar kein Gelenk mit den Rippen. Es wird nur durch Muskeln an Ort und Stelle gehalten, und deshalb kann es so stark gleiten.",
+            "Das Schlüsselbein ist der am häufigsten gebrochene Knochen des Körpers. Meist passiert das durch einen Sturz auf die ausgestreckten Arme oder einen Schlag auf die Seite der Schulter."
+          ],
+          "picture": "Ein Kleiderbügel (das Schlüsselbein), der oben am Brustbein eingehängt ist. Am anderen Ende hängt ein großes, flaches Surfbrett (das Schulterblatt) herab. Das Brett ist an nichts festgeschraubt: Es schwebt auf der Rückseite der Rippen, gehalten nur von einer Menge Muskeln, die an Seilen ziehen.",
+          "memoryAid": {
+            "title": "Eine Schraube, ein schwebendes Brett",
+            "text": "Das Brustbein-Schlüsselbein-Gelenk ist die einzige knöcherne Schraube zwischen Arm und Rumpf. Alles andere ist Muskel, der das Surfbrett hält."
+          },
+          "onTheCouch": "Weil Muskeln das Schulterblatt halten, verändern verspannte oder erschöpfte Schulterblattmuskeln die Bewegung des ganzen Arms. Wenn eine Klientin auf dem Bauch liegt, kannst du oft die Ränder des Schulterblatts sehen und fühlen, wie es sitzt.",
+          "simpler": "Der Schultergürtel besteht aus Schlüsselbein und Schulterblatt. Das Schlüsselbein ist die einzige knöcherne Verbindung zwischen Arm und Brustbein. Das Schulterblatt wird nur von Muskeln gehalten."
+        },
+        {
+          "id": "m12-l1-landmarks",
+          "heading": "Orientierungspunkte am Schulterblatt",
+          "paragraphs": [
+            "Quer über die Rückseite des Schulterblatts läuft eine Leiste, die **Spina scapulae** (Schulterblattgräte). Die Vertiefung darüber ist die **Fossa supraspinata** (Obergrätengrube), die Vertiefung darunter die **Fossa infraspinata** (Untergrätengrube). Die Vorderseite, die an den Rippen anliegt, ist die **Fossa subscapularis** (Unterschulterblattgrube).",
+            "Die Gräte endet am Akromion, dem knöchernen Schulterhöcker. Der **Processus coracoideus** (Rabenschnabelfortsatz) ist ein Haken auf der Vorderseite, an dem Brust- und Armmuskeln ansetzen. Die **Cavitas glenoidalis** (Gelenkpfanne) ist die flache Pfanne, in der der **Humerus** (Oberarmknochen) sitzt."
+          ],
+          "picture": "Ein Schild mit einem Schwert quer darüber. Die Klinge des Schwerts ist die Gräte. Über dem Schwert steht „supra“ (oben), darunter „infra“ (unten). Der Schwertgriff ragt oben an der Schulter heraus, das ist das Akromion.",
+          "memoryAid": {
+            "title": "Supra oben, infra unten, sub vorn",
+            "text": "Supra heißt oberhalb der Gräte, infra heißt unterhalb, sub heißt auf der verborgenen Seite an den Rippen. Wer die Grube benennt, hat auch den Muskel benannt, der darin liegt."
+          },
+          "onTheCouch": "Finde die Gräte des Schulterblatts bei einer Klientin in Bauchlage, und du hast eine Landkarte: Der Muskel darüber liegt in der Obergrätengrube, der darunter in der Untergrätengrube.",
+          "simpler": "Das Schulterblatt hat eine Leiste (die Gräte) quer über den Rücken. Darüber liegt die Obergrätengrube, darunter die Untergrätengrube. Die Schulterhöhe heißt Akromion und die Pfanne Gelenkpfanne."
+        },
+        {
+          "id": "m12-l1-movers",
+          "heading": "Die Muskeln, die das Schulterblatt lenken",
+          "paragraphs": [
+            "Am Rücken: Der **Trapezmuskel** (Musculus trapezius) zieht die Schulterblätter zusammen, hebt die Schultern und hilft, den Kopf zu strecken. Die **Rhomboideen** (Musculi rhomboidei, großer und kleiner Rautenmuskel) ziehen die Schulterblätter ebenfalls zusammen, zur Wirbelsäule hin.",
+            "Auf der Vorderseite: Der **vordere Sägemuskel** (Musculus serratus anterior) zieht das Schulterblatt nach vorn um die Rippen herum und bringt den Arm von der Seite des Körpers nach vorn. Der **kleine Brustmuskel** (Musculus pectoralis minor) zieht die Schulter nach vorn und unten."
+          ],
+          "picture": "Rudern in einem Boot. Beim Zurückziehen der Ruder drücken Trapezmuskel und Rhomboideen deine Schulterblätter zusammen. Beim Vorschieben der Ruder für den nächsten Schlag gleitet der vordere Sägemuskel die Schulterblätter nach vorn um die Rippen.",
+          "memoryAid": {
+            "title": "Hinten rudern, vorn greifen",
+            "text": "Trapezmuskel und Rhomboideen rudern zurück (Schulterblätter zusammenziehen). Der vordere Sägemuskel greift nach vorn (schiebt sie auseinander, um die Rippen herum)."
+          },
+          "movements": {
+            "everyday": "Trapezmuskel und Rhomboideen: eine schwere Schublade aufziehen. Vorderer Sägemuskel: gegen eine Tür drücken oder nach vorn nach einer Tasse greifen.",
+            "yoga": "Der vordere Sägemuskel hält im Plank die Schulterblätter an den Rippen. Trapezmuskel und Rhomboideen ziehen sie zusammen, wenn du die Hände hinter dem Rücken verschränkst."
+          },
+          "onTheCouch": "Trapezmuskel und Rhomboideen liegen zwischen den Schulterblättern und der Wirbelsäule, ein Lieblingsplatz für Klientinnen, die am Schreibtisch gebeugt sitzen. Frag nach Arbeit und Trainingshaltung, wenn sich dieser Bereich verspannt anfühlt.",
+          "simpler": "Trapezmuskel und Rhomboideen ziehen die Schulterblätter zusammen. Der vordere Sägemuskel zieht sie nach vorn um die Rippen herum. Der kleine Brustmuskel zieht die Schulter nach vorn und unten."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m12-q1-1",
+          "prompt": "Welches ist das einzige knöcherne Gelenk zwischen Arm und Rumpf?",
+          "options": [
+            "Das Schultereckgelenk",
+            "Das Brustbein-Schlüsselbein-Gelenk",
+            "Das Schultergelenk",
+            "Das Schulterblatt an den Rippen"
+          ],
+          "answer": 1,
+          "explanation": "Das Brustbein-Schlüsselbein-Gelenk, die eine Schraube. Das AC-Gelenk verbindet Schlüsselbein und Schulterblatt, beide Teile des Gürtels. Das Schultergelenk verbindet den Arm mit dem Gürtel, nicht mit dem Rumpf, und das Schulterblatt hat kein Gelenk mit den Rippen: Muskeln halten es."
+        },
+        {
+          "id": "m12-q1-2",
+          "prompt": "Welcher Knochen bricht im Körper am häufigsten?",
+          "options": [
+            "Schulterblatt",
+            "Schlüsselbein",
+            "Oberarmknochen",
+            "Kahnbein"
+          ],
+          "answer": 1,
+          "explanation": "Das Schlüsselbein, oft durch einen Sturz auf die ausgestreckten Arme. Das Kahnbein ist die verlockende Antwort, aber es ist der am häufigsten gebrochene Handwurzelknochen, nicht der meistgebrochene Knochen insgesamt. Schulterblatt und Oberarmknochen brechen seltener."
+        },
+        {
+          "id": "m12-q1-3",
+          "prompt": "Wo liegt die Untergrätengrube?",
+          "options": [
+            "Oberhalb der Gräte des Schulterblatts",
+            "Unterhalb der Gräte des Schulterblatts",
+            "Auf der Vorderseite des Schulterblatts",
+            "Am Oberarmknochen"
+          ],
+          "answer": 1,
+          "explanation": "Unterhalb der Gräte: infra heißt unterhalb. Oberhalb der Gräte liegt die Obergrätengrube, und die Vorderseite an den Rippen ist die Unterschulterblattgrube."
+        },
+        {
+          "id": "m12-q1-4",
+          "prompt": "Welcher Muskel zieht das Schulterblatt nach vorn um die Rippen herum?",
+          "options": [
+            "Großer Rautenmuskel",
+            "Trapezmuskel",
+            "Vorderer Sägemuskel",
+            "Breiter Rückenmuskel"
+          ],
+          "answer": 2,
+          "explanation": "Der vordere Sägemuskel, der nach vorn greift. Rhomboideen und Trapezmuskel machen das Gegenteil und rudern die Schulterblätter zusammen. Der breite Rückenmuskel bewegt vor allem den Oberarmknochen, nicht hauptsächlich das Schulterblatt."
+        }
+      ]
+    },
+    {
+      "id": "m12-l2-shoulder-joint",
+      "title": "Das Schultergelenk und die Rotatorenmanschette",
+      "sections": [
+        {
+          "id": "m12-l2-joint",
+          "heading": "Das beweglichste Gelenk des Körpers",
+          "paragraphs": [
+            "Das eigentliche Schultergelenk ist das **Glenohumeralgelenk** (Schultergelenk im engeren Sinn): Der kugelige Kopf des Oberarmknochens sitzt in der Gelenkpfanne des Schulterblatts. Es ist ein **Kugelgelenk** und hat die größte Bewegungsfreiheit aller Gelenke des Körpers.",
+            "Diese Freiheit kostet Stabilität. Die Pfanne ist flach und wird nur ein wenig durch eine Lippe aus Faserknorpel vertieft, das **Labrum glenoidale** (Gelenkpfannenlippe). Die Hauptstütze kommt von den Muskeln, die das Gelenk überqueren, nicht von Knochen oder Bändern.",
+            "Die meisten Schulterluxationen passieren nach unten (inferior). Zwei **Schleimbeutel**, der subakromiale und der subskapulare, helfen, Reibung zu verhindern."
+          ],
+          "picture": "Ein Golfball auf einem Tee. Er kann in jede Richtung rollen, was für Bewegung großartig ist, aber bei einem Windstoß fiele er herunter. Die Lippe ist ein kleiner Gummiring um den Tee, und die Rotatorenmanschette ist eine Hand, die den Ball umfasst und festhält.",
+          "memoryAid": {
+            "title": "Golfball auf dem Tee",
+            "text": "Großer Ball, kleiner Tee: viel Bewegung, wenig Stabilität. Muskeln, nicht Knochen, halten ihn fest."
+          },
+          "onTheCouch": "Weil Muskeln die Schulter zusammenhalten, arbeiten sie hart beim Werfen, Schwimmen und bei Rückschlagspielen. Eine Klientin, die schon einmal eine Schulter ausgekugelt hat, braucht besondere Vorsicht bei Bewegungen am Ende des Bewegungsumfangs.",
+          "simpler": "Das Schultergelenk ist ein Kugelgelenk mit einer sehr flachen Pfanne. Es bewegt sich mehr als jedes andere Gelenk, ist dadurch aber weniger stabil. Muskeln übernehmen den größten Teil der Arbeit, um es zusammenzuhalten."
+        },
+        {
+          "id": "m12-l2-cuff",
+          "heading": "Die Rotatorenmanschette: vier Muskeln, die die Kugel umfassen",
+          "paragraphs": [
+            "Die **Rotatorenmanschette** ist ein Ring aus vier Muskeln, deren Sehnen das Schulterblatt mit dem Oberarmknochen verbinden und den Kopf des Oberarmknochens in der Pfanne halten.",
+            "Der **Musculus supraspinatus** (in der Obergrätengrube, oberhalb der Gräte) führt den Arm zur Seite ab. Der **Musculus infraspinatus** (unterhalb der Gräte) dreht den Arm nach außen. Der **Musculus teres minor** dreht den Arm nach außen und streckt ihn. Der **Musculus subscapularis** (auf der Vorderseite des Schulterblatts) dreht den Arm nach innen.",
+            "Größere Muskeln leisten die schwere Arbeit: Der **Deltamuskel** (Musculus deltoideus) ist der wichtigste Abduktor des Arms, und **großer Brustmuskel** und **breiter Rückenmuskel** bewegen den Oberarmknochen ebenfalls."
+          ],
+          "picture": "Vier Freunde beim Picknick um den Schultergelenkball, die ihn alle festhalten, damit er nicht wegrollt. Drei sitzen auf der Rückseite (Supraspinatus, Infraspinatus, Teres minor), und einer sitzt auf der Vorderseite (Subscapularis).",
+          "memoryAid": {
+            "title": "Die Manschette SITZT auf der Schulter",
+            "text": "Supraspinatus, Infraspinatus, Teres minor, Subscapularis: Sehr Ideale Tage Sind Selten. Das letzte S, der Subscapularis, sitzt vorn und dreht den Arm nach innen. Das I und das T sitzen hinten und drehen ihn nach außen."
+          },
+          "movements": {
+            "everyday": "Werfen, den Hinterkopf kämmen und das Hemd hinten in die Hose stecken.",
+            "yoga": "Die Kugel in der Pfanne stabilisieren beim Herabschauenden Hund und in der Seitplanke. Infraspinatus und Teres minor drehen die Oberarme nach außen im Berg mit nach vorn zeigenden Handflächen."
+          },
+          "onTheCouch": "Du kannst Infraspinatus und Teres minor unterhalb der Gräte des Schulterblatts erreichen, wenn die Klientin auf dem Bauch liegt. Der Supraspinatus liegt oberhalb der Gräte unter dem Trapezmuskel, und der Subscapularis ist auf der Vorderseite des Schulterblatts verborgen, an den Rippen.",
+          "simpler": "Vier Muskeln, die Rotatorenmanschette, halten den Kopf des Oberarms in der Pfanne. Der Supraspinatus hebt den Arm zur Seite, Infraspinatus und Teres minor drehen ihn nach außen, und der Subscapularis dreht ihn nach innen."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m12-q2-1",
+          "prompt": "Was hält das Schultergelenk hauptsächlich stabil?",
+          "options": [
+            "Eine tiefe knöcherne Pfanne",
+            "Die Muskeln, die es überqueren, einschließlich der Rotatorenmanschette",
+            "Das Schlüsselbein",
+            "Die Rippen"
+          ],
+          "answer": 1,
+          "explanation": "Die Muskeln, die es überqueren: die Hand um den Golfball. Die Pfanne ist flach, nicht tief, und genau das ist das Problem. Schlüsselbein und Rippen halten den Oberarmknochen nicht an Ort und Stelle."
+        },
+        {
+          "id": "m12-q2-2",
+          "prompt": "Welche vier Muskeln bilden die Rotatorenmanschette?",
+          "options": [
+            "Supraspinatus, Infraspinatus, Teres minor, Subscapularis",
+            "Deltamuskel, Trapezmuskel, Rhomboideen, Teres major",
+            "Bizeps, Trizeps, Brachialis, Deltamuskel",
+            "Supraspinatus, Infraspinatus, Teres major, vorderer Sägemuskel"
+          ],
+          "answer": 0,
+          "explanation": "SITS: Supraspinatus, Infraspinatus, Teres minor, Subscapularis. Die hinterlistige Antwort tauscht den Teres major ein, der nicht zur Manschette gehört (es ist der Teres minor), und den vorderen Sägemuskel, der das Schulterblatt bewegt. Die anderen sind große Bewegungsmuskeln, nicht Teil der Manschette."
+        },
+        {
+          "id": "m12-q2-3",
+          "prompt": "Welcher Muskel der Rotatorenmanschette dreht den Arm nach innen (Innenrotation)?",
+          "options": [
+            "Infraspinatus",
+            "Teres minor",
+            "Subscapularis",
+            "Supraspinatus"
+          ],
+          "answer": 2,
+          "explanation": "Der Subscapularis, der auf der Vorderseite liegt. Infraspinatus und Teres minor drehen den Arm nach außen, also das Gegenteil, und der Supraspinatus führt ihn zur Seite ab."
+        },
+        {
+          "id": "m12-q2-4",
+          "prompt": "In welche Richtung erfolgen die meisten Schulterluxationen?",
+          "options": [
+            "Nach oben",
+            "Nach unten (inferior)",
+            "Nach hinten",
+            "Sie luxieren nie"
+          ],
+          "answer": 1,
+          "explanation": "Nach unten (inferior), laut OpenStax. Nach oben oder nach hinten ist nicht die übliche Richtung, und „nie“ ist falsch: Gerade der große Bewegungsumfang der Schulter macht sie weniger stabil."
+        },
+        {
+          "id": "m12-q2-5",
+          "prompt": "Was ist der wichtigste Abduktor des Arms?",
+          "options": [
+            "Deltamuskel",
+            "Subscapularis",
+            "Breiter Rückenmuskel",
+            "Rhomboideen"
+          ],
+          "answer": 0,
+          "explanation": "Der Deltamuskel, mit dem Supraspinatus als Helfer. Der Subscapularis dreht nach innen, der breite Rückenmuskel zieht den Arm nach hinten, und die Rhomboideen bewegen das Schulterblatt."
+        }
+      ]
+    },
+    {
+      "id": "m12-l3-elbow-hand",
+      "title": "Ellenbogen, Unterarm, Handgelenk und Hand",
+      "sections": [
+        {
+          "id": "m12-l3-elbow",
+          "heading": "Der Ellenbogen: ein Scharniergelenk mit einer Drehung",
+          "paragraphs": [
+            "Der Unterarm hat zwei Knochen: die **Speiche** (Radius) auf der Daumenseite und die **Elle** (Ulna) auf der Kleinfingerseite. Das **Olekranon** (Ellenbogenhöcker) der Elle ist der knöcherne Punkt an deinem Ellenbogen.",
+            "Das Ellenbogengelenk ist ein Scharniergelenk zwischen Oberarmknochen und Elle, es kann also nur beugen und strecken. Es wird von dem **Ligamentum collaterale ulnare** auf der Innenseite und dem **Ligamentum collaterale radiale** auf der Außenseite gestützt.",
+            "Direkt darunter umschließt das **Ringband** (Ligamentum anulare) den Kopf der Speiche. Dieses proximale **Radioulnargelenk** ist ein Drehgelenk. Es lässt die Speiche über die Elle rollen, wodurch die Handfläche nach oben (Supination) oder nach unten (**Pronation**) gedreht wird."
+          ],
+          "picture": "Eine Schüssel Suppe halten. Handfläche nach oben, um die Suppe zu tragen, ist die Supination. Drehst du die Handfläche nach unten, hast du die Suppe auf dem Boden verschüttet: Pronation. Die Speiche ist der Knochen, der dafür rollt, auf der Daumenseite.",
+          "memoryAid": {
+            "title": "Speiche rollt, Suppe hoch",
+            "text": "Die Speiche liegt auf der Daumenseite und rollt um die Elle. Supination: Handfläche nach oben, um die Suppe zu halten. Pronation: Handfläche nach unten, die Suppe ist weg."
+          },
+          "onTheCouch": "Taste bei einem gebeugten Ellenbogen den Olekranon am Rücken und die beiden knöchernen Höcker am Oberarmknochen links und rechts davon, die Epicondylus medialis und lateralis. Sie sind deine Orientierungspunkte für die Unterarmmuskeln.",
+          "simpler": "Der Unterarm hat die Speiche (Daumenseite) und die Elle (Kleinfingerseite). Der Ellenbogen ist ein Scharnier. Ein eigenes Gelenk lässt die Speiche rollen, um die Handfläche nach oben (Supination) oder nach unten (Pronation) zu drehen."
+        },
+        {
+          "id": "m12-l3-movers",
+          "heading": "Wer den Ellenbogen beugt und streckt",
+          "paragraphs": [
+            "Ellenbogenbeuger: Bizeps (Musculus biceps brachii), der **Musculus brachialis** und der **Musculus brachioradialis**. Der Bizeps überquert auch die Schulter, und er hilft, die Handfläche nach oben zu drehen (Supination).",
+            "Ellenbogenstrecker: der Trizeps (Musculus triceps brachii) und der kleine **Musculus anconeus**.",
+            "Im Unterarm starten die oberflächlichen Muskeln auf der Vorderseite, die das Handgelenk und die Finger beugen, am **Epicondylus medialis**. Die oberflächlichen Muskeln auf der Rückseite, die das Handgelenk und die Finger strecken, starten am **Epicondylus lateralis**."
+          ],
+          "picture": "Ein Bierglas zum Mund heben. Der Bizeps beugt den Ellenbogen und dreht das Glas aufrecht, bereit zum Trinken. Schiebst du das Glas über die Theke von dir weg, streckt der Trizeps den Arm.",
+          "memoryAid": {
+            "title": "Beuger zeigen nach innen, Strecker nach außen",
+            "text": "Die Handgelenksbeuger starten am medialen (inneren) Epicondylus. Die Handgelenksstrecker starten am lateralen (äußeren) Epicondylus. Der Golferarm tut innen an der Knochenbeule weh (Beuger), der Tennisarm außen (Strecker)."
+          },
+          "movements": {
+            "everyday": "Beugen: eine Tasse heben. Strecken: einen Einkaufswagen schieben. Handgelenksmuskeln: tippen, greifen und Gläser öffnen.",
+            "yoga": "Der Trizeps streckt die Ellenbogen im Herabschauenden Hund. Die Handgelenksbeuger werden länger, wenn dein Gewicht im Plank auf flachen Händen ruht."
+          },
+          "onTheCouch": "Kletterer und Rückschlagspieler beanspruchen ihre Handgelenks- und Fingermuskeln stark. Wenn du diese Muskeln bis zu ihren gemeinsamen Ursprüngen an den Epicondylen zurückverfolgst, verstehst du, wo Klientinnen Verspannungen rund um den Ellenbogen spüren.",
+          "simpler": "Bizeps, Brachialis und Brachioradialis beugen den Ellenbogen. Der Trizeps streckt ihn. Unterarmmuskeln, die das Handgelenk beugen, starten an der inneren Ellenbogenbeule, die es strecken, an der äußeren."
+        },
+        {
+          "id": "m12-l3-hand",
+          "heading": "Handgelenk und Hand: 27 Knochen",
+          "paragraphs": [
+            "Jede obere Extremität hat 30 Knochen: den Oberarmknochen, Speiche und Elle, dann 8 **Handwurzelknochen** (Karpalia) im Handgelenk, 5 **Mittelhandknochen** (Metakarpalia) in der Handfläche und 14 **Fingerglieder** (Phalangen) in den Fingern und am Daumen.",
+            "Das **Kahnbein** (Skaphoid) ist der am häufigsten gebrochene Handwurzelknochen, meist durch einen Sturz auf die Hand.",
+            "Die Handwurzelknochen bilden die Wände und den Boden des **Karpaltunnels**, und ein Band namens **Retinaculum flexorum** (Beugeretinakulum) bildet sein Dach. Neun Sehnen und ein wichtiger Nerv verlaufen hindurch."
+          ],
+          "picture": "Ein Tunnel unter einer Brücke. Die Handwurzelknochen sind die Ziegel der Wände und des Bodens, das Retinaculum flexorum ist die Straße oben darüber, und neun Sehnen-„Züge“ plus ein Nerv-„Kabel“ fahren darunter durch.",
+          "memoryAid": {
+            "title": "Sehr Liebe Tante Paula Hat Chili Tiefgekühlte Torte",
+            "text": "Die 8 Handwurzelknochen in Reihenfolge: Skaphoid (Kahnbein), Lunatum (Mondbein), Triquetrum (Dreieckbein), Pisiforme (Erbsenbein), Hamatum (Hakenbein), Capitatum (Kopfbein), Trapezoid (kleines Vieleckbein), Trapezium (großes Vieleckbein). Die Anfangsbuchstaben S L T P H C T T. Fahr es an deinem eigenen Handgelenk nach, Handfläche nach oben: Fang unter dem Daumen in der Reihe nah am Arm an, wandere quer zum kleinen Finger, geh in die Reihe näher an den Fingern und zurück zum Daumen. Sprich den Satz dabei."
+          },
+          "onTheCouch": "Deine eigenen Hände sind deine Werkzeuge, also betrifft diese Lektion auch dich. Auf deine Handgelenke zu achten, mit guter Technik und mit Unterarmen und Körpergewicht statt nur mit den Daumen zu arbeiten, schützt deine eigenen Karpaltunnel.",
+          "simpler": "Das Handgelenk hat 8 kleine Handwurzelknochen, die Handfläche hat 5 Mittelhandknochen, und die Finger und der Daumen haben 14 Fingerglieder. Der Karpaltunnel ist ein Durchgang im Handgelenk, durch den Sehnen und ein Nerv verlaufen."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m12-q3-1",
+          "prompt": "Welcher Unterarmknochen liegt auf der Daumenseite?",
+          "options": [
+            "Elle",
+            "Speiche",
+            "Oberarmknochen",
+            "Kahnbein"
+          ],
+          "answer": 1,
+          "explanation": "Die Speiche, der Knochen, der rollt. Die Elle liegt auf der Kleinfingerseite, der Oberarmknochen ist der Oberarm, und das Kahnbein ist ein Handwurzelknochen im Handgelenk."
+        },
+        {
+          "id": "m12-q3-2",
+          "prompt": "Wie nennt man die Drehung der Handfläche nach oben?",
+          "options": [
+            "Pronation",
+            "Supination",
+            "Beugung",
+            "Abduktion"
+          ],
+          "answer": 1,
+          "explanation": "Supination: Handfläche nach oben, um die Suppe zu halten. Pronation ist die Handfläche nach unten, das Gegenteil. Beugung und Abduktion sind andere Bewegungen aus Modul 3, keine Unterarmdrehung."
+        },
+        {
+          "id": "m12-q3-3",
+          "prompt": "Welcher Muskel streckt den Ellenbogen?",
+          "options": [
+            "Bizeps",
+            "Brachialis",
+            "Trizeps",
+            "Brachioradialis"
+          ],
+          "answer": 2,
+          "explanation": "Der Trizeps, der das Bierglas wegschiebt. Bizeps, Brachialis und Brachioradialis sind alle Ellenbogenbeuger: Sie beugen ihn."
+        },
+        {
+          "id": "m12-q3-4",
+          "prompt": "Wo starten die oberflächlichen Handgelenksstrecker?",
+          "options": [
+            "Am medialen Epicondylus",
+            "Am lateralen Epicondylus",
+            "Am Olekranon",
+            "Am Akromion"
+          ],
+          "answer": 1,
+          "explanation": "Am lateralen Epicondylus: Strecker zeigen nach außen. Der mediale Epicondylus ist der Startpunkt der Beuger, die verlockende Verwechslung. Das Olekranon ist die Ellenbogenspitze und das Akromion der Schulterhöcker."
+        },
+        {
+          "id": "m12-q3-5",
+          "prompt": "Wie viele Handwurzelknochen hat jedes Handgelenk?",
+          "options": [
+            "5",
+            "8",
+            "14",
+            "27"
+          ],
+          "answer": 1,
+          "explanation": "Acht, je einer für jedes Wort in Sehr Liebe Tante Paula Hat Chili Tiefgekühlte Torte. 5 sind die Mittelhandknochen, 14 die Fingerglieder, und 27 ist die Gesamtzahl für Handgelenk und Hand zusammen."
+        }
+      ]
+    }
+  ]
 }
