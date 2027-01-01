@@ -31,7 +31,7 @@
           "picture": "Eine Autobahn, auf der plötzlich zusätzliche Spuren geöffnet werden (Vasodilatation). Mehr Verkehr strömt herein, die Straße wird heiß und rot von den Bremslichtern, und der durchlässige Seitenstreifen lässt Autos auf den Grünstreifen quellen (Schwellung).",
           "memoryAid": {
             "title": "Histamin öffnet die Schleusen",
-            "text": "Histamin: weitere Rohre (Wärme und Rötung) und undichte Rohre (Schwellung). Prostaglandine: die Schmerzboten, die Ibuprofen leiser stellt."
+            "text": "Histamin: breitere Rohre (Wärme und Rötung) und undichte Rohre (Schwellung). Prostaglandine: die Schmerzboten, die Ibuprofen leiser stellt."
           },
           "onTheCouch": "Klientinnen nehmen vor einer Sitzung manchmal entzündungshemmende Schmerzmittel. Schmerz ist eine deiner Orientierungen für den Druck, also frag bei der Erstbesprechung nach Schmerzmitteln und sei vorsichtiger, wenn sie welche genommen haben.",
           "simpler": "Histamin macht die Blutgefäße weiter (Wärme und Rötung) und durchlässig (Schwellung). Prostaglandine verursachen einen großen Teil des Schmerzes. Ibuprofen wirkt, indem es Prostaglandine verringert."
@@ -100,7 +100,7 @@
             "Zuerst Fibroblasten, dann Neutrophile"
           ],
           "answer": 1,
-          "explanation": "Zuerst Neutrophile, dann Makrophagen: N vor M. Makrophagen zuerst ist dasselbe Paar in der falschen Reihenfolge. Rote Blutkörperchen und Blutplättchen sind nicht die Aufräumcrew, und Fibroblasten sind die Baumeister der nächsten Lektion."
+          "explanation": "Zuerst Neutrophile, dann Makrophagen. Makrophagen zuerst ist dasselbe Paar in der falschen Reihenfolge. Rote Blutkörperchen und Blutplättchen sind nicht die Aufräumcrew, und Fibroblasten sind die Baumeister der nächsten Lektion."
         }
       ]
     },

@@ -8,7 +8,7 @@
           "id": "m11-l1-regions",
           "heading": "Fünf Abschnitte, eine Wirbelsäule",
           "paragraphs": [
-            "Die Abschnitte der Wirbelsäule hast du schon in Modul 2 kennengelernt. Kurz zur Wiederholung: Ein erwachsener Mensch hat 7 **Halswirbel** (zervikal), 12 **Brustwirbel** (thorakal) und 5 **Lendenwirbel** (lumbal). Darunter bildet das **Kreuzbein** (Sakrum) 5 zusammengewachsene Wirbel, und das **Steißbein** (Kokzyx) besteht aus 4 zusammengewachsenen Wirbeln.",
+            "Die Abschnitte der Wirbelsäule hast du schon in Modul 2 kennengelernt. Kurz zur Wiederholung: Ein erwachsener Mensch hat 7 **Halswirbel** (zervikal), 12 **Brustwirbel** (thorakal) und 5 **Lendenwirbel** (lumbal). Darunter besteht das **Kreuzbein** (Sakrum) aus 5 zusammengewachsenen Wirbeln, und das **Steißbein** (Kokzyx) besteht aus 4 zusammengewachsenen Wirbeln.",
             "Ein Baby hat zu Beginn 33 getrennte Wirbel. Die Wirbel des Kreuzbeins und des Steißbeins verwachsen später, beginnend nach dem 20. Lebensjahr und abgeschlossen im mittleren Lebensalter."
           ],
           "picture": "Das Anziehen von oben nach unten. Der Kragen um den Hals (zervikal), das T-Shirt über den Rippen (thorakal), der Gürtel um den unteren Rücken (lumbal), der Sitz (Kreuzbein) und ein eingerollter Schwanz darunter (Steißbein).",
@@ -141,7 +141,7 @@
           "heading": "Wenn Krümmungen zu stark werden",
           "paragraphs": [
             "**Kyphose** ist eine zu starke Rundung nach hinten in der Brustwirbelsäule, der gebeugte obere Rücken. Sie kann entstehen, wenn Wirbel durch Osteoporose einbrechen.",
-            "**Lordose** ist eine zu starke Krümmung nach vorn in der Lendenwirbelsäule, das Hohlkreuz. Sie hängt am häufigsten mit Übergewicht oder einer späten Schwangerschaft zusammen.",
+            "**Lordose** ist eine zu starke Krümmung nach vorn in der Lendenwirbelsäule, das Hohlkreuz. Sie hängt am häufigsten mit Übergewicht oder dem letzten Drittel der Schwangerschaft zusammen.",
             "**Skoliose** ist eine seitliche Krümmung, oft mit einer Verdrehung. Sie ist die häufigste Wirbelsäulenfehlstellung bei Mädchen."
           ],
           "picture": "Drei Figuren. Jemand sitzt gebeugt über einer Tastatur (Kyphose). Ein eitler Lord lehnt sich mit vorgestecktem Bauch nach hinten (Lordose). Und eine Schlange schlängelt sich seitlich in einem S über den Rücken (Skoliose).",
@@ -241,7 +241,7 @@
           "heading": "Rückenstrecker: die großen drei",
           "paragraphs": [
             "Die **Rückenstrecker** (Musculi erector spinae) bilden den größten Teil der Rückenmuskulatur und sind die wichtigsten Strecker der Wirbelsäule: Sie richten dich auf. Sie kontrollieren außerdem das Vorbeugen, das Seitwärtsbeugen und die Drehung und helfen, die Lendenkrümmung zu halten.",
-            "Auf jeder Seite gibt es drei Stränge. Von außen nach innen: der **Darmbein-Rippen-Muskel** (Musculus iliocostalis, seitlich), der **Langeste Rückenmuskel** (Musculus longissimus, in der Mitte) und der **Dornenmuskel** (Musculus spinalis, am nächsten an der Wirbelsäule, medial).",
+            "Auf jeder Seite gibt es drei Stränge. Von außen nach innen: der **Musculus iliocostalis** (seitlich), der **Musculus longissimus** (in der Mitte) und der **Musculus spinalis** (am nächsten an der Wirbelsäule, medial).",
             "Jeder Strang hat regionale Anteile, die nach dem Bereich benannt sind, in dem sie arbeiten, etwa den Darmbein-Rippen-Muskel der Lendenregion oder den Dornenmuskel der Brustregion."
           ],
           "picture": "Drei Spaghetti-Stränge, die nebeneinander an jeder Seite des Rückens nach oben laufen, von außen nach innen. Der äußere heißt I, der mittlere L, und der, der der Wirbelsäule am nächsten ist, heißt S.",
@@ -254,7 +254,7 @@
             "yoga": "Die Brust in Kobra und Heuschrecke heben und verhindern, dass sich der Rumpf im Stuhl nach vorn faltet."
           },
           "onTheCouch": "Die dicken Stränge, die du seitlich neben den Dornfortsätzen der Lendenwirbel fühlst, sind die Rückenstrecker. Nach langen Läufen oder schwerem Heben haben sie hart gearbeitet, um den Oberkörper aufrecht zu halten, deshalb fühlen sie sich bei vielen Klientinnen verspannt an.",
-          "simpler": "Die Rückenstrecker sind die großen Rückenmuskeln, die die Wirbelsäule aufrichten. Auf jeder Seite gibt es drei Stränge: der Darmbein-Rippen-Muskel außen, der Langeste Rückenmuskel in der Mitte und der Dornenmuskel nah an der Wirbelsäule."
+          "simpler": "Die Rückenstrecker sind die großen Rückenmuskeln, die die Wirbelsäule aufrichten. Auf jeder Seite gibt es drei Stränge: der Musculus iliocostalis außen, der Musculus longissimus in der Mitte und der Musculus spinalis nah an der Wirbelsäule."
         },
         {
           "id": "m11-l3-deep",
@@ -262,7 +262,7 @@
           "paragraphs": [
             "Unter den Rückenstreckern liegen die **Querdornmuskeln** (Musculi transversospinales). Sie verlaufen von den Querfortsätzen zu den Dornfortsätzen. Dazu gehören der **Halbdornmuskel** (Musculus semispinalis) und der **Vielgeteilte Muskel** (Musculus multifidus). Der Multifidus im unteren Rücken hilft, die Wirbelsäule zu strecken und seitlich zu beugen.",
             "Noch tiefer liegen winzige segmentale Muskeln, die **Zwischendornmuskeln** (Musculi interspinales) und die **Zwischenquermuskeln** (Musculi intertransversarii). Sie verbinden jeden Wirbel mit dem nächsten und sind wichtig, um die Wirbelsäule zu stabilisieren.",
-            "Im Nacken strecken, beugen zur Seite und drehen die **Kopfwender** (Musculi splenius) den Kopf.",
+            "Im Nacken strecken, beugen zur Seite und drehen die **Musculi splenii** den Kopf.",
             "Der **Quadratische Lendenmuskel** (Musculus quadratus lumborum) gehört zur hinteren Bauchwand. Er beugt die Wirbelsäule zur Seite und hilft, den Körper zu stabilisieren und die Haltung zu halten."
           ],
           "picture": "Ein Gerüst. Die Rückenstrecker sind die langen Stangen, die über die ganze Höhe laufen. Die Querdornmuskeln sind die schrägen Streben, die von der Seite zur Mitte führen. Die winzigen segmentalen Muskeln sind die kurzen Klammern zwischen jeder Etage, die jedes Gelenk festhalten.",
@@ -308,19 +308,19 @@
             "Den Bauch zusammenpressen"
           ],
           "answer": 1,
-          "explanation": "Die Wirbelsäule strecken: Sie richten dich auf. Beugen ist Aufgabe des geraden Bauchmuskels, also das Gegenteil. Den Kopf zu drehen übernehmen die Kopfwender im Nacken, und den Bauch zusammenzupressen der querverlaufende Bauchmuskel."
+          "explanation": "Die Wirbelsäule strecken: Sie richten dich auf. Beugen ist Aufgabe des geraden Bauchmuskels, also das Gegenteil. Den Kopf zu drehen übernehmen die Musculi splenii im Nacken, und den Bauch zusammenzupressen der querverlaufende Bauchmuskel."
         },
         {
           "id": "m11-q3-2",
           "prompt": "Welcher Strang der Rückenstrecker liegt der Wirbelsäule am nächsten?",
           "options": [
-            "Darmbein-Rippen-Muskel",
-            "Langester Rückenmuskel",
-            "Dornenmuskel",
+            "Musculus iliocostalis",
+            "Musculus longissimus",
+            "Musculus spinalis",
             "Vielgeteilter Muskel"
           ],
           "answer": 2,
-          "explanation": "Der Dornenmuskel, das S am Ende von Ich liebe Spaghetti, der innerste Strang. Der Darmbein-Rippen-Muskel ist der äußere Strang und der Langeste Rückenmuskel der mittlere. Der Vielgeteilte Muskel gehört zur tieferen Querdornmuskulatur, nicht zu den Rückenstreckern."
+          "explanation": "Der Dornenmuskel, das S am Ende von Ich liebe Spaghetti, der innerste Strang. Der Musculus iliocostalis ist der äußere Strang und der Musculus longissimus der mittlere. Der Vielgeteilte Muskel gehört zur tieferen Querdornmuskulatur, nicht zu den Rückenstreckern."
         },
         {
           "id": "m11-q3-3",
@@ -340,7 +340,7 @@
           "options": [
             "Gerader Bauchmuskel",
             "Quadratischer Lendenmuskel",
-            "Dornenmuskel",
+            "Musculus spinalis",
             "Querverlaufender Bauchmuskel"
           ],
           "answer": 1,

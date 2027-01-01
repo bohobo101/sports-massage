@@ -10,12 +10,12 @@
           "paragraphs": [
             "Die Luft kommt hauptsächlich durch die Nase hinein und hinaus. Von dort geht sie durch den **Rachen** (Pharynx), dann durch den **Kehlkopf** (Larynx), dann durch die **Luftröhre** (Trachea).",
             "Die Luftröhre besteht aus 16 bis 20 übereinandergestapelten, hufeisenförmigen Knorpelspangen, die sie offen halten. Unten teilt sie sich in die rechte und die linke **Bronchie**, eine für jede Lunge. Diese verzweigen sich immer wieder in kleinere **Bronchiolen**, die in winzigen Lungenbläschen enden, den **Alveolen**.",
-            "Die Röhren, die nur Luft transportieren, bilden die **Leitungszone**. Die Bereiche, in denen tatsächlich Gase ausgetauscht werden, bilden die **Atmungszone**."
+            "Die Röhren, die nur Luft transportieren, bilden die **leitende Zone**. Die Bereiche, in denen tatsächlich Gase ausgetauscht werden, bilden die **respiratorische Zone**."
           ],
           "picture": "Ein kopfüber stehender Baum, der in deiner Brust wächst. Die Luftröhre ist der Stamm, die Bronchien sind die zwei dicken Äste, die Bronchiolen sind die Zweige, und die Alveolen sind Trauben, die am Ende jedes Zweiges hängen.",
           "memoryAid": {
             "title": "Nikolaus Rudert Kräftig Tapfer Bis Blasen Alle",
-            "text": "Nase, Rachen, Larynx, Trachea, Bronchien, Bronchiolen, Alveolen: der Weg, den die Luft von außen bis zu den Trauben nimmt. Passend, denn Rülpser sind Luft, die den falschen Weg nimmt."
+            "text": "Nase, Rachen, Kehlkopf, Trachea, Bronchien, Bronchiolen, Alveolen: der Weg, den die Luft von außen bis zu den Trauben nimmt."
           },
           "onTheCouch": "Wenn du vorn am Hals deiner Klientin arbeitest, denk daran, was dort liegt: die Luftröhre und die Halsgefäßscheide aus Modul 5. Ein weiterer Grund, warum in diesem Bereich nie tiefer Druck gegeben wird.",
           "simpler": "Die Luft geht durch die Nase hinein, den Rachen und den Kehlkopf hinunter, in die Luftröhre, dann in zwei Bronchien, immer kleinere Röhren, und schließlich in winzige Lungenbläschen, die Alveolen."
@@ -60,7 +60,7 @@
             "Im Kehlkopf"
           ],
           "answer": 2,
-          "explanation": "In den Alveolen, den Trauben an den Zweigen. Luftröhre, Bronchien und Kehlkopf gehören alle zur Leitungszone: Sie transportieren Luft, tauschen aber keine Gase aus."
+          "explanation": "In den Alveolen, den Trauben an den Zweigen. Luftröhre, Bronchien und Kehlkopf gehören alle zur leitende Zone: Sie transportieren Luft, tauschen aber keine Gase aus."
         },
         {
           "id": "m9-q1-3",
@@ -98,7 +98,7 @@
           "paragraphs": [
             "Das Atmen folgt einer Regel: Wird ein Raum größer, sinkt der Druck darin, und Luft strömt aus dem Bereich mit höherem Druck hinein. Das heißt **Boyle-Mariotte-Gesetz**.",
             "Zum ruhigen Einatmen zieht sich das **Zwerchfell** (eine Muskelkuppel unter der Lunge) zusammen und senkt sich. Die **äußeren Zwischenrippenmuskeln**, die Muskeln zwischen den Rippen, heben die Rippen nach oben und außen. Der Brustkorb wird größer, der Druck sinkt, und Luft strömt hinein.",
-            "Das ruhige Ausatmen geschieht passiv: Es braucht keine Energie. Die Muskeln entspannen sich, die Lunge federt durch den **elastischen Rückstoß** zurück, und Luft strömt hinaus.",
+            "Das ruhige Ausatmen geschieht passiv: Es braucht keine Energie. Die Muskeln entspannen sich, die Lunge federt durch die **elastische Rückstellung** zurück, und Luft strömt hinaus.",
             "Ein ruhender Erwachsener atmet etwa 12 bis 18 Mal pro Minute und bewegt bei jedem ruhigen Atemzug etwa 500 Milliliter Luft."
           ],
           "picture": "Ein Blasebalg neben dem Kamin. Zieh die Griffe auseinander, und der Blasebalg wird größer, sodass die Luft hineinrauscht. Lass los, und der Blasebalg schnappt von selbst zu und bläst die Luft hinaus.",
@@ -117,7 +117,7 @@
           "id": "m9-l2-forced",
           "heading": "Angestrengtes Atmen: die Helfer werden gerufen",
           "paragraphs": [
-            "Wenn du mehr Luft brauchst, etwa bei harter Anstrengung, kommen **Hilfsmuskeln** dazu.",
+            "Wenn du mehr Luft brauchst, etwa bei harter Anstrengung, kommen **Atemhilfsmuskeln** dazu.",
             "Angestrengtes Einatmen: Die Halsmuskeln, einschließlich der **Skalenusmuskeln**, heben die Brustwand an. Angestrengtes Ausatmen: Die **inneren Zwischenrippenmuskeln** pressen den Brustkorb zusammen, und die Bauchmuskeln, einschließlich der schrägen Bauchmuskeln, drücken die Bauchorgane gegen das Zwerchfell nach oben."
           ],
           "picture": "Eine Ruderbesatzung. Bei sanftem Paddeln erledigt ein Ruderer (das Zwerchfell) alles. Im Rennen ruft der Steuermann, und alle anderen greifen zu den Riemen: Die Skalenusmuskeln ziehen am Hals, die Bauchmuskeln und die inneren Zwischenrippenmuskeln ziehen beim Ausatmen kräftig.",
@@ -165,7 +165,7 @@
           "id": "m9-q2-2",
           "prompt": "Ruhiges Ausatmen in Ruhe ist…",
           "options": [
-            "Passiv, durch elastischen Rückstoß",
+            "Passiv, durch elastische Rückstellung",
             "Angetrieben von den Bauchmuskeln",
             "Angetrieben von den Skalenusmuskeln",
             "Angetrieben von den äußeren Zwischenrippenmuskeln"

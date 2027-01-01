@@ -9,15 +9,15 @@
           "heading": "Drei Schichten, von oben nach unten",
           "paragraphs": [
             "Die Haut ist das Erste, was deine Hände bei jeder Klientin berühren, also lernen wir sie kennen. Sie hat zwei eigene Schichten: die **Epidermis** oben und die **Dermis** darunter. Darunter liegt die **Subkutis** (Unterhaut). Sie gehört streng genommen nicht zur Haut, wird aber immer zusammen mit ihr gelehrt.",
-            "„Epi“ heißt auf, also liegt die Epidermis auf der Dermis. „Hypo“ heißt unter, also liegt die Subkutis darunter. Die Dermis ist das Füllstück im Sandwich.",
+            "„Epi“ heißt auf, also liegt die Epidermis auf der Dermis. „Sub“ heißt unter, also liegt die Subkutis darunter. Die Dermis ist das Füllstück im Sandwich.",
             "Die Subkutis (auch **Unterhautfettgewebe** genannt) besteht aus lockerem Bindegewebe und Fett. Sie verbindet die Haut mit der **Faszie** um deine Muskeln und Knochen, speichert Fett, hält dich warm und polstert, was darunter liegt."
           ],
           "picture": "Ein Biskuitkuchen. Die dünne Glasur oben ist die Epidermis. Der dicke, federnde Biskuit ist die Dermis. Die weiche Schicht aus Marmelade und Sahne darunter, die ihn auf dem Teller hält, ist die Subkutis.",
           "memoryAid": {
-            "title": "Epi oben, Hypo unten",
-            "text": "Epi heißt auf, hypo heißt unter, die Dermis ist die Füllung. Wie eine Hypodermische Nadel: Sie geht unter die Haut."
+            "title": "Epi oben, Sub unten",
+            "text": "Epi heißt auf, sub heißt unter, die Dermis ist die Füllung. Wie eine subkutane Spritze: Sie geht unter die Haut."
           },
-          "onTheCouch": "Wenn du Öl über den Rücken deiner Klientin gleitest, bewegst du dich über die Epidermis. Der Druck wandert aber durch die Dermis und die weiche Subkutis, bevor er den Muskel erreicht. Eine Klientin mit mehr Unterhautfett hat mehr Polster zwischen deinen Händen und ihren Muskeln.",
+          "onTheCouch": "Wenn du mit Öl über den Rücken deiner Klientin gleitest, bewegst du dich über die Epidermis. Der Druck wandert aber durch die Dermis und die weiche Subkutis, bevor er den Muskel erreicht. Eine Klientin mit mehr Unterhautfett hat mehr Polster zwischen deinen Händen und ihren Muskeln.",
           "simpler": "Die Haut hat eine dünne obere Schicht (Epidermis) und eine dickere Schicht darunter (Dermis). Unter der Haut liegt die Subkutis: Fett und lockeres Gewebe, das die Haut mit den Muskeln darunter verbindet."
         },
         {
@@ -159,10 +159,10 @@
           "heading": "Die Haut als Schutzschild",
           "paragraphs": [
             "Die Haut schützt dich vor Keimen, Chemikalien und der Umwelt und verhindert, dass du austrocknest. Keratin und fettartige Moleküle in der Hornschicht halten Wasser im Körper.",
-            "**Melanin**, gebildet von **Melanozyten** in der Basalschicht, schützt vor UV-Schäden. Schweiß enthält sogar **Dermicidin**, ein natürliches Antibiotikum, das hilft, dass sich Mikroben auf der Haut nicht übermäßig vermehren.",
+            "**Melanin**, gebildet von **Melanozyten** in der Basalschicht, schützt vor UV-Schäden. Schweiß enthält sogar **Dermcidin**, ein natürliches Antibiotikum, das hilft, dass sich Mikroben auf der Haut nicht übermäßig vermehren.",
             "Die Haut bildet außerdem Vitamin D, wenn UV-Licht auf sie trifft."
           ],
-          "picture": "Eine Burgmauer. Die Steine sind abgestorbene Keratinzellen, der Mörtel ist wasserdichtes Fett, die Bogenschützen auf den Zinnen sind das Dermicidin im Schweiß, und das Sonnensegel oben ist das Melanin.",
+          "picture": "Eine Burgmauer. Die Steine sind abgestorbene Keratinzellen, der Mörtel ist wasserdichtes Fett, die Bogenschützen auf den Zinnen sind das Dermcidin im Schweiß, und das Sonnensegel oben ist das Melanin.",
           "memoryAid": {
             "title": "Mauer, wasserdicht, Sonnenschirm, Vitamin D",
             "text": "Die Haut hält Keime draußen, Wasser drin, die Sonne draußen, und sie bildet Vitamin D."
@@ -269,7 +269,7 @@
             "title": "Bewegung ist Gleitmittel",
             "text": "Bewegung hält das Hyaluronan rutschig. Stillstand macht es vielleicht klebrig. Dass Massage hilft, ist eine Theorie, keine Tatsache (noch nicht)."
           },
-          "onTheCouch": "Eine Klientin, die die Woche über im Gips war oder am Schreibtisch saß, kann sich steif fühlen, und das ist nicht nur an den Muskeln. Ermutige sie zu regelmäßiger Bewegung zwischen den Sitzungen, und sei ehrlich: Dass Handarbeit die Faszie lockert, ist eine vielversprechende Idee, die noch erforscht wird.",
+          "onTheCouch": "Eine Klientin, die die Woche über im Gips war oder am Schreibtisch saß, kann sich steif fühlen, und das liegt nicht nur an den Muskeln. Ermutige sie zu regelmäßiger Bewegung zwischen den Sitzungen, und sei ehrlich: Dass Handarbeit die Faszie lockert, ist eine vielversprechende Idee, die noch erforscht wird.",
           "simpler": "Faszienschichten und Muskeln müssen übereinander gleiten. Eine rutschige Substanz namens Hyaluronan hilft dabei. Bewegung hält sie rutschig. Langes Stillsitzen macht sie vielleicht klebrig, das wird aber noch erforscht."
         }
       ],

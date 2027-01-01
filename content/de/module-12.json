@@ -9,14 +9,14 @@
           "heading": "Zwei Knochen und ein schwebendes Blatt",
           "paragraphs": [
             "Der **Schultergürtel** (Gürtel der oberen Extremität) besteht auf jeder Seite aus zwei Knochen: dem **Schlüsselbein** (Klavikula) und dem **Schulterblatt** (Skapula). Der linke und der rechte Schultergürtel sind nicht miteinander verbunden, deshalb bewegt sich jede Seite für sich.",
-            "Das einzige knöcherne Gelenk zwischen dem ganzen Arm und dem Rumpf ist das **Brustbein-Schlüsselbein-Gelenk** (Articulatio sternoclavicularis), an dem das innere Ende des Schlüsselbeins auf der Oberkante des **Brustbeins** (Sternum) sitzt. Am äußeren Ende trifft das Schlüsselbein auf das **Akromion** des Schulterblatts, im **Schultereckgelenk** (Articulatio acromioclavicularis, AC-Gelenk).",
+            "Das einzige knöcherne Gelenk zwischen dem ganzen Arm und dem Rumpf ist das **Sternoklavikulargelenk** (Articulatio sternoclavicularis), an dem das innere Ende des Schlüsselbeins auf der Oberkante des **Brustbeins** (Sternum) sitzt. Am äußeren Ende trifft das Schlüsselbein auf das **Akromion** des Schulterblatts, im **Akromioklavikulargelenk** (Articulatio acromioclavicularis, AC-Gelenk).",
             "Das Schulterblatt hat gar kein Gelenk mit den Rippen. Es wird nur durch Muskeln an Ort und Stelle gehalten, und deshalb kann es so stark gleiten.",
             "Das Schlüsselbein ist der am häufigsten gebrochene Knochen des Körpers. Meist passiert das durch einen Sturz auf die ausgestreckten Arme oder einen Schlag auf die Seite der Schulter."
           ],
           "picture": "Ein Kleiderbügel (das Schlüsselbein), der oben am Brustbein eingehängt ist. Am anderen Ende hängt ein großes, flaches Surfbrett (das Schulterblatt) herab. Das Brett ist an nichts festgeschraubt: Es schwebt auf der Rückseite der Rippen, gehalten nur von einer Menge Muskeln, die an Seilen ziehen.",
           "memoryAid": {
             "title": "Eine Schraube, ein schwebendes Brett",
-            "text": "Das Brustbein-Schlüsselbein-Gelenk ist die einzige knöcherne Schraube zwischen Arm und Rumpf. Alles andere ist Muskel, der das Surfbrett hält."
+            "text": "Das Sternoklavikulargelenk ist die einzige knöcherne Schraube zwischen Arm und Rumpf. Alles andere ist Muskel, der das Surfbrett hält."
           },
           "onTheCouch": "Weil Muskeln das Schulterblatt halten, verändern verspannte oder erschöpfte Schulterblattmuskeln die Bewegung des ganzen Arms. Wenn eine Klientin auf dem Bauch liegt, kannst du oft die Ränder des Schulterblatts sehen und fühlen, wie es sitzt.",
           "simpler": "Der Schultergürtel besteht aus Schlüsselbein und Schulterblatt. Das Schlüsselbein ist die einzige knöcherne Verbindung zwischen Arm und Brustbein. Das Schulterblatt wird nur von Muskeln gehalten."
@@ -26,7 +26,7 @@
           "heading": "Orientierungspunkte am Schulterblatt",
           "paragraphs": [
             "Quer über die Rückseite des Schulterblatts läuft eine Leiste, die **Spina scapulae** (Schulterblattgräte). Die Vertiefung darüber ist die **Fossa supraspinata** (Obergrätengrube), die Vertiefung darunter die **Fossa infraspinata** (Untergrätengrube). Die Vorderseite, die an den Rippen anliegt, ist die **Fossa subscapularis** (Unterschulterblattgrube).",
-            "Die Gräte endet am Akromion, dem knöchernen Schulterhöcker. Der **Processus coracoideus** (Rabenschnabelfortsatz) ist ein Haken auf der Vorderseite, an dem Brust- und Armmuskeln ansetzen. Die **Cavitas glenoidalis** (Gelenkpfanne) ist die flache Pfanne, in der der **Humerus** (Oberarmknochen) sitzt."
+            "Die Gräte endet am Akromion, dem knöchernen Schulterhöhe. Der **Processus coracoideus** (Rabenschnabelfortsatz) ist ein Haken auf der Vorderseite, an dem Brust- und Armmuskeln ansetzen. Die **Cavitas glenoidalis** (Gelenkpfanne) ist die flache Pfanne, in der der **Humerus** (Oberarmknochen) sitzt."
           ],
           "picture": "Ein Schild mit einem Schwert quer darüber. Die Klinge des Schwerts ist die Gräte. Über dem Schwert steht „supra“ (oben), darunter „infra“ (unten). Der Schwertgriff ragt oben an der Schulter heraus, das ist das Akromion.",
           "memoryAid": {
@@ -43,7 +43,7 @@
             "Am Rücken: Der **Trapezmuskel** (Musculus trapezius) zieht die Schulterblätter zusammen, hebt die Schultern und hilft, den Kopf zu strecken. Die **Rhomboideen** (Musculi rhomboidei, großer und kleiner Rautenmuskel) ziehen die Schulterblätter ebenfalls zusammen, zur Wirbelsäule hin.",
             "Auf der Vorderseite: Der **vordere Sägemuskel** (Musculus serratus anterior) zieht das Schulterblatt nach vorn um die Rippen herum und bringt den Arm von der Seite des Körpers nach vorn. Der **kleine Brustmuskel** (Musculus pectoralis minor) zieht die Schulter nach vorn und unten."
           ],
-          "picture": "Rudern in einem Boot. Beim Zurückziehen der Ruder drücken Trapezmuskel und Rhomboideen deine Schulterblätter zusammen. Beim Vorschieben der Ruder für den nächsten Schlag gleitet der vordere Sägemuskel die Schulterblätter nach vorn um die Rippen.",
+          "picture": "Rudern in einem Boot. Beim Zurückziehen der Ruder drücken Trapezmuskel und Rhomboideen deine Schulterblätter zusammen. Beim Vorschieben der Ruder für den nächsten Schlag schiebt der vordere Sägemuskel die Schulterblätter nach vorn um die Rippen.",
           "memoryAid": {
             "title": "Hinten rudern, vorn greifen",
             "text": "Trapezmuskel und Rhomboideen rudern zurück (Schulterblätter zusammenziehen). Der vordere Sägemuskel greift nach vorn (schiebt sie auseinander, um die Rippen herum)."
@@ -61,13 +61,13 @@
           "id": "m12-q1-1",
           "prompt": "Welches ist das einzige knöcherne Gelenk zwischen Arm und Rumpf?",
           "options": [
-            "Das Schultereckgelenk",
-            "Das Brustbein-Schlüsselbein-Gelenk",
+            "Das Akromioklavikulargelenk",
+            "Das Sternoklavikulargelenk",
             "Das Schultergelenk",
             "Das Schulterblatt an den Rippen"
           ],
           "answer": 1,
-          "explanation": "Das Brustbein-Schlüsselbein-Gelenk, die eine Schraube. Das AC-Gelenk verbindet Schlüsselbein und Schulterblatt, beide Teile des Gürtels. Das Schultergelenk verbindet den Arm mit dem Gürtel, nicht mit dem Rumpf, und das Schulterblatt hat kein Gelenk mit den Rippen: Muskeln halten es."
+          "explanation": "Das Sternoklavikulargelenk, die eine Schraube. Das AC-Gelenk verbindet Schlüsselbein und Schulterblatt, beide Teile des Gürtels. Das Schultergelenk verbindet den Arm mit dem Gürtel, nicht mit dem Rumpf, und das Schulterblatt hat kein Gelenk mit den Rippen: Muskeln halten es."
         },
         {
           "id": "m12-q1-2",
@@ -138,7 +138,7 @@
           "picture": "Vier Freunde beim Picknick um den Schultergelenkball, die ihn alle festhalten, damit er nicht wegrollt. Drei sitzen auf der Rückseite (Supraspinatus, Infraspinatus, Teres minor), und einer sitzt auf der Vorderseite (Subscapularis).",
           "memoryAid": {
             "title": "Die Manschette SITZT auf der Schulter",
-            "text": "Supraspinatus, Infraspinatus, Teres minor, Subscapularis: Sehr Ideale Tage Sind Selten. Das letzte S, der Subscapularis, sitzt vorn und dreht den Arm nach innen. Das I und das T sitzen hinten und drehen ihn nach außen."
+            "text": "Supraspinatus, Infraspinatus, Teres minor, Subscapularis: Sonne Ist Total Schön. Das letzte S, der Subscapularis, sitzt vorn und dreht den Arm nach innen. Das I und das T sitzen hinten und drehen ihn nach außen."
           },
           "movements": {
             "everyday": "Werfen, den Hinterkopf kämmen und das Hemd hinten in die Hose stecken.",
@@ -228,7 +228,7 @@
             "title": "Speiche rollt, Suppe hoch",
             "text": "Die Speiche liegt auf der Daumenseite und rollt um die Elle. Supination: Handfläche nach oben, um die Suppe zu halten. Pronation: Handfläche nach unten, die Suppe ist weg."
           },
-          "onTheCouch": "Taste bei einem gebeugten Ellenbogen den Olekranon am Rücken und die beiden knöchernen Höcker am Oberarmknochen links und rechts davon, die Epicondylus medialis und lateralis. Sie sind deine Orientierungspunkte für die Unterarmmuskeln.",
+          "onTheCouch": "Taste bei einem gebeugten Ellenbogen das Olekranon an der Rückseite und die beiden knöchernen Höcker am Oberarmknochen links und rechts davon, den medialen und den lateralen Epikondylus. Sie sind deine Orientierungspunkte für die Unterarmmuskeln.",
           "simpler": "Der Unterarm hat die Speiche (Daumenseite) und die Elle (Kleinfingerseite). Der Ellenbogen ist ein Scharnier. Ein eigenes Gelenk lässt die Speiche rollen, um die Handfläche nach oben (Supination) oder nach unten (Pronation) zu drehen."
         },
         {
@@ -315,7 +315,7 @@
             "Am Akromion"
           ],
           "answer": 1,
-          "explanation": "Am lateralen Epicondylus: Strecker zeigen nach außen. Der mediale Epicondylus ist der Startpunkt der Beuger, die verlockende Verwechslung. Das Olekranon ist die Ellenbogenspitze und das Akromion der Schulterhöcker."
+          "explanation": "Am lateralen Epicondylus: Strecker zeigen nach außen. Der mediale Epicondylus ist der Startpunkt der Beuger, die verlockende Verwechslung. Das Olekranon ist die Ellenbogenspitze und das Akromion der Schulterhöhe."
         },
         {
           "id": "m12-q3-5",
