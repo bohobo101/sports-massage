@@ -13,7 +13,7 @@
     "components/TipRedirect.tsx": "99e62b77688e64edd56be11f78bc7892f8a18942c216d70375f4a320eb83a4dc",
     "components/base.css": "0642278a215d33e3d105a5593b1af12f8994f2baba8c819c83a42e038338aea2",
     "components/kofi.css": "f4c42f8bbd5b3a30b2c29d1db6795bc21b3d8cb8a13fe604c856e3bf165cf226",
-    "lib/kofi.ts": "cca588bd82cd1ec0c479a96b10f8070c439f0fffbc39eeed97533dd202764eba",
+    "lib/kofi.ts": "32067d40dac450609b361c4ac1b93d202251568e3a47a4b1be19029598089a4a",
     "lib/lang.ts": "90c105bb40a6a56f3b50edc150c3dc5b16de1358c858be494a7547b4977f2594",
     "lib/pwa.ts": "3cc85f7d282d67f82a7088a3cb13079637adebac7795e7ac53e9d442c3aba0d9",
     "lib/standard.ts": "78bdb22c5fa1aae7ecf7e88da97f1eb137854eded89c6edc0e81c68aa6e5f6d8",
