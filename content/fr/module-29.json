@@ -1,3 +1,249 @@
 {
-  "lessons": []
+  "lessons": [
+    {
+      "id": "m29-l1-trigger-finger",
+      "title": "Doigt à ressort : le blocage et le clic",
+      "sections": [
+        {
+          "id": "m29-l1-what",
+          "heading": "Ce qu’on ressent",
+          "paragraphs": [
+            "Dans le doigt à ressort, un doigt ou le pouce se bloque en position fléchie, puis claque ou saute lorsqu’il se redresse. Le signe principal est ce blocage, souvent pire le matin.",
+            "La cause est souvent inconnue. Un tendon du doigt ou du pouce s’épaissit, et se bloque lorsque le doigt se plie. Les personnes de plus de 40 ans, et celles qui ont un diabète ou une polyarthrite rhumatoïde, sont plus exposées."
+          ],
+          "picture": "La détente d’un pistolet : elle se bloque, puis lâche avec un déclic.",
+          "memoryAid": {
+            "title": "Blocage et déclic",
+            "text": "Bloqué plié, puis un déclic au moment de se redresser."
+          },
+          "onTheCouch": "Demandez au client de vous montrer le blocage, et notez si le clic est douloureux ou seulement bruyant.",
+          "simpler": "Un doigt se bloque plié, puis claque en se redressant. C’est souvent pire le matin, et plus fréquent après 40 ans."
+        },
+        {
+          "id": "m29-l1-care",
+          "heading": "Que faire",
+          "paragraphs": [
+            "Cela peut disparaître spontanément. Éviter les activités qui aggravent la situation, et prendre des antidouleurs comme l’ibuprofène, sont des premières étapes courantes. Les traitements comprennent l’attelle, les injections de corticoïdes, et la chirurgie si les autres traitements échouent.",
+            "Orientez le client vers un médecin généraliste si cela ne s’améliore pas, ou si cela l’empêche de faire ses activités quotidiennes."
+          ],
+          "onTheCouch": "Ne forcez jamais un doigt bloqué. Orientez le client s’il ne peut pas utiliser sa main pour les tâches quotidiennes.",
+          "picture": "Un feu de signalisation qui reste orange : on le surveille, on ne grille pas le feu.",
+          "memoryAid": {
+            "title": "Demander de l’aide quand ça bloque",
+            "text": "Bloqué depuis des semaines, ou qui gêne la vie quotidienne, c’est un médecin généraliste."
+          },
+          "simpler": "Le doigt à ressort peut disparaître tout seul. Orientez le client vers un médecin généraliste si cela ne s’améliore pas ou gêne ses gestes du quotidien."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m29-q1-1",
+          "prompt": "Quel est le signe principal du doigt à ressort ?",
+          "options": [
+            "Un doigt qui se bloque plié, puis claque en se redressant",
+            "Un engourdissement de toute la main toute la journée",
+            "Un bout de doigt bleu après un temps froid",
+            "Une grosseur indolore uniquement sur la paume"
+          ],
+          "explanation": "Le signe typique est un doigt ou un pouce qui se bloque en position fléchie, puis claque ou saute en se redressant."
+        },
+        {
+          "id": "m29-q1-2",
+          "prompt": "Quel groupe est plus exposé au doigt à ressort ?",
+          "options": [
+            "Les enfants de moins de 10 ans",
+            "Les personnes de plus de 40 ans, et celles qui ont un diabète ou une polyarthrite rhumatoïde",
+            "Seulement les pianistes",
+            "Seulement les personnes qui se sont cassé le poignet"
+          ],
+          "explanation": "Le NHS cite les personnes de plus de 40 ans, et celles qui ont un diabète ou une polyarthrite rhumatoïde, comme plus exposées."
+        },
+        {
+          "id": "m29-q1-3",
+          "prompt": "Quand le client doit-il voir un médecin généraliste ?",
+          "options": [
+            "Jamais",
+            "Si cela ne s’améliore pas, ou si cela gêne les activités quotidiennes",
+            "Seulement après six ans",
+            "Seulement s’il ne sent plus du tout le doigt"
+          ],
+          "explanation": "Le NHS conseille de consulter un médecin généraliste si les symptômes ne s’améliorent pas ou gênent les activités habituelles."
+        },
+        {
+          "id": "m29-q1-4",
+          "prompt": "Quelle est l’action raisonnable du thérapeute face à un doigt bloqué ?",
+          "options": [
+            "Le redresser d’un coup sec",
+            "Orienter si cela gêne les tâches quotidiennes, et ne pas forcer le doigt",
+            "Masser fort jusqu’au clic",
+            "Dire au client que ce n’est rien"
+          ],
+          "explanation": "Ne forcez jamais le doigt. Orientez le client lorsque cela touche sa vie quotidienne."
+        }
+      ]
+    },
+    {
+      "id": "m29-l2-dupuytren",
+      "title": "Maladie de Dupuytren : la paume qui tire",
+      "sections": [
+        {
+          "id": "m29-l2-what",
+          "heading": "Ce qui se passe",
+          "paragraphs": [
+            "Dans la maladie de Dupuytren, un ou plusieurs doigts se plient lentement vers la paume. Elle commence le plus souvent par des nodosités, des creux ou des cordons dans la paume. Les annulaires et les auriculaires sont le plus souvent touchés, et c’est souvent aux deux mains.",
+            "La douleur est peu fréquente, mais le doigt plié peut empêcher la main de reposer à plat ou limiter les tâches quotidiennes."
+          ],
+          "picture": "Une corde dans la paume qui tire lentement un doigt vers le bas.",
+          "memoryAid": {
+            "title": "Nodosités dans la paume, annulaire et auriculaire",
+            "text": "Des nodosités dans la paume, surtout sur l’annulaire et l’auriculaire."
+          },
+          "onTheCouch": "Demandez au client d’essayer de poser la main à plat sur le canapé, et notez si elle reste bien à plat.",
+          "simpler": "Dupuytren fait plier lentement les doigts vers la paume. Cela commence par des nodosités dans la paume, surtout sur l’annulaire et l’auriculaire."
+        },
+        {
+          "id": "m29-l2-treatment",
+          "heading": "Traitement et orientation",
+          "paragraphs": [
+            "Les formes précoces ne nécessitent généralement aucun traitement. Un médecin généraliste peut orienter si le doigt empêche la main de reposer à plat ou gêne les tâches quotidiennes. Le NHS cite la chirurgie pour retirer le tissu (fasciectomie), une technique à l’aiguille (fasciotomie à l’aiguille), et une chirurgie qui retire aussi la peau (dermofasciectomie)."
+          ],
+          "onTheCouch": "Notez les nodosités et le doigt plié lors de la consultation, puis orientez. Ne travaillez pas en profondeur dans une paume contracturée sans avis médical.",
+          "picture": "Un pont qu’on peut réparer, mais seulement lorsque le dommage compte.",
+          "memoryAid": {
+            "title": "Surveiller, puis orienter",
+            "text": "Au début, on surveille. Quand la main ne fonctionne plus, on oriente."
+          },
+          "simpler": "Une maladie de Dupuytren précoce n’a souvent pas besoin de traitement. Si la main devient difficile à utiliser, le médecin généraliste peut orienter vers un spécialiste pour un traitement comme la chirurgie ou les aiguilles."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m29-q2-1",
+          "prompt": "Quels doigts sont le plus souvent touchés par la maladie de Dupuytren ?",
+          "options": [
+            "Le pouce et l’index",
+            "L’annulaire et l’auriculaire",
+            "Le majeur seulement",
+            "Les cinq doigts de façon égale"
+          ],
+          "explanation": "L’annulaire et l’auriculaire sont les doigts les plus souvent touchés."
+        },
+        {
+          "id": "m29-q2-2",
+          "prompt": "Par quoi commence généralement la maladie de Dupuytren ?",
+          "options": [
+            "Une ampoule",
+            "Des nodosités, des creux ou des cordons dans la paume",
+            "Une éruption entre les doigts",
+            "Un bleu sous l’ongle"
+          ],
+          "explanation": "Elle commence généralement par des nodosités, des creux ou des cordons dans la paume."
+        },
+        {
+          "id": "m29-q2-3",
+          "prompt": "Quand un médecin généraliste oriente-t-il habituellement vers un spécialiste ?",
+          "options": [
+            "À la première nodosité",
+            "Lorsqu’un doigt plié empêche la main de reposer à plat ou gêne les tâches quotidiennes",
+            "Seulement après un os cassé",
+            "Jamais"
+          ],
+          "explanation": "L’orientation est conseillée lorsque le doigt plié empêche la main de reposer à plat ou gêne la vie quotidienne."
+        },
+        {
+          "id": "m29-q2-4",
+          "prompt": "Laquelle est une option de traitement du NHS ?",
+          "options": [
+            "La fasciotomie à l’aiguille",
+            "Une guérison par l’eau froide",
+            "Des étirements quotidiens de tout le bras seulement",
+            "Des antibiotiques"
+          ],
+          "explanation": "La fasciotomie à l’aiguille fait partie des trois options principales, avec la fasciectomie et la dermofasciectomie."
+        }
+      ]
+    },
+    {
+      "id": "m29-l3-tos",
+      "title": "Syndrome du défilé thoracique : les nerfs comprimés",
+      "sections": [
+        {
+          "id": "m29-l3-what",
+          "heading": "Où cela se produit et ce qu’on ressent",
+          "paragraphs": [
+            "Le syndrome du défilé thoracique survient lorsque des nerfs ou des vaisseaux sanguins sont comprimés dans l’espace au sommet des côtes. Les symptômes peuvent comprendre une douleur de la nuque, de l’épaule, du bras ou de la main, un engourdissement ou des fourmillements, une faiblesse, un gonflement, et un changement de couleur de la main.",
+            "Les causes comprennent des muscles ou des ligaments tendus, une mauvaise posture, une blessure, des mouvements répétés du bras, et une côte surnuméraire chez certaines personnes."
+          ],
+          "picture": "Un tuyau pincé à la sortie du robinet : l’eau reste bloquée derrière le pincement.",
+          "memoryAid": {
+            "title": "Pincé en haut",
+            "text": "Des nerfs et des vaisseaux pincés au sommet des côtes."
+          },
+          "onTheCouch": "Un engourdissement, un changement de couleur ou un gonflement du bras sont une raison d’orienter, et non de masser la zone.",
+          "simpler": "Les nerfs et les vaisseaux sanguins au sommet des côtes peuvent être comprimés. Cela peut provoquer douleur, engourdissement et faiblesse du bras et de la main."
+        },
+        {
+          "id": "m29-l3-care",
+          "heading": "Ce que fait le thérapeute",
+          "paragraphs": [
+            "La kinésithérapie aide souvent avec l’étirement et le renforcement. Le NHS indique qu’une chirurgie peut être envisagée si les symptômes nerveux persistent malgré la kinésithérapie, si les vaisseaux sont gravement atteints, ou si la cause est une blessure ou une côte surnuméraire.",
+            "Votre rôle est de repérer les signes, d’éviter de travailler sur la zone touchée tant qu’un médecin ne l’a pas vue, et d’orienter."
+          ],
+          "picture": "Un arbitre qui siffle et appelle le médecin.",
+          "memoryAid": {
+            "title": "Repérer, arrêter, orienter",
+            "text": "Repérez les signes, arrêtez le travail sur la zone, et envoyez le client vers un médecin."
+          },
+          "onTheCouch": "Demandez au début de chaque séance si le bras présente des symptômes, et notez tout changement.",
+          "simpler": "Si un client a un engourdissement du bras, une faiblesse ou un changement de couleur, orientez-le vers un médecin. La kinésithérapie est souvent le premier traitement."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m29-q3-1",
+          "prompt": "Où se produit la compression dans le syndrome du défilé thoracique ?",
+          "options": [
+            "Le genou",
+            "L’espace au sommet des côtes",
+            "Le talon",
+            "Le poignet seulement"
+          ],
+          "explanation": "Des nerfs ou des vaisseaux sanguins sont comprimés au niveau du défilé thoracique, l’espace au sommet des côtes."
+        },
+        {
+          "id": "m29-q3-2",
+          "prompt": "Lequel est un symptôme du syndrome du défilé thoracique ?",
+          "options": [
+            "Engourdissement, fourmillements ou faiblesse du bras ou de la main",
+            "Perte soudaine de l’audition",
+            "Yeux secs",
+            "Carie dentaire"
+          ],
+          "explanation": "L’engourdissement, les fourmillements et la faiblesse du bras ou de la main sont des symptômes typiques."
+        },
+        {
+          "id": "m29-q3-3",
+          "prompt": "Quel est le premier traitement que le NHS mentionne habituellement ?",
+          "options": [
+            "Une chirurgie immédiate",
+            "La kinésithérapie avec étirements et renforcement",
+            "De la glace seulement",
+            "Rien"
+          ],
+          "explanation": "La kinésithérapie, pour apprendre les étirements et le renforcement, est le premier traitement, avec une chirurgie si les symptômes persistent."
+        },
+        {
+          "id": "m29-q3-4",
+          "prompt": "Un client a un engourdissement du bras et un changement de couleur. Que faites-vous ?",
+          "options": [
+            "Masser profondément l’épaule",
+            "Orienter vers un médecin, et éviter de travailler sur la zone touchée",
+            "Ne rien faire",
+            "Lui dire de faire plus d’exercice"
+          ],
+          "explanation": "Orientez, et évitez la zone touchée tant qu’un clinicien n’a pas évalué le client."
+        }
+      ]
+    }
+  ]
 }

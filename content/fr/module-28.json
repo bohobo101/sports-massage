@@ -1,3 +1,332 @@
 {
-  "lessons": []
+  "lessons": [
+    {
+      "id": "m28-l1-principles",
+      "title": "Exercice correctif : les principes",
+      "sections": [
+        {
+          "id": "m28-l1-what",
+          "heading": "À quoi sert un exercice correctif",
+          "paragraphs": [
+            "Un **exercice correctif** est un mouvement simple et planifié que le client fait entre les séances pour soutenir le traitement. Le renforcement aide à soutenir une articulation, et l’étirement aide à conserver son amplitude de mouvement.",
+            "Ce n’est pas un entraînement. Il commence petit, utilise des mouvements que le client peut gérer, et progresse lentement. Vous le choisissez à partir de ce que vous avez relevé lors de l’évaluation, dans les modules 18 et 23."
+          ],
+          "picture": "Arroser une plante un peu et souvent. Un seul gros seau le dimanche ne fait pas le même travail.",
+          "memoryAid": {
+            "title": "Petit, planifié, confortable",
+            "text": "Commencez petit, planifiez chaque étape, et évitez toute douleur."
+          },
+          "onTheCouch": "Demandez au client de vous montrer l’exercice avant qu’il rentre chez lui. Vérifiez la posture, et notez le nombre de répétitions et la fréquence.",
+          "simpler": "Un exercice correctif est un petit mouvement planifié que le client fait entre les séances. Il aide le mouvement et la force à revenir. Il commence petit et progresse lentement."
+        },
+        {
+          "id": "m28-l1-rules",
+          "heading": "Trois règles avant toute prescription",
+          "paragraphs": [
+            "Commencez par **vérifier la sécurité** : ne donnez aucun exercice s’il existe un signe d’alerte relevé dans les modules précédents. Ensuite, **échauffez** : cinq à dix minutes de mouvements faciles, comme la marche. Enfin, **montrez et observez** : le client fait l’exercice avec vous, et vous le revérifiez la fois suivante.",
+            "L’exercice ne doit pas faire mal. Gardez une liste courte. Dans une petite étude menée auprès d’adultes de plus de 65 ans, les personnes à qui l’on avait donné deux exercices les ont mieux réalisés que celles à qui l’on en avait donné huit. Notez les séries, les répétitions, la fréquence et l’endroit où le client doit ressentir l’effort."
+          ],
+          "picture": "Une liste de courses. Deux articles, et on s’en souvient. Huit articles, et on rentre sans le lait.",
+          "memoryAid": {
+            "title": "Sûr, échauffé, montré",
+            "text": "Vérifiez que c’est sans danger, échauffez, puis montrez et observez."
+          },
+          "onTheCouch": "Demandez au client de vous réexpliquer l’exercice avant qu’il parte. S’il peut l’expliquer, il pourra le faire chez lui.",
+          "simpler": "Vérifiez que c’est sans danger, échauffez, et observez le client pendant qu’il fait l’exercice. Donnez peu d’exercices et notez-les. L’exercice ne doit pas faire mal."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m28-q1-1",
+          "prompt": "À quoi sert un exercice correctif ?",
+          "options": [
+            "Construire l’entraînement le plus dur possible",
+            "Soutenir le traitement en restaurant le mouvement et la force",
+            "Remplacer complètement le traitement",
+            "Tester le niveau de douleur que le client supporte"
+          ],
+          "explanation": "Il soutient le traitement en restaurant le mouvement et la force. Ce n’est pas un entraînement difficile, il ne remplace pas le traitement, et ce n’est pas un test de douleur."
+        },
+        {
+          "id": "m28-q1-2",
+          "prompt": "Que doit-on faire avant les exercices eux-mêmes ?",
+          "options": [
+            "Une charge lourde",
+            "Cinq à dix minutes de mouvements faciles pour s’échauffer",
+            "Un maximum de répétitions",
+            "Un long maintien statique jusqu’à la douleur"
+          ],
+          "explanation": "Échauffez-vous avec quelque chose de facile, comme la marche. Une charge lourde et un maximum de répétitions ne sont pas un point de départ, et l’exercice ne doit pas faire mal."
+        },
+        {
+          "id": "m28-q1-3",
+          "prompt": "Dans une petite étude menée auprès d’adultes de plus de 65 ans, qui a le mieux réalisé ses exercices ?",
+          "options": [
+            "Les personnes à qui l’on en avait donné deux",
+            "Les personnes à qui l’on en avait donné huit",
+            "Les personnes à qui l’on n’en avait donné aucun",
+            "Il n’y a pas eu de différence entre les groupes"
+          ],
+          "explanation": "Les personnes à qui l’on avait donné deux exercices les ont mieux réalisés que celles qui en avaient huit. Une liste longue peut paraître plus complète, mais une liste courte est plus facile à bien faire."
+        },
+        {
+          "id": "m28-q1-4",
+          "prompt": "Le client dit que l’exercice fait mal. Que faites-vous ?",
+          "options": [
+            "Lui dire de forcer",
+            "Arrêter, puis le rendre plus facile ou le changer",
+            "Doubler les répétitions",
+            "Ne rien faire, car la douleur veut dire que ça marche"
+          ],
+          "explanation": "Ces exercices ne doivent pas faire mal, arrêtez donc et adaptez. « Pas de douleur, pas de gain » est une idée tentante, mais elle ne s’applique pas ici."
+        }
+      ]
+    },
+    {
+      "id": "m28-l2-spine-hip",
+      "title": "Exercice correctif pour la colonne et la hanche",
+      "sections": [
+        {
+          "id": "m28-l2-spine",
+          "heading": "Colonne : choisir ce que le client fera",
+          "paragraphs": [
+            "Le **chien d’arrêt** et la **planche** sont deux choix courants. Le chien d’arrêt, à quatre pattes, avec le bras et la jambe opposés tendus, travaille les extenseurs du dos et les muscles fessiers. La planche travaille aussi les abdominaux. Le module 22 en dit plus sur la planche.",
+            "On entend parfois que toute personne souffrant du dos a besoin d’exercices spécifiques pour le tronc. Une revue Cochrane a montré qu’ils donnent à peu près les mêmes résultats que d’autres types d’exercices. Choisissez donc ce que le client aime, peut faire sans danger et continuera à faire. Arrêtez si la douleur s’étend ou si de nouveaux symptômes apparaissent."
+          ],
+          "picture": "Un chien qui montre un oiseau : une patte avant tendue, la patte arrière opposée étirée derrière, parfaitement immobile.",
+          "memoryAid": {
+            "title": "Le meilleur, c’est celui qu’on fait",
+            "text": "Aucun type d’exercice n’est nettement meilleur pour une lombalgie chronique, alors choisissez celui qui sera fait."
+          },
+          "onTheCouch": "Commencez par quelques secondes de chien d’arrêt, et surveillez les tremblements ou un dos qui s’affaisse. Pour le rendre plus facile, ne bougez que la jambe.",
+          "simpler": "Le chien d’arrêt et la planche travaillent tous deux le dos et le tronc. Aucun type d’exercice n’est nettement meilleur pour le dos, donc choisissez celui que le client aime et continuera à faire."
+        },
+        {
+          "id": "m28-l2-hip",
+          "heading": "Hanche : renforcer le côté, étirer doucement l’avant",
+          "paragraphs": [
+            "L’**abduction de hanche**, c’est-à-dire lever la jambe sur le côté, travaille le moyen fessier et les autres muscles de l’extérieur de la hanche. Le client peut le faire allongé sur le côté. N’ajoutez une petite charge que lorsque l’exercice devient facile.",
+            "Si l’avant de la hanche semble raide, ajoutez un étirement court et doux des fléchisseurs de hanche. Dans une revue d’études, des étirements de 30 à 90 secondes n’ont pas diminué la performance, tandis que des étirements très longs l’ont diminuée très légèrement. Gardez le bassin stable dans les deux exercices."
+          ],
+          "picture": "Un pont-levis qui se lève et s’abaisse lentement, pendant que le château reste immobile.",
+          "memoryAid": {
+            "title": "Lever le pont, immobiliser le château",
+            "text": "La jambe bouge, et le bassin reste en place."
+          },
+          "onTheCouch": "Posez la main du client sur son propre os iliaque, pour qu’il sente si le bassin bascule. Si c’est le cas, réduisez l’amplitude du mouvement.",
+          "simpler": "Levez la jambe sur le côté pour renforcer l’extérieur de la hanche. Étirez doucement et brièvement l’avant de la hanche. Gardez le bassin immobile."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m28-q2-1",
+          "prompt": "Quel type d’exercice est nettement le meilleur pour une lombalgie chronique ?",
+          "options": [
+            "Les exercices de stabilité du tronc",
+            "Aucun n’est nettement meilleur, on choisit donc ce qui convient au client",
+            "Le port de charges lourdes",
+            "Le repos au lit"
+          ],
+          "explanation": "Une revue Cochrane a montré que les exercices de type gainage donnent des résultats proches d’autres exercices. C’est un bon choix, mais il n’a rien de spécial, et le repos au lit n’est pas conseillé."
+        },
+        {
+          "id": "m28-q2-2",
+          "prompt": "Quel muscle est généralement ciblé pour renforcer le côté de la hanche ?",
+          "options": [
+            "Le moyen fessier",
+            "Le peaucier du cou",
+            "Le masséter",
+            "Le diaphragme"
+          ],
+          "explanation": "Le moyen fessier est le muscle habituellement ciblé pour le côté de la hanche. Le peaucier du cou, le masséter et le diaphragme ne sont pas des muscles de la hanche."
+        },
+        {
+          "id": "m28-q2-3",
+          "prompt": "Pendant une élévation de jambe sur le côté, le bassin du client bascule vers l’arrière. Que faites-vous ?",
+          "options": [
+            "Ajouter une charge",
+            "Réduire l’amplitude du mouvement",
+            "Lui demander de forcer",
+            "Accélérer le mouvement"
+          ],
+          "explanation": "Une élévation plus petite permet au client de garder le bassin immobile, pour que les bons muscles travaillent. Une charge supplémentaire ou de la vitesse rendraient le contrôle plus difficile."
+        },
+        {
+          "id": "m28-q2-4",
+          "prompt": "Quels muscles le chien d’arrêt travaille-t-il surtout ?",
+          "options": [
+            "Les extenseurs du dos et les muscles fessiers",
+            "Les biceps et les triceps",
+            "Les muscles du mollet",
+            "Les fléchisseurs du cou"
+          ],
+          "explanation": "Le chien d’arrêt travaille les muscles le long du dos et les fessiers. Le bras se tend, mais les biceps et les triceps ne sont pas la cible principale."
+        }
+      ]
+    },
+    {
+      "id": "m28-l3-shoulder-knee",
+      "title": "Exercice correctif pour l’épaule et le genou",
+      "sections": [
+        {
+          "id": "m28-l3-shoulder",
+          "heading": "Épaule : balancer d’abord, renforcer ensuite",
+          "paragraphs": [
+            "Le **pendule** est un bon point de départ en douceur. Le client se penche vers l’avant, une main posée sur une table, laisse le bras douloureux pendre, et le balance légèrement d’avant en arrière, d’un côté à l’autre, puis en cercles.",
+            "Viennent ensuite les étirements et le renforcement de la coiffe des rotateurs et des muscles autour de l’omoplate, tous sans douleur. Gardez l’épaule en mouvement, mais réduisez les gestes répétés au-dessus de la tête tant qu’elle est irritée."
+          ],
+          "picture": "Une horloge de parquet. Le corps est le coffre, immobile, et le bras est le balancier, qui oscille sans effort.",
+          "memoryAid": {
+            "title": "Balancer, étirer, renforcer",
+            "text": "D’abord des balancements doux, puis des étirements, puis la force."
+          },
+          "onTheCouch": "Vérifiez que le dos du client n’est pas arrondi, que ses genoux ne sont pas verrouillés, et que le bras pend librement. Le balancement doit paraître nonchalant.",
+          "simpler": "Commencez par de doux balancements du pendule, en laissant le bras pendre et osciller. Ajoutez ensuite des étirements et du renforcement qui ne font pas mal. Pour l’instant, évitez les gestes au-dessus de la tête."
+        },
+        {
+          "id": "m28-l3-knee",
+          "heading": "Genou : demi-squats et hanches",
+          "paragraphs": [
+            "Un **demi-squat** travaille les quadriceps, les fessiers et les ischio-jambiers. Le client abaisse le bassin d’environ 25 cm, comme pour s’asseoir sur une chaise, le poids sur les talons, puis se relève. Un dossier de chaise ou un mur aide à garder l’équilibre.",
+            "Ajoutez l’abduction de hanche de la leçon 28.2, car les exercices de hanche et de genou combinés peuvent davantage soulager la douleur rotulienne que les seuls exercices de genou. Le squat peut réveiller la douleur de la rotule : réduisez alors l’amplitude, ou choisissez un autre exercice, si cela fait mal."
+          ],
+          "picture": "Se poser doucement sur une lunette de toilette froide. Lentement, avec contrôle, et prêt à se relever droit.",
+          "memoryAid": {
+            "title": "Planer au-dessus de la chaise",
+            "text": "Descendez comme pour vous asseoir, arrêtez bien avant un squat complet, et relevez-vous en poussant sur les talons."
+          },
+          "onTheCouch": "Observez de face et de profil. Si cela fait mal, essayez une amplitude plus petite avant d’abandonner l’exercice.",
+          "simpler": "Un demi-squat renforce les cuisses et les fessiers. Descendez un peu, comme pour vous asseoir sur une chaise, puis relevez-vous. Réduisez l’amplitude si cela fait mal, et renforcez aussi les hanches."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m28-q3-1",
+          "prompt": "Quel est un moyen doux de commencer un exercice d’épaule ?",
+          "options": [
+            "Le développé au-dessus de la tête avec des haltères",
+            "Des balancements du pendule",
+            "Des tractions",
+            "Lancer une balle fort"
+          ],
+          "explanation": "Les balancements du pendule laissent le bras pendre et bouger sans grand effort. Les autres chargent fortement l’épaule ou travaillent au-dessus de la tête, ce qui peut l’irriter."
+        },
+        {
+          "id": "m28-q3-2",
+          "prompt": "Quel groupe musculaire est souvent ciblé pour renforcer le genou ?",
+          "options": [
+            "Les quadriceps",
+            "Le peaucier du cou",
+            "Le trapèze seul",
+            "Le releveur de l’omoplate"
+          ],
+          "explanation": "Les quadriceps sont souvent ciblés pour renforcer le genou. Le peaucier, le trapèze et le releveur de l’omoplate ne sont pas des muscles du genou."
+        },
+        {
+          "id": "m28-q3-3",
+          "prompt": "Un demi-squat réveille la douleur de la rotule. Que tentez-vous ?",
+          "options": [
+            "Un squat plus profond",
+            "Une amplitude plus petite, ou un autre exercice",
+            "Plus de répétitions",
+            "Un poids plus lourd"
+          ],
+          "explanation": "Le squat peut réveiller la douleur de la rotule : réduisez donc l’amplitude ou changez d’exercice. Aller plus bas, plus lourd ou plus longtemps ajoute ce qui cause la douleur."
+        },
+        {
+          "id": "m28-q3-4",
+          "prompt": "Pourquoi ajouter des exercices de hanche pour une douleur rotulienne ?",
+          "options": [
+            "Ils peuvent davantage aider que les seuls exercices de genou",
+            "Ils remplacent le besoin d’évaluation",
+            "Ils redressent aussitôt la rotule",
+            "Le genou n’a pas de muscles"
+          ],
+          "explanation": "Les exercices de hanche et de genou combinés peuvent réduire la douleur davantage que le travail du genou seul. Les preuves sont de faible qualité, et rien ne redresse la rotule aussitôt."
+        }
+      ]
+    },
+    {
+      "id": "m28-l4-ankle-hand",
+      "title": "Exercice correctif pour la cheville, le coude, le poignet et la main",
+      "sections": [
+        {
+          "id": "m28-l4-ankle",
+          "heading": "Cheville : équilibre et montées sur la pointe des pieds",
+          "paragraphs": [
+            "Le travail d’équilibre compte après une entorse, car un mauvais équilibre mène souvent à une nouvelle entorse. Commencez par vous tenir debout sur une jambe, à côté d’un mur. Une fois stable, retirez l’appui, puis essayez plus tard les yeux fermés. Chez des sportifs, le travail d’équilibre a réduit presque de moitié le risque d’entorse.",
+            "Les **montées sur la pointe des pieds** renforcent le mollet. Commencez sur les deux pieds, une main posée sur une chaise, puis passez sur un seul pied à mesure que la force augmente."
+          ],
+          "picture": "Un funambule avec sa perche. Utilisez la perche au début, puis posez-la.",
+          "memoryAid": {
+            "title": "Mur, sans mur, yeux fermés",
+            "text": "Trois étapes pour l’équilibre : avec appui, sans appui, puis sans regarder."
+          },
+          "onTheCouch": "Notez combien de temps le client tient en équilibre sur chaque jambe, et comparez les deux côtés à chaque séance.",
+          "simpler": "Entraînez-vous à vous tenir debout sur une jambe, avec un mur à proximité au début. Ajoutez des montées sur la pointe des pieds sur les deux pieds, puis sur un seul. Un bon équilibre aide à prévenir une nouvelle entorse."
+        },
+        {
+          "id": "m28-l4-arm",
+          "heading": "Coude, poignet et main",
+          "paragraphs": [
+            "Pour le **coude du joueur de tennis**, les exercices qui renforcent les muscles de l’avant-bras peuvent aider, une fois que le client a réduit ce qui aggrave la douleur. Augmentez la charge lentement, sur plusieurs semaines.",
+            "Pour le **syndrome du canal carpien**, il existe peu de preuves que des exercices de la main soulagent les symptômes. Le port d’une attelle de nuit et la réduction des prises de force viennent d’abord. Arrêtez tout exercice de la main qui provoque un engourdissement, des fourmillements ou une douleur vive."
+          ],
+          "picture": "Apprendre une gamme au piano. Lent, léger et régulier vaut mieux que fort et une fois par mois.",
+          "memoryAid": {
+            "title": "Moins de contrainte, puis plus de force",
+            "text": "Réduisez d’abord l’irritation, puis renforcez le muscle."
+          },
+          "onTheCouch": "Demandez au client de vous montrer comment il tient un sac ou un téléphone. Changez une habitude à la fois.",
+          "simpler": "Pour le coude du joueur de tennis, allégez la charge puis renforcez l’avant-bras. Pour le canal carpien, les exercices de la main peuvent un peu aider. Arrêtez s’il y a un engourdissement, des fourmillements ou une douleur vive."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m28-q4-1",
+          "prompt": "Pour une cheville instable, que doit utiliser le client au début du travail d’équilibre ?",
+          "options": [
+            "Rien, à pleine vitesse",
+            "Un appui, comme un mur, retiré à mesure que l’équilibre progresse",
+            "Une charge lourde",
+            "Les yeux fermés"
+          ],
+          "explanation": "Un appui au départ, retiré progressivement, est la façon sûre de construire l’équilibre. La pleine vitesse, les charges lourdes et les yeux fermés ne conviennent pas pour un début."
+        },
+        {
+          "id": "m28-q4-2",
+          "prompt": "Pour le syndrome du canal carpien, quelle est la solidité des preuves en faveur des exercices de la main ?",
+          "options": [
+            "Très solides",
+            "Il existe peu de preuves",
+            "Ils aggravent toujours la situation",
+            "Ils remplacent l’attelle de nuit"
+          ],
+          "explanation": "Le NHS dit qu’il existe peu de preuves. Ils peuvent être essayés en complément d’une attelle de nuit, mais ils ne la remplacent pas."
+        },
+        {
+          "id": "m28-q4-3",
+          "prompt": "Quand le client doit-il arrêter un exercice de la main ou du poignet ?",
+          "options": [
+            "Lorsqu’il ressent un étirement confortable",
+            "Lorsqu’un engourdissement, des fourmillements ou une douleur vive apparaissent",
+            "Jamais",
+            "Lorsqu’il s’ennuie"
+          ],
+          "explanation": "Engourdissement, fourmillements ou douleur vive sont des raisons d’arrêter. Un étirement confortable ou l’ennui ne sont pas des raisons d’arrêter."
+        },
+        {
+          "id": "m28-q4-4",
+          "prompt": "Qu’ont trouvé les recherches sur le travail d’équilibre chez les sportifs ?",
+          "options": [
+            "Il a réduit presque de moitié le risque d’entorse de cheville",
+            "Il a provoqué davantage d’entorses",
+            "Il ne sert qu’aux nageurs",
+            "Il n’a fait aucune différence"
+          ],
+          "explanation": "Une revue a montré que le travail d’équilibre réduisait le risque de 46 pour cent. C’est simple, ne nécessite aucun matériel, et convient à presque toute personne qui peut se tenir debout en sécurité."
+        }
+      ]
+    }
+  ]
 }
