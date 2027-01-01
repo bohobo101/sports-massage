@@ -1,3 +1,345 @@
 {
-  "lessons": []
+  "lessons": [
+    {
+      "id": "m19-l1-strokes",
+      "title": "Les cinq gestes classiques",
+      "sections": [
+        {
+          "id": "m19-l1-glide-knead",
+          "heading": "Effleurage et pétrissage",
+          "paragraphs": [
+            "Le **massage classique (suédois)** utilise cinq gestes principaux : l’**effleurage**, le **pétrissage**, la **friction**, le **tapotement** et la **vibration**.",
+            "L’effleurage est un mouvement de glissement et de caresse sur la peau, en général vers le cœur. Il n’essaie pas de déplacer le muscle sous-jacent. C’est le geste que vous utilisez le plus, surtout pour ouvrir et clore une séance. Vous pouvez utiliser la paume, un poing souple ou le dos des doigts.",
+            "Le pétrissage est un pétrissage au sens propre : vous comprimez, soulevez et relâchez le tissu mou. Les variantes incluent le pressage, le soulèvement, le roulement et l’essorage. Utilisez-le quand vous voulez un effet plus profond que l’effleurage."
+          ],
+          "picture": "Effleurage : lisser une nappe avec des mains à plat. Pétrissage : pétrir une grosse boule de pâte à pain, en la pressant, en la soulevant et en la roulant.",
+          "memoryAid": {
+            "title": "L’effleurage glisse, le pétrissage pétrit",
+            "text": "Les noms sont français. Effleurer veut dire frôler légèrement, donc l’effleurage glisse sur la surface. Pétrir veut dire travailler la pâte, donc le pétrissage est le geste de la pâte à pain."
+          },
+          "onTheCouch": "Commencez un massage avant l’effort ou de récupération par de longs effleurages vers le cœur, le long de la jambe, pour réchauffer la zone et détendre le client, puis passez au pétrissage sur le mollet et les quadriceps.",
+          "simpler": "L’effleurage est un glissement doux, en général vers le cœur. Le pétrissage consiste à presser, soulever et relâcher le muscle."
+        },
+        {
+          "id": "m19-l1-rub-tap-shake",
+          "heading": "Friction, tapotement et vibration",
+          "paragraphs": [
+            "La friction est un petit mouvement de frottement ferme, souvent circulaire ou en travers des fibres du tissu, qui vise des structures plus profondes. Évitez-la sur les blessures fraîches ou enflammées.",
+            "Le tapotement est une percussion rythmée : hachage, claquement, tapotement ou martèlement, souvent avec des mains qui alternent rapidement.",
+            "La vibration est un secouement rapide ou un tremblement d’une partie du corps, utilisé pendant un court moment."
+          ],
+          "picture": "Friction : frotter une tache tenace sur une chemise avec le pouce. Tapotement : un batteur qui marque un rythme rapide. Vibration : une gelée qui tremble dans une assiette.",
+          "memoryAid": {
+            "title": "Cinq verbes, cinq gestes",
+            "text": "Les cinq gestes dans l’ordre : Effleurer, Pétrir, Frictionner, Tapoter, Vibrer. Le même ordre que dans la liste, à répéter à voix haute."
+          },
+          "onTheCouch": "Un tapotement vif et un effleurage rapide conviennent à un massage avant l’épreuve, quand vous voulez que l’athlète se sente dynamique. La friction se pratique sur un point précis, et jamais sur une blessure fraîche, chaude ou gonflée.",
+          "simpler": "La friction est un petit frottement ferme sur un point. Le tapotement est une percussion rythmée. La vibration est un secouement rapide. Ne pratiquez pas la friction sur une blessure fraîche et enflammée."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m19-q1-1",
+          "prompt": "Quel geste est un glissement sur la peau, en général vers le cœur ?",
+          "options": [
+            "Le pétrissage",
+            "L’effleurage",
+            "Le tapotement",
+            "La friction"
+          ],
+          "explanation": "L’effleurage glisse (effleurer, frôler). Le pétrissage pétrit, le tapotement tapote, et la friction est un frottement ferme sur un point."
+        },
+        {
+          "id": "m19-q1-2",
+          "prompt": "Quel geste ressemble au pétrissage d’une pâte à pain ?",
+          "options": [
+            "L’effleurage",
+            "La vibration",
+            "Le pétrissage",
+            "Le tapotement"
+          ],
+          "explanation": "Le pétrissage (pétrir) : comprimer, soulever et relâcher. L’effleurage est la réponse tentante, car c’est aussi un geste principal, mais il glisse sur la surface. La vibration secoue et le tapotement frappe."
+        },
+        {
+          "id": "m19-q1-3",
+          "prompt": "Le hachage et le claquement sont des variantes de quel geste ?",
+          "options": [
+            "Le tapotement",
+            "Le pétrissage",
+            "L’effleurage",
+            "La friction"
+          ],
+          "explanation": "Le tapotement est une percussion, le geste du batteur. Le pétrissage comprend l’essorage et le roulement, pas le hachage. L’effleurage glisse et la friction frotte."
+        },
+        {
+          "id": "m19-q1-4",
+          "prompt": "Où faut-il éviter la friction ?",
+          "options": [
+            "Sur un mollet sain et échauffé",
+            "Sur une blessure fraîche ou enflammée",
+            "Sur le dos",
+            "Partout après un effleurage"
+          ],
+          "explanation": "Évitez la friction sur les blessures fraîches ou enflammées, comme vous l’avez appris avec PEACE au module 16. Un mollet ou un dos sains peuvent supporter la friction, et faire suivre un effleurage est l’ordre normal, pas une raison de l’éviter."
+        }
+      ]
+    },
+    {
+      "id": "m19-l2-effects",
+      "title": "Ce que le massage fait au corps",
+      "sections": [
+        {
+          "id": "m19-l2-four-ways",
+          "heading": "Quatre façons possibles d’agir du massage",
+          "paragraphs": [
+            "Une revue bien connue de Weerapong, Hume et Kolt a classé les effets proposés du massage en quatre groupes.",
+            "**Biomécanique** : la pression pourrait rendre le muscle plus souple (moins raide), ce qui augmente l’**amplitude de mouvement**.",
+            "**Physiologique** : la pression pourrait augmenter la circulation sanguine, et le frottement pourrait réchauffer le muscle.",
+            "**Neurologique** : selon la technique, le massage pourrait rendre les nerfs du muscle plus ou moins excitables.",
+            "**Psychologique** : moins d’anxiété et une meilleure humeur, ce qui favorise la détente.",
+            "Les auteurs ont été honnêtes : beaucoup de ces mécanismes sont proposés plutôt que prouvés, et il existe peu de données scientifiques sur l’amélioration de la performance grâce au massage."
+          ],
+          "picture": "Quatre portes menant à la même salle de massage, étiquetées Corps, Sang, Cerveau et Humeur. Certaines portes portent le mot « prouvé », et d’autres disent « nous le pensons ».",
+          "memoryAid": {
+            "title": "Corps, sang, cerveau, humeur",
+            "text": "Biomécanique (tissus du corps), physiologique (sang et chaleur), neurologique (cerveau et nerfs), psychologique (humeur). Quatre portes, pas toutes entièrement prouvées."
+          },
+          "onTheCouch": "Quand un client demande comment le massage aide, vous pouvez dire qu’il peut soulager la raideur, aider à se détendre, améliorer l’humeur et réduire les courbatures, sans promettre ce que les preuves ne montrent pas.",
+          "simpler": "Le massage pourrait agir de quatre façons : sur les tissus (moins de raideur), sur la circulation et la chaleur, sur les nerfs et sur l’humeur. Beaucoup de ces effets font encore l’objet de recherches."
+        },
+        {
+          "id": "m19-l2-soreness",
+          "heading": "Où les preuves sont les plus solides : les courbatures",
+          "paragraphs": [
+            "Le soutien le plus solide au massage sportif concerne les courbatures musculaires. Vous avez rencontré la revue de Guo au module 17 : un massage après un effort intense était associé à moins de douleurs à 24, 48 et 72 heures.",
+            "Cette même revue a aussi trouvé une meilleure force musculaire après le massage. L’ancienne revue de Weerapong avait trouvé moins de douleurs, mais aucun effet sur la perte de fonction musculaire : la recherche est donc encore en développement.",
+            "Le côté psychologique compte aussi. Un client qui se sent détendu et bien pris en charge récupère dans de meilleures conditions."
+          ],
+          "picture": "Un coureur le lendemain d’un marathon, qui gémit dans les escaliers d’un côté. De l’autre côté, un coureur qui a eu un massage, encore raide, mais qui descend les marches un peu plus à l’aise.",
+          "memoryAid": {
+            "title": "Courbaturé ? Le massage marque des points",
+            "text": "Les preuves les plus solides pour le massage sportif concernent les courbatures après un effort intense. C’est là qu’il obtient les meilleurs résultats."
+          },
+          "onTheCouch": "Un massage de récupération le lendemain d’une course est un bon usage de vos compétences. Gardez une pression confortable sur les muscles douloureux : vous soulagez les courbatures, vous ne cherchez pas à briser quoi que ce soit.",
+          "simpler": "La meilleure preuve du massage sportif est qu’il réduit les courbatures après un effort intense. Ses effets sur la performance sont moins certains."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m19-q2-1",
+          "prompt": "Quel groupe d’effets couvre la baisse de l’anxiété et la meilleure humeur ?",
+          "options": [
+            "Biomécanique",
+            "Physiologique",
+            "Neurologique",
+            "Psychologique"
+          ],
+          "explanation": "Psychologique : la porte de l’humeur. Biomécanique concerne la raideur des tissus, physiologique la circulation et la chaleur, et neurologique l’excitabilité des nerfs."
+        },
+        {
+          "id": "m19-q2-2",
+          "prompt": "Selon Weerapong et ses collègues, dans quelle mesure les mécanismes du massage sont-ils prouvés ?",
+          "options": [
+            "Entièrement prouvés",
+            "Beaucoup sont proposés, avec peu de données sur la performance",
+            "Entièrement réfutés",
+            "Prouvés seulement pour la nuque"
+          ],
+          "explanation": "Beaucoup sont proposés plutôt que prouvés, et il existe peu de données sur la performance. « Entièrement prouvés » exagère et « réfutés » minimise. Rien dans la revue ne limite le massage à la nuque."
+        },
+        {
+          "id": "m19-q2-3",
+          "prompt": "Où les preuves en faveur du massage sportif sont-elles les plus solides ?",
+          "options": [
+            "Faire courir les athlètes plus vite",
+            "Réduire les courbatures après un effort intense",
+            "Guérir la tendinopathie",
+            "Éliminer l’acide lactique"
+          ],
+          "explanation": "Courbaturé ? Le massage marque des points. Courir plus vite n’est pas bien soutenu, la tendinopathie demande une gestion de la charge, et l’acide lactique est le mythe de la prochaine leçon."
+        },
+        {
+          "id": "m19-q2-4",
+          "prompt": "Lequel est un effet biomécanique proposé du massage ?",
+          "options": [
+            "Une meilleure humeur",
+            "Moins de raideur musculaire et plus d’amplitude de mouvement",
+            "Une excitabilité nerveuse accrue",
+            "Moins d’anxiété"
+          ],
+          "explanation": "Biomécanique est la porte des tissus du corps : muscle plus souple, moins de raideur, plus d’amplitude. L’humeur et l’anxiété sont psychologiques, et l’excitabilité nerveuse est neurologique."
+        }
+      ]
+    },
+    {
+      "id": "m19-l3-myths",
+      "title": "Mythes du massage et affirmations honnêtes",
+      "sections": [
+        {
+          "id": "m19-l3-lactic",
+          "heading": "Mythe : le massage élimine l’acide lactique",
+          "paragraphs": [
+            "Beaucoup de gens croient que le massage accélère la circulation sanguine et évacue l’**acide lactique** des muscles fatigués.",
+            "Wiltshire et ses collègues ont testé cela en 2010. Douze personnes ont fait un exercice intense de force de préhension, puis ont récupéré au repos, par un exercice léger ou par un massage (effleurage et pétrissage). La circulation dans l’avant-bras était la plus forte au repos passif, et la plus faible avec le massage, et le massage ralentissait l’élimination du **lactate**.",
+            "C’était une petite étude sur l’avant-bras, qui a mesuré la circulation et le lactate plutôt que ce que les gens ressentaient ou leur performance. Mais c’est une bonne raison de ne pas promettre à vos clients que le massage « élimine l’acide lactique »."
+          ],
+          "picture": "Un thérapeute avec une ventouse qui essaie d’évacuer l’acide lactique d’une jambe, pendant qu’un scientifique avec un bloc-notes secoue la tête.",
+          "memoryAid": {
+            "title": "Le massage ne rince pas",
+            "text": "Dans l’étude de Wiltshire, le massage a réduit la circulation de l’avant-bras et ralenti l’élimination du lactate. Souvenez-vous du module 17 : le lactate a déjà un alibi pour les DOMS."
+          },
+          "onTheCouch": "Si un client dit « élimine mon acide lactique », expliquez gentiment que le lactate disparaît tout seul, et que le massage aide plutôt pour les courbatures et la détente.",
+          "simpler": "Le massage n’élimine pas l’acide lactique. Une étude a même montré qu’il ralentissait l’élimination du lactate par rapport au repos. Le lactate disparaît de lui-même de toute façon."
+        },
+        {
+          "id": "m19-l3-friction",
+          "heading": "Friction profonde : populaire, mais non prouvée",
+          "paragraphs": [
+            "Le **massage en friction profonde**, rendu célèbre par James Cyriax (module 18), est utilisé sur les tendons et les ligaments. L’idée est de garder le tissu mobile et d’empêcher le tissu cicatriciel d’adhérer là où il ne devrait pas.",
+            "Une revue systématique de la friction profonde pour la tendinopathie a trouvé un bénéfice en association avec d’autres traitements, mais personne n’a montré que la friction fonctionne seule. Les études étaient trop différentes pour être regroupées, et les thérapeutes ne l’appliquent pas tous de la même façon.",
+            "Cela ne veut pas dire ne jamais l’utiliser. Cela veut dire reconnaître honnêtement que les preuves sont limitées, et l’utiliser comme une partie d’un plan, avec un travail de renforcement progressif."
+          ],
+          "picture": "Un flacon brillant étiqueté « Friction profonde : des résultats miracles ! » avec, en petit en dessous, « non prouvée seule ».",
+          "memoryAid": {
+            "title": "Populaire ne veut pas dire prouvé",
+            "text": "Beaucoup de thérapeutes utilisent la friction profonde, mais la popularité n’est pas une preuve. Vérifiez l’étiquette avant de faire une affirmation."
+          },
+          "onTheCouch": "Si vous utilisez la friction sur un vieux coude du tennisman, dites au client qu’elle peut aider dans le cadre de son plan, en complément des exercices de charge donnés par son kinésithérapeute, plutôt que de promettre qu’elle le guérira.",
+          "simpler": "La friction profonde est largement utilisée sur les tendons et les ligaments, mais personne n’a montré qu’elle fonctionne seule. Utilisez-la honnêtement, comme une partie d’un plan."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m19-q3-1",
+          "prompt": "Qu’ont trouvé Wiltshire et ses collègues à propos du massage après un effort intense ?",
+          "options": [
+            "Il a doublé la circulation sanguine",
+            "Il a réduit la circulation de l’avant-bras et ralenti l’élimination du lactate par rapport au repos",
+            "Il n’a eu aucun effet",
+            "Il a éliminé tout le lactate en une minute"
+          ],
+          "explanation": "Le massage ne rince pas : la circulation et l’élimination du lactate étaient plus faibles avec le massage qu’au repos passif. Doubler la circulation est le mythe qu’ils testaient, et « aucun effet » passe à côté du fait qu’il a ralenti l’élimination."
+        },
+        {
+          "id": "m19-q3-2",
+          "prompt": "Un client vous demande d’« éliminer l’acide lactique ». Quelle réponse est la plus honnête ?",
+          "options": [
+            "« Oui, c’est exactement ce que fait le massage »",
+            "« Le lactate disparaît tout seul. Le massage peut aider pour les courbatures et la détente »",
+            "« L’acide lactique cause toutes les douleurs musculaires »",
+            "« Il vous faut plutôt une boisson de l’effort »"
+          ],
+          "explanation": "Soyez honnête : le lactate disparaît de lui-même, et les points forts du massage sont les courbatures et la détente. Acquiescer reprend le mythe, l’acide lactique ne cause pas les DOMS, et une boisson de l’effort n’est pas la réponse."
+        },
+        {
+          "id": "m19-q3-3",
+          "prompt": "Qu’a dit une revue systématique à propos de la friction profonde pour la tendinopathie ?",
+          "options": [
+            "Des preuves solides qu’elle fonctionne",
+            "Un bénéfice en association avec d’autres traitements, mais non montré seule",
+            "Elle est dangereuse et interdite",
+            "Elle fonctionne mieux que l’exercice"
+          ],
+          "explanation": "Populaire ne veut pas dire prouvé : il y a eu un bénéfice au coude et à l’épaule en association avec d’autres traitements, mais la friction n’a pas été montrée efficace seule. Ce ne sont pas des preuves solides, elle n’est pas interdite, et la revue n’a pas montré qu’elle est meilleure que l’exercice."
+        },
+        {
+          "id": "m19-q3-4",
+          "prompt": "Quelle était une limite de l’étude de Wiltshire ?",
+          "options": [
+            "Elle a porté sur des milliers de personnes",
+            "C’était une petite étude sur l’avant-bras, qui a mesuré la circulation et le lactate, et non le ressenti ou la performance",
+            "Elle n’a pas utilisé de massage",
+            "Elle a été menée sur des chevaux"
+          ],
+          "explanation": "Douze personnes, un exercice de force de préhension à l’avant-bras, et la mesure de la circulation et du lactate. Elle a bien utilisé le massage (effleurage et pétrissage), sur des personnes, et non sur des chevaux."
+        }
+      ]
+    },
+    {
+      "id": "m19-l4-advanced",
+      "title": "Techniques avancées",
+      "sections": [
+        {
+          "id": "m19-l4-str-mfr",
+          "heading": "Relâchement des tissus mous et relâchement myofascial",
+          "paragraphs": [
+            "Le **relâchement des tissus mous (STR)** cible une partie raide d’un muscle. Quand vous étirez un muscle entier, les parties les plus souples font l’essentiel de l’étirement, et le point raide change à peine.",
+            "Vous **bloquez** donc une partie du muscle : pressez-la contre les structures sous-jacentes avec vos pouces, vos doigts, le haut de votre corps ou un outil de massage. Le blocage agit comme un **faux point d’insertion**, si bien que seul le tissu situé entre votre blocage et l’extrémité du muscle s’étire.",
+            "Ensuite, l’articulation bouge pour mettre ce tissu en tension. En STR passif, vous bougez le corps du client. En STR actif, le client fait lui-même le mouvement.",
+            "Le **relâchement myofascial (MFR)** est plus lent et plus doux : un étirement de faible charge et de longue durée du muscle et de son fascia (module 10). Une revue de 2015 des essais a trouvé une qualité et des résultats mitigés, même si des études plus récentes étaient encourageantes."
+          ],
+          "picture": "STR : immobiliser un long élastique sur la table avec le pouce, puis tirer une extrémité. Seule la partie au-delà de votre pouce s’étire. MFR : décoller doucement un film alimentaire d’un bol, lentement, pour qu’il ne se déchire pas.",
+          "memoryAid": {
+            "title": "Bloquer, puis étirer",
+            "text": "Le STR ressemble à un guitariste qui appuie une corde sur une case : seule cette petite longueur vibre. Bloquer, puis étirer. Le MFR est le lent : faible charge, longtemps."
+          },
+          "onTheCouch": "Pour un mollet inférieur raide, bloquez le soléaire bas sur la jambe, puis ramenez le pied du client vers son tibia. Déplacez le blocage plus bas et recommencez pour travailler le long du muscle.",
+          "simpler": "STR : vous pressez et maintenez une partie du muscle, puis vous l’étirez, si bien que seule la partie au-delà de votre blocage s’étire. MFR : un étirement doux, lent et long du muscle et du fascia. Les preuves pour le MFR sont mitigées."
+        },
+        {
+          "id": "m19-l4-met-pnf",
+          "heading": "Énergie musculaire et FNP : le client aide",
+          "paragraphs": [
+            "Certaines techniques utilisent les muscles du client. Dans la **technique d’énergie musculaire (TEM)**, issue de l’ostéopathie, le client contracte un muscle contre votre résistance. Ensuite vous l’aidez à s’étirer et à se relâcher.",
+            "Il en existe deux types principaux. Dans le **relâchement post-isométrique**, le muscle raide pousse lui-même contre vous sans bouger. Dans l’**inhibition réciproque**, le muscle opposé (l’**antagoniste**) fait le travail, ce qui aide le muscle raide à se relâcher.",
+            "L’**étirement FNP** (facilitation neuromusculaire proprioceptive) fonctionne de manière similaire. Dans le **contracter-relâcher**, vous mettez le muscle en tension, le client pousse contre l’étirement sans bouger, puis se relâche pendant que vous l’étirez un peu plus. Le **contracter-relâcher-contracter l’antagoniste** ajoute une poussée avec le muscle opposé à la fin.",
+            "Soyez honnête sur la science. Une revue Cochrane n’a trouvé aucune preuve convaincante que la TEM fonctionne seule pour la lombalgie. Une revue de la FNP a montré qu’elle améliore l’amplitude de mouvement, mais la raison de cet effet n’est pas encore prouvée. Faite juste avant l’effort, la FNP peut réduire la performance musculaire : elle convient donc mieux après l’entraînement que avant une épreuve."
+          ],
+          "picture": "Un léger bras de fer : le client tire quelques secondes, lâche, et la corde (son muscle) vous laisse un peu plus de mou.",
+          "memoryAid": {
+            "title": "Effort, puis étirement ; Pousser, Relâcher, Plus loin",
+            "text": "TEM : le client fournit un effort, puis vous étirez. FNP : il pousse, le muscle se relâche, puis vous l’étirez plus loin."
+          },
+          "onTheCouch": "Après un match, levez la jambe tendue du client jusqu’à ce qu’il sente un étirement des ischio-jambiers. Demandez-lui de pousser doucement son talon vers votre épaule pendant quelques secondes, puis de relâcher et d’expirer pendant que vous montez un peu plus la jambe.",
+          "simpler": "La TEM et la FNP demandent toutes deux au client de pousser contre vous, puis de se relâcher, pour que vous puissiez étirer un peu plus. Il existe peu de preuves que la TEM fonctionne seule, et la FNP juste avant l’effort peut réduire la performance."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m19-q4-1",
+          "prompt": "Dans le relâchement des tissus mous, à quoi sert votre blocage ?",
+          "options": [
+            "Il crée un faux point d’insertion, si bien que seule une partie du muscle s’étire",
+            "Il fait s’étirer tout le muscle uniformément",
+            "Il empêche l’articulation de bouger du tout",
+            "Il réchauffe le muscle comme l’effleurage"
+          ],
+          "explanation": "Bloquer, puis étirer : seul le tissu situé au-delà de votre blocage s’étire. Étirer tout le muscle est le problème que le STR résout, l’articulation doit bouger pour que l’étirement ait lieu, et réchauffer est le travail de l’effleurage."
+        },
+        {
+          "id": "m19-q4-2",
+          "prompt": "Dans le relâchement post-isométrique, quel muscle pousse contre vous ?",
+          "options": [
+            "Le muscle raide lui-même",
+            "Le muscle opposé (l’antagoniste)",
+            "Aucun muscle : le client reste entièrement détendu",
+            "Un muscle de l’autre côté du corps"
+          ],
+          "explanation": "Dans le relâchement post-isométrique, le muscle raide se contracte sans bouger. L’antagoniste est tentant, mais c’est l’inhibition réciproque. La TEM utilise toujours l’effort du client, elle n’est donc pas entièrement passive."
+        },
+        {
+          "id": "m19-q4-3",
+          "prompt": "Quelle technique utilise un étirement de faible charge et de longue durée du muscle et du fascia ?",
+          "options": [
+            "Le relâchement des tissus mous",
+            "Le relâchement myofascial",
+            "Le contracter-relâcher",
+            "Le tapotement"
+          ],
+          "explanation": "Le MFR est le lent : faible charge, longtemps. Le STR est tentant parce qu’il étire aussi, mais il utilise un blocage. Le contracter-relâcher utilise une poussée du client, et le tapotement est un tapotement rapide."
+        },
+        {
+          "id": "m19-q4-4",
+          "prompt": "Un sprinteur demande un étirement FNP juste avant sa course. Pourquoi lui conseiller plutôt après l’entraînement ?",
+          "options": [
+            "La FNP élimine le lactate dont il a besoin pour la course",
+            "La FNP ne fonctionne que sur des muscles froids",
+            "La FNP juste avant l’effort peut réduire la performance musculaire",
+            "La FNP doit toujours suivre une friction profonde"
+          ],
+          "explanation": "Une revue a trouvé que la FNP avant l’effort réduisait la performance musculaire, mais pas lorsqu’elle était faite après. Le massage et l’étirement n’éliminent pas le lactate (leçon 19.3), et la FNP n’exige ni muscles froids ni friction préalable."
+        }
+      ]
+    }
+  ]
 }
