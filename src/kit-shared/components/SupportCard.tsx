@@ -31,7 +31,7 @@ export default function SupportCard({ actionsDone, photoSrc, className = '', blo
 
   return (
     <section className={`${className} kofi-card`.trim()} aria-labelledby="kofi-card-heading">
-      <img className="kofi-card-photo" src={photoSrc} alt="Becks, who makes this app" width={48} height={48} />
+      <img className="kofi-card-photo" src={photoSrc} alt="Becks, who makes this app" width={48} height={48} loading="lazy" decoding="async" />
       <div>
         <h2 id="kofi-card-heading" className="kofi-card-heading">{WORDING.heading}</h2>
         <p>{WORDING.cardBody}{NBSP}<span aria-hidden="true">❤</span></p>

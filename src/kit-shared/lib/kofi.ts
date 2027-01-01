@@ -117,10 +117,10 @@ export const NBSP = '\u00a0';
 export const WORDING = {
   /** Footer box. */
   footerHeading: 'Boost your good karma by leaving a tip',
-  footer: 'Please help Becks keep this app free for everyone by leaving a tip.',
-  footerLink: 'Leave a tip',
+  footer: 'Leave a £3 tip to help Becks cover the running costs and keep this app free for everyone.',
+  footerLink: 'Leave a £3 tip',
   /** Pill under the first intro text. */
-  pillLink: 'Leave a tip',
+  pillLink: 'Leave a £3 tip',
   /** Timed card. */
   heading: 'I hope you’re finding this app useful',
   cardBody: 'Hey there, I’m Becks. This app is free with no ads, so if you like it, a £3 tip helps Becks cover the running costs.',
@@ -138,3 +138,18 @@ export const WORDING = {
   redirecting: 'Taking you to Ko-fi.',
   redirectFallback: 'Open Ko-fi',
 } as const;
+
+/**
+ * SUGGESTION ONLY, for B3x to approve or reword (PLAYBOOK section 3.1 and 4.7): the French wording of the footer tip box,
+ * used on pages in French. Same keys as WORDING. Kept in step with WORDING by the playbook wording table.
+ */
+export const WORDING_FR = {
+  footerHeading: 'Faites une bonne action et laissez un pourboire',
+  footer: 'Aidez Becks à garder cette appli gratuite pour tout le monde en laissant un pourboire.',
+  footerLink: 'Laisser un pourboire',
+  pillLink: 'Laisser un pourboire',
+  newTab: ' (ouvre Ko-fi dans un nouvel onglet)',
+} as const;
+
+/** The Ko-fi wording for a page language. Falls back to English. */
+export const wordingFor = (lang: 'en' | 'fr' = 'en') => (lang === 'fr' ? { ...WORDING, ...WORDING_FR } : WORDING);
