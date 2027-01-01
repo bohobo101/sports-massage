@@ -1,3 +1,312 @@
 {
-  "lessons": []
+  "lessons": [
+    {
+      "id": "m7-l1-heart",
+      "title": "Das Herz: zwei Pumpen in einer",
+      "sections": [
+        {
+          "id": "m7-l1-where",
+          "heading": "Eine faustgroße Pumpe zwischen den Lungen",
+          "paragraphs": [
+            "Dein Herz liegt im Brustkorb, zwischen den Lungen, in einem Raum namens **Mediastinum**. Es ist etwa so groß wie eine Faust.",
+            "Es hat vier Kammern. Die beiden oberen sind die **Vorhöfe** (ein Vorhof heißt **Atrium**). Sie nehmen das ankommende Blut auf. Die beiden unteren sind die **Herzkammern** (Ventrikel), die Hauptpumpen, die das Blut hinausdrücken.",
+            "Auf der rechten Seite liegen ein rechter Vorhof und eine rechte Herzkammer, auf der linken ein linker Vorhof und eine linke Herzkammer. Erinnere dich aus Modul 1: Das sind die rechte und linke Seite der Klientin, nicht deine."
+          ],
+          "picture": "Ein Doppelhaus mit zwei Stockwerken. Oben auf jeder Seite liegt ein kleiner Wartesaal (der Vorhof), in dem die Gäste ankommen. Unten liegt ein kräftiges Fitnessstudio (die Herzkammer), das sie durch die Vordertür wieder hinausschickt.",
+          "memoryAid": {
+            "title": "Vorhöfe nehmen auf, Kammern pumpen",
+            "text": "Im Vorhof kommt das Blut an. Die Kammer pumpt es hinaus. Oben der Wartesaal, unten das Fitnessstudio."
+          },
+          "onTheCouch": "Stell dir in Gedanken eine Faust auf die Brust deiner Klientin, zwischen den Lungen. Das ist der Motor, der jeden Muskel antreibt, an dem du arbeitest.",
+          "simpler": "Das Herz ist etwa so groß wie eine Faust und liegt zwischen den Lungen. Es hat vier Kammern: zwei Vorhöfe oben, die Blut aufnehmen, und zwei Herzkammern unten, die es hinauspumpen."
+        },
+        {
+          "id": "m7-l1-circuits",
+          "heading": "Zwei Kreisläufe: die Lungen und der Körper",
+          "paragraphs": [
+            "Das Herz ist eigentlich zwei Pumpen nebeneinander. Die rechte Seite betreibt den **Lungenkreislauf**: Die rechte Herzkammer schickt sauerstoffarmes Blut zur Lunge, wo es Sauerstoff aufnimmt und Kohlendioxid abgibt. Dieses Blut kommt zum linken Vorhof zurück.",
+            "Die linke Seite betreibt den **Körperkreislauf**: Die linke Herzkammer pumpt sauerstoffreiches Blut durch die **Aorta** in den ganzen Körper. Das Blut kommt sauerstoffarm zum rechten Vorhof zurück. Dann läuft der Kreislauf von vorn los.",
+            "Die linke Herzkammer hat eine viel dickere, stärkere Wand als die rechte, weil sie das Blut durch den ganzen Körper drücken muss und nicht nur zur Nachbarschaft der Lunge."
+          ],
+          "picture": "Zwei Buslinien vom selben Depot. Die rechte Linie ist ein kurzer Hüpfer zur Lungen-Waschanlage und zurück. Die linke Linie ist der Fernbus in jede Stadt des Körpers, deshalb braucht er einen viel größeren Motor.",
+          "memoryAid": {
+            "title": "Rechts zur Lunge, links zum Rest",
+            "text": "Rechte Seite: Lunge. Linke Seite: der Rest des Körpers. Die linke Herzkammer trägt die schwerste Last, deshalb hat sie die größten Muskeln."
+          },
+          "onTheCouch": "Den Sauerstoff, den die Muskeln deiner Klientin bei einem harten Training verbrauchen, hat die linke Herzkammer geliefert. Jeder Muskel, den du massierst, sitzt am Ende der Fernbuslinie.",
+          "simpler": "Die rechte Herzseite pumpt Blut zur Lunge, um Sauerstoff aufzunehmen. Die linke Seite pumpt dieses sauerstoffreiche Blut in den Rest des Körpers. Die linke Herzkammer hat die dickste Wand, weil ihre Aufgabe am schwersten ist."
+        },
+        {
+          "id": "m7-l1-valves",
+          "heading": "Klappen: die Einbahntüren",
+          "paragraphs": [
+            "Vier Klappen sorgen dafür, dass das Blut nur in eine Richtung fließt.",
+            "Die **Trikuspidalklappe** sitzt zwischen dem rechten Vorhof und der rechten Herzkammer und hat drei Segel. Die **Pulmonalklappe** verhindert, dass Blut in die rechte Herzkammer zurückfällt. Die **Mitralklappe** (auch **Bikuspidalklappe** genannt) sitzt zwischen dem linken Vorhof und der linken Herzkammer und hat zwei Segel. Die **Aortenklappe** verhindert, dass Blut in die linke Herzkammer zurückfällt."
+          ],
+          "picture": "Katzenklappen, die nur in eine Richtung schwingen. Die Katze (dein Blut) kommt hindurch, aber sobald sie drin ist, kann sie nicht zurückschleichen.",
+          "memoryAid": {
+            "title": "Tolle Pinguine mögen Äpfel",
+            "text": "Trikuspidal, Pulmonal, Mitral, Aorta: die Reihenfolge, in der das Blut durch sie fließt. Für die richtige Seite gilt: Drei Klappen rechts, zwei links. Das Blut erreicht zuerst die Trikuspidalklappe (drei Segel, rechte Seite) und dann die Bikuspidal- oder Mitralklappe (zwei Segel, linke Seite)."
+          },
+          "onTheCouch": "Klientinnen tragen manchmal eine „Herzklappenproblematik“ in ihren Fragebogen ein. Da du nun weißt, was eine Klappe ist, kannst du sinnvolle Fragen stellen und dich vor der Behandlung mit der Ärztin oder dem Arzt abstimmen.",
+          "simpler": "Klappen sind Einbahntüren, die verhindern, dass Blut zurückfließt. Es gibt vier: Trikuspidalklappe, Pulmonalklappe, Mitralklappe (Bikuspidalklappe) und Aortenklappe."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m7-q1-1",
+          "prompt": "Welche Herzkammern sind die Hauptpumpen?",
+          "options": [
+            "Die Vorhöfe",
+            "Die Herzkammern",
+            "Die Klappen",
+            "Die Aorta"
+          ],
+          "answer": 1,
+          "explanation": "Die Herzkammern: das Fitnessstudio unten, das das Blut hinausdrückt. Die Vorhöfe sind die Wartesäle, in denen das Blut ankommt. Klappen sind Türen, keine Kammern, und die Aorta ist das große Gefäß, das das Herz verlässt."
+        },
+        {
+          "id": "m7-q1-2",
+          "prompt": "Wohin schickt die rechte Herzkammer das Blut?",
+          "options": [
+            "In den ganzen Körper",
+            "Nur zum Gehirn",
+            "Zur Lunge",
+            "Zur linken Herzkammer"
+          ],
+          "answer": 2,
+          "explanation": "Zur Lunge: rechts zur Lunge, links zum Rest. Das Blut in den ganzen Körper, auch zum Gehirn, zu pumpen ist Aufgabe der linken Herzkammer, und das Blut fließt nie direkt von einer Herzkammer in die andere."
+        },
+        {
+          "id": "m7-q1-3",
+          "prompt": "Warum hat die linke Herzkammer die dickste Wand?",
+          "options": [
+            "Sie enthält das meiste Blut",
+            "Sie pumpt das Blut durch den ganzen Körper",
+            "Sie pumpt das Blut zur Lunge",
+            "Sie enthält die Herzklappen"
+          ],
+          "answer": 1,
+          "explanation": "Sie pumpt das Blut durch den ganzen Körper, der Fernbus. Das Pumpen zur Lunge ist die kürzere, leichtere Aufgabe der rechten Seite. Eine dicke Wand bedeutet Kraft, nicht mehr Blutvolumen, und die Klappen sitzen zwischen den Kammern, nicht in der Wand."
+        },
+        {
+          "id": "m7-q1-4",
+          "prompt": "Was ist die Aufgabe der Herzklappen?",
+          "options": [
+            "Dem Blut Sauerstoff zuzuführen",
+            "Das Herz zum Schlagen zu bringen",
+            "Dafür zu sorgen, dass das Blut nur in eine Richtung fließt",
+            "Das Herz zu verlangsamen"
+          ],
+          "answer": 2,
+          "explanation": "Sie sorgen dafür, dass das Blut nur in eine Richtung fließt, wie Katzenklappen. Sauerstoff wird in der Lunge aufgenommen, nicht durch die Klappen, und der Schlag mit seiner Geschwindigkeit kommt vom Herzmuskel und seiner Nervenversorgung."
+        }
+      ]
+    },
+    {
+      "id": "m7-l2-vessels",
+      "title": "Die Leitungen: Arterien, Venen und Kapillaren",
+      "sections": [
+        {
+          "id": "m7-l2-arteries-veins",
+          "heading": "Arterien weg, Venen zurück",
+          "paragraphs": [
+            "Eine **Arterie** führt Blut vom Herzen weg. Eine **Vene** führt Blut zum Herzen hin. Das ist die ganze Definition: Es geht um die Richtung, nicht um den Sauerstoff.",
+            "Arterien haben dickere Wände als Venen, weil das Blut in ihnen unter höherem Druck steht. Viele größere Venen haben Klappen, die das Blut zum Herzen hin fließen lassen.",
+            "Die Fangfrage, in die alle tappen: Die Lungenarterien führen sauerstoffarmes Blut (zur Lunge), und die Lungenvenen führen sauerstoffreiches Blut (zurück zum Herzen). Die Richtungsregel gewinnt immer."
+          ],
+          "picture": "Arterien sind Hauptstraßen, die vom Stadtzentrum wegführen, stabil gebaut für schnellen Verkehr. Venen sind die ruhigeren Straßen, die zurück in die Stadt führen, mit Einbahnschranken (Klappen), damit niemand umkehren kann.",
+          "memoryAid": {
+            "title": "A wie Abwärts",
+            "text": "Arterien führen vom Herzen weg. Venen kehren zurück, über Klappen. Die Richtung, nicht der Sauerstoff, entscheidet über den Namen."
+          },
+          "onTheCouch": "Du kannst einen Puls in einer Arterie tasten, zum Beispiel am Handgelenk, weil sich die Arterien bei jedem Herzschlag dehnen und wieder zusammenziehen.",
+          "simpler": "Arterien führen Blut vom Herzen weg und haben dicke Wände. Venen führen Blut zum Herzen zurück, und viele haben Klappen. Die Lungengefäße sind die Ausnahme beim Sauerstoff, aber die Richtungsregel gilt trotzdem."
+        },
+        {
+          "id": "m7-l2-capillaries",
+          "heading": "Kapillaren: die Lieferdienste",
+          "paragraphs": [
+            "Zwischen den kleinsten Arterien und den kleinsten Venen liegen die **Kapillaren**. Sie sind mikroskopisch kleine Kanäle, die das Gewebe mit Blut versorgen, was **Perfusion** heißt.",
+            "Die Wand einer kleinen Kapillare kann nur eine einzige Zelle dick sein. Diese dünne Wand lässt Sauerstoff und Nährstoffe ins Gewebe hinaus und Abfallstoffe zurück hinein."
+          ],
+          "picture": "Die Hauptstraßen und die Heimwege sind durch ein Labyrinth schmaler Gassen verbunden. Lieferfahrer auf Fahrrädern (die Kapillaren) quetschen sich durch sie und werfen Sauerstoff in jeden Briefkasten.",
+          "memoryAid": {
+            "title": "Kapillaren bringen zu den Zellen",
+            "text": "Arterien hinaus, Kapillaren tauschen, Venen zurück. Der Tausch geschieht durch eine Wand, eine Zelle dünn."
+          },
+          "onTheCouch": "Jeder Muskel, an dem du arbeitest, ist von Kapillaren durchzogen. So bekommt der Muskel seinen Sauerstoff, und so werden seine Abfallstoffe abtransportiert.",
+          "simpler": "Kapillaren sind winzige Gefäße, die Arterien mit Venen verbinden. Ihre Wände sind sehr dünn, sodass Sauerstoff und Nährstoffe ins Gewebe und Abfallstoffe zurück ins Blut gelangen können."
+        },
+        {
+          "id": "m7-l2-pressure",
+          "heading": "Blutdruck: zwei Zahlen",
+          "paragraphs": [
+            "Ein Blutdruckwert hat zwei Zahlen, zum Beispiel 120/80. Die obere Zahl ist der **systolische** Wert: der höchste Druck, wenn das Herz pumpt. Die untere Zahl ist der **diastolische** Wert: der niedrigste Druck, wenn sich das Herz zwischen den Schlägen entspannt.",
+            "OpenStax nennt 120/80 einen normalen Blutdruck bei Erwachsenen. Der NHS zählt 140/90 oder mehr, gemessen von einer Fachperson, als Bluthochdruck."
+          ],
+          "picture": "Ein Gartenschlauch. Wird der Hahn ganz aufgedreht (das Herz drückt zusammen), erreicht der Druck seinen Höhepunkt: Das ist der systolische Wert. Lässt man den Hahn zwischen den Stößen nach, sinkt der Druck, erreicht aber nie null: Das ist der diastolische Wert.",
+          "memoryAid": {
+            "title": "Systole drückt, Diastole ruht",
+            "text": "Systole ist das Drücken, oben. Diastole ist das Ruhen, unten."
+          },
+          "onTheCouch": "Bluthochdruck taucht auf Anmeldebögen auf. Wenn du weißt, was die Zahlen bedeuten, kannst du den Bogen lesen, und deine Ausbildung sagt dir, wann du eine Klientin bitten solltest, zuerst mit ihrer Hausärztin oder ihrem Hausarzt zu sprechen.",
+          "simpler": "Der Blutdruck hat zwei Zahlen. Die obere (systolisch) ist der Druck, wenn das Herz pumpt. Die untere (diastolisch) ist der Druck, wenn es zwischen den Schlägen ruht."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m7-q2-1",
+          "prompt": "Was macht ein Blutgefäß zu einer Arterie?",
+          "options": [
+            "Es führt sauerstoffreiches Blut",
+            "Es führt Blut vom Herzen weg",
+            "Es liegt nahe an der Haut",
+            "Es hat Klappen"
+          ],
+          "answer": 1,
+          "explanation": "Es führt Blut vom Herzen weg: A wie Abwärts. „Sauerstoffreich“ ist die klassische Falle, denn die Lungenarterien führen sauerstoffarmes Blut. Klappen hat man in vielen Venen, und Arterien werden nicht über ihre Tiefe definiert."
+        },
+        {
+          "id": "m7-q2-2",
+          "prompt": "Welche Gefäße führen sauerstoffreiches Blut von der Lunge zurück zum Herzen?",
+          "options": [
+            "Lungenarterien",
+            "Lungenvenen",
+            "Die Aorta",
+            "Kapillaren im Bein"
+          ],
+          "answer": 1,
+          "explanation": "Die Lungenvenen. Sie führen zum Herzen, also sind sie Venen, auch wenn ihr Blut sauerstoffreich ist. Die Lungenarterien verlaufen in die andere Richtung, die Aorta verlässt das Herz zum Körper, und Beinkapillaren liegen weit von der Lunge entfernt."
+        },
+        {
+          "id": "m7-q2-3",
+          "prompt": "Warum eignen sich Kapillaren so gut, um Sauerstoff und Abfallstoffe mit dem Gewebe auszutauschen?",
+          "options": [
+            "Ihre Wände sind sehr dünn",
+            "Sie haben dicke Muskelwände",
+            "Sie haben Klappen",
+            "Sie führen das Blut unter dem höchsten Druck"
+          ],
+          "answer": 0,
+          "explanation": "Ihre Wände sind sehr dünn, manchmal nur eine Zelle dick. Dicke Muskelwände gehören zu Arterien, Klappen zu vielen Venen, und der höchste Druck herrscht in den Arterien nahe am Herzen."
+        },
+        {
+          "id": "m7-q2-4",
+          "prompt": "Was misst bei einem Wert von 120/80 die 80?",
+          "options": [
+            "Den Druck, wenn das Herz pumpt",
+            "Die Herzfrequenz",
+            "Den Druck, wenn sich das Herz zwischen den Schlägen entspannt",
+            "Den Sauerstoffgehalt"
+          ],
+          "answer": 2,
+          "explanation": "Den Druck, wenn sich das Herz zwischen den Schlägen entspannt: Diastole ruht unten. Die obere Zahl ist das Drücken. Herzfrequenz und Sauerstoffgehalt sind ganz andere Messwerte."
+        }
+      ]
+    },
+    {
+      "id": "m7-l3-getting-home",
+      "title": "Das Blut zurück nach Hause bringen",
+      "sections": [
+        {
+          "id": "m7-l3-muscle-pump",
+          "heading": "Die Muskelpumpe",
+          "paragraphs": [
+            "Zu jedem Zeitpunkt liegen etwa 64 Prozent deines Blutes in den Venen des Körpers. Es von den Füßen bergauf zurückzubringen, ist harte Arbeit, und das Herz bekommt Hilfe.",
+            "Wenn sich die Beinmuskeln zusammenziehen, drücken sie die Venen zusammen, die durch sie hindurchlaufen. Die Klappen oberhalb des Drucks öffnen sich, sodass das Blut zum Herzen hinaufströmt. Die Klappen unterhalb schließen sich, sodass es nicht zu den Füßen zurückfallen kann. Das ist die **Muskelpumpe**.",
+            "Auch das Atmen hilft. Die **Atempumpe**: Beim Einatmen sinkt der Druck im Brustkorb und zieht Blut aus den Venen in den Brustkorb."
+          ],
+          "picture": "Eine Zahnpastatube mit Einbahntüren im Inneren. Jedes Mal, wenn dein Wadenmuskel die Tube drückt, wird die Zahnpasta durch die Türen nach oben geschoben, und die Türen schlagen hinter ihr zu, sodass nichts zurück nach unten rutscht.",
+          "memoryAid": {
+            "title": "Drücken und verschließen",
+            "text": "Der Muskel drückt, die Klappe oberhalb öffnet sich, die Klappe unterhalb verschließt sich. Drücken und verschließen, den ganzen Weg nach Hause."
+          },
+          "onTheCouch": "Bitte deine Klientin, ein paar Mal auf den Zehenspitzen zu stehen, und beobachte, wie die Wade arbeitet. Stell dir vor, wie jeder Druck das Blut in den Beinvenen nach oben schiebt, während die Klappen hinter ihm verschließen.",
+          "simpler": "Der größte Teil des Blutes liegt in den Venen. Wenn sich Muskeln zusammenziehen, drücken sie die Venen und schieben das Blut zum Herzen. Klappen verhindern, dass es zurückrutscht. Einatmen hilft ebenfalls, das Blut zurück zur Brust zu ziehen."
+        },
+        {
+          "id": "m7-l3-varicose",
+          "heading": "Wenn die Klappen versagen",
+          "paragraphs": [
+            "**Krampfadern** (Varizen) entstehen, wenn die Klappen in einer Vene nicht richtig arbeiten. Das Blut staut sich und drückt auf die Vene, sodass sie anschwillt und sich windet. Sie treten am häufigsten an den Beinen auf."
+          ],
+          "picture": "Eine der Einbahntüren der Zahnpastatube klemmt offen. Die Zahnpasta staut sich dahinter, und die Tube beginnt sich zu wölben und zu knicken.",
+          "memoryAid": {
+            "title": "Kaputte Tür, geschwollene Vene",
+            "text": "Die Klappe versagt, das Blut staut sich, die Vene wölbt sich und windet sich."
+          },
+          "onTheCouch": "Vermerke Krampfadern in der Akte der Klientin und folge den Hinweisen deiner Ausbildung, wie du damit umgehst. Deine Lehrerin erklärt dir, wie du den Druck anpasst.",
+          "simpler": "Krampfadern sind geschwollene, gewundene Venen, meist in den Beinen. Sie entstehen, wenn die Einbahnklappen nicht mehr funktionieren, sodass sich das Blut in der Vene staut."
+        },
+        {
+          "id": "m7-l3-dvt",
+          "heading": "Tiefe Venenthrombose: das Warnzeichen in der Wade",
+          "paragraphs": [
+            "Eine **tiefe Venenthrombose** (**TVT**) ist ein Blutgerinnsel in einer Vene, meist im Bein. Der NHS sagt, sie kann gefährlich sein und braucht schnell ärztliche Hilfe.",
+            "Anzeichen, meist in nur einem Bein: pochender Schmerz in Wade oder Oberschenkel, Schwellung, rote, blaue oder dunkel verfärbte Haut um die schmerzhafte Stelle und geschwollene Venen.",
+            "Die eigentliche Gefahr ist, dass ein Gerinnsel in die Lunge wandern kann (eine **Lungenembolie**). Beschwerden einer TVT zusammen mit Atemnot oder Brustschmerzen bedeuten: 999 anrufen oder in die Notaufnahme gehen.",
+            "Das Risiko steigt bei Faktoren wie einem Alter über 60, Rauchen, einer früheren TVT, einer kürzlichen Operation oder einem Krankenhausaufenthalt, langen Reisen über 4 Stunden, einer Schwangerschaft und bestimmten Hormonmedikamenten."
+          ],
+          "picture": "Ein Stau im tiefen Tunnel unter der Wade. Löst sich ein Auto und rast zur Kreuzung der Lunge hoch, bleibt das ganze System stehen. Deshalb trägt der Tunnel ein rotes Warnschild.",
+          "memoryAid": {
+            "title": "Ein heißes, geschwollenes Bein? Nicht auf die Liege",
+            "text": "Ein Bein, pochend, geschwollen, verfärbt: an TVT denken. Dazu Atemnot oder Brustschmerz: 999."
+          },
+          "onTheCouch": "Eine Klientin, die von einem Langstreckenflug zurückkommt und eine schmerzhafte, geschwollene Wade hat, gehört zur Ärztin, nicht auf die Liege. Einen vermuteten Thrombus niemals „wegmassieren“. Wenn sie außerdem kurzatmig ist oder Brustschmerzen hat, ruf 999 an.",
+          "simpler": "Eine TVT ist ein Blutgerinnsel in einer tiefen Vene, meist im Bein. Die Anzeichen sind Schmerz, Schwellung und Farbveränderung in nur einem Bein. Sie braucht dringend ärztliche Hilfe, und wenn die Person kurzatmig ist oder Brustschmerzen hat, ruf 999 an."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m7-q3-1",
+          "prompt": "Was verhindert bei der Muskelpumpe, dass das Blut zu den Füßen zurückfällt?",
+          "options": [
+            "Die Arterien",
+            "Klappen in den Venen",
+            "Die Kapillaren",
+            "Die Mitralklappe des Herzens"
+          ],
+          "answer": 1,
+          "explanation": "Klappen in den Venen: drücken und verschließen. Arterien führen Blut vom Herzen weg, Kapillaren sind der Tauschladen, und die Mitralklappe liegt im Herzen, weit entfernt von der Wade."
+        },
+        {
+          "id": "m7-q3-2",
+          "prompt": "Wie viel deines Blutes liegt ungefähr jederzeit in den Venen des Körpers?",
+          "options": [
+            "Etwa 10 Prozent",
+            "Etwa 25 Prozent",
+            "Etwa 64 Prozent",
+            "Etwa 95 Prozent"
+          ],
+          "answer": 2,
+          "explanation": "Etwa 64 Prozent, weshalb es so wichtig ist, es zurückzubringen. Kleinere Werte unterschätzen, wie viel in den Venen liegt, und 95 Prozent ließen im Herzen, in den Arterien und Kapillaren fast nichts übrig."
+        },
+        {
+          "id": "m7-q3-3",
+          "prompt": "Was verursacht Krampfadern?",
+          "options": [
+            "Klappen in der Vene arbeiten nicht richtig",
+            "Zu viel Sport",
+            "Eine verstopfte Arterie",
+            "Massage"
+          ],
+          "answer": 0,
+          "explanation": "Klappen, die nicht richtig arbeiten, sodass sich Blut staut und die Vene anschwillt und sich windet. Eine verstopfte Arterie ist ein anderes Problem, und weder Sport noch Massage ist die Ursache, die der NHS beschreibt."
+        },
+        {
+          "id": "m7-q3-4",
+          "prompt": "Eine Klientin hat nach einem langen Flug eine geschwollene, pochende Wade und fühlt sich nun kurzatmig. Was tust du?",
+          "options": [
+            "Die Wade massieren, um die Schwellung zu lindern",
+            "Die Wade sanft dehnen",
+            "999 anrufen",
+            "Sie bitten, sich auszuruhen und morgen wiederzukommen"
+          ],
+          "answer": 2,
+          "explanation": "999 anrufen. Der NHS sagt, TVT-Beschwerden mit Atemnot oder Brustschmerzen können bedeuten, dass ein Gerinnsel die Lunge erreicht hat. Massieren, Dehnen oder Abwarten verzögern die Notfallversorgung."
+        }
+      ]
+    }
+  ]
 }
