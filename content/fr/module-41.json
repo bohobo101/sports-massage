@@ -1,3 +1,648 @@
 {
-  "lessons": []
+  "lessons": [
+    {
+      "id": "m41-l1-skin-types",
+      "title": "Types de peau et couleur de peau",
+      "sections": [
+        {
+          "id": "m41-l1-types",
+          "heading": "Types de peau et ce qu’il faut utiliser",
+          "paragraphs": [
+            "Ce sont des étiquettes courantes, pas des diagnostics. Beaucoup de gens ont un mélange.",
+            "**Normale** : lisse et souple, ni sèche ni brillante. La plupart des supports lui conviennent.",
+            "**Sèche** : rugueuse, qui pèle, peut se fendre ou tirer. Presque tout le monde de plus de 60 ans en a un peu. Utilisez une huile ou une crème plus riche.",
+            "**Grasse** : brillante, pores plus grands, boutons. Les **glandes sébacées** produisent plus d’huile. Utilisez une huile légère, un gel ou une poudre, et évitez les boutons.",
+            "**Mixte** : grasse au centre du visage (la **zone T**), plus sèche ailleurs.",
+            "**Sensible** : picote, rougit ou démange facilement. Utilisez des produits simples, sans parfum, et faites un test cutané.",
+            "**Mature** : plus fine, plus sèche et moins souple, avec une quantité plus faible d’acide hyaluronique, qui retient l’eau, selon votre cahier. Elle se marque et se déchire plus facilement, donc utilisez plus de glissement et moins de friction."
+          ],
+          "picture": "Des fruits dans un bol : un raisin charnu, un abricot sec, une pomme brillante, et une pêche qui marque quand on appuie.",
+          "memoryAid": {
+            "title": "Nourrir le sec, ménager le brillant",
+            "text": "Des produits riches pour la peau sèche, légers pour la peau grasse."
+          },
+          "onTheCouch": "Sentez l’avant-bras avant de choisir. Si votre main accroche, ajoutez du glissement.",
+          "simpler": "La peau sèche a besoin d’une huile plus riche. La peau grasse en a besoin de moins. La peau mature est fine, alors soyez doux."
+        },
+        {
+          "id": "m41-l1-colour",
+          "heading": "Couleur de peau, et signes qui apparaissent différemment",
+          "paragraphs": [
+            "La couleur de la peau vient de la **mélanine** (du brun au noir), du rouge du sang, et du **carotène** jaune. Les gens ont à peu près le même nombre de cellules qui fabriquent le pigment. Ce qui change, c’est la quantité de mélanine que ces cellules produisent.",
+            "Dans l’**albinisme**, le corps fabrique peu ou pas de mélanine. Les cheveux et la peau sont souvent très pâles, la peau brûle facilement, et la vue est souvent touchée.",
+            "Cela compte pour la sécurité. La rougeur est un signe d’inflammation, mais sur une peau brune ou noire elle peut paraître violette, grise ou d’un brun plus foncé, voire ne pas se voir du tout. Cherchez donc la chaleur, le gonflement, la brillance et la douleur, et comparez les deux côtés."
+          ],
+          "picture": "Un stylo rouge sur du papier blanc, puis sur du papier brun. C’est la même encre, mais elle ne paraît pas la même.",
+          "memoryAid": {
+            "title": "Ne regardez pas seulement, touchez",
+            "text": "La chaleur, le gonflement et la douleur se voient sur toutes les couleurs de peau."
+          },
+          "onTheCouch": "Utilisez le dos de votre main pour comparer la température des deux mollets de chaque client.",
+          "simpler": "La couleur de peau dépend de la mélanine. La rougeur peut être difficile à voir sur une peau foncée, alors sentez aussi la chaleur et le gonflement."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m41-q1-1",
+          "prompt": "Quel produit convient le mieux à une peau très sèche et fine ?",
+          "options": [
+            "La poudre",
+            "Une huile ou une crème plus riche, avec beaucoup de glissement",
+            "Un gel à séchage rapide",
+            "Aucun produit, pour plus de prise"
+          ],
+          "explanation": "Une peau sèche et fine se déchire si on la tire. La poudre et le gel peuvent la rendre encore plus sèche."
+        },
+        {
+          "id": "m41-q1-2",
+          "prompt": "Pourquoi une inflammation peut-elle passer inaperçue sur une peau foncée ?",
+          "options": [
+            "La peau foncée ne s’enflamme pas",
+            "La peau foncée est toujours plus chaude",
+            "Le gonflement n’arrive jamais",
+            "La rougeur peut être difficile à voir"
+          ],
+          "explanation": "Toute peau peut s’enflammer. Seul le changement de couleur est plus difficile à voir, donc contrôlez la chaleur, le gonflement et la douleur."
+        },
+        {
+          "id": "m41-q1-3",
+          "prompt": "Qu’est-ce qui rend surtout la peau d’une personne plus foncée que celle d’une autre ?",
+          "options": [
+            "La quantité de mélanine que leurs cellules produisent",
+            "Le nombre de couches de peau",
+            "L’épaisseur de leur graisse",
+            "Le nombre de glandes sudoripares"
+          ],
+          "explanation": "Le nombre de cellules qui fabriquent le pigment est à peu près le même chez tout le monde. C’est leur production qui diffère."
+        },
+        {
+          "id": "m41-q1-4",
+          "prompt": "Où se trouve la zone T ?",
+          "options": [
+            "Les deux épaules et la colonne vertébrale",
+            "Les orteils et le dessus du pied",
+            "Le front, le nez et le menton",
+            "La paume et le pouce"
+          ],
+          "explanation": "Le front forme la barre du T, et le nez et le menton forment la tige. Elle a tendance à être plus grasse sur une peau mixte."
+        }
+      ]
+    },
+    {
+      "id": "m41-l2-lesions",
+      "title": "Nommer ce que vous voyez : marques de la peau",
+      "sections": [
+        {
+          "id": "m41-l2-words",
+          "heading": "Le bon mot pour la marque",
+          "paragraphs": [
+            "Une **lésion** est toute zone de peau modifiée. La plupart sont bénignes. Le bon mot vous aide à faire une note claire.",
+            "**Plate** : une **macule** est une petite zone de couleur modifiée et plate, comme une tache de rousseur. Une zone plate plus grande s’appelle une **tache**.",
+            "**En relief et pleine** : une **papule** mesure jusqu’à 1 cm. Un **nodule** est plus gros et plus profond. Une **plaque** est en relief, large et à sommet plat.",
+            "**En relief avec du contenu** : une **vésicule** est une petite cloque, et une **bulle** est une cloque de plus de 1 cm. Une **pustule** contient du pus.",
+            "Un **urticaire** (« weal » en anglais) est une bosse gonflée et qui démange, qui va et vient, comme les plaques d’urticaire ou une piqûre d’ortie.",
+            "**Ouverte** : une **fissure** est une crevasse. Un **ulcère** est une perte de peau plus profonde qui cicatrise avec une cicatrice."
+          ],
+          "picture": "Un paysage vu d’un avion : champs plats, petites collines, montagnes, étangs, fissures et cratères.",
+          "memoryAid": {
+            "title": "Papule, pustule",
+            "text": "Une PAPULE est une bosse PLEINE et solide. Une PUSTULE contient du PUS."
+          },
+          "onTheCouch": "Sur votre schéma du corps, notez lieu, taille, mot et évolution : « omoplate gauche, macule brune de 4 mm, le client dit qu’elle n’a pas changé ».",
+          "simpler": "Les marques plates sont des macules. Les petites bosses sont des papules. Les cloques sont des vésicules ou des bulles. Les boutons avec du pus sont des pustules. Les plaies profondes sont des ulcères."
+        },
+        {
+          "id": "m41-l2-moles",
+          "heading": "Grains de beauté : vous pourriez être le premier à le remarquer",
+          "paragraphs": [
+            "Vous voyez des dos que leurs propriétaires ne voient jamais. C’est une vraie occasion d’aider.",
+            "La plupart des grains de beauté sont bénins : ronds ou ovales, avec un bord lisse. Les signes d’alerte sont un changement de **taille, de forme ou de couleur**, des bords irréguliers, plusieurs couleurs, des démangeaisons, des saignements ou une croûte.",
+            "Ne massez pas au-dessus d’un grain de beauté qui vous inquiète. Ne nommez pas une maladie et n’effrayez pas le client. Dites plutôt : « J’ai remarqué un grain de beauté ici, avec un bord irrégulier. L’avez-vous déjà vu ? Il vaut la peine de le montrer à votre médecin traitant. »",
+            "Notez ce que vous avez dit."
+          ],
+          "picture": "Un voisin qui remarque que votre portail est ouvert. Il vous prévient gentiment, et vous allez vérifier.",
+          "memoryAid": {
+            "title": "Changé ? Faites-le voir",
+            "text": "Taille, forme, couleur. Tout changement demande l’avis du médecin traitant."
+          },
+          "onTheCouch": "Proposez de prendre une photo avec le téléphone du client, pour qu’il la montre au médecin et qu’on puisse comparer plus tard.",
+          "simpler": "Vous voyez le dos du client, et lui ne le voit pas. Si un grain de beauté paraît bizarre ou a changé, dites-lui calmement d’aller voir son médecin."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m41-q2-1",
+          "prompt": "Qu’est-ce qu’une macule ?",
+          "options": [
+            "Une cloque de plus de 1 cm",
+            "Une petite zone plate de couleur modifiée",
+            "Une fissure de la peau",
+            "Une bosse pleine de pus"
+          ],
+          "explanation": "Les macules ne se sentent pas, comme une tache de rousseur. Une grande cloque est une bulle, une fissure est une fissure, et un bouton rempli de pus est une pustule."
+        },
+        {
+          "id": "m41-q2-2",
+          "prompt": "Quelle est la différence entre une vésicule et une bulle ?",
+          "options": [
+            "La bulle est pleine",
+            "La vésicule contient du pus",
+            "La vésicule ne se trouve que sur les pieds",
+            "La taille : une bulle fait plus de 1 cm"
+          ],
+          "explanation": "Les deux sont des cloques remplies de liquide. Jusqu’à 1 cm, c’est une vésicule, et au-delà, c’est une bulle."
+        },
+        {
+          "id": "m41-q2-3",
+          "prompt": "Vous voyez un grain de beauté avec un bord irrégulier et deux couleurs. Que dites-vous ?",
+          "options": [
+            "J’ai remarqué un grain de beauté qui mérite d’être montré à votre médecin",
+            "On dirait un cancer",
+            "Rien, pour ne pas l’inquiéter",
+            "Je vais le frotter pour voir s’il change"
+          ],
+          "explanation": "Dites ce que vous voyez et où aller. Nommer un cancer revient à poser un diagnostic, et se taire pourrait lui faire perdre du temps."
+        },
+        {
+          "id": "m41-q2-4",
+          "prompt": "Un client a une bosse gonflée et qui démange, quelques minutes après l’application de l’huile. Quel mot convient ?",
+          "options": [
+            "Fissure",
+            "Ulcère",
+            "Urticaire",
+            "Plaque"
+          ],
+          "explanation": "Les urticaires sont en relief, qui démangent et apparaissent vite, comme dans une réaction allergique. Arrêtez, essuyez l’huile, et surveillez le gonflement du visage ou les difficultés respiratoires."
+        }
+      ]
+    },
+    {
+      "id": "m41-l3-skin-conditions",
+      "title": "Affections cutanées : puis-je masser ?",
+      "sections": [
+        {
+          "id": "m41-l3-catching",
+          "heading": "Celles qui se transmettent",
+          "paragraphs": [
+            "Reportez tout le massage tant que celles-ci ne sont pas guéries, ou évitez la zone si elle est petite et couverte. En cas de doute, reprenez rendez-vous.",
+            "**Impétigo** : des plaies qui éclatent et laissent des croûtes brun doré, comme des flocons de maïs collés. Très contagieux. Pas de massage.",
+            "**Gale** : démangeaisons intenses, pires la nuit, avec de minuscules traînées et des boutons, souvent entre les doigts. Les acariens se transmettent par contact étroit avec la peau. Pas de massage tant qu’elle n’est pas traitée.",
+            "**Zona** : une éruption douloureuse de cloques sur **un seul côté** du corps. Pas de massage tant qu’elle est active.",
+            "**Cellulite** (infection) : peau douloureuse, chaude et gonflée, souvent avec un malaise. Soins médicaux urgents. Pas de massage.",
+            "**Teigne** et **pied d’athlète** : mycoses. Évitez la zone, lavez-vous les mains et changez le linge. Un pharmacien peut aider.",
+            "**Boutons de fièvre** : contagieux jusqu’à cicatrisation. Ne touchez pas le visage.",
+            "**Verrues et mycoses plantaires** : évitez l’endroit."
+          ],
+          "picture": "Des panneaux de peinture fraîche. Certains disent « ne pas entrer dans la pièce », d’autres « ne pas toucher ce mur ».",
+          "memoryAid": {
+            "title": "Croûte, démangeaison, un côté, chaud",
+            "text": "Impétigo, gale, zona, cellulite : les quatre qui annulent la séance."
+          },
+          "onTheCouch": "Si vous en trouvez un en cours de séance, arrêtez, lavez-vous les mains, expliquez calmement, et changez la housse de la table.",
+          "simpler": "Certains problèmes de peau peuvent se transmettre. Ne masser pas une personne ayant un impétigo, la gale, un zona ou une peau chaude et gonflée."
+        },
+        {
+          "id": "m41-l3-not-catching",
+          "heading": "Celles qui ne se transmettent pas",
+          "paragraphs": [
+            "Les personnes concernées sont souvent gênées. Votre attitude calme compte.",
+            "**Psoriasis** : plaques sèches et qui pèlent, aux reflets argentés. Non contagieux.",
+            "**Eczéma** : peau sèche, qui démange et se fendille. Non contagieux. La **dermatite de contact** est un type déclenché par un contact avec une substance, donc vérifiez vos produits.",
+            "**Couperose** : rougeurs et petits vaisseaux brisés sur le visage. La chaleur, les frottements et les produits peuvent picoter.",
+            "**Acné** : boutons et peau grasse sur le visage, la poitrine et le dos. Évitez les boutons sensibles.",
+            "**Milium** : petites bosses blanches, généralement bénignes. Les **verrues séborrhéiques** sont des marques cireuses, d’aspect collé, qui apparaissent avec l’âge. Si l’une est nouvelle ou change, conseillez de consulter un médecin.",
+            "Si la peau est **intacte et confortable**, vous pouvez masser avec un produit simple que le client supporte déjà. Si elle est **entamée, suintante ou douloureuse**, évitez la zone."
+          ],
+          "picture": "Un trottoir fissuré. Marchez là où il est solide, et contournez les trous.",
+          "memoryAid": {
+            "title": "Peau intacte, on y va. Peau abîmée, non",
+            "text": "Le test en une ligne pour les affections qui ne se transmettent pas."
+          },
+          "onTheCouch": "Demandez : « Cela vous gêne-t-il si je travaille sur cette zone, ou préférez-vous que je la laisse ? » Cela lui laisse le contrôle.",
+          "simpler": "Le psoriasis et l’eczéma ne se transmettent pas. Vous pouvez masser si la peau n’est ni douloureuse ni abîmée. Demandez d’abord."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m41-q3-1",
+          "prompt": "Des croûtes brun doré autour de la bouche, « comme des flocons de maïs ». Que faites-vous ?",
+          "options": [
+            "Masser partout sauf les pieds",
+            "Ne pas masser, et conseiller un pharmacien ou un médecin",
+            "Recouvrir d’huile",
+            "Retirer les croûtes"
+          ],
+          "explanation": "Cette description correspond à l’impétigo, qui se transmet très facilement. Reprenez rendez-vous après guérison."
+        },
+        {
+          "id": "m41-q3-2",
+          "prompt": "Lequel de ces problèmes ne peut PAS être transmis par un client ?",
+          "options": [
+            "La gale",
+            "La teigne",
+            "L’impétigo",
+            "Le psoriasis"
+          ],
+          "explanation": "Dans le psoriasis, la peau produit trop vite de nouvelles cellules. Les trois autres sont causés par des acariens, des champignons et des bactéries, qui se transmettent par contact."
+        },
+        {
+          "id": "m41-q3-3",
+          "prompt": "Une éruption douloureuse et couverte de cloques longe un seul côté des côtes d’un client. Que cela suggère-t-il ?",
+          "options": [
+            "Un zona, donc pas de massage et conseiller de consulter vite",
+            "Un eczéma, donc utiliser une crème riche",
+            "Une élongation musculaire, donc des frictions",
+            "Un coup de soleil, donc travailler légèrement"
+          ],
+          "explanation": "Le fait que ce soit d’un seul côté est l’indice. Le NHS conseille de consulter un pharmacien ou le 111 dès que possible."
+        },
+        {
+          "id": "m41-q3-4",
+          "prompt": "Un client a des plaques d’eczéma sèches mais non abîmées. Que faire de sensé ?",
+          "options": [
+            "Refuser tout massage à vie",
+            "Utiliser une huile fortement parfumée",
+            "Demander quels produits lui conviennent, et travailler doucement s’il est d’accord",
+            "Frotter les plaques"
+          ],
+          "explanation": "L’eczéma ne se transmet pas, et une peau intacte peut être massée. Le parfum et le frottement peuvent le déclencher."
+        }
+      ]
+    },
+    {
+      "id": "m41-l4-types",
+      "title": "Local, total, prudence : l’ensemble",
+      "sections": [
+        {
+          "id": "m41-l4-four",
+          "heading": "Classer les mots",
+          "paragraphs": [
+            "La leçon 21.2 vous a donné trois groupes. Votre cahier ajoute quelques mots de plus.",
+            "**Prudence** : vous pouvez continuer, mais changez quelque chose, comme la position, la pression ou le support.",
+            "**Contre-indication locale** : évitez cette zone, traitez le reste. Exemples : un hématome, une plaie, une verrue, une entorse récente.",
+            "**Contre-indication générale ou totale** : tout le corps est concerné. Pas de massage aujourd’hui. Exemples : fièvre, grippe, diarrhée, varicelle, rougeole, oreillons.",
+            "**Contre-indication absolue** : le danger est bien plus grand que tout bénéfice. Exemple : une suspicion de caillot.",
+            "**Absolue chronique** : le terme de votre cahier pour une maladie de longue durée où le massage pourrait aggraver les choses, comme une insuffisance rénale, sauf accord de l’équipe médicale.",
+            "**Le consentement compte aussi.** Une personne ivre, droguée ou qui ne comprend pas ce que vous proposez ne peut pas y consentir. Pour les adultes, partez du principe qu’ils peuvent décider, sauf raison de penser le contraire."
+          ],
+          "picture": "Panneaux routiers : ralentir, route barrée, ville fermée, pont coupé.",
+          "memoryAid": {
+            "title": "Adapter, sauter, annuler, renvoyer",
+            "text": "Prudence, locale, totale, absolue."
+          },
+          "onTheCouch": "Notez une petite lettre à côté de chaque élément de votre fiche : P, L, T ou A. Votre plan se rédige ensuite tout seul.",
+          "simpler": "Parfois vous adaptez. Parfois vous évitez une zone. Parfois vous annulez. Si c’est dangereux, envoyez la personne chez un médecin."
+        },
+        {
+          "id": "m41-l4-places",
+          "heading": "Zones à risque sur tout corps",
+          "paragraphs": [
+            "Certaines zones ont des nerfs, des vaisseaux ou des organes proches de la surface. Allez-y légèrement, ou évitez-les, même chez une personne en bonne santé.",
+            "**Devant et côté du cou** : grosses artères et nerfs. **Aisselle.** **Devant du coude.** **Pli interne du coude** (nerf du « petit os »). **Aine**, en haut de la face interne de la cuisse. **Creux du genou.** **Zone des reins.** **Ventre** : l’aorte passe devant la colonne vertébrale. **Creux à la base de la gorge.**",
+            "Si vous sentez un pouls sous vos doigts, changez de place. Si le client ressent des fourmillements ou une décharge électrique, changez de place."
+          ],
+          "picture": "Câbles et tuyaux derrière un mur. On ne perce pas là où ils passent.",
+          "memoryAid": {
+            "title": "Si ça bat ou ça bourdonne, reculez",
+            "text": "Un pouls ou des fourmillements signifient mauvais endroit."
+          },
+          "onTheCouch": "Trouvez le creux souple derrière votre propre genou. Imaginez maintenant votre coude là, et vous ne le poserez jamais sur un client.",
+          "simpler": "N’appuyez pas fort sur la gorge, l’aisselle, le pli du coude, l’aine, le creux du genou ou les reins. Si vous sentez un pouls, changez de place."
+        },
+        {
+          "id": "m41-l4-medicines",
+          "heading": "Médicaments qui modifient la pression",
+          "paragraphs": [
+            "Demandez toujours : « Que prenez-vous comme traitement ? » Ne dites jamais à quelqu’un d’arrêter un traitement.",
+            "**Anticoagulants** (warfarine, rivaroxaban, héparine) : bleus et saignements faciles. Pression légère, pas de travail profond.",
+            "**Antidouleurs et anti-inflammatoires** : le client peut ne pas sentir que vous appuyez trop fort.",
+            "**Corticoïdes au long cours** : la peau et les autres tissus peuvent devenir fragiles. Allez plus doucement.",
+            "**Myorelaxants** : les sensations sont émoussées."
+          ],
+          "picture": "Un détecteur de fumée couvert d’une chaussette. L’alarme de douleur du client est plus discrète, donc vous devez surveiller de plus près.",
+          "memoryAid": {
+            "title": "Fin, engourdi, fragile",
+            "text": "Sang fluidifié, douleur endormie, tissu affaibli. Les trois veulent dire plus léger."
+          },
+          "onTheCouch": "Demandez quand a été prise la dernière dose d’antidouleur. Si c’était il y a une heure, son « ça va » n’est peut-être pas fiable.",
+          "simpler": "Certains médicaments font bleuir. D’autres cachent la douleur. Demandez, et appuyez moins."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m41-q4-1",
+          "prompt": "Un client a un nouvel hématome à la cuisse et se sent bien. Qu’est-ce que c’est ?",
+          "options": [
+            "Une contre-indication absolue",
+            "Une contre-indication locale",
+            "Pas un problème, donc appuyez dessus",
+            "Une raison d’appeler le 15"
+          ],
+          "explanation": "Laissez l’hématome tranquille et travaillez ailleurs. Ce serait différent s’il fait beaucoup de bleus sans raison connue, ce qui demande l’avis d’un médecin."
+        },
+        {
+          "id": "m41-q4-2",
+          "prompt": "Que faire avec un client qui a 38,5 °C de température ?",
+          "options": [
+            "Masser avec moins d’huile",
+            "Masser seulement les jambes",
+            "Réchauffer la pièce et continuer",
+            "Reprendre rendez-vous quand il ira bien"
+          ],
+          "explanation": "Une température de 38 °C ou plus indique en général une infection. Cela touche tout le corps, donc sauter une seule zone ne suffit pas."
+        },
+        {
+          "id": "m41-q4-3",
+          "prompt": "Pourquoi utiliser une pression plus légère avec une personne sous warfarine ?",
+          "options": [
+            "Elle se marque et saigne plus facilement",
+            "Sa peau est toujours grasse",
+            "Ses muscles sont plus forts",
+            "Cela annule le médicament"
+          ],
+          "explanation": "Les anticoagulants ralentissent la coagulation, donc une pression forte peut provoquer un hématome grave. Le massage n’annule pas le médicament."
+        },
+        {
+          "id": "m41-q4-4",
+          "prompt": "Vous sentez un pouls qui bat sous votre pouce, derrière le genou. Que faites-vous ?",
+          "options": [
+            "Appuyer plus fort pour le faire partir",
+            "Tenir 90 secondes",
+            "Quitter cet endroit",
+            "Frotter en travers"
+          ],
+          "explanation": "Un pouls signifie une artère. Le creux du genou contient aussi des nerfs, c’est donc l’une des zones à risque."
+        }
+      ]
+    },
+    {
+      "id": "m41-l5-heart",
+      "title": "Cœur, sang et circulation",
+      "sections": [
+        {
+          "id": "m41-l5-circulation",
+          "heading": "La liste de la circulation",
+          "paragraphs": [
+            "**Hypertension** : souvent sans symptômes. Si elle est **traitée et stable**, un massage doux est en général une prudence. Si elle est **très élevée ou non contrôlée**, pas de massage tant qu’un médecin n’a pas donné son accord. Votre cahier la classe en contre-indication totale, suivez donc cela à l’examen.",
+            "**Insuffisance cardiaque, angine de poitrine, infarctus récent** : accord médical d’abord. Une personne en insuffisance cardiaque peut ne pas pouvoir rester allongée à plat. Un gonflement des jambes dû au cœur ne doit pas être poussé vers le haut.",
+            "**Phlébite, caillot dans une veine** : ne jamais masser. Soins médicaux le jour même.",
+            "**Varices** : pas de pression sur la veine ni juste en dessous. Des gestes plus légers ailleurs sont en général possibles.",
+            "**Maladie de Raynaud** : les doigts et les orteils changent de couleur au froid. Gardez-les au chaud et soyez doux. Si elle est causée par une autre maladie, demandez l’avis d’un médecin.",
+            "**Hémophilie** ou anticoagulants : risque de saignement. Accord médical, et rien de profond."
+          ],
+          "picture": "Un système de plomberie. On ne tape pas sur un tuyau bouché, gonflé ou qui fuit.",
+          "memoryAid": {
+            "title": "Bouché, gonflé, qui saigne",
+            "text": "Caillot, varices, hémophilie. Les mains loin du tuyau."
+          },
+          "onTheCouch": "Demandez : « Connaissez-vous votre dernière tension, et est-elle bien contrôlée ? » C’est plus utile que « avez-vous de la tension ? »",
+          "simpler": "Ne massez pas un caillot. N’appuyez pas sur les varices. Demandez l’avis d’un médecin en cas de problème cardiaque."
+        },
+        {
+          "id": "m41-l5-emergency",
+          "heading": "Quand appeler le 15",
+          "paragraphs": [
+            "**AVC** : pensez **FAST**. **F**ace qui s’affaisse, **A**rm (bras) faible, **S**peech (parole) qui traîne, **T**ime (temps) : appelez le 15. Appelez même si cela passe.",
+            "**Crise cardiaque** : douleur dans la poitrine qui ne s’arrête pas, qui peut se propager au bras, au cou, à la mâchoire ou au dos, avec sueurs, nausées ou essoufflement.",
+            "**Embolie pulmonaire** : essoufflement soudain ou douleur dans la poitrine, peut-être avec une jambe gonflée.",
+            "Arrêtez, appelez le 15, restez avec la personne, et déverrouillez la porte pour les secours. Ne la laissez pas conduire.",
+            "Après un AVC, plusieurs mois plus tard, un massage peut être possible avec l’accord de son équipe médicale. La sensibilité peut être modifiée d’un côté, donc elle ne remarquera peut-être pas si vous appuyez trop fort."
+          ],
+          "picture": "Un exercice d’incendie. On s’entraîne pour que les mains sachent quoi faire.",
+          "memoryAid": {
+            "title": "FAST",
+            "text": "Face, Arm, Speech, Time."
+          },
+          "onTheCouch": "Écrivez FAST et l’adresse de votre salle sur une carte, et gardez-la sur le chariot.",
+          "simpler": "Un visage qui s’affaisse, un bras faible ou une parole qui traîne : appelez le 15. Une douleur dans la poitrine qui ne passe pas aussi."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m41-q5-1",
+          "prompt": "Pendant une séance, le bras gauche d’un client s’affaiblit et sa parole devient pâteuse. Cela passe en cinq minutes. Que faites-vous ?",
+          "options": [
+            "Terminer le massage doucement",
+            "Appeler le 15",
+            "Lui conseiller de voir un médecin la semaine prochaine",
+            "Lui donner une boisson sucrée et reprendre rendez-vous"
+          ],
+          "explanation": "Les signes d’AVC qui disparaissent nécessitent quand même une aide d’urgence. Le NHS conseille d’appeler même si les symptômes ont cessé."
+        },
+        {
+          "id": "m41-q5-2",
+          "prompt": "Comment travailler avec des varices ?",
+          "options": [
+            "Frotter fermement la veine pour la vider",
+            "Utiliser des percussions le long de la veine",
+            "Refuser de toucher toute partie du client",
+            "Éviter toute pression sur la veine et sur la zone juste en dessous"
+          ],
+          "explanation": "La paroi de la veine est étirée et les valvules fuient. C’est une contre-indication locale, donc le reste du corps peut en général être traité."
+        },
+        {
+          "id": "m41-q5-3",
+          "prompt": "La tension d’un client est élevée et il a arrêté ses comprimés. Quel est le plus prudent ?",
+          "options": [
+            "Pas de massage tant qu’un médecin n’a pas donné son accord",
+            "Un massage profond pour la faire baisser",
+            "Une séance normale, puisqu’il se sent bien",
+            "Uniquement du travail sur le haut du corps"
+          ],
+          "explanation": "L’hypertension n’a souvent pas de symptômes, donc se sentir bien en dit peu. Si elle n’est pas contrôlée, il faut d’abord un avis médical."
+        },
+        {
+          "id": "m41-q5-4",
+          "prompt": "Quel signe correspond à une phlébite ?",
+          "options": [
+            "Les deux mollets douloureux après une course",
+            "Un bleu d’un coup de pied qui s’estompe",
+            "Un seul mollet gonflé, chaud et douloureux",
+            "Une crampe qui s’arrête en étirant"
+          ],
+          "explanation": "Un gonflement d’un seul côté, avec chaleur et douleur, est le schéma à redouter. Il faut des soins le jour même et aucun massage."
+        }
+      ]
+    },
+    {
+      "id": "m41-l6-nerves-joints",
+      "title": "Nerfs, os et articulations",
+      "sections": [
+        {
+          "id": "m41-l6-nerve",
+          "heading": "Affections des nerfs et du cerveau",
+          "paragraphs": [
+            "**Engourdissement ou sensation modifiée** : n’appuyez pas là où le client ne sent rien. Si personne ne connaît la cause, orientez-le d’abord.",
+            "**Diabète** : trop de sucre sur la durée peut abîmer les nerfs, souvent dans les pieds. Vérifiez les coupures que le client n’a pas senties, évitez les zones d’injection, et demandez ce qu’il fait si son taux de sucre baisse.",
+            "**Sclérose en plaques** : engourdissements, spasmes, fatigue et poussées. Évitez le massage pendant une poussée. En période calme, un travail doux avec l’accord de son équipe.",
+            "**Parkinson** : raideur musculaire, tremblements et mouvements lents. Accord médical, travail doux, et aide supplémentaire pour monter et descendre de la table.",
+            "**Épilepsie** : demandez ce qui déclenche une crise, et ce qu’il faut faire si elle survient. Si elle arrive : protégez la personne d’une chute, ne la maintenez pas, chronométrez. Appelez le 15 si elle dure plus longtemps que d’habitude, ou plus de 5 minutes si vous ne savez pas."
+          ],
+          "picture": "Une ligne téléphonique qui grésille. Le message « vous appuyez trop fort » risque de ne pas passer.",
+          "memoryAid": {
+            "title": "Si elle ne sent pas, n’appuyez pas",
+            "text": "Une seule règle pour toute affection avec engourdissement."
+          },
+          "onTheCouch": "Testez la sensibilité avec un léger toucher sur les deux pieds avant de commencer, et notez toute différence.",
+          "simpler": "Si une personne ne sent pas un endroit, n’appuyez pas là. Demandez aux personnes épileptiques ou diabétiques ce qui les aide."
+        },
+        {
+          "id": "m41-l6-bone-joint",
+          "heading": "Os et articulations",
+          "paragraphs": [
+            "**Ostéoporose** : os fragiles qui cassent facilement, souvent sans prévenir. Avis médical d’abord, pression légère, pas de percussions, pas d’étirements forts, et aide pour se retourner.",
+            "**Fracture récente** : laissez la zone jusqu’à guérison et accord. Vous pouvez travailler ailleurs.",
+            "**Entorse ou élongation récente** : évitez la zone pendant les premiers jours.",
+            "**Arthrose** : on peut travailler autour de l’articulation quand elle est calme. Laissez-la quand elle est chaude et gonflée.",
+            "**Polyarthrite rhumatoïde** : une maladie immunitaire qui fait gonfler les articulations, par poussées. Pas de massage sur une articulation en poussée. Soyez très doux près du cou et demandez l’avis d’un médecin.",
+            "**Goutte** : une articulation soudainement très douloureuse et chaude, souvent le gros orteil. Ne la touchez pas.",
+            "**Myosite ossifiante** : formation d’os dans un muscle après un choc violent. Une bosse ferme et douloureuse après une contusion musculaire signifie pas de massage, et un contrôle.",
+            "**Articulation chaude et gonflée avec de la fièvre** peut être une infection articulaire. Soins médicaux urgents."
+          ],
+          "picture": "Une tasse en porcelaine, une tasse fêlée et une bouilloire qui vient de bouillir. On manipule chacune différemment.",
+          "memoryAid": {
+            "title": "Articulation chaude, mains loin",
+            "text": "Vaut pour la goutte, une poussée et une infection."
+          },
+          "onTheCouch": "Baissez la table et laissez aux clients âgés le temps et un coup de main pour se retourner. Une chute fait plus de dégâts qu’une caresse de la paume.",
+          "simpler": "Des os fragiles demandent des mains légères. Ne massez jamais une articulation chaude et gonflée. Laissez les fractures et les entorses récentes tranquilles."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m41-q6-1",
+          "prompt": "Une cliente diabétique ne sent pas votre toucher sur la plante du pied. Que faites-vous ?",
+          "options": [
+            "Appuyer plus fort jusqu’à ce qu’elle le sente",
+            "Éviter la pression là et lui conseiller d’en parler à son équipe de diabétologie",
+            "Utiliser des serviettes chaudes pour la réveiller",
+            "Ignorer et continuer"
+          ],
+          "explanation": "Sans sensation, elle ne peut pas vous signaler une pression ou une chaleur excessive. La perte de sensation dans les pieds doit aussi être contrôlée."
+        },
+        {
+          "id": "m41-q6-2",
+          "prompt": "Quelle technique faut-il éviter en cas d’ostéoporose ?",
+          "options": [
+            "Un effleurage léger",
+            "Un maintien lent",
+            "Des caresses douces sur les mains",
+            "Des percussions fortes"
+          ],
+          "explanation": "Des os fragiles peuvent casser sous une force forte. Des gestes légers et lents, avec l’accord médical, sont le plan habituel."
+        },
+        {
+          "id": "m41-q6-3",
+          "prompt": "Une articulation est chaude, gonflée et très douloureuse, et le client a des frissons. Que faut-il faire ?",
+          "options": [
+            "Soins médicaux urgents et pas de massage",
+            "De la glace et des frictions profondes",
+            "Étirer l’articulation",
+            "Reprendre rendez-vous dans un mois"
+          ],
+          "explanation": "Une articulation chaude avec de la fièvre peut être infectée, et cela demande un traitement rapide. Même la goutte, plus bénigne, ne doit pas être touchée."
+        },
+        {
+          "id": "m41-q6-4",
+          "prompt": "Un client épileptique fait une crise sur la table. Que NE faut-il PAS faire ?",
+          "options": [
+            "Chronométrer sa durée",
+            "Empêcher la chute",
+            "Le maintenir immobile",
+            "Éloigner les objets durs"
+          ],
+          "explanation": "Maintenir une personne peut la blesser. Protégez-la, chronométrez, et appelez le 15 si la crise dépasse sa durée habituelle ou cinq minutes."
+        }
+      ]
+    },
+    {
+      "id": "m41-l7-others",
+      "title": "Cancer, infections, grossesse et la lettre au médecin",
+      "sections": [
+        {
+          "id": "m41-l7-conditions",
+          "heading": "Cancer, VIH et microbes du quotidien",
+          "paragraphs": [
+            "**Cancer** : aucune preuve n’établit que le massage propage la maladie. Ce n’est tout de même pas une séance normale. Le client doit d’abord en parler à son oncologue ou à son infirmière. Pas de pression profonde. Évitez les tumeurs, la peau abîmée ou meurtrie, et toute zone sous radiothérapie. Un gonflement appelé **lymphœdème** demande un spécialiste. Une formation complémentaire est prudente.",
+            "**VIH** : il ne se transmet pas par le toucher. Une personne sous traitement efficace, avec une charge virale indétectable, ne peut pas le transmettre. Une hygiène normale suffit. Couvrez toute coupure sur vos mains, comme avec tout le monde.",
+            "**Hépatite, varicelle, rougeole, oreillons, grippe, rhume** : pas de massage tant qu’ils ne sont pas guéris et qu’ils ne sont plus contagieux.",
+            "**Bosse inconnue** : évitez-la et conseillez un médecin traitant.",
+            "**Allergies** : trouvez ce qui les déclenche, et écartez-le.",
+            "**Grossesse** : réservée aux thérapeutes formés. Voir la leçon 37.4."
+          ],
+          "picture": "Un hôte attentionné. Personne n’est refusé à la porte sans raison, et chacun reçoit ce qui lui convient.",
+          "memoryAid": {
+            "title": "Demander à l’équipe, aller doucement, éviter la zone",
+            "text": "Trois gestes pour un client atteint d’un cancer."
+          },
+          "onTheCouch": "Traitez chacun comme s’il pouvait avoir une infection. Vous n’aurez ainsi jamais besoin d’agir différemment avec une personne.",
+          "simpler": "On ne peut pas attraper le VIH en touchant quelqu’un. Les personnes atteintes d’un cancer peuvent recevoir un massage doux si leur équipe médicale dit oui."
+        },
+        {
+          "id": "m41-l7-letter",
+          "heading": "Écrire au médecin traitant",
+          "paragraphs": [
+            "Quand vous avez besoin d’un avis médical, demandez d’abord l’accord du client. Ensuite, soit il interroge son médecin, soit vous écrivez.",
+            "**Une bonne lettre contient** : votre nom, votre qualification et vos coordonnées ; la date ; le nom du médecin ; le nom et la date de naissance du client ; la raison de la venue ; ce que vous avez constaté ; ce que vous prévoyez de faire ; les risques possibles et comment vous les réduiriez ; et une question claire. Signez et gardez une copie.",
+            "Un médecin peut refuser de signer une « autorisation » pour vous. Demandez plutôt : « Y a-t-il une raison médicale de ne pas procéder, ou quelque chose que je devrais modifier ? »",
+            "Votre cahier évoque un **formulaire de décharge** signé à la place d’un avis médical. Soyez prudent. Une signature ne rend pas un traitement dangereux sûr, et votre assurance peut ne pas l’accepter.",
+            "Si vous constatez quelque chose pendant une séance : arrêtez, expliquez sans alarmer, orientez vers de l’aide, et notez-le."
+          ],
+          "picture": "Une bonne étiquette de colis : de la part de qui, pour qui, ce qu’il contient, et quoi en faire.",
+          "memoryAid": {
+            "title": "Qui, quoi, plan, question",
+            "text": "Qui nous sommes, ce que j’ai constaté, ce que je prévois, ce dont j’ai besoin de votre part."
+          },
+          "onTheCouch": "Préparez dès maintenant un modèle avec des espaces à remplir. Une lettre ne prendra ensuite que cinq minutes.",
+          "simpler": "Demandez d’abord au client. Puis écrivez au médecin : dites ce que vous avez vu, ce que vous prévoyez et ce que vous voulez savoir. Gardez une copie."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m41-q7-1",
+          "prompt": "Un client vous dit qu’il a le VIH et qu’il est sous traitement. Qu’est-ce qui change ?",
+          "options": [
+            "Vous devez porter deux paires de gants",
+            "Rien au-delà de votre hygiène habituelle",
+            "Vous devez le refuser",
+            "Vous devez le dire au client suivant"
+          ],
+          "explanation": "Le VIH ne se transmet pas par le toucher. Refuser pourrait être de la discrimination, et le dire à quelqu’un d’autre violerait la confidentialité."
+        },
+        {
+          "id": "m41-q7-2",
+          "prompt": "Que dites-vous à un client atteint d’un cancer qui veut un massage ?",
+          "options": [
+            "Le massage va propager la maladie",
+            "Un travail profond va aider à la dissoudre",
+            "Aucun thérapeute ne peut jamais vous traiter",
+            "Merci de vérifier d’abord avec votre équipe de soins, et je resterai léger"
+          ],
+          "explanation": "Aucune recherche n’a prouvé que le massage propage le cancer. Les pressions profondes et les zones traitées doivent être évitées, et leur équipe connaît les détails."
+        },
+        {
+          "id": "m41-q7-3",
+          "prompt": "Quelle est la meilleure question à poser à un médecin traitant ?",
+          "options": [
+            "Y a-t-il une raison médicale de ne pas procéder, ou quelque chose que je devrais modifier ?",
+            "Merci de signer pour que je sois couvert",
+            "Puis-je faire ce que je veux ?",
+            "Qu’est-ce qui ne va pas chez mon client ?"
+          ],
+          "explanation": "Elle est claire et rapide à traiter. Un médecin peut ne pas accepter de responsabilité pour votre traitement, et demander un diagnostic complet ne correspond pas à l’objet de la lettre."
+        },
+        {
+          "id": "m41-q7-4",
+          "prompt": "Un client vous propose de signer un formulaire pour que vous masseriez une suspicion de caillot. Que faites-vous ?",
+          "options": [
+            "Accepter, puisqu’il a signé",
+            "Faire une séance plus courte",
+            "Refuser, et l’orienter vers des soins médicaux urgents",
+            "Lui demander de signer deux fois"
+          ],
+          "explanation": "Le caillot se moque de la signature. Votre devoir de vigilance reste entier, et votre assurance peut ne pas vous couvrir."
+        }
+      ]
+    }
+  ]
 }
