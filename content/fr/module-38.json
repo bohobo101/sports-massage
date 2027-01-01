@@ -1,3 +1,518 @@
 {
-  "lessons": []
+  "lessons": [
+    {
+      "id": "m38-l1-what-is",
+      "title": "Ce qu’est le massage, et d’où il vient",
+      "sections": [
+        {
+          "id": "m38-l1-meaning",
+          "heading": "Ce qu’est le massage",
+          "paragraphs": [
+            "Le **massage** consiste à travailler les tissus mous du corps avec les mains, les avant-bras ou les coudes. Les tissus mous sont la peau, les muscles, le fascia, les tendons et les ligaments.",
+            "On recourt au massage pour apaiser une douleur ou une raideur, pour se détendre, ou pour se préparer à un effort sportif et récupérer après.",
+            "Les types courants comprennent le massage suédois, le massage des tissus profonds, le massage sportif, l’aromathérapie et le massage thaï."
+          ],
+          "picture": "Pétrir une pâte à pain. Le mot lui-même vient peut-être de termes anciens signifiant toucher ou pétrir.",
+          "memoryAid": {
+            "title": "Presser, effleurer, pétrir, tapoter",
+            "text": "Quatre gestes que les mains font sur les tissus mous."
+          },
+          "onTheCouch": "Quand un nouveau client demande « qu’allez-vous faire ? », vous pouvez répondre : « Je vais travailler vos muscles avec mes mains, et vous pouvez m’arrêter à tout moment. »",
+          "simpler": "Le massage consiste à frotter et pétrir les parties molles du corps pour aider la personne à se sentir mieux."
+        },
+        {
+          "id": "m38-l1-history",
+          "heading": "Un bref historique",
+          "paragraphs": [
+            "Le massage apparaît dans de très anciens documents d’Égypte, de Chine, d’Inde, de Grèce et de Rome. La Chine avait un département officiel de massage en 581 de notre ère. Le médecin grec **Galien** en a aussi parlé.",
+            "En Suède, **Pehr Henrik Ling** (1776 à 1839) enseignait la gymnastique médicale. De nombreux livres le présentent comme le père du massage suédois, et votre cahier peut le faire aussi. Les historiens disent aujourd’hui que c’est une erreur.",
+            "Le praticien néerlandais **Johann Georg Mezger** a donné en 1868 les noms français : effleurage, pétrissage, friction, tapotement et vibration."
+          ],
+          "picture": "Un relais. L’Égypte, la Chine, l’Inde, la Grèce et Rome se passent le témoin avant qu’il n’atteigne les salles et les cabinets d’Europe.",
+          "memoryAid": {
+            "title": "Ling a fait la gymnastique, Mezger a nommé les gestes",
+            "text": "Ling : les exercices. Mezger : les cinq noms de gestes."
+          },
+          "onTheCouch": "Vous savez maintenant pourquoi un massage suédois a des noms de gestes français, que les clients demandent souvent.",
+          "simpler": "Les gens utilisent le massage depuis des milliers d’années. Un Néerlandais, Mezger, a donné aux gestes leurs noms français."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m38-q1-1",
+          "prompt": "Qui a donné les noms français, comme effleurage, aux gestes de base ?",
+          "options": [
+            "Pehr Henrik Ling",
+            "Johann Georg Mezger",
+            "Galien",
+            "Hippocrate"
+          ],
+          "explanation": "Mezger a utilisé les termes français en 1868. Ling est la mauvaise réponse courante, car on le présente souvent comme le père du massage suédois, mais son travail portait surtout sur la gymnastique."
+        },
+        {
+          "id": "m38-q1-2",
+          "prompt": "Qu’est-ce qui est un tissu mou ?",
+          "options": [
+            "L’os et les dents",
+            "Seulement la peau",
+            "Seulement le muscle",
+            "La peau, les muscles, le fascia, les tendons et les ligaments"
+          ],
+          "explanation": "Le massage agit sur plusieurs couches, et pas seulement sur le muscle. L’os est un tissu dur."
+        },
+        {
+          "id": "m38-q1-3",
+          "prompt": "Quel pays avait un département officiel de massage en 581 de notre ère ?",
+          "options": [
+            "La Chine",
+            "La Suède",
+            "L’Angleterre",
+            "Les Pays-Bas"
+          ],
+          "explanation": "Il faisait partie de l’administration des médecins impériaux chinois. La Suède et les Pays-Bas entrent dans l’histoire plus de mille ans plus tard."
+        },
+        {
+          "id": "m38-q1-4",
+          "prompt": "Qu’enseignait surtout Ling ?",
+          "options": [
+            "L’aromathérapie",
+            "La chirurgie",
+            "La gymnastique médicale",
+            "L’acupuncture"
+          ],
+          "explanation": "Ling a lancé l’éducation physique et la gymnastique en Suède. Ses méthodes comprenaient un peu de frottement et de pétrissage, mais ce n’était pas ce que nous appelons aujourd’hui le massage suédois."
+        }
+      ]
+    },
+    {
+      "id": "m38-l2-types",
+      "title": "Massage holistique, suédois et sportif",
+      "sections": [
+        {
+          "id": "m38-l2-compare",
+          "heading": "Trois styles côte à côte",
+          "paragraphs": [
+            "Le **massage holistique** considère la personne dans son ensemble : le corps, l’humeur, le sommeil et la vie quotidienne. Votre cahier le décrit comme plus lent, avec une pression légère à moyenne, de l’huile, et une consultation large.",
+            "Le **massage suédois** est l’ensemble classique des cinq gestes, du plus léger au plus vigoureux. Votre cahier ajoute des mobilisations actives et passives des articulations, et le talc comme support traditionnel.",
+            "Le **massage sportif** a un objectif physique clair. Il utilise les mêmes gestes, souvent plus profonds, avec une évaluation, des étirements et des techniques comme le relâchement des tissus mous.",
+            "La plupart des soins réels mêlent les trois."
+          ],
+          "picture": "Trois listes de lecture sur un même téléphone : lente, classique et entraînement. Le haut-parleur est le même, mais l’ambiance change.",
+          "memoryAid": {
+            "title": "Globale, classique, objectif",
+            "text": "Le holistique prend la personne entière. Le suédois donne les gestes classiques. Le sportif a un objectif."
+          },
+          "onTheCouch": "Demandez : « Aujourd’hui, est-ce plutôt pour vous détendre, ou pour corriger quelque chose ? » La réponse vous indique quel style doit prendre la tête.",
+          "simpler": "Le holistique est lent et apaisant. Le suédois utilise les cinq gestes classiques. Le massage sportif répond à un problème ou à un objectif."
+        },
+        {
+          "id": "m38-l2-energy",
+          "heading": "Croyances que vous pourrez entendre",
+          "paragraphs": [
+            "Certaines personnes voient le massage comme une action sur l’énergie ou l’esprit, en utilisant des idées comme les chakras ou les méridiens. Elles viennent de traditions anciennes et comptent pour beaucoup de gens.",
+            "Aucun test scientifique ne démontre cette énergie. Respectez donc cette croyance, et ne la présentez pas à un client comme un fait médical."
+          ],
+          "picture": "Une recette de famille avec une histoire. On peut apprécier l’histoire tout en lisant l’étiquette des ingrédients.",
+          "memoryAid": {
+            "title": "Respecter la croyance, énoncer la preuve",
+            "text": "Les deux peuvent se dire dans la même conversation."
+          },
+          "onTheCouch": "Si un client vous demande de « purifier mon énergie », vous pouvez répondre : « Je ne peux pas le promettre, mais je peux vous offrir un soin lent et apaisant. »",
+          "simpler": "Certaines personnes croient que le massage fait circuler l’énergie. Soyez bienveillant, mais ne dites pas que c’est prouvé."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m38-q2-1",
+          "prompt": "Quel style a la consultation la plus large sur la vie et le bien-être du client ?",
+          "options": [
+            "Le suédois",
+            "Le holistique",
+            "Le sportif",
+            "Tous les styles sautent la consultation"
+          ],
+          "explanation": "Le massage holistique considère la personne dans son ensemble, il pose donc des questions sur le sommeil, l’humeur et le mode de vie. Tous les styles nécessitent tout de même une consultation, pour la sécurité."
+        },
+        {
+          "id": "m38-q2-2",
+          "prompt": "Qu’est-ce qui distingue le plus le massage sportif ?",
+          "options": [
+            "Il n’utilise jamais d’huile",
+            "Il fait toujours mal",
+            "Il est réservé aux sportifs",
+            "Il vise un objectif physique clair"
+          ],
+          "explanation": "Des objectifs comme détendre un mollet raide avant une course guident la séance. Il n’a pas à faire mal, et chacun peut en bénéficier."
+        },
+        {
+          "id": "m38-q2-3",
+          "prompt": "Un client croit que le massage débloque l’énergie. Quelle est une bonne réponse ?",
+          "options": [
+            "Respecter son point de vue, et décrire ce que le massage peut raisonnablement faire",
+            "Se moquer gentiment",
+            "Promettre de la débloquer contre un supplément",
+            "Dire que c’est médicalement prouvé"
+          ],
+          "explanation": "On peut être respectueux et honnête à la fois. Promettre ou dire que c’est prouvé serait trompeur, et se moquer d’un client détruit la confiance."
+        },
+        {
+          "id": "m38-q2-4",
+          "prompt": "Quelle liste donne les cinq gestes classiques du massage suédois ?",
+          "options": [
+            "Effleurage, étirement, ventouses, aiguilles, glace",
+            "Pétrissage, bandage, chaleur, friction, ultrasons",
+            "Effleurage, pétrissage, friction, tapotement, vibration",
+            "Caresse, méridiens, chakras, reiki, huile"
+          ],
+          "explanation": "Ce sont les cinq noms donnés par Mezger. Les autres listes mélangent des outils et des thérapies distinctes."
+        }
+      ]
+    },
+    {
+      "id": "m38-l3-scope",
+      "title": "Ce que vous pouvez dire, et travailler avec d’autres",
+      "sections": [
+        {
+          "id": "m38-l3-scope-line",
+          "heading": "La limite que vous ne franchissez pas",
+          "paragraphs": [
+            "Vous pouvez évaluer le mouvement, traiter les tissus mous et donner des conseils généraux. Vous ne **diagnostiquez** pas la maladie, et vous ne prétendez jamais la traiter, la guérir ou la soigner.",
+            "Considérez ce que vous constatez comme une **hypothèse de travail** : « cela ressemble peut-être à une élongation du mollet, je souhaite donc qu’un kinésithérapeute ou un médecin le vérifie ».",
+            "Le cancer est le cas le plus clair. Il n’existe aucune preuve scientifique que le massage puisse le traiter, même si un massage doux peut aider quelqu’un à se sentir plus calme."
+          ],
+          "picture": "Un détecteur de fumée. Il remarque quelque chose et fait du bruit, mais il n’éteint pas l’incendie.",
+          "memoryAid": {
+            "title": "Remarquer, décrire, orienter",
+            "text": "Ce sont vos trois tâches. Nommer la maladie revient à quelqu’un d’autre."
+          },
+          "onTheCouch": "Remplacez « vous avez une sciatique » par « vos symptômes doivent être vérifiés par un médecin généraliste ou un kinésithérapeute, voici ce que j’ai remarqué ».",
+          "simpler": "Dites ce que vous remarquez. Ne dites pas aux gens quelle maladie ils ont, et ne dites jamais que vous pouvez la guérir."
+        },
+        {
+          "id": "m38-l3-others",
+          "heading": "Travailler avec d’autres aides",
+          "paragraphs": [
+            "Le massage se place à côté des autres soins. Il ne les remplace pas. Votre cahier répartit les options entre soins médicaux, thérapies physiques comme la kinésithérapie, thérapies de la parole, et autres thérapies complémentaires.",
+            "Vers qui orienter : le médecin généraliste ou le 111 pour des symptômes, un kinésithérapeute pour une blessure, une diététicienne pour l’alimentation, un coach sportif pour la forme, un psychologue ou un conseiller pour la détresse.",
+            "Ne dites jamais à un client d’arrêter un médicament ou de manquer un rendez-vous. Ne laissez pas le massage retarder une visite chez le médecin.",
+            "Demandez l’autorisation du client avant de contacter qui que ce soit d’autre à son sujet."
+          ],
+          "picture": "Une équipe de football. Vous êtes un bon milieu de terrain, et vous faites la passe.",
+          "memoryAid": {
+            "title": "Passer le ballon, ne pas remplacer",
+            "text": "Votre soin est un joueur dans l’équipe."
+          },
+          "onTheCouch": "Gardez une courte liste de personnes de confiance dans votre région, avec leurs numéros, pour qu’une orientation prenne dix secondes.",
+          "simpler": "Le massage fonctionne mieux avec d’autres aides. Si le problème ne relève pas de vous, orientez la personne vers quelqu’un qui peut le traiter."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m38-q3-1",
+          "prompt": "Quelle phrase reste dans votre champ de compétence ?",
+          "options": [
+            "Vous avez un caillot sanguin",
+            "J’ai remarqué que ce mollet est gonflé, donc faites-le examiner aujourd’hui",
+            "Je peux guérir ce gonflement",
+            "Arrêtez de prendre vos comprimés"
+          ],
+          "explanation": "La phrase sûre décrit ce que vous avez vu et oriente vers de l’aide. Les autres posent un diagnostic, promettent une guérison, ou interfèrent avec un traitement médical."
+        },
+        {
+          "id": "m38-q3-2",
+          "prompt": "Un client atteint d’un cancer demande si le massage le traitera. Qu’est-ce qui est vrai ?",
+          "options": [
+            "Oui, si c’est assez profond",
+            "Le massage propage toujours le cancer",
+            "Il ne faut jamais en parler",
+            "Il n’existe aucune preuve scientifique qu’il traite le cancer, mais un massage doux peut aider à se détendre"
+          ],
+          "explanation": "Cancer Research UK indique que le massage ne traite pas le cancer, et qu’aucune recherche n’a prouvé qu’il le propage. Les massages très profonds doivent être évités, et l’équipe médicale doit être consultée."
+        },
+        {
+          "id": "m38-q3-3",
+          "prompt": "Un client veut de l’aide pour son alimentation en vue d’un marathon. Que faut-il faire ?",
+          "options": [
+            "Suggérer une diététicienne",
+            "Lui rédiger un plan de repas complet",
+            "Lui dire d’arrêter les glucides",
+            "Dire que l’alimentation n’a rien à voir avec le sport"
+          ],
+          "explanation": "La nutrition détaillée sort du cadre d’une qualification en massage. Orienter est une bonne pratique, et ces personnes reviennent en général vous voir pour le massage."
+        },
+        {
+          "id": "m38-q3-4",
+          "prompt": "De quoi avez-vous besoin avant de parler de un client à son médecin généraliste ?",
+          "options": [
+            "D’une copie de son passeport",
+            "De rien, car tout relève des soins de santé",
+            "De l’accord du client",
+            "D’un certificat de la police"
+          ],
+          "explanation": "Les informations de santé sont privées. Vous demandez d’abord, ne partagez que ce qui est nécessaire, et notez qu’il a donné son accord."
+        }
+      ]
+    },
+    {
+      "id": "m38-l4-profession",
+      "title": "Organismes professionnels, normes et présentation de soi",
+      "sections": [
+        {
+          "id": "m38-l4-bodies",
+          "heading": "Qui fixe les normes",
+          "paragraphs": [
+            "Le massage n’est pas réglementé par la loi dans tout le Royaume-Uni comme l’est la kinésithérapie. Rejoindre un registre ou une association est un choix, et cela montre aux clients que vous respectez une norme.",
+            "Le **CNHC**, le Complementary and Natural Healthcare Council, tient un registre volontaire de praticiens et a un code de conduite.",
+            "Les **associations** soutiennent leurs membres avec une assurance, des formations et des conseils. Votre cahier cite la **FHT** (Federation of Holistic Therapists), la **SMA** (Sports Massage Association) et le **GCMT**, le conseil des thérapies des tissus mous.",
+            "Certaines collectivités exigent aussi une licence. À Haringey, par exemple, l’entreprise a besoin d’une licence et chaque thérapeute doit s’inscrire. Vérifiez auprès de votre propre collectivité."
+          ],
+          "picture": "Un permis de conduire et une carte de dépannage. Le registre dit que vous respectez une norme, et l’association vous aide quand la voiture tombe en panne.",
+          "memoryAid": {
+            "title": "Le registre prouve, l’association aide",
+            "text": "L’un est une liste que le public peut vérifier, l’autre est un club pour vous."
+          },
+          "onTheCouch": "Indiquez votre numéro d’inscription au registre et vos coordonnées d’assurance sur votre site. Elles répondent à la première question d’un client inquiet.",
+          "simpler": "Vous pouvez rejoindre un registre qui montre que vous êtes bien formé. Les associations de thérapeutes donnent des conseils et une assurance. Certaines collectivités demandent une licence."
+        },
+        {
+          "id": "m38-l4-present",
+          "heading": "Votre apparence et votre attitude",
+          "paragraphs": [
+            "Les clients décident s’ils vous font confiance avant que vous ne les touchiez.",
+            "**Mains et ongles** : courts, propres, sans vernis ni faux ongles. Les consignes du NHS sur les infections disent la même chose, car les produits pour ongles retiennent les microbes.",
+            "**Tenue** : une blouse ou une tunique propre, des chaussures plates et fermées, et les cheveux attachés. Retirez votre montre et vos bagues, sauf une alliance simple.",
+            "**Attitude** : soyez à l’heure, poli, sobre, calme et discret. Ne sortez pas avec vos clients et ne colportez rien sur eux.",
+            "Une étude de thérapeutes expérimentés a mis en évidence quatre facteurs de réussite : de bonnes relations avec les clients, le sens des affaires, la formation continue, et un réseau solide."
+          ],
+          "picture": "Monter à bord d’un avion. Vous vous sentez plus en sécurité quand le pilote paraît soigné et calme, avant même que l’avion ne bouge.",
+          "memoryAid": {
+            "title": "Ongles, rien qui pend, badge",
+            "text": "Trois vérifications rapides avant l’arrivée d’un client."
+          },
+          "onTheCouch": "Regardez-vous dans le miroir pendant dix secondes avant chaque client : ongles, cheveux, tunique, haleine.",
+          "simpler": "Paraissez propre et soigné, gardez les ongles courts, retirez vos bijoux, et soyez à l’heure. Les gens vous font davantage confiance."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m38-q4-1",
+          "prompt": "Que montre le fait d’être inscrit sur un registre volontaire comme le CNHC ?",
+          "options": [
+            "Que vous êtes médecin",
+            "Que vous respectez une norme définie et acceptez de suivre un code",
+            "Que vous pouvez prescrire des médicaments",
+            "Que la loi oblige chaque thérapeute à s’inscrire"
+          ],
+          "explanation": "L’adhésion est un choix, c’est ce que veut dire volontaire. Elle indique au public que vous respectez une norme et que vous avez accepté un code de conduite."
+        },
+        {
+          "id": "m38-q4-2",
+          "prompt": "Pourquoi les ongles doivent-ils être courts et sans vernis ?",
+          "options": [
+            "Le vernis affaiblit la prise en main",
+            "L’huile dissout les ongles courts",
+            "C’est seulement une question de mode",
+            "Les produits pour ongles et les ongles longs peuvent retenir des microbes, et les ongles longs griffent"
+          ],
+          "explanation": "Les consignes sur les infections demandent des ongles propres et courts, sans faux ongles ni produits. Cela protège aussi la peau du client."
+        },
+        {
+          "id": "m38-q4-3",
+          "prompt": "Où vérifier si vous avez besoin d’une licence pour le massage ?",
+          "options": [
+            "Votre collectivité locale",
+            "La Poste",
+            "Votre fournisseur d’énergie",
+            "Le médecin généraliste du client"
+          ],
+          "explanation": "Les règles varient d’un endroit à l’autre. Dans certains arrondissements de Londres, l’entreprise et le thérapeute ont tous deux besoin d’un agrément, donc renseignez-vous auprès de la collectivité où vous travaillerez."
+        },
+        {
+          "id": "m38-q4-4",
+          "prompt": "Dans l’étude des thérapeutes expérimentés, lequel fait partie des quatre facteurs de réussite ?",
+          "options": [
+            "Le divan le plus cher",
+            "Travailler seul, sans contact avec d’autres",
+            "De bonnes relations avec les clients",
+            "Utiliser la pression la plus forte"
+          ],
+          "explanation": "Les quatre facteurs étaient les relations avec les clients, le sens des affaires, la formation et les réseaux. Travailler isolé serait l’opposé de la constitution d’un réseau."
+        }
+      ]
+    },
+    {
+      "id": "m38-l5-self-care",
+      "title": "Prendre soin de votre propre corps",
+      "sections": [
+        {
+          "id": "m38-l5-stance",
+          "heading": "Bien se tenir, travailler plus longtemps",
+          "paragraphs": [
+            "La plupart des thérapeutes en massage signalent à un moment des douleurs liées au travail. Les zones à risque dans le travail manuel sont le bas du dos, les pouces, la nuque et les épaules. De bonnes habitudes vous protègent.",
+            "La **position debout en fente** (appui écarté) : un pied devant, un pied derrière, face à la longueur du client. Utilisez-la pour les longs gestes, et basculez votre poids du pied arrière vers le pied avant.",
+            "La **position debout de côté** : pieds écartés, face au travers du client. Utilisez-la pour les gestes courts, comme le pétrissage et la percussion.",
+            "Gardez le dos long, et laissez le poids de votre corps produire la pression. Déplacez vos pieds plutôt que de vous pencher. Ne vous étirez pas vers le côté éloigné : faites le tour.",
+            "Soutenez vos doigts et vos pouces en plaçant une main sur l’autre, et utilisez l’avant-bras pour le travail profond."
+          ],
+          "picture": "Pousser une voiture en panne. Vous n’utiliseriez pas vos pouces. Vous vous penchez avec vos jambes.",
+          "memoryAid": {
+            "title": "Les pieds d’abord, les pouces en dernier",
+            "text": "Déplacez vos pieds, utilisez votre poids, épargnez vos pouces."
+          },
+          "onTheCouch": "Filmez deux minutes de votre prochain massage d’entraînement, de profil. Cherchez un dos arrondi et des pouces bloqués.",
+          "simpler": "Mettez un pied devant pour les longs gestes. Faites face au côté pour les gestes courts. Utilisez le poids de votre corps et faites le tour de la table. Ne forcez pas sur vos pouces."
+        },
+        {
+          "id": "m38-l5-energy",
+          "heading": "Se reposer, bouger, respirer",
+          "paragraphs": [
+            "Laissez du temps entre deux clients, et davantage après une séance difficile. Les recherches en ergonomie associent les pauses et un mode de vie actif à une carrière plus longue.",
+            "Le NHS recommande au moins 150 minutes d’activité modérée par semaine, et un renforcement deux jours par semaine. Le massage ne remplace pas cela.",
+            "Avant chaque client, prenez quelques minutes pour vous poser. Votre cahier suggère une dizaine de minutes. Essayez une respiration douce, en inspirant pour un décompte allant jusqu’à cinq, puis en expirant sur le même décompte, pendant quelques minutes.",
+            "Votre humeur passe par vos mains. Si vous êtes malade, annulez.",
+            "Recevez régulièrement un massage vous-même. Cela vous fait du bien, et vous apprenez des mains des autres."
+          ],
+          "picture": "La règle du masque à oxygène dans un avion. Mettez d’abord le vôtre.",
+          "memoryAid": {
+            "title": "Pause, sport, respiration douce",
+            "text": "Trois ingrédients pour une longue carrière."
+          },
+          "onTheCouch": "Bloquez dès maintenant dix minutes entre vos clients dans votre agenda, avant que les clients ne le remplissent.",
+          "simpler": "Faites des pauses, restez en forme, respirez lentement avant chaque client, et faites-vous masser vous-même."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m38-q5-1",
+          "prompt": "Quelle position convient aux longs gestes sur le dos ?",
+          "options": [
+            "Pieds joints, en se penchant depuis la taille",
+            "Un pied devant l’autre, face à la longueur du client",
+            "À genoux sur la table",
+            "Sur la pointe des pieds"
+          ],
+          "explanation": "La position en fente vous permet de basculer vers l’avant et d’utiliser le poids du corps. Se pencher depuis la taille charge le bas du dos à chaque geste."
+        },
+        {
+          "id": "m38-q5-2",
+          "prompt": "Vous devez travailler sur le côté éloigné du dos du client. Que faut-il faire ?",
+          "options": [
+            "Vous pencher par-dessus le client",
+            "Étirer vos bras le plus loin possible",
+            "Passer ce côté",
+            "Faire le tour jusqu’à ce côté"
+          ],
+          "explanation": "Se pencher par-dessus vous oblige à plier et tordre le corps, ce qui sollicite votre dos. Les recherches en ergonomie conseillent de l’éviter."
+        },
+        {
+          "id": "m38-q5-3",
+          "prompt": "Comment exercer une pression profonde sans vous blesser les mains ?",
+          "options": [
+            "En faisant porter votre poids par une main ou un avant-bras soutenu",
+            "En poussant plus fort avec un pouce",
+            "En bloquant vos coudes et en donnant des coups",
+            "En pressant plus vite"
+          ],
+          "explanation": "La pression doit venir de votre poids. Pousser à répétition avec un seul pouce est une façon courante pour les thérapeutes de se blesser."
+        },
+        {
+          "id": "m38-q5-4",
+          "prompt": "Que suggèrent les recherches en ergonomie après une séance physiquement éprouvante ?",
+          "options": [
+            "Enchaîner directement pour rester au chaud",
+            "Travailler seulement avec votre main la moins forte",
+            "Prendre une pause plus longue avant le client suivant",
+            "Remonter la table le plus haut possible"
+          ],
+          "explanation": "Davantage de temps de récupération permet au corps et à l’esprit de se poser. Enchaîner accumule la fatigue, qui est liée aux blessures."
+        }
+      ]
+    },
+    {
+      "id": "m38-l6-lone-work",
+      "title": "Travailler seul et rester en sécurité",
+      "sections": [
+        {
+          "id": "m38-l6-risks",
+          "heading": "Quand personne d’autre n’est là",
+          "paragraphs": [
+            "Vous êtes un **travailleur isolé** si vous travaillez sans quelqu’un à proximité. Les déplacements à domicile, une salle de soins chez soi et les consultations tardives comptent tous.",
+            "Travailler seul est légal et fréquent. Les risques sont les mêmes pour tout le monde, mais il n’y a personne pour vous aider si quelque chose tourne mal.",
+            "Les recommandations de la HSE demandent de réfléchir à la violence, à la maladie ou à un accident, et à leur effet sur le bien-être mental."
+          ],
+          "picture": "Marcher seul sur un sentier de montagne. C’est très bien, à condition que quelqu’un connaisse votre itinéraire et l’heure de votre retour.",
+          "memoryAid": {
+            "title": "Qui, où, quand on rentre",
+            "text": "Quelqu’un doit toujours connaître ces trois choses."
+          },
+          "onTheCouch": "Envoyez à une amie l’adresse et l’heure de fin avant un déplacement à domicile, et convenez de ce qu’elle fait si vous ne donnez pas de nouvelles après.",
+          "simpler": "Travailler seul est très bien si quelqu’un sait où vous êtes et quand vous finirez."
+        },
+        {
+          "id": "m38-l6-plan",
+          "heading": "Un plan simple pour travailler seul",
+          "paragraphs": [
+            "Avant : notez le nom complet du client, son numéro de téléphone et son adresse. Parlez aux nouveaux clients au téléphone. Écrivez dans votre annonce que le massage est professionnel et non sexuel, si vous le jugez utile.",
+            "Pendant : gardez votre téléphone chargé et à portée de main, et sachez par où sortir. Asseyez-vous plus près de la porte que le client.",
+            "Après : contactez votre binôme. Des applications font ce suivi à votre place.",
+            "Vous pouvez mettre fin à toute séance. Si quelqu’un a un comportement sexuel ou menaçant, arrêtez, quittez la pièce, et appelez le 15 si vous êtes en danger. Notez-le et signalez-le.",
+            "Si un accompagnant rassurerait l’un de vous deux, proposez-en un."
+          ],
+          "picture": "Un plongeur avec son binôme sur le bateau. Le binôme compte les minutes.",
+          "memoryAid": {
+            "title": "Vérifier la personne, les sorties, et donner des nouvelles",
+            "text": "Avant, pendant et après."
+          },
+          "onTheCouch": "Entraînez-vous à dire votre phrase à voix haute : « Je mets fin à la séance maintenant. Veuillez vous rhabiller. Je serai dehors. »",
+          "simpler": "Obtenez d’abord les coordonnées du client, gardez votre téléphone près de vous, sachez où est la sortie, et prévenez quelqu’un quand vous finissez. Vous pouvez vous arrêter à tout moment."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m38-q6-1",
+          "prompt": "Lequel de ces cas fait de vous un travailleur isolé ?",
+          "options": [
+            "Travailler à côté d’un autre thérapeute dans un cabinet",
+            "Recevoir un client à son domicile sans collègue présent",
+            "Enseigner dans une salle de classe pleine",
+            "Partager un bureau d’accueil"
+          ],
+          "explanation": "Un travailleur isolé n’a personne à proximité pour l’aider. La présence du client ne compte pas comme un soutien."
+        },
+        {
+          "id": "m38-q6-2",
+          "prompt": "Quelle est l’étape la plus utile avant un déplacement à domicile chez un nouveau client ?",
+          "options": [
+            "Éteindre votre téléphone pour ne pas le déranger",
+            "Laisser vos clés de voiture à la maison",
+            "Accepter de rester aussi longtemps qu’il le souhaite",
+            "Indiquer à quelqu’un l’adresse et l’heure de votre fin"
+          ],
+          "explanation": "Si quelque chose tourne mal, quelqu’un s’en apercevra et saura où vous êtes. Votre téléphone doit rester allumé et à portée de main."
+        },
+        {
+          "id": "m38-q6-3",
+          "prompt": "Un client fait une remarque sexuelle et ne s’arrête pas. Que faites-vous ?",
+          "options": [
+            "Mettre fin à la séance et quitter la pièce",
+            "Continuer calmement pour éviter de l’ennuyer",
+            "Travailler plus vite pour finir",
+            "Rire et changer de sujet à chaque fois"
+          ],
+          "explanation": "Vous pouvez mettre fin à toute séance à tout moment, pour votre sécurité. Ensuite, notez-le et signalez-le, et appelez le 15 si vous êtes en danger."
+        },
+        {
+          "id": "m38-q6-4",
+          "prompt": "Quel est le principal danger supplémentaire du travail isolé ?",
+          "options": [
+            "Travailler seul est contraire à la loi",
+            "Les clients se plaignent toujours davantage",
+            "Il n’y a personne pour vous aider si quelque chose tourne mal",
+            "Les huiles deviennent plus dangereuses"
+          ],
+          "explanation": "C’est légal, et les dangers sont les habituels. La différence est que l’aide est plus éloignée, donc vous devez la prévoir."
+        }
+      ]
+    }
+  ]
 }
