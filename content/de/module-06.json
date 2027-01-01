@@ -113,7 +113,7 @@
           "heading": "31 Paar Kabel",
           "paragraphs": [
             "Einunddreißig Paar **Spinalnerven** verlassen das Rückenmark. Von jedem Paar liegt einer links und einer rechts. Jeder ist nach der Höhe des Rückenmarks benannt, aus dem er austritt.",
-            "Es gibt 8 **zervikale** Paare (C1 bis C8), 12 **thorakale** (T1 bis T12), 5 **lumbale** (L1 bis L5), 5 **sakrale** (S1 bis S5) und 1 **kokzygeales** Paar.",
+            "Es gibt 8 **zervikale** Paare (C1 bis C8), 12 **thorakale** (Th1 bis Th12), 5 **lumbale** (L1 bis L5), 5 **sakrale** (S1 bis S5) und 1 **kokzygeales** Paar.",
             "Hast du den Trick bemerkt? In Modul 2 hast du 7 Halswirbel gelernt, aber es gibt 8 Halsnerven. Die übrigen Zahlen stimmen mit deiner Wirbelsäule überein."
           ],
           "picture": "Deine alten Bekannten, die Cowboys, sind zurück und schmuggeln Sekt und Kaffee an Bord. Aber im Hals wurde ein zusätzliches Kabel eingeschmuggelt: 8 Nerven für 7 Wirbel.",
@@ -144,7 +144,7 @@
           "id": "m6-l2-sciatic",
           "heading": "Der Ischiasnerv: die Autobahn",
           "paragraphs": [
-            "Nerven aus Hals, unterem Rücken und Kreuzbein treffen sich und vermischen sich in Netzwerken, den **Geflechten** (Plexus). Der **Armplexus** (C4 bis T1) versorgt den Arm. Das **Kreuzbeingeflecht** (L4, L5 und S1 bis S4) bringt den Hauptdarsteller hervor: den **Ischiasnerv** (Nervus ischiadicus).",
+            "Nerven aus Hals, unterem Rücken und Kreuzbein treffen sich und vermischen sich in Netzwerken, den **Geflechten** (Plexus). Der **Plexus brachialis** (C4 bis Th1) versorgt den Arm. Das **Kreuzbeingeflecht** (L4, L5 und S1 bis S4) bringt den Hauptdarsteller hervor: den **Ischiasnerv** (Nervus ischiadicus).",
             "Der Ischiasnerv ist der größte Nerv des menschlichen Körpers. Er verlässt das Becken, verläuft unter dem **Birnenmuskel** (einem tiefen Gesäßmuskel) und zieht über die Rückseite des Oberschenkels nach unten. Knapp oberhalb der Kniekehle teilt er sich in zwei Äste: den Schienbeinnerv und den gemeinsamen Wadenbeinnerv.",
             "**Ischialgie** ist der Name für Beschwerden, wenn dieser Nerv gereizt oder eingeklemmt ist. Der NHS beschreibt Schmerzen, Kribbeln, Taubheit oder Schwäche, meist im Gesäß und an der Rückseite eines Beins, oft bis zum Fuß hinunter."
           ],
@@ -153,7 +153,7 @@
             "title": "Ischias, das dickste Kabel",
             "text": "Stell dir ein dickes Seil vor, das den unteren Rücken verlässt, unter dem Birnenmuskel im Gesäß hindurchschlüpft, die Rückseite des Oberschenkels hinunterläuft und knapp oberhalb der Kniekehle in zwei Teile gespalten wird."
           },
-          "onTheCouch": "Manche Anzeichen brauchen Notfallversorgung, keine Massage. Der NHS sagt: bei Ischialgie an beiden Seiten, bei Taubheit im Genital- oder Gesäßbereich oder bei neuen Problemen mit Blase oder Darm sofort in die Notaufnahme gehen oder den Notruf 999 wählen (Großbritannien). Hör auf, behandle nicht weiter und schick die Klientin direkt zur Hilfe.",
+          "onTheCouch": "Manche Anzeichen brauchen Notfallversorgung, keine Massage. Der NHS sagt: bei Ischialgie an beiden Seiten, bei Taubheit im Genital- oder Gesäßbereich oder bei neuen Problemen, die Blase oder Darm zu kontrollieren sofort in die Notaufnahme gehen oder den Notruf 999 wählen (Großbritannien). Hör auf, behandle nicht weiter und schick die Klientin direkt zur Hilfe.",
           "simpler": "Der Ischiasnerv ist der dickste Nerv des Körpers. Er verläuft vom unteren Rücken unter einem Gesäßmuskel hindurch die Rückseite des Oberschenkels hinunter und teilt sich nahe dem Knie in zwei Teile. Ischialgie sind Schmerzen oder Kribbeln, wenn dieser Nerv gereizt ist."
         },
         {
@@ -338,7 +338,7 @@
           "heading": "Spindeln und Golgi: die Dehnungswächter",
           "paragraphs": [
             "Muskelspindeln spüren, wie stark und wie schnell ein Muskel gedehnt wird. Wird er plötzlich gedehnt, lösen sie den **Dehnungsreflex** aus: Der Muskel zieht sich zusammen, was ihn vor Überdehnung schützt. Sie können außerdem den Gegenspieler hemmen, den Antagonisten, damit er die Dehnung nicht verstärkt. Das heißt **reziproke Hemmung**.",
-            "Der Kniesehnenreflex ist das berühmte Beispiel. Du klopfst auf die Patellasehne unterhalb der Kniescheibe, der Quadrizeps wird leicht gedehnt, die Spindeln feuern, und der Unterschenkel schnellt nach vorn.",
+            "Der Kniesehnenreflex ist das berühmte Beispiel. Du klopfst auf die Patellarsehne unterhalb der Kniescheibe, der Quadrizeps wird leicht gedehnt, die Spindeln feuern, und der Unterschenkel schnellt nach vorn.",
             "Golgi-Sehnenorgane sitzen in der Sehne, dort wo sie auf den Muskel trifft. Sie spüren Spannung (Kraft) statt Dehnung. Werden sie durch eine länger anhaltende Dehnung gereizt, lassen sie den gedehnten Muskel erschlaffen."
           ],
           "picture": "Zwei Wächter an einem Gummiseil. Spindel-Stefan beobachtet das Seil: Dehnst du es schnell, reißt er es zurück. Golgi-Gaby beobachtet die Verankerung: Dauert der Zug lange genug, sagt sie „schon gut, lass los“, und das Seil entspannt sich.",
@@ -360,7 +360,7 @@
           "picture": "Sympathisch: ein Erdmännchen in höchster Alarmbereitschaft, das Herz rast, bereit zur Flucht. Parasympathisch: ein Faultier nach dem Sonntagsessen, langsamer Herzschlag, der Bauch gluckert sanft.",
           "memoryAid": {
             "title": "Sympathisch sprintet, Para paddelt",
-            "text": "Sympathisch: Kampf oder Flucht, Sprint. Parasympathisch: Ruhe und Verdauung, gemütliches Paddeln. S für Stress, P für Frieden."
+            "text": "Sympathisch: Kampf oder Flucht, Sprint. Parasympathisch: Ruhe und Verdauung, gemütliches Paddeln. S für Stress, P für Pause."
           },
           "onTheCouch": "Hat dir schon einmal der Bauch einer Klientin mitten in der Behandlung gegluckert? Verdauung ist Aufgabe von Ruhe und Verdauung, es ist also ein fröhliches Zeichen, dass diese Seite des Autopiloten Dienst tut. Dafür musst du dich nicht entschuldigen.",
           "simpler": "Das autonome Nervensystem steuert Dinge, die du nicht kontrollierst. Die sympathische Seite macht dich handlungsbereit: schnelleres Herz, Blut für die Muskeln, Verdauung pausiert. Die parasympathische Seite beruhigt: langsameres Herz, Verdauung läuft wieder."

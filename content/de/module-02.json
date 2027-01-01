@@ -26,9 +26,9 @@
           "heading": "Die Bauarbeiter und die Abräumer",
           "paragraphs": [
             "Drei Arten von Knochenzellen teilen sich die Arbeit.",
-            "**Osteoblasten** bauen auf. Sie legen neuen Knochen an und bilden das Kollagen und die Calciumsalze, aus denen die Grundsubstanz besteht.",
+            "**Osteoblasten** bauen auf. Sie legen neuen Knochen an und bilden das Kollagen und die Calciumsalze, aus denen die Knochenmatrix besteht.",
             "**Osteoklasten** räumen ab. Sie bauen alten, beschädigten oder nicht mehr benötigten Knochen ab.",
-            "**Osteozyten** sind die Hüter: reife Knochenzellen, die in der harten Grundsubstanz sitzen und sie in Stand halten.",
+            "**Osteozyten** sind die Hüter: reife Knochenzellen, die in der harten Knochenmatrix sitzen und sie in Stand halten.",
             "Das ständige Gleichgewicht zwischen Aufbau und Abbau formt deine Knochen das ganze Leben lang langsam um. Das nennt man **Umbau**."
           ],
           "picture": "Zwei Trupps auf der Baustelle. Die Bauer kommen mit Ziegeln und Zement. Die Abräumer kommen mit Abrissbirnen. Welcher Trupp in größerer Zahl auftaucht, entscheidet, ob das Gebäude wächst oder schrumpft.",
@@ -123,7 +123,7 @@
           "picture": "Ein Garderobenständer. Der Pfahl ist das Achsenskelett. Die Mäntel an den Haken sind die Arme und Beine, und die Haken selbst sind die Gürtel.",
           "memoryAid": {
             "title": "Achse und Anhang",
-            "text": "Achsial klingt nach Achse, der Linie in der Mitte: Schädel, Wirbelsäule, Rippen, Brustbein. Das Skelett der Extremitäten klingt nach Extremitäten, den Teilen, die abstehen: Gliedmaßen und Gürtel."
+            "text": "Axial klingt nach Achse, der Linie in der Mitte: Schädel, Wirbelsäule, Rippen, Brustbein. Das Skelett der Extremitäten klingt nach Extremitäten, den Teilen, die abstehen: Gliedmaßen und Gürtel."
           },
           "onTheCouch": "Diese Begriffe helfen dir zu sagen, wo ein Problem sitzt. Ein steifer oberer Rücken liegt im Achsenskelett. Ein schmerzendes Handgelenk liegt im Skelett der Extremitäten.",
           "simpler": "Achsenskelett: Schädel, Wirbelsäule, Rippen und Brustbein, in der Mitte des Körpers. Skelett der Extremitäten: Arme, Beine und die Gürtel, die sie festhalten."
@@ -150,7 +150,7 @@
           "heading": "Knochen von Hüfte und Bein",
           "paragraphs": [
             "Das **Becken** ist der Beckengürtel, der die Beine mit der Wirbelsäule verbindet.",
-            "Der **Oberschenkelknochen** (Femur) ist der Oberschenkelknochen, der längste und stärkste Knochen des Körpers.",
+            "Der **Oberschenkelknochen** (Femur) ist der längste und stärkste Knochen des Körpers.",
             "Die **Kniescheibe** (Patella) sitzt in der Sehne des Quadrizeps, des großen Muskels an der Vorderseite des Oberschenkels.",
             "Der Unterschenkel hat zwei Knochen. Das **Schienbein** (Tibia) liegt innen und trägt das Gewicht. Das **Wadenbein** (Fibula) liegt außen und ist viel dünner. Es trägt nur einen kleinen Anteil des Körpergewichts."
           ],
@@ -230,7 +230,7 @@
           "picture": "Anziehen von oben nach unten: ein Kragen um den Hals (Halswirbelsäule), ein T-Shirt über den Rippen (Brustwirbelsäule), ein Gürtel um den Lendenbereich (Lendenwirbelsäule), ein Sitz zum Darauf-Sitzen (Kreuzbein) und ein eingerollter Schwanz ganz unten (Steißbein).",
           "memoryAid": {
             "title": "Cowboys trinken lieber Sekt und Kaffee",
-            "text": "Cowboys (C, Halswirbel 7), Trinken (T, Brustwirbel 12), Lieber (L, Lendenwirbel 5), Sekt (S, Kreuzbein 5 verschmolzen), Kaffee (K, Steißbein 4 verschmolzen). Eine deutsche Eselsbrücke. Die Zahlen sind richtig."
+            "text": "Cowboys (C, Halswirbel 7), Trinken (T, Brustwirbel 12), Lieber (L, Lendenwirbel 5), Sekt (S, Kreuzbein 5 verschmolzen), Kaffee (K, Steißbein 4 verschmolzen)."
           },
           "onTheCouch": "Therapeutinnen und Therapeuten benutzen diese Bezeichnungen ständig. „Verspannt um C7“ heißt: die Basis des Nackens, wo der große Knubbel meist sitzt, wenn die Klientin das Kinn senkt.",
           "simpler": "Nacken 7, Brust 12, unterer Rücken 5, dann das Kreuzbein (5 verschmolzen) und das Steißbein (4 verschmolzen)."
@@ -255,14 +255,14 @@
           "id": "m2-l3-curves",
           "heading": "Vier Krümmungen",
           "paragraphs": [
-            "Von der Seite gesehen hat die Wirbelsäule vier Krümmungen, die sie wie eine Feder helfen, Last abzufedern.",
+            "Von der Seite gesehen hat die Wirbelsäule vier Krümmungen, die ihr helfen, Last wie eine Feder abzufangen.",
             "Die Brust- und die Kreuzbeinkrümmung sind schon vor der Geburt angelegt. Die Hals- und die Lendenkrümmung bilden sich danach aus, wenn ein Baby den Kopf hebt und später lernt zu stehen.",
             "Zu starke Krümmungen haben Namen. **Kyphose** ist ein zu starker Rundrücken in der Brustwirbelsäule. **Lordose** ist ein zu starkes Hohlkreuz in der Lendenwirbelsäule. **Skoliose** ist eine seitliche Krümmung mit einer Drehung."
           ],
           "picture": "Ein Baby auf dem Bauch, das den Kopf hebt (die Halskrümmung entsteht), und dann ein Kleinkind, das aufsteht (die Krümmung im unteren Rücken entsteht).",
           "memoryAid": {
             "title": "Lende, Tastatur, S",
-            "text": "LOrdose ist das Hohlkreuz in der LOwback, also in der Lende. Kyphose ist der Buckel oben, wie man ihn vom Sitzen über der Tastatur bekommt (Kyphose: Kopf tief über dem Keyboard). Skoliose ist seitlich gebogen, wie ein S."
+            "text": "LOrdose ist das Hohlkreuz in der Lende. Kyphose ist der Buckel oben, wie man ihn vom Sitzen über der Tastatur bekommt (Kyphose: K wie Kopf gesenkt). Skoliose ist seitlich gebogen, wie ein S."
           },
           "onTheCouch": "Du bemerkst einen runden oberen Rücken oder ein tiefes Hohlkreuz, wenn eine Klientin steht. Halte fest, was du siehst, stelle aber keine Diagnose: Dafür gibt es die Untersuchung in Modul 18.",
           "simpler": "Die Wirbelsäule hat vier Krümmungen. Kyphose ist ein zu starker Rundrücken oben, Lordose ein zu starkes Hohlkreuz unten und Skoliose eine seitliche Krümmung."
@@ -315,7 +315,7 @@
             "Osteoporose"
           ],
           "answer": 2,
-          "explanation": "LOrdose ist das Hohlkreuz in der LOw-Back, also der Lende. Kyphose ist ein zu starker Rundrücken weiter oben, Skoliose ist eine seitliche Krümmung und Osteoporose ist dünner Knochen, keine Krümmung."
+          "explanation": "LOrdose ist das Hohlkreuz in der Lende. Kyphose ist ein zu starker Rundrücken weiter oben, Skoliose ist eine seitliche Krümmung und Osteoporose ist dünner Knochen, keine Krümmung."
         }
       ]
     }

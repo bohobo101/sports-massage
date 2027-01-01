@@ -79,7 +79,7 @@
             "Faszikel, Faser, Myofibrille, Sarkomer, Muskel"
           ],
           "answer": 0,
-          "explanation": "Schon Mein Freund Findet Muskeln, rückwärts gelesen: Sarkomer, Myofibrille, Faser, Faszikel, Muskel. Die anderen Reihenfolgen bringen alles durcheinander, oft indem sie das Faszikel (ein Bündel aus Fasern) unter die Faser setzen."
+          "explanation": "Schon Mein Freund Findet Muskeln: Sarkomer, Myofibrille, Faser, Faszikel, Muskel. Die anderen Reihenfolgen bringen alles durcheinander, oft indem sie das Faszikel (ein Bündel aus Fasern) unter die Faser setzen."
         },
         {
           "id": "m4-q1-3",
@@ -181,7 +181,7 @@
             "Hauptbeweger"
           ],
           "answer": 1,
-          "explanation": "Ein Fixator pflanzt die Füße ein, wie die Stützbeine am Kranwagen. Der Antagonist wirkt der Bewegung entgegen, der Ansatz ist eine Befestigungsstelle und keine Rolle, und der Hauptbeweger ist der Agonist selbst."
+          "explanation": "Ein Fixator stemmt die Füße fest, wie die Stützbeine am Kranwagen. Der Antagonist wirkt der Bewegung entgegen, der Ansatz ist eine Befestigungsstelle und keine Rolle, und der Hauptbeweger ist der Agonist selbst."
         }
       ]
     },
@@ -228,8 +228,8 @@
           "id": "m4-l3-knots",
           "heading": "Was ist ein Muskelknoten?",
           "paragraphs": [
-            "Ein „Knoten“ ist meist das, was Therapeutinnen und Therapeuten einen **Triggerpunkt** nennen: eine sehr empfindliche Stelle innerhalb eines **verspannten Strangs** aus Muskelgewebe. Drückst du darauf, tut es weh, und der Schmerz kann anderswo hin ausstrahlen, was **übertragener Schmerz** heißt.",
-            "Du spürst vielleicht ein kleines Knötchen. Ursachen sind Überlastung, Verletzung, Stress, Bewegungsmangel und eine schlechte Haltung.",
+            "Ein „Knoten“ ist meist das, was Therapeutinnen und Therapeuten einen **Triggerpunkt** nennen: eine sehr empfindliche Stelle innerhalb eines **Hartspannstrangs** aus Muskelgewebe. Drückst du darauf, tut es weh, und der Schmerz kann anderswo hin ausstrahlen, was **übertragener Schmerz** heißt.",
+            "Du spürst vielleicht ein kleines Knötchen. Zu den Ursachen gehören Überlastung, Verletzung, Stress, Bewegungsmangel und eine schlechte Haltung.",
             "Eine führende Idee ist eine Energiekrise: Ein Abschnitt von Sarkomeren bleibt angespannt, drückt seine eigenen kleinen Blutgefäße zu und hat zu wenig Treibstoff, sodass er nicht loslassen kann. Das ist noch umstritten, also sei misstrauisch gegenüber allen, die Gewissheit behaupten.",
             "Massage gehört zu den eingesetzten Behandlungen. Anhaltender Druck auf die Stelle, oft **ischämische Kompression** genannt, wurde mit Haltezeiten von etwa 30 bis 90 Sekunden untersucht. Die Belege zur besten Dauer sind gemischt: Eine kleine Studie sprach für 90 Sekunden gegenüber 30, während eine andere keinen Unterschied zwischen 30 und 60 Sekunden fand."
           ],
@@ -239,7 +239,7 @@
             "text": "Ein Knoten kann ein Abschnitt festsitzender Ruder sein, dem der Treibstoff ausgeht. Gleichmäßiger Druck, nicht Schlagen, ist die klassische Art, ihn zum Loslassen zu bitten."
           },
           "onTheCouch": "Bitte die Klientin, den Druck zu bewerten, und bleib auf einer Stufe, in der sie sich entspannen kann. Wenn Druck auf eine Stelle Schmerzen anderswo auslöst, notiere wo: Dieses Ausstrahlungsmuster ist nützliche Information.",
-          "simpler": "Ein Muskelknoten ist meist ein Triggerpunkt: eine druckempfindliche Stelle in einem verspannten Strang, die Schmerz anderswo hin ausstrahlen kann. Eine Theorie ist ein lokaler Energiemangel. Gleichmäßiger Druck ist eine übliche Behandlung."
+          "simpler": "Ein Muskelknoten ist meist ein Triggerpunkt: eine druckempfindliche Stelle in einem Hartspannstrang, die Schmerz anderswo hin ausstrahlen kann. Eine Theorie ist ein lokaler Energiemangel. Gleichmäßiger Druck ist eine übliche Behandlung."
         }
       ],
       "questions": [

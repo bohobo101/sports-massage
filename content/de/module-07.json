@@ -46,7 +46,7 @@
           "picture": "Katzenklappen, die nur in eine Richtung schwingen. Die Katze (dein Blut) kommt hindurch, aber sobald sie drin ist, kann sie nicht zurückschleichen.",
           "memoryAid": {
             "title": "Tolle Pinguine mögen Äpfel",
-            "text": "Trikuspidal, Pulmonal, Mitral, Aorta: die Reihenfolge, in der das Blut durch sie fließt. Für die richtige Seite gilt: Drei Klappen rechts, zwei links. Das Blut erreicht zuerst die Trikuspidalklappe (drei Segel, rechte Seite) und dann die Bikuspidal- oder Mitralklappe (zwei Segel, linke Seite)."
+            "text": "Trikuspidal, Pulmonal, Mitral, Aorta: die Reihenfolge, in der das Blut durch sie fließt. Für die richtige Seite gilt: Drei Segel rechts, zwei links. Das Blut erreicht zuerst die Trikuspidalklappe (drei Segel, rechte Seite) und dann die Bikuspidal- oder Mitralklappe (zwei Segel, linke Seite)."
           },
           "onTheCouch": "Klientinnen tragen manchmal eine „Herzklappenproblematik“ in ihren Fragebogen ein. Da du nun weißt, was eine Klappe ist, kannst du sinnvolle Fragen stellen und dich vor der Behandlung mit der Ärztin oder dem Arzt abstimmen.",
           "simpler": "Klappen sind Einbahntüren, die verhindern, dass Blut zurückfließt. Es gibt vier: Trikuspidalklappe, Pulmonalklappe, Mitralklappe (Bikuspidalklappe) und Aortenklappe."
@@ -55,7 +55,7 @@
       "questions": [
         {
           "id": "m7-q1-1",
-          "prompt": "Welche Herzkammern sind die Hauptpumpen?",
+          "prompt": "Welche Teile des Herzens sind die Hauptpumpen?",
           "options": [
             "Die Vorhöfe",
             "Die Herzkammern",
@@ -117,7 +117,7 @@
           ],
           "picture": "Arterien sind Hauptstraßen, die vom Stadtzentrum wegführen, stabil gebaut für schnellen Verkehr. Venen sind die ruhigeren Straßen, die zurück in die Stadt führen, mit Einbahnschranken (Klappen), damit niemand umkehren kann.",
           "memoryAid": {
-            "title": "A wie Abwärts",
+            "title": "A wie ab vom Herzen",
             "text": "Arterien führen vom Herzen weg. Venen kehren zurück, über Klappen. Die Richtung, nicht der Sauerstoff, entscheidet über den Namen."
           },
           "onTheCouch": "Du kannst einen Puls in einer Arterie tasten, zum Beispiel am Handgelenk, weil sich die Arterien bei jedem Herzschlag dehnen und wieder zusammenziehen.",
@@ -165,7 +165,7 @@
             "Es hat Klappen"
           ],
           "answer": 1,
-          "explanation": "Es führt Blut vom Herzen weg: A wie Abwärts. „Sauerstoffreich“ ist die klassische Falle, denn die Lungenarterien führen sauerstoffarmes Blut. Klappen hat man in vielen Venen, und Arterien werden nicht über ihre Tiefe definiert."
+          "explanation": "Es führt Blut vom Herzen weg: A wie ab vom Herzen. „Sauerstoffreich“ ist die klassische Falle, denn die Lungenarterien führen sauerstoffarmes Blut. Klappen hat man in vielen Venen, und Arterien werden nicht über ihre Tiefe definiert."
         },
         {
           "id": "m7-q2-2",

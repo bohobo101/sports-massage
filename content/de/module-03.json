@@ -11,7 +11,7 @@
             "Ein Gelenk ist jede Stelle, an der sich zwei Knochen treffen. Wir ordnen Gelenke danach, was den Spalt zwischen den Knochen ausfüllt.",
             "In einer **Faserverbindung** sind die Knochen durch straffes Bindegewebe miteinander verbunden. Die Schädelnähte zwischen den Schädelknochen sind das klassische Beispiel.",
             "In einer **Knorpelverbindung** sind die Knochen durch Knorpel verbunden. Beispiele sind die Schambeinfuge vorn am Becken und die Bandscheiben zwischen deinen Wirbeln.",
-            "In einem **echten Gelenk** (Synovialgelenk) berühren sich die Knochen gar nicht direkt. Sie treffen sich in einer mit Flüssigkeit gefüllten Kapsel. Das sind die häufigsten Gelenke im Körper, und sie bewegen sich frei: denk an Knie, Hüfte, Schulter, Ellenbogen."
+            "In einem **echten Gelenk** (Synovialgelenk) sind die Knochen gar nicht direkt verbunden. Sie treffen sich in einer mit Flüssigkeit gefüllten Kapsel. Das sind die häufigsten Gelenke im Körper, und sie bewegen sich frei: denk an Knie, Hüfte, Schulter, Ellenbogen."
           ],
           "picture": "Drei Arten, zwei Holzbretter zu verbinden: mit starkem Faden zusammennähen (Faser), einen Gummipuffer dazwischenkleben (Knorpel) oder in eine verschlossene Tüte mit Öl legen, damit sie gleiten (Synovial).",
           "memoryAid": {
@@ -33,7 +33,7 @@
           "picture": "Ein verschlossener Einmachdeckel (fest), ein wackelndes Tischbein (bewegt sich ein wenig) und eine Schwingtür (bewegt sich frei).",
           "memoryAid": {
             "title": "Verschlossen, Amphibie, Tänzer",
-            "text": "SYNarthrose ist fest zu, wie ein SYNd-Schloss, also verschlossen. AMPHIarthrose ist wie eine Amphibie, ein bisschen von beidem: Sie bewegt sich ein wenig. DIarthrose tanzt DIrekt frei. S, A, D läuft von wenig Bewegung zu viel Bewegung."
+            "text": "SYNarthrose: Das Gelenk ist fest verschlossen, wie ein Schloss. AMPHIarthrose ist wie eine Amphibie, ein bisschen von beidem: Sie bewegt sich ein wenig. DIarthrose tanzt DIrekt frei. S, A, D läuft von wenig Bewegung zu viel Bewegung."
           },
           "onTheCouch": "Eine einzelne Bandscheibe erlaubt nur wenig Bewegung, aber addiere alle Bandscheiben der Wirbelsäule, und sie biegt sich ein gutes Stück. Deshalb behandelst du die Wirbelsäule als Kette und nicht als ein einzelnes Gelenk.",
           "simpler": "Manche Gelenke bewegen sich nicht (Schädel), manche ein wenig (Bandscheiben), und manche frei (echte Gelenke wie das Knie)."
@@ -87,7 +87,7 @@
           "heading": "Drei Arten von Knorpel",
           "paragraphs": [
             "Knorpel ist ein fester, biegsamer Bindegewebsstoff. Seine Zellen heißen **Chondrozyten**.",
-            "**Hyaliner Knorpel** ist der häufigste. Er ist glatt und glasig und bedeckt die Enden der Knochen in beweglichen Gelenken. Du findest ihn auch im Rippenkorb und in der Nase.",
+            "**Hyaliner Knorpel** ist der häufigste. Er ist glatt und glasig und bedeckt die Enden der Knochen in beweglichen Gelenken. Du findest ihn auch im Brustkorb und in der Nase.",
             "**Faserknorpel** ist voll mit dicken Kollagenbündeln und daher zäh. Die Menisken im Knie und die Bandscheiben der Wirbelsäule sind Faserknorpel.",
             "**Elastischer Knorpel** hat dehnbare Fasern und springt daher wieder in seine Form zurück. Deine Ohrmuschel ist elastischer Knorpel.",
             "Knorpel hat keine eigene Blutversorgung. Nährstoffe müssen durch ihn hindurchsickern, weshalb er sehr langsam heilt."
@@ -115,7 +115,7 @@
             "title": "Band verbindet Knochen, Sehne zieht",
             "text": "Band verBindet Knochen mit Knochen: B, K, K. Sehne zieht: Der Muskel zieht über seine Sehne am Knochen. Bursa klingt nach Börse: ein kleiner Geldbeutel voll Flüssigkeit."
           },
-          "onTheCouch": "Eine Zerrung ist ein gedehntes oder gerissenes Band. Eine Muskelzerrung ist ein gedehnter oder gerissener Muskel. Du behandelst sie unterschiedlich, deshalb ist es ab dem ersten Tag wichtig zu wissen, welches Gewebe was verbindet.",
+          "onTheCouch": "Eine Verstauchung ist ein gedehntes oder gerissenes Band. Eine Muskelzerrung ist ein gedehnter oder gerissener Muskel. Du behandelst sie unterschiedlich, deshalb ist es ab dem ersten Tag wichtig zu wissen, welches Gewebe was verbindet.",
           "simpler": "Ein echtes Gelenk hat eine Kapsel, Flüssigkeit zum Schmieren, glatten Knorpel auf den Knochenenden, Bänder, die Knochen mit Knochen verbinden, und manchmal einen Schleimbeutel, der die Reibung verringert."
         },
         {

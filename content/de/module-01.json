@@ -34,7 +34,7 @@
             "title": "Von Angesicht zu Angesicht",
             "text": "Von Angesicht zu Angesicht tauschen die Seiten ihren Platz."
           },
-          "onTheCouch": "Eine Klientin sagt: „Es ist meine rechte Schulter.“ Du stehst ihr gegenüber, also ist das links für dich. Bevor du etwas berührst, zeig hin und frag: „Diese hier?“ Zwei Sekunden Nachfragen erspart eine halbe Stunde an der falschen Schulter.",
+          "onTheCouch": "Eine Klientin sagt: „Es ist meine rechte Schulter.“ Du stehst ihr gegenüber, also ist das links für dich. Bevor du etwas berührst, zeig hin und frag: „Diese hier?“ Zwei Sekunden Nachfragen ersparen eine halbe Stunde an der falschen Schulter.",
           "simpler": "Der Körper hat eine feste Vorder- und Rückseite und eine feste linke und rechte Seite. Die Standardhaltung sorgt dafür, dass sich die Wörter nicht ändern, wenn sich jemand umdreht. Die linke Seite deiner Klientin ist deine rechte Seite, wenn du vor ihr stehst."
         },
         {
@@ -185,7 +185,7 @@
           "picture": "Kranial ist Supermann, der immer am Kopfende hochfliegt. Kaudal ist unten bei den Füßen, wo es ein bisschen stinkt. Posterior ist dein Po, hinten herum. Medial ist ein Einmischer, der mitten in allem steht. Lateral ist jemand, der sich zur Seitentür hinausschleicht und ruft: „Bis später!“",
           "memoryAid": {
             "title": "Po hinten, Supermann oben",
-            "text": "Dein Posterior ist dein Po, und der Po ist hinten. Supermann ist kranial, er fliegt über allen. Der Einmischer bleibt medial, mitten in allem. Lateral winkt „Bis später!“ durch die Seitentür."
+            "text": "Posterior heißt Po, und der Po ist hinten. Supermann ist kranial, er fliegt über allen. Der Einmischer bleibt medial, mitten in allem. Lateral winkt „Bis später!“ durch die Seitentür."
           },
           "onTheCouch": "Deine Notizen könnten lauten: „Verhärteter Streifen an der lateralen Oberschenkelseite, empfindlich direkt kranial zum Knie.“ Eine andere Therapeutin findet genau diese Stelle, ohne dich anzurufen. Deshalb nehmen wir uns die Mühe mit den feinen Fachwörtern.",
           "simpler": "Gegensatzpaare: vorn und hinten (anterior und posterior), Kopfende und Fußende (kranial und kaudal) sowie Mitte und Außen (medial und lateral). Medial heißt näher an der Mittellinie. Lateral heißt weiter von der Mittellinie entfernt."
@@ -389,7 +389,7 @@
             "title": "Ja, nein, vielleicht",
             "text": "Ja nicken: sagittal. Nein schütteln: transversal. Ein Ohr zur Schulter neigen für ein „vielleicht“: frontal. Und AB-duktion führt den Arm WEG, wie bei einer Entführung durch Außerirdische, während AD-duktion ihn wieder HERANführt."
           },
-          "onTheCouch": "Wenn du eine Schulter untersuchst, bittest du die Klientin, den Arm nach vorn (Flexion), zur Seite (Abduktion) und zu drehen (Rotation), und du achtest darauf, welche Bewegung wehtut oder an welcher Stelle sie stockt.",
+          "onTheCouch": "Wenn du eine Schulter untersuchst, bittest du die Klientin, den Arm nach vorn (Flexion) und zur Seite (Abduktion) zu heben und zu drehen (Rotation), und du achtest darauf, welche Bewegung wehtut oder an welcher Stelle sie stockt.",
           "simpler": "Flexion beugt ein Gelenk, und Extension streckt es. Abduktion bewegt eine Extremität von der Körpermitte weg. Adduktion bewegt sie zurück zur Mitte. Rotation dreht einen Körperteil um seine eigene lange Achse."
         },
         {

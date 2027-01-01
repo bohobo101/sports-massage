@@ -40,7 +40,7 @@
           "heading": "Wo alles zusammenläuft",
           "paragraphs": [
             "Die gesamte Lymphe mündet in zwei große Gänge, die in große Venen am Hals münden, nahe der Stelle, an der sich die **Jugularvene** und die **Vena subclavia** treffen.",
-            "Der **rechte Lymphgang** leitet nur die obere rechte Körperhälfte ab. Der **Ductus thoracicus** (Brustgang) leitet alles andere ab und mündet in die linke Vena subclavia."
+            "Der **rechte Lymphgang** leitet nur das obere rechte Körperviertel ab. Der **Ductus thoracicus** (Brustgang) leitet alles andere ab und mündet in die linke Vena subclavia."
           ],
           "picture": "Zwei Abflüsse auf einem Parkplatz. Ein kleiner in der oberen rechten Ecke fängt nur eine Ecke des Parkplatzes auf. Ein riesiger nimmt den Rest. Beide münden in denselben Fluss (das Blut) nahe am Hals.",
           "memoryAid": {
@@ -48,7 +48,7 @@
             "text": "Der rechte Lymphgang leitet das obere rechte Viertel des Körpers ab: den rechten Arm, die rechte Seite von Kopf und Brust. Der Brustgang leitet alles andere ab."
           },
           "onTheCouch": "Stell dir die Strecke vor, wenn du als Nächstes das Bein einer Klientin nach oben arbeitest: Lymphe aus dem Fuß wandert den ganzen Weg durch den Körper hinauf zum Brustgang und fließt an der Basis des Halses ins Blut.",
-          "simpler": "Die Lymphe mündet in zwei Gänge, die in Venen am Hals münden. Der rechte Lymphgang leitet die obere rechte Körperhälfte ab. Der Brustgang leitet alles andere ab."
+          "simpler": "Die Lymphe mündet in zwei Gänge, die in Venen am Hals münden. Der rechte Lymphgang leitet das obere rechte Körperviertel ab. Der Brustgang leitet alles andere ab."
         }
       ],
       "questions": [
@@ -86,7 +86,7 @@
             "Etwa einen halben Liter"
           ],
           "answer": 0,
-          "explanation": "Etwa 3 Liter. Zwanzig Liter treten insgesamt aus, und 17 saugen die Blutgefäße direkt wieder auf. Einen halben Liter ist viel zu wenig."
+          "explanation": "Etwa 3 Liter. Zwanzig Liter treten insgesamt aus, und 17 saugen die Blutgefäße direkt wieder auf. Ein halber Liter ist viel zu wenig."
         },
         {
           "id": "m8-q1-4",
@@ -94,11 +94,11 @@
           "options": [
             "Die ganze rechte Körperseite",
             "Beide Beine",
-            "Nur die obere rechte Körperhälfte",
+            "Nur das obere rechte Körperviertel",
             "Den Darm"
           ],
           "answer": 2,
-          "explanation": "Nur die obere rechte Körperhälfte. Die Falle „ganze rechte Seite“ erwischt viele, aber das rechte Bein fließt zum Brustgang, zusammen mit beiden Beinen und dem Darm."
+          "explanation": "Nur das obere rechte Körperviertel. Die Falle „ganze rechte Seite“ erwischt viele, aber das rechte Bein fließt zum Brustgang, zusammen mit beiden Beinen und dem Darm."
         }
       ]
     },
@@ -141,16 +141,16 @@
           "id": "m8-l2-lymphoedema",
           "heading": "Lymphödem",
           "paragraphs": [
-            "Ein **Lymphödem** ist eine langfristige Erkrankung, die eine Schwellung im Gewebe verursacht, oft in einem ganzen Glied oder einem Teil davon.",
-            "Ein sekundäres Lymphödem entsteht, wenn das lymphatische System geschädigt ist oder nicht richtig abfließen kann. Ursachen sind unter anderem eine Krebsbehandlung, eine Infektion, eine Verletzung, eine Entzündung des Gliedes oder fehlende Bewegung des Gliedes.",
+            "Ein **Lymphödem** ist eine langfristige Erkrankung, die eine Schwellung im Gewebe verursacht, oft in einer ganzen Gliedmaße oder einem Teil davon.",
+            "Ein sekundäres Lymphödem entsteht, wenn das lymphatische System geschädigt ist oder die Lymphe nicht richtig ableiten kann. Ursachen sind unter anderem eine Krebsbehandlung, eine Infektion, eine Verletzung, eine Entzündung der Gliedmaße oder fehlende Bewegung der Gliedmaße.",
             "Es gibt keine Heilung, aber der NHS sagt, die Beschwerden lassen sich meist durch Kompressionskleidung, gute Hautpflege, regelmäßige Bewegung und spezielle Massagetechniken kontrollieren, oft von einem spezialisierten Lymphödem-Dienst."
           ],
-          "picture": "Ein verstopfter Abfluss auf dem Parkplatz. Weil das Wasser nirgendwohin kann, staut es sich, und die ganze Ecke läuft voll. Beim Lymphödem ist das Glied diese überflutete Ecke.",
+          "picture": "Ein verstopfter Abfluss auf dem Parkplatz. Weil das Wasser nirgendwohin kann, staut es sich, und die ganze Ecke läuft voll. Beim Lymphödem ist die Gliedmaße diese überflutete Ecke.",
           "memoryAid": {
             "title": "Ödem heißt Schwellung",
             "text": "Ödem heißt Schwellung. Ein Lymphödem ist eine Schwellung, weil die Lymphabflüsse nicht mehr nachkommen."
           },
-          "onTheCouch": "Eine Klientin, die während einer Krebsbehandlung Lymphknoten verloren hat oder ein Lymphödem hat, braucht einen spezialisierten Ansatz. Frag im Beratungsgespräch danach und stimme dich mit deiner Lehrerin ab, bevor du diesen Bereich behandelst.",
+          "onTheCouch": "Eine Klientin, die während einer Krebsbehandlung Lymphknoten entfernt wurden oder ein Lymphödem hat, braucht einen spezialisierten Ansatz. Frag im Beratungsgespräch danach und stimme dich mit deiner Lehrerin ab, bevor du diesen Bereich behandelst.",
           "simpler": "Ein Lymphödem ist eine langfristige Schwellung, wenn das lymphatische System nicht richtig abfließen kann, zum Beispiel nach einer Krebsbehandlung. Es braucht Fachbetreuung, einschließlich spezieller Massage."
         }
       ],

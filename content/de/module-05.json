@@ -55,7 +55,7 @@
           },
           "movements": {
             "everyday": "Schulterzucken, Einkaufstaschen tragen und nach einem hohen Regal greifen.",
-            "yoga": "Die Schulterblätter im Kobra-Pose zusammenziehen und sie nach oben drehen, wenn die Arme im Krieger 1 über den Kopf gehen."
+            "yoga": "Die Schulterblätter in der Kobra-Pose zusammenziehen und sie nach oben drehen, wenn die Arme im Krieger 1 über den Kopf gehen."
           },
           "onTheCouch": "So findest du ihn: Leg deine Hände auf die Schulteroberkanten deiner Klientin und bitte sie, mit den Schultern zu zucken. Der obere Trapezmuskel wird unter deinen Fingern fest.",
           "simpler": "Der Trapezmuskel ist ein großer, flacher Muskel am Nacken und oberen Rücken. Er hebt die Schulterblätter an (Schulterzucken), zieht sie zusammen und senkt sie ab. Außerdem neigt er den Kopf nach hinten."
@@ -84,7 +84,7 @@
           "heading": "Brustmuskel und breiter Rückenmuskel: umarmen und ziehen",
           "paragraphs": [
             "Der **große Brustmuskel** (Pectoralis major) ist der dicke, fächerförmige Muskel über der oberen Brust. Er zieht den Arm quer über die Körpervorderseite (**Adduktion**), dreht ihn nach innen und hilft, ihn nach vorn zu heben. Denk an eine dicke Umarmung.",
-            "Der **breite Rückenmuskel** (Latissimus dorsi) ist der breite, dreieckige Muskel am unteren Rücken. Er zieht den angehobenen Arm nach unten und nach hinten (Extension), führt ihn zur Seite und dreht ihn nach innen. Er ist ein Muskel für Klettern, Rudern und Schwimmen.",
+            "Der **breite Rückenmuskel** (Latissimus dorsi) ist der breite, dreieckige Muskel am unteren Rücken. Er zieht den angehobenen Arm nach unten und nach hinten (Extension), führt ihn an den Körper heran und dreht ihn nach innen. Er ist ein Muskel für Klettern, Rudern und Schwimmen.",
             "Der Brustmuskel arbeitet vorn, der breite Rückenmuskel hinten. Beide ziehen den Arm zum Körper hin."
           ],
           "picture": "Brustmuskel: Du begrüßt deine Oma am Flughafen mit einer riesigen Bärenumarmung. Breiter Rückenmuskel: Du ziehst dich an einer Kletterwand hoch und ziehst jede Hand nach unten zur Hüfte.",
@@ -195,14 +195,14 @@
             "Er ist durch Bänder aus zähem Gewebe, die **Zwischensehnen** heißen, in Blöcke geteilt. Wenn die Blöcke wachsen, entsteht das berühmte Sixpack.",
             "Seine Aufgabe ist es, den Rumpf nach vorn zu krümmen, wie beim Sit-up. Das ist die Flexion der Wirbelsäule."
           ],
-          "picture": "Ein Schokoriegel, der mitten über den Bauch geklebt ist, mit allen Stücken. Jedes Sit-up knickt den Riegel zu einer Kurve.",
+          "picture": "Ein Schokoriegel, der mitten über den Bauch geklebt ist, mit allen Stücken. Jeder Sit-up knickt den Riegel zu einer Kurve.",
           "memoryAid": {
             "title": "Rectus ist gerade",
             "text": "Rectus ist gerade, wie ein Lineal, genau in der Mitte entlang. Krümm dich, setz dich auf, Sixpack."
           },
           "movements": {
             "everyday": "Im Bett aufsetzen oder sich in der Badewanne nach vorn beugen, um die Zehen zu erreichen.",
-            "yoga": "Arbeit im Bootspose und im Plank, um den Rumpf zu stabilisieren. Er wird im Kobra-Pose länger."
+            "yoga": "Arbeit in der Bootspose und im Plank, um den Rumpf zu stabilisieren. Er wird in der Kobra-Pose länger."
           },
           "onTheCouch": "Du siehst „Musculus rectus abdominis“ in Trainingsplänen und Physio-Berichten. Jetzt weißt du, dass es einfach der gerade Bauchmuskel ist, der das Sit-up macht.",
           "simpler": "Der gerade Bauchmuskel ist ein langer, gerader Muskel an der Bauchvorderseite. Bänder aus Gewebe teilen ihn in Blöcke, die das Sixpack ausmachen. Er krümmt den Rumpf nach vorn, wie beim Sit-up."
@@ -229,12 +229,12 @@
         },
         {
           "id": "m5-l2-transversus",
-          "heading": "Querer Bauchmuskel: der Gürtel",
+          "heading": "Quere Bauchmuskel: der Gürtel",
           "paragraphs": [
-            "Der tiefste der Bauchmuskeln. Erinnerst du dich an die Transversalebene aus Modul 1, die quer schneidet? Der **querer Bauchmuskel** (Transversus abdominis) verläuft ebenfalls quer, er legt sich wie die Vorderseite eines Gürtels um den Bauch.",
+            "Der tiefste der Bauchmuskeln. Erinnerst du dich an die Transversalebene aus Modul 1, die quer schneidet? Der **quere Bauchmuskel** (Transversus abdominis) verläuft ebenfalls quer, er legt sich wie die Vorderseite eines Gürtels um den Bauch.",
             "Seine Aufgabe ist es, den Bauch zusammenzudrücken. Er arbeitet stark, wann immer du kräftig ausatmest, etwa bei einem heftigen Husten."
           ],
-          "picture": "Eine viktorianische Dame, die in ein Korsett geschnürt wird. Jeder Zug an den Schnüren ist der querer Bauchmuskel, der den Bauch einzieht.",
+          "picture": "Eine viktorianische Dame, die in ein Korsett geschnürt wird. Jeder Zug an den Schnüren ist der quere Bauchmuskel, der den Bauch einzieht.",
           "memoryAid": {
             "title": "Transversal geht quer",
             "text": "Transversal geht quer, wie ein Gürtel. Tiefste Schicht, starkes Zusammendrücken."
@@ -244,7 +244,7 @@
             "yoga": "Den Bauch einziehen, wenn du kräftig ausatmest, in jeder Pose."
           },
           "onTheCouch": "Er liegt zu tief, um ihn direkt zu massieren, aber Trainerinnen und Klienten sprechen ständig davon, als Teil der „Körpermitte“. Jetzt weißt du, dass er der gürtelartige Muskel ist, der den Bauch zusammendrückt.",
-          "simpler": "Der querer Bauchmuskel ist der tiefste Bauchmuskel. Seine Fasern verlaufen quer um den Körper wie ein Gürtel. Er drückt den Bauch zusammen, zum Beispiel wenn du heftig hustest."
+          "simpler": "Der quere Bauchmuskel ist der tiefste Bauchmuskel. Seine Fasern verlaufen quer um den Körper wie ein Gürtel. Er drückt den Bauch zusammen, zum Beispiel wenn du heftig hustest."
         }
       ],
       "questions": [
@@ -253,12 +253,12 @@
           "prompt": "Welcher Muskel krümmt den Rumpf beim Sit-up nach vorn?",
           "options": [
             "Äußerer schräger Bauchmuskel",
-            "Querer Bauchmuskel",
+            "Quere Bauchmuskel",
             "Gerader Bauchmuskel",
             "Breiter Rückenmuskel"
           ],
           "answer": 2,
-          "explanation": "Der gerade Bauchmuskel, das gerade Sixpack. Die schrägen Bauchmuskeln drehen und beugen vor allem seitlich, der querer Bauchmuskel drückt wie ein Gürtel zusammen, und der breite Rückenmuskel liegt am Rücken und bewegt den Arm."
+          "explanation": "Der gerade Bauchmuskel, das gerade Sixpack. Die schrägen Bauchmuskeln drehen und beugen vor allem seitlich, der quere Bauchmuskel drückt wie ein Gürtel zusammen, und der breite Rückenmuskel liegt am Rücken und bewegt den Arm."
         },
         {
           "id": "m5-q2-2",
@@ -270,7 +270,7 @@
             "Nach oben und außen, zu den Achselhöhlen"
           ],
           "answer": 0,
-          "explanation": "Nach unten und innen: Hände in den Taschen. Gerade auf und ab ist der gerade Bauchmuskel, und gerade quer wie ein Gürtel ist der querer Bauchmuskel. Nach oben und außen ist für keinen Bauchmuskel hier die richtige Richtung."
+          "explanation": "Nach unten und innen: Hände in den Taschen. Gerade auf und ab ist der gerade Bauchmuskel, und gerade quer wie ein Gürtel ist der quere Bauchmuskel. Nach oben und außen ist für keinen Bauchmuskel hier die richtige Richtung."
         },
         {
           "id": "m5-q2-3",
@@ -279,10 +279,10 @@
             "Gerader Bauchmuskel",
             "Innerer schräger Bauchmuskel",
             "Äußerer schräger Bauchmuskel",
-            "Querer Bauchmuskel"
+            "Quere Bauchmuskel"
           ],
           "answer": 3,
-          "explanation": "Der querer Bauchmuskel: Transversal geht quer, wie ein Gürtel. Der gerade Bauchmuskel liegt vorn an der Oberfläche. Die schrägen Bauchmuskeln liegen geschichtet an den Seiten, mit diagonalen Fasern."
+          "explanation": "Der quere Bauchmuskel: Transversal geht quer, wie ein Gürtel. Der gerade Bauchmuskel liegt vorn an der Oberfläche. Die schrägen Bauchmuskeln liegen geschichtet an den Seiten, mit diagonalen Fasern."
         }
       ]
     },
@@ -294,17 +294,17 @@
           "id": "m5-l3-iliopsoas",
           "heading": "Iliopsoas: der Knieheber",
           "paragraphs": [
-            "Der **Iliopsoas** besteht aus zwei Muskeln, die sich eine Sehne teilen: dem **großen Lendenmuskel** (Psoas major, das P ist stumm, also sprich ‚so-as‘) und dem **Darmbeinmuskel** (Iliacus). Der Psoas beginnt an der unteren Wirbelsäule, der Iliacus an der Innenseite des Beckens, und beide setzen am oberen Ende des **Oberschenkelknochens** an, an einem Höcker namens **kleiner Rollhügel** (Trochanter minor).",
+            "Der **Iliopsoas** besteht aus zwei Muskeln, die sich eine Sehne teilen: dem **großen Lendenmuskel** (Psoas major) und dem **Darmbeinmuskel** (Iliacus). Der Psoas beginnt an der unteren Wirbelsäule, der Iliacus an der Innenseite des Beckens, und beide setzen am oberen Ende des **Oberschenkelknochens** an, an einem Höcker namens **kleiner Rollhügel** (Trochanter minor).",
             "Er ist der wichtigste Hüftbeuger: Er hebt den Oberschenkel nach vorn und zieht das Knie hoch."
           ],
           "picture": "Ein Spielzeugsoldat, der an einem Palast vorbeimarschiert, die Knie hoch, eins, zwei, eins, zwei. Jeder Kniehub ist der Iliopsoas. Und unser Lemur aus Modul 1 sitzt immer noch auf deinen Oberschenkelknochen und wird holprig durchgeschüttelt.",
           "memoryAid": {
-            "title": "Stummes P, Knie hoch",
-            "text": "Psoas hat ein stummes P, wie in Psychologie, also sprich „SO-as“. Der Iliopsoas ist der Marschmuskel: Er hebt das Knie. Marsch, Soldat, marsch."
+            "title": "Knie hoch",
+            "text": "Der Iliopsoas ist der Marschmuskel: Er hebt das Knie. Marsch, Soldat, marsch."
           },
           "movements": {
             "everyday": "Treppen steigen, marschieren und das Bein ins Auto heben.",
-            "yoga": "Die Beine im Bootspose hochhalten. Am hinteren Bein des Kriegers 1 oder im tiefen Ausfallschritt wird er länger."
+            "yoga": "Die Beine in der Bootspose hochhalten. Am hinteren Bein des Kriegers 1 oder im tiefen Ausfallschritt wird er länger."
           },
           "onTheCouch": "Er liegt tief im Bauch und im Becken, also ist es kein Muskel, in den du einfach drückst. Deine Lehrerin zeigt dir, ob und wie du nahe daran arbeiten kannst. Im Moment merk dir: Wenn eine Klientin „Hüftbeuger“ sagt, meint sie meist den Iliopsoas.",
           "simpler": "Der Iliopsoas ist der wichtigste Hüftbeuger. Er besteht aus zwei Muskeln, dem großen Lendenmuskel und dem Darmbeinmuskel, die sich verbinden und am oberen Oberschenkelknochen ansetzen. Er hebt das Knie nach oben und vorn."
@@ -357,10 +357,10 @@
             "Sie beugen das Knie (Flexion) und bewegen den Oberschenkel nach hinten (Hüftextension). Der kurze Kopf des Bizeps femoris überquert nur das Knie, nicht die Hüfte.",
             "Sie sind die Gegenspieler des Quadrizeps auf der gegenüberliegenden Seite: Der Quadrizeps streckt das Knie, die **Beinbeuger** beugen es. Zerrungen der Beinbeuger sind in Sportarten mit viel Sprinten, Anfahren und Abbremsen häufig, etwa beim Fußball und beim Basketball."
           ],
-          "picture": "Zwei Doppelhaushälften auf der Innenseite der Straße (die beiden Doppelhäuser) und ein freistehendes Haus auf der Außenseite (Bizeps femoris). Alle drei haben Gummiseile, die an deinem Knie befestigt sind und deine Ferse Richtung Hintern ziehen.",
+          "picture": "Zwei Doppelhaushälften auf der Innenseite der Straße (die beiden Semis) und ein freistehendes Haus auf der Außenseite (Bizeps femoris). Alle drei haben Gummiseile, die an deinem Knie befestigt sind und deine Ferse Richtung Hintern ziehen.",
           "memoryAid": {
-            "title": "Zwei Doppelhäuser innen",
-            "text": "Zwei Doppelhäuser innen, Bizeps femoris außen. Quadrizeps streckt, Beinbeuger beugt."
+            "title": "Zwei Semis innen",
+            "text": "Zwei Semis innen, Bizeps femoris außen. Quadrizeps streckt, Beinbeuger beugt."
           },
           "movements": {
             "everyday": "Sich nach vorn beugen, um etwas aufzuheben, sowie Gehen und Laufen.",
@@ -417,7 +417,7 @@
             "Iliopsoas"
           ],
           "answer": 2,
-          "explanation": "Die Beinbeuger. Der Quadrizeps sind ihre Gegenspieler an der Vorderseite und streckt das Knie. Der Zwillingswadenmuskel hilft ebenfalls beim Beugen des Knies, liegt aber an der Wade, nicht am Oberschenkel. Der Iliopsoas hebt den Oberschenkel an der Hüfte."
+          "explanation": "Die Beinbeuger. Der Quadrizeps ist ihr Gegenspieler an der Vorderseite und streckt das Knie. Der Zwillingswadenmuskel hilft ebenfalls beim Beugen des Knies, liegt aber an der Wade, nicht am Oberschenkel. Der Iliopsoas hebt den Oberschenkel an der Hüfte."
         },
         {
           "id": "m5-q3-5",
@@ -429,7 +429,7 @@
             "Gerader Schenkelmuskel"
           ],
           "answer": 1,
-          "explanation": "Der Bizeps femoris, das freistehende Haus auf der Außenseite. Die beiden Doppelhäuser liegen innen. Der gerade Schenkelmuskel ist ein Quadrizeps-Muskel an der Vorderseite des Oberschenkels."
+          "explanation": "Der Bizeps femoris, das freistehende Haus auf der Außenseite. Die beiden Semis liegen innen. Der gerade Schenkelmuskel ist ein Quadrizeps-Muskel an der Vorderseite des Oberschenkels."
         }
       ]
     },
@@ -451,7 +451,7 @@
           },
           "movements": {
             "everyday": "Die Zehen heben, um eine Bordsteinkante zu überwinden, und den Fuß nach jedem Fersenaufsatz sanft absenken.",
-            "yoga": "Die Zehen zu den Schienbeinen ziehen im Stab-Pose, und kleine Korrekturen am Knöchel im Baum."
+            "yoga": "Die Zehen zu den Schienbeinen ziehen in der Stab-Pose, und kleine Korrekturen am Knöchel im Baum."
           },
           "onTheCouch": "So findest du ihn: Bitte die Klientin in Rückenlage, die Zehen gegen deine Hand zur Nase hin hochzuziehen. Der vordere Schienbeinmuskel wird an der Außenseite des Schienbeins fest.",
           "simpler": "Der vordere Schienbeinmuskel liegt an der Vorderseite des Unterschenkels, neben dem Schienbein. Er hebt den Fuß zum Schienbein hin und dreht die Sohle nach innen."
@@ -460,14 +460,14 @@
           "id": "m5-l4-calf",
           "heading": "Zwillingswadenmuskel und Schollenmuskel: das Wadenteam",
           "paragraphs": [
-            "Der Zwillingswadenmuskel (Gastrocnemius) stammt von griechischen Wörtern für „Bauch des Beins“. Er ist der kräftige Muskel, der die Form der Wade macht. Er hat zwei Köpfe, einen inneren und einen äußeren, die am Oberschenkelknochen beginnen. Weil er über dem Knie beginnt, überquert er das Knie und hilft, es zu beugen.",
+            "Der Name Gastrocnemius stammt von griechischen Wörtern für „Bauch des Beins“. Er ist der kräftige Muskel, der die Form der Wade macht. Er hat zwei Köpfe, einen inneren und einen äußeren, die am Oberschenkelknochen beginnen. Weil er über dem Knie beginnt, überquert er das Knie und hilft, es zu beugen.",
             "Der **Schollenmuskel** (Soleus) ist breit und flach und liegt tief unter dem **Zwillingswadenmuskel**. Er beginnt unterhalb des Knies, am Schienbein und am Wadenbein.",
             "Beide verbinden sich mit der **Achillessehne** (auch **Fersensehne** genannt), die am Fersenbein ansetzt. Zusammen strecken sie den Fuß nach unten (**Plantarflexion**), etwa beim Springen oder wenn du auf den Zehenspitzen stehst."
           ],
           "picture": "Der Zwillingswadenmuskel ist eine dicke Hähnchenkeule, die an der Rückseite deines Beins zu sehen ist. Der Schollenmuskel ist der flache Teller, auf dem sie liegt. Beide münden in ein Seil, die Achillessehne, die deine Ferse hochzieht, damit du das oberste Regal erreichst.",
           "memoryAid": {
             "title": "Bauch zu sehen, Schollenmuskel darunter",
-            "text": "Gastrocnemius heißt Bauch des Beins: die Wölbung, die man sieht. Soleus ist nach der Sohle benannt, einem flachen Fisch, und liegt flach darunter. Beide ziehen an der Achillessehne, um die Zehen zu strecken."
+            "text": "Gastrocnemius heißt Bauch des Beins: die Wölbung, die man sieht. Soleus ist nach der Seezunge (lateinisch solea) benannt, einem flachen Fisch, und liegt flach darunter. Beide ziehen an der Achillessehne, um die Zehen zu strecken."
           },
           "movements": {
             "everyday": "Auf den Zehenspitzen stehen, sich beim Gehen abstoßen und springen.",
@@ -506,13 +506,13 @@
           "id": "m5-q4-3",
           "prompt": "Der Zwillingswadenmuskel und der Schollenmuskel verbinden sich mit welcher Sehne?",
           "options": [
-            "Patellasehne",
+            "Patellarsehne",
             "Achillessehne (Fersensehne)",
             "Beinbeugersehne",
             "Bizepssehne"
           ],
           "answer": 1,
-          "explanation": "Die Achillessehne, auch Fersensehne genannt, die am Fersenbein (Calcaneus) ansetzt. Die Patellasehne liegt an der Vorderseite des Knies, die Beinbeugersehnen liegen hinter dem Knie, und die Bizepssehne sitzt am Ellenbogen."
+          "explanation": "Die Achillessehne, auch Fersensehne genannt, die am Fersenbein (Calcaneus) ansetzt. Die Patellarsehne liegt an der Vorderseite des Knies, die Beinbeugersehnen liegen hinter dem Knie, und die Bizepssehne sitzt am Ellenbogen."
         }
       ]
     }
