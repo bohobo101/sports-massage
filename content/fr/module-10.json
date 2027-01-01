@@ -1,3 +1,325 @@
 {
-  "lessons": []
+  "lessons": [
+    {
+      "id": "m10-l1-skin-layers",
+      "title": "Les couches de la peau",
+      "sections": [
+        {
+          "id": "m10-l1-three",
+          "heading": "Trois couches, de haut en bas",
+          "paragraphs": [
+            "La peau est la première chose que touchent vos mains à chaque client, alors faisons connaissance. Elle a deux couches : l’**épiderme** en surface et le **derme** en dessous. Sous elles se trouve l’**hypoderme**, qui ne fait pas strictement partie de la peau, mais qui s’enseigne toujours avec elle.",
+            "« Épi » veut dire sur, donc l’épiderme se trouve sur le derme. « Hypo » veut dire sous, donc l’hypoderme se trouve sous l’épiderme. Le derme est la garniture du sandwich.",
+            "L’hypoderme (aussi appelé **couche sous-cutanée**) est un tissu conjonctif lâche et de la graisse. Il relie la peau au **fascia** qui entoure vos muscles et vos os, il stocke la graisse, vous garde au chaud et amortit ce qui se trouve dessous."
+          ],
+          "picture": "Un gâteau Victoria. Le glaçage fin au-dessus est l’épiderme. L’éponge épaisse et élastique est le derme. La couche molle de confiture et de crème en dessous, qui retient le tout dans l’assiette, est l’hypoderme.",
+          "memoryAid": {
+            "title": "Épi dessus, hypo dessous",
+            "text": "Épi veut dire sur, hypo veut dire sous, le derme est la garniture. Comme une hypodermique : elle passe sous la peau."
+          },
+          "onTheCouch": "Quand vous faites glisser de l’huile sur le dos d’un client, vous vous déplacez sur l’épiderme, mais la pression descend à travers le derme et l’hypoderme moelleux avant d’atteindre le muscle. Un client qui a plus d’hypoderme a plus de rembourrage entre vos mains et ses muscles.",
+          "simpler": "La peau a une fine couche supérieure (l’épiderme) et une couche plus épaisse en dessous (le derme). Sous la peau se trouve l’hypoderme : de la graisse et du tissu lâche qui relie la peau aux muscles situés dessous."
+        },
+        {
+          "id": "m10-l1-epidermis",
+          "heading": "L’épiderme : un mur de briques qui se reconstruit",
+          "paragraphs": [
+            "L’épiderme n’a pas de vaisseaux sanguins propres : il est **avasculaire**. Il reçoit ce dont il a besoin depuis le derme situé en dessous.",
+            "Les nouvelles cellules se forment dans la couche la plus profonde, la **couche basale**, puis remontent vers la surface. En chemin, elles se remplissent de **kératine**, une protéine résistante, et quand elles atteignent la couche supérieure, la **couche cornée**, elles sont mortes, aplaties et très serrées. Cette couche supérieure compte généralement 15 à 30 cellules d’épaisseur et se renouvelle entièrement en environ 4 semaines.",
+            "La plupart des peaux ont quatre couches. La peau épaisse, que l’on ne trouve que sur les paumes, la plante des pieds, et sur les doigts et les orteils, en a une cinquième, la **couche claire** (stratum lucidum), une couche translucide située juste sous la couche cornée.",
+            "De la surface vers le fond, les couches sont : cornée, claire (peau épaisse seulement), granuleuse, épineuse, basale."
+          ],
+          "picture": "Un escalator dans un centre commercial. De toutes jeunes cellules montent à l’étage du bas (basale). En remontant, elles enfilent une armure de kératine de plus en plus lourde, et à l’étage du haut (cornée), elles se sont endormies dans leur armure et sont balayées au bout.",
+          "memoryAid": {
+            "title": "Cornée, Claire, Granuleuse, Épineuse, Basale",
+            "text": "De la surface au fond : cornée, claire, granuleuse, épineuse, basale. La couche claire n’apparaît que sur les paumes et les plantes des pieds, comme un invité qui ne vient qu’à la fête des mains et des pieds."
+          },
+          "onTheCouch": "Les petites peaux mortes qui restent sur votre serviette après une séance sont des cellules de la couche cornée : mortes, remplies de kératine et prêtes à se détacher. Et comme l’épiderme n’a pas de vaisseaux sanguins, une petite égratignure qui ne saigne pas n’a touché que l’épiderme.",
+          "simpler": "La couche supérieure de la peau n’a pas de vaisseaux sanguins. Les nouvelles cellules se forment en bas et remontent, elles durcissent avec la kératine et meurent en chemin. La couche morte supérieure est remplacée environ toutes les 4 semaines. Les paumes et les plantes des pieds ont une couche en plus."
+        },
+        {
+          "id": "m10-l1-dermis",
+          "heading": "Le derme : la couche très active",
+          "paragraphs": [
+            "Le derme est là où tout se passe. Il compte deux couches.",
+            "La **couche papillaire**, juste sous l’épiderme, est un tissu conjonctif lâche qui contient de petits vaisseaux sanguins, des capillaires lymphatiques, des fibres nerveuses et des récepteurs du toucher appelés **corpuscules de Meissner**. Elle pousse de petites saillies (les **papilles dermiques**) vers l’épiderme.",
+            "La **couche réticulaire**, plus profonde et beaucoup plus épaisse, est un tissu conjonctif dense et irrégulier. Son **collagène** donne sa solidité à la peau, et son **élastine** lui permet de s’étirer et de revenir en place. Elle est bien irriguée en vaisseaux sanguins et en nerfs."
+          ],
+          "picture": "Un matelas. La couche papillaire est le surmatelas moelleux, plein de fils (nerfs) et de petits tuyaux (vaisseaux). La couche réticulaire est la base ferme à ressorts en dessous : le collagène est le tissu résistant, l’élastine est les ressorts.",
+          "memoryAid": {
+            "title": "Papillaire, ce sont des tuyaux et du toucher ; réticulaire, ce sont des cordes et des ressorts",
+            "text": "Papillaire (en haut) : tuyaux et récepteurs du toucher. Réticulaire (en bas) : cordes de collagène et ressorts d’élastine."
+          },
+          "onTheCouch": "Pincez doucement la peau du dos de la main d’un client puis relâchez. La façon dont elle reprend sa forme est le travail de l’élastine du derme réticulaire, et la résistance qui l’empêche de se déchirer est celle du collagène.",
+          "simpler": "Le derme a deux parties. La partie supérieure (papillaire) contient de petits vaisseaux sanguins, des nerfs et des récepteurs du toucher. La partie plus profonde (réticulaire) est solide et élastique grâce au collagène et à l’élastine."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m10-q1-1",
+          "prompt": "Quelle couche ne fait PAS strictement partie de la peau ?",
+          "options": [
+            "L’épiderme",
+            "Le derme",
+            "L’hypoderme",
+            "La couche cornée"
+          ],
+          "explanation": "L’hypoderme : il se trouve sous la peau et relie celle-ci au fascia situé dessous. L’épiderme et le derme sont les deux couches de la peau elle-même, et la couche cornée est la couche supérieure de l’épiderme, elle fait donc aussi partie de la peau."
+        },
+        {
+          "id": "m10-q1-2",
+          "prompt": "Où se forment les nouvelles cellules de l’épiderme ?",
+          "options": [
+            "La couche cornée",
+            "La couche basale",
+            "Le derme réticulaire",
+            "L’hypoderme"
+          ],
+          "explanation": "La couche basale, l’étage du bas de l’escalator. La couche cornée est tout en haut, là où les cellules sont déjà mortes. Le derme réticulaire et l’hypoderme se trouvent sous l’épiderme, ils ne fabriquent donc pas les cellules de l’épiderme."
+        },
+        {
+          "id": "m10-q1-3",
+          "prompt": "Un client s’éraflure le genou et ça ne saigne pas. Quelle couche a probablement été touchée ?",
+          "options": [
+            "Seulement l’épiderme",
+            "Le derme réticulaire",
+            "L’hypoderme",
+            "Le fascia profond"
+          ],
+          "explanation": "Seulement l’épiderme, car il n’a pas de vaisseaux sanguins. Le derme, l’hypoderme et le fascia ont tous une irrigation sanguine, donc une lésion qui les atteindrait saignerait en général."
+        },
+        {
+          "id": "m10-q1-4",
+          "prompt": "Où trouve-t-on la couche claire ?",
+          "options": [
+            "Partout sur le corps",
+            "Seulement sur le dos et les épaules",
+            "Seulement dans la peau épaisse : paumes, plantes, doigts et orteils",
+            "Seulement dans le derme"
+          ],
+          "explanation": "Seulement dans la peau épaisse : paumes, plantes et doigts, l’invité de la fête des mains et des pieds. La plupart de la peau est fine, avec quatre couches, donc pas partout, et le dos est une peau fine. C’est une couche de l’épiderme, pas du derme."
+        },
+        {
+          "id": "m10-q1-5",
+          "prompt": "Qu’est-ce qui permet à la peau de reprendre sa forme après un pincement ?",
+          "options": [
+            "La kératine",
+            "L’élastine du derme",
+            "La graisse de l’hypoderme",
+            "La mélanine"
+          ],
+          "explanation": "L’élastine, les ressorts du derme réticulaire. La kératine rend l’épiderme résistant mais ne rebondit pas, la graisse amortit et isole, et la mélanine est le pigment de la peau qui protège des UV."
+        }
+      ]
+    },
+    {
+      "id": "m10-l2-skin-jobs",
+      "title": "Ce que la peau ressent et fait",
+      "sections": [
+        {
+          "id": "m10-l2-touch",
+          "heading": "Les récepteurs du toucher : la peau de votre client écoute",
+          "paragraphs": [
+            "Chaque geste que vous faites est lu par les récepteurs de la peau de votre client. Trois à connaître :",
+            "Les **corpuscules de Meissner** se trouvent dans le derme papillaire et détectent le toucher léger. Ils sont les plus concentrés au bout des doigts.",
+            "Les **corpuscules de Pacini** se trouvent dans les couches plus profondes de la peau et détectent les vibrations.",
+            "Les **cellules de Merkel** se trouvent dans la couche basale, la couche la plus profonde de l’épiderme, et sont elles aussi des récepteurs du toucher. Les follicules pileux ont également des terminaisons nerveuses autour de leur base qui perçoivent le mouvement du poil, et des récepteurs de la douleur et de la température sont répartis dans toute la peau."
+          ],
+          "picture": "Un trio de musiciens dans la peau de votre client. Meissner est le harpiste aux doigts légers, près du haut, qui remarque le plus léger effleurement. Pacini est le bassiste au sous-sol, qui ne sent que la vibration. Merkel est le batteur assis tout au fond de l’épiderme, qui tient le rythme du toucher.",
+          "memoryAid": {
+            "title": "Meissner est doux, Pacini est percussion",
+            "text": "Meissner : léger, près de la surface. Pacini : vibration pulsée et pression profonde, tout au fond. Merkel marque l’endroit : toucher constant, à la base de l’épiderme."
+          },
+          "onTheCouch": "Une première caresse très légère est tout de même remarquée grâce aux corpuscules de Meissner, c’est pourquoi un premier contact calme et assuré compte tant. Les techniques de vibration s’adressent surtout aux corpuscules de Pacini, plus profonds.",
+          "simpler": "La peau a des récepteurs du toucher. Les corpuscules de Meissner, près de la surface, perçoivent le toucher léger. Les corpuscules de Pacini, plus profonds, perçoivent les vibrations. Les cellules de Merkel, au fond de l’épiderme, perçoivent aussi le toucher."
+        },
+        {
+          "id": "m10-l2-heat",
+          "heading": "La peau, radiateur du corps",
+          "paragraphs": [
+            "La peau contribue à réguler la température du corps, sous le contrôle du système nerveux sympathique du module 6.",
+            "Quand vous avez chaud, les petites artères (les **artérioles**) du derme s’élargissent, si bien que davantage de sang circule près de la surface et dissipe la chaleur. C’est pourquoi les gens rougissent pendant l’effort. Les glandes sudoripares libèrent aussi de la sueur, qui vous rafraîchit en s’évaporant. Une personne active peut transpirer environ 0,7 à 1,5 litre par heure.",
+            "Quand vous avez froid, ces artérioles se resserrent pour garder le sang chaud au centre du corps, surtout dans les doigts, les orteils et le bout du nez. C’est pourquoi une peau froide peut paraître pâle."
+          ],
+          "picture": "Une maison avec des radiateurs sous chaque fenêtre. Jour chaud : on ouvre les fenêtres (dilatation) pour que la chaleur s’échappe, et on lance les arroseurs (la sueur). Jour froid : on ferme les fenêtres (constriction), en commençant par celles qui sont les plus éloignées, dans les doigts et les orteils.",
+          "memoryAid": {
+            "title": "Rouge pour évacuer, blanc pour garder",
+            "text": "Peau rouge : vaisseaux dilatés, la chaleur s’évacue. Peau pâle : vaisseaux resserrés, la chaleur est gardée."
+          },
+          "onTheCouch": "Un client qui arrive directement d’une course sera souvent rose et en sueur : les artérioles du derme sont grandes ouvertes pour évacuer la chaleur. Un client aux mains glacées et pâles a peut-être simplement froid, une pièce chaude et une couverture aident donc avant de commencer.",
+          "simpler": "Quand on a chaud, les vaisseaux de la peau s’élargissent pour laisser sortir la chaleur, la peau rougit, et la sueur rafraîchit. Quand on a froid, ils se resserrent pour garder la chaleur, et les doigts et les orteils peuvent pâlir."
+        },
+        {
+          "id": "m10-l2-shield",
+          "heading": "La peau, bouclier",
+          "paragraphs": [
+            "La peau vous protège des microbes, des produits chimiques et de l’environnement, et elle vous empêche de vous dessécher. La kératine et les molécules grasses de la couche cornée retiennent l’eau.",
+            "La **mélanine**, fabriquée par les **mélanocytes** de la couche basale, protège des dommages dus aux UV. La sueur contient même de la **dermcidine**, un antibiotique naturel qui aide à empêcher les microbes de proliférer sur la peau.",
+            "La peau fabrique aussi de la vitamine D quand les rayons UV la touchent."
+          ],
+          "picture": "Un mur de château. Les briques sont des cellules mortes de kératine, le mortier est une graisse imperméable, les archers sur les créneaux sont la dermcidine de la sueur, et l’auvent au-dessus est la mélanine.",
+          "memoryAid": {
+            "title": "Mur, imperméable, parasol, vitamine D",
+            "text": "La peau garde les microbes dehors, l’eau dedans, le soleil dehors, et fabrique la vitamine D."
+          },
+          "onTheCouch": "Comme la peau est la barrière de votre client, une peau abîmée ou infectée est une zone où vous ne massez pas. Vous verrez la liste complète des zones interdites dans les modules de pathologie.",
+          "simpler": "La peau garde les microbes dehors et l’eau dedans. La mélanine protège du soleil, la sueur contient un antibiotique naturel, et la peau fabrique de la vitamine D au soleil."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m10-q2-1",
+          "prompt": "Quel récepteur détecte le toucher léger et se concentre au bout des doigts ?",
+          "options": [
+            "Le corpuscule de Pacini",
+            "Le corpuscule de Meissner",
+            "Le mélanocyte",
+            "La glande sudoripare"
+          ],
+          "explanation": "Le corpuscule de Meissner : doux, pour le toucher léger, dans le derme papillaire. Les corpuscules de Pacini sont la réponse tentante, mais ils sont plus profonds et détectent les vibrations. Les mélanocytes fabriquent le pigment et les glandes sudoripares rafraîchissent ; aucun des deux n’est un récepteur du toucher."
+        },
+        {
+          "id": "m10-q2-2",
+          "prompt": "Quel récepteur détecte principalement les vibrations ?",
+          "options": [
+            "Le corpuscule de Meissner",
+            "La cellule de Merkel",
+            "Le corpuscule de Pacini",
+            "Le plexus de la racine des poils"
+          ],
+          "explanation": "Le corpuscule de Pacini, le bassiste du sous-sol. Les corpuscules de Meissner et les cellules de Merkel détectent le toucher, et le plexus de la racine des poils perçoit le mouvement des poils."
+        },
+        {
+          "id": "m10-q2-3",
+          "prompt": "Pourquoi la peau rougit-elle pendant l’effort ?",
+          "options": [
+            "Les artérioles du derme s’élargissent pour évacuer la chaleur",
+            "L’épiderme s’épaissit",
+            "La mélanine est libérée",
+            "Les artérioles se resserrent pour économiser la chaleur"
+          ],
+          "explanation": "Les artérioles du derme s’élargissent pour qu’un sang plus chaud arrive à la surface : rouge pour évacuer. Le resserrement des artérioles est l’inverse, il garde la chaleur et rend la peau pâle. L’épiderme ne s’épaissit pas pendant un effort, et la mélanine est un pigment brun qui protège du soleil."
+        },
+        {
+          "id": "m10-q2-4",
+          "prompt": "Quelle partie du système nerveux commande la sudation et le débit sanguin de la peau ?",
+          "options": [
+            "Le système nerveux somatique",
+            "Le système nerveux sympathique",
+            "Le cervelet",
+            "L’arc réflexe médullaire"
+          ],
+          "explanation": "Le système nerveux sympathique, vu au module 6. Le système somatique commande les muscles volontaires, le cervelet coordonne les mouvements, et un arc réflexe est une boucle automatique rapide, pas un système de régulation de la température."
+        },
+        {
+          "id": "m10-q2-5",
+          "prompt": "Que fait la mélanine ?",
+          "options": [
+            "Elle détecte les vibrations",
+            "Elle protège des dommages dus aux UV",
+            "Elle permet à la peau de s’étirer",
+            "Elle rend la couche cornée imperméable"
+          ],
+          "explanation": "Elle protège des dommages dus aux UV : le parasol. Les vibrations sont le travail du corpuscule de Pacini, l’étirement vient de l’élastine, et l’imperméabilité vient de la kératine et des molécules grasses de la couche cornée."
+        }
+      ]
+    },
+    {
+      "id": "m10-l3-fascia",
+      "title": "Le fascia et le glissement des tissus",
+      "sections": [
+        {
+          "id": "m10-l3-what",
+          "heading": "Qu’est-ce que le fascia ?",
+          "paragraphs": [
+            "Le fascia est le nom général des feuillets et des gaines de tissu conjonctif qui enveloppent, attachent et séparent les structures situées sous la peau.",
+            "Le **fascia superficiel** est la couche juste sous le derme. C’est la même chose que l’hypoderme que vous avez vu : tissu conjonctif lâche et graisse.",
+            "Le **fascia profond** est plus dense et plus résistant. Il entoure les muscles, et il se prolonge vers l’intérieur pour rejoindre l’**épimysium**, l’enveloppe externe propre au muscle que vous avez vue au module 4. Des exemples bien connus sont le **fascia lata** qui entoure la cuisse et le **fascia plantaire** sous le pied.",
+            "Le fascia protège et soutient les structures profondes, réduit les frottements entre les muscles, aide à transmettre le mouvement du muscle à l’os, et offre à certains muscles un point d’attache."
+          ],
+          "picture": "Une orange. La peau est l’écorce. Le blanc moelleux sous l’écorce est le fascia superficiel. La fine peau résistante autour de chaque quartier est le fascia profond, et il tient chaque quartier juteux (un muscle) dans son petit sac.",
+          "memoryAid": {
+            "title": "Le blanc et la peau des quartiers",
+            "text": "Le fascia superficiel est le blanc (mou, gras, sous l’écorce). Le fascia profond est la peau des quartiers (résistante, enveloppe chaque muscle)."
+          },
+          "onTheCouch": "Les effleurages légers et larges agissent sur les couches superficielles. Pour atteindre le fascia profond, il faut assez de pression pour descendre jusqu’à la surface du muscle, c’est pourquoi le travail plus profond utilise les avant-bras, les jointures ou les coudes plutôt que le bout des doigts.",
+          "simpler": "Le fascia est du tissu conjonctif qui enveloppe ce qui se trouve sous la peau. Le fascia superficiel est la couche molle et grasse juste sous la peau. Le fascia profond est résistant et enveloppe chaque muscle."
+        },
+        {
+          "id": "m10-l3-glide",
+          "heading": "Le glissement des tissus : pourquoi les couches glissent",
+          "paragraphs": [
+            "Des tissus sains doivent pouvoir glisser les uns sur les autres quand vous bougez. Le fascia profond est constitué de 2 à 3 couches de fibres de collagène, chacune orientée selon un angle différent, avec une couche très fine de tissu conjonctif lâche entre elles pour qu’elles puissent glisser.",
+            "Une substance glissante appelée **acide hyaluronique** (aussi appelé hyaluronan) se trouve entre le fascia profond et le muscle, ainsi que dans le tissu lâche entre les couches fasciales. Elle sert de lubrifiant pour que les couches puissent glisser.",
+            "Le mouvement aide le corps à fabriquer et à recycler l’acide hyaluronique. Une théorie veut que, lorsqu’une partie du corps reste immobile longtemps, l’acide hyaluronique s’épaissit et devient plus collant, et que les couches glissent moins bien. Les chercheurs appellent cela la **densification**.",
+            "Des chercheurs ont suggéré que le massage et la chaleur pourraient aider à fluidifier l’acide hyaluronique collant, mais ce n’est encore qu’une théorie. La réponse honnête pour un client est que nous ne le savons pas encore avec certitude."
+          ],
+          "picture": "Une pile de chemises dans un tiroir, avec une couche de gel capillaire entre chacune. Gel frais : les chemises glissent facilement. Si le tiroir reste fermé des mois, le gel devient pâteux et collant, et les chemises commencent à se coller entre elles.",
+          "memoryAid": {
+            "title": "Bouger, c’est fluidifier",
+            "text": "Le mouvement garde l’acide hyaluronique glissant. L’immobilité le rend peut-être collant. Que le massage aide est une théorie, pas un fait (pour l’instant)."
+          },
+          "onTheCouch": "Un client qui a eu le bras dans le plâtre ou qui a passé la semaine assis à un bureau peut se sentir raide d’une façon qui ne vient pas seulement des muscles. Encouragez un mouvement régulier entre les séances, et soyez honnête : l’idée que le travail manuel assouplit le fascia est prometteuse, mais elle fait encore l’objet de recherches.",
+          "simpler": "Les couches du fascia et les muscles doivent glisser les uns sur les autres. Une substance glissante appelée acide hyaluronique les aide à glisser. Le mouvement la garde glissante. Une longue immobilité la rend peut-être collante, mais cela fait encore l’objet de recherches."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m10-q3-1",
+          "prompt": "Le fascia superficiel est un autre nom de…",
+          "options": [
+            "L’épiderme",
+            "L’hypoderme",
+            "L’épimysium",
+            "Le fascia plantaire"
+          ],
+          "explanation": "L’hypoderme, le blanc sous l’écorce. L’épiderme est la couche supérieure de la peau, l’épimysium est l’enveloppe propre au muscle (à laquelle se rattache le fascia profond), et le fascia plantaire est un exemple de fascia profond."
+        },
+        {
+          "id": "m10-q3-2",
+          "prompt": "Qu’est-ce qui décrit le mieux le fascia profond ?",
+          "options": [
+            "Un tissu mou et gras juste sous la peau",
+            "Un tissu conjonctif dense qui enveloppe les muscles",
+            "La couche morte supérieure de la peau",
+            "Un type de récepteur du toucher"
+          ],
+          "explanation": "Un tissu conjonctif dense qui enveloppe les muscles : la peau des quartiers. Le tissu mou et gras sous la peau est le fascia superficiel, la confusion tentante. La couche morte supérieure est la couche cornée, et le fascia n’est pas un récepteur."
+        },
+        {
+          "id": "m10-q3-3",
+          "prompt": "Que fait l’acide hyaluronique dans le fascia ?",
+          "options": [
+            "Il rend le tissu imperméable",
+            "Il sert de lubrifiant pour que les couches puissent glisser",
+            "Il détecte les vibrations",
+            "Il donne sa couleur au tissu"
+          ],
+          "explanation": "Il sert de lubrifiant, comme le gel capillaire entre les chemises. L’imperméabilité vient de la kératine et des graisses de la couche cornée, les vibrations sont le corpuscule de Pacini, et la couleur est la mélanine."
+        },
+        {
+          "id": "m10-q3-4",
+          "prompt": "Un client demande : « Le massage fait-il fondre un fascia collant ? » Quelle est la réponse la plus exacte ?",
+          "options": [
+            "Oui, c’est prouvé",
+            "Non, le fascia ne peut pas du tout changer",
+            "C’est une théorie prometteuse, mais pas encore prouvée",
+            "Seulement si vous utilisez de l’huile"
+          ],
+          "explanation": "C’est une théorie prometteuse mais non prouvée. La revue de littérature utilisée indique que l’idée selon laquelle le massage et la chaleur inversent un acide hyaluronique collant reste théorique, donc « prouvé » exagère. Dire que le fascia ne peut pas changer va trop loin dans l’autre sens : le mouvement agit clairement sur l’acide hyaluronique. L’huile réduit seulement les frottements sur la peau."
+        },
+        {
+          "id": "m10-q3-5",
+          "prompt": "Lequel de ces éléments est un exemple bien connu de fascia profond ?",
+          "options": [
+            "Le fascia lata",
+            "La couche basale",
+            "Le corpuscule de Meissner",
+            "Le derme papillaire"
+          ],
+          "explanation": "Le fascia lata, qui entoure la cuisse. La couche basale est la couche la plus profonde de l’épiderme, le corpuscule de Meissner est un récepteur du toucher, et le derme papillaire est la partie supérieure du derme."
+        }
+      ]
+    }
+  ]
 }
