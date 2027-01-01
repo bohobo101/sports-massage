@@ -1,3 +1,433 @@
 {
-  "lessons": []
+  "lessons": [
+    {
+      "id": "m37-l1-hormones",
+      "title": "Hormones et stress",
+      "sections": [
+        {
+          "id": "m37-l1-glands",
+          "heading": "Les messagers lents du corps",
+          "paragraphs": [
+            "Le système nerveux envoie des messages rapides par des fils. Le **système endocrinien** envoie des messages plus lents par le sang. Ces messages sont des substances chimiques appelées **hormones**, fabriquées par des glandes.",
+            "Glandes à connaître : l’**hypophyse** et la **pinéale**, dans la tête ; la **thyroïde** et les **parathyroïdes**, dans le cou ; les **surrénales**, au-dessus des reins ; le **pancréas** ; et les ovaires ou les testicules.",
+            "Avec le système nerveux, les hormones maintiennent le milieu intérieur du corps stable. Cet équilibre s’appelle l’**homéostasie**."
+          ],
+          "picture": "Le système nerveux est un appel téléphonique. Le système endocrinien est une lettre envoyée par la poste : plus lent, et elle atteint de nombreuses adresses.",
+          "memoryAid": {
+            "title": "Les nerfs téléphonent, les hormones envoient une lettre",
+            "text": "Rapide et précis, ou lent et large."
+          },
+          "onTheCouch": "Interrogez sur les affections hormonales, comme le diabète ou une maladie de la thyroïde, lors de la consultation, et notez les médicaments.",
+          "simpler": "Les glandes libèrent dans le sang des substances chimiques appelées hormones. Elles circulent et indiquent au corps quoi faire. Elles sont plus lentes que les nerfs."
+        },
+        {
+          "id": "m37-l1-stress-hormones",
+          "heading": "Stress court, stress long",
+          "paragraphs": [
+            "Dans un stress court, les nerfs indiquent aux glandes surrénales de libérer l’**adrénaline** et la **noradrénaline**. Le corps se prépare à combattre ou à fuir, puis il se calme.",
+            "Si le stress se prolonge, les surrénales libèrent le **cortisol**. Sur une longue durée, les personnes peuvent se sentir épuisées et abattues, et leur réponse immunitaire peut baisser.",
+            "Le NHS cite parmi les signes de stress les tensions ou douleurs musculaires, les maux de tête, les problèmes digestifs et un mauvais sommeil. C’est pourquoi les personnes stressées réservent souvent un massage."
+          ],
+          "picture": "L’adrénaline est le pistolet de départ d’un sprinteur. Le cortisol est une alarme de voiture que personne n’a éteinte.",
+          "memoryAid": {
+            "title": "L’adrénaline pour l’alarme, le cortisol pour la campagne",
+            "text": "L’une est rapide, l’autre tient sur la durée."
+          },
+          "onTheCouch": "Un traitement lent et calme laisse à un client stressé le temps de se poser. Si le stress perturbe la vie quotidienne, suggérez aussi son médecin généraliste ou une aide du NHS.",
+          "simpler": "Une frayeur libère de l’adrénaline. Des semaines d’inquiétude libèrent du cortisol. Un stress prolongé peut provoquer des muscles tendus et un mauvais sommeil."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m37-q1-1",
+          "prompt": "Comment les hormones atteignent-elles les parties du corps qu’elles touchent ?",
+          "options": [
+            "Par les nerfs",
+            "Par le sang",
+            "Par les tendons",
+            "Par la peau"
+          ],
+          "explanation": "Les glandes libèrent les hormones dans le liquide qui les entoure, et le sang les transporte. Les nerfs utilisent des signaux électriques, plus rapides."
+        },
+        {
+          "id": "m37-q1-2",
+          "prompt": "Quelle hormone est surtout liée au stress prolongé ?",
+          "options": [
+            "Adrénaline",
+            "Ocytocine",
+            "Insuline",
+            "Cortisol"
+          ],
+          "explanation": "Le cortisol, issu du cortex surrénal, entretient la réponse longue. L’adrénaline est le choix tentant, mais elle appartient à l’alarme courte."
+        },
+        {
+          "id": "m37-q1-3",
+          "prompt": "Où se situent les glandes surrénales ?",
+          "options": [
+            "Au-dessus des reins",
+            "Dans le cou",
+            "Derrière les yeux",
+            "À côté de la vessie"
+          ],
+          "explanation": "Le nom aide : « surrénale » signifie au-dessus du rein. La thyroïde et les parathyroïdes sont dans le cou."
+        },
+        {
+          "id": "m37-q1-4",
+          "prompt": "Un client dit que le stress l’empêche de dormir depuis des mois, et que son travail en souffre. Quelle est la meilleure réponse ?",
+          "options": [
+            "Lui dire que le massage guérira le stress",
+            "Lui dire que tout est dû aux hormones et que rien n’aide",
+            "Proposer un massage pour la détente, et suggérer aussi un avis de son médecin généraliste",
+            "Refuser de le traiter"
+          ],
+          "explanation": "Le massage peut aider à se détendre, mais ce n’est pas un remède. Quand le stress perturbe la vie quotidienne, le NHS conseille de chercher un soutien, donc faites les deux."
+        }
+      ]
+    },
+    {
+      "id": "m37-l2-digestion",
+      "title": "Digestion et ventre",
+      "sections": [
+        {
+          "id": "m37-l2-tube",
+          "heading": "Un seul long tube",
+          "paragraphs": [
+            "Le **tube digestif** est un conduit de la bouche à l’anus : bouche, pharynx, œsophage, estomac, intestin grêle, gros intestin.",
+            "Des auxiliaires appelés **organes annexes** ajoutent des sucs ou décomposent les aliments. Ce sont les dents, la langue, les glandes salivaires, le foie, la vésicule biliaire et le pancréas.",
+            "La paroi musculaire se contracte par vagues pour faire avancer les aliments. C’est le **péristaltisme**. Vous déclenchez volontairement une déglutition, et ensuite elle se poursuit d’elle-même."
+          ],
+          "picture": "Presser un tube de dentifrice, une pression après l’autre.",
+          "memoryAid": {
+            "title": "Péristaltisme, pousse",
+            "text": "Deux mots en P. Les vagues de contraction poussent la nourriture vers l’avant."
+          },
+          "onTheCouch": "Ne travaillez pas sur le ventre juste après un gros repas, et demandez avant de le toucher. Beaucoup de personnes s’y sentent exposées.",
+          "simpler": "Les aliments descendent dans un long tube. La paroi le comprime par vagues, sans que vous y pensiez."
+        },
+        {
+          "id": "m37-l2-colon",
+          "heading": "Dans quel sens masser",
+          "paragraphs": [
+            "Le gros intestin dessine un cadre autour du ventre. Il monte du côté droit du client (**côlon ascendant**), traverse sous les côtes (**côlon transverse**), puis descend du côté gauche (**côlon descendant**).",
+            "Les gestes sur le ventre suivent donc le même trajet. Vu depuis le pied de la table, en regardant le client, c’est dans le **sens horaire**.",
+            "Il existe un certain appui de la recherche. Une carte des revues de recherche indique que le massage du ventre a amélioré les scores de constipation et la qualité de vie, bien que la preuve reste limitée.",
+            "Ne massez pas le ventre en cas de douleur inexpliquée, de masse, de chirurgie récente ou d’occlusion possible."
+          ],
+          "picture": "Un cadre de tableau dont le bord du bas manque. Partez du coin inférieur droit du client, et tournez comme une horloge.",
+          "memoryAid": {
+            "title": "Monter à droite, traverser, descendre à gauche",
+            "text": "Sens horaire, vu depuis le pied de la table."
+          },
+          "onTheCouch": "Utilisez une main à plat, chaude et lente, et demandez au client de plier les genoux sur un coussin d’appui pour que le ventre se détende.",
+          "simpler": "Le gros intestin monte à droite, traverse, et descend à gauche. Massez le ventre dans le même sens, dans le sens horaire."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m37-q2-1",
+          "prompt": "Qu’est-ce que le péristaltisme ?",
+          "options": [
+            "Mastiquer les aliments dans la bouche",
+            "Des vagues de contraction musculaire qui font avancer les aliments",
+            "Le suc du foie",
+            "L’envie de manger"
+          ],
+          "explanation": "Le péristaltisme est la contraction et le relâchement de la paroi digestive. La mastication décompose les aliments, et le foie fabrique la bile, mais ni l’un ni l’autre ne fait avancer les aliments dans le tube."
+        },
+        {
+          "id": "m37-q2-2",
+          "prompt": "Vous faites face à un client allongé sur le dos. Dans quel sens doivent aller les gestes sur le ventre ?",
+          "options": [
+            "Dans le sens antihoraire",
+            "Droit vers les côtes seulement",
+            "Dans n’importe quel sens, cela ne fait pas de différence",
+            "Dans le sens horaire"
+          ],
+          "explanation": "Le côlon monte à droite du client, traverse, et descend à gauche, ce qui paraît horaire pour vous. Le sens antihoraire irait à contre-courant de ce trajet."
+        },
+        {
+          "id": "m37-q2-3",
+          "prompt": "Lequel de ces organes est un organe annexe de la digestion ?",
+          "options": [
+            "Foie",
+            "Estomac",
+            "Œsophage",
+            "Gros intestin"
+          ],
+          "explanation": "Les aliments ne passent jamais par le foie. Il aide depuis le côté en fabriquant la bile. L’estomac, l’œsophage et le gros intestin font partie du tube lui-même."
+        },
+        {
+          "id": "m37-q2-4",
+          "prompt": "Un client demande un massage du ventre et mentionne une nouvelle masse et une douleur que personne n’a vérifiées. Que faites-vous ?",
+          "options": [
+            "Masser doucement par-dessus la masse",
+            "Faire des gestes horaires pour la dégager",
+            "Ne pas toucher au ventre et suggérer une visite chez le médecin généraliste",
+            "Appuyer fort pour savoir ce que c’est"
+          ],
+          "explanation": "Une masse ou une douleur inexpliquée nécessite d’abord un médecin. Le massage, même doux, n’est pas un moyen de savoir ce que c’est."
+        }
+      ]
+    },
+    {
+      "id": "m37-l3-kidneys",
+      "title": "Reins et vessie",
+      "sections": [
+        {
+          "id": "m37-l3-filter",
+          "heading": "Le filtre du corps",
+          "paragraphs": [
+            "Les deux **reins** filtrent le sang et fabriquent l’urine. Au repos, ils reçoivent environ un quart du sang que pompe le cœur.",
+            "L’urine descend par deux conduits, les **uretères**, jusqu’à la **vessie**, qui la stocke. Elle sort par l’**urètre**.",
+            "On dit parfois que le massage « élimine les toxines ». Vos reins et votre foie font ce travail toute la journée. Certains clients ont besoin d’aller aux toilettes après une heure allongés, mais cela ne prouve pas que des toxines sortent."
+          ],
+          "picture": "Deux filtres à café, deux tuyaux, un réservoir, un robinet.",
+          "memoryAid": {
+            "title": "Deux uretères, un urètre",
+            "text": "Deux uretères viennent de DEUX reins. Un seul urètre sort."
+          },
+          "onTheCouch": "Proposez les toilettes avant de commencer. Une vessie pleine rend la détente difficile, surtout sur le ventre.",
+          "simpler": "Les reins nettoient le sang et fabriquent l’urine. Elle descend vers la vessie, puis sort. Le massage ne fait pas ce nettoyage."
+        },
+        {
+          "id": "m37-l3-protect",
+          "heading": "Où ils se trouvent, et pourquoi on y va doucement",
+          "paragraphs": [
+            "Les reins sont situés de chaque côté de la colonne, à l’arrière de l’abdomen, environ de la douzième vertèbre dorsale à la troisième lombaire. Le rein droit est un peu plus bas à cause du foie. Les côtes inférieures ne recouvrent que la partie haute.",
+            "Soyez donc léger dans le creux entre la dernière côte et l’os iliaque. Une percussion forte, comme des coups de poing ou de tranche, n’a pas sa place là.",
+            "Une **infection rénale** peut ressembler à une douleur de dos. Les indices sont une douleur sur le côté ou le bas du dos avec une forte fièvre, des nausées, ou des changements dans les mictions. Ne massez pas. Le client a besoin d’une aide médicale rapidement."
+          ],
+          "picture": "Deux poings rentrés sous le bas des dernières côtes, avec leur moitié inférieure qui dépasse.",
+          "memoryAid": {
+            "title": "Les côtes protègent, mais pour moitié",
+            "text": "Le haut de chaque rein est protégé. Le bas ne l’est pas."
+          },
+          "onTheCouch": "Si un client a une douleur de dos et se sent aussi fiévreux, ou a mal en urinant, arrêtez et suggérez un rendez-vous urgent chez le médecin généraliste ou le 111.",
+          "simpler": "Vos reins sont à l’arrière, sous les dernières côtes. Ne tapez pas là. Une douleur de dos avec de la fièvre peut être une infection rénale."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m37-q3-1",
+          "prompt": "Quels conduits transportent l’urine des reins vers la vessie ?",
+          "options": [
+            "L’urètre",
+            "Les uretères",
+            "Les bronches",
+            "Les canaux lymphatiques"
+          ],
+          "explanation": "Il y a deux uretères, un par rein. L’urètre a un nom proche, mais il transporte l’urine de la vessie vers l’extérieur du corps."
+        },
+        {
+          "id": "m37-q3-2",
+          "prompt": "Pourquoi éviter une percussion forte entre la dernière côte et l’os iliaque ?",
+          "options": [
+            "Les poumons sont là",
+            "Cela rend le client trop somnolent",
+            "La peau y est la plus épaisse",
+            "La partie basse de chaque rein n’est pas protégée par les côtes"
+          ],
+          "explanation": "Les côtes 11 et 12 ne protègent que le haut des reins. En dessous, il y a du muscle et de la graisse, mais pas d’os, donc donner des coups n’est pas raisonnable."
+        },
+        {
+          "id": "m37-q3-3",
+          "prompt": "Un client a une douleur d’un côté du dos, de la fièvre et mal en urinant. Quel est le plan le plus sûr ?",
+          "options": [
+            "Ne pas masser, et conseiller une aide médicale urgente",
+            "Masser la zone pour la détendre",
+            "Utiliser des percussions pour réveiller les reins",
+            "Le reprendre demain sans rien dire"
+          ],
+          "explanation": "Ce sont les signes d’une infection rénale, qui peut être grave si elle n’est pas traitée. Une douleur musculaire ne provoque ni fièvre ni douleur en urinant."
+        },
+        {
+          "id": "m37-q3-4",
+          "prompt": "Un client demande si le massage élimine les toxines. Quelle est la réponse honnête ?",
+          "options": [
+            "Oui, c’est son travail principal",
+            "Oui, si vous buvez assez d’eau",
+            "Les reins et le foie nettoient le sang, et il n’a pas été montré que le massage le fasse à leur place",
+            "Seul le massage profond le fait"
+          ],
+          "explanation": "Les reins filtrent le sang toute la journée. L’affirmation sur les toxines est populaire, mais elle n’est pas étayée. Parlez donc de confort et de détente, que les clients rapportent effectivement."
+        }
+      ]
+    },
+    {
+      "id": "m37-l4-reproductive",
+      "title": "Règles, grossesse et bassin",
+      "sections": [
+        {
+          "id": "m37-l4-cycle",
+          "heading": "Le cycle mensuel",
+          "paragraphs": [
+            "Dans l’appareil génital féminin, deux **ovaires** contiennent les ovules et fabriquent des hormones. Les **trompes utérines** transportent l’ovule vers l’**utérus**. La muqueuse de l’utérus s’épaissit à chaque cycle, puis est éliminée sous forme de règles.",
+            "Dans l’appareil génital masculin, les **testicules** fabriquent les spermatozoïdes et la testostérone.",
+            "Les douleurs de règles se manifestent par des crampes douloureuses dans le ventre, au moment où l’utérus se contracte. Elles peuvent s’étendre au dos et aux cuisses. Le NHS conseille la chaleur, un exercice doux, et le massage du ventre et du dos.",
+            "Votre cahier met en garde : le massage du ventre peut être inconfortable pendant les premiers jours des règles. Demandez donc d’abord, et laissez le client choisir."
+          ],
+          "picture": "Un nid reconstruit chaque mois et débarrassé si personne n’y emménage.",
+          "memoryAid": {
+            "title": "L’ovaire produit, la trompe transporte, l’utérus attend",
+            "text": "Ovule, voyage, nid."
+          },
+          "onTheCouch": "Posez la question à tout le monde de la même façon, par exemple : « Y a-t-il une raison pour laquelle vous préférez que je n’aborde pas votre ventre aujourd’hui ? »",
+          "simpler": "La muqueuse de l’utérus s’épaissit puis se détache chaque mois. L’utérus se contracte, ce qui peut faire mal. La chaleur ou le massage peuvent aider."
+        },
+        {
+          "id": "m37-l4-pregnancy",
+          "heading": "Clientes enceintes",
+          "paragraphs": [
+            "Pendant la grossesse, les ligaments se ramollissent et s’étirent, ce qui peut solliciter le bas du dos et le bassin. Les douleurs de dos sont très fréquentes, et le NHS cite le massage parmi ce qui peut aider.",
+            "Cela nécessite tout de même des précautions. Votre cahier conseille une prudence accrue pendant les 16 premières semaines, d’éviter le ventre et le bas du dos, et d’obtenir l’accord d’un médecin généraliste en cas de problèmes antérieurs.",
+            "Le massage pendant la grossesse est une formation à part. Tant que vous ne l’avez pas suivie, et que votre assurance ne la couvre pas, orientez vers quelqu’un qui la pratique.",
+            "Un caillot est plus probable pendant la grossesse : un mollet douloureux et gonflé impose donc de ne pas masser et de demander une aide médicale le jour même."
+          ],
+          "picture": "Une tente dont les cordes de haubanage ont été desserrées. Elle tient toujours debout, mais les mâts subissent davantage de contrainte.",
+          "memoryAid": {
+            "title": "Formé, assuré, allongée sur le côté",
+            "text": "Trois vérifications avant de traiter une cliente enceinte."
+          },
+          "onTheCouch": "Posez la question à tout le monde, et pas seulement aux personnes qui paraissent enceintes. Certaines n’en ont encore parlé à personne, et d’autres peuvent trouver la question difficile : expliquez donc pourquoi vous la posez.",
+          "simpler": "La grossesse assouplit les ligaments, si bien que le dos fait mal. Le massage peut aider, mais il faut une formation et une assurance supplémentaires avant de le pratiquer."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m37-q4-1",
+          "prompt": "Qu’est-ce qui provoque la plupart des douleurs de règles ?",
+          "options": [
+            "L’acide lactique piégé",
+            "La paroi de l’utérus qui se contracte",
+            "Les reins qui filtrent le sang",
+            "Des muscles abdominaux faibles"
+          ],
+          "explanation": "L’utérus est un muscle, et les douleurs de règles viennent de sa contraction. L’acide lactique est un mythe populaire pour toutes sortes de douleurs, et il n’explique pas celle-ci."
+        },
+        {
+          "id": "m37-q4-2",
+          "prompt": "Vous venez d’obtenir votre diplôme en massage sportif, et une cliente enceinte souhaite un soin. Que faut-il faire ?",
+          "options": [
+            "La traiter exactement comme d’habitude",
+            "Ne faire que du travail profond sur le ventre",
+            "Lui dire que les personnes enceintes ne peuvent jamais recevoir de massage",
+            "L’orienter vers quelqu’un formé et assuré pour le massage pendant la grossesse"
+          ],
+          "explanation": "Le massage peut aider les douleurs de dos pendant la grossesse, donc « jamais » serait faux. Mais il nécessite sa propre formation, ses positions et sa couverture d’assurance."
+        },
+        {
+          "id": "m37-q4-3",
+          "prompt": "Pourquoi les douleurs de dos commencent-elles souvent pendant la grossesse ?",
+          "options": [
+            "Les ligaments se ramollissent et s’étirent, ce qui sollicite le dos et le bassin",
+            "La colonne raccourcit",
+            "Les reins descendent dans le bassin",
+            "Les os se transforment en cartilage"
+          ],
+          "explanation": "Le corps ramollit les ligaments en vue de l’accouchement, et les articulations du bas du dos et du bassin subissent alors davantage de contrainte."
+        },
+        {
+          "id": "m37-q4-4",
+          "prompt": "Qui devez-vous interroger sur la grossesse ou les règles, si votre formulaire les mentionne ?",
+          "options": [
+            "Seulement les personnes qui paraissent femmes",
+            "Seulement les personnes de plus de 30 ans",
+            "Tout le monde, avec une raison de poser la question",
+            "Personne, on devine"
+          ],
+          "explanation": "De l’extérieur, on ne peut pas savoir quels organes une personne possède. Poser la question à tout le monde de la même façon évite les suppositions, et dire pourquoi aide les personnes à répondre."
+        }
+      ]
+    },
+    {
+      "id": "m37-l5-effects",
+      "title": "Ce que le massage fait réellement à chaque système",
+      "sections": [
+        {
+          "id": "m37-l5-supported",
+          "heading": "Ce que soutient la recherche",
+          "paragraphs": [
+            "Votre cahier énumère une longue liste d’effets pour chaque système. Un examen peut vous demander de les citer, donc connaissez la liste. En tant que thérapeute, sachez aussi lesquels sont appuyés par des preuves.",
+            "**Muscles :** une meilleure **souplesse** et moins de courbatures après un effort intense sont les effets les mieux soutenus. Une revue de 114 articles n’a trouvé aucun changement clair de force ou de vitesse.",
+            "**Nerfs et humeur :** moins d’anxiété et de stress, une meilleure humeur, et une sensation de détente. Ce sont certaines des preuves les plus constantes.",
+            "**Douleur :** un soulagement à court terme de certaines douleurs du cou, de l’épaule, du dos et du genou. La qualité des études est surtout faible.",
+            "**Digestion :** un appui pour le massage du ventre dans la constipation.",
+            "**Peau :** l’huile l’assouplit, et le frottement la rend chaude et rosée un moment."
+          ],
+          "picture": "Une lampe de poche dans une pièce sombre. Certains coins sont bien éclairés, d’autres faiblement, et certains pas encore.",
+          "memoryAid": {
+            "title": "Humeur, mouvement, courbatures",
+            "text": "Trois M, avec le meilleur appui."
+          },
+          "onTheCouch": "Dites : « Beaucoup de personnes se sentent plus souples et plus détendues, et cela peut apaiser les courbatures un moment. » C’est vrai, et cela reste engageant.",
+          "simpler": "Le massage peut aider à se détendre, à bouger plus facilement et à moins souffrir. Il n’a pas été prouvé qu’il fait tout ce que les gens affirment."
+        },
+        {
+          "id": "m37-l5-claims",
+          "heading": "Affirmations à manier avec prudence",
+          "paragraphs": [
+            "Elles figurent dans beaucoup de manuels, mais les preuves sont faibles ou vont dans le sens contraire.",
+            "**« Il améliore la circulation du sang dans le muscle et élimine l’acide lactique. »** La même revue n’a trouvé aucun changement dans l’élimination du lactate ni dans le débit sanguin musculaire.",
+            "**« Il élimine les toxines. »** Le foie et les reins font ce travail.",
+            "**« Il brise le tissu cicatriciel, la graisse ou les adhérences. »** Cela n’a pas été montré avec une pression manuelle.",
+            "**« Il renforce l’immunité » ou « il fortifie le cœur ». »** Pas assez de preuves pour les affirmer à un client.",
+            "Si un examen demande l’effet classique du manuel, comme un retour plus rapide du sang vers le cœur, donnez la réponse du manuel. Avec les clients, restez sur ce qui est démontré."
+          ],
+          "picture": "Deux chapeaux sur une patère : un chapeau d’examen et un chapeau de cliente. Ils sont tous les deux à vous, et vous savez lequel porter.",
+          "memoryAid": {
+            "title": "Chapeau d’examen, chapeau de client",
+            "text": "Apprenez la liste pour le test. Ne promettez que la partie prouvée."
+          },
+          "onTheCouch": "Si un client dit « cela a éliminé toutes les toxines », vous pouvez répondre : « Je suis content que vous alliez mieux. Il est plus probable que vos muscles et vos nerfs se soient apaisés. »",
+          "simpler": "Certaines choses dites sur le massage ne sont pas prouvées, comme éliminer les toxines ou l’acide lactique. Ne les promettez pas."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m37-q5-1",
+          "prompt": "Quel effet du massage est le mieux soutenu par la recherche ?",
+          "options": [
+            "Éliminer les toxines du sang",
+            "Se sentir plus détendu et moins anxieux",
+            "Détruire la graisse",
+            "Rendre le cœur plus fort"
+          ],
+          "explanation": "Les revues constatent de façon répétée une meilleure humeur et moins de stress. Les autres affirmations sont courantes dans la publicité, mais n’ont pas de bonnes preuves."
+        },
+        {
+          "id": "m37-q5-2",
+          "prompt": "Qu’a trouvé la revue de 114 articles sur le massage et le lactate ?",
+          "options": [
+            "Le massage a doublé l’élimination",
+            "Le lactate a disparu aussitôt",
+            "Le lactate s’est transformé en graisse",
+            "Le massage n’a pas accéléré son élimination"
+          ],
+          "explanation": "La revue n’a signalé aucun changement dans l’élimination du lactate ni dans le débit sanguin musculaire. L’histoire de l’acide lactique est l’un des mythes les plus répétés dans le sport."
+        },
+        {
+          "id": "m37-q5-3",
+          "prompt": "Quel aspect de la performance sportive le massage semble-t-il améliorer le plus nettement ?",
+          "options": [
+            "La souplesse",
+            "La vitesse de sprint",
+            "La force maximale",
+            "L’endurance"
+          ],
+          "explanation": "La revue a trouvé un gain d’amplitude de mouvement, mais aucun changement général de force, de vitesse ou d’endurance."
+        },
+        {
+          "id": "m37-q5-4",
+          "prompt": "Quelle phrase peut-on sans risque mettre sur votre site internet ?",
+          "options": [
+            "Notre massage détoxifie vos organes",
+            "Nous guérissons les douleurs de dos",
+            "Beaucoup de clients se sentent plus souples et plus détendus après un massage",
+            "Le massage renforce votre système immunitaire"
+          ],
+          "explanation": "La phrase sûre décrit ce que les clients ressentent souvent, sans promettre de guérison. Les allégations de santé que l’on ne peut pas prouver peuvent induire les gens en erreur."
+        }
+      ]
+    }
+  ]
 }
