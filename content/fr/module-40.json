@@ -269,6 +269,93 @@
           "explanation": "Les huiles essentielles sont puissantes et peuvent irriter la peau ou être inadaptées à certaines personnes. Naturel ne veut pas dire sans danger, et votre assurance peut ne pas vous couvrir."
         }
       ]
+    },
+    {
+      "id": "m40-l4-oil-safety",
+      "title": "Tests cutanés, allergies, rangement et serviettes",
+      "sections": [
+        {
+          "id": "m40-l4-patch",
+          "heading": "Tests cutanés et allergies",
+          "paragraphs": [
+            "Demandez à chaque client ses allergies avant d’ouvrir un flacon, y compris pour les fruits à coque, les pansements, le latex et les parfums.",
+            "**Test cutané**, tel que l’enseigne votre cahier : lavez et séchez le pli du coude, appliquez un peu du produit, laissez agir 24 heures, et regardez s’il y a rougeur, démangeaison ou boutons. En cas de réaction, n’utilisez pas le produit.",
+            "Les réactions cutanées peuvent mettre des heures, voire des jours, à apparaître. Un test sans réaction réduit le risque sans l’éliminer. **Ne faites jamais de test cutané à une personne ayant une allergie grave connue** à un ingrédient. Écartez simplement le produit.",
+            "Si la peau réagit pendant une séance : arrêtez, essuyez le produit, lavez à l’eau, et refroidissez la zone avec un linge humide. Donnez au client le nom du produit.",
+            "**Appelez le 15** si les lèvres, la langue ou la gorge gonflent, si la respiration est difficile, ou si la personne s’effondre. Si elle a un stylo d’adrénaline, elle doit l’utiliser immédiatement."
+          ],
+          "picture": "Tester une goutte de peinture au dos d’une porte avant de peindre la pièce.",
+          "memoryAid": {
+            "title": "Coude, un jour, des rougeurs ?",
+            "text": "Où, combien de temps, et ce que vous cherchez."
+          },
+          "onTheCouch": "Gardez la liste complète des ingrédients de chaque produit dans un classeur. Si un client réagit, vous pouvez la lui montrer en quelques secondes.",
+          "simpler": "Essayez un peu à l’intérieur du coude pendant un jour. Si cela rougit ou démange, n’utilisez pas le produit. Si quelqu’un ne peut plus respirer, appelez le 15."
+        },
+        {
+          "id": "m40-l4-store",
+          "heading": "Ranger l’huile et laver les serviettes",
+          "paragraphs": [
+            "Conservez la **fiche de données de sécurité** et l’étiquette de chaque produit. Si vous transvasez de l’huile, étiquetez le nouveau flacon avec le nom et la date.",
+            "Conservez l’huile dans un endroit frais et sombre, bouchée, debout, et hors de portée des enfants. Votre cahier indique que l’huile ouverte se conserve environ un an. Si elle sent l’aigre ou le vieux fruit à coque, jetez-la.",
+            "Un massage complet du corps utilise environ 20 à 25 ml. Versez-la d’abord dans vos mains, réchauffez-la, puis touchez le client. Ne remettez jamais le reste dans le flacon, car cela propage des microbes.",
+            "**Les serviettes huileuses peuvent prendre feu.** L’huile restée dans le coton peut chauffer d’elle-même après un séchage chaud, même sans flamme. Le conseil des pompiers : utilisez une lessive qui élimine vraiment l’huile, laissez le sèche-linge finir son **cycle de refroidissement**, secouez les serviettes, et ne les empilez ni ne les mettez en sac tant qu’elles sont tièdes."
+          ],
+          "picture": "Un tas de compost qui fume par temps froid. La chaleur s’accumule au centre, là où personne ne la voit.",
+          "memoryAid": {
+            "title": "Bien laver, refroidir, étaler",
+            "text": "Ne jamais les empiler tièdes."
+          },
+          "onTheCouch": "Ne sortez les serviettes que lorsqu’elles sont froides au toucher, et pliez-les le lendemain si possible.",
+          "simpler": "Gardez l’huile au frais et à l’abri de la lumière, avec une étiquette. Ne remettez jamais l’huile usagée dans le flacon. Laissez refroidir complètement les serviettes avant de les empiler, car des serviettes tièdes et huileuses peuvent prendre feu."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m40-q4-1",
+          "prompt": "Combien de temps le test cutané du cahier reste-t-il en place ?",
+          "options": [
+            "5 minutes",
+            "24 heures",
+            "1 heure",
+            "2 semaines"
+          ],
+          "explanation": "Beaucoup de réactions cutanées sont lentes, donc quelques minutes ne suffisent pas. Même un jour sans réaction n’est pas une garantie complète."
+        },
+        {
+          "id": "m40-q4-2",
+          "prompt": "Un client a déjà eu une réaction grave aux fruits à coque. Que faites-vous de votre huile d’amande ?",
+          "options": [
+            "La tester sur lui",
+            "En utiliser une petite quantité",
+            "L’utiliser seulement sur le dos",
+            "La retirer complètement et utiliser un produit sans fruit à coque"
+          ],
+          "explanation": "En cas d’allergie grave connue, même un test pourrait être dangereux. Choisissez autre chose, et vérifiez que vos serviettes et votre cire ne contiennent pas de fruits à coque."
+        },
+        {
+          "id": "m40-q4-3",
+          "prompt": "Pourquoi une pile de serviettes de massage fraîchement séchées peut-elle prendre feu ?",
+          "options": [
+            "L’huile restée dans le coton peut chauffer d’elle-même pendant que la pile est tiède",
+            "Le coton est naturellement explosif",
+            "La lessive brûle",
+            "Des étincelles statiques provoquées par le pliage"
+          ],
+          "explanation": "L’huile restante réagit et dégage de la chaleur, qui reste piégée dans une pile tiède. La bien laver et laisser refroidir les serviettes évite le problème."
+        },
+        {
+          "id": "m40-q4-4",
+          "prompt": "Vous avez versé trop d’huile. Que devient le reste ?",
+          "options": [
+            "Le remettre dans le flacon",
+            "Le garder pour le client suivant",
+            "Le jeter",
+            "L’utiliser sur les charnières de la table"
+          ],
+          "explanation": "Une huile qui a été au contact d’un client peut porter des microbes. La reverser abîmerait tout le flacon."
+        }
+      ]
     }
   ]
 }
