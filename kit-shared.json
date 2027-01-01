@@ -1,1 +1,13 @@
-{"folder": "src/kit-shared", "bundles": ["kofi", "base", "words", "pwa", "seo", "problems", "lang"]}
+{
+  "folder": "src/kit-shared",
+  "bundles": [
+    "kofi",
+    "base",
+    "words",
+    "pwa",
+    "seo",
+    "problems",
+    "lang",
+    "controls"
+  ]
+}

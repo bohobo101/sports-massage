@@ -6,6 +6,7 @@ import { useLearning } from '../lessons/store';
 import { buildProgressPdf, progressLines, ukDate } from '../lessons/progressPdf';
 import { APP_NAME } from '../config';
 import PrintChooser from '../components/PrintChooser';
+import SharedSwitch from '../kit-shared/components/Switch';
 import { loadLessonData } from '../lessons';
 import { useT, LanguageChoice } from '../i18n';
 
@@ -37,20 +38,11 @@ function ProgressReport() {
   );
 }
 
-/** On-off switch: label on the left, state in words (PLAYBOOK section 17). The state word is visible but not part of the name. */
-function Switch({ id, label, hint, setting }: { id: string; label: string; hint: string; setting: keyof S }) {
+/** On-off switch from the shared kit (PLAYBOOK section 5.17). The setting is saved on this device straight away. */
+function Switch({ label, hint, setting }: { id?: string; label: string; hint: string; setting: keyof S }) {
   const s = useSettings();
   const on = s[setting];
-  return (
-    <div className="setting">
-      <button type="button" role="switch" id={id} aria-checked={on} aria-describedby={`${id}-hint`}
-        className="switch" onClick={() => updateSettings({ [setting]: !on })}>
-        <span className="switch-label">{label}</span>
-        <span className="switch-state" aria-hidden="true"><span className="switch-track" />{on ? 'On' : 'Off'}</span>
-      </button>
-      <p id={`${id}-hint`} className="kit-hint">{hint}</p>
-    </div>
-  );
+  return <SharedSwitch label={label} hint={hint} checked={on} onChange={(v) => updateSettings({ [setting]: v })} />;
 }
 
 export default function Settings() {
