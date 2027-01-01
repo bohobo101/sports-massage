@@ -245,16 +245,16 @@
           "paragraphs": [
             "Eine **tiefe Venenthrombose** (**TVT**) ist ein Blutgerinnsel in einer Vene, meist im Bein. Der NHS sagt, sie kann gefährlich sein und braucht schnell ärztliche Hilfe.",
             "Anzeichen, meist in nur einem Bein: pochender Schmerz in Wade oder Oberschenkel, Schwellung, rote, blaue oder dunkel verfärbte Haut um die schmerzhafte Stelle und geschwollene Venen.",
-            "Die eigentliche Gefahr ist, dass ein Gerinnsel in die Lunge wandern kann (eine **Lungenembolie**). Beschwerden einer TVT zusammen mit Atemnot oder Brustschmerzen bedeuten: 999 anrufen oder in die Notaufnahme gehen.",
+            "Die eigentliche Gefahr ist, dass ein Gerinnsel in die Lunge wandern kann (eine **Lungenembolie**). Beschwerden einer TVT zusammen mit Atemnot oder Brustschmerzen bedeuten: den lokalen Notruf anrufen oder in die Notaufnahme gehen.",
             "Das Risiko steigt bei Faktoren wie einem Alter über 60, Rauchen, einer früheren TVT, einer kürzlichen Operation oder einem Krankenhausaufenthalt, langen Reisen über 4 Stunden, einer Schwangerschaft und bestimmten Hormonmedikamenten."
           ],
           "picture": "Ein Stau im tiefen Tunnel unter der Wade. Löst sich ein Auto und rast zur Kreuzung der Lunge hoch, bleibt das ganze System stehen. Deshalb trägt der Tunnel ein rotes Warnschild.",
           "memoryAid": {
             "title": "Ein heißes, geschwollenes Bein? Nicht auf die Liege",
-            "text": "Ein Bein, pochend, geschwollen, verfärbt: an TVT denken. Dazu Atemnot oder Brustschmerz: 999."
+            "text": "Ein Bein, pochend, geschwollen, verfärbt: an TVT denken. Dazu Atemnot oder Brustschmerz: den lokalen Notruf."
           },
-          "onTheCouch": "Eine Klientin, die von einem Langstreckenflug zurückkommt und eine schmerzhafte, geschwollene Wade hat, gehört zur Ärztin, nicht auf die Liege. Einen vermuteten Thrombus niemals „wegmassieren“. Wenn sie außerdem kurzatmig ist oder Brustschmerzen hat, ruf 999 an.",
-          "simpler": "Eine TVT ist ein Blutgerinnsel in einer tiefen Vene, meist im Bein. Die Anzeichen sind Schmerz, Schwellung und Farbveränderung in nur einem Bein. Sie braucht dringend ärztliche Hilfe, und wenn die Person kurzatmig ist oder Brustschmerzen hat, ruf 999 an."
+          "onTheCouch": "Eine Klientin, die von einem Langstreckenflug zurückkommt und eine schmerzhafte, geschwollene Wade hat, gehört zur Ärztin, nicht auf die Liege. Einen vermuteten Thrombus niemals „wegmassieren“. Wenn sie außerdem kurzatmig ist oder Brustschmerzen hat, ruf den lokalen Notruf an.",
+          "simpler": "Eine TVT ist ein Blutgerinnsel in einer tiefen Vene, meist im Bein. Die Anzeichen sind Schmerz, Schwellung und Farbveränderung in nur einem Bein. Sie braucht dringend ärztliche Hilfe, und wenn die Person kurzatmig ist oder Brustschmerzen hat, ruf den lokalen Notruf an."
         }
       ],
       "questions": [
@@ -300,11 +300,11 @@
           "options": [
             "Die Wade massieren, um die Schwellung zu lindern",
             "Die Wade sanft dehnen",
-            "999 anrufen",
+            "den lokalen Notruf anrufen",
             "Sie bitten, sich auszuruhen und morgen wiederzukommen"
           ],
           "answer": 2,
-          "explanation": "999 anrufen. Der NHS sagt, TVT-Beschwerden mit Atemnot oder Brustschmerzen können bedeuten, dass ein Gerinnsel die Lunge erreicht hat. Massieren, Dehnen oder Abwarten verzögern die Notfallversorgung."
+          "explanation": "den lokalen Notruf anrufen. Der NHS sagt, TVT-Beschwerden mit Atemnot oder Brustschmerzen können bedeuten, dass ein Gerinnsel die Lunge erreicht hat. Massieren, Dehnen oder Abwarten verzögern die Notfallversorgung."
         }
       ]
     }
