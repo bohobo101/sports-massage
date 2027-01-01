@@ -1,3 +1,250 @@
 {
-  "lessons": []
+  "lessons": [
+    {
+      "id": "m23-l1-palpation",
+      "title": "La palpation : lire le corps avec les mains",
+      "sections": [
+        {
+          "id": "m23-l1-what",
+          "heading": "À quoi sert la palpation",
+          "paragraphs": [
+            "La **palpation** consiste à évaluer le corps avec les mains, au toucher. Vous cherchez la température, la texture, la fermeté, la sensibilité et le gonflement, et vous comparez un côté à l’autre.",
+            "La palpation fait partie de l’évaluation objective, donc elle vient en complément de ce que le client vous dit. Elle a des limites : une revue de 2021 sur la palpation du bas du dos a montré que les examinateurs sont souvent en désaccord sur ce qu’ils sentent. Notez ce que vous avez trouvé, et ne devinez pas un diagnostic à partir de là."
+          ],
+          "picture": "Un détective aux doigts très doux, qui cherche des indices sous un tapis. Chaud, dur, mou ou bosselé : chaque indice va dans le carnet.",
+          "memoryAid": {
+            "title": "Toucher, comparer, noter",
+            "text": "Touchez le tissu, comparez avec l’autre côté, notez ce que vous avez trouvé. Trois gestes, à chaque fois."
+          },
+          "onTheCouch": "Palpez d’abord le côté sain. Le corps du client est la meilleure référence pour comparer le côté douloureux.",
+          "simpler": "La palpation consiste à sentir le corps avec les mains. Vous vérifiez si une zone est chaude, ferme, douloureuse ou gonflée, et vous la comparez à l’autre côté. Ensuite, vous le notez."
+        },
+        {
+          "id": "m23-l1-layers",
+          "heading": "Sentir à travers les couches",
+          "paragraphs": [
+            "Sous la peau, il y a en général une couche de tissu lâche et graisseux, puis le muscle, puis l’os. Repérez d’abord les repères osseux, car ils vous disent où vous êtes sur le corps.",
+            "Le bout de vos doigts contient beaucoup de terminaisons nerveuses : utilisez la pulpe pour la texture, le gonflement et les bosses. Utilisez le dos de la main pour la température, car la peau y est plus fine et plus sensible à la chaleur. Commencez légèrement, avancez lentement, et demandez au client de vous dire quand c’est sensible."
+          ],
+          "picture": "Éplucher un oignon, couche après couche, mais avec le couvercle sur la casserole pour que personne ne pleure.",
+          "memoryAid": {
+            "title": "La pulpe pour les bosses, le dos de la main pour la chaleur",
+            "text": "La pulpe des doigts sent la texture et les bosses. Le dos de la main sent la chaleur."
+          },
+          "onTheCouch": "Si un client est sensible directement sur l’os après une blessure, orientez. Les médecins considèrent la sensibilité osseuse comme une raison de vérifier une fracture.",
+          "simpler": "Repérez d’abord les os, car ils vous disent où vous êtes. Utilisez la pulpe des doigts pour sentir la texture et les bosses, et le dos de la main pour la chaleur. Commencez légèrement et allez lentement."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m23-q1-1",
+          "prompt": "Pourquoi palpez-vous d’abord le côté sain ?",
+          "options": [
+            "C’est plus rapide",
+            "Cela vous donne une référence pour comparer avec le côté douloureux",
+            "Cela réchauffe le côté douloureux",
+            "Cela prouve quel muscle est blessé"
+          ],
+          "explanation": "Le corps du client est la meilleure référence. Ce n’est pas plus rapide, cela ne réchauffe pas l’autre côté, et la palpation seule ne prouve pas quel muscle est blessé."
+        },
+        {
+          "id": "m23-q1-2",
+          "prompt": "Quelle partie de la main convient le mieux pour juger la température ?",
+          "options": [
+            "Les articulations des doigts",
+            "Le bout des doigts",
+            "Le dos de la main",
+            "Le talon de la main"
+          ],
+          "explanation": "La peau du dos de la main est plus fine, donc elle sent la chaleur le mieux. Le bout des doigts est la réponse tentante, mais il convient surtout à la texture, au gonflement et aux bosses."
+        },
+        {
+          "id": "m23-q1-3",
+          "prompt": "Quel est le bon ordre pour évaluer une zone par la palpation ?",
+          "options": [
+            "Toucher, comparer, noter",
+            "Diagnostiquer, toucher, traiter",
+            "Traiter, toucher, noter",
+            "Noter, deviner, comparer"
+          ],
+          "explanation": "Toucher, comparer, noter. Le diagnostic ne fait pas partie de la palpation, et vous notez les faits plutôt que de deviner."
+        },
+        {
+          "id": "m23-q1-4",
+          "prompt": "Qu’a trouvé une revue de 2021 sur la palpation du bas du dos ?",
+          "options": [
+            "Les examinateurs sont toujours d’accord",
+            "L’accord entre les examinateurs varie beaucoup",
+            "Elle peut remplacer l’anamnèse du client",
+            "Elle est dangereuse"
+          ],
+          "explanation": "La revue a montré que la fiabilité varie beaucoup. Cela ne rend pas la palpation dangereuse ni inutile, mais cela signifie qu’il ne faut pas s’y fier seule."
+        }
+      ]
+    },
+    {
+      "id": "m23-l2-nerve-tension",
+      "title": "Tests de tension nerveuse : l’élévation de jambe tendue et le test d’affaissement",
+      "sections": [
+        {
+          "id": "m23-l2-what",
+          "heading": "Tendre le fil",
+          "paragraphs": [
+            "Le **nerf sciatique** descend de la partie basse du dos jusqu’à la jambe, donc mobiliser la colonne et la jambe peut le mettre en tension. Les tests qui font cela s’appellent les **tests de tension nerveuse**, ou tests neuraux.",
+            "Dans l’**élévation de jambe tendue (ELJT)**, le client est allongé sur le dos et vous soulevez la jambe en gardant le genou tendu. Dans le **test d’affaissement (slump)**, le client est assis, affaisse la colonne, rentre le menton vers la poitrine, puis tend un genou."
+          ],
+          "picture": "Un tuyau d’arrosage avec un coude. Tirez sur l’extrémité éloignée, et vous sentez la tension remonter jusqu’au robinet.",
+          "memoryAid": {
+            "title": "Lever et affaisser",
+            "text": "L’ELJT lève la jambe allongé. Le test d’affaissement arrondit le dos assis. Les deux mettent en tension le même long nerf."
+          },
+          "onTheCouch": "Allez doucement et arrêtez dès que les symptômes habituels du client apparaissent. Un test qui réveille sa douleur habituelle dans la jambe est un indice, pas un diagnostic.",
+          "simpler": "Certains tests mettent en tension le nerf qui descend dans la jambe. Vous soulevez la jambe tendue, le client étant allongé (élévation de jambe tendue), ou le client affaisse le dos et tend un genou, assis (test d’affaissement)."
+        },
+        {
+          "id": "m23-l2-reading",
+          "heading": "Lire un résultat positif",
+          "paragraphs": [
+            "Un test est considéré comme **positif** quand il réveille les symptômes habituels du client, qu’il est nettement différent de l’autre jambe, et que le mouvement d’une articulation plus éloignée, comme le cou ou la cheville, le modifie. Un étirement à l’arrière des deux cuisses ne suffit pas.",
+            "L’élévation de jambe tendue détecte la plupart des hernies discales qui comprimeraient un nerf, mais elle est souvent positive pour d’autres raisons aussi. Une revue Cochrane a montré que la plupart de ces tests sont peu performants seuls, donc utilisez-les avec le récit du client."
+          ],
+          "picture": "Un feu tricolore. Vert : aucun symptôme. Orange : symptômes à un certain point. Rouge : signes nouveaux ou graves, qui vous arrêtent immédiatement.",
+          "memoryAid": {
+            "title": "Habituelle, d’un côté, qui bouge",
+            "text": "Ma douleur habituelle, d’un seul côté, et elle change quand une articulation éloignée bouge."
+          },
+          "onTheCouch": "Notez l’angle, ou le point du mouvement, où les symptômes ont commencé. Vous pourrez ainsi comparer lors de la séance suivante.",
+          "simpler": "Un test positif réveille les symptômes habituels du client, est différent de l’autre jambe, et change quand vous mobilisez le cou ou la cheville. C’est un indice, pas une preuve."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m23-q2-1",
+          "prompt": "Dans une élévation de jambe tendue, quelle structure est volontairement mise en tension ?",
+          "options": [
+            "Le biceps du bras",
+            "Le nerf sciatique",
+            "La peau de la plante",
+            "La rotule"
+          ],
+          "explanation": "Le test met en tension le nerf sciatique et ses racines. Les ischio-jambiers s’étirent aussi, c’est pourquoi une simple tension à l’arrière de la cuisse ne compte pas comme positive."
+        },
+        {
+          "id": "m23-q2-2",
+          "prompt": "Qu’est-ce qui rend un test de tension nerveuse positif ?",
+          "options": [
+            "Un étirement à l’arrière des deux cuisses",
+            "Les symptômes habituels du client, différents de l’autre jambe",
+            "La jambe qui monte très haut",
+            "N’importe quel inconfort"
+          ],
+          "explanation": "Le test doit réveiller les symptômes habituels du client et différer de l’autre côté. Un étirement à l’arrière des deux cuisses est normal, et un simple inconfort ne suffit pas."
+        },
+        {
+          "id": "m23-q2-3",
+          "prompt": "Un client qui a mal à la jambe signale un engourdissement nouveau autour des fesses et des difficultés à uriner. Que faites-vous ?",
+          "options": [
+            "Faire d’abord le test d’affaissement",
+            "Arrêter, et l’envoyer aux urgences ou appeler le 999",
+            "Masser doucement et faire le point la semaine prochaine",
+            "Lui conseiller de voir son médecin traitant dans un mois"
+          ],
+          "explanation": "Ce sont des signes d’urgence d’une compression des nerfs à la base de la colonne. Tester, masser ou attendre un rendez-vous retarderait les soins hospitaliers."
+        },
+        {
+          "id": "m23-q2-4",
+          "prompt": "L’élévation de jambe tendue est positive. Qu’est-ce que cela prouve ?",
+          "options": [
+            "Le client a une hernie discale",
+            "Rien à lui seul, mais c’est un indice utile",
+            "Le client a besoin d’une opération",
+            "Les ischio-jambiers sont déchirés"
+          ],
+          "explanation": "Le test est souvent positif pour des raisons autres qu’une hernie discale, c’est donc un indice à ajouter à l’anamnèse. Il ne peut pas confirmer une hernie, une déchirure ou la nécessité d’une opération."
+        }
+      ]
+    },
+    {
+      "id": "m23-l3-muscle-joint-tests",
+      "title": "Tests musculaires et articulaires : résisté, actif et passif",
+      "sections": [
+        {
+          "id": "m23-l3-resisted",
+          "heading": "Tester un muscle contre votre main",
+          "paragraphs": [
+            "Un **test résisté** demande au client de pousser contre votre main pendant que vous restez immobile. Le muscle travaille, mais l’articulation ne bouge pas. Notez toute douleur ou faiblesse, et comparez les deux côtés.",
+            "Le coude du tennisman en est un bon exemple. Le client tend le poignet contre une résistance, et une douleur à l’extérieur du coude suggère que les tendons des extenseurs du poignet sont en souffrance."
+          ],
+          "picture": "Un bras de fer avec un ami très poli, qui promet d’arrêter dès que ça fait mal.",
+          "memoryAid": {
+            "title": "Pousser, tenir, comparer",
+            "text": "Le client pousse, vous tenez immobile, puis vous comparez les deux côtés."
+          },
+          "onTheCouch": "Le médecin James Cyriax enseignait qu’une douleur au test résisté désigne un muscle ou un tendon. Une étude de 1996 sur les ischio-jambiers douloureux a remis en question la précision de cette idée, donc considérez-la comme une piste.",
+          "simpler": "Dans un test résisté, le client pousse contre votre main pendant que vous restez immobile. Une douleur ou une faiblesse est un indice qu’un muscle ou un tendon est concerné."
+        },
+        {
+          "id": "m23-l3-joint",
+          "heading": "Mobiliser l’articulation pour le client",
+          "paragraphs": [
+            "Dans un **test actif**, le client bouge l’articulation. Dans un **test passif**, il se détend et vous la mobilisez pour lui. Comparer les deux vous apprend beaucoup.",
+            "Si le client ne peut pas lever le bras, mais que vous pouvez le lever pour lui, l’articulation elle-même a l’amplitude. Si aucun de vous deux ne peut le mouvoir loin, l’articulation est raide. L’épaule gelée limite à la fois le mouvement actif et le mouvement passif."
+          ],
+          "picture": "Ouvrir doucement une porte raide, en sentant où elle accroche et où elle s’arrête.",
+          "memoryAid": {
+            "title": "Ils bougent, vous bougez",
+            "text": "Ils le bougent : actif. Vous le bougez : passif. Comparez les deux."
+          },
+          "onTheCouch": "Notez jusqu’où l’articulation est allée, ce qui l’a arrêtée, et ce que l’on sent à cet arrêt. Les thérapeutes appellent cette sensation de fin de course la **fin de course perçue** (end feel).",
+          "simpler": "D’abord, le client bouge l’articulation, puis il se détend et vous la mobilisez. Si vous pouvez aller plus loin qu’il ne le peut, ce n’est pas l’articulation qui l’arrête. Si aucun de vous deux ne peut, l’articulation est raide."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m23-q3-1",
+          "prompt": "Dans un test résisté, que faites-vous de votre main ?",
+          "options": [
+            "Céder tout de suite",
+            "Rester immobile, pour que le client pousse contre vous",
+            "Retirer le membre",
+            "Pousser plus fort que le client"
+          ],
+          "explanation": "Restez immobile, pour que le muscle travaille sans que l’articulation bouge. Céder ou se retirer supprime le test, et dépasser le client surcharge trop le tissu."
+        },
+        {
+          "id": "m23-q3-2",
+          "prompt": "Dans l’approche de Cyriax, une douleur au test résisté oriente vers :",
+          "options": [
+            "Le muscle ou le tendon",
+            "La peau",
+            "L’os",
+            "L’autre côté du corps"
+          ],
+          "explanation": "Cyriax reliait le test résisté au muscle et au tendon, car le muscle travaille pendant que l’articulation reste immobile. Des recherches ultérieures ont mis en doute sa précision, c’est donc une piste et non une preuve."
+        },
+        {
+          "id": "m23-q3-3",
+          "prompt": "Pourquoi utiliser la même méthode à chaque séance ?",
+          "options": [
+            "C’est plus rapide",
+            "Les changements sont alors plus probablement réels, et non dus à votre pression",
+            "Le client ne le remarquera pas",
+            "Cela supprime le besoin de notes"
+          ],
+          "explanation": "Une méthode constante rend la comparaison juste. La rapidité n’est pas le but, et vous avez encore besoin de notes pour comparer."
+        },
+        {
+          "id": "m23-q3-4",
+          "prompt": "Un client ne peut pas lever le bras, et vous ne pouvez pas le lever non plus à sa place. Qu’est-ce qui correspond le mieux ?",
+          "options": [
+            "Seulement un muscle faible",
+            "Une articulation raide, comme dans l’épaule gelée",
+            "Une épaule normale",
+            "Le coude du tennisman"
+          ],
+          "explanation": "Le mouvement actif et le mouvement passif sont tous deux limités, ce qui correspond à une articulation raide. Si le muscle était seulement faible, vous pourriez encore lever le bras pour lui."
+        }
+      ]
+    }
+  ]
 }
