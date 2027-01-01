@@ -62,7 +62,7 @@ export default function AppHeader({ appName, logoSrc, homeHref = '/', tabs = [],
           {tip && (
             <div className="kit-menu-tip">
               <a href={tip.href} target="_blank" rel="noopener" data-placement="menu" onClick={() => { close(); tip.onClick?.(); }}>
-                <span aria-hidden="true">☕</span><span>Leave a £3 tip</span><span aria-hidden="true">↗</span><span className="kit-sr-only"> (opens Ko-fi in a new tab)</span>
+                <span aria-hidden="true">☕</span><span>Free, no ads. Leave a £3 tip</span><span aria-hidden="true">↗</span><span className="kit-sr-only"> (opens Ko-fi in a new tab)</span>
               </a>
             </div>
           )}

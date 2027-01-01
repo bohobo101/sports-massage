@@ -120,7 +120,7 @@ export const WORDING = {
   footer: 'Leave a £3 tip to help Becks cover the running costs and keep this app free for everyone.',
   footerLink: 'Leave a £3 tip',
   /** Pill under the first intro text. */
-  pillLink: 'Leave a £3 tip',
+  pillLink: 'Free, no ads. Leave a £3 tip',
   /** Timed card. */
   heading: 'I hope you’re finding this app useful',
   cardBody: 'Hey there, I’m Becks. This app is free with no ads, so if you like it, a £3 tip helps Becks cover the running costs.',
@@ -147,7 +147,7 @@ export const WORDING_FR = {
   footerHeading: 'Faites une bonne action et laissez un pourboire',
   footer: 'Aidez Becks à garder cette appli gratuite pour tout le monde en laissant un pourboire.',
   footerLink: 'Laisser un pourboire',
-  pillLink: 'Laisser un pourboire',
+  pillLink: 'Gratuit, sans publicité. Laisser un pourboire',
   newTab: ' (ouvre Ko-fi dans un nouvel onglet)',
 } as const;
 
