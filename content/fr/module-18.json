@@ -45,7 +45,7 @@
             "Les symptômes",
             "Le subjectif",
             "Le sport",
-            "L’étirement"
+            "La séance"
           ],
           "explanation": "Subjectif : ce que dit le client. « Symptômes » est tentant, car le client décrit bien ses symptômes, mais le S désigne tout son récit. Sport et étirement ne font pas partie du SOAP."
         },
@@ -119,7 +119,7 @@
             "text": "Actif et passif font mal dans le même sens : pensez ligament ou capsule. Actif dans un sens, passif dans l’autre : pensez muscle. La douleur au test résisté : encore le muscle."
           },
           "onTheCouch": "Si la flexion du genou résistée fait mal à l’ischio-jambier, et que l’élévation passive de la jambe tendue fait mal aussi, le schéma désigne le muscle ischio-jambier. Si le schéma ne correspond pas, ou si le client souffre beaucoup, orientez.",
-          "simpler": "Une douleur au test résisté suggère un muscle ou un tendon. Une douleur actif et passif dans le même sens suggère un ligament ou une capsule. Ces schémas sont un guide, pas une preuve."
+          "simpler": "Une douleur au test résisté suggère un muscle ou un tendon. Une douleur à l’actif et au passif dans le même sens suggère un ligament ou une capsule. Ces schémas sont un guide, pas une preuve."
         }
       ],
       "questions": [
@@ -184,7 +184,7 @@
           "picture": "Un juge de touche de football qui lève un drapeau rouge. Pour un petit drapeau, l’arbitre regarde de plus près. Pour un gros drapeau, le coup de sifflet retentit et le match s’arrête, même si c’est le seul drapeau levé.",
           "memoryAid": {
             "title": "Les gros drapeaux arrêtent le match",
-            "text": "Certains signaux arrêtent le match à eux seuls : selle engourdie, changements nouveaux de la vessie ou des intestins, suspicion de TVP. Douleur dorsale avec antécédent de cancer : médecin traitant avant tout traitement. Autres signaux : posez davantage de questions, et orientez en cas de doute."
+            "text": "Certains signaux arrêtent le match à eux seuls : zone de la selle engourdie (fesses, organes génitaux), changements nouveaux de la vessie ou des intestins, suspicion de TVP. Douleur dorsale avec antécédent de cancer : médecin traitant avant tout traitement. Autres signaux : posez davantage de questions, et orientez en cas de doute."
           },
           "onTheCouch": "Un client de plus de 50 ans qui a mal au dos, signale une perte de poids sans raison et a eu un cancer par le passé, doit voir son médecin traitant avant que vous ne le traitiez. Vous ne posez pas de diagnostic : vous remarquez et vous orientez.",
           "simpler": "Les signaux d’alerte sont des signes de quelque chose de grave, comme des antécédents de cancer, une perte de poids inexpliquée ou de la fièvre. Certains signifient arrêter et orienter même seuls. Pour les autres, posez davantage de questions, et orientez en cas de doute."
@@ -199,7 +199,7 @@
           ],
           "picture": "Une queue de cheval (cauda equina signifie « queue de cheval » en latin) enroulée autour d’une selle. Et un seul mollet gonflé, rouge et chaud, qui brille comme un voyant d’alerte.",
           "memoryAid": {
-            "title": "Selle, vessie, jambes : urgences maintenant. Mollet chaud : on ne touche pas",
+            "title": "Zone de la selle, vessie, jambes : urgences maintenant. Mollet chaud : on ne touche pas",
             "text": "Selle engourdie, changements de la vessie ou des intestins, ou jambes faibles : aux urgences maintenant. Un seul mollet chaud, gonflé et douloureux : ne touchez pas, faites-le examiner d’urgence."
           },
           "onTheCouch": "Si un client qui a mal au dos mentionne un engourdissement autour des fesses ou des difficultés à uriner, arrêtez-vous et dites-lui d’aller aux urgences aujourd’hui. Si un mollet est chaud, gonflé et douloureux, ne le massez pas : envoyez-le consulter rapidement.",
@@ -216,7 +216,7 @@
             "Ils ne comptent pas pour les thérapeutes du massage",
             "Seuls les médecins doivent les connaître"
           ],
-          "explanation": "Les gros drapeaux arrêtent le match : une selle engourdie, des changements de la vessie ou des intestins, ou une TVP suspectée suffisent seuls. Pour les autres, posez davantage de questions et orientez en cas de doute. Un signal ne prouve pas une maladie, et les thérapeutes du massage sont souvent les premiers à les remarquer."
+          "explanation": "Les gros drapeaux arrêtent le match : une zone de la selle engourdie (fesses, organes génitaux), des changements de la vessie ou des intestins, ou une TVP suspectée suffisent seuls. Pour les autres, posez davantage de questions et orientez en cas de doute. Un signal ne prouve pas une maladie, et les thérapeutes du massage sont souvent les premiers à les remarquer."
         },
         {
           "id": "m18-q3-2",

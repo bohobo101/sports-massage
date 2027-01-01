@@ -12,13 +12,13 @@
             "**Volontaire** : la décision appartient au client, sans pression de votre part, de ses amis ou de sa famille. **Éclairé** : il sait ce que le traitement implique, y compris ses bénéfices et ses risques. **Capacité** : il peut comprendre les informations et s’en servir pour décider.",
             "Un adulte capable peut refuser un traitement, et cette décision doit être respectée."
           ],
-          "picture": "Un tabouret à trois pieds, étiquetés Volontaire, Éclairé et Capacité. Retirez un pied, et le tabouret, et votre consentement, tombe.",
+          "picture": "Un tabouret à trois pieds, étiquetés Volontaire, Éclairé et Capacité. Retirez un pied, et le tabouret, et votre consentement, tombent.",
           "memoryAid": {
             "title": "Le tabouret VEC",
             "text": "Volontaire, Éclairé, Capacité. Les trois pieds, sinon le consentement tombe."
           },
           "onTheCouch": "Expliquez ce que vous comptez faire et pourquoi, mentionnez les effets possibles après la séance, et demandez « Vous êtes d’accord ? » avant de commencer. Vérifiez à nouveau avant de travailler une nouvelle zone, et arrêtez si le client vous le demande.",
-          "simpler": "Le consentement est valable quand il est volontaire (c’est son choix), éclairé (il sait ce que cela implique, y compris les risques) et qu’il a la capacité (il peut comprendre et décider)."
+          "simpler": "Le consentement est valable quand il est volontaire (c’est son choix), éclairé (il sait ce que cela implique, y compris les risques) et que le client a la capacité de comprendre et de décider."
         },
         {
           "id": "m21-l1-records",
@@ -175,16 +175,16 @@
       "sections": [
         {
           "id": "m21-l3-code",
-          "heading": "Codes de déontologie et votre champ d’action",
+          "heading": "Codes de déontologie et votre champ de compétences",
           "paragraphs": [
             "Au Royaume-Uni, le **Complementary and Natural Healthcare Council** (**CNHC**) est l’organisme de régulation volontaire de nombreuses thérapies complémentaires. Les praticiens qui rejoignent son registre doivent accepter de suivre son **code de conduite**, d’éthique et de pratique.",
             "Ce code couvre le respect de la dignité, de l’individualité et de la vie privée des clients, la confidentialité des informations, et l’obtention du consentement avant de les partager. C’est aussi la référence utilisée en cas de plainte.",
-            "Faire preuve de professionnalisme, c’est aussi connaître votre **champ d’action** : les limites de ce pour quoi vous êtes formé. Les thérapeutes en massage sportif ne posent pas de diagnostic médical. Quand quelque chose dépasse votre champ, orientez."
+            "Faire preuve de professionnalisme, c’est aussi connaître votre **champ de compétences** : les limites de ce pour quoi vous êtes formé. Les thérapeutes en massage sportif ne posent pas de diagnostic médical. Quand quelque chose dépasse votre champ, orientez."
           ],
-          "picture": "Un thérapeute en massage sportif avec une grande carte de son « champ d’action », et un poteau indicateur au bord qui montre « médecin traitant », « kinésithérapeute » et « urgences ».",
+          "picture": "Un thérapeute en massage sportif avec une grande carte de son « champ de compétences », et un poteau indicateur au bord qui montre « médecin traitant », « kinésithérapeute » et « urgences ».",
           "memoryAid": {
             "title": "Connaissez votre carte, suivez les panneaux",
-            "text": "Restez dans votre champ d’action. Au bord de votre carte, suivez les panneaux : médecin traitant, kinésithérapeute ou urgences."
+            "text": "Restez dans votre champ de compétences. Au bord de votre carte, suivez les panneaux : médecin traitant, kinésithérapeute ou urgences."
           },
           "onTheCouch": "Si un client vous demande « Est-ce un cartilage déchiré ? », vous pouvez expliquer ce que vous avez constaté, et lui conseiller de voir un kinésithérapeute ou un médecin pour un diagnostic, plutôt que de deviner.",
           "simpler": "Suivez un code professionnel (comme celui du CNHC), gardez les informations des clients confidentielles, et orientez tout ce qui dépasse votre formation."
@@ -227,7 +227,7 @@
             "Dire que ce n’est rien",
             "Refuser d’en parler"
           ],
-          "explanation": "Restez dans votre champ d’action : partagez vos constatations et suivez les panneaux. Deviner ou minimiser dépasse votre formation, et refuser d’en parler laisse le client sans aide."
+          "explanation": "Restez dans votre champ de compétences : partagez vos constatations et suivez les panneaux. Deviner ou minimiser dépasse votre formation, et refuser d’en parler laisse le client sans aide."
         },
         {
           "id": "m21-q3-3",

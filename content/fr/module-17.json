@@ -12,7 +12,7 @@
             "Le NHS indique que les élongations sont les plus fréquentes au pied, à la jambe et au dos. Les entorses sont les plus fréquentes aux poignets, aux chevilles, aux pouces et aux genoux.",
             "Les deux peuvent provoquer une douleur, une sensibilité, une faiblesse, un gonflement ou un bleu, une difficulté à utiliser la zone, ainsi qu’une crampe ou un spasme musculaire. Comme les symptômes se recouvrent beaucoup, l’endroit où ça fait mal et la façon dont c’est arrivé sont vos meilleurs indices."
           ],
-          "picture": "Une corde de tir à la corde (élongation : les muscles tirent) à côté d’une gonde de porte tordue (entorse : l’articulation est arrachée).",
+          "picture": "Une corde de tir à la corde (élongation : les muscles tirent) à côté d’un gond de porte tordu (entorse : l’articulation est arrachée).",
           "memoryAid": {
             "title": "Élongation : le muscle tiré, entorse : la charnière tordue",
             "text": "Élongation : le muscle a été tiré trop loin. Entorse : l’articulation a été tordue, et son ligament a cédé. On élonge un muscle, on entorse une articulation."
@@ -114,8 +114,8 @@
           ],
           "picture": "Un footballeur qui atterrit sur un pied pointé, qui bascule sur son bord extérieur. Une petite corde LTFA, à l’avant de l’os de la cheville, lâche en premier en criant : « Toujours moi ! »",
           "memoryAid": {
-            "title": "LTFA : Lâche Toujours En Premier",
-            "text": "Dans une cheville retournée, le LTFA lâche presque toujours en premier, et c’est le ligament de la cheville le plus souvent blessé. Si le retournement est plus grave, les dégâts remontent : talofibulaire antérieur, puis calcanéofibulaire, puis talofibulaire postérieur."
+            "title": "LTFA : Lâche Toujours, Fréquemment Abîmé",
+            "text": "Dans une cheville retournée, le LTFA lâche presque toujours en premier, et c’est le ligament de la cheville le plus souvent blessé. Si le retournement est plus grave, les dégâts progressent vers l’arrière : talofibulaire antérieur, puis calcanéofibulaire, puis talofibulaire postérieur."
           },
           "onTheCouch": "Pour une cheville retournée, palpez doucement juste devant et sous la malléole latérale (la bosse osseuse à l’extérieur) pour voir où le client est sensible. Si la blessure est récente, chaude et gonflée, suivez PEACE, vu au module 16. Le NHS indique de consulter si le client ne peut pas poser du tout le pied au sol.",
           "simpler": "Une cheville retournée survient quand un pied pointé se tourne vers l’intérieur. Le LTFA, à l’avant de la malléole externe, est blessé en premier et le plus souvent."
@@ -450,7 +450,7 @@
             "Elle évolue en stades. D’abord elle est surtout douloureuse (le stade de gel), puis surtout raide (le stade gelé), puis le mouvement revient lentement (le dégel). La plupart des gens s’améliorent en 6 à 18 mois, même si le dégel peut durer jusqu’à 2 ans.",
             "Elle est la plus fréquente entre 40 et 70 ans, plus fréquente chez les femmes, et liée au diabète. La douleur est souvent pire la nuit. Les mouvements que fait le client, comme ceux que vous lui faites, sont réduits."
           ],
-          "picture": "Une épaule qui traverse les saisons : le gel (ouf, ça pince de froid), le gelé (glace compacte, impossible de bouger), le dégel (qui coule lentement, et la vie revient).",
+          "picture": "Une épaule qui traverse les saisons : le gel (aïe, ça pince de froid), le gelé (glace compacte, impossible de bouger), le dégel (qui coule lentement, et la vie revient).",
           "memoryAid": {
             "title": "Gel, gelé, dégel",
             "text": "D’abord ça fait mal, puis c’est bloqué, puis ça va lentement mieux. Comme un étang en hiver."
@@ -463,7 +463,7 @@
           "heading": "Commotion cérébrale",
           "paragraphs": [
             "La **commotion cérébrale** est une lésion du cerveau causée par un coup à la tête ou au corps. Les recommandations britanniques pour le sport amateur la résument ainsi : « Dans le doute, on le sort du jeu. »",
-            "Toute personne susceptible d’avoir une commotion doit sortir du jeu tout de suite. Personne ne doit reprendre le sport dans les 24 heures qui suivent une commotion suspectée, et elle doit appeler le NHS 111 dans les 24 heures. Un retour progressif au travail, à l’école et au sport est conseillé.",
+            "Toute personne susceptible d’avoir une commotion doit sortir du jeu tout de suite. Il ne faut pas reprendre le sport dans les 24 heures qui suivent une commotion suspectée, et la personne concernée doit appeler le NHS 111 dans ce délai. Un retour progressif au travail, à l’école et au sport est conseillé.",
             "Appelez le 999 si la personne a perdu connaissance et ne s’est pas réveillée, n’arrive pas à rester éveillée, a une crise d’épilepsie, a des difficultés à marcher, à garder l’équilibre, à comprendre ou à parler, ou si son comportement a changé. Le NHS indique de ne pas pratiquer de sport de contact pendant au moins 3 semaines après un traumatisme crânien."
           ],
           "picture": "Un arbitre qui brandit une grande pancarte : « Dans le doute, on le sort du jeu », pendant que le joueur est assis sur le banc avec une glace à l’eau.",

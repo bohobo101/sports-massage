@@ -24,7 +24,7 @@
           "id": "m20-l1-smart",
           "heading": "Rendre les objectifs SMART",
           "paragraphs": [
-            "Une façon courante de formuler un objectif est la méthode **SMART** : Spécifique, Mesurable, Atteignable, Réaliste et Temporellement défini (Time-bound).",
+            "Une façon courante de formuler un objectif est la méthode **SMART** : Spécifique, Mesurable, Atteignable, Réaliste (pertinent pour le client) et Temporel (limité dans le temps).",
             "Une méthode pratique construit un objectif en quatre parties au maximum : l’activité, le soutien nécessaire, une mesure de la performance, et le délai pour y parvenir.",
             "« Se sentir mieux » est un souhait. « Courir 5 km sans douleur au mollet d’ici 6 semaines » est un objectif SMART."
           ],
@@ -76,11 +76,11 @@
           "prompt": "Dans les notes SOAP, où l’objectif du client trouve-t-il le mieux sa place ?",
           "options": [
             "Dans le subjectif seulement",
-            "Dans l’objectif",
+            "Dans la partie Objectif",
             "Dans le plan",
             "Il ne doit pas être écrit"
           ],
-          "explanation": "Le plan décrit ce qui se passe ensuite et ce que vous visez. L’objectif peut venir de ce que dit le client (subjectif), mais il appartient au plan. L’objectif sert à vos constatations."
+          "explanation": "Le plan décrit ce qui se passe ensuite et ce que vous visez. L’objectif peut venir de ce que dit le client (subjectif), mais il appartient au plan. La partie Objectif sert à vos constatations."
         }
       ]
     },
@@ -209,7 +209,7 @@
       "questions": [
         {
           "id": "m20-q3-1",
-          "prompt": "Un client s’est élongé le mollet hier. Qu’est-ce qui convient le mieux ?",
+          "prompt": "Un client s’est fait une élongation au mollet hier. Qu’est-ce qui convient le mieux ?",
           "options": [
             "Un travail profond directement sur l’élongation",
             "PEACE, pas de travail profond sur la zone, et vous pouvez travailler ailleurs",

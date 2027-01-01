@@ -10,12 +10,12 @@
           "paragraphs": [
             "Le **massage classique (suédois)** utilise cinq gestes principaux : l’**effleurage**, le **pétrissage**, la **friction**, le **tapotement** et la **vibration**.",
             "L’effleurage est un mouvement de glissement et de caresse sur la peau, en général vers le cœur. Il n’essaie pas de déplacer le muscle sous-jacent. C’est le geste que vous utilisez le plus, surtout pour ouvrir et clore une séance. Vous pouvez utiliser la paume, un poing souple ou le dos des doigts.",
-            "Le pétrissage est un pétrissage au sens propre : vous comprimez, soulevez et relâchez le tissu mou. Les variantes incluent le pressage, le soulèvement, le roulement et l’essorage. Utilisez-le quand vous voulez un effet plus profond que l’effleurage."
+            "Le pétrissage travaille le muscle comme une pâte : vous comprimez, soulevez et relâchez le tissu mou. Les variantes incluent le pressage, le soulèvement, le roulement et l’essorage. Utilisez-le quand vous voulez un effet plus profond que l’effleurage."
           ],
           "picture": "Effleurage : lisser une nappe avec des mains à plat. Pétrissage : pétrir une grosse boule de pâte à pain, en la pressant, en la soulevant et en la roulant.",
           "memoryAid": {
             "title": "L’effleurage glisse, le pétrissage pétrit",
-            "text": "Les noms sont français. Effleurer veut dire frôler légèrement, donc l’effleurage glisse sur la surface. Pétrir veut dire travailler la pâte, donc le pétrissage est le geste de la pâte à pain."
+            "text": "Les noms disent tout. Effleurer veut dire frôler légèrement, donc l’effleurage glisse sur la surface. Pétrir veut dire travailler la pâte, donc le pétrissage est le geste de la pâte à pain."
           },
           "onTheCouch": "Commencez un massage avant l’effort ou de récupération par de longs effleurages vers le cœur, le long de la jambe, pour réchauffer la zone et détendre le client, puis passez au pétrissage sur le mollet et les quadriceps.",
           "simpler": "L’effleurage est un glissement doux, en général vers le cœur. Le pétrissage consiste à presser, soulever et relâcher le muscle."
@@ -90,7 +90,7 @@
       "sections": [
         {
           "id": "m19-l2-four-ways",
-          "heading": "Quatre façons possibles d’agir du massage",
+          "heading": "Quatre façons dont le massage pourrait agir",
           "paragraphs": [
             "Une revue bien connue de Weerapong, Hume et Kolt a classé les effets proposés du massage en quatre groupes.",
             "**Biomécanique** : la pression pourrait rendre le muscle plus souple (moins raide), ce qui augmente l’**amplitude de mouvement**.",
@@ -326,7 +326,7 @@
             "Le contracter-relâcher",
             "Le tapotement"
           ],
-          "explanation": "Le MFR est le lent : faible charge, longtemps. Le STR est tentant parce qu’il étire aussi, mais il utilise un blocage. Le contracter-relâcher utilise une poussée du client, et le tapotement est un tapotement rapide."
+          "explanation": "Le MFR est le lent : faible charge, longtemps. Le STR est tentant parce qu’il étire aussi, mais il utilise un blocage. Le contracter-relâcher utilise une poussée du client, et le tapotement est une percussion rapide."
         },
         {
           "id": "m19-q4-4",
