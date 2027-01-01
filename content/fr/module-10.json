@@ -9,13 +9,13 @@
           "heading": "Trois couches, de haut en bas",
           "paragraphs": [
             "La peau est la première chose que touchent vos mains à chaque client, alors faisons connaissance. Elle a deux couches : l’**épiderme** en surface et le **derme** en dessous. Sous elles se trouve l’**hypoderme**, qui ne fait pas strictement partie de la peau, mais qui s’enseigne toujours avec elle.",
-            "« Épi » veut dire sur, donc l’épiderme se trouve sur le derme. « Hypo » veut dire sous, donc l’hypoderme se trouve sous l’épiderme. Le derme est la garniture du sandwich.",
+            "« Épi » veut dire sur, donc l’épiderme se trouve sur le derme. « Hypo » veut dire sous, donc l’hypoderme se trouve sous le derme. Le derme est la garniture du sandwich.",
             "L’hypoderme (aussi appelé **couche sous-cutanée**) est un tissu conjonctif lâche et de la graisse. Il relie la peau au **fascia** qui entoure vos muscles et vos os, il stocke la graisse, vous garde au chaud et amortit ce qui se trouve dessous."
           ],
-          "picture": "Un gâteau Victoria. Le glaçage fin au-dessus est l’épiderme. L’éponge épaisse et élastique est le derme. La couche molle de confiture et de crème en dessous, qui retient le tout dans l’assiette, est l’hypoderme.",
+          "picture": "Un gâteau Victoria. Le glaçage fin au-dessus est l’épiderme. La génoise épaisse et élastique est le derme. La couche molle de confiture et de crème en dessous, qui retient le tout dans l’assiette, est l’hypoderme.",
           "memoryAid": {
             "title": "Épi dessus, hypo dessous",
-            "text": "Épi veut dire sur, hypo veut dire sous, le derme est la garniture. Comme une hypodermique : elle passe sous la peau."
+            "text": "Épi veut dire sur, hypo veut dire sous, le derme est la garniture. Comme une aiguille hypodermique : elle passe sous la peau."
           },
           "onTheCouch": "Quand vous faites glisser de l’huile sur le dos d’un client, vous vous déplacez sur l’épiderme, mais la pression descend à travers le derme et l’hypoderme moelleux avant d’atteindre le muscle. Un client qui a plus d’hypoderme a plus de rembourrage entre vos mains et ses muscles.",
           "simpler": "La peau a une fine couche supérieure (l’épiderme) et une couche plus épaisse en dessous (le derme). Sous la peau se trouve l’hypoderme : de la graisse et du tissu lâche qui relie la peau aux muscles situés dessous."
@@ -42,7 +42,7 @@
           "heading": "Le derme : la couche très active",
           "paragraphs": [
             "Le derme est là où tout se passe. Il compte deux couches.",
-            "La **couche papillaire**, juste sous l’épiderme, est un tissu conjonctif lâche qui contient de petits vaisseaux sanguins, des capillaires lymphatiques, des fibres nerveuses et des récepteurs du toucher appelés **corpuscules de Meissner**. Elle pousse de petites saillies (les **papilles dermiques**) vers l’épiderme.",
+            "La **couche papillaire**, juste sous le derme, est un tissu conjonctif lâche qui contient de petits vaisseaux sanguins, des capillaires lymphatiques, des fibres nerveuses et des récepteurs du toucher appelés **corpuscules de Meissner**. Elle pousse de petites saillies (les **papilles dermiques**) vers l’épiderme.",
             "La **couche réticulaire**, plus profonde et beaucoup plus épaisse, est un tissu conjonctif dense et irrégulier. Son **collagène** donne sa solidité à la peau, et son **élastine** lui permet de s’étirer et de revenir en place. Elle est bien irriguée en vaisseaux sanguins et en nerfs."
           ],
           "picture": "Un matelas. La couche papillaire est le surmatelas moelleux, plein de fils (nerfs) et de petits tuyaux (vaisseaux). La couche réticulaire est la base ferme à ressorts en dessous : le collagène est le tissu résistant, l’élastine est les ressorts.",
@@ -75,7 +75,7 @@
             "Le derme réticulaire",
             "L’hypoderme"
           ],
-          "explanation": "La couche basale, l’étage du bas de l’escalator. La couche cornée est tout en haut, là où les cellules sont déjà mortes. Le derme réticulaire et l’hypoderme se trouvent sous l’épiderme, ils ne fabriquent donc pas les cellules de l’épiderme."
+          "explanation": "La couche basale, l’étage du bas de l’escalator. La couche cornée est tout en haut, là où les cellules sont déjà mortes. Le derme réticulaire et l’hypoderme se trouvent sous le derme, ils ne fabriquent donc pas les cellules de l’épiderme."
         },
         {
           "id": "m10-q1-3",
@@ -130,7 +130,7 @@
             "title": "Meissner est doux, Pacini est percussion",
             "text": "Meissner : léger, près de la surface. Pacini : vibration pulsée et pression profonde, tout au fond. Merkel marque l’endroit : toucher constant, à la base de l’épiderme."
           },
-          "onTheCouch": "Une première caresse très légère est tout de même remarquée grâce aux corpuscules de Meissner, c’est pourquoi un premier contact calme et assuré compte tant. Les techniques de vibration s’adressent surtout aux corpuscules de Pacini, plus profonds.",
+          "onTheCouch": "Une premier effleurage très légère est tout de même remarquée grâce aux corpuscules de Meissner, c’est pourquoi un premier contact calme et assuré compte tant. Les techniques de vibration s’adressent surtout aux corpuscules de Pacini, plus profonds.",
           "simpler": "La peau a des récepteurs du toucher. Les corpuscules de Meissner, près de la surface, perçoivent le toucher léger. Les corpuscules de Pacini, plus profonds, perçoivent les vibrations. Les cellules de Merkel, au fond de l’épiderme, perçoivent aussi le toucher."
         },
         {
@@ -198,7 +198,7 @@
             "La mélanine est libérée",
             "Les artérioles se resserrent pour économiser la chaleur"
           ],
-          "explanation": "Les artérioles du derme s’élargissent pour qu’un sang plus chaud arrive à la surface : rouge pour évacuer. Le resserrement des artérioles est l’inverse, il garde la chaleur et rend la peau pâle. L’épiderme ne s’épaissit pas pendant un effort, et la mélanine est un pigment brun qui protège du soleil."
+          "explanation": "Les artérioles du derme s’élargissent pour qu’davantage de sang chaud arrive à la surface : rouge pour évacuer. Le resserrement des artérioles est l’inverse, il garde la chaleur et rend la peau pâle. L’épiderme ne s’épaissit pas pendant un effort, et la mélanine est un pigment brun qui protège du soleil."
         },
         {
           "id": "m10-q2-4",
