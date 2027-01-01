@@ -213,7 +213,7 @@
           "id": "m3-l3-special",
           "heading": "Die Gelenke, die das Muster brechen",
           "paragraphs": [
-            "Am Sprunggelenk heißt es **Dorsalflexion**, wenn man den Fußrücken zum Schienbein hebt. **Plantarflexion** heißt, die Zehen nach unten zu strecken.",
+            "Am Sprunggelenk heißt es **Dorsalextension**, wenn man den Fußrücken zum Schienbein hebt. **Plantarflexion** heißt, die Zehen nach unten zu strecken.",
             "An der Schulter zählt jede Vorwärtsbewegung des Arms als Flexion, auch wenn du ihn gerade über den Kopf hebst.",
             "Am Unterarm ist das Drehen der Handfläche nach oben (in der anatomischen Grundstellung nach vorn) die **Supination**, und Speiche und Elle liegen nebeneinander. Das Drehen nach unten ist die **Pronation**, und die Speiche kreuzt über die Elle.",
             "**Hyperextension** heißt, ein Gelenk über seine normale Streckung hinaus zu strecken. Sie kann mit einer Verletzung einhergehen, besonders an Scharniergelenken wie Knie und Ellenbogen."
@@ -223,8 +223,8 @@
             "title": "Supination trägt die Suppe",
             "text": "SUPINATION: Handfläche nach oben, du trägst die SUPPE. PRONATION: Handfläche nach unten, du schüttest die Suppe aus."
           },
-          "onTheCouch": "Bitte die Klientin, die Zehen nach unten zu strecken und sie dann wieder hochzuziehen. Ihre Wade arbeitet in der Plantarflexion und wird in der Dorsalflexion gedehnt. Das sagt dir, wie du den Fuß positionierst, wenn du die Wade behandelst.",
-          "simpler": "Sprunggelenk: Zehen hoch ist Dorsalflexion, Zehen runter ist Plantarflexion. Unterarm: Handfläche oben ist Supination, Handfläche unten ist Pronation. Hyperextension geht über das normale Durchstrecken hinaus."
+          "onTheCouch": "Bitte die Klientin, die Zehen nach unten zu strecken und sie dann wieder hochzuziehen. Ihre Wade arbeitet in der Plantarflexion und wird in der Dorsalextension gedehnt. Das sagt dir, wie du den Fuß positionierst, wenn du die Wade behandelst.",
+          "simpler": "Sprunggelenk: Zehen hoch ist Dorsalextension, Zehen runter ist Plantarflexion. Unterarm: Handfläche oben ist Supination, Handfläche unten ist Pronation. Hyperextension geht über das normale Durchstrecken hinaus."
         }
       ],
       "questions": [
@@ -244,13 +244,13 @@
           "id": "m3-q3-2",
           "prompt": "Die Zehen nach unten strecken heißt wie?",
           "options": [
-            "Dorsalflexion",
+            "Dorsalextension",
             "Plantarflexion",
             "Extension",
             "Pronation"
           ],
           "answer": 1,
-          "explanation": "Plantarflexion streckt die Zehen nach unten. Dorsalflexion ist das Gegenteil (Zehen hoch). Extension ist das allgemeine Wort, aber am Sprunggelenk sagen wir Plantarflexion und Dorsalflexion, und Pronation ist in dieser Lektion eine Bewegung des Unterarms."
+          "explanation": "Plantarflexion streckt die Zehen nach unten. Dorsalextension ist das Gegenteil (Zehen hoch). Extension ist das allgemeine Wort, aber am Sprunggelenk sagen wir Plantarflexion und Dorsalextension, und Pronation ist in dieser Lektion eine Bewegung des Unterarms."
         },
         {
           "id": "m3-q3-3",
