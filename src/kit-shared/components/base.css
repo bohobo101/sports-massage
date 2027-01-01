@@ -17,9 +17,13 @@ html { scroll-padding-top: var(--base-pad-top, 5rem); scroll-padding-bottom: var
 /* Striped rows fill their box: apps cap p and li at 70ch, which stopped rows short on wide screens. */
 .kit-stripes > li { max-width: none; }
 
-/* The other ways on from an error page: one 44px row each. */
-.problem-ways { list-style: none; margin: 16px 0 0; padding: 0; }
-.problem-ways a { display: inline-flex; align-items: center; min-height: 44px; }
+/* Error pages: one next step, then other ways on, one row each. */
+.problem { max-width: 40rem; }
+.problem > h1, .problem > p { margin: 0 0 16px; }
+.problem-ways { list-style: none; margin: 32px 0 0; padding: 0; max-width: 560px; }
+.problem-ways > li { margin: 0; max-width: none; border-top: 1px solid var(--kit-line, var(--line, currentColor)); }
+.problem-ways > li:last-child { border-bottom: 1px solid var(--kit-line, var(--line, currentColor)); }
+.problem-ways a { display: flex; align-items: center; min-height: 48px; }
 
 /* Windows high contrast: focus always shows, and fixed bars never let page text show through. */
 @media (forced-colors: active) {

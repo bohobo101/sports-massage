@@ -29,6 +29,10 @@ const lessons = checked.map((l) => ({
 const pages = [
   { path: '/', title: app, description: '', body: `<h1>${app}</h1><p>Free anatomy and physiology course for sports massage students.</p><p><a href="/lessons">All lessons</a></p>` },
   { path: '/lessons', title: `Lessons: ${app}`, description: 'Every free anatomy and physiology lesson for sports massage students, by module.', body: `<h1>Lessons</h1>${index}` },
+  ...MODULES.flatMap((m) => {
+    const list = checked.filter((l) => l.module === m.number);
+    return list.length ? [{ path: `/modules/${m.number}`, title: `${m.title}: ${app}`, description: short(`Free lessons in ${m.title}: ${list.map((l) => l.title).join(', ')}`), body: `<h1>${esc(m.title)}</h1>${links(list)}<p><a href="/lessons">All lessons</a></p>` }] : [];
+  }),
   ...lessons,
 ];
 const dist = fileURLToPath(new URL('../dist', import.meta.url));

@@ -1,65 +1,90 @@
-import { Fragment } from 'react';
-import { MODULES, lessonById, passed } from '../lessons';
-import { dueQuestionIds } from '../lessons/review';
-import { lessonMarks, useLearning } from '../lessons/store';
-import LessonMarks from '../components/LessonMarks';
+import { useState } from 'react';
 import { LESSONS } from '../lessons';
-import FavouriteToggle from '../components/FavouriteToggle';
+import { dueQuestionIds } from '../lessons/review';
+import { useLearning } from '../lessons/store';
+import { GROUPS, moduleByNumber, tileColour } from '../lessons/groups';
+import { MODULE_ICONS } from '../lessons/module-icons';
+import { searchLessons } from '../lessons/search';
+import { scaleTotals } from '../lessons/scale';
 import NavIcon from '../components/NavIcon';
-import { sectionCounts, scaleTotals } from '../lessons/scale';
 
+const LIMIT = 20;
+const TILES = GROUPS.reduce((n, g) => n + g.modules.length, 0);
+
+/** Lessons: search first, then a tile per module (PLAYBOOK 5.32), in groups. Wording approved by B3x (1 Jan 2027). */
 export default function Lessons() {
   const learning = useLearning();
+  const [query, setQuery] = useState(() => new URLSearchParams(location.search).get('q') ?? '');
   const toRevisit = dueQuestionIds(learning.cards, Date.now()).length;
-  const counts = sectionCounts();
   const totals = scaleTotals();
   const last = LESSONS.find((l) => l.id === learning.last);
-  const resume = last && !learning.quizzes[last.id]?.passed ? last : LESSONS.find((l) => !learning.quizzes[l.id]?.passed);
+  const next = last && !learning.quizzes[last.id]?.passed ? last : LESSONS.find((l) => !learning.quizzes[l.id]?.passed);
+
+  // Keep the search in the address, so Back from a lesson brings the results back.
+  const search = (q: string) => {
+    setQuery(q);
+    history.replaceState(history.state, '', q.trim() ? `/lessons?q=${encodeURIComponent(q)}` : '/lessons');
+  };
+  const searching = query.trim().length > 1;
+  const hits = searching ? searchLessons(query) : [];
+  const status = !searching ? '' : !hits.length ? 'No lessons found' : hits.length > LIMIT ? `Showing ${LIMIT} of ${hits.length} lessons` : `${hits.length} ${hits.length === 1 ? 'lesson' : 'lessons'} found`;
+
+  let n = -1;
   return (
     <>
       <h1>Lessons</h1>
-      <p className="lead">Short lessons, one step at a time. Each lesson ends with a short check.</p>
-      {resume && Object.keys(learning.opened).length > 0 && (
-        <section className="kit-card" aria-labelledby="resume-h">
-          <h2 id="resume-h">Continue where you left off</h2>
-          <p><a className="kit-btn kit-primary" href={`/lessons/${resume.id}`}>{resume.code} {resume.title}</a></p>
-        </section>
-      )}
-      <p className="lessons-tools">
-        {toRevisit > 0 && (<><a href="/review">Questions to revisit: {toRevisit}</a> · </>)}
-        <a href="/favourites"><NavIcon name="favourite" /> Favourites</a> · <a href="/muscle-cards"><NavIcon name="cards" /> Muscle cards</a> · <a href="/mnemonics"><NavIcon name="memory" /> Memory aids</a>
-      </p>
-      <section className="kit-card course-scale" aria-labelledby="scale-h">
-        <h2 id="scale-h">How much there is</h2>
-        <p>{totals.sections} sections, {totals.lessons} lessons and {totals.questions} check questions.</p>
-      </section>
-      {MODULES.map((m, i) => (
-        <Fragment key={m.number}>
-        {m.practice && !MODULES[i - 1]?.practice && (<h2 className="practice-heading">Massage practice (not anatomy)</h2>)}
-        <section key={m.number} className="kit-card" aria-labelledby={`m${m.number}-h`}>
-          <h2 id={`m${m.number}-h`}>
-            {m.lessons.length > 0 && m.lessons.every((id) => learning.quizzes[id]?.passed) && <span className="passed-tick" aria-hidden="true">✓ </span>}
-            Module {m.number}: {m.title}
-          </h2>
-          <p className="scale-line">{counts[i].lessons} {counts[i].lessons === 1 ? 'lesson' : 'lessons'} · {counts[i].questions} check {counts[i].questions === 1 ? 'question' : 'questions'}</p>
-          <ul className="kit-stripes">
-            {m.lessons.map((id) => {
-              const lesson = lessonById(id);
-              if (!lesson) return null;
-              const result = learning.quizzes[id];
-              const status = !result ? 'Not started' : result.passed ? 'Passed' : 'Revise and try again';
-              return (
-                <li key={id} className="kit-stripe-row">
-                  <a className="kit-stripe-title" href={`/lessons/${id}`}>{result?.passed && <span className="passed-tick" aria-hidden="true">✓ </span>}{lesson.code} {lesson.title}</a>
-                  <span className="kit-time">{lesson.minutes} minutes · {status} <LessonMarks marks={lessonMarks(learning, id)} /></span>
-                  <span className="kit-stripe-action"><FavouriteToggle kind="lessons" id={id} label={`${lesson.code} ${lesson.title}`} /></span>
-                </li>
-              );
-            })}
+      <div className="lesson-search" role="search">
+        <label htmlFor="lesson-search">Search for a muscle, bone or topic</label>
+        <input id="lesson-search" type="search" value={query} onChange={(e) => search(e.target.value)} autoComplete="off" autoCapitalize="none" spellCheck={false} />
+      </div>
+      <p role="status" className={searching ? 'search-status' : 'kit-sr-only'}>{status}</p>
+      {searching ? (
+        hits.length ? (
+          <ul className="search-hits">
+            {hits.slice(0, LIMIT).map(({ lesson, module, where }) => (
+              <li key={lesson.id}>
+                <a href={`/lessons/${lesson.id}`}>{lesson.title}</a>
+                <span>{module}{where && ` · in ‘${where}’`}</span>
+              </li>
+            ))}
           </ul>
-        </section>
-        </Fragment>
-      ))}
+        ) : <p>Hmm, nothing by that name. Try one word, such as psoas, knee or fascia.</p>
+      ) : (
+        <>
+          <p className="lessons-tools">
+            <a href="/favourites"><NavIcon name="favourite" />Favourites</a>
+            {toRevisit > 0 && <a href="/review">Questions to revisit: {toRevisit}</a>}
+          </p>
+          {GROUPS.map((g, i) => (
+            <section key={g.title} className="tile-group" aria-labelledby={`g${i}-h`}>
+              <h2 id={`g${i}-h`}>{g.title}</h2>
+              <ul className="kit-tiles">
+                {g.modules.map((num) => {
+                  const m = moduleByNumber(num);
+                  n += 1;
+                  if (!m) return null;
+                  const done = m.lessons.filter((id) => learning.quizzes[id]?.passed).length;
+                  const begun = m.lessons.some((id) => learning.opened[id] || learning.quizzes[id]);
+                  const total = m.lessons.length;
+                  return (
+                    <li key={num}>
+                      <a className="kit-tile" href={`/modules/${num}`} aria-current={next?.module === num ? 'true' : undefined} style={{ ['--kit-tile' as string]: tileColour(n, TILES) }}>
+                        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d={MODULE_ICONS[num]} /></svg>
+                        <span>
+                          <small>{done === total ? 'All passed' : begun ? `${done} of ${total} passed` : `${total} ${total === 1 ? 'lesson' : 'lessons'}`}</small>
+                          <strong>{m.title}</strong>
+                        </span>
+                        {begun && <span className="kit-tile-bar" aria-hidden="true"><span style={{ width: `${(done / total) * 100}%` }} /></span>}
+                      </a>
+                    </li>
+                  );
+                })}
+              </ul>
+            </section>
+          ))}
+          <p className="scale-foot">{totals.sections} modules, {totals.lessons} lessons and {totals.questions} check questions.</p>
+        </>
+      )}
     </>
   );
 }

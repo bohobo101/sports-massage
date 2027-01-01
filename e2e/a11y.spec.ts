@@ -45,8 +45,8 @@ for (const size of SIZES) {
     });
 
     test('lesson list links are 44px tall', async ({ page }) => {
-      await page.goto('/lessons');
-      const heights = await page.locator('.lesson-list li > a').evaluateAll((els) => els.map((e) => e.getBoundingClientRect().height));
+      await page.goto('/modules/1');
+      const heights = await page.locator('.lesson-rows li > a').evaluateAll((els) => els.map((e) => e.getBoundingClientRect().height));
       expect(Math.min(...heights)).toBeGreaterThanOrEqual(44);
     });
 
@@ -62,7 +62,7 @@ for (const size of SIZES) {
     });
 
     test('save a lesson and a section as favourites, then unsave', async ({ page }) => {
-      await page.goto('/lessons');
+      await page.goto('/modules/1');
       await page.getByRole('button', { name: /^Favourite, / }).first().click();
       await expect(page.getByRole('button', { name: /^Favourite, / }).first()).toHaveAttribute('aria-pressed', 'true');
       await page.goto('/lessons/m1-l1-anatomical-position');

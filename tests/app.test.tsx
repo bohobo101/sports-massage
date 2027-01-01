@@ -51,7 +51,7 @@ describe('app shell', () => {
     expect(document.title).toBe('Privacy notice: Sports Massage Anatomy');
     expect(document.activeElement?.textContent).toBe('Privacy notice');
     await act(async () => navigate('/nowhere'));
-    expect(screen.getByRole('heading', { level: 1, name: '404' })).toBeTruthy();
+    expect(screen.getByRole('heading', { level: 1, name: /^404\. This is not the page/ })).toBeTruthy();
   });
 
 

@@ -33,8 +33,10 @@ export const STANDARD = {
     typeToConfirm: 'to confirm',
   },
   /** SUGGESTION. */
-  /** The 404 words are B3x's own (1 Jan 2027). The page title in the browser tab stays "Page not found". */
-  notFound: { title: '404', body: 'This is not the page you’re looking for. Come on, let’s get you back to the right place', action: 'Go to home' },
+  /** Approved by B3x, 1 Jan 2027. The page title in the browser tab stays "Page not found". */
+  notFound: { title: '404. This is not the page you’re looking for', body: 'Come on, let’s get you back to the right place.', action: 'Go to home' },
+  /** Approved by B3x, 1 Jan 2027. Leave out `saved` where the app saves nothing. */
+  crash: { title: 'Oops! Something went wrong', saved: 'Your saved progress is still on this device.', body: 'Come on, let’s try that again.', action: 'Reload the page', tell: 'Tell Becks what happened' },
   /** SUGGESTION. The next best action on a dead end, before the way home (PLAYBOOK 5.4a). */
   next: { lessons: 'Go to the lessons' },
   /** SUGGESTION. Wrong email or password, only where the app has a password reset. */
