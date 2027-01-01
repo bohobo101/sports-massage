@@ -242,7 +242,7 @@
         },
         {
           "id": "m38-q3-4",
-          "prompt": "De quoi avez-vous besoin avant de parler de un client à son médecin généraliste ?",
+          "prompt": "De quoi avez-vous besoin avant de parler d’un client à son médecin généraliste ?",
           "options": [
             "D’une copie de son passeport",
             "De rien, car tout relève des soins de santé",
