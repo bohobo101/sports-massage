@@ -25,6 +25,7 @@ import Review from './pages/Review';
 import Practise from './pages/Practise';
 import MuscleCards from './pages/MuscleCards';
 import Mnemonics from './pages/Mnemonics';
+import MixUps from './pages/MixUps';
 import { LessonRoute, lessonTitle } from './pages/Lesson';
 import Home from './pages/Home';
 import NotFound from './pages/NotFound';
@@ -54,6 +55,7 @@ export const ROUTES: Record<string, { title: string; Page: ComponentType }> = {
   '/review': { title: `Questions to revisit: ${APP_NAME}`, Page: Review },
   '/muscle-cards': { title: `Muscle cards: ${APP_NAME}`, Page: MuscleCards },
   '/mnemonics': { title: `Memory aids: ${APP_NAME}`, Page: Mnemonics },
+  '/mix-ups': { title: `Common mix-ups: ${APP_NAME}`, Page: MixUps },
   '/privacy': { title: `Privacy notice: ${APP_NAME}`, Page: Privacy },
   '/settings': { title: `Settings: ${APP_NAME}`, Page: Settings },
   '/superusers': { title: `Superusers: ${APP_NAME}`, Page: Superusers },
@@ -105,6 +107,7 @@ export default function App() {
   const canInst = useSyncExternalStore(subscribe, canInstall, () => false);
   const tabs: NavItem[] = TABS.map(([href, label, icon]) => ({ href, label: t(label), icon, current: path === href || (href === '/lessons' && /^\/(lessons|modules)\//.test(path)) }));
   const menuItems: MenuItem[] = [
+    { label: t('Common mix-ups'), icon: 'memory', href: '/mix-ups' },
     { label: t('Feedback'), icon: 'feedback', href: '/feedback' },
     ...(canInst ? [{ label: t('Install app'), icon: 'install', onClick: () => void install() } as MenuItem] : []),
     { label: t('Privacy'), icon: 'lock', href: '/privacy' },

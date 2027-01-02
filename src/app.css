@@ -414,3 +414,9 @@ main > .tile-group { margin:32px 0 0; }
 .lang-choice label { display: flex; align-items: center; gap: .5rem; min-height: 44px; }
 .lang-ask-buttons button:focus-visible, .lang-choice input:focus-visible { outline: 3px solid #ffdd00; outline-offset: 2px; box-shadow: 0 0 0 5px #0a1f2e; }
 .kit-tabs span { overflow-wrap: anywhere; hyphens: auto; }
+
+/* Common gotchas: 'Watch out' boxes */
+.watch-out { border-left: 6px solid currentColor; }
+.watch-out summary { min-height: 48px; display: flex; align-items: center; gap: 8px; cursor: pointer; text-decoration: underline; }
+.watch-out summary::before { content: "▸"; content: "▸" / ""; }
+.watch-out details[open] > summary::before { content: "▾"; content: "▾" / ""; }

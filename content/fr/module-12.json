@@ -113,7 +113,7 @@
           "paragraphs": [
             "L’articulation de l’épaule proprement dite est l’**articulation gléno-humérale** : la tête arrondie de l’humérus se loge dans la cavité glénoïde de la scapula. C’est une **articulation sphéroïde**, et elle a la plus grande amplitude de mouvement de toutes les articulations du corps.",
             "Cette liberté a un coût en stabilité. La cavité est peu profonde, légèrement approfondie par une lèvre de fibrocartilage appelée le **labrum glénoïdal**. Le principal soutien vient des muscles qui traversent l’articulation, et non de l’os ou des ligaments.",
-            "La plupart des luxations de l’épaule se produisent vers le bas (inférieures). Deux **bourses**, les bourses sous-acromiale et sous-scapulaire, aident à éviter les frottements."
+            "La plupart des luxations de l’épaule se produisent vers l’avant (antérieures). Deux **bourses**, les bourses sous-acromiale et sous-scapulaire, aident à éviter les frottements."
           ],
           "picture": "Une balle de golf posée sur un tee. Elle peut rouler dans toutes les directions, ce qui est parfait pour le mouvement, mais elle tomberait au moindre souffle. Le labrum est un petit anneau en caoutchouc autour du tee, et la coiffe des rotateurs est une main qui entoure la balle pour la maintenir en place.",
           "memoryAid": {
@@ -183,11 +183,11 @@
           "prompt": "Dans quel sens se produisent la plupart des luxations de l’épaule ?",
           "options": [
             "Vers le haut",
-            "Vers le bas (inférieures)",
+            "Vers l’avant (antérieures)",
             "Vers l’arrière",
             "Elles ne se luxent jamais"
           ],
-          "explanation": "Vers le bas (inférieures), d’après OpenStax. Le haut et l’arrière ne sont pas la direction habituelle, et « jamais » est faux : la grande amplitude de l’épaule est justement ce qui la rend moins stable."
+          "explanation": "Vers l’avant (antérieures), dans la plupart des cas (environ 90 à 97 %, d’après StatPearls). Le haut et l’arrière ne sont pas la direction habituelle, et « jamais » est faux : la grande amplitude de l’épaule est justement ce qui la rend moins stable."
         },
         {
           "id": "m12-q2-5",
