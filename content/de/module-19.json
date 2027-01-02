@@ -121,7 +121,7 @@
           ],
           "picture": "Ein Läufer am Tag nach einem Marathon, der auf der Treppe stöhnt. Auf der anderen Seite ein Läufer, der massiert wurde, immer noch steif, aber etwas bequemer die Treppe hinunterkommt.",
           "memoryAid": {
-            "title": "Wund? Massage punktet",
+            "title": "Muskelkater? Massage punktet",
             "text": "Die stärksten Belege für Sportmassage gibt es für Muskelkater nach hartem Training. Dort schneidet sie am besten ab."
           },
           "onTheCouch": "Eine Erholungsmassage am Tag nach einem Rennen ist ein guter Einsatz deiner Fähigkeiten. Halte den Druck auf schmerzenden Muskeln angenehm: Du lässt den Muskelkater nachlassen, du zerbrichst nichts.",
@@ -163,7 +163,7 @@
             "Milchsäure entfernen"
           ],
           "answer": 1,
-          "explanation": "Wund? Massage punktet. Schnelleres Laufen ist kaum belegt, Tendinopathie braucht Belastungsmanagement, und Milchsäure ist Thema der nächsten Lektion als Mythos."
+          "explanation": "Muskelkater? Massage punktet. Schnelleres Laufen ist kaum belegt, Tendinopathie braucht Belastungsmanagement, und Milchsäure ist Thema der nächsten Lektion als Mythos."
         },
         {
           "id": "m19-q2-4",
@@ -239,7 +239,7 @@
             "„Du brauchst stattdessen ein Sportgetränk“"
           ],
           "answer": 1,
-          "explanation": "Sei ehrlich: Laktat wird von allein abgebaut, und Massages echte Stärken liegen bei Muskelkater und Entspannung. Zuzustimmen wiederholt den Mythos, Milchsäure verursacht keinen DOMS, und ein Sportgetränk ist nicht die Antwort."
+          "explanation": "Sei ehrlich: Laktat wird von allein abgebaut, und die echten Stärken der Massage liegen bei Muskelkater und Entspannung. Zuzustimmen wiederholt den Mythos, Milchsäure verursacht keinen DOMS, und ein Sportgetränk ist nicht die Antwort."
         },
         {
           "id": "m19-q3-3",
@@ -299,7 +299,7 @@
           ],
           "picture": "Ein sanftes Tauziehen: Die Klientin zieht ein paar Sekunden, lässt los, und das Seil (ihr Muskel) gibt dir ein kleines Stück mehr Spiel.",
           "memoryAid": {
-            "title": "MET: Klientin macht Einsatz, dann dehnst du. PNF: Drücken, Entspannen, Weiterdehnen",
+            "title": "MET: Klientin spannt an, dann dehnst du. PNF: Drücken, Entspannen, Weiterdehnen",
             "text": "Bei MET macht die Klientin den Einsatz (Effort), dann dehnst du. Bei PNF drückt sie (Push), der Muskel entspannt (Nap) und du dehnst weiter (Further)."
           },
           "onTheCouch": "Nach einem Spiel hebe das gestreckte Bein der Klientin, bis sie eine Dehnung im Beinbeuger spürt. Bitte sie, die Ferse für ein paar Sekunden sanft in deine Schulter zu drücken, dann zu entspannen und auszuatmen, während du das Bein ein Stück höher bringst.",

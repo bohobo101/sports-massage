@@ -15,7 +15,7 @@
           "picture": "Ein Tau beim Tauziehen (Zerrung: Die Muskeln ziehen) neben einem verdrehten Türscharnier (Verstauchung: Das Gelenk wird verrenkt).",
           "memoryAid": {
             "title": "Z wie Ziehen, V wie Verdrehen",
-            "text": "Zerrung (Strain) hat ein T wie Tauziehen: Der Muskel wurde zu weit gezogen. Verstauchung (Sprain) hat ein P wie Pivot, also Drehung: Das Gelenk wurde herumgerissen und das Band ist gerissen. Man zerrt einen Muskel, man verstaucht ein Gelenk."
+            "text": "Zerrung: Z wie Ziehen. Der Muskel wurde zu weit gezogen. Verstauchung: V wie Verdrehen. Das Gelenk wurde herumgerissen und das Band ist gerissen. Man zerrt einen Muskel, man verstaucht ein Gelenk."
           },
           "onTheCouch": "Frag bei der Erstbesprechung: „Was hast du gemacht, als es passiert ist?“ Ein plötzlicher Sprint weist auf eine Muskelzerrung hin. Ein umgeknickter Knöchel oder ein verdrehtes Knie weist auf eine Bandverstauchung hin.",
           "simpler": "Eine Zerrung ist ein gezogener oder eingerissener Muskel. Eine Verstauchung ist ein verdrehtes oder eingerissenes Band an einem Gelenk. Die Beschwerden ähneln sich, deshalb frag, wo es wehtut und wie es passiert ist."
@@ -48,7 +48,7 @@
             "Knorpel"
           ],
           "answer": 1,
-          "explanation": "Der Muskel: Zerrung hat das T wie Tauziehen, der gezogene Muskel. Das Band ist die verlockende Antwort, aber das ist eine Verstauchung. Knochenverletzungen sind Brüche, und Knorpel ist mit „Zerrung“ nicht gemeint."
+          "explanation": "Der Muskel: Zerrung, Z wie Ziehen, der gezogene Muskel. Das Band ist die verlockende Antwort, aber das ist eine Verstauchung. Knochenverletzungen sind Brüche, und Knorpel ist mit „Zerrung“ nicht gemeint."
         },
         {
           "id": "m17-q1-2",
@@ -452,7 +452,7 @@
           "paragraphs": [
             "Ein **Achillessehnenriss** ist ein vollständiger Riss der Sehne an der Rückseite des Knöchels. Er passiert oft bei einem plötzlichen Stoß der Wade, etwa beim Sprint.",
             "Betroffene sagen oft, es habe sich angefühlt, als hätte sie jemand an der Rückseite der Ferse oder der Wade getreten, und sie drehen sich um und sehen niemanden. Es kann ein Schnalzen oder Knacken geben. Danach fällt das Gehen schwer, und auf Zehenspitzen stehen geht nicht mehr.",
-            "Das braucht noch am selben Tag Hilfe: Notaufnahme (A&E) oder eine Notfallpraxis. Krankenhäuser legen das Bein meist in einen Stiefel oder Gips, mit nach unten zeigenden Zehen."
+            "Das braucht noch am selben Tag Hilfe: Notaufnahme oder eine Notfallpraxis. Krankenhäuser legen das Bein meist in einen Stiefel oder Gips, mit nach unten zeigenden Zehen."
           ],
           "picture": "Ein Fußballspieler dreht sich um, um dem zu sagen, was ihn getreten hat, und hinter ihm ist der Platz leer.",
           "memoryAid": {
@@ -460,7 +460,7 @@
             "text": "Wenn eine Klientin sagt „Mich hat jemand getreten“ und niemand da war, denk an einen Achillessehnenriss. Kann sie nicht auf Zehenspitzen stehen: ab in die Notaufnahme."
           },
           "onTheCouch": "Wenn eine Klientin humpelnd hereinkommt und sagt, sie habe an der Rückseite des Knöchels einen Tritt gespürt und könne sich nicht auf die Zehenspitzen stellen, massiere nicht. Schick sie sofort in die Notaufnahme.",
-          "simpler": "Ein gerissener Achillessehne fühlt sich an wie ein Tritt in die Rückseite des Beins, manchmal mit einem Knacken. Die Klientin kann nicht auf Zehenspitzen stehen. Schick sie am selben Tag in die Notaufnahme."
+          "simpler": "Eine gerissene Achillessehne fühlt sich an wie ein Tritt in die Rückseite des Beins, manchmal mit einem Knacken. Die Klientin kann nicht auf Zehenspitzen stehen. Schick sie am selben Tag in die Notaufnahme."
         },
         {
           "id": "m17-l6-frozen",
@@ -483,8 +483,8 @@
           "heading": "Gehirnerschütterung",
           "paragraphs": [
             "Eine **Gehirnerschütterung** (Concussion) ist eine Hirnverletzung durch einen Schlag auf den Kopf oder den Körper. Die britische Leitlinie für den Breitensport fasst es so zusammen: „Im Zweifel raus vom Platz“ („If in doubt, sit them out“).",
-            "Wer möglicherweise eine Gehirnerschütterung hat, muss sofort aus dem Spiel genommen werden. Niemand sollte innerhalb von 24 Stunden nach einem Verdacht auf Gehirnerschütterung wieder Sport treiben, und man sollte innerhalb von 24 Stunden die lokale Gesundheitsberatung oder die Hausarztpraxis anrufen. Eine schrittweise Rückkehr zu Arbeit, Schule und Sport wird empfohlen.",
-            "Ruf den lokalen Notruf an, wenn die Person bewusstlos war und nicht aufwacht, nicht wach bleiben kann, einen Krampfanfall hat, Schwierigkeiten beim Gehen, Gleichgewicht, Verstehen oder Sprechen hat oder wenn sich ihr Verhalten verändert hat. Der NHS sagt, nach einer Kopfverletzung mindestens 3 Wochen keinen Kontaktsport zu treiben."
+            "Wer möglicherweise eine Gehirnerschütterung hat, muss sofort aus dem Spiel genommen werden. Niemand sollte innerhalb von 24 Stunden nach einem Verdacht auf Gehirnerschütterung wieder Sport treiben, und man sollte innerhalb von 24 Stunden den ärztlichen Bereitschaftsdienst oder die Hausarztpraxis anrufen. Eine schrittweise Rückkehr zu Arbeit, Schule und Sport wird empfohlen.",
+            "Wähle den örtlichen Notruf, wenn die Person bewusstlos war und nicht aufwacht, nicht wach bleiben kann, einen Krampfanfall hat, Schwierigkeiten beim Gehen, Gleichgewicht, Verstehen oder Sprechen hat oder wenn sich ihr Verhalten verändert hat. Der NHS sagt, nach einer Kopfverletzung mindestens 3 Wochen keinen Kontaktsport zu treiben."
           ],
           "picture": "Ein Schiedsrichter hält ein großes Schild hoch: „Im Zweifel raus vom Platz“, während der Spieler mit einem Eis auf der Bank sitzt.",
           "memoryAid": {
@@ -492,7 +492,7 @@
             "text": "Das ist der echte Leitsatz. Heute raus, 24 Stunden kein Sport, und 3 Wochen kein Kontaktsport."
           },
           "onTheCouch": "Bei einer Veranstaltung am Spielfeldrand will ein Spieler, der einen Schlag an den Kopf bekommen hat, eine schnelle Massage, um wieder mitzuspielen. Behandle ihn nicht, damit er zurückkann. Sorg dafür, dass er aus dem Spiel genommen wird und die medizinische Betreuung des Teams Bescheid weiß.",
-          "simpler": "Eine Gehirnerschütterung ist eine Hirnverletzung durch einen Schlag. Im Zweifel raus vom Platz: sofort aus dem Spiel, 24 Stunden kein Sport, die lokale Gesundheitsberatung anrufen, und den lokalen Notruf bei Warnzeichen wie Krampfanfall oder Nicht-Aufwachen."
+          "simpler": "Eine Gehirnerschütterung ist eine Hirnverletzung durch einen Schlag. Im Zweifel raus vom Platz: sofort aus dem Spiel, 24 Stunden kein Sport, den ärztlichen Bereitschaftsdienst anrufen, und den örtlichen Notruf bei Warnzeichen wie Krampfanfall oder Nicht-Aufwachen."
         }
       ],
       "questions": [

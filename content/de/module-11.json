@@ -14,7 +14,7 @@
           "picture": "Das Anziehen von oben nach unten. Der Kragen um den Hals (zervikal), das T-Shirt über den Rippen (thorakal), der Gürtel um den unteren Rücken (lumbal), der Sitz (Kreuzbein) und ein eingerollter Schwanz darunter (Steißbein).",
           "memoryAid": {
             "title": "Kragen, T-Shirt, unterer Rücken, Sitz, eingerollter Schwanz",
-            "text": "Deine eigene Körperteil-Verknüpfung für die Abschnitte, von oben nach unten. Und für die Zahlen: Cowboys trinken lieber Sekt und Kaffee: 7, 12, 5, 5, 4."
+            "text": "B3x’ eigene Körperteil-Verknüpfung für die Abschnitte, von oben nach unten. Und für die Zahlen: Cowboys trinken lieber Sekt und Kaffee: 7, 12, 5, 5, 4."
           },
           "onTheCouch": "Wenn eine Klientin auf die Stelle zeigt, die wehtut, benenne den Abschnitt in deinen Notizen: Ein Problem am „Kragen“ ist zervikal, ein Problem auf Gürtelhöhe ist lumbal. So bleiben deine Notizen für alle, die sie später lesen, klar.",
           "simpler": "Die Wirbelsäule hat 7 Halswirbel, 12 Brustwirbel und 5 Lendenwirbel. Darunter liegen das Kreuzbein (5 zu einem Knochen verwachsene Wirbel) und das Steißbein (4 verwachsene Wirbel)."
@@ -263,19 +263,19 @@
             "Unter den Rückenstreckern liegen die **Querdornmuskeln** (Musculi transversospinales). Sie verlaufen von den Querfortsätzen zu den Dornfortsätzen. Dazu gehören der **Halbdornmuskel** (Musculus semispinalis) und der **Vielgeteilte Muskel** (Musculus multifidus). Der Multifidus im unteren Rücken hilft, die Wirbelsäule zu strecken und seitlich zu beugen.",
             "Noch tiefer liegen winzige segmentale Muskeln, die **Zwischendornmuskeln** (Musculi interspinales) und die **Zwischenquermuskeln** (Musculi intertransversarii). Sie verbinden jeden Wirbel mit dem nächsten und sind wichtig, um die Wirbelsäule zu stabilisieren.",
             "Im Nacken strecken, beugen zur Seite und drehen die **Musculi splenii** den Kopf.",
-            "Der **Quadratische Lendenmuskel** (Musculus quadratus lumborum) gehört zur hinteren Bauchwand. Er beugt die Wirbelsäule zur Seite und hilft, den Körper zu stabilisieren und die Haltung zu halten."
+            "Der **quadratische Lendenmuskel** (Musculus quadratus lumborum) gehört zur hinteren Bauchwand. Er beugt die Wirbelsäule zur Seite und hilft, den Körper zu stabilisieren und die Haltung zu halten."
           ],
           "picture": "Ein Gerüst. Die Rückenstrecker sind die langen Stangen, die über die ganze Höhe laufen. Die Querdornmuskeln sind die schrägen Streben, die von der Seite zur Mitte führen. Die winzigen segmentalen Muskeln sind die kurzen Klammern zwischen jeder Etage, die jedes Gelenk festhalten.",
           "memoryAid": {
             "title": "Von der Quere zum Dorn, von der Seite zur Mitte",
-            "text": "Die Querdornmuskeln benennen ihre Aufgabe selbst: vom Querfortsatz zum Dornfortsatz. Der Quadratische Lendenmuskel ist ein Viereck (quadratus) im Lendenbereich, das dich seitlich kippt."
+            "text": "Die Querdornmuskeln benennen ihre Aufgabe selbst: vom Querfortsatz zum Dornfortsatz. Der quadratische Lendenmuskel ist ein Viereck (quadratus) im Lendenbereich, das dich seitlich kippt."
           },
           "movements": {
             "everyday": "Sich zur Seite beugen, um einen Koffer vom Boden aufzuheben, und dann wieder gerade aufrichten.",
-            "yoga": "Der Quadratische Lendenmuskel arbeitet an der oberen Seite, wenn du aus einer seitlichen Stehbeuge wieder aufrichtest. Auf derselben Seite wird er länger, wenn du dich hinüberbeugst."
+            "yoga": "Der quadratische Lendenmuskel arbeitet an der oberen Seite, wenn du dich aus einer seitlichen Stehbeuge wieder aufrichtest. Auf derselben Seite wird er länger, wenn du dich hinüberbeugst."
           },
-          "onTheCouch": "Der Quadratische Lendenmuskel liegt tief im unteren Rücken zwischen den Rippen und dem Becken. Eine Klientin, die sich oft zu einer Seite neigt, etwa weil sie eine schwere Tasche auf einer Hüfte trägt, hat ihn stark beansprucht.",
-          "simpler": "Unter den großen Rückenmuskeln liegen kleinere, die zwischen den knöchernen Punkten der Wirbel verlaufen und die Wirbelsäule stabil halten. Der Quadratische Lendenmuskel im unteren Rücken beugt dich zur Seite."
+          "onTheCouch": "Der quadratische Lendenmuskel liegt tief im unteren Rücken zwischen den Rippen und dem Becken. Eine Klientin, die sich oft zu einer Seite neigt, etwa weil sie eine schwere Tasche auf einer Hüfte trägt, hat ihn stark beansprucht.",
+          "simpler": "Unter den großen Rückenmuskeln liegen kleinere, die zwischen den knöchernen Punkten der Wirbel verlaufen und die Wirbelsäule stabil halten. Der quadratische Lendenmuskel im unteren Rücken beugt dich zur Seite."
         },
         {
           "id": "m11-l3-front",
@@ -287,7 +287,7 @@
           "picture": "Ein Zelt mit Halteseilen auf allen Seiten. Die Rückenmuskeln ziehen von hinten, die Bauchmuskeln ziehen von vorn, und die schrägen Muskeln ziehen diagonal. Weil jedes Seil zieht, bleibt der Mast, also die Wirbelsäule, aufrecht.",
           "memoryAid": {
             "title": "Rücken richtet auf, Bauch beugt",
-            "text": "Die Rückenstrecker strecken (richten auf). Der gerade Bauchmuskel beugt (setzt dich auf). Die schrägen Bauchmuskeln drehen und beugen zur Seite. Der Quadratische Lendenmuskel beugt von hinten zur Seite."
+            "text": "Die Rückenstrecker strecken (richten auf). Der gerade Bauchmuskel beugt (setzt dich auf). Die schrägen Bauchmuskeln drehen und beugen zur Seite. Der quadratische Lendenmuskel beugt von hinten zur Seite."
           },
           "movements": {
             "everyday": "Sich im Bett aufsetzen, sich umdrehen, um den Rücksitz zu erreichen, und sich anspannen, bevor du etwas hebst.",
@@ -344,7 +344,7 @@
             "Querverlaufender Bauchmuskel"
           ],
           "answer": 1,
-          "explanation": "Der Quadratische Lendenmuskel, das Viereck, das dich seitlich kippt. Der gerade Bauchmuskel beugt die Wirbelsäule nach vorn, der Dornenmuskel streckt sie meist, und der querverlaufende Bauchmuskel presst den Bauch zusammen."
+          "explanation": "Der quadratische Lendenmuskel, das Viereck, das dich seitlich kippt. Der gerade Bauchmuskel beugt die Wirbelsäule nach vorn, der Dornenmuskel streckt sie meist, und der querverlaufende Bauchmuskel presst den Bauch zusammen."
         },
         {
           "id": "m11-q3-5",
