@@ -83,7 +83,7 @@ These wrappings are continuous with the body’s wider network of fascia, which 
    - C. Myofibril, sarcomere, fascicle, fibre, muscle
    - D. Fascicle, fibre, myofibril, sarcomere, muscle
 
-   Why: My FAmily FInally Made Sausages, read backwards: Sarcomere, Myofibril, Fibre, Fascicle, Muscle. The others muddle the order, often by putting the fascicle (a bundle of fibres) below the fibre.
+   Why: Unpick the rope and read it backwards: link (sarcomere), thread (myofibril), strand (fibre), bundle (fascicle), rope (muscle). The others muddle the order, often by putting the fascicle (a bundle of fibres) below the fibre.
 
 3. Which layer wraps a whole muscle?
 
