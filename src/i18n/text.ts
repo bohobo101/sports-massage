@@ -436,6 +436,13 @@ export const DICTS: Record<'fr' | 'es' | 'de', Record<string, string>> = {
     "passed": "réussi",
   },
   es: {
+    "Common mix-ups": "Confusiones frecuentes",
+    "All common mix-ups": "Todas las confusiones frecuentes",
+    "Test yourself": "Ponte a prueba",
+    "Show the answer": "Ver la respuesta",
+    "Watch out": "Ojo",
+    "The things people muddle most often in anatomy and massage.": "Lo que más se confunde en anatomía y masaje.",
+    "things people often muddle": "cosas que a menudo se confunden",
     "Home": "Inicio",
     "Lessons": "Lecciones",
     "Practise": "Practicar",
