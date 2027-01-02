@@ -70,7 +70,7 @@ function PrintChooserView({ LESSONS, MODULES }: LessonData) {
         return (
           <fieldset key={m.number} className="print-module">
             <legend>
-              <Tick label={t('Module {n}: {title}', { n: m.number, title: m.title })} checked={count === ids.length} mixed={count > 0}
+              <Tick label={t('Module {n}: {title}', { n: m.number, title: t(m.title) })} checked={count === ids.length} mixed={count > 0}
                 onChange={() => toggleLessons(ids)} />
             </legend>
             <ul className="print-lessons">
