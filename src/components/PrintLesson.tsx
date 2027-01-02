@@ -1,9 +1,11 @@
+import { useT } from '../i18n';
 import type { Lesson } from '../lessons/types';
 import { withTerms } from '../pages/Lesson';
 import { APP_NAME } from '../config';
 
 /** A lesson laid out for paper: the teaching text, the questions with no answers, and the sources with their web addresses. Interactive parts and answers are left out. */
 export function PrintLesson({ lesson }: { lesson: Lesson }) {
+  const t = useT();
   return (
     <article className="lesson-print">
       <h2>{lesson.code} {lesson.title}</h2>
@@ -15,14 +17,14 @@ export function PrintLesson({ lesson }: { lesson: Lesson }) {
         <section key={s.id} className="print-section">
           <h3>{s.heading}</h3>
           {s.paragraphs.map((p) => <p key={p}>{withTerms(p)}</p>)}
-          {s.picture && <p><strong>Picture this:</strong> {s.picture}</p>}
+          {s.picture && <p><strong>{t('Picture this:')}</strong> {s.picture}</p>}
           {s.memoryAid && <p><strong>Memory aid, {s.memoryAid.title}:</strong> {s.memoryAid.text.split('\n').join(' ')}</p>}
-          {s.movements && <p><strong>Everyday:</strong> {s.movements.everyday} <strong>Yoga:</strong> {s.movements.yoga}</p>}
-          {s.onTheCouch && <p><strong>On the couch:</strong> {s.onTheCouch}</p>}
+          {s.movements && <p><strong>{t('Everyday:')}</strong> {s.movements.everyday} <strong>{t('Yoga:')}</strong> {s.movements.yoga}</p>}
+          {s.onTheCouch && <p><strong>{t('On the couch:')}</strong> {s.onTheCouch}</p>}
         </section>
       ))}
       <section className="print-section">
-        <h3>Check your learning</h3>
+        <h3>{t('Check your learning')}</h3>
         <ol className="print-quiz">
           {lesson.questions.map((q) => (
             <li key={q.id} className="quiz-q">
@@ -35,7 +37,7 @@ export function PrintLesson({ lesson }: { lesson: Lesson }) {
         </ol>
       </section>
       <section className="print-section">
-        <h3>Sources</h3>
+        <h3>{t('Sources')}</h3>
         <ul>
           {lesson.sources.map((s) => <li key={s.url}>{s.title}: {s.url}</li>)}
         </ul>
