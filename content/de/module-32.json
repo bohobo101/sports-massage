@@ -237,13 +237,13 @@
             "Rate zur Hausarztpraxis, wenn sich der Schmerz nach einigen Wochen nicht gebessert hat, nachts oder nach Ruhe schlimmer ist, von zwischen den Schulterblättern kommt, mit einer Formveränderung oder unerklärtem Gewichtsverlust einhergeht oder beim Husten oder Niesen stärker wird.",
             "Schicke die Person noch am selben Tag dringend zu Hilfe, wenn sie dabei Fieber hat oder sich krank fühlt. Bei Schwäche, Kribbeln oder Taubheit in beiden Beinen, Gefühlsverlust im Bereich der Genitalien oder des Afters, neuen Veränderungen von Blase oder Darm, Brustschmerz oder Schmerz nach einem schweren Unfall den örtlichen Notruf wählen oder in die Notaufnahme gehen."
           ],
-          "picture": "Eine Ampel. Grün ist ein gewöhnlicher Schmerz, der nachlässt. Gelb ist die Hausarztpraxis. Rot ist beide Beine, Sattelbereich taub, Blase oder Darm.",
+          "picture": "Eine Ampel. Grün ist ein gewöhnlicher Schmerz, der nachlässt. Gelb ist die Hausarztpraxis. Rot ist beide Beine, Reithosenbereich taub, Blase oder Darm.",
           "memoryAid": {
             "title": "Beide, unten, Blase",
             "text": "Beide Beine, Taubheit unten und Veränderungen von Blase oder Darm: stoppen und schicken."
           },
           "onTheCouch": "Stelle die Fragen zu den Warnzeichen jedes Mal, auch bei einer Klientin, die du kennst. Ist eine Antwort Ja, massiere nicht. Erkläre warum und hilf ihr, Versorgung zu bekommen.",
-          "simpler": "Die meisten Rückenschmerzen bessern sich. Sind beide Beine schwach oder taub oder haben sich Blase, Darm oder Sattelbereich verändert, ist es ein Notfall."
+          "simpler": "Die meisten Rückenschmerzen bessern sich. Sind beide Beine schwach oder taub oder haben sich Blase, Darm oder das Gefühl im Reithosenbereich verändert, ist es ein Notfall."
         }
       ],
       "questions": [
@@ -400,7 +400,7 @@
           "picture": "Ein neues Seil, das dort ausfranst, wo es den Haken trifft. Die Schwachstelle ist die Verbindung.",
           "memoryAid": {
             "title": "PRICE vor dem Preis",
-            "text": "Schützen, ruhen, kühlen, komprimieren, hochlagern. Massage kommt später."
+            "text": "Protection (schützen), Rest (ruhen), Ice (kühlen), Compression (komprimieren), Elevation (hochlagern). Massage kommt später."
           },
           "onTheCouch": "Massiere eine frische Leistenzerrung nicht. Später: immer erklären, Einwilligung einholen, sicher abdecken und eine Begleitperson oder eine Selbstmassage anbieten, denn dies ist ein intimer Bereich.",
           "simpler": "Eine Leistenzerrung ist ein gezerrter Muskel an der Oberschenkelinnenseite oder Hüfte. Ein paar Tage ruhen und kühlen. Massage wartet, bis die frühe Schwellungsphase vorbei ist."
@@ -442,8 +442,8 @@
           "heading": "Bursitis an der Hüfte",
           "paragraphs": [
             "Eine **Bursa** ist ein kleiner flüssigkeitsgefüllter Beutel, der Gewebe über Knochen gleiten lässt. Bei der **Trochanterbursitis** schmerzt der über dem knöchernen Punkt der Hüfte. Bei der **Iliopsoas-Bursitis** sitzt der Schmerz in der Leiste.",
-            "Die äußere Form schmerzt an der Hüftspitze und die Oberschenkelaußenseite hinunter. Sie ist schlimmer nachts, beim Liegen auf dieser Seite, beim Aufstehen vom Stuhl und bei langem Gehen, Treppen oder Kniebeugen. Sie ist bei Frauen und im mittleren Alter oder später häufiger.",
-            "Erste Schritte sind Ruhe von dem, was sie reizt, Eis und Zeit. Geh zur Hausarztpraxis, wenn es sich nach ein bis zwei Wochen nicht gebessert hat, wenn sich das Gelenk nicht bewegen lässt oder wenn Fieber oder ein heiß-fröstelndes Gefühl auftreten."
+            "Die äußere Form schmerzt am knöchernen Punkt außen an der Hüfte und die Oberschenkelaußenseite hinunter. Sie ist schlimmer nachts, beim Liegen auf dieser Seite, beim Aufstehen vom Stuhl und bei langem Gehen, Treppen oder Kniebeugen. Sie ist bei Frauen und im mittleren Alter oder später häufiger.",
+            "Erste Schritte sind Ruhe von dem, was sie reizt, Eis und Zeit. Geh zur Hausarztpraxis, wenn es sich nach ein bis zwei Wochen nicht gebessert hat, wenn sich das Gelenk nicht bewegen lässt oder wenn du Fieber hast oder dir abwechselnd heiß und kalt ist."
           ],
           "picture": "Ein winziger Wasserballon zwischen einem Regal und einer Schiebetür. Quetschst du ihn den ganzen Tag, schwillt er an.",
           "memoryAid": {

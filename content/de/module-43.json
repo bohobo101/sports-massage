@@ -132,8 +132,8 @@
             "title": "Mild und abklingend: gut. Stark oder zunehmend: anrufen",
             "text": "Der Test für jede Nachwirkung."
           },
-          "onTheCouch": "Sag: „Vielleicht fühlst du dich morgen etwas wund oder müde. Wenn etwas schlimmer wird oder dich beunruhigt, ruf mich an oder die örtliche Gesundheitsberatung ohne Notfall oder die Hausarztpraxis.“",
-          "simpler": "Müde oder etwas wund zu sein ist häufig und geht vorbei. Zunehmende Schmerzen sind kein gutes Zeichen. Lass es abklären."
+          "onTheCouch": "Sag: „Vielleicht hast du morgen etwas Muskelkater oder bist müde. Wenn etwas schlimmer wird oder dich beunruhigt, ruf mich, die Hausarztpraxis oder den ärztlichen Bereitschaftsdienst an.“",
+          "simpler": "Müdigkeit oder etwas Muskelkater ist häufig und geht vorbei. Zunehmende Schmerzen sind kein gutes Zeichen. Lass es abklären."
         }
       ],
       "questions": [
@@ -143,7 +143,7 @@
           "options": [
             "Am Abend schläfrig sein",
             "Am nächsten Tag eine geschwollene, schmerzende Wade",
-            "Am nächsten Morgen leicht wunde Schultern",
+            "Am nächsten Morgen leichter Muskelkater in den Schultern",
             "Durst haben"
           ],
           "answer": 1,

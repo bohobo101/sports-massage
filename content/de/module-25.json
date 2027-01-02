@@ -143,7 +143,7 @@
             "Der **Tennisellenbogen**, auch laterale Epikondylitis, ist Schmerz an der Außenseite des Ellenbogens. Betroffen sind die Sehnen, die Handgelenk und Finger strecken und am knöchernen Höcker außen am Ellenbogen beginnen, dem **lateralen Epikondylus**. Am häufigsten betroffen ist die Sehne des Musculus extensor carpi radialis brevis.",
             "Meist hängt er mit Überlastung zusammen. Greifen, Drehen und wiederholte Handgelenkbewegungen bei der Arbeit, an der Tastatur oder beim Sport können ihn auslösen, und manchmal gibt es keine klare Ursache."
           ],
-          "picture": "Ein Seil, an einen Baum gebunden, an dem immer wieder gezogen wird. Der Knoten am Baum ist die Stelle, die wund wird.",
+          "picture": "Ein Seil, an einen Baum gebunden, an dem immer wieder gezogen wird. Der Knoten am Baum ist die Stelle, die gereizt wird.",
           "memoryAid": {
             "title": "Höcker außen, Handgelenk zurück",
             "text": "Der Schmerz sitzt am äußeren Höcker des Ellenbogens, und dahinter steckt das Team der Handgelenkstrecker."
@@ -194,7 +194,7 @@
           "prompt": "Welcher Test löst den Schmerz beim Tennisellenbogen am ehesten aus?",
           "options": ["Das Handgelenk gegen Widerstand strecken", "Das Knie beugen", "Die Schultern hochziehen", "Den Kopf drehen"],
           "answer": 0,
-          "explanation": "Das Strecken des Handgelenks gegen Widerstand belastet die Strecksehnen, die an der wunden Stelle beginnen. Die anderen Bewegungen nutzen sie nicht."
+          "explanation": "Das Strecken des Handgelenks gegen Widerstand belastet die Strecksehnen, die an der schmerzenden Stelle beginnen. Die anderen Bewegungen nutzen sie nicht."
         }
       ]
     },

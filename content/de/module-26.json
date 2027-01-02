@@ -11,7 +11,7 @@
             "Die **Patella**, die Kniescheibe, gleitet in einer Rinne vorn am Oberschenkelknochen auf und ab, wenn sich das Knie beugt und streckt.",
             "Der **patellofemorale Schmerz** ist ein dumpfer Schmerz vorn am Knie. Er kommt oft beim Treppensteigen, in der Hocke, beim Laufen oder bei langem Sitzen mit gebeugten Knien. Überlastung oder eine plötzliche Steigerung der Aktivität ist eine häufige Ursache, und manchmal läuft die Kniescheibe nicht gut in ihrer Rinne."
           ],
-          "picture": "Ein Zug auf seinem Gleis. Fahren zu bald zu viele Züge oder sitzt einer etwas schief, wird das Gleis wund.",
+          "picture": "Ein Zug auf seinem Gleis. Fahren zu bald zu viele Züge oder sitzt einer etwas schief, leidet das Gleis.",
           "memoryAid": {
             "title": "Treppe, Hocke, Kinositz",
             "text": "Steigen, Hocken und langes Sitzen mit gebeugten Knien sind die klassischen Auslöser."
@@ -52,7 +52,7 @@
         },
         {
           "id": "m26-q1-3",
-          "prompt": "Bei welchem Zeichen braucht die Klientin eine ärztliche Überweisung?",
+          "prompt": "Bei welchem Zeichen sollte die Klientin ärztlich untersucht werden?",
           "options": ["Schmerz vorn am Knie auf Treppen", "Blockieren oder Wegknicken des Knies", "Leichte Steifheit nach dem Sitzen", "Unbehagen in der Hocke"],
           "answer": 1,
           "explanation": "Blockieren und Wegknicken müssen ärztlich abgeklärt werden. Die anderen Antworten gehören zum üblichen Muster dieser Beschwerde."
@@ -143,13 +143,13 @@
             "Die **Plantarfaszie** ist ein kräftiges Gewebeband entlang der Fußsohle, von der Ferse bis zum Vorderfuß. Sie stützt das Fußgewölbe und fängt die Belastungen beim Gehen und Laufen ab.",
             "Die **Plantarfasziitis** ist Schmerz unter der Ferse und am Fußgewölbe. Er ist oft bei den ersten Schritten nach Schlaf oder Ruhe am schlimmsten, lässt nach, sobald die Klientin in Bewegung kommt, und kehrt nach langem Stehen, Gehen oder Laufen zurück."
           ],
-          "picture": "Eine Bogensehne entlang der Fußsohle. Die Spannung hält das Gewölbe oben, und zu viel Zug macht sie an der Ferse wund.",
+          "picture": "Eine Bogensehne entlang der Fußsohle. Die Spannung hält das Gewölbe oben, und zu viel Zug reizt sie an der Ferse.",
           "memoryAid": {
             "title": "Erste Schritte tun weh",
             "text": "Morgenschmerz unter der Ferse ist ein klassisches Zeichen der Plantarfaszie."
           },
           "onTheCouch": "Frag nach den ersten Schritten am Morgen, nach Stunden im Stehen auf harten Böden und nach jeder neuen Aktivität. Suche die druckempfindliche Stelle, die meist knapp vor dem Fersenbein liegt.",
-          "simpler": "Die Plantarfaszie ist ein kräftiges Band unter dem Fuß, das das Gewölbe stützt. Ist sie wund, tut die Ferse bei den ersten Schritten nach der Ruhe am meisten weh."
+          "simpler": "Die Plantarfaszie ist ein kräftiges Band unter dem Fuß, das das Gewölbe stützt. Ist sie gereizt, tut die Ferse bei den ersten Schritten nach der Ruhe am meisten weh."
         },
         {
           "id": "m26-l3-care",
@@ -222,7 +222,7 @@
           "heading": "Ein einfacher Check und Verweis",
           "paragraphs": [
             "Vergleiche beide Sprunggelenke auf Schwellung, Bluterguss und Druckempfindlichkeit und beobachte, wie die Klientin geht. Bei einer Verstauchung sitzt die Druckempfindlichkeit oft direkt über den verletzten Bändern. Druckschmerz auf dem Knochen ist ein Grund, auf einen Bruch zu prüfen.",
-            "Schick die Klientin in die Notaufnahme oder wähle den örtlichen Notruf bei einem Knacken im Moment der Verletzung, veränderter Form, Taubheit oder Kribbeln oder blauer, grauer oder kalter Haut. Wenn sie den Fuß nicht belasten kann, wende dich an die örtliche Gesundheitsberatung ohne Notfall oder die Hausarztpraxis. Massiere in den ersten ein bis zwei Tagen nicht, weil das die Schwellung verstärken kann."
+            "Schick die Klientin in die Notaufnahme oder wähle den örtlichen Notruf bei einem Knacken im Moment der Verletzung, veränderter Form, Taubheit oder Kribbeln oder blauer, grauer oder kalter Haut. Wenn sie den Fuß nicht belasten kann, wende dich an den ärztlichen Bereitschaftsdienst oder die Hausarztpraxis. Massiere in den ersten ein bis zwei Tagen nicht, weil das die Schwellung verstärken kann."
           ],
           "picture": "Eine Checkliste auf einem Klemmbrett, jedes Kästchen von den Zehen bis zum Schienbein abgehakt.",
           "memoryAid": {

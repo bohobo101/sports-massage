@@ -24,7 +24,7 @@
           "heading": "Die Idee sicher anwenden",
           "paragraphs": [
             "Die übliche Methode ist gleichmäßiger Druck, der bis zu einem für die Klientin erträglichen Maß gesteigert und gehalten wird, bis der Schmerz nachlässt. Eine Übersicht über 15 Studien ergab, dass dies Nackenschmerzen kurzfristig verringern kann. Über dauerhafte Ergebnisse lässt sich weniger sagen.",
-            "Übertragener Schmerz ist zu erwarten, also warne die Klientin. Hör auf, wenn der Schmerz scharf oder zu stark ist oder wenn Taubheit oder Kribbeln auftritt. Drücke nie über einem vermuteten Bruch oder Blutgerinnsel. Schmerz und Schwellung in einer Wade oder einem Oberschenkel brauchen dringend ärztlichen Rat, keine Massage."
+            "Übertragener Schmerz ist zu erwarten, also warne die Klientin. Hör auf, wenn der Schmerz stechend oder zu stark ist oder wenn Taubheit oder Kribbeln auftritt. Drücke nie über einem vermuteten Bruch oder Blutgerinnsel. Schmerz und Schwellung in einer Wade oder einem Oberschenkel brauchen dringend ärztlichen Rat, keine Massage."
           ],
           "picture": "Einen Dimmer drehen, nicht anknipsen. Langsam steigern, halten und das Licht nachlassen lassen.",
           "memoryAid": {
@@ -32,7 +32,7 @@
             "text": "Steigere den Druck langsam, halte ihn und warte, bis der Schmerz nachlässt."
           },
           "onTheCouch": "Vereinbare vor dem Beginn ein Stoppwort oder Handzeichen, damit die Klientin dich jederzeit anhalten kann.",
-          "simpler": "Drücke langsam und halte, bis der Schmerz nachlässt. Er kann anderswo spürbar sein, also warne die Klientin. Hör auf, wenn er scharf oder zu stark ist oder wenn Taubheit oder Kribbeln auftritt."
+          "simpler": "Drücke langsam und halte, bis der Schmerz nachlässt. Er kann anderswo spürbar sein, also warne die Klientin. Hör auf, wenn er stechend oder zu stark ist oder wenn Taubheit oder Kribbeln auftritt."
         }
       ],
       "questions": [
@@ -53,14 +53,14 @@
         {
           "id": "m27-q1-3",
           "prompt": "Wann solltest du den Druck auf den Triggerpunkt beenden?",
-          "options": ["Wenn die Klientin langsam atmet", "Bei Taubheit, Kribbeln oder scharfem Schmerz", "Wenn in der Nähe ein dumpfes Ziehen zu spüren ist", "Wenn die Klientin eine Frage stellt"],
+          "options": ["Wenn die Klientin langsam atmet", "Bei Taubheit, Kribbeln oder stechendem Schmerz", "Wenn in der Nähe ein dumpfes Ziehen zu spüren ist", "Wenn die Klientin eine Frage stellt"],
           "answer": 1,
-          "explanation": "Taubheit, Kribbeln oder scharfer Schmerz heißt aufhören. Ein dumpfes Ziehen in der Nähe kann normaler übertragener Schmerz sein, also warne die Klientin davor und prüfe, ob es erträglich ist."
+          "explanation": "Taubheit, Kribbeln oder stechender Schmerz heißt aufhören. Ein dumpfes Ziehen in der Nähe kann normaler übertragener Schmerz sein, also warne die Klientin davor und prüfe, ob es erträglich ist."
         },
         {
           "id": "m27-q1-4",
           "prompt": "Eine Klientin hat pochenden Schmerz und eine Schwellung in einer Wade. Was tust du?",
-          "options": ["Fest auf die wunde Stelle drücken", "Nicht massieren und sie dringend zu ärztlichem Rat schicken", "Leichteren Druck anwenden", "Die Wade dehnen und nächste Woche nachsehen"],
+          "options": ["Fest auf die schmerzende Stelle drücken", "Nicht massieren und sie dringend zu ärztlichem Rat schicken", "Leichteren Druck anwenden", "Die Wade dehnen und nächste Woche nachsehen"],
           "answer": 1,
           "explanation": "Das können Zeichen eines Blutgerinnsels sein, das dringend ärztlichen Rat braucht. Keine Massage oder Dehnung ist sicher, bevor ein Gerinnsel ausgeschlossen wurde, so leicht sie auch sei."
         }
@@ -83,7 +83,7 @@
             "text": "Finde den empfindlichen Punkt, falte den Körper darum, halte und geh langsam zurück."
           },
           "onTheCouch": "Bitte die Klientin, die Empfindlichkeit vorher und nachher zu bewerten. Eine Veränderung um ein paar Punkte auf einer einfachen Skala ist es wert, notiert zu werden.",
-          "simpler": "Finde eine wunde Stelle und bring die Klientin dann in eine Position, in der sie nicht mehr wehtut. Halte etwa anderthalb Minuten, führe sie langsam zurück und prüfe die Stelle erneut."
+          "simpler": "Finde eine empfindliche Stelle und bring die Klientin dann in eine Position, in der sie nicht mehr wehtut. Halte etwa anderthalb Minuten, führe sie langsam zurück und prüfe die Stelle erneut."
         },
         {
           "id": "m27-l2-when",
@@ -98,7 +98,7 @@
             "text": "Die angenehme Stelle ist dort, wo sich die Empfindlichkeit legt."
           },
           "onTheCouch": "Bitte die Klientin, den empfindlichen Punkt vorher, währenddessen und nachher von zehn zu bewerten. Sag ehrlich, dass es manchen Menschen hilft und die Forschung noch dünn ist.",
-          "simpler": "Das ist eine sanfte Methode, die eine wunde Stelle vielleicht lindert, aber die Forschung ist schwach. Hör auf, wenn die Position neuen Schmerz, Taubheit, Kribbeln oder Schwindel auslöst."
+          "simpler": "Das ist eine sanfte Methode, die eine empfindliche Stelle vielleicht lindert, aber die Forschung ist schwach. Hör auf, wenn die Position neuen Schmerz, Taubheit, Kribbeln oder Schwindel auslöst."
         }
       ],
       "questions": [

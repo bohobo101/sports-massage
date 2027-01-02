@@ -1,12 +1,12 @@
 {"lessons":[
 {"id":"m35-l1-arts-toolkit","title":"ARTS, das Lot und das Endgefühl","sections":[
 {"id":"m35-l1-arts","heading":"ARTS: vier Fragen der Reihe nach","paragraphs":[
-"Dein Kurs fasst die praktische Untersuchung als **ARTS** zusammen. **Asymmetry** (Asymmetrie): Was sieht links und rechts verschieden aus? **Range** (Bewegungsumfang): Wie weit bewegt es sich, aktiv, passiv und gegen Widerstand? **Tenderness** (Druckschmerz): Was fühlst du, und wo ist es wund? **Special tests** (Spezialtests): Welcher zusätzliche Test würde die Frage beantworten, die noch offen ist?",
+"Dein Kurs fasst die praktische Untersuchung als **ARTS** zusammen. **Asymmetry** (Asymmetrie): Was sieht links und rechts verschieden aus? **Range** (Bewegungsumfang): Wie weit bewegt es sich, aktiv, passiv und gegen Widerstand? **Tenderness** (Druckschmerz): Was fühlst du, und wo tut es weh? **Special tests** (Spezialtests): Welcher zusätzliche Test würde die Frage beantworten, die noch offen ist?",
 "Spezialtests kommen aus gutem Grund zuletzt. Sie ergeben erst Sinn, wenn du zugehört, geschaut, bewegt und gefühlt hast. Ein Test ohne Frage ist nur ein Kunststück.",
 "Auch das Tasten hat eigene Werkzeuge: flache Finger für das Oberflächengewebe, Fingerbeeren für Details, ein Pinzettengriff zum Rollen eines Muskels, eine flache Hand für größere Flächen, der Ellenbogen für die Tiefe und der Handrücken zum Vergleichen der Wärme."],
 "memoryAid":{"title":"ARTS","text":"Asymmetrie, Bewegungsumfang (Range), Druckschmerz (Tenderness), Spezialtests."},
 "onTheCouch":"Schreib die vier Buchstaben an den Rand deiner Notizen und fülle jede Zeile jedes Mal aus. Teste die beschwerdefreie Seite zuerst, damit die Klientin weiß, wie sich normal anfühlt.",
-"simpler":"Such nach Unterschieden, prüf die Bewegung, fühl nach wunden Stellen und mach dann einen zusätzlichen Test, wenn noch eine Frage offen ist.",
+"simpler":"Such nach Unterschieden, prüf die Bewegung, fühl nach druckempfindlichen Stellen und mach dann einen zusätzlichen Test, wenn noch eine Frage offen ist.",
 "picture":"Eine Detektivin mit vier Notizbüchern: schauen, bewegen, fühlen, dann testen."},
 {"id":"m35-l1-plumb","heading":"Das Lot","paragraphs":[
 "Ein **Lot** ist eine Schnur mit einem Gewicht, sodass sie ganz gerade hängt. Echt oder gedacht gibt es dir etwas, womit du eine Person vergleichen kannst.",
@@ -25,7 +25,7 @@
 "simpler":"Fühl am Ende einer Bewegung, was dich stoppt. Knochen, Quetschen und Dehnen sind normal. Schmerz, Zupacken oder Rückprall sind es nicht.",
 "picture":"Türen schließen. Eine schließt am Rahmen, eine auf einem Kissen, eine spannt ein Gummiseil und eine prallt zurück, weil ein Schuh im Weg ist."}],
 "questions":[
-{"id":"m35-q1-1","prompt":"Wofür steht ARTS?","options":["Sprunggelenk, Rippe, Oberschenkel, Wirbelsäule (Ankle, rib, thigh, spine)","Asymmetrie, Bewegungsumfang, Druckschmerz, Spezialtests","Fragen, ruhen, behandeln, dehnen (Ask, rest, treat, stretch)","Aktiv, gegen Widerstand, getestet, wund (Active, resisted, tested, sore)"],"answer":1,"explanation":"ARTS ist eine Reihenfolge: Unterschiede suchen, Bewegung prüfen, fühlen und dann einen Spezialtest einsetzen, wenn noch einer nötig ist."},
+{"id":"m35-q1-1","prompt":"Wofür steht ARTS?","options":["Sprunggelenk, Rippe, Oberschenkel, Wirbelsäule (Ankle, rib, thigh, spine)","Asymmetrie, Bewegungsumfang, Druckschmerz, Spezialtests","Fragen, ruhen, behandeln, dehnen (Ask, rest, treat, stretch)","Aktiv, gegen Widerstand, getestet, schmerzhaft (Active, resisted, tested, sore)"],"answer":1,"explanation":"ARTS ist eine Reihenfolge: Unterschiede suchen, Bewegung prüfen, fühlen und dann einen Spezialtest einsetzen, wenn noch einer nötig ist."},
 {"id":"m35-q1-2","prompt":"Das Beugen des Knies stoppt, weil die Wade auf den Oberschenkel trifft. Welches Endgefühl ist das?","options":["Hart, Knochen auf Knochen","Leer","Federnde Blockierung","Weichteilannäherung"],"answer":3,"explanation":"Muskel trifft auf Muskel, deshalb fühlt sich der Stopp weich an. Es ist das normale Endgefühl beim Kniebeugen."},
 {"id":"m35-q1-3","prompt":"Ein Knie prallt zurück, bevor es ganz gestreckt ist. Worauf könnte dieses Endgefühl hinweisen?","options":["Ein Meniskusriss blockiert das Gelenk","Ein normaler Ellenbogen","Kräftige Beinbeuger","Eine gesunde Gelenkkapsel"],"answer":0,"explanation":"Eine federnde Blockierung ist abnorm und hängt damit zusammen, dass etwas im Weg ist, etwa ein gerissener Meniskus. Verweise."},
 {"id":"m35-q1-4","prompt":"Was ist ein leeres Endgefühl?","options":["Das Gelenk fühlt sich locker und schmerzfrei an","Knochen stoppt die Bewegung","Die Klientin stoppt dich wegen Schmerz, bevor du auf eine Grenze triffst","Der Muskel ist entspannt"],"answer":2,"explanation":"Nichts Festes hat die Bewegung gestoppt. Der Schmerz hat es getan. Das kann ein akutes Problem bedeuten, also nicht weiterschieben."}]},
@@ -111,7 +111,7 @@
 "**Lachman-Test:** Das Knie ist nur etwa 20 bis 30 Grad gebeugt. Eine Hand stabilisiert den Oberschenkel, die andere zieht das Schienbein nach vorn. Achte wieder auf zusätzliches Gleiten und einen weichen Anschlag.",
 "Der Lachman ist meist der bessere Test, weil die Beinbeuger das Schienbein nicht so leicht zurückhalten können. In einer Studie erkannte er etwa 88 Prozent der Risse, die vordere Schublade etwa 78 Prozent. Der Schubladentest ist bei einem frisch verletzten, geschwollenen Knie nicht verlässlich."],
 "memoryAid":{"title":"Schublade bei 90, Lachman bei 30","text":"Der Lachman ist der Faule: kaum gebeugt."},
-"onTheCouch":"Diese Tests brauchen Übung mit deiner Lehrperson, bevor du sie anwendest. Ein Knie, das geknallt hat, angeschwollen und weggeknickt ist, gehört verwiesen, egal was der Test sagt.",
+"onTheCouch":"Diese Tests brauchen Übung mit deiner Lehrperson, bevor du sie anwendest. Ein Knie, das geknallt hat, angeschwollen und weggeknickt ist, gehört ärztlich abgeklärt, egal was der Test sagt.",
 "simpler":"Das Schienbein nach vorn ziehen. Gleitet es zu weit und stoppt weich, kann das vordere Band gerissen sein. Der Lachman wird mit nur leicht gebeugtem Knie gemacht.",
 "picture":"Eine Küchenschublade herausziehen. Sie sollte mit einem Klacken stoppen, nicht matschig weiterrutschen."},
 {"id":"m35-l5-collateral","heading":"Valgusstress und Apley","paragraphs":[
@@ -163,7 +163,7 @@
 "**Neer-Test:** Stabilisiere mit einer Hand das Schulterblatt. Drehe mit der anderen den Arm nach innen und hebe ihn so weit wie möglich nach vorn und oben. Bekannter Schmerz spricht für gereiztes Gewebe unter dem Acromion.",
 "Keiner davon ist allein aussagekräftig. Der Neer zum Beispiel verändert die Wahrscheinlichkeit nur wenig. Zusammen und mit einer guten Vorgeschichte sind sie nützlicher."],
 "memoryAid":{"title":"Dose für Supra, Bär für Subscap","text":"Neer ist nah am Ohr: Der Arm geht ganz nach oben."},
-"onTheCouch":"Beginne mit leichtem Druck. Schmerz und Schwäche sind verschiedene Befunde, notiere also, welchen du gesehen hast. Echte Schwäche nach einer Verletzung gehört verwiesen.",
+"onTheCouch":"Beginne mit leichtem Druck. Schmerz und Schwäche sind verschiedene Befunde, notiere also, welchen du gesehen hast. Echte Schwäche nach einer Verletzung gehört ärztlich abgeklärt.",
 "simpler":"Daumen nach unten und drücken testet den oberen Manschettenmuskel. Hand auf die andere Schulter testet den vorderen. Arm ganz hoch testet auf Einklemmen.",
 "picture":"Die Dose leeren, den Bären umarmen, an die Decke greifen."},
 {"id":"m35-l7-elbow","heading":"Mill, Cozen und Phalen","paragraphs":[
@@ -182,7 +182,7 @@
 {"id":"m35-q7-4","prompt":"Worin unterscheiden sich Mills-Test und Cozen-Test?","options":["Mill ist für das Knie und Cozen für die Hüfte","Mill testet den inneren Ellenbogen und Cozen die Handwurzelknochen","Mill ist eine passive Dehnung und Cozen eine Anstrengung gegen Widerstand","Es gibt keinen Unterschied"],"answer":2,"explanation":"Beide suchen Schmerz beim Tennisellenbogen. Beim Mills-Test bewegst du den Arm, beim Cozen-Test drückt die Klientin gegen dich."}]},
 {"id":"m35-l8-press","title":"Der Zehn-Sekunden-Drucktest und die Triggerpunktlösung","sections":[
 {"id":"m35-l8-test","heading":"Der Zehn-Sekunden-Drucktest","paragraphs":[
-"Dein Kurs nutzt einen **Zehn-Sekunden-Drucktest**, um zu entscheiden, was mit einer wunden Stelle geschieht. Vereinbart eine Skala, auf der 0 nichts und 10 unerträglich ist. Drücke langsam, bis die Klientin etwa 7 sagt. Halte zehn Sekunden, oder bis zu 20, wenn die Stelle schon lange besteht. Frag, was passiert.",
+"Dein Kurs nutzt einen **Zehn-Sekunden-Drucktest**, um zu entscheiden, was mit einer schmerzenden Stelle geschieht. Vereinbart eine Skala, auf der 0 nichts und 10 unerträglich ist. Drücke langsam, bis die Klientin etwa 7 sagt. Halte zehn Sekunden, oder bis zu 20, wenn die Stelle schon lange besteht. Frag, was passiert.",
 "**Der Schmerz nimmt zu:** Behandle die Stelle als gereizt. Lass sofort los und drücke dort nicht erneut. **Der Schmerz bleibt gleich:** Dein Kurs liest das als verdicktes oder vernarbtes Gewebe und geht zu Friktionen über. **Der Schmerz lässt nach:** Dein Kurs liest das als Triggerpunkt, bereit zur Lösung.",
 "Du kannst auch drücken und dann die Bewegung erneut prüfen. Bewegt sich ein Gelenk danach besser, war dieser Muskel wahrscheinlich Teil der Einschränkung.",
 "Das ist eine Faustregel aus dem Unterricht, kein erwiesener Test. Er kann weder Entzündung noch Narbengewebe bestätigen, und 7 ist eine Obergrenze, kein Ziel. Viele Klientinnen kommen mit weniger gut zurecht."],
@@ -196,7 +196,7 @@
 "**Methode 2, drücken und lösen:** 5 Sekunden drücken, 2 Sekunden nachlassen, ohne den Kontakt zu verlieren, und bis zu 2 Minuten wiederholen. Dein Kurs schlägt das für hartnäckige Stellen vor.",
 "Schließe mit Effleurage, Bewegung und sanfter Dehnung ab. Was sagt die Forschung? Diese Art von Druck hilft Menschen, Druck auf die Stelle besser zu tolerieren, senkte aber den berichteten Schmerz nicht eindeutig. Versprich also „es fühlt sich vielleicht leichter an“, nicht „es wird geheilt“."],
 "memoryAid":{"title":"20 und folgen, 5 an 2 aus","text":"Die Zahlen für jede Methode."},
-"onTheCouch":"Beschränke dich auf eine oder zwei Stellen pro Sitzung und warne die Klientin, dass sie ein oder zwei Tage wund sein kann. Meide die Halsvorderseite, Knochenvorsprünge und alles, was kribbelt.",
+"onTheCouch":"Beschränke dich auf eine oder zwei Stellen pro Sitzung und warne die Klientin, dass sie ein oder zwei Tage Muskelkater haben kann. Meide die Halsvorderseite, Knochenvorsprünge und alles, was kribbelt.",
 "simpler":"Die Stelle halten und ihr folgen, während sie nachlässt, oder immer wieder drücken und lösen. Erträglich halten. Mit glatten Streichungen abschließen.",
 "picture":"Methode 1 ist, sich an eine langsame Tür zu lehnen, bis sie aufgeht. Methode 2 ist höfliches Klopfen, immer und immer wieder."},
 {"id":"m35-l8-cycle","heading":"Der Schmerz-Spasmus-Schmerz-Zyklus","paragraphs":[
@@ -222,9 +222,9 @@
 "picture":"Eine Robbe auf einem Felsen: flach, dann aufgestützt, dann Brust hoch."},
 {"id":"m35-l9-will","heading":"Williams: Vorbeugen","paragraphs":[
 "Die **Williams-Übungen** sind nach dem Arzt Paul Williams benannt. Sie gehen in die andere Richtung: **Flexion**, das Beugen des unteren Rückens nach vorn, mit Arbeit für Bauch- und Gesäßmuskeln.",
-"Sie wurden für Menschen entwickelt, deren Rücken beim Zurücklehnen wehtut. Das passt zu einem tiefen Hohlkreuz oder Facettengelenkschmerz. Die Version deines Kurses wird in Rückenlage mit angewinkelten Knien gemacht: den Rücken flach in den Boden drücken und fünf halten, dazu den Kopf anheben, ein Knie gegen die Hand drücken, dann beide Knie heranziehen.",
+"Sie wurden für Menschen entwickelt, deren Rücken beim Zurücklehnen wehtut. Das passt zu einem tiefen Hohlkreuz oder Facettengelenkschmerz. Die Version deines Kurses wird in Rückenlage mit angewinkelten Knien gemacht: den Rücken flach in den Boden drücken und fünf Sekunden halten, dazu den Kopf anheben, ein Knie gegen die Hand drücken, dann beide Knie heranziehen.",
 "Vergleiche die beiden. McKenzie wird oft genutzt, wenn Vorbeugen das Problem ist. Williams wird genutzt, wenn Zurücklehnen das Problem ist. Keines passt für alle."],
-"memoryAid":{"title":"Williams faltet, McKenzie hebt","text":"W wie wickeln, M wie eine Robbe machen."},
+"memoryAid":{"title":"Williams faltet, McKenzie hebt","text":"W wie wickeln, M wie Meeresrobbe."},
 "onTheCouch":"Frag, welche Richtung sich besser anfühlt, Beugen oder Zurücklehnen, und respektiere es. Drücke nie durch den Schmerz. Verweise bei Beinschwäche, Taubheit oder Veränderungen von Blase oder Darm.",
 "simpler":"Williams-Übungen rollen den Rücken nach vorn ein. Sie können Menschen passen, denen Zurücklehnen wehtut.",
 "picture":"McKenzie ist eine Robbe, Williams ist eine Assel, die sich einrollt."}],

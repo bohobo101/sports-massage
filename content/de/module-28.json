@@ -74,7 +74,7 @@
           "id": "m28-l2-spine",
           "heading": "Wirbelsäule: wähle etwas, das die Klientin auch macht",
           "paragraphs": [
-            "**Bird Dog** und **Unterarmstütz** (Plank) sind zwei häufige Wahlen. Bird Dog, im Vierfüßlerstand mit ausgestrecktem Gegenarm und Gegenbein, arbeitet die Rückenstrecker und die Gesäßmuskeln. Der Unterarmstütz arbeitet auch die Bauchmuskeln. Modul 22 hat mehr zum Unterarmstütz.",
+            "**Bird Dog** und **Unterarmstütz** (Plank) sind zwei häufige Wahlen. Bird Dog, im Vierfüßlerstand mit ausgestrecktem Gegenarm und Gegenbein, trainiert die Rückenstrecker und die Gesäßmuskeln. Der Unterarmstütz trainiert auch die Bauchmuskeln. Modul 22 hat mehr zum Unterarmstütz.",
             "Du hörst vielleicht, dass alle mit Rückenschmerzen spezielle Rumpfübungen brauchen. Eine Cochrane-Übersicht ergab, dass sie etwa so gut sind wie andere Arten von Übungen, also wähle, was die Klientin mag, sicher ausführen kann und beibehält. Hör auf, wenn der Schmerz ausstrahlt oder neue Beschwerden auftreten."
           ],
           "picture": "Ein Vorstehhund, der auf einen Vogel zeigt: eine Pfote nach vorn, das gegenüberliegende Hinterbein nach hinten gestreckt, vollkommen still.",
@@ -83,13 +83,13 @@
             "text": "Keine Übungsart ist bei lang anhaltenden Rückenschmerzen klar besser, also wähle eine, die gemacht wird."
           },
           "onTheCouch": "Beginne mit ein paar Sekunden im Bird Dog und achte auf Wackeln oder einen durchhängenden Rücken. Mach es leichter, indem nur das Bein bewegt wird.",
-          "simpler": "Bird Dog und Unterarmstütz arbeiten beide Rücken und Rumpf. Keine Übungsart ist bei Rückenschmerzen klar die beste, also wähle eine, die die Klientin mag und weiter macht."
+          "simpler": "Bird Dog und Unterarmstütz trainieren beide Rücken und Rumpf. Keine Übungsart ist bei Rückenschmerzen klar die beste, also wähle eine, die die Klientin mag und weiter macht."
         },
         {
           "id": "m28-l2-hip",
           "heading": "Hüfte: die Seite kräftigen, die Vorderseite sanft dehnen",
           "paragraphs": [
-            "Die **Hüftabduktion**, also das Bein zur Seite heben, arbeitet den mittleren Gesäßmuskel und die anderen Muskeln an der Außenseite der Hüfte. Die Klientin kann sie in Seitenlage machen. Füge ein kleines Gewicht erst hinzu, wenn es leicht wird.",
+            "Die **Hüftabduktion**, also das Bein zur Seite heben, trainiert den mittleren Gesäßmuskel und die anderen Muskeln an der Außenseite der Hüfte. Die Klientin kann sie in Seitenlage machen. Füge ein kleines Gewicht erst hinzu, wenn es leicht wird.",
             "Fühlt sich die Hüftvorderseite verspannt an, füge eine kurze, sanfte Dehnung der Hüftbeuger hinzu. In einer Übersicht über Studien verringerten Dehnungen von 30 bis 90 Sekunden die Leistung nicht, sehr lange dagegen ganz leicht. Halte bei beiden Übungen das Becken ruhig."
           ],
           "picture": "Eine Zugbrücke, die sich langsam hebt und langsam senkt, während die Burg still steht.",
@@ -125,10 +125,10 @@
         },
         {
           "id": "m28-q2-4",
-          "prompt": "Welche Muskeln arbeitet Bird Dog hauptsächlich?",
+          "prompt": "Welche Muskeln trainiert Bird Dog hauptsächlich?",
           "options": ["Rückenstrecker und Gesäßmuskeln", "Bizeps und Trizeps", "Wadenmuskeln", "Halsbeuger"],
           "answer": 0,
-          "explanation": "Bird Dog arbeitet die Muskeln entlang des Rückens und das Gesäß. Der Arm streckt sich zwar aus, aber Bizeps und Trizeps sind nicht das Hauptziel."
+          "explanation": "Bird Dog trainiert die Muskeln entlang des Rückens und das Gesäß. Der Arm streckt sich zwar aus, aber Bizeps und Trizeps sind nicht das Hauptziel."
         }
       ]
     },
@@ -140,7 +140,7 @@
           "id": "m28-l3-shoulder",
           "heading": "Schulter: erst schwingen, dann kräftigen",
           "paragraphs": [
-            "Das **Pendel** ist ein sanfter Einstieg. Die Klientin beugt sich mit einer Hand auf einem Tisch nach vorn, lässt den wunden Arm hängen und schwingt ihn locker vor und zurück, von Seite zu Seite und im Kreis.",
+            "Das **Pendel** ist ein sanfter Einstieg. Die Klientin beugt sich mit einer Hand auf einem Tisch nach vorn, lässt den schmerzenden Arm hängen und schwingt ihn locker vor und zurück, von Seite zu Seite und im Kreis.",
             "Danach folgen Dehnungen und Kräftigung für die Rotatorenmanschette und die Muskeln rund um das Schulterblatt, alles ohne Schmerz. Halte die Schulter in Bewegung, aber verringere wiederholte Über-Kopf-Arbeit, solange sie gereizt ist."
           ],
           "picture": "Eine Standuhr. Der Körper ist das Gehäuse, das still steht, und der Arm ist das Pendel, das ohne Anstrengung schwingt.",
@@ -155,7 +155,7 @@
           "id": "m28-l3-knee",
           "heading": "Knie: halbe Kniebeugen und Hüften",
           "paragraphs": [
-            "Eine **halbe Kniebeuge** arbeitet den Musculus quadriceps, die Gesäßmuskeln und die ischiocrurale Muskulatur. Die Klientin senkt die Hüften um etwa 25 cm, als würde sie sich auf einen Stuhl setzen, mit dem Gewicht auf den Fersen, und steht dann auf. Eine Stuhllehne oder Wand hilft beim Gleichgewicht.",
+            "Eine **halbe Kniebeuge** trainiert den Musculus quadriceps, die Gesäßmuskeln und die ischiocrurale Muskulatur. Die Klientin senkt die Hüften um etwa 25 cm, als würde sie sich auf einen Stuhl setzen, mit dem Gewicht auf den Fersen, und steht dann auf. Eine Stuhllehne oder Wand hilft beim Gleichgewicht.",
             "Füge die Hüftabduktion aus Lektion 28.2 hinzu, weil Übungen für Hüfte und Knie zusammen bei Kniescheibenschmerz vielleicht mehr helfen als Knieübungen allein. Kniebeugen können Kniescheibenschmerz auslösen, nutze also einen kleineren Umfang oder eine andere Übung, wenn es wehtut."
           ],
           "picture": "Sich auf eine kalte Toilettenbrille setzen. Langsam, kontrolliert und bereit, gleich wieder aufzustehen.",
@@ -222,7 +222,7 @@
           "heading": "Ellenbogen, Handgelenk und Hand",
           "paragraphs": [
             "Beim Tennisellenbogen können Übungen zur Kräftigung der Unterarmmuskeln helfen, sobald die Klientin verringert hat, was es verschlimmert. Steigere langsam über Wochen.",
-            "Beim Karpaltunnelsyndrom gibt es wenig Evidenz, dass Handübungen die Beschwerden lindern. Eine Nachtschiene und weniger kräftiges Greifen kommen zuerst. Brich jede Handübung ab, die Taubheit, Kribbeln oder scharfen Schmerz auslöst."
+            "Beim Karpaltunnelsyndrom gibt es wenig Evidenz, dass Handübungen die Beschwerden lindern. Eine Nachtschiene und weniger kräftiges Greifen kommen zuerst. Brich jede Handübung ab, die Taubheit, Kribbeln oder stechenden Schmerz auslöst."
           ],
           "picture": "Eine Tonleiter auf dem Klavier lernen. Langsam, leicht und regelmäßig ist besser als laut und einmal im Monat.",
           "memoryAid": {
@@ -230,7 +230,7 @@
             "text": "Reizung verringern, dann den Muskel aufbauen."
           },
           "onTheCouch": "Bitte die Klientin, dir zu zeigen, wie sie eine Tasche oder ein Handy greift. Ändere immer nur eine Gewohnheit auf einmal.",
-          "simpler": "Beim Tennisellenbogen die Belastung senken und dann den Unterarm kräftigen. Beim Karpaltunnel helfen Handübungen vielleicht ein wenig. Hör auf bei Taubheit, Kribbeln oder scharfem Schmerz."
+          "simpler": "Beim Tennisellenbogen die Belastung senken und dann den Unterarm kräftigen. Beim Karpaltunnel helfen Handübungen vielleicht ein wenig. Hör auf bei Taubheit, Kribbeln oder stechendem Schmerz."
         }
       ],
       "questions": [
@@ -251,9 +251,9 @@
         {
           "id": "m28-q4-3",
           "prompt": "Wann sollte die Klientin eine Hand- oder Handgelenkübung abbrechen?",
-          "options": ["Wenn sie eine angenehme Dehnung spürt", "Wenn Taubheit, Kribbeln oder scharfer Schmerz auftritt", "Nie", "Wenn ihr langweilig ist"],
+          "options": ["Wenn sie eine angenehme Dehnung spürt", "Wenn Taubheit, Kribbeln oder stechender Schmerz auftritt", "Nie", "Wenn ihr langweilig ist"],
           "answer": 1,
-          "explanation": "Taubheit, Kribbeln oder scharfer Schmerz sind Gründe abzubrechen. Eine angenehme Dehnung und Langeweile sind keine Gründe."
+          "explanation": "Taubheit, Kribbeln oder stechender Schmerz sind Gründe abzubrechen. Eine angenehme Dehnung und Langeweile sind keine Gründe."
         },
         {
           "id": "m28-q4-4",
