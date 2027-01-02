@@ -1,3 +1,159 @@
 {
-  "lessons": []
+  "lessons": [
+    {
+      "id": "m21-l1-consent",
+      "title": "Consentimiento y fichas de clientes",
+      "sections": [
+        {
+          "id": "m21-l1-valid",
+          "heading": "Qué hace válido el consentimiento",
+          "paragraphs": [
+            "Antes de tratar a nadie, necesitas su **consentimiento**. El NHS señala tres cosas que lo hacen válido.",
+            "**Voluntario**: la decisión es de la propia persona, sin presión tuya, de amistades o de la familia. **Informado**: sabe en qué consiste el tratamiento, incluidos sus beneficios y riesgos. **Capacidad**: puede entender la información y usarla para decidir.",
+            "Una persona adulta con capacidad puede rechazar el tratamiento, y esa decisión debe respetarse."
+          ],
+          "picture": "Un taburete de tres patas con los rótulos Voluntario, Informado y Capacidad. Quita cualquiera de las patas y el taburete, y tu consentimiento, se cae.",
+          "memoryAid": {"title": "El taburete VIC", "text": "Voluntario, Informado, Capacidad. Las tres patas, o el consentimiento se cae."},
+          "onTheCouch": "Explica qué piensas hacer y por qué, menciona los efectos posteriores probables y pregunta «¿Te parece bien?» antes de empezar. Vuelve a comprobarlo antes de trabajar una zona nueva y para si te lo pide.",
+          "simpler": "El consentimiento es válido cuando es voluntario (es su elección), informado (sabe en qué consiste, incluidos los riesgos) y tiene capacidad (puede entenderlo y decidir)."
+        },
+        {
+          "id": "m21-l1-records",
+          "heading": "Cuidar las fichas de tus clientes",
+          "paragraphs": [
+            "Tus notas de consulta y **SOAP** contienen información sobre la salud de tus clientes.",
+            "Según el **RGPD del Reino Unido (UK GDPR)**, los datos de salud son de «**categoría especial**» y necesitan protección adicional. Abarcan más que los diagnósticos: cuenta todo lo que revele algo sobre la salud de una persona.",
+            "Así que guarda las notas de forma segura, recoge solo lo que necesites y sé claro con tus clientes sobre cómo se usa su información."
+          ],
+          "picture": "Un archivador cerrado con llave y una pegatina dorada de «categoría especial» en el cajón de las notas de clientes.",
+          "memoryAid": {"title": "Las notas de salud llevan candado de oro", "text": "Los datos de salud son de categoría especial. Llevan el candado más fuerte: guárdalos bien, conserva solo lo necesario y explica a tus clientes cómo se usan."},
+          "onTheCouch": "No dejes las fichas en el mostrador de recepción ni comentes la lesión de un cliente con otro. Guarda las notas de forma segura, en papel o en formato digital.",
+          "simpler": "Las notas de salud de tus clientes son datos de categoría especial según el UK GDPR. Guárdalas bien y recoge solo lo que necesites."
+        }
+      ],
+      "questions": [
+        {"id": "m21-q1-1", "prompt": "Según el NHS, ¿qué tres cosas hacen válido el consentimiento?", "options": ["Firmado, fechado, con testigo", "Voluntario, informado, capacidad", "Verbal, escrito, grabado", "Rápido, sencillo, gratis"], "explanation": "El taburete VIC: voluntario, informado, capacidad. Firmar y fechar puede dejar constancia del consentimiento, pero no lo hace válido por sí solo. Las otras opciones no son los criterios del NHS."},
+        {"id": "m21-q1-2", "prompt": "La pareja de tu cliente insiste en que se dé un masaje, pero tu cliente parece reacio. ¿Qué parte del consentimiento peligra?", "options": ["Informado", "Voluntario", "Capacidad", "Ninguna"], "explanation": "Voluntario: la decisión debe estar libre de presión de amistades o familia. Puede que esté informado y tenga capacidad, pero la presión derriba la pata de lo voluntario."},
+        {"id": "m21-q1-3", "prompt": "Según el UK GDPR, ¿qué tipo de datos son las notas de salud de tus clientes?", "options": ["Datos corrientes", "Datos de categoría especial", "Datos públicos", "No son datos"], "explanation": "Los datos de salud son de categoría especial y necesitan protección adicional. No son corrientes ni públicos, y las notas sobre personas sin duda cuentan como datos."},
+        {"id": "m21-q1-4", "prompt": "Una persona adulta con capacidad dice «para» a mitad de un masaje. ¿Qué debes hacer?", "options": ["Terminar rápido la zona primero", "Parar y respetar su decisión", "Convencerla para seguir", "Seguir con más suavidad"], "explanation": "Para: una persona adulta con capacidad puede negarse, y el consentimiento se puede retirar. Terminar, convencer o seguir más suave ignoran lo que ha dicho."}
+      ]
+    },
+    {
+      "id": "m21-l2-contraindications",
+      "title": "Contraindicaciones: cuándo no dar masaje",
+      "sections": [
+        {
+          "id": "m21-l2-types",
+          "heading": "Total, local y «ten cuidado»",
+          "paragraphs": [
+            "Una **contraindicación** es una razón para no tratar, o para no tratar de cierta manera.",
+            "Las **contraindicaciones totales (absolutas)** significan nada de masaje. La fiebre y la infección general aguda son ejemplos habituales, porque el masaje puede extender la infección y empeorar los síntomas. Una sospecha de **TVP** es otra, porque trabajar el tejido podría desprender el coágulo.",
+            "Las **contraindicaciones locales** significan evitar esa zona, pero puedes tratar en otro sitio: heridas abiertas, quemaduras, enfermedades contagiosas de la piel y el lugar de una lesión reciente. Las **contraindicaciones relativas** significan que puedes tratar, pero adaptando lo que haces.",
+            "Distintas fuentes clasifican algunas afecciones en grupos distintos. Si tienes dudas, no trates y deriva."
+          ],
+          "picture": "Tres semáforos. Rojo sobre toda la camilla (total: sin masaje). Rojo sobre un trozo de piel y verde en el resto (local). Ámbar intermitente (relativa: ve con cuidado y adapta).",
+          "memoryAid": {"title": "Camilla roja, parche rojo, ámbar", "text": "Total: camilla roja, sin masaje. Local: parche rojo, evita esa zona. Relativa: ámbar, adapta el tratamiento. ¿Dudas? Para y deriva."},
+          "onTheCouch": "Alguien llega con fiebre y dice que tiene gripe: cambia la cita. Alguien con un rasguño en la espinilla: evita el rasguño y trata el resto.",
+          "simpler": "Las contraindicaciones totales (como fiebre o sospecha de TVP) significan sin masaje. Las locales (como una herida abierta) significan evitar esa zona. Las relativas significan adaptar. Si dudas, no trates."
+        },
+        {
+          "id": "m21-l2-dvt",
+          "heading": "Por qué la TVP encabeza la lista",
+          "paragraphs": [
+            "Conociste la TVP en el Módulo 18: dolor pulsátil, hinchazón y piel caliente, normalmente en un gemelo o un muslo.",
+            "El NHS advierte que un coágulo puede viajar a los pulmones (una **embolia pulmonar**), que es muy grave. Por eso una sospecha de TVP es una contraindicación total para el masaje, y por eso derivas en vez de tratar.",
+            "Si alguien tiene un gemelo caliente, hinchado y dolorido, sobre todo tras un viaje largo, una operación o un periodo de inmovilidad, no lo masajees. Aconséjale que pida consejo médico urgente."
+          ],
+          "picture": "Un coágulo en una vena de la pierna como un corcho en una tubería, con un cartel que dice «no sacudas la tubería».",
+          "memoryAid": {"title": "No sacudas la tubería", "text": "Una sospecha de coágulo es un corcho en la tubería. El masaje podría soltarlo. Manos fuera y deriva con urgencia."},
+          "onTheCouch": "Pregunta en tu formulario de consulta por operaciones recientes, viajes largos e hinchazón de piernas. Si las respuestas te preocupan, deriva antes de cualquier trabajo en las piernas.",
+          "simpler": "Un coágulo de TVP puede viajar a los pulmones, que es muy grave. Nunca masajees una sospecha de TVP: deriva para consejo médico urgente."
+        }
+      ],
+      "questions": [
+        {"id": "m21-q2-1", "prompt": "¿Cuál es una contraindicación total (absoluta)?", "options": ["Un pequeño rasguño en la espinilla", "Fiebre con una infección aguda", "Isquiotibiales tensos", "Una cicatriz antigua ya curada"], "explanation": "Fiebre e infección aguda: camilla roja, sin masaje. Un rasguño es una contraindicación local (evita ese parche). Los isquiotibiales tensos son un motivo para masajear, y una cicatriz antigua curada no es una contraindicación."},
+        {"id": "m21-q2-2", "prompt": "¿Qué significa una contraindicación local?", "options": ["Nada de masaje", "Evitar la zona afectada, pero puedes tratar en otro sitio", "Masajear más fuerte allí", "Masajear solo esa zona"], "explanation": "Parche rojo: evita esa zona y trata el resto. «Nada de masaje» es una contraindicación total, y masajear más fuerte o solo allí lo entiende al revés."},
+        {"id": "m21-q2-3", "prompt": "¿Por qué una sospecha de TVP es una contraindicación total?", "options": ["Hace que la piel tenga cosquillas", "El masaje podría desprender el coágulo, que podría viajar a los pulmones", "Es contagiosa", "Solo afecta a los brazos"], "explanation": "No sacudas la tubería: un coágulo desprendido podría convertirse en una embolia pulmonar. La TVP no es contagiosa ni da cosquillas, y suele afectar a la pierna."},
+        {"id": "m21-q2-4", "prompt": "No sabes si una afección permite masajear con seguridad. ¿Qué debes hacer?", "options": ["Masajear suavemente y ver qué pasa", "No tratar y derivar", "Preguntar a otro cliente", "Buscar en internet durante la sesión y seguir"], "explanation": "¿Dudas? Para y deriva. «Suave y a ver» sigue asumiendo un riesgo, preguntar a otro cliente rompe la confidencialidad y una búsqueda rápida a media sesión no es una base segura para tratar."}
+      ]
+    },
+    {
+      "id": "m21-l3-professional",
+      "title": "Práctica profesional y un caso para unirlo todo",
+      "sections": [
+        {
+          "id": "m21-l3-code",
+          "heading": "Códigos de conducta y tu ámbito",
+          "paragraphs": [
+            "En el Reino Unido, el **Complementary and Natural Healthcare Council** (**CNHC**) es el regulador voluntario de muchas terapias complementarias. Los profesionales que se inscriben en su registro deben comprometerse a seguir su **Código de Conducta**, Ética y Desempeño.",
+            "El código abarca respetar la dignidad, la individualidad y la intimidad de los clientes, mantener la información en confidencialidad y pedir consentimiento antes de compartirla. También es la referencia que se usa si alguien presenta una queja.",
+            "Parte de ser profesional es conocer tu **ámbito**: los límites de aquello para lo que tienes formación. Los masajistas deportivos no diagnostican enfermedades. Cuando algo queda fuera de tu ámbito, deriva."
+          ],
+          "picture": "Un masajista deportivo con un gran mapa de su «ámbito» y, en el borde, un poste indicador que señala a «médico de cabecera», «fisio» y «urgencias».",
+          "memoryAid": {"title": "Conoce tu mapa, usa los postes", "text": "Quédate dentro de tu ámbito. En el borde del mapa, sigue los postes: médico de cabecera, fisio o urgencias."},
+          "onTheCouch": "Si alguien pregunta «¿Es el cartílago roto?», puedes explicar lo que has encontrado y sugerirle que vea a un fisioterapeuta o al médico de cabecera para un diagnóstico, en lugar de adivinar.",
+          "simpler": "Sigue un código profesional (como el del CNHC), mantén en privado la información de tus clientes y deriva todo lo que quede fuera de tu formación."
+        },
+        {
+          "id": "m21-l3-case",
+          "heading": "Un caso para unirlo todo",
+          "paragraphs": [
+            "Sam, de 28 años, juega al fútbol los domingos. Hace cuatro días sintió un dolor agudo en la parte de atrás del muslo derecho al esprintar. Tiene moratón y sensibilidad, puede caminar, pero le duele alargar la zancada. Sin entumecimiento, sin fiebre y el gemelo no está hinchado.",
+            "Valoración (Módulos 17 y 18): la historia de Sam no muestra señales de alarma ni signos de TVP, así que pide consentimiento y después haz las pruebas. Un dolor repentino al esprintar encaja con una **distensión de isquiotibiales**. No se nota ningún hueco, así que no parece un grado 3.",
+            "Plan (Módulos 16 y 20): a los cuatro días, Sam está entre el pico de inflamación y el comienzo de la proliferación, así que nada de trabajo profundo en la lesión. Acuerda el plan con Sam, trabaja otras zonas, explica **PEACE** y **LOVE**, fijad juntos un objetivo **SMART** y derívale a fisioterapia para ejercicios de carga. Revisión la semana que viene."
+          ],
+          "picture": "Sam en la camilla, con notitas de cada módulo pegadas en la pierna: «¿distensión?», «sin señales de alarma», «día 4: cemento fresco», «objetivo SMART», «consentimiento ✓».",
+          "memoryAid": {"title": "Cuéntalo con una mano", "text": "Cada caso, dedo a dedo. Pulgar: escucha la historia y busca señales de alarma. Índice: pide consentimiento y haz las pruebas. Corazón: averigua la fase de curación. Anular: acordad el plan. Meñique: trata y revisa."},
+          "onTheCouch": "Así es una sesión real. Cada módulo te da una pieza, y el caso es donde se juntan.",
+          "simpler": "Sam se distendió un isquiotibial hace cuatro días. Sin señales de alarma. Es pronto para el trabajo profundo ahí, así que trata alrededor, explica, fijad un objetivo y deriva para ejercicios."
+        }
+      ],
+      "questions": [
+        {"id": "m21-q3-1", "prompt": "¿Qué es el CNHC?", "options": ["Una licencia obligatoria para todo masaje", "El regulador voluntario británico de muchas terapias complementarias", "Un hospital del NHS", "Una técnica de masaje"], "explanation": "Un regulador voluntario: inscribirse es una elección, pero quien se inscribe debe seguir su código. No es una licencia obligatoria, ni un hospital, ni una técnica."},
+        {"id": "m21-q3-2", "prompt": "Alguien te pide que diagnostiques su problema de rodilla. ¿Cuál es la respuesta profesional?", "options": ["Adivinar el diagnóstico más probable", "Explicar lo que has encontrado y derivar para un diagnóstico", "Decirle que no es nada", "Negarte a hablar del tema"], "explanation": "Quédate en tu ámbito: comparte tus hallazgos y usa los postes. Adivinar o restar importancia va más allá de tu formación, y negarte a hablarlo le deja sin ayuda."},
+        {"id": "m21-q3-3", "prompt": "En el caso de Sam, ¿por qué no se hace trabajo profundo en los isquiotibiales?", "options": ["Los isquiotibiales nunca necesitan masaje", "A los cuatro días la lesión aún está al principio de la curación", "Sam es demasiado joven", "Porque es domingo"], "explanation": "Cemento fresco, no pisar: el día cuatro está cerca del pico de inflamación y del comienzo de la proliferación. Los isquiotibiales sí se benefician del masaje más adelante, y ni la edad ni el día de la semana son la razón."},
+        {"id": "m21-q3-4", "prompt": "¿Cuál es el orden correcto para trabajar cualquier caso?", "options": ["Plan, consentimiento, historia y señales de alarma, pruebas, fase de curación", "Historia y señales de alarma, consentimiento, pruebas, fase de curación, plan", "Historia, pruebas, señales de alarma, fase de curación, plan, consentimiento", "Pruebas, historia, consentimiento, plan, señales de alarma"], "explanation": "Historia y señales de alarma, consentimiento, pruebas, fase de curación, plan. Los otros órdenes prueban o planifican antes de buscar señales de alarma y pedir consentimiento, lo que no es seguro."}
+      ]
+    },
+    {
+      "id": "m21-l4-more-cases",
+      "title": "Dos casos más: un gemelo y un hombro",
+      "sections": [
+        {
+          "id": "m21-l4-calf",
+          "heading": "Caso: un gemelo dolorido tras un vuelo largo",
+          "paragraphs": [
+            "Jo, de 45 años, corre con mucha afición. Hace tres días volvió de un vuelo de 9 horas. Ahora el gemelo izquierdo le duele y le late, parece algo hinchado y más oscuro que el derecho, y está caliente. Jo cree que es un calambre y te pide que lo «frotes para quitarlo».",
+            "Primero la historia (Módulo 18). Pregunta por el vuelo, operaciones, medicamentos y respiración. Jo toma la píldora anticonceptiva combinada. El NHS incluye los viajes de más de 4 horas en avión, coche o tren, y la píldora combinada, entre las cosas que aumentan el riesgo de **TVP**.",
+            "Compáralo con lo que sabes. Las agujetas siguen a un entrenamiento duro o poco habitual, sobre todo correr cuesta abajo (Módulo 17), y Jo no ha corrido desde antes del viaje. El dolor de Jo está en una sola pierna, con hinchazón, calor y piel más oscura, que son los signos de TVP del NHS.",
+            "Plan: nada de masaje en esa pierna (Módulo 21.2). Explica con calma por qué y aconseja a Jo que pida una cita urgente con su médico de cabecera o llame a su línea local de consejo sanitario no urgente. Si Jo empieza a tener falta de aire o dolor en el pecho, que llame al número de emergencias de su zona o de su país, porque el coágulo puede haber llegado a los pulmones. Anota lo que viste y lo que aconsejaste."
+          ],
+          "picture": "La maleta de Jo aún junto a la puerta, con una etiqueta que dice «9 horas», y un gemelo rojo, hinchado y reluciente junto a otro normal.",
+          "memoryAid": {"title": "Viaje largo, un gemelo caliente, manos fuera", "text": "Un gemelo caliente tras un viaje largo es una señal de stop, no un nudo. Llamada al médico, y al número de emergencias si falla la respiración."},
+          "onTheCouch": "Aunque tu cliente esté seguro de que es un calambre, puedes decir: «Hoy no voy a trabajar en esta pierna, porque un médico tiene que revisar antes estos signos. Prefiero ir sobre seguro y verte cuando te hayan visto».",
+          "simpler": "Un gemelo hinchado, caliente y con dolor pulsátil tras un vuelo largo podría ser un coágulo. No lo masajees. Envía a tu cliente a una cita médica urgente o a su línea de consejo sanitario, y al número de emergencias si tiene falta de aire o dolor en el pecho."
+        },
+        {
+          "id": "m21-l4-shoulder",
+          "heading": "Caso: el hombro de una nadadora",
+          "paragraphs": [
+            "Priya, de 34 años, nada en un club cuatro veces por semana. En dos meses le ha ido apareciendo un dolor en la parte externa del hombro derecho. Le duele al levantar el brazo hacia un lado, a media altura, y al estirarlo por encima de la cabeza. No hubo caída ni lesión.",
+            "Primero las señales de alarma. El hombro no está caliente ni hinchado, Priya no tiene fiebre, sudores nocturnos ni pérdida de peso, ni dolor en el pecho o falta de aire. Aún puede levantar el brazo. El dolor de hombro puede venir del corazón o del cuello, así que estas preguntas importan.",
+            "¿Qué encaja? Un dolor que crece despacio en una deportista que mueve los brazos por encima de la cabeza, con un **arco doloroso** a media elevación lateral, hace más probable un problema del **manguito de los rotadores** (Módulo 12). Hoy se suele llamar **dolor de hombro relacionado con el manguito de los rotadores**. Faltan pruebas de que el tendón esté siendo «pellizcado», así que no prometas liberar un tendón atrapado.",
+            "Plan: el tratamiento principal es el ejercicio, así que deriva a Priya a fisioterapia para fortalecer el manguito de los rotadores y los músculos de alrededor de la escápula. El masaje puede apoyar ese plan, por ejemplo en la parte alta de la espalda y los músculos del hombro, dentro de lo que le resulte cómodo. Acordad un objetivo SMART, como nadar sus series habituales sin dolor."
+          ],
+          "picture": "Un arcoíris dibujado en el aire mientras Priya levanta el brazo hacia un lado, con una nubecita de dibujos animados que dice «ay» en mitad del arco.",
+          "memoryAid": {"title": "Arco es manguito; fiebre, caída o pecho es derivar", "text": "Un arco doloroso apunta al manguito de los rotadores. Un hombro caliente con fiebre, una caída seguida de debilidad o dolor en el pecho significan derivar, no tratar."},
+          "onTheCouch": "Si alguien con dolor de hombro de repente no puede levantar el brazo tras una caída, o la articulación está roja y caliente y se encuentra mal, para y envíale a buscar ayuda médica el mismo día.",
+          "simpler": "Un dolor de hombro que crece despacio en una nadadora y duele a media elevación lateral sugiere un problema del manguito de los rotadores. Busca señales de alarma, deriva a fisioterapia para fortalecer y usa el masaje para apoyar el plan."
+        }
+      ],
+      "questions": [
+        {"id": "m21-q4-1", "prompt": "Jo tiene un gemelo caliente, hinchado y con dolor pulsátil tres días después de un vuelo de 9 horas. ¿Qué haces?", "options": ["No masajear la pierna y aconsejar una cita médica urgente o la línea de consejo sanitario", "Masajear suavemente para aliviar el calambre", "Usar fricción profunda para deshacer el nudo", "Esperar a ver cómo está la semana que viene"], "explanation": "Viaje largo, un gemelo caliente, manos fuera: son signos de TVP, así que deriva con urgencia y no trates. Un masaje suave o la fricción podrían ser peligrosos, y esperar una semana retrasa la atención."},
+        {"id": "m21-q4-2", "prompt": "¿Cuándo debe Jo llamar al número de emergencias en lugar de a la línea de consejo sanitario no urgente?", "options": ["Si necesita un justificante de baja", "Si empieza a tener falta de aire o dolor en el pecho", "Si el gemelo sigue dolorido mañana", "Si le duelen las piernas tras una carrera dura cuesta abajo"], "explanation": "El NHS dice que, ante síntomas de TVP con falta de aire o dolor en el pecho, llame al número de emergencias de su zona o de su país, porque el coágulo puede haber llegado a los pulmones. Un gemelo dolorido solo es cosa de cita urgente o línea de consejo, las piernas doloridas tras una carrera cuesta abajo encajan con agujetas y un justificante no es una urgencia."},
+        {"id": "m21-q4-3", "prompt": "Priya tiene un dolor de hombro de aparición lenta que duele a media elevación lateral. ¿Qué encaja mejor?", "options": ["Una TVP en el brazo", "Conmoción cerebral", "Dolor de hombro relacionado con el manguito de los rotadores", "Tendinopatía de Aquiles"], "explanation": "Un arco doloroso en una deportista con brazos por encima de la cabeza apunta al manguito. La tendinopatía de Aquiles está en el tobillo, una TVP causa dolor pulsátil e hinchazón, no un arco doloroso, y la conmoción es una lesión de la cabeza."},
+        {"id": "m21-q4-4", "prompt": "¿Cuál es el tratamiento principal del dolor de hombro relacionado con el manguito de los rotadores?", "options": ["Solo fricción profunda", "Reposo completo en cabestrillo durante meses", "Masaje para liberar el tendón «atrapado»", "Ejercicio de fortalecimiento, a menudo con fisioterapia"], "explanation": "El ejercicio es el tratamiento principal, y el masaje puede apoyarlo. No se ha demostrado que la fricción funcione sola (Módulo 19), meses de reposo no son el plan y faltan pruebas de que el tendón esté atrapado."}
+      ]
+    }
+  ]
 }

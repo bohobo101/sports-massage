@@ -1,3 +1,125 @@
-{
-  "lessons": []
-}
+{"lessons": [
+{"id": "m36-l1-face-upper", "title": "Músculos de la cara: cuero cabelludo, ojos y nariz",
+"sections": [
+{"id": "m36-l1-expression", "heading": "Músculos que mueven piel, no hueso",
+"paragraphs": [
+"La mayoría de los músculos tiran de huesos. Los músculos de la **expresión facial** son distintos. Empiezan en el cráneo y terminan en la piel, así que cuando se acortan, tu cara se mueve.",
+"Por eso la cara de un cliente te dice tanto. Un ceño fruncido o una mueca en la camilla son una fila de músculos pequeños que tiran de la piel."
+],
+"picture": "El telón de un teatro. Tira de la cuerda y la tela se mueve, mientras la pared de detrás se queda quieta.",
+"memoryAid": {"title": "Del cráneo a la piel", "text": "Los músculos de la cara empiezan en el cráneo y terminan en la piel. Los del cuerpo van de hueso a hueso."},
+"onTheCouch": "Observa la cara del cliente cuando está boca arriba. Una frente que se tensa puede decirte que la presión es excesiva antes de que lo diga.",
+"simpler": "Los músculos de la cara se fijan al cráneo por un extremo y a la piel por el otro. Cuando tiran, la piel se mueve y hace una expresión."},
+{"id": "m36-l1-upper-map", "heading": "Del cuero cabelludo a la nariz",
+"paragraphs": [
+"El **occipitofrontal** tiene dos vientres: el **frontal** en la frente y el **occipital** en la parte de atrás de la cabeza. No hay músculo en la coronilla, solo un tendón ancho y plano que los une. Mueve el cuero cabelludo y levanta las cejas.",
+"El **orbicular del ojo** es un anillo alrededor de cada ojo y lo cierra. El **elevador del párpado superior** hace lo contrario y levanta el párpado de arriba.",
+"El **corrugador del supercilio** junta las cejas en un ceño. El **prócero** está entre las cejas y tira de sus extremos internos hacia abajo, arrugando la parte alta de la nariz. El **nasal** cubre la nariz: aprieta el puente y puede abrir las aletas."
+],
+"picture": "Un gorro con una correa por la coronilla: una almohadilla delante, otra detrás y una correa plana entre las dos.",
+"memoryAid": {"title": "El frontal levanta, el corrugador arruga", "text": "El frontal levanta las cejas con sorpresa. El corrugador las arruga como cartón corrugado."},
+"onTheCouch": "En un masaje del cuero cabelludo estás deslizando la piel y ese tendón plano sobre el cráneo. Ve despacio y usa las yemas de los dedos.",
+"simpler": "El músculo de la frente levanta las cejas. Un anillo alrededor de cada ojo lo cierra. Unos músculos pequeños entre las cejas te hacen fruncir el ceño."}
+],
+"questions": [
+{"id": "m36-q1-1", "prompt": "¿Qué diferencia a los músculos de la expresión facial de la mayoría de los demás músculos?", "options": ["Los controla el corazón", "Se insertan en la piel, así que mueven la cara", "No tienen inervación", "Solo se insertan en los dientes"], "explanation": "Empiezan en el cráneo y terminan en la piel, así que al acortarse mueven la piel. Aun así, tienen inervación, como todo músculo esquelético."},
+{"id": "m36-q1-2", "prompt": "¿Qué une el frontal con el occipital por la parte de arriba de la cabeza?", "options": ["Un tercer vientre muscular", "El trapecio", "Una cápsula articular", "Un tendón ancho y plano"], "explanation": "Los dos vientres se unen por un tendón plano llamado aponeurosis epicraneal. La gente suele suponer que hay un músculo, pero no hay ninguno en la coronilla. El trapecio termina en la parte de atrás del cráneo."},
+{"id": "m36-q1-3", "prompt": "¿Qué músculo cierra el ojo?", "options": ["Orbicular del ojo", "Elevador del párpado superior", "Orbicular de los labios", "Frontal"], "explanation": "El orbicular del ojo es el anillo alrededor del ojo. El orbicular de los labios es el anillo alrededor de la boca, y el elevador del párpado superior levanta el párpado. Piensa: orbicular del ojo, ocular."},
+{"id": "m36-q1-4", "prompt": "Las cejas de un cliente se juntan en un ceño mientras trabajas. ¿Qué músculo lo hace sobre todo?", "options": ["Occipital", "Nasal", "Corrugador del supercilio", "Masetero"], "explanation": "El corrugador del supercilio lleva las cejas hacia dentro y hacia abajo. El occipital está en la parte de atrás de la cabeza, el nasal mueve la nariz y el masetero cierra la mandíbula. Un ceño es tu señal para preguntar por la presión."}
+]},
+{"id": "m36-l2-face-lower", "title": "Músculos de la cara: sonreír, fruncir y masticar",
+"sections": [
+{"id": "m36-l2-mouth", "heading": "Los músculos alrededor de la boca",
+"paragraphs": [
+"El **orbicular de los labios** es el anillo alrededor de los labios. Los cierra y los frunce.",
+"Músculos que suben: el **cigomático** va del pómulo a la comisura de la boca y tira de ella hacia arriba y atrás en una sonrisa. El **elevador del ángulo de la boca** levanta la comisura y el **elevador del labio superior** levanta el labio de arriba. El **risorio** tira de la comisura hacia los lados en una mueca sonriente.",
+"Músculos que bajan: el **depresor del ángulo de la boca**, que tu cuaderno también llama triangular, baja la comisura. El **depresor del labio inferior** baja el labio de abajo.",
+"El **mentoniano**, en la barbilla, empuja hacia arriba el labio inferior en un puchero. El **buccinador** forma buena parte de la mejilla. Aprieta la mejilla hacia dentro para que puedas silbar, soplar y mantener la comida entre los dientes. El **platisma** es una lámina fina sobre la parte delantera del cuello. Baja las comisuras y arruga la piel del cuello."
+],
+"picture": "La boca de una marioneta con hilos: dos hacia los pómulos, uno hacia cada lado y dos hacia la barbilla.",
+"memoryAid": {"title": "El elevador sube, el depresor baja", "text": "El nombre te dice el trabajo. El ángulo es la comisura, labii es el labio."},
+"onTheCouch": "En un masaje facial, los pequeños pases ascendentes desde la comisura de la boca hasta el pómulo siguen el cigomático.",
+"simpler": "Los músculos del pómulo tiran de la boca hacia arriba para sonreír. Los de la barbilla la bajan. Un anillo alrededor de los labios los cierra."},
+{"id": "m36-l2-chewing", "heading": "Los músculos de la mandíbula",
+"paragraphs": [
+"El **masetero** es el principal músculo de la masticación. Levanta el maxilar inferior (la **mandíbula**) para cerrar la boca.",
+"El **temporal** se abre en abanico sobre la sien y ayuda. También tira de la mandíbula hacia atrás. Pon los dedos en las sienes, aprieta los dientes y lo notarás.",
+"Más adentro, los músculos **pterigoideos** también ayudan. El **pterigoideo medial** ayuda a levantar la mandíbula, y el **pterigoideo lateral** ayuda a abrirla y a deslizarla de lado a lado. No puedes frotarlos directamente desde fuera."
+],
+"picture": "Una sandwichera. El masetero y el temporal cierran la tapa.",
+"memoryAid": {"title": "El masetero mastica, el temporal está en la sien", "text": "Los dos cierran la mandíbula. El de la sien además la lleva hacia atrás."},
+"onTheCouch": "Unos círculos suaves sobre el masetero y el temporal pueden sentar de maravilla a un cliente que aprieta los dientes. El bloqueo de la mandíbula, o un dolor que no se va, es cosa de un dentista o del médico de cabecera.",
+"simpler": "El músculo fuerte del ángulo de la mandíbula y el de la sien cierran la boca. Aprieta los dientes y nota cómo se abultan."}
+],
+"questions": [
+{"id": "m36-q2-1", "prompt": "¿Qué músculo tira de la comisura de la boca hacia arriba y atrás para sonreír?", "options": ["Depresor del ángulo de la boca", "Cigomático", "Mentoniano", "Corrugador del supercilio"], "explanation": "El cigomático va del pómulo a la comisura. El depresor del ángulo de la boca hace lo contrario, el mentoniano empuja el labio inferior en un puchero y el corrugador mueve las cejas."},
+{"id": "m36-q2-2", "prompt": "¿Cuál es el principal músculo de la masticación?", "options": ["Buccinador", "Platisma", "Risorio", "Masetero"], "explanation": "El masetero levanta la mandíbula inferior. El buccinador es la respuesta tentadora: ayuda manteniendo la comida entre los dientes, pero no cierra la mandíbula."},
+{"id": "m36-q2-3", "prompt": "Pones los dedos en las sienes y aprietas los dientes. ¿Qué notas que se abulta?", "options": ["Temporal", "Frontal", "Esternocleidomastoideo", "Orbicular del ojo"], "explanation": "El temporal se abre en abanico sobre la sien y ayuda a cerrar la mandíbula. El frontal está más arriba, en la frente, y el esternocleidomastoideo está en el cuello."},
+{"id": "m36-q2-4", "prompt": "¿Qué te dice el nombre elevador del labio superior?", "options": ["Que baja el labio inferior", "Que cierra el ojo", "Que levanta el labio de arriba", "Que abre la mandíbula"], "explanation": "Elevador significa que levanta, labio indica qué mueve y superior, que es el de arriba. Los nombres de origen latino suelen describir el trabajo, así que desmontarlos ahorra mucho estudio."}
+]},
+{"id": "m36-l3-shapes", "title": "Formas de los músculos, tono y reparación",
+"sections": [
+{"id": "m36-l3-fibre-shapes", "heading": "Por qué los músculos tienen formas distintas",
+"paragraphs": [
+"La forma en que se disponen los haces de fibras decide cómo se comporta un músculo.",
+"Los músculos **paralelos** tienen haces que recorren su longitud. Algunos son cintas planas, como el sartorio. Otros tienen una parte central gruesa y se llaman **fusiformes**, como el bíceps braquial.",
+"Los músculos **circulares** son anillos que cierran una abertura, como el que rodea la boca.",
+"Los músculos **convergentes** se extienden en abanico y se juntan en un punto, como el pectoral mayor.",
+"Los músculos **peniformes** parecen una pluma, con las fibras uniéndose al tendón en ángulo. No pueden mover el tendón tanto, pero caben más fibras, así que generan más tensión para su tamaño. El deltoides tiene varias plumas juntas, así que se llama **multipeniforme**."
+],
+"picture": "Una cinta, un balón de rugby, un dónut, un abanico y una pluma, colocados sobre tu camilla.",
+"memoryAid": {"title": "Penna significa pluma", "text": "Los músculos en pluma son fuertes pero no recorren mucho. Los largos y paralelos recorren más."},
+"onTheCouch": "Pasa las manos a lo largo de las fibras para seguirlas y a través para trabajarlas en transversal. Eso solo funciona si sabes en qué dirección van, así que visualiza primero la forma.",
+"simpler": "Los músculos pueden ser cintas, balones, anillos, abanicos y plumas. Los largos mueven más una articulación. Los de forma de pluma son fuertes para su tamaño."},
+{"id": "m36-l3-tone-and-size", "heading": "Tono, crecimiento, pérdida y reparación",
+"paragraphs": [
+"El tejido muscular tiene cuatro propiedades. **Excitabilidad**: responde a una señal. **Contractilidad**: puede acortarse con fuerza. **Extensibilidad**: puede estirarse. **Elasticidad**: vuelve a su forma.",
+"Un músculo en reposo nunca está del todo flojo. Unas pocas unidades motoras se turnan para trabajar, lo que da el **tono muscular** y mantiene tu postura. Un tono muy bajo o muy alto puede venir de trastornos de los nervios o del cerebro, así que los cambios repentinos necesitan un médico.",
+"Con el entrenamiento, las fibras se hacen más gruesas. Esto es la **hipertrofia**. No creas muchas células musculares nuevas. Sin uso, el músculo encoge, lo que es la **atrofia**. La pérdida con la edad es la **sarcopenia**.",
+"Tras un daño, las **células satélite** ayudan a reparar las fibras. Si el daño es demasiado grande, el tejido cicatricial rellena el hueco. Eso es **fibrosis**."
+],
+"picture": "Un equipo de seguridad nocturno. Solo unos pocos guardias patrullan a la vez, y se turnan, así que el edificio está siempre vigilado y nadie se agota.",
+"memoryAid": {"title": "Hiper crece, la A es de adiós", "text": "Hipertrofia: el músculo crece. Atrofia: el músculo dice adiós."},
+"onTheCouch": "Compara los dos lados. Un muslo más delgado que el otro tras una lesión puede ser atrofia, y el cliente necesita fortalecimiento con un fisio además de masaje.",
+"simpler": "Los músculos pueden responder, acortarse, estirarse y volver a su forma. Incluso en reposo están un poco activos. Entrenar engrosa las fibras y no usarlas las adelgaza."}
+],
+"questions": [
+{"id": "m36-q3-1", "prompt": "¿Qué disposición de las fibras concentra más fuerza para su tamaño?", "options": ["Paralela", "Peniforme", "Circular", "Fusiforme"], "explanation": "Los músculos peniformes admiten más fibras, así que generan más tensión para su tamaño, aunque mueven menos el tendón. El fusiforme es un tipo de músculo paralelo."},
+{"id": "m36-q3-2", "prompt": "¿Qué es la hipertrofia?", "options": ["La creación de muchas células musculares totalmente nuevas", "El músculo que encoge por falta de uso", "Un músculo sin tono", "Las fibras musculares que se hacen más gruesas"], "explanation": "El entrenamiento añade proteína a las fibras que ya tienes. La idea de que crecen muchas células nuevas es una confusión habitual. Encoger es atrofia."},
+{"id": "m36-q3-3", "prompt": "El pectoral mayor se extiende por el pecho y se reúne en un punto del brazo. ¿Qué forma tiene?", "options": ["Convergente", "Circular", "Peniforme", "Fusiforme"], "explanation": "Unas fibras anchas que se juntan en una sola inserción forman un músculo convergente. En los peniformes, las fibras llegan al tendón a lo largo de toda su longitud, como en una pluma."},
+{"id": "m36-q3-4", "prompt": "¿Qué es el tono muscular?", "options": ["Lo grande que se ve un músculo", "Cuánto puede estirarse un músculo", "La ligera tensión de un músculo incluso en reposo", "El dolor tras el ejercicio"], "explanation": "El tono viene de unas pocas unidades motoras que trabajan por turnos, incluso cuando descansas. En el gimnasio se usa la palabra para el aspecto del músculo, que es una idea distinta."}
+]},
+{"id": "m36-l4-feel", "title": "Cómo se siente el tejido con problemas",
+"sections": [
+{"id": "m36-l4-textures", "heading": "Un mapa para las yemas de tus dedos",
+"paragraphs": [
+"Tu cuaderno enumera lo que los terapeutas suelen describir bajo las manos. Tómalas como descripciones, no como diagnósticos, porque los estudios sobre dolor de espalda muestran que los examinadores a menudo no se ponen de acuerdo en lo que notan.",
+"**Sano**: blando y elástico. **Tensión general**: firme, cuesta moverlo, a veces sensible o con cosquillas.",
+"**Espasmo**: una contracción repentina que el cliente no puede desactivar.",
+"**Tejido cicatricial**: el parche del cuerpo tras una lesión. Un parche reciente puede sentirse firme y ceder un poco. Uno antiguo puede sentirse más duro.",
+"**Adherencias**: bandas de tejido parecido a una cicatriz que unen superficies que deberían estar separadas. A menudo se llama adherencia a cualquier punto tenso, pero las verdaderas adherencias se forman tras una lesión, una infección o una cirugía, y no puedes prometer a un cliente que el masaje las va a romper.",
+"**Arenoso o crujiente**: a menudo llamado «cristales». Los cristales de verdad aparecen en la gota, que deja una articulación caliente y muy dolorosa. Notar un crujido junto a la escápula no demuestra que haya cristales."
+],
+"picture": "Pan en distintas fases: masa blanda, masa firme y corteza.",
+"memoryAid": {"title": "Describe, no diagnostiques", "text": "Di «esto se siente firme y sensible» y no «tienes una adherencia»."},
+"onTheCouch": "Anota lo que notaste, dónde y lo que refirió el cliente. «Banda firme, borde interno de la escápula derecha, sensible 5 sobre 10» es una nota útil.",
+"simpler": "Un músculo bien está blando y elástico. Uno tenso está firme. Las cicatrices se notan más duras. Di lo que notas, pero no adivines la causa."},
+{"id": "m36-l4-stop-signs", "heading": "Sensaciones que significan parar",
+"paragraphs": [
+"El **edema** es líquido de más en el tejido. Presiona suavemente con un dedo y levántalo: si queda un hoyo, es una señal. El líquido puede venir de estar mucho tiempo de pie, o de un coágulo o un problema de corazón, riñón o hígado. Si no se conoce la causa, no lo masajees. Sugiere ver al médico de cabecera. Si hay hinchazón con falta de aire, llame al número de emergencias de su zona o de su país.",
+"**Inflamación**: caliente, roja, hinchada y dolorosa. El enrojecimiento cuesta más de ver en piel morena o negra, así que busca el calor. No la toques.",
+"**Un hoyo o un hueco** en un músculo tras un dolor repentino puede ser una rotura. No masajees. Envía al cliente a buscar atención médica.",
+"**Un dolor agudo o persistente** al presionar significa parar."
+],
+"picture": "Cuatro semáforos en rojo: un hoyo, calor, un hueco y un dolor agudo.",
+"memoryAid": {"title": "Hoyo, calor, hueco, agudo", "text": "Cualquiera de los cuatro significa manos fuera y averiguar por qué."},
+"onTheCouch": "Si encuentras un hoyo que no desaparece, para, explica con calma al cliente lo que has notado, anótalo y remítelo al médico de cabecera.",
+"simpler": "Para si la piel guarda un hoyo, está caliente, hay un hueco en el músculo o aparece un dolor agudo. Envía a la persona a que la revisen."}
+],
+"questions": [
+{"id": "m36-q4-1", "prompt": "Presionas un tobillo hinchado y queda un hoyo. El cliente no sabe por qué está hinchado. ¿Qué haces?", "options": ["Masajear con firmeza hacia el corazón", "Dejarlo y sugerir que vea al médico de cabecera", "Aplicar fricción profunda", "No hacer caso, porque siempre es normal"], "explanation": "Un hoyo que se mantiene es señal de líquido. La causa puede ser sencilla, o puede ser el corazón, los riñones, el hígado o un coágulo, así que hay que revisarlo primero. Empujar el líquido podría ser peligroso."},
+{"id": "m36-q4-2", "prompt": "¿Qué nota es la mejor práctica?", "options": ["Cristales en el hombro derecho", "El cliente tiene adherencias", "Hombro mal, arreglado", "Banda firme junto a la escápula derecha, sensible 5 sobre 10"], "explanation": "La mejor nota dice lo que notaste, dónde y cómo lo sintió el cliente. Nombrar cristales o adherencias es una suposición que no puedes demostrar con los dedos."},
+{"id": "m36-q4-3", "prompt": "¿Qué son las verdaderas adherencias?", "options": ["Bandas de tejido parecido a una cicatriz que unen superficies que deberían estar separadas", "Cualquier músculo que se nota tenso", "Cristales de ácido láctico", "Gotas de líquido de más"], "explanation": "Las adherencias son tejido cicatricial interno, normalmente tras una cirugía, una infección o una lesión. A los músculos tensos se les llama adherencias, pero es un uso impreciso de la palabra. El líquido de más es edema."},
+{"id": "m36-q4-4", "prompt": "Durante un masaje de isquiotibiales notas un hoyo en el músculo, y el cliente dice que ayer le «hizo un chasquido». ¿Qué haces ahora?", "options": ["Frotar sobre el hueco para cerrarlo", "Estirar con fuerza los isquiotibiales", "Parar y enviarle a buscar atención médica", "Usar percusión alrededor"], "explanation": "Un hueco tras un chasquido repentino puede ser un músculo roto. Necesita valoración. La fricción, el estiramiento o la percusión podrían empeorar una rotura reciente."}
+]}
+]}

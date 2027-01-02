@@ -1,3 +1,112 @@
 {
-  "lessons": []
+  "lessons": [
+    {
+      "id": "m23-l1-palpation",
+      "title": "Palpación: leer el cuerpo con las manos",
+      "sections": [
+        {
+          "id": "m23-l1-what",
+          "heading": "Para qué sirve la palpación",
+          "paragraphs": [
+            "La **palpación** consiste en usar las manos para valorar el cuerpo mediante el tacto. Notas la temperatura, la textura, la firmeza, la sensibilidad y la hinchazón, y comparas un lado con el otro.",
+            "La palpación forma parte de la valoración objetiva, así que va junto a lo que te cuenta tu cliente. Tiene límites: una revisión de 2021 sobre la palpación lumbar encontró que los examinadores a menudo no coinciden en lo que notan. Anota lo que has encontrado y no adivines un diagnóstico a partir de ello."
+          ],
+          "picture": "Un detective con dedos muy delicados que busca pistas debajo de una alfombra. Caliente, duro, blando o con bultos: cada pista va a la libreta.",
+          "memoryAid": {"title": "Toca, Compara, Anota", "text": "Toca el tejido, compara con el otro lado, anota lo que has encontrado. Tres pasos, siempre."},
+          "onTheCouch": "Palpa primero el lado sano. El propio cuerpo de tu cliente es lo mejor con lo que comparar el lado dolorido.",
+          "simpler": "La palpación es notar el cuerpo con las manos. Compruebas lo caliente, firme, dolorida o hinchada que está una zona y la comparas con el otro lado. Luego lo apuntas."
+        },
+        {
+          "id": "m23-l1-layers",
+          "heading": "Sentir a través de las capas",
+          "paragraphs": [
+            "Bajo la piel suele haber una capa de tejido laxo y graso, luego músculo y luego hueso. Busca primero las referencias óseas, porque te dicen en qué parte del cuerpo estás.",
+            "Las yemas de tus dedos están llenas de terminaciones nerviosas, así que úsalas para la textura, la hinchazón y los bultos. Usa el dorso de la mano para la temperatura, porque la piel de ahí es más fina y más sensible al calor. Empieza con suavidad, muévete despacio y pide a tu cliente que te avise cuando le duela."
+          ],
+          "picture": "Pelar una cebolla, capa a capa, pero con la tapa puesta para que nadie llore.",
+          "memoryAid": {"title": "Yemas para bultos, dorso para calor", "text": "Las yemas de los dedos notan la textura y los bultos. El dorso de la mano nota el calor."},
+          "onTheCouch": "Si tu cliente tiene dolor al tocar directamente el hueso después de una lesión, deriva. Los médicos consideran el dolor óseo a la palpación un motivo para descartar una fractura.",
+          "simpler": "Encuentra primero los huesos, porque te dicen dónde estás. Usa las yemas de los dedos para la textura y los bultos, y el dorso de la mano para el calor. Empieza suave y ve despacio."
+        }
+      ],
+      "questions": [
+        {"id": "m23-q1-1", "prompt": "¿Por qué se palpa primero el lado sano?", "options": ["Es más rápido", "Te da algo con lo que comparar el lado dolorido", "Calienta el lado dolorido", "Demuestra qué músculo está lesionado"], "explanation": "El propio cuerpo de tu cliente es la mejor comparación. No es más rápido, no calienta el otro lado y la palpación por sí sola no puede demostrar qué músculo está lesionado."},
+        {"id": "m23-q1-2", "prompt": "¿Qué parte de la mano es mejor para valorar la temperatura?", "options": ["Los nudillos", "Las yemas de los dedos", "El dorso de la mano", "El talón de la mano"], "explanation": "La piel del dorso es más fina, así que percibe mejor el calor. Las yemas tientan, pero son mejores para la textura, la hinchazón y los bultos."},
+        {"id": "m23-q1-3", "prompt": "¿Cuál es el orden correcto para valorar una zona mediante palpación?", "options": ["Tocar, comparar, anotar", "Diagnosticar, tocar, tratar", "Tratar, tocar, anotar", "Anotar, adivinar, comparar"], "explanation": "Toca, compara, anota. El diagnóstico no forma parte de la palpación, y anotas los hechos en vez de adivinar."},
+        {"id": "m23-q1-4", "prompt": "¿Qué encontró una revisión de 2021 sobre la palpación de la zona lumbar?", "options": ["Los examinadores siempre coinciden", "La coincidencia entre examinadores varía mucho", "Puede sustituir a la historia de tu cliente", "Es peligrosa"], "explanation": "La revisión vio que la fiabilidad varía mucho. Eso no hace que la palpación sea peligrosa ni inútil, pero significa que no debes fiarte solo de ella."}
+      ]
+    },
+    {
+      "id": "m23-l2-nerve-tension",
+      "title": "Pruebas de tensión neural: slump y elevación de la pierna recta",
+      "sections": [
+        {
+          "id": "m23-l2-what",
+          "heading": "Estirar el cable",
+          "paragraphs": [
+            "El nervio ciático baja desde la zona lumbar por la pierna, así que mover la columna y la pierna puede ponerlo en tensión. Las pruebas que lo hacen se llaman **pruebas de tensión neural**.",
+            "En la **elevación de la pierna recta (SLR)**, tu cliente se tumba boca arriba y tú levantas la pierna manteniendo la rodilla estirada. En la **prueba de slump**, tu cliente se sienta, deja caer la columna, baja la barbilla hacia el pecho y luego estira una rodilla."
+          ],
+          "picture": "Una manguera de jardín con un pliegue. Tiras del extremo lejano y notas la tensión hasta el mismo grifo.",
+          "memoryAid": {"title": "Levanta y encorva", "text": "La SLR levanta la pierna en posición tumbada. El slump redondea la espalda en posición sentada. Las dos ponen en tensión el mismo nervio largo."},
+          "onTheCouch": "Ve despacio y para en cuanto aparezcan los síntomas habituales de tu cliente. Una prueba que provoca su dolor de pierna habitual es una pista, no un diagnóstico.",
+          "simpler": "Algunas pruebas ponen en tensión el nervio que baja por la pierna. Levantas la pierna estirada con tu cliente tumbado (elevación de la pierna recta), o tu cliente se encorva y estira una rodilla sentado (slump)."
+        },
+        {
+          "id": "m23-l2-reading",
+          "heading": "Interpretar un resultado positivo",
+          "paragraphs": [
+            "Una prueba cuenta como **positiva** cuando provoca los propios síntomas de tu cliente, se nota claramente distinta de la otra pierna y mover una articulación más alejada, como el cuello o el tobillo, la cambia. Un estiramiento detrás de los dos muslos no basta.",
+            "La elevación de la pierna recta detecta la mayoría de los problemas de disco que presionan un nervio, pero a menudo sale positiva también por otros motivos. Una revisión Cochrane vio que la mayoría de estas pruebas rinden mal por sí solas, así que úsalas junto a la historia de tu cliente."
+          ],
+          "picture": "Un semáforo. Verde: sin síntomas. Ámbar: síntomas en un punto concreto. Rojo: signos nuevos o graves que te hacen parar al instante.",
+          "memoryAid": {"title": "Mío, un lado, cambia", "text": "Mi dolor habitual, en un solo lado, y cambia cuando se mueve una articulación lejana."},
+          "onTheCouch": "Anota el ángulo, o el punto del movimiento, donde empezaron los síntomas. Así podrás comparar en la siguiente sesión.",
+          "simpler": "Una prueba positiva provoca los propios síntomas de tu cliente, se nota distinta de la otra pierna y cambia al mover el cuello o el tobillo. Es una pista, no una prueba definitiva."
+        }
+      ],
+      "questions": [
+        {"id": "m23-q2-1", "prompt": "En una elevación de la pierna recta, ¿qué estructura se pone en tensión a propósito?", "options": ["El bíceps del brazo", "El nervio ciático", "La piel de la planta", "La rótula"], "explanation": "La prueba pone en tensión el nervio ciático y sus raíces. Los isquiotibiales también se estiran, por eso un tirón detrás del muslo por sí solo no cuenta como positivo."},
+        {"id": "m23-q2-2", "prompt": "¿Qué hace positiva una prueba de tensión neural?", "options": ["Un estiramiento detrás de los dos muslos", "Los propios síntomas de tu cliente, distintos de la otra pierna", "Que la pierna suba muy alto", "Cualquier molestia"], "explanation": "La prueba debe provocar los propios síntomas de tu cliente y diferir del otro lado. Un estiramiento detrás de los dos muslos es normal, y una molestia sola no basta."},
+        {"id": "m23-q2-3", "prompt": "Alguien con dolor de pierna menciona un entumecimiento nuevo alrededor de las nalgas y problemas para orinar. ¿Qué haces?", "options": ["Hacer primero la prueba de slump", "Parar y enviarle a urgencias o llamar al número de emergencias", "Masajear con suavidad y revisar la semana que viene", "Sugerirle que vea a un médico el mes que viene"], "explanation": "Son signos de urgencia de presión sobre los nervios de la base de la columna. Hacer pruebas, masajear o esperar una cita médica retrasaría la atención hospitalaria. Llame al número de emergencias de su zona o de su país."},
+        {"id": "m23-q2-4", "prompt": "La elevación de la pierna recta es positiva. ¿Qué demuestra?", "options": ["Tu cliente tiene una hernia discal", "Nada por sí sola, pero es una pista útil", "Tu cliente necesita cirugía", "El isquiotibial está roto"], "explanation": "La prueba suele ser positiva por motivos distintos del disco, así que es una pista que sumar a la historia. No puede confirmar un problema de disco, una rotura ni la necesidad de cirugía."}
+      ]
+    },
+    {
+      "id": "m23-l3-muscle-joint-tests",
+      "title": "Pruebas de músculos y articulaciones: resistidas, activas y pasivas",
+      "sections": [
+        {
+          "id": "m23-l3-resisted",
+          "heading": "Probar un músculo contra tu mano",
+          "paragraphs": [
+            "Una **prueba resistida** pide a tu cliente que empuje contra tu mano mientras la mantienes quieta. El músculo trabaja, pero la articulación no se mueve. Anota cualquier dolor o debilidad y compara los dos lados.",
+            "El codo de tenista es un buen ejemplo. Tu cliente extiende la muñeca contra resistencia, y un dolor en la parte externa del codo sugiere que los tendones extensores de la muñeca no están contentos."
+          ],
+          "picture": "Un pulso con un amigo muy educado que promete parar en cuanto duela.",
+          "memoryAid": {"title": "Empuja, sujeta, compara", "text": "Tu cliente empuja, tú te mantienes quieto y luego comparas los lados."},
+          "onTheCouch": "El médico James Cyriax enseñó que el dolor en la prueba resistida apunta al músculo o al tendón. Un estudio de 1996 sobre isquiotibiales doloridos puso en duda su precisión, así que trátalo como un indicio.",
+          "simpler": "En una prueba resistida, tu cliente empuja contra tu mano mientras la mantienes quieta. El dolor o la debilidad son una pista de que el músculo o el tendón están implicados."
+        },
+        {
+          "id": "m23-l3-joint",
+          "heading": "Mover la articulación por tu cliente",
+          "paragraphs": [
+            "En una **prueba activa**, tu cliente mueve la articulación. En una **prueba pasiva**, se relaja y la mueves tú. Comparar ambas dice mucho.",
+            "Si tu cliente no puede levantar el brazo pero tú sí puedes levantárselo, la articulación tiene el recorrido. Si ninguno puede moverlo mucho, la articulación está rígida. El hombro congelado limita tanto el movimiento activo como el pasivo."
+          ],
+          "picture": "Abrir despacio una puerta dura, notando dónde se engancha y dónde se para.",
+          "memoryAid": {"title": "Mueve tu cliente, mueves tú", "text": "Lo mueve tu cliente: activo. Lo mueves tú: pasivo. Compara los dos."},
+          "onTheCouch": "Anota hasta dónde llegó la articulación, qué la detuvo y cómo se notó el tope. Los terapeutas llaman a esa sensación del final la **sensación final**.",
+          "simpler": "Primero mueve la articulación tu cliente, luego se relaja y la mueves tú. Si puedes moverla más que tu cliente, no es la articulación lo que le frena. Si ninguno puede, la articulación está rígida."
+        }
+      ],
+      "questions": [
+        {"id": "m23-q3-1", "prompt": "En una prueba resistida, ¿qué debes hacer con la mano?", "options": ["Ceder enseguida", "Mantenerla quieta, para que tu cliente empuje contra ti", "Apartar la extremidad de un tirón", "Empujar más fuerte que tu cliente"], "explanation": "Mantenla quieta, para que el músculo trabaje sin que se mueva la articulación. Ceder o apartar anula la prueba, y superar la fuerza de tu cliente carga demasiado el tejido."},
+        {"id": "m23-q3-2", "prompt": "En el enfoque de Cyriax, el dolor en la prueba resistida apunta hacia:", "options": ["El músculo o el tendón", "La piel", "El hueso", "El otro lado del cuerpo"], "explanation": "Cyriax relacionó la prueba resistida con el músculo y el tendón, porque el músculo trabaja mientras la articulación está quieta. Investigaciones posteriores dudaron de su precisión, así que es un indicio y no una prueba definitiva."},
+        {"id": "m23-q3-3", "prompt": "¿Por qué usar el mismo método en cada sesión?", "options": ["Es más rápido", "Así es más probable que los cambios sean reales y no causados por tu presión", "Tu cliente no se dará cuenta", "Elimina la necesidad de notas"], "explanation": "Un método constante hace justa la comparación. La rapidez no es el objetivo, y sigues necesitando notas con las que comparar."},
+        {"id": "m23-q3-4", "prompt": "Tu cliente no puede levantar el brazo y tú tampoco puedes levantárselo. ¿Qué encaja mejor?", "options": ["Solo un músculo débil", "Una articulación rígida, como en el hombro congelado", "Un hombro normal", "Codo de tenista"], "explanation": "El movimiento activo y el pasivo están limitados, lo que encaja con una articulación rígida. Si el músculo fuera simplemente débil, aún podrías moverle el brazo."}
+      ]
+    }
+  ]
 }

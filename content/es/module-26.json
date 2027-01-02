@@ -1,3 +1,332 @@
 {
-  "lessons": []
+  "lessons": [
+    {
+      "id": "m26-l1-patellofemoral",
+      "title": "Dolor patelofemoral: dolor en la parte delantera de la rodilla",
+      "sections": [
+        {
+          "id": "m26-l1-what",
+          "heading": "La rótula y su surco",
+          "paragraphs": [
+            "La **rótula** se desliza arriba y abajo por un surco en la parte delantera del fémur a medida que la rodilla se dobla y se estira.",
+            "El **dolor patelofemoral** es un dolor sordo en la parte delantera de la rodilla. A menudo aparece al subir o bajar escaleras, al ponerse en cuclillas, al correr o al pasar mucho tiempo en una silla con las rodillas dobladas. El sobreuso o un aumento repentino de actividad es una causa habitual, y a veces la rótula no se desliza bien por su surco."
+          ],
+          "picture": "Un tren en su vía. Si pasan demasiados trenes demasiado pronto, o uno va un poco descentrado, la vía se resiente.",
+          "memoryAid": {
+            "title": "Escaleras, cuclillas, butaca de cine",
+            "text": "Subir escaleras, ponerse en cuclillas y pasar mucho rato con las rodillas dobladas son los desencadenantes clásicos."
+          },
+          "onTheCouch": "Pregunta por las escaleras, los ratos largos en una silla y cualquier cambio reciente en el entrenamiento, el calzado o la superficie donde corre.",
+          "simpler": "El dolor patelofemoral es una molestia en la parte delantera de la rodilla, alrededor de la rótula. Las escaleras, las cuclillas y los ratos largos en una silla suelen provocarlo, y hacer demasiado y demasiado pronto es una causa habitual."
+        },
+        {
+          "id": "m26-l1-care",
+          "heading": "Carga y fuerza",
+          "paragraphs": [
+            "El plan habitual es aflojar en las actividades que duelen y ganar fuerza. Una revisión Cochrane concluyó que el ejercicio puede reducir el dolor y mejorar la función, y que trabajar las caderas además de las rodillas puede ayudar más que trabajar solo las rodillas. Las pruebas son de baja calidad, así que ningún ejercicio por sí solo es el mejor.",
+            "Hay que pedir consejo urgente si la rodilla duele mucho o está muy hinchada, ha cambiado de forma, se bloquea o falla, no soporta peso, o está caliente y roja con fiebre. Sugiere acudir al médico de cabecera si no mejora en unas semanas."
+          ],
+          "picture": "La rodilla de una marioneta con dos hilos, uno desde el muslo y otro desde la cadera. Los dos tienen que tirar bien.",
+          "memoryAid": {
+            "title": "Cadera y muslo, carga compartida",
+            "text": "Fortalece las caderas además de la parte delantera del muslo."
+          },
+          "onTheCouch": "Mira la cadera además de la rodilla. Los músculos de la cadera y del muslo ayudan a controlar dónde se asienta la rótula.",
+          "simpler": "Afloja en lo que duele y luego fortalece las caderas y los muslos. Hay que pedir consejo urgente si la rodilla se bloquea, falla, no soporta peso o está muy hinchada."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m26-q1-1",
+          "prompt": "¿Qué es la rótula?",
+          "options": [
+            "El hueso de la parte delantera de la rodilla",
+            "El hueso de la espinilla",
+            "El músculo del muslo",
+            "La articulación del tobillo"
+          ],
+          "explanation": "La rótula es el hueso de la parte delantera de la rodilla. El hueso de la espinilla es la tibia, el músculo del muslo es un músculo y la articulación del tobillo está más abajo."
+        },
+        {
+          "id": "m26-q1-2",
+          "prompt": "¿Qué movimiento cotidiano suele provocar el dolor patelofemoral?",
+          "options": [
+            "Subir o bajar escaleras",
+            "Levantar una taza",
+            "Parpadear",
+            "Leer"
+          ],
+          "explanation": "Las escaleras cargan la rótula. Levantar una taza, parpadear y leer apenas cargan la rodilla."
+        },
+        {
+          "id": "m26-q1-3",
+          "prompt": "¿Qué signo significa que tu cliente necesita una derivación médica?",
+          "options": [
+            "Dolor en la parte delantera de la rodilla en las escaleras",
+            "Bloqueo o fallo de la rodilla",
+            "Rigidez leve tras estar en una silla",
+            "Molestia al ponerse en cuclillas"
+          ],
+          "explanation": "El bloqueo y el fallo de la rodilla necesitan una revisión médica. Las otras opciones forman parte del patrón habitual de esta afección."
+        },
+        {
+          "id": "m26-q1-4",
+          "prompt": "¿Qué plan de ejercicio tiene algunas pruebas de ser el que más ayuda en el dolor patelofemoral?",
+          "options": [
+            "Caderas y rodillas juntas",
+            "Solo rodillas",
+            "Estiramientos de cuello",
+            "Reposo completo"
+          ],
+          "explanation": "Una revisión Cochrane concluyó que el ejercicio de cadera y rodilla juntos puede reducir el dolor más que el de rodilla solo. Las pruebas son de baja calidad, pero el reposo completo y los estiramientos de cuello no tienen ningún apoyo aquí."
+        }
+      ]
+    },
+    {
+      "id": "m26-l2-itb",
+      "title": "Cintilla iliotibial: la parte de fuera de la rodilla",
+      "sections": [
+        {
+          "id": "m26-l2-what",
+          "heading": "Qué es la cintilla",
+          "paragraphs": [
+            "La **cintilla iliotibial** es una banda gruesa de fascia que baja por la parte de fuera del muslo, desde la cadera hasta justo debajo de la rodilla. El tensor de la fascia lata y el glúteo mayor se insertan en ella.",
+            "El dolor de la cintilla iliotibial se siente en la parte de fuera de la rodilla, a menudo en corredores y ciclistas. Antes se achacaba al roce de la cintilla sobre el hueso. Un estudio con cadáveres y pruebas de imagen sugiere que, en realidad, la cintilla se aprieta contra una capa de grasa sensible, a unos 30 grados de flexión de la rodilla."
+          ],
+          "picture": "Un cinturón de seguridad sobre un cojín blando. El cinturón no se desliza mucho, pero cada vez que se tensa, el cojín se aplasta.",
+          "memoryAid": {
+            "title": "Banda de fuera, aplasta y no roza",
+            "text": "La cintilla baja por fuera, y la idea principal es que presiona el tejido que tiene debajo."
+          },
+          "onTheCouch": "Pregunta por el entrenamiento, sobre todo correr y montar en bici, y dónde duele exactamente. Compara los dos lados y revisa la cadera además de la rodilla.",
+          "simpler": "La cintilla iliotibial es una banda fuerte que baja por la parte de fuera del muslo. El dolor en la parte de fuera de la rodilla puede venir de la cintilla presionando un tejido sensible cuando la rodilla se dobla una y otra vez."
+        },
+        {
+          "id": "m26-l2-care",
+          "heading": "Cómo manejar el dolor de la cintilla",
+          "paragraphs": [
+            "Aflojar en la actividad que lo provoca es un comienzo sensato. En una revisión, las corredoras con dolor de la cintilla tenían menos fuerza en los abductores de la cadera, así que a menudo se incluye el fortalecimiento de la cadera. Eso muestra una relación, no una causa probada.",
+            "La cintilla en sí apenas se estira. En un estudio se alargó menos de un 0,5 % cuando se contrajo el músculo que tira de ella. Trabaja mejor los músculos de alrededor de la cadera. Hay que pedir consejo urgente si la rodilla se bloquea, falla o está muy hinchada."
+          ],
+          "picture": "Intentar estirar a mano un cinturón de cuero. No llegarás lejos, pero sí puedes mover la hebilla.",
+          "memoryAid": {
+            "title": "Deja el cinturón, trabaja los músculos",
+            "text": "La cintilla casi no se estira. Los músculos de la cadera son la parte que puedes cambiar."
+          },
+          "onTheCouch": "Pide a tu cliente que te enseñe su recorrido o movimiento habitual y sugiere un cambio para probar antes de la próxima sesión.",
+          "simpler": "Afloja en la carrera o la bici que lo provoca y fortalece la cadera. La cintilla en sí casi no se estira, así que trabaja los músculos que tiran de ella. Una rodilla que se bloquea o está muy hinchada necesita consejo urgente."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m26-q2-1",
+          "prompt": "¿Dónde está la cintilla iliotibial?",
+          "options": [
+            "Bajando por la parte de dentro del muslo",
+            "Bajando por la parte de fuera del muslo",
+            "Cruzando la parte de atrás de la rodilla",
+            "Bajo el pie"
+          ],
+          "explanation": "La cintilla baja por la parte de fuera del muslo. La parte de dentro, la parte de atrás de la rodilla y la planta del pie no son su recorrido."
+        },
+        {
+          "id": "m26-q2-2",
+          "prompt": "¿Qué músculo se inserta en la cintilla iliotibial?",
+          "options": [
+            "Tensor de la fascia lata",
+            "Sóleo",
+            "Tibial posterior",
+            "Platisma"
+          ],
+          "explanation": "El tensor de la fascia lata se inserta en la cintilla, junto con el glúteo mayor. El sóleo, el tibial posterior y el platisma no forman parte de ella."
+        },
+        {
+          "id": "m26-q2-3",
+          "prompt": "¿Por qué es poco probable que ayude mucho intentar estirar la cintilla en sí?",
+          "options": [
+            "Apenas se alarga",
+            "Es de hueso",
+            "Forma parte de la pantorrilla",
+            "Siempre está rota"
+          ],
+          "explanation": "En un estudio se alargó menos de un 0,5 %. Es una fascia resistente, no hueso, y una rotura no es el problema habitual."
+        },
+        {
+          "id": "m26-q2-4",
+          "prompt": "¿Qué sugiere el estudio anatómico que causa el dolor de la cintilla iliotibial?",
+          "options": [
+            "La cintilla presionando una capa de grasa sensible",
+            "Una rótula rota",
+            "Un nervio atrapado en el pie",
+            "Demasiado estiramiento de la pantorrilla"
+          ],
+          "explanation": "La cintilla parece presionar grasa sensible a unos 30 grados de flexión de la rodilla. La idea antigua era el roce sobre el hueso, que el estudio puso en duda."
+        }
+      ]
+    },
+    {
+      "id": "m26-l3-plantar",
+      "title": "Fascia plantar: el dolor bajo el talón",
+      "sections": [
+        {
+          "id": "m26-l3-what",
+          "heading": "La lámina resistente de la planta",
+          "paragraphs": [
+            "La **fascia plantar** es una banda fuerte de tejido que recorre la planta del pie, desde el talón hasta la parte delantera del pie. Sostiene el arco y absorbe las tensiones de caminar y correr.",
+            "La **fascitis plantar** es dolor bajo el talón y el arco. Suele ser peor en los primeros pasos después de dormir o descansar, se alivia a medida que tu cliente se mueve y vuelve tras estar mucho tiempo de pie, caminando o corriendo."
+          ],
+          "picture": "La cuerda de un arco a lo largo de la planta. La tensión mantiene el arco del pie, y demasiado tirón lo deja dolorido en el talón.",
+          "memoryAid": {
+            "title": "Los primeros pasos duelen",
+            "text": "El dolor matutino bajo el talón es un signo plantar clásico."
+          },
+          "onTheCouch": "Pregunta por los primeros pasos de la mañana, las horas de pie sobre suelos duros y cualquier actividad nueva. Localiza el punto sensible, que suele estar justo delante del hueso del talón.",
+          "simpler": "La fascia plantar es una banda fuerte bajo el pie que sostiene el arco. Cuando está dolorida, el talón duele sobre todo en los primeros pasos tras el descanso."
+        },
+        {
+          "id": "m26-l3-care",
+          "heading": "Cuidados y derivación",
+          "paragraphs": [
+            "Lo habitual para empezar es calzado acolchado con buen apoyo del arco, menos tiempo de pie y estiramientos regulares de la pantorrilla y la planta. En un pequeño ensayo, elevaciones de talón lentas con una toalla bajo los dedos dieron mejores resultados que los estiramientos a los tres meses, aunque al cabo de un año ambos grupos estaban parecidos.",
+            "Sugiere acudir al médico de cabecera si el dolor es fuerte, empeora o no mejora tras dos semanas de autocuidado. El hormigueo o la pérdida de sensibilidad en el pie también necesitan un médico, igual que cualquier dolor de pie en alguien con diabetes."
+          ],
+          "picture": "Una goma elástica que se ha estirado demasiadas veces. Déjala descansar y fortalécela poco a poco, en lugar de tirar con fuerza.",
+          "memoryAid": {
+            "title": "Pantorrilla, planta, zapatos",
+            "text": "Revisa la pantorrilla, trata la planta con suavidad y mira el calzado."
+          },
+          "onTheCouch": "Pregunta qué zapatos usa más tu cliente. Las chanclas, los tacones altos y andar descalzo sobre suelos duros pueden empeorarlo.",
+          "simpler": "Un buen calzado, menos tiempo de pie y estiramientos de pantorrilla y planta son lo habitual para empezar. Hay que ir al médico si no mejora tras dos semanas, si el pie hormiguea o se duerme, o si tu cliente tiene diabetes."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m26-q3-1",
+          "prompt": "¿Por dónde va la fascia plantar?",
+          "options": [
+            "Por la planta, desde el talón hasta los dedos",
+            "Por la parte de atrás del muslo",
+            "Por encima de la rodilla",
+            "Dentro de la oreja"
+          ],
+          "explanation": "La fascia plantar recorre la planta del pie. La parte de atrás del muslo, la rodilla y la oreja no son su recorrido."
+        },
+        {
+          "id": "m26-q3-2",
+          "prompt": "¿Cuándo suele ser peor el dolor de la fascia plantar?",
+          "options": [
+            "En los primeros pasos de la mañana",
+            "En una silla con los pies en alto",
+            "Al nadar",
+            "Al dormir"
+          ],
+          "explanation": "Los primeros pasos de la mañana son un momento clásico del dolor de la fascia plantar. Tener los pies en alto y nadar alivian la carga, y al dormir la planta no carga peso."
+        },
+        {
+          "id": "m26-q3-3",
+          "prompt": "¿Cuál de estas cosas significa que tu cliente debe ir al médico de cabecera?",
+          "options": [
+            "Dolor en los primeros pasos de la mañana",
+            "Hormigueo o pérdida de sensibilidad en el pie",
+            "Sensibilidad leve en el talón",
+            "Molestia tras una caminata larga"
+          ],
+          "explanation": "El hormigueo o la pérdida de sensibilidad necesitan un médico. Las otras tres forman parte del patrón habitual de la fascitis plantar."
+        },
+        {
+          "id": "m26-q3-4",
+          "prompt": "Alguien con diabetes tiene un dolor leve en el talón. ¿Qué le sugieres?",
+          "options": [
+            "Ignorarlo, porque es leve",
+            "Ir al médico de cabecera",
+            "Andar descalzo para endurecer el pie",
+            "Esperar seis meses"
+          ],
+          "explanation": "Los problemas de los pies pueden ser más graves con diabetes, así que incluso un dolor leve debe revisarse. Esperar o andar descalzo podría dejar que un problema empeore."
+        }
+      ]
+    },
+    {
+      "id": "m26-l4-ankle-foot",
+      "title": "Tobillo y pie: esguinces y qué revisar",
+      "sections": [
+        {
+          "id": "m26-l4-what",
+          "heading": "El tobillo como bisagra",
+          "paragraphs": [
+            "El tobillo es una articulación en bisagra, así que solo mueve la punta del pie hacia arriba y hacia abajo. Inclinar el pie hacia dentro y hacia fuera ocurre en las articulaciones que están justo debajo. Los ligamentos de ambos lados mantienen el tobillo estable.",
+            "Aproximadamente nueve de cada diez esguinces de tobillo ocurren cuando el pie se tuerce hacia dentro y fuerza los ligamentos de fuera, sobre todo el **ligamento peroneoastragalino anterior** y el **ligamento calcaneoperoneo**. El módulo 17 trata en detalle el tobillo torcido, y esta lección añade cómo revisarlo."
+          ],
+          "picture": "La bisagra de una puerta con un pasador flojo en un lado. Si la empujas en la dirección equivocada, el lado flojo cede.",
+          "memoryAid": {
+            "title": "Pie hacia dentro, sufre lo de fuera",
+            "text": "El pie se tuerce hacia dentro y los ligamentos externos se llevan el tirón."
+          },
+          "onTheCouch": "Pregunta cómo pasó, si tu cliente oyó un chasquido o un crujido y si pudo caminar después. Los esguinces anteriores también importan, porque aumentan el riesgo de sufrir otro.",
+          "simpler": "El tobillo es una bisagra que mueve el pie arriba y abajo. La mayoría de los esguinces ocurren cuando el pie se tuerce hacia dentro y fuerza los ligamentos de fuera."
+        },
+        {
+          "id": "m26-l4-check",
+          "heading": "Una revisión sencilla y la derivación",
+          "paragraphs": [
+            "Compara los dos tobillos en busca de hinchazón, moratones y puntos sensibles, y observa cómo camina tu cliente. En un esguince, el dolor a la palpación suele estar justo sobre los ligamentos lesionados. El dolor sobre el hueso es motivo para comprobar si hay fractura.",
+            "Envía a tu cliente a urgencias, o que llame al número de emergencias de su zona o de su país, si hubo un crujido en el momento de la lesión, si hay un cambio de forma, entumecimiento u hormigueos, o la piel está azulada, gris o fría. Si no puede apoyar peso, que contacte con su línea local de consejo sanitario no urgente o con su médico. Evita el masaje durante los primeros dos días, porque puede aumentar la hinchazón."
+          ],
+          "picture": "Una lista de comprobación en un portapapeles, con cada casilla marcada desde los dedos hasta la espinilla.",
+          "memoryAid": {
+            "title": "Desde los dedos, los dos lados",
+            "text": "Revisa primero el pie, luego sube por la pierna y compara siempre los dos lados."
+          },
+          "onTheCouch": "Pide a tu cliente que dé unos pasos y anota cualquier cojera o dolor al apoyar peso.",
+          "simpler": "Compara los dos tobillos y observa cómo camina tu cliente. Un crujido, un cambio de forma, entumecimiento o piel fría significan urgencias. No des masaje a un esguince reciente durante los primeros dos días."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m26-q4-1",
+          "prompt": "¿Qué tipo de articulación es el tobillo?",
+          "options": [
+            "Una articulación en bisagra",
+            "Una articulación esferoidea",
+            "Una articulación trocoide",
+            "Una articulación fija"
+          ],
+          "explanation": "El tobillo es una bisagra que mueve el pie arriba y abajo. El movimiento de inclinación puede hacer que parezca más, pero ocurre en las articulaciones que están debajo del tobillo."
+        },
+        {
+          "id": "m26-q4-2",
+          "prompt": "Tu cliente no puede apoyar nada de peso en el tobillo y tiene una deformidad visible. ¿Qué haces?",
+          "options": [
+            "Dar un masaje suave",
+            "Derivar para una valoración médica urgente",
+            "Decirle que camine hasta que se le pase",
+            "Vendarlo fuerte y esperar"
+          ],
+          "explanation": "No poder apoyar peso y la deformidad sugieren una posible fractura, así que deriva con urgencia. Las otras opciones suponen un riesgo de daño."
+        },
+        {
+          "id": "m26-q4-3",
+          "prompt": "¿Qué ligamentos se estiran con más frecuencia en un tobillo torcido?",
+          "options": [
+            "Los ligamentos externos",
+            "Solo los ligamentos internos",
+            "Los ligamentos del cráneo",
+            "Solo los ligamentos de la rodilla"
+          ],
+          "explanation": "Los ligamentos externos son los que suelen estirarse cuando el pie se tuerce hacia dentro. Los otros no son el lugar habitual del tobillo torcido."
+        },
+        {
+          "id": "m26-q4-4",
+          "prompt": "Tu cliente se hizo ayer un esguince de tobillo. ¿Debes darle masaje hoy?",
+          "options": [
+            "Sí, lo más profundo posible",
+            "No, el masaje puede aumentar la hinchazón en los primeros dos días",
+            "Sí, pero solo con piedras calientes",
+            "Solo si no puede ponerse de pie sobre él"
+          ],
+          "explanation": "El NHS desaconseja el masaje y el calor durante los primeros dos días. Si tu cliente no puede apoyar el pie, necesita consejo médico, no un masaje."
+        }
+      ]
+    }
+  ]
 }
