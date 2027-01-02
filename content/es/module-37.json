@@ -19,14 +19,14 @@
 ],
 "picture": "La adrenalina es la pistola de salida de una carrera. El cortisol es la alarma de un coche que nadie ha apagado.",
 "memoryAid": {"title": "Adrenalina para la alarma, cortisol para la campaña", "text": "Una es rápida, el otro sigue y sigue."},
-"onTheCouch": "Un tratamiento lento y tranquilo da a un cliente estresado tiempo para calmarse. Si el estrés afecta a su vida diaria, sugiere además que acuda a tu médico de cabecera o al NHS.",
+"onTheCouch": "Un tratamiento lento y tranquilo da a un cliente estresado tiempo para calmarse. Si el estrés afecta a su vida diaria, sugiere además que acuda a su médico de cabecera o al NHS.",
 "simpler": "Un susto te da adrenalina. Semanas de preocupación te dan cortisol. El estrés largo puede causar músculos tensos y mal sueño."}
 ],
 "questions": [
 {"id": "m37-q1-1", "prompt": "¿Cómo viajan las hormonas hasta las partes del cuerpo sobre las que actúan?", "options": ["Por los nervios", "Por la sangre", "Por los tendones", "Por la piel"], "explanation": "Las glándulas liberan hormonas en el líquido que las rodea y la sangre las transporta. Los nervios usan señales eléctricas, que son más rápidas."},
 {"id": "m37-q1-2", "prompt": "¿Qué hormona se relaciona sobre todo con el estrés duradero?", "options": ["Adrenalina", "Oxitocina", "Insulina", "Cortisol"], "explanation": "El cortisol de la corteza suprarrenal impulsa la respuesta larga. La adrenalina es la opción tentadora, pero pertenece a la alarma corta."},
 {"id": "m37-q1-3", "prompt": "¿Dónde están las glándulas suprarrenales?", "options": ["Encima de los riñones", "En el cuello", "Detrás de los ojos", "Junto a la vejiga"], "explanation": "El nombre ayuda: supra significa encima y renal, del riñón. La tiroides y las paratiroides están en el cuello."},
-{"id": "m37-q1-4", "prompt": "Un cliente dice que el estrés le impide dormir desde hace meses y que su trabajo se resiente. ¿Cuál es la mejor respuesta?", "options": ["Decirle que el masaje cura el estrés", "Decirle que todo son hormonas y que nada ayuda", "Ofrecerle un masaje para relajarse y sugerirle que además vea a tu médico de cabecera", "Negarte a tratarle"], "explanation": "El masaje puede ayudar a alguien a relajarse, pero no es una cura. Cuando el estrés afecta a la vida diaria, el NHS aconseja buscar apoyo, así que haz las dos cosas."}
+{"id": "m37-q1-4", "prompt": "Un cliente dice que el estrés le impide dormir desde hace meses y que su trabajo se resiente. ¿Cuál es la mejor respuesta?", "options": ["Decirle que el masaje cura el estrés", "Decirle que todo son hormonas y que nada ayuda", "Ofrecerle un masaje para relajarse y sugerirle que además vea a su médico de cabecera", "Negarte a tratarle"], "explanation": "El masaje puede ayudar a alguien a relajarse, pero no es una cura. Cuando el estrés afecta a la vida diaria, el NHS aconseja buscar apoyo, así que haz las dos cosas."}
 ]},
 {"id": "m37-l2-digestion", "title": "La digestión y la barriga",
 "sections": [
@@ -78,7 +78,7 @@
 ],
 "picture": "Dos puños metidos bajo la parte de atrás de las últimas costillas, con la mitad de abajo asomando.",
 "memoryAid": {"title": "Las costillas hacen de techo, pero solo a medias", "text": "La parte de arriba de cada riñón está protegida. La de abajo no."},
-"onTheCouch": "Si un cliente tiene dolor de espalda y además se siente con fiebre o le duele al orinar, para y sugiere una cita médica urgente o tu línea local de consejo sanitario  o tu médico.",
+"onTheCouch": "Si un cliente tiene dolor de espalda y además se siente con fiebre o le duele al orinar, para y sugiere una cita médica urgente o que llame a su línea local de consejo sanitario.",
 "simpler": "Tus riñones están atrás, bajo las últimas costillas. No golpees ahí. Un dolor de espalda con fiebre puede ser una infección de riñón."}
 ],
 "questions": [

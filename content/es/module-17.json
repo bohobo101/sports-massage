@@ -167,7 +167,7 @@
           ],
           "picture": "Periostitis tibial: una franja larga y dolorida pintada con rodillo por la cara interna de la espinilla. Fractura por estrés: un punto rojo y enfadado hecho con rotulador.",
           "memoryAid": {"title": "¿Franja o punto?", "text": "La periostitis tibial es una franja, la fractura por estrés es un punto. Si la persona puede señalar el dolor con la punta de un dedo, piensa en el hueso y deriva."},
-          "onTheCouch": "Alguien que corre dice que le duele la espinilla. Pídele que te lo muestre. Si recorre con la mano un tramo largo de la cara interna, encaja con la periostitis tibial. Si señala un punto sensible concreto en el hueso, para y envíale a tu médico de cabecera.",
+          "onTheCouch": "Alguien que corre dice que le duele la espinilla. Pídele que te lo muestre. Si recorre con la mano un tramo largo de la cara interna, encaja con la periostitis tibial. Si señala un punto sensible concreto en el hueso, para y envíale a su médico de cabecera.",
           "simpler": "Periostitis tibial: dolor a lo largo de un tramo largo de la cara interna de la espinilla, por correr demasiado. Fractura por estrés: una grieta diminuta, así que el dolor está en un punto que duele al apretar. Dolor en un punto significa derivar."
         },
         {
@@ -181,7 +181,7 @@
           ],
           "picture": "La cuerda de un arco tensada bajo el pie, del talón a los dedos. A primera hora de la mañana está rígida y vibra con dolor, y luego se suelta al caminar.",
           "memoryAid": {"title": "Los primeros pasos duelen más", "text": "El dolor plantar del talón tiene mal despertar: es peor en los primeros pasos al salir de la cama y mejora en cuanto arranca."},
-          "onTheCouch": "Los gemelos tensos son un factor de riesgo, así que revisa los gemelos de quien tenga dolor de talón. Si el pie le hormiguea o se le duerme, o tiene diabetes, envíale a tu médico de cabecera.",
+          "onTheCouch": "Los gemelos tensos son un factor de riesgo, así que revisa los gemelos de quien tenga dolor de talón. Si el pie le hormiguea o se le duerme, o tiene diabetes, envíale a su médico de cabecera.",
           "simpler": "La fascia plantar va por debajo del pie, del talón a los dedos. Cuando se fuerza, el talón duele más en los primeros pasos de la mañana. Hormigueo, entumecimiento o diabetes significan ir al médico de cabecera."
         }
       ],
@@ -189,7 +189,7 @@
         {"id": "m17-q5-1", "prompt": "Alguien que corre señala un punto pequeño de la tibia que duele al apretarlo. ¿En qué deberías pensar primero?", "options": ["Una fractura por estrés, así que deriva", "Periostitis tibial, así que masajea el punto con firmeza", "Fascitis plantar", "Agujetas de su última carrera"], "explanation": "Franja o punto: un punto sensible concreto en el hueso sugiere una fractura por estrés. La periostitis tibial duele a lo largo de una franja larga, de más de 5 cm. La fascitis plantar está bajo el talón, y las agujetas son dolor muscular, no óseo."},
         {"id": "m17-q5-2", "prompt": "¿Cuál es el nombre médico de la periostitis tibial?", "options": ["Fascitis plantar", "Síndrome de estrés tibial medial", "Esguince lateral de tobillo", "Tendinopatía de Aquiles"], "explanation": "El dolor está en el borde interno (medial) de la tibia, por estrés. El esguince lateral de tobillo es una lesión de ligamento, y las otras dos son del talón y la planta."},
         {"id": "m17-q5-3", "prompt": "¿Cuándo suele ser peor el dolor plantar del talón?", "options": ["Solo al nadar", "Solo por la noche en la cama", "En los primeros pasos después de dormir o descansar", "Al final de una carrera larga, y por la mañana ya no está"], "explanation": "Los primeros pasos duelen más, y se alivia al moverte. Nadar se sugiere como opción suave, no es un desencadenante, y el dolor nocturno en la cama no es su patrón típico."},
-        {"id": "m17-q5-4", "prompt": "Tu cliente con dolor de talón dice que el pie ha empezado a hormiguear. ¿Qué debes hacer?", "options": ["Masajear más profundo para deshacer el tejido", "Decirle que es normal en la fascitis plantar", "Pedirle que camine sin calzado por suelos duros", "Sugerirle que vea a tu médico de cabecera"], "explanation": "El NHS incluye el hormigueo o la pérdida de sensibilidad en el pie como motivo para ver al médico de cabecera. Un masaje más profundo no resolverá la duda, el hormigueo no es un signo normal y caminar sin calzado por suelos duros es una de las cosas que hay que evitar."}
+        {"id": "m17-q5-4", "prompt": "Tu cliente con dolor de talón dice que el pie ha empezado a hormiguear. ¿Qué debes hacer?", "options": ["Masajear más profundo para deshacer el tejido", "Decirle que es normal en la fascitis plantar", "Pedirle que camine sin calzado por suelos duros", "Sugerirle que vea a su médico de cabecera"], "explanation": "El NHS incluye el hormigueo o la pérdida de sensibilidad en el pie como motivo para ver al médico de cabecera. Un masaje más profundo no resolverá la duda, el hormigueo no es un signo normal y caminar sin calzado por suelos duros es una de las cosas que hay que evitar."}
       ]
     },
     {
@@ -219,7 +219,7 @@
           ],
           "picture": "Un hombro que pasa por el tiempo atmosférico: congelándose (ay, qué frío hace), congelado (hielo macizo, no se mueve), descongelándose (gotea despacio y vuelve a la vida).",
           "memoryAid": {"title": "Congelándose, congelado, descongelándose", "text": "Duele, luego se atasca, luego mejora despacio. Como un estanque en invierno."},
-          "onTheCouch": "Una mujer de unos cincuenta años con diabetes dice que lleva meses con el hombro rígido y dolorido y que no la deja dormir. Si no ha ido a tu médico de cabecera, sugiérele que vaya. Trabaja con suavidad dentro del movimiento que tiene y no fuerces la articulación rígida.",
+          "onTheCouch": "Una mujer de unos cincuenta años con diabetes dice que lleva meses con el hombro rígido y dolorido y que no la deja dormir. Si no ha ido a su médico de cabecera, sugiérele que vaya. Trabaja con suavidad dentro del movimiento que tiene y no fuerces la articulación rígida.",
           "simpler": "El hombro congelado es un hombro dolorido y rígido que dura meses. Primero duele, luego se pone rígido y después se va soltando. Es más frecuente de los 40 a los 70 años, y más en mujeres y personas con diabetes."
         },
         {
@@ -227,13 +227,13 @@
           "heading": "Conmoción cerebral",
           "paragraphs": [
             "La **conmoción cerebral** es una lesión del cerebro por un golpe en la cabeza o el cuerpo. La guía británica para el deporte de base la resume así: «Ante la duda, al banquillo».",
-            "Cualquier persona que pueda tener una conmoción debe salir del juego inmediatamente. Nadie debe volver a hacer deporte en las 24 horas siguientes a una sospecha de conmoción, y debe llamar a tu línea local de consejo sanitario no urgente o a tu médico en esas 24 horas. Se aconseja una vuelta gradual al trabajo, los estudios y el deporte.",
-            "Llame al número de emergencias de tu zona o de tu país si se quedó inconsciente y no ha despertado, no consigue mantenerse despierta, tiene una convulsión, le cuesta caminar, mantener el equilibrio, entender o hablar, o su comportamiento ha cambiado. El NHS dice que no se practiquen deportes de contacto durante al menos 3 semanas después de un golpe en la cabeza."
+            "Cualquier persona que pueda tener una conmoción debe salir del juego inmediatamente. Nadie debe volver a hacer deporte en las 24 horas siguientes a una sospecha de conmoción, y debe llamar a su línea local de consejo sanitario o a su médico en esas 24 horas. Se aconseja una vuelta gradual al trabajo, los estudios y el deporte.",
+            "Llama al número de emergencias de tu zona o de tu país si se quedó inconsciente y no ha despertado, no consigue mantenerse despierta, tiene una convulsión, le cuesta caminar, mantener el equilibrio, entender o hablar, o su comportamiento ha cambiado. El NHS dice que no se practiquen deportes de contacto durante al menos 3 semanas después de un golpe en la cabeza."
           ],
           "picture": "El árbitro levanta un gran cartel que dice «Ante la duda, al banquillo», mientras la persona lesionada se sienta en el banquillo con un polo de hielo.",
           "memoryAid": {"title": "Ante la duda, al banquillo", "text": "Es el lema de la guía. Hoy fuera, nada de deporte en 24 horas y nada de deportes de contacto en 3 semanas."},
           "onTheCouch": "En un evento a pie de campo, alguien que ha recibido un golpe en la cabeza quiere un masaje rápido para volver a jugar. No le trates para que vuelva. Asegúrate de que salga del juego y de que el responsable médico del equipo lo sepa.",
-          "simpler": "La conmoción cerebral es una lesión del cerebro por un golpe. Ante la duda, al banquillo: fuera del campo ya, nada de deporte en 24 horas, llamar a tu línea local de consejo sanitario no urgente o a tu médico, y al número de emergencias ante señales de alarma como una convulsión o no despertar."
+          "simpler": "La conmoción cerebral es una lesión del cerebro por un golpe. Ante la duda, al banquillo: fuera del campo ya, nada de deporte en 24 horas, llamar a la línea local de consejo sanitario o al médico, y al número de emergencias ante señales de alarma como una convulsión o no despertar."
         }
       ],
       "questions": [

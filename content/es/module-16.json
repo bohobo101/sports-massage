@@ -22,7 +22,7 @@
 "Si la causa no se resuelve, la inflamación puede volverse crónica. La **inflamación crónica** se relaciona con la destrucción de tejido y la **fibrosis** (tejido extra parecido al de una cicatriz). Entre las causas están los irritantes que persisten y las enfermedades **autoinmunes** como la artritis reumatoide."],
 "picture":"Después de una fiesta, los primeros amigos en llegar recogen el desorden deprisa (neutrófilos). Luego aparecen los limpiadores profesionales con aspiradoras y bolsas de basura para terminar el trabajo (macrófagos).",
 "memoryAid":{"title":"Neutrófilos primero, macrófagos a fregar","text":"La limpieza empieza con los neutrófilos y sigue con los macrófagos («macro» significa grande) para la gran limpieza."},
-"onTheCouch":"Un cliente con artritis reumatoide puede tener brotes. Durante un brote, las articulaciones afectadas están inflamadas, así que evita trabajarlas y sigue el consejo de tu médico.",
+"onTheCouch":"Un cliente con artritis reumatoide puede tener brotes. Durante un brote, las articulaciones afectadas están inflamadas, así que evita trabajarlas y sigue el consejo de su médico.",
 "simpler":"Primero llegan los neutrófilos y luego los macrófagos limpian. La inflamación aguda es de corta duración. La crónica dura demasiado y puede dañar el tejido."}],
 "questions":[
 {"id":"m16-q1-1","prompt":"¿Cuál NO es una de las cuatro señales clásicas de la inflamación?","options":["Calor","Enrojecimiento","Hinchazón","Picor"],"explanation":"El picor no está en la lista. La prueba del dedo golpeado es calor, enrojecimiento, dolor e hinchazón, con la pérdida de función añadida a veces como quinta."},
