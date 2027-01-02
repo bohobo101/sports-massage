@@ -2,17 +2,17 @@
   "lessons": [
     {
       "id": "m32-l1-side-posture",
-      "title": "Posture de profil : dos creusé, dos plat et dos en balancier",
+      "title": "Posture de profil : dos creusé, dos plat et sway back",
       "sections": [
         {
           "id": "m32-l1-what",
           "heading": "Ce qu’est un type de posture, et ce qu’il n’est pas",
           "paragraphs": [
-            "Placez le client de profil par rapport à vous : la colonne doit dessiner des courbes souples, rentrantes au cou, sortantes au haut du dos, rentrantes au bas du dos. Un **type de posture** est un nom donné à une façon courante dont ces courbes s’écartent de la forme habituelle lorsque la personne se tient détendue.",
-            "Les quatre types vus de profil sont le **dos lordotique** (votre cours l’appelle dos creusé), le **dos cyphotique**, le **dos plat** et le **dos en balancier**. Ils décrivent une habitude et un équilibre musculaire. Ils se distinguent des problèmes de structure, où les os eux-mêmes ont une forme différente.",
+            "Placez le client de profil par rapport à vous : la colonne doit dessiner des courbes douces, rentrantes au cou, sortantes au haut du dos, rentrantes au bas du dos. Un **type de posture** est un nom donné à une façon courante dont ces courbes s’écartent de la forme habituelle lorsque la personne se tient détendue.",
+            "Les quatre types vus de profil sont le **dos lordotique** (votre cours l’appelle dos creusé), le **dos cyphotique**, le **dos plat** et le **sway back**. Ils décrivent une habitude et un équilibre musculaire. Ils se distinguent des problèmes de structure, où les os eux-mêmes ont une forme différente.",
             "Une courbure n’est pas en soi un défaut. Une courbure lombaire de 40 à 60 degrés est courante, et la plupart des personnes qui ont une courbure plus marquée n’ont aucun symptôme et n’ont pas besoin de traitement."
           ],
-          "picture": "Quatre personnes à un arrêt de bus, vues de profil : l’une avance les fesses, l’autre est voûtée sur son téléphone, une troisième est parfaitement plate, et la dernière s’appuie sur une barre invisible avec les hanches.",
+          "picture": "Quatre personnes à un arrêt de bus, vues de profil : l’une sort les fesses en arrière, l’autre est voûtée sur son téléphone, une troisième est parfaitement plate, et la dernière s’appuie sur une barre invisible avec les hanches.",
           "memoryAid": {
             "title": "Nommer la forme d’abord",
             "text": "Regardez la courbure, puis le bassin, puis demandez comment le client se sent. La forme seule n’est jamais le diagnostic."
@@ -22,20 +22,20 @@
         },
         {
           "id": "m32-l1-three",
-          "heading": "Distinguer dos creusé, dos plat et dos en balancier",
+          "heading": "Distinguer dos creusé, dos plat et sway back",
           "paragraphs": [
             "**Dos creusé (lordotique)** : la courbe lombaire est plus profonde et le bassin bascule vers l’avant, comme un bol qui verse son eau par le devant. Les fléchisseurs de hanche et le bas du dos ont tendance à être raccourcis. Les abdominaux, le grand fessier et les ischio-jambiers ont tendance à être allongés.",
             "**Dos plat** : la courbe lombaire est aplatie, et la partie basse du haut du dos l’est aussi. Le bassin est horizontal, ou bascule vers l’avant moins que d’habitude. Les ischio-jambiers et le grand fessier ont tendance à être raccourcis, et les fléchisseurs de hanche allongés.",
-            "**Dos en balancier** : tout le bassin glisse vers l’avant pendant que le haut du corps recule derrière lui. La partie arrondie du haut du dos est plus longue et descend jusque dans le haut du bas du dos.",
-            "Une mise en garde sur les mots. Certains sites de santé emploient « dos en balancier » comme autre nom d’une courbure lombaire profonde. Dans l’évaluation posturale, le dos en balancier est un type à part entière. Si quelqu’un vous le dit, demandez-lui ce qu’il entend."
+            "**Sway back** : tout le bassin glisse vers l’avant pendant que le haut du corps recule derrière lui. La partie arrondie du haut du dos est plus longue et descend jusque dans le haut du bas du dos.",
+            "Une mise en garde sur les mots. Certains sites de santé emploient « sway back » comme autre nom d’une courbure lombaire profonde. Dans l’évaluation posturale, le sway back est un type à part entière. Si quelqu’un vous le dit, demandez-lui ce qu’il entend."
           ],
-          "picture": "Un bol d’eau pour le bassin. Le dos creusé renverse l’eau par le devant, le dos plat la garde à niveau, et le dos en balancier porte tout le bol vers l’avant.",
+          "picture": "Un bol d’eau pour le bassin. Le dos creusé renverse l’eau par le devant, le dos plat la garde à niveau, et le sway back porte tout le bol vers l’avant.",
           "memoryAid": {
             "title": "Bascule, aplati, glisse",
-            "text": "Le dos creusé bascule, le dos plat s’aplatit, le dos en balancier glisse."
+            "text": "Le dos creusé bascule, le dos plat s’aplatit, le sway back glisse."
           },
-          "onTheCouch": "Utilisez l’idée du fil à plomb : imaginez un fil qui passe devant l’oreille, l’épaule, la hanche, le genou et la cheville. Dans le dos en balancier, les hanches sont devant le fil et la poitrine derrière.",
-          "simpler": "Le dos creusé a une courbe profonde avec le bassin basculé vers l’avant. Le dos plat a presque pas de courbe. Le dos en balancier a les hanches glissées vers l’avant et la poitrine reculée."
+          "onTheCouch": "Utilisez l’idée du fil à plomb : imaginez un fil qui passe au niveau de l’oreille, l’épaule, la hanche, le genou et la cheville. Dans le sway back, les hanches sont devant le fil et la poitrine derrière.",
+          "simpler": "Le dos creusé a une courbe profonde avec le bassin basculé vers l’avant. Le dos plat n’a presque pas de courbe. Le sway back a les hanches glissées vers l’avant et la poitrine reculée."
         }
       ],
       "questions": [
@@ -45,21 +45,21 @@
           "options": [
             "Dos plat",
             "Dos creusé (lordotique)",
-            "Dos en balancier",
+            "Sway back",
             "Scoliose"
           ],
-          "explanation": "Une courbe lombaire plus profonde avec le bassin basculé vers l’avant est le type lordotique, ou dos creusé. Le dos plat perd la courbe, le dos en balancier fait glisser le bassin vers l’avant, et la scoliose est une courbe latérale."
+          "explanation": "Une courbe lombaire plus profonde avec le bassin basculé vers l’avant est le type lordotique, ou dos creusé. Le dos plat perd la courbe, le sway back fait glisser le bassin vers l’avant, et la scoliose est une courbe latérale."
         },
         {
           "id": "m32-q1-2",
-          "prompt": "Qu’est-ce qui distingue le dos en balancier du dos creusé ?",
+          "prompt": "Qu’est-ce qui distingue le sway back du dos creusé ?",
           "options": [
             "La colonne se courbe d’un côté",
             "Le bas du dos est complètement droit et le bassin bascule vers le haut",
             "Les épaules sont à des hauteurs différentes",
             "Tout le bassin glisse vers l’avant et le haut du corps recule"
           ],
-          "explanation": "Dans le dos en balancier, le bassin se déplace vers l’avant d’un seul bloc. Dans le dos creusé, il bascule. Une courbure latérale ou des épaules inégales évoqueraient une scoliose."
+          "explanation": "Dans le sway back, le bassin se déplace vers l’avant d’un seul bloc. Dans le dos creusé, il bascule. Une courbure latérale ou des épaules inégales évoqueraient une scoliose."
         },
         {
           "id": "m32-q1-3",
@@ -87,20 +87,20 @@
     },
     {
       "id": "m32-l2-upper-back",
-      "title": "Arrondi, torsion et croix haute : cyphose, scoliose et croix haute",
+      "title": "Arrondi, torsion et croix haute : cyphose, scoliose et syndrome croisé supérieur",
       "sections": [
         {
           "id": "m32-l2-kyphosis",
           "heading": "Cyphose : le haut du dos arrondi",
           "paragraphs": [
             "Le haut du dos de tout le monde est légèrement arrondi. Une courbe naturelle mesure environ 20 à 45 degrés. La **cyphose** est le nom courant d’une courbe plus grande que cela, qui donne un aspect voûté ou arrondi.",
-            "La **cyphose posturale** est la plus fréquente, et elle apparaît souvent à l’adolescence. La courbe est souple, et elle peut souvent être redressée lorsqu’on demande à la personne de se tenir droite. La **cyphose de Scheuermann** est différente : la partie avant des vertèbres croît plus lentement que l’arrière, si bien que les os prennent une forme de coin. La cyphose peut aussi suivre une blessure, une arthrose ou une ostéoporose.",
+            "La **cyphose posturale** est la plus fréquente, et elle apparaît souvent à l’adolescence. La courbe est régulière, et elle peut souvent être redressée lorsqu’on demande à la personne de se tenir droite. La **cyphose de Scheuermann** est différente : la partie avant des vertèbres croît plus lentement que l’arrière, si bien que les os prennent une forme de coin. La cyphose peut aussi suivre une blessure, une arthrite ou une ostéoporose.",
             "Une courbure sévère peut provoquer une forte douleur dans le dos et une gêne respiratoire. Toute personne qui pense avoir une cyphose doit consulter son médecin généraliste."
           ],
           "picture": "Une pile de tranches de pain carrées fait une tour droite. Coupez chaque tranche en coin, et la tour se courbe. C’est le cas de Scheuermann.",
           "memoryAid": {
             "title": "Peut-elle se tenir droite ?",
-            "text": "L’arrondi posturale change généralement lorsque la personne se tient droite. L’arrondi de structure, non."
+            "text": "L’arrondi postural change généralement lorsque la personne se tient droite. L’arrondi de structure, non."
           },
           "onTheCouch": "Demandez au client de se tenir aussi droit qu’il le peut confortablement. Si la courbe reste fixe, si elle est récente, ou si le client est plus âgé ou a une ostéoporose, gardez une pression légère et suggérez une visite chez le médecin généraliste. Proposez des coussins supplémentaires pour qu’il soit installé confortablement.",
           "simpler": "La cyphose signifie que le haut du dos est plus arrondi que d’habitude. Le plus souvent, c’est une habitude, et elle peut se corriger en se tenant droit. Parfois, la forme des os a changé, et cela nécessite un médecin généraliste."
@@ -123,9 +123,9 @@
         },
         {
           "id": "m32-l2-upper",
-          "heading": "Croix haute : la silhouette du bureau",
+          "heading": "Syndrome croisé supérieur : la silhouette du bureau",
           "paragraphs": [
-            "Le **syndrome de la croix haute** décrit trois éléments à la fois : la tête part vers l’avant, les épaules s’arrondissent, et la courbe du haut du dos augmente. La croix vient du tracé d’une ligne à travers les muscles qui ont tendance à être raccourcis, et d’une autre à travers ceux qui ont tendance à être allongés.",
+            "Le **syndrome croisé supérieur** décrit trois éléments à la fois : la tête part vers l’avant, les épaules s’arrondissent, et la courbe du haut du dos augmente. La croix vient du tracé d’une ligne à travers les muscles qui ont tendance à être raccourcis, et d’une autre à travers ceux qui ont tendance à être allongés.",
             "Dans cette silhouette, les pectoraux, les muscles sous-occipitaux, le sterno-cléido-mastoïdien et les scalènes ont tendance à être raccourcis. Les rhomboïdes, le dentelé antérieur, et les trapèzes moyen et inférieur ont tendance à être allongés.",
             "Voici la partie honnête. Une revue d’exercices correctifs a montré que la posture s’améliorait nettement, mais que la douleur et la fonction ne s’amélioraient pas de façon fiable. Utilisez donc ce schéma pour planifier votre travail, et jugez le résultat à ce que ressent le client et à la façon dont il bouge."
           ],
@@ -135,7 +135,7 @@
             "text": "Le devant de la poitrine est court et tendu. Les muscles entre les omoplates sont longs et fatigués."
           },
           "onTheCouch": "Travaillez la poitrine et l’arrière du cou, ainsi que la zone douloureuse entre les omoplates. Associez-le à un mouvement que le client apprécie, et revérifiez le mouvement qui compte pour lui.",
-          "simpler": "La croix haute est la silhouette du bureau : tête vers l’avant, épaules rondes, haut du dos voûté. La poitrine est souvent raccourcie et le haut du dos souvent étiré."
+          "simpler": "Le syndrome croisé supérieur est la silhouette du bureau : tête vers l’avant, épaules rondes, haut du dos voûté. La poitrine est souvent raccourcie et le haut du dos souvent étiré."
         }
       ],
       "questions": [
@@ -148,7 +148,7 @@
             "Les vertèbres ont une forme de coin",
             "La colonne se tord sur le côté"
           ],
-          "explanation": "La cyphose posturale est souple et peut souvent être corrigée en se tenant droit. Les vertèbres en forme de coin relèvent de la cyphose de Scheuermann, et une torsion latérale est une scoliose."
+          "explanation": "La cyphose posturale est régulière et peut souvent être corrigée en se tenant droit. Les vertèbres en forme de coin relèvent de la cyphose de Scheuermann, et une torsion latérale est une scoliose."
         },
         {
           "id": "m32-q2-2",
@@ -159,11 +159,11 @@
             "Les deux pieds tournés vers l’extérieur",
             "Des côtes ou une épaule qui dépasse d’un seul côté"
           ],
-          "explanation": "La scoliose est une courbure latérale avec une torsion, si bien qu’un côté paraît différent de l’autre. Un arrondi égal des deux épaules ressemble davantage à la croix haute ou à une cyphose."
+          "explanation": "La scoliose est une courbure latérale avec une torsion, si bien qu’un côté paraît différent de l’autre. Un arrondi égal des deux épaules ressemble davantage au syndrome croisé supérieur ou à une cyphose."
         },
         {
           "id": "m32-q2-3",
-          "prompt": "Quels muscles ont tendance à être raccourcis dans le schéma de la croix haute ?",
+          "prompt": "Quels muscles ont tendance à être raccourcis dans le schéma croisé supérieur ?",
           "options": [
             "Pectoraux et sous-occipitaux",
             "Rhomboïdes et trapèze inférieur",
@@ -174,7 +174,7 @@
         },
         {
           "id": "m32-q2-4",
-          "prompt": "Que dit la preuve sur les exercices correctifs pour la croix haute ?",
+          "prompt": "Que disent les preuves sur les exercices correctifs pour le syndrome croisé supérieur ?",
           "options": [
             "Ils guérissent à coup sûr les douleurs de cou",
             "Ils aggravent la posture",
@@ -193,8 +193,8 @@
           "id": "m32-l3-facet",
           "heading": "Douleur des articulations facettaires",
           "paragraphs": [
-            "Les **articulations facettaires** sont les petites articulations à l’arrière de la colonne. Elles la stabilisent et guident la flexion et la torsion. Leurs extrémités sont recouvertes de cartilage. Lorsqu’il s’use, l’articulation peut devenir douloureuse et raide. On parle d’**arthropathie facettaire**.",
-            "L’indice tient à la direction. La douleur augmente avec l’**extension** (se pencher en arrière) et la **rotation** (se tordre). Elle se situe près de la colonne, peut être sourde ou vive, et est sensible à la pression. Elle peut aussi être ressentie à distance, ce qu’on appelle la douleur projetée.",
+            "Les **articulations zygapophysaires** (facettaires) sont les petites articulations à l’arrière de la colonne. Elles la stabilisent et guident la flexion et la torsion. Leurs extrémités sont recouvertes de cartilage. Lorsqu’il s’use, l’articulation peut devenir douloureuse et raide. On parle d’**arthropathie facettaire**.",
+            "L’indice tient à la direction. La douleur augmente avec l’**extension** (se pencher en arrière) et la **rotation** (se tordre). Elle se situe près de la colonne, peut être sourde ou vive, et est sensible à la pression. Elle peut aussi être ressentie à distance, ce qu’on appelle la douleur référée.",
             "Elle est plus probable après 45 ans, avec un travail physique, après un ancien traumatisme du dos, ou avec une usure des disques. Dans de rares cas, elle peut comprimer des nerfs ou la moelle épinière, provoquant une faiblesse des bras ou des jambes, ou des troubles de la vessie et de l’intestin. C’est une urgence."
           ],
           "picture": "Des tuiles qui se chevauchent sur un toit. Penchez-vous en arrière, et elles s’écrasent les unes contre les autres. Si elles sont usées, elles grincent.",
@@ -216,9 +216,9 @@
           "picture": "Un tiroir de commode qui a glissé un peu et ne s’enfonce plus à fleur.",
           "memoryAid": {
             "title": "Glisser vers l’avant",
-            "text": "Le spondylolisthésis est un glissement. La spondylolyse est la fissure qui le précède."
+            "text": "Lyse, c’est la fissure. Listhésis, c’est le glissement."
           },
-          "onTheCouch": "Une jeune gymnaste qui a une douleur d’un seul côté du bas du dos lorsqu’elle cambre doit voir un médecin, pas subir un massage profond. Pour une personne déjà diagnostiquée, évitez de forcer le dos en extension, et suivez les conseils de son kinésithérapeute.",
+          "onTheCouch": "Un jeune gymnaste qui a mal d’un seul côté du bas du dos en se cambrant doit voir un médecin, pas subir un massage profond. Pour une personne déjà diagnostiquée, évitez de forcer le dos en extension, et suivez les conseils de son kinésithérapeute.",
           "simpler": "Un os de la colonne a glissé un peu vers l’avant. Se tenir debout et cambrer font souvent mal. S’asseoir ou se pencher en avant soulage souvent. Un bilan sérieux est nécessaire avant tout massage."
         },
         {
@@ -227,15 +227,15 @@
           "paragraphs": [
             "Le mal de dos est très fréquent et s’améliore en général en quelques semaines. Il n’a souvent aucune cause unique et claire. Le traitement du NHS peut comprendre l’exercice et la **thérapie manuelle**, où une personne formée masse et mobilise les muscles et les articulations.",
             "Suggérez un médecin généraliste lorsque la douleur ne s’est pas améliorée après quelques semaines, qu’elle est pire la nuit ou après le repos, qu’elle se situe entre les omoplates, qu’elle s’accompagne d’un changement de forme ou d’une perte de poids inexpliquée, ou qu’elle est pire à la toux ou aux éternuements.",
-            "Orientez la personne vers une aide urgente le jour même si elle a de la fièvre ou se sent malade. $1 le numéro d’urgence de votre pays ou rendez-vous aux urgences pour une faiblesse, des fourmillements ou un engourdissement des deux jambes, une perte de sensibilité autour des organes génitaux ou de l’anus, des troubles nouveaux de la vessie ou de l’intestin, une douleur thoracique, ou une douleur après un accident grave."
+            "Orientez la personne vers une aide urgente le jour même si elle a de la fièvre ou se sent malade. Appelez le numéro d’urgence de votre pays ou rendez-vous aux urgences pour une faiblesse, des fourmillements ou un engourdissement des deux jambes, une perte de sensibilité autour des organes génitaux ou de l’anus, des troubles nouveaux de la vessie ou de l’intestin, une douleur thoracique, ou une douleur après un accident grave."
           ],
-          "picture": "Un feu de signalisation. Le vert est une douleur ordinaire qui s’apaise. L’orange est un médecin généraliste. Le rouge concerne les deux jambes, l’engourdissement de la selle, la vessie ou l’intestin.",
+          "picture": "Un feu de signalisation. Le vert est une douleur ordinaire qui s’apaise. L’orange est un médecin généraliste. Le rouge concerne les deux jambes, l’anesthésie en selle, la vessie ou l’intestin.",
           "memoryAid": {
             "title": "Les deux, en dessous, la vessie",
             "text": "Les deux jambes, un engourdissement en dessous, et des troubles de la vessie ou de l’intestin : on arrête et on oriente."
           },
           "onTheCouch": "Posez les questions sur les signes d’alerte à chaque fois, même avec un client que vous connaissez. Si l’une des réponses est oui, ne massez pas. Expliquez pourquoi, et aidez-le à obtenir des soins.",
-          "simpler": "La plupart des douleurs de dos s’améliorent. Si les deux jambes sont faibles ou engourdies, ou si la vessie, l’intestin ou la zone de la selle ont changé, c’est une urgence."
+          "simpler": "La plupart des douleurs de dos s’améliorent. Si les deux jambes sont faibles ou engourdies, ou si la vessie, l’intestin ou la zone en selle (périnée) ont changé, c’est une urgence."
         }
       ],
       "questions": [
@@ -277,7 +277,7 @@
           "prompt": "Un client souffrant du dos dit que les deux jambes sont faibles et qu’il a du mal à uriner. Que faites-vous ?",
           "options": [
             "Un massage lombaire ferme",
-            "Le reprendre la semaine prochaine",
+            "Lui donner rendez-vous la semaine prochaine",
             "Arrêter, et le diriger vers une aide d’urgence",
             "Étirer les ischio-jambiers"
           ],
@@ -293,9 +293,9 @@
           "id": "m32-l4-sij",
           "heading": "L’articulation sacro-iliaque",
           "paragraphs": [
-            "Les deux **articulations sacro-iliaques** relient la colonne au bassin, là où le sacrum rencontre l’ilium. Ce sont parmi les plus grosses articulations du corps. Lorsqu’une ou les deux s’enflamment, on parle de **sacro-iliite**.",
+            "Les deux **articulations sacro-iliaques** relient la colonne au bassin, là où le sacrum rencontre l’ilion. Ce sont parmi les plus grosses articulations du corps. Lorsqu’une ou les deux s’enflamment, on parle de **sacro-iliite**.",
             "La douleur se ressent dans le bas du dos et la fesse, et peut s’étendre à la hanche ou à la cuisse. Elle est souvent pire après une longue position assise ou debout, ou lorsqu’on tourne les hanches. Une raideur matinale qui dure plus d’une heure est un indice important.",
-            "L’arthrose est la cause principale, y compris la **spondylarthrite ankylosante**, où cela peut être un signe précoce. Cela peut aussi survenir pendant la grossesse, quand les hormones assouplissent les articulations."
+            "L’arthrite est la cause principale, y compris la **spondylarthrite ankylosante**, où cela peut être un signe précoce. Cela peut aussi survenir pendant la grossesse, quand les hormones assouplissent les articulations."
           ],
           "picture": "Deux clés de voûte, une de chaque côté, calées là où l’arc du bassin rencontre la colonne.",
           "memoryAid": {
@@ -371,14 +371,14 @@
     },
     {
       "id": "m32-l5-hip-groin",
-      "title": "Élongation de l’aine, hernie, hanche qui claque et bursite de hanche",
+      "title": "Élongation de l’aine, hernie, hanche à ressaut et bursite de hanche",
       "sections": [
         {
           "id": "m32-l5-groin",
           "heading": "Élongations de l’aine et de la hanche",
           "paragraphs": [
             "Une **élongation de hanche** est un muscle étiré à l’excès ou déchiré autour de la hanche. Les adducteurs de la face interne de la cuisse, les fléchisseurs de hanche à l’avant et les abdominaux inférieurs sont souvent concernés. La déchirure se situe souvent près de la jonction entre le muscle et son tendon.",
-            "Elle peut survenir brusquement, lors d’un étirement, d’une chute ou d’un choc, ou progressivement par l’usage répété. Une fois élongé, le muscle se blesse plus facilement à nouveau.",
+            "Elle peut survenir brusquement, lors d’un étirement, d’une chute ou d’un choc, ou progressivement par l’usage répété. Une fois lésé, le muscle se blesse plus facilement à nouveau.",
             "Pendant les deux à trois premiers jours, utilisez le **PRICE** : protection, repos, glace, compression et élévation. Évitez la chaleur, l’alcool et le massage pendant ces premiers jours. Puis reprenez le mouvement dès qu’il peut se faire sans douleur qui l’interrompt."
           ],
           "picture": "Une corde neuve qui s’effiloche à l’endroit où elle rejoint le crochet. Le point faible est la jonction.",
@@ -394,8 +394,8 @@
           "heading": "Hernie ou « hernie du sportif » ?",
           "paragraphs": [
             "Une **hernie** véritable est une partie d’un organe, comme l’intestin, qui passe à travers un point faible de la paroi musculaire. La **hernie inguinale** apparaît dans l’aine, et la **hernie crurale** en haut de la cuisse, près de l’aine. Il peut y avoir une grosseur qui augmente à la toux et diminue couché, avec une sensation de lourdeur et de tiraillement.",
-            "Toute personne qui pense avoir une hernie doit consulter un médecin généraliste. S’il y a une douleur avec un ventre gonflé, des vomissements, une constipation ou une forte fièvre, il faut une aide urgente.",
-            "La **hernie du sportif** n’est pas une vraie hernie. C’est une élongation ou une déchirure des tissus mous du bas-ventre ou de l’aine, due à une torsion ou à un changement de direction brusque. Il n’y a pas de bosse. Elle s’apaise au repos, revient avec le sport, et fait mal lors d’un redressement assis contre résistance. Votre cours l’appelle aussi « aine du footballeur » ou « aine de Gilmore »."
+            "Toute personne qui pense avoir une hernie doit consulter un médecin généraliste. S’il y a une douleur avec un ventre gonflé, des vomissements, une constipation ou de la fièvre, il faut une aide urgente.",
+            "La **hernie du sportif** n’est pas une vraie hernie. C’est une élongation ou une déchirure des tissus mous du bas-ventre ou de l’aine, due à une torsion ou à un changement de direction brusque. Il n’y a pas de bosse. Elle s’apaise au repos, revient avec le sport, et fait mal lors d’un redressement assis contre résistance. Votre cours l’appelle aussi « hernie du footballeur » ou « aine de Gilmore »."
           ],
           "picture": "Une chambre à air de vélo qui gonfle par une fente du pneu est une vraie hernie. Un pneu effiloché sans renflement est une hernie du sportif.",
           "memoryAid": {
@@ -407,13 +407,13 @@
         },
         {
           "id": "m32-l5-snap",
-          "heading": "Hanche qui claque",
+          "heading": "Hanche à ressaut",
           "paragraphs": [
-            "La **hanche qui claque** est un claquement ou un ressaut ressenti en marchant, en se levant d’une chaise ou en balançant la jambe. Cela se produit lorsqu’un tendon ou un muscle glisse sur une saillie osseuse.",
-            "À l’extérieur, la bandelette ilio-tibiale passe sur le **grand trochanter**. C’est l’endroit le plus fréquent. À l’avant, cela peut être le tendon du droit fémoral ou du iliopsoas. À l’arrière, plus rarement, un tendon des ischio-jambiers accroche l’os de l’assise. Les danseurs y sont particulièrement sujets.",
+            "La **hanche à ressaut** est un claquement ou un ressaut ressenti en marchant, en se levant d’une chaise ou en balançant la jambe. Cela se produit lorsqu’un tendon ou un muscle glisse sur une saillie osseuse.",
+            "À l’extérieur, la bandelette ilio-tibiale passe sur le **grand trochanter**. C’est l’endroit le plus fréquent. À l’avant, cela peut être le tendon du droit fémoral ou de l’iliopsoas. À l’arrière, plus rarement, un tendon des ischio-jambiers accroche l’ischion. Les danseurs y sont particulièrement sujets.",
             "C’est en général indolore et sans gravité, mais cela peut conduire à une bursite. Un accrochage, un blocage ou une douleur profonde dans l’aine peut signifier une déchirure du **labrum**, le bourrelet cartilagineux de la cavité, et cela nécessite un contrôle médical."
           ],
-          "picture": "Une corde de guitare tirée par-dessus un nœud : pling.",
+          "picture": "Une corde de guitare tirée par-dessus une articulation du doigt : pling.",
           "memoryAid": {
             "title": "Dehors, devant, derrière",
             "text": "La bandelette à l’extérieur, le fléchisseur de hanche à l’avant, les ischio-jambiers à l’arrière."
@@ -425,7 +425,7 @@
           "id": "m32-l5-bursa",
           "heading": "Bursite de hanche",
           "paragraphs": [
-            "Une **bourse séreuse** est une petite poche de liquide qui permet aux tissus de glisser sur l’os. Dans la **bursite trochantérienne**, c’est celle qui recouvre la saillie osseuse de la hanche qui est douloureuse. Dans la **bursite du iliopsoas**, la douleur se situe dans l’aine.",
+            "Une **bourse séreuse** est une petite poche de liquide qui permet aux tissus de glisser sur l’os. Dans la **bursite trochantérienne**, c’est celle qui recouvre la saillie osseuse de la hanche qui est douloureuse. Dans la **bursite de l’iliopsoas**, la douleur se situe dans l’aine.",
             "Le type externe fait mal à la pointe de la hanche et le long de la cuisse externe. Il est pire la nuit, en étant couché sur ce côté, en se levant d’une chaise, et lors des longues marches, des escaliers ou des squats. Il est plus fréquent chez les femmes, et à l’âge mûr ou plus tard.",
             "Les premières mesures sont de cesser ce qui irrite, de mettre de la glace, et d’attendre. Consultez un médecin généraliste si cela ne s’est pas amélioré après une à deux semaines, si l’articulation ne peut pas être mobilisée, ou s’il y a de la fièvre ou une sensation de chaleur et de frissons."
           ],
@@ -463,10 +463,10 @@
         },
         {
           "id": "m32-q5-3",
-          "prompt": "Quelle structure cause le type de hanche qui claque le plus fréquent ?",
+          "prompt": "Quelle structure cause le type de hanche à ressaut le plus fréquent ?",
           "options": [
             "La bandelette ilio-tibiale qui passe sur le grand trochanter",
-            "Le tendon rotulien sous la rotule",
+            "Le tendon patellaire sous la rotule",
             "Le tendon d’Achille au talon",
             "Le tendon du biceps à l’épaule"
           ],

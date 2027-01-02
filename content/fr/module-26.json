@@ -2,14 +2,14 @@
   "lessons": [
     {
       "id": "m26-l1-patellofemoral",
-      "title": "Douleur fémoro-patellaire : douleur à l’avant du genou",
+      "title": "Douleur fémoropatellaire : douleur à l’avant du genou",
       "sections": [
         {
           "id": "m26-l1-what",
           "heading": "La rotule et sa gorge",
           "paragraphs": [
             "La **patella**, ou rotule, glisse de haut en bas dans une gorge située à l’avant du fémur, à mesure que le genou se plie et se redresse.",
-            "La **douleur fémoro-patellaire** est une gêne sourde à l’avant du genou. Elle survient souvent dans les escaliers, en s’accroupissant, en courant, ou en restant longtemps assis genoux pliés. La surcharge ou une augmentation brutale de l’activité en est une cause courante, et parfois la rotule ne suit pas bien sa gorge."
+            "La **douleur fémoropatellaire** est une douleur sourde à l’avant du genou. Elle survient souvent dans les escaliers, en s’accroupissant, en courant, ou en restant longtemps assis genoux pliés. La surcharge ou une augmentation brutale de l’activité en est une cause courante, et parfois la rotule ne suit pas bien sa gorge."
           ],
           "picture": "Un train sur ses rails. Faites rouler trop de trains trop vite, ou laissez-en un légèrement décalé, et les rails finissent par faire mal.",
           "memoryAid": {
@@ -17,7 +17,7 @@
             "text": "Monter les marches, s’accroupir et rester assis longtemps genoux pliés sont les déclencheurs classiques."
           },
           "onTheCouch": "Interrogez sur les escaliers, les longues positions assises, et tout changement récent dans l’entraînement, les chaussures ou le sol de course.",
-          "simpler": "La douleur fémoro-patellaire est une gêne à l’avant du genou, autour de la rotule. Les escaliers, les squats et les longues positions assises la déclenchent souvent, et faire trop, trop vite en est une cause courante."
+          "simpler": "La douleur fémoropatellaire est une gêne à l’avant du genou, autour de la rotule. Les escaliers, les squats et les longues positions assises la déclenchent souvent, et faire trop, trop vite en est une cause courante."
         },
         {
           "id": "m26-l1-care",
@@ -49,7 +49,7 @@
         },
         {
           "id": "m26-q1-2",
-          "prompt": "Quel mouvement quotidien déclenche souvent la douleur fémoro-patellaire ?",
+          "prompt": "Quel mouvement quotidien déclenche souvent la douleur fémoropatellaire ?",
           "options": [
             "Monter ou descendre les escaliers",
             "Soulever une tasse",
@@ -71,7 +71,7 @@
         },
         {
           "id": "m26-q1-4",
-          "prompt": "Quel programme d’exercices a le plus de preuves d’efficacité dans la douleur fémoro-patellaire ?",
+          "prompt": "Quel programme d’exercices a le plus de preuves d’efficacité dans la douleur fémoropatellaire ?",
           "options": [
             "Hanches et genoux ensemble",
             "Genoux seulement",
@@ -105,7 +105,7 @@
           "id": "m26-l2-care",
           "heading": "Prendre en charge la douleur de la BIT",
           "paragraphs": [
-            "Réduire l’activité qui la déclenche est un bon début. Dans une revue, la force des abducteurs de la hanche était plus faible chez les coureuses souffrant de la BIT, donc le renforcement de la hanche est souvent inclus. Cela montre un lien, non une cause prouvée.",
+            "Réduire l’activité qui la déclenche est un bon début. Dans une revue, la force des abducteurs de la hanche était plus faible chez les coureuses ayant une douleur de la BIT, donc le renforcement de la hanche est souvent inclus. Cela montre un lien, non une cause prouvée.",
             "Vous n’étirerez guère la bande elle-même. Dans une étude, elle s’allongeait de moins d’un demi pour cent quand le muscle qui s’y rattache se contractait. Travaillez plutôt les muscles autour de la hanche. Demandez un avis urgent si le genou se bloque, se dérobe ou est très gonflé."
           ],
           "picture": "Essayer d’étirer une ceinture en cuir à la main. Vous n’irez pas loin, mais vous pouvez déplacer la boucle.",
@@ -136,9 +136,9 @@
             "Le tenseur du fascia lata",
             "Le soléaire",
             "Le tibial postérieur",
-            "Le peaucier du cou"
+            "Le platysma"
           ],
-          "explanation": "Le tenseur du fascia lata se rattache à la bande, avec le grand fessier. Le soléaire, le tibial postérieur et le peaucier ne font pas partie de ce système."
+          "explanation": "Le tenseur du fascia lata se rattache à la bande, avec le grand fessier. Le soléaire, le tibial postérieur et le platysma ne font pas partie de ce système."
         },
         {
           "id": "m26-q2-3",
@@ -254,7 +254,7 @@
           "id": "m26-l4-what",
           "heading": "La cheville comme une charnière",
           "paragraphs": [
-            "La cheville est une articulation en charnière, qui ne permet donc que de relever et d’abaisser le pied. Tourner le pied vers l’intérieur et l’extérieur se fait dans les articulations situées juste en dessous. Des ligaments de chaque côté maintiennent la cheville stable.",
+            "La cheville est une articulation en charnière, qui ne permet donc que de relever et d’abaisser le pied. Incliner le pied vers l’intérieur et l’extérieur se fait dans les articulations situées juste en dessous. Des ligaments de chaque côté maintiennent la cheville stable.",
             "Environ neuf entorses de cheville sur dix surviennent quand le pied se retourne vers l’intérieur et étire les ligaments externes, surtout les ligaments **talofibulaire antérieur** et **calcanéofibulaire**. Le module 17 traite en détail de la cheville retournée, et cette leçon ajoute comment la vérifier."
           ],
           "picture": "Une charnière de porte avec une goupille desserrée d’un côté. Poussez-la dans le mauvais sens, et le côté desserré cède.",
@@ -269,12 +269,12 @@
           "id": "m26-l4-check",
           "heading": "Un contrôle simple, et l’orientation",
           "paragraphs": [
-            "Comparez les deux chevilles pour le gonflement, les ecchymoses et la sensibilité, et observez la marche du client. Dans une entorse, la sensibilité se trouve souvent juste au-dessus des ligaments lésés. Une sensibilité sur l’os est une raison de vérifier une fracture.",
-            "Envoyez le client aux urgences, ou appel$1 le numéro d’urgence de votre pays, en cas de craquement au moment de la blessure, de déformation, d’engourdissement ou de fourmillements, ou de peau bleue, grise ou froide. $1 votre ligne locale de conseil santé non urgent s’il ne peut pas poser le pied. Évitez le massage pendant les deux premiers jours, car il peut aggraver le gonflement."
+            "Comparez les deux chevilles pour le gonflement, les ecchymoses et la douleur à la palpation, et observez la marche du client. Dans une entorse, la douleur à la palpation se trouve souvent directement sur les ligaments lésés. Une douleur à la palpation de l’os est une raison de vérifier une fracture.",
+            "Envoyez le client aux urgences, ou appelez le numéro d’urgence de votre pays, en cas de craquement au moment de la blessure, de déformation, d’engourdissement ou de fourmillements, ou de peau bleue, grise ou froide. Appelez votre ligne locale de conseil santé non urgent s’il ne peut pas poser le pied. Évitez le massage pendant les deux premiers jours, car il peut aggraver le gonflement."
           ],
           "picture": "Une liste de contrôle sur un bloc-notes, avec chaque case cochée, des orteils jusqu’au tibia.",
           "memoryAid": {
-            "title": "Orteils en haut, les deux côtés",
+            "title": "Des orteils vers le haut, des deux côtés",
             "text": "Vérifiez d’abord le pied, puis remontez la jambe, et comparez toujours les deux côtés."
           },
           "onTheCouch": "Demandez au client de faire quelques pas, et notez toute boiterie ou douleur en prenant appui.",
@@ -286,9 +286,9 @@
           "id": "m26-q4-1",
           "prompt": "Quel type d’articulation est la cheville ?",
           "options": [
-            "Une charnière",
-            "Une rotule",
-            "Un pivot",
+            "Une articulation en charnière",
+            "Une articulation sphéroïde",
+            "Une articulation trochoïde (pivot)",
             "Une articulation fixe"
           ],
           "explanation": "La cheville est une charnière qui fait monter et descendre le pied. Le mouvement de bascule peut sembler en faire davantage, mais il se produit dans les articulations situées sous la cheville."

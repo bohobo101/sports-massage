@@ -194,7 +194,7 @@
           "heading": "Deux situations à ne jamais manquer",
           "paragraphs": [
             "**Syndrome de la queue de cheval** : le faisceau de nerfs au bas de la moelle épinière est comprimé. Les signes d’alerte incluent un engourdissement ou des fourmillements autour des organes génitaux, des fesses ou de la face interne des cuisses (**anesthésie en selle**), des changements de contrôle de la vessie ou des intestins, et une faiblesse ou un engourdissement des deux jambes. C’est une urgence : envoyez le client aux urgences tout de suite, car un retard peut causer des lésions permanentes.",
-            "**Thrombose veineuse profonde** (**TVP**) : un caillot de sang dans une veine profonde, en général dans la jambe. Les signes incluent une douleur pulsatile, un gonflement et une peau chaude dans une seule jambe, en général le mollet ou la cuisse. Le NHS conseille de prendre un rendez-vous urgent chez le médecin traitant ou d’$1 votre ligne locale de conseil santé non urgent, et d’appel$1 le numéro d’urgence de votre pays en cas d’essoufflement ou de douleur thoracique, car le caillot peut avoir migré vers les poumons.",
+            "**Thrombose veineuse profonde** (**TVP**) : un caillot de sang dans une veine profonde, en général dans la jambe. Les signes incluent une douleur pulsatile, un gonflement et une peau chaude dans une seule jambe, en général le mollet ou la cuisse. Le NHS conseille de prendre un rendez-vous urgent chez le médecin traitant ou d’Appelez votre ligne locale de conseil santé non urgent, et d’appeler le numéro d’urgence de votre pays en cas d’essoufflement ou de douleur thoracique, car le caillot peut avoir migré vers les poumons.",
             "Ne massez jamais une jambe dont vous soupçonnez une TVP."
           ],
           "picture": "Une queue de cheval (cauda equina signifie « queue de cheval » en latin) enroulée autour d’une selle. Et un seul mollet gonflé, rouge et chaud, qui brille comme un voyant d’alerte.",
@@ -245,11 +245,11 @@
           "prompt": "Un client présentant une TVP suspectée devient aussi essoufflé, avec une douleur thoracique. Que conseille le NHS ?",
           "options": [
             "Prendre rendez-vous chez le médecin la semaine prochaine",
-            "$1 le numéro d’urgence de votre pays",
+            "Appelez le numéro d’urgence de votre pays",
             "Masser le mollet pour faire bouger le caillot",
             "Se reposer et voir comment ça évolue"
           ],
-          "explanation": "$1 le numéro d’urgence de votre pays : le caillot peut avoir atteint les poumons. Un rendez-vous la semaine prochaine est bien trop lent, masser pourrait aggraver les choses, et attendre est dangereux."
+          "explanation": "Appelez le numéro d’urgence de votre pays : le caillot peut avoir atteint les poumons. Un rendez-vous la semaine prochaine est bien trop lent, masser pourrait aggraver les choses, et attendre est dangereux."
         }
       ]
     }

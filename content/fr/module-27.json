@@ -8,7 +8,7 @@
           "id": "m27-l1-what",
           "heading": "Ce qu’est un point gâchette",
           "paragraphs": [
-            "Un **point gâchette** est décrit comme un petit point très sensible dans une bande de muscle tendue. Le presser peut faire mal à cet endroit, et parfois ailleurs, ce qu’on appelle une **douleur projetée**.",
+            "Un **point gâchette** est décrit comme un petit point très sensible dans une bande de muscle tendue. Le presser peut faire mal à cet endroit, et parfois ailleurs, ce qu’on appelle une **douleur référée**.",
             "La sensibilité est réelle, mais l’explication fait débat. Une revue de 2015 a jugé la théorie des points gâchettes réfutée, même si la douleur ressentie par les personnes, elle, ne l’est pas. Une revue des tests manuels a aussi montré que les examinateurs sont souvent en désaccord sur l’endroit exact de ces points."
           ],
           "picture": "Une corde de guitare tendue avec un seul nœud. Pincez le nœud, et toute la corde vibre, et le son va plus loin que le nœud.",
@@ -24,7 +24,7 @@
           "heading": "Utiliser l’idée en toute sécurité",
           "paragraphs": [
             "La méthode habituelle consiste à appuyer régulièrement, en augmentant jusqu’à un niveau que le client supporte, et à maintenir jusqu’à ce que la douleur s’apaise. Une revue de 15 études a montré que cela peut réduire la douleur de nuque à court terme. Il y a moins à dire sur les résultats durables.",
-            "Une douleur projetée peut être attendue, prévenez donc le client. Arrêtez si la douleur est vive ou trop forte, ou s’il y a un engourdissement ou des fourmillements. Ne pressez jamais sur une fracture ou un caillot sanguin suspecté. Une douleur et un gonflement d’un seul mollet ou d’une seule cuisse demandent un avis médical urgent, et non un massage."
+            "Une douleur référée peut être attendue, prévenez donc le client. Arrêtez si la douleur est vive ou trop forte, ou s’il y a un engourdissement ou des fourmillements. Ne pressez jamais sur une fracture ou un caillot sanguin suspecté. Une douleur et un gonflement d’un seul mollet ou d’une seule cuisse demandent un avis médical urgent, et non un massage."
           ],
           "picture": "Tourner un variateur de lumière, sans l’actionner brutalement. Augmentez lentement, maintenez, et laissez la luminosité s’atténuer.",
           "memoryAid": {
@@ -38,14 +38,14 @@
       "questions": [
         {
           "id": "m27-q1-1",
-          "prompt": "Qu’est-ce que la douleur projetée ?",
+          "prompt": "Qu’est-ce que la douleur référée ?",
           "options": [
             "Une douleur ressentie à un endroit différent de celui du problème",
             "Une douleur due à un os cassé",
             "Une douleur qui ne dure qu’une seconde",
             "Une douleur causée par le froid"
           ],
-          "explanation": "La douleur projetée est ressentie ailleurs que sa source. Les autres options décrivent d’autres choses."
+          "explanation": "La douleur référée est ressentie ailleurs que sa source. Les autres options décrivent d’autres choses."
         },
         {
           "id": "m27-q1-2",
@@ -67,7 +67,7 @@
             "Quand une douleur sourde est ressentie à proximité",
             "Quand le client pose une question"
           ],
-          "explanation": "Engourdissement, fourmillements ou douleur vive signifient arrêter. Une douleur sourde à proximité peut être une douleur projetée ordinaire : prévenez le client et vérifiez qu’elle reste supportable."
+          "explanation": "Engourdissement, fourmillements ou douleur vive imposent d’arrêter. Une douleur sourde à proximité peut être une douleur référée ordinaire : prévenez le client et vérifiez qu’elle reste supportable."
         },
         {
           "id": "m27-q1-4",
@@ -90,22 +90,22 @@
           "id": "m27-l2-what",
           "heading": "Placer le corps dans une position confortable",
           "paragraphs": [
-            "La **technique de libération positionnelle (TLP)** est très proche de la **contrainte-contre-contrainte**, que l’ostéopathe Lawrence Jones a mise au point en 1955. Vous trouvez un point sensible, puis vous placez passivement le corps dans une position de confort, où le tissu est raccourci et la sensibilité diminue.",
-            "Vous maintenez cette position, souvent environ 90 secondes en contrainte-contre-contrainte, puis vous ramenez lentement le client en position neutre et vous testez à nouveau le point. On parle de technique indirecte, car vous vous éloignez de la tension et non vers elle."
+            "La **technique de libération positionnelle (TLP)** est très proche du **strain-counterstrain**, que l’ostéopathe Lawrence Jones a mis au point en 1955. Vous trouvez un point sensible, puis vous placez passivement le corps dans une position de confort, où le tissu est raccourci et la sensibilité diminue.",
+            "Vous maintenez cette position, souvent environ 90 secondes en strain-counterstrain, puis vous ramenez lentement le client en position neutre et vous testez à nouveau le point. On parle de technique indirecte, car vous vous éloignez de la tension au lieu d’aller vers elle."
           ],
           "picture": "Démêler un collier emmêlé. Tenez-le dans la position où les nœuds se défont, puis dégagez-le lentement.",
           "memoryAid": {
             "title": "Trouver, replier, tenir, revenir",
             "text": "Trouvez le point sensible, repliez le corps autour, maintenez, et revenez lentement."
           },
-          "onTheCouch": "Demandez au client de noter la sensibilité avant et après, sur une échelle de 0 à 10. Un changement de quelques points sur une échelle simple vaut la peine d’être noté.",
+          "onTheCouch": "Demandez au client de noter la sensibilité avant et après. Un changement de quelques points sur une échelle simple vaut la peine d’être noté.",
           "simpler": "Trouvez un point sensible, puis placez le client dans une position où cela cesse de faire mal. Maintenez environ une minute et demie, ramenez-le lentement, et vérifiez à nouveau le point."
         },
         {
           "id": "m27-l2-when",
           "heading": "Ce que disent les preuves, et quand arrêter",
           "paragraphs": [
-            "Une revue de cinq petits essais a trouvé des preuves de faible qualité que la contrainte-contre-contrainte peut réduire la sensibilité quand un point est pressé. Pour la lombalgie, les preuves que la TLP ajoute un bénéfice à d’autres traitements sont très incertaines, et elle n’a pas été montrée efficace seule.",
+            "Une revue de cinq petits essais a trouvé des preuves de faible qualité que le strain-counterstrain peut réduire la sensibilité quand un point est pressé. Pour la lombalgie, les preuves que la TLP ajoute un bénéfice à d’autres traitements sont très incertaines, et elle n’a pas été montrée efficace seule.",
             "C’est une méthode douce, elle peut donc convenir à un client qui ne souhaite pas une pression ferme. Arrêtez si la position provoque une nouvelle douleur, un engourdissement, des fourmillements ou des vertiges, et orientez d’abord si quoi que ce soit dans l’anamnèse vous inquiète."
           ],
           "picture": "Un coussin qui cale une chaise bancale. Vous trouvez l’endroit où elle cesse de tanguer.",
@@ -138,7 +138,7 @@
             "Quand le client se détend",
             "Après avoir maintenu dix secondes"
           ],
-          "explanation": "De nouveaux symptômes signifient arrêter. Une sensibilité qui s’apaise et un client détendu sont ce que vous recherchez, et dix secondes est plus court que la durée habituelle de maintien."
+          "explanation": "De nouveaux symptômes imposent d’arrêter. Une sensibilité qui s’apaise et un client détendu sont ce que vous recherchez, et dix secondes est plus court que la durée habituelle de maintien."
         },
         {
           "id": "m27-q2-3",
@@ -175,7 +175,7 @@
             "Une **friction transversale** est un petit mouvement profond perpendiculaire au sens des fibres, et non le long de celles-ci. Elle est liée à James Cyriax et s’utilise surtout sur les tendons et les ligaments. Votre doigt et la peau du client bougent ensemble, donc vous ne glissez pas sur la peau.",
             "L’objectif traditionnel est de prévenir ou de défaire les **adhérences**, des bandes de tissu cicatriciel qui collent les couches entre elles. Cela n’a pas été prouvé. Une revue Cochrane n’a trouvé que deux petits essais, portant sur 57 personnes, et pas assez de preuves pour dire si cela aide."
           ],
-          "picture": "Jouer une corde de guitare en la faisant osciller d’un côté à l’autre avec le bout d’un doigt, sans jamais la faire glisser le long de sa longueur.",
+          "picture": "Jouer une corde de guitare en la faisant osciller d’un côté à l’autre avec le bout d’un doigt, sans jamais glisser le long de la corde.",
           "memoryAid": {
             "title": "En travers, pas le long",
             "text": "Déplacez-vous en travers des fibres, le doigt et la peau bougeant comme un seul ensemble."
@@ -217,7 +217,7 @@
           "options": [
             "Des bandes de tissu cicatriciel qui collent les couches entre elles",
             "Des os soudés",
-            "Des globules rouges en excès",
+            "Des cellules sanguines en excès",
             "Des petites excroissances de peau"
           ],
           "explanation": "Les adhérences sont des bandes de tissu qui font coller les couches entre elles. Ce ne sont ni des os, ni du sang, ni des excroissances de peau."
@@ -270,7 +270,7 @@
           "heading": "Ce que disent les preuves, et ce qu’il faut vérifier",
           "paragraphs": [
             "La recherche repose sur de petits essais. Dans un essai sur une lombalgie chronique, le MTC et le massage classique ont apporté un bénéfice d’ampleur similaire. Dans un essai portant sur 40 personnes souffrant de migraine, le MTC a davantage agi sur la douleur de nuque et l’incapacité, tandis que le drainage lymphatique manuel a davantage agi sur le soulagement de la douleur et le bien-être.",
-            "Vérifiez d’abord la peau : coupures, éruptions, infection, ou tout ce que vous ne reconnaissez pas. Ne traitez pas une peau lésée, ni si le client a de la fièvre ou une fracture suspectée."
+            "Vérifiez d’abord la peau : coupures, éruptions, infection, ou tout ce que vous ne reconnaissez pas. Ne travaillez pas sur une peau lésée, ni sur un client qui a de la fièvre ou une suspicion de fracture."
           ],
           "picture": "Deux bus différents qui arrivent au même arrêt. Pour la douleur de dos, le MTC et le massage classique ont donné à peu près le même résultat.",
           "memoryAid": {
@@ -297,12 +297,12 @@
           "id": "m27-q4-2",
           "prompt": "Quel geste est typique du massage du tissu conjonctif ?",
           "options": [
-            "Des coups rapides",
+            "Des hachures rapides",
             "Accrocher et tirer avec un doigt replié",
             "De longs effleurages glissants à l’huile",
             "Pétrir avec les deux mains"
           ],
-          "explanation": "Le doigt replié accroche le tissu et tire. Les coups, les effleurages à l’huile et le pétrissage relèvent du massage classique."
+          "explanation": "Le doigt replié accroche le tissu et tire. Les hachures, les effleurages à l’huile et le pétrissage relèvent du massage classique."
         },
         {
           "id": "m27-q4-3",

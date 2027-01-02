@@ -8,7 +8,7 @@
           "id": "m25-l1-what",
           "heading": "L’espace sous l’acromion",
           "paragraphs": [
-            "La **coiffe des rotateurs** regroupe quatre muscles qui maintiennent la tête de l’humérus dans la cavité de l’épaule et l’aident à bouger. Leurs tendons passent sous l’**acromion**, la pointe osseuse de l’omoplate. Un petit coussinet rempli de liquide, la **bourse**, se trouve entre les tendons et l’os.",
+            "La **coiffe des rotateurs** regroupe quatre muscles qui maintiennent la tête de l’humérus dans la cavité de l’épaule et l’aident à bouger. Leurs tendons passent sous l’**acromion**, la pointe osseuse de l’omoplate. Un petit coussinet rempli de liquide, la **bourse séreuse**, se trouve entre les tendons et l’os.",
             "Dans le **conflit**, un tendon frotte ou se coince dans cet espace quand le bras se lève. La douleur au milieu du mouvement, souvent située entre 60 et 120 degrés environ, s’appelle un **arc douloureux**. Beaucoup d’experts parlent désormais de **douleur sous-acromiale**, car le pincement n’explique peut-être pas tout."
           ],
           "picture": "Un sandwich. L’acromion est la tranche du dessus, la bourse est la garniture moelleuse, et les tendons de la coiffe sont la tranche du dessous.",
@@ -42,10 +42,10 @@
           "options": [
             "L’acromion",
             "L’ulna",
-            "La rotule",
+            "La patella",
             "Le sternum"
           ],
-          "explanation": "Les tendons passent sous l’acromion, la pointe osseuse de l’omoplate. L’ulna est dans l’avant-bras, la rotule est le genou et le sternum est l’os du milieu de la poitrine."
+          "explanation": "Les tendons passent sous l’acromion, la pointe osseuse de l’omoplate. L’ulna est dans l’avant-bras, la patella est la rotule du genou et le sternum est l’os du milieu de la poitrine."
         },
         {
           "id": "m25-q1-2",
@@ -177,11 +177,11 @@
           ],
           "picture": "Une corde attachée à un arbre, qu’on tire encore et encore. Le nœud sur l’arbre est la partie qui finit par faire mal.",
           "memoryAid": {
-            "title": "Bosse externe, poignet arrière",
+            "title": "Bosse externe, poignet en arrière",
             "text": "La douleur est sur la bosse externe du coude, et les extenseurs du poignet sont l’équipe derrière."
           },
           "onTheCouch": "Demandez comment le client serre, soulève et tape au clavier. Repérez la bosse externe du coude et comparez-la avec l’autre côté.",
-          "simpler": "Le coude du tennisman est une douleur à l’extérieur du coude, là où les muscles de l’arrière du poignet rejoignent l’os. Il est causé par des prises et des soulèvements répétés, pas seulement par le tennis."
+          "simpler": "Le coude du tennisman est une douleur à l’extérieur du coude, là où les muscles qui relèvent le poignet vers l’arrière rejoignent l’os. Il est causé par des prises et des soulèvements répétés, pas seulement par le tennis."
         },
         {
           "id": "m25-l3-treat",
@@ -255,7 +255,7 @@
           "heading": "Ce qui comprime le nerf médian",
           "paragraphs": [
             "Le **canal carpien** est un passage étroit au niveau du poignet, formé par les petits os du carpe et une forte bande qui traverse la face palmaire. Le **nerf médian** et neuf tendons qui fléchissent les doigts et le pouce passent par ce canal.",
-            "Dans le **syndrome du canal carpien**, le nerf est comprimé dans ce canal. Il provoque des fourmillements, un engourdissement ou une douleur dans le pouce, l’index et le majeur, et le côté du pouce de l’annulaire. Il est souvent pire la nuit."
+            "Dans le **syndrome du canal carpien**, le nerf est comprimé dans ce canal. Il provoque des fourmillements, un engourdissement ou une douleur dans le pouce, l’index et le majeur, et la moitié de l’annulaire côté pouce. Il est souvent pire la nuit."
           ],
           "picture": "Un ascenseur bondé. Neuf tendons et un nerf partagent un petit espace, et quand tout gonfle, le nerf est écrasé.",
           "memoryAid": {

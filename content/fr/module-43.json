@@ -14,7 +14,7 @@
             "**Besoin d’aller aux toilettes** : laissez-la y aller, puis reprenez avec quelques longs glissés.",
             "**Nez qui coule** : fréquent face contre la table. Gardez des mouchoirs à portée de main.",
             "**Transpiration** : un peu est normal, proposez une serviette. Beaucoup, ou inhabituel pour la personne, peut être de la fièvre. Arrêtez et demandez comment elle se sent.",
-            "**Larmes** : certaines personnes ont envie de pleurer. Faites une pause, restez silencieux, proposez un mouchoir et demandez si elle souhaite continuer. Vous n’êtes pas son conseiller.",
+            "**Larmes** : certaines personnes ont envie de pleurer. Faites une pause, restez silencieux, proposez un mouchoir et demandez si elle souhaite continuer. Vous n’êtes pas son psychologue.",
             "**Une érection** peut être un réflexe. Recouvrez, passez à une autre zone, et continuez calmement. Si un comportement sexuel apparaît, mettez fin à la séance."
           ],
           "picture": "Un long trajet en train. Les gens ronflent, reniflent et ont besoin des toilettes, et un bon contrôleur n’y prête pas attention.",
@@ -30,10 +30,10 @@
           "heading": "Signes qui imposent d’arrêter",
           "paragraphs": [
             "**Réaction cutanée** : arrêtez, essuyez le produit, refroidissez la peau avec un linge humide, et dites-lui ce qu’il contenait.",
-            "**Gonflement du visage ou de la langue, ou difficulté à respirer** : $1 le numéro d’urgence de votre pays immédiatement.",
-            "**Malaise ou vertige** : allongez la personne à plat, jambes surélevées (sur le côté si elle est enceinte), ouvrez une fenêtre, et laissez-lui le temps. Si elle ne reprend pas connaissance dans la minute, $1 le numéro d’urgence de votre pays.",
+            "**Gonflement du visage ou de la langue, ou difficulté à respirer** : appelez immédiatement le numéro d’urgence de votre pays.",
+            "**Malaise ou vertige** : allongez la personne à plat, jambes surélevées (sur le côté si elle est enceinte), ouvrez une fenêtre, et laissez-lui le temps. Si elle ne reprend pas connaissance dans la minute, appelez le numéro d’urgence de votre pays.",
             "**Douleur vive, fourmillements ou engourdissement** : arrêtez, éloignez-vous, et renseignez-vous davantage avant de continuer.",
-            "**Une contre-indication que vous avez manquée** : arrêtez, expliquez calmement, et orientez vers la bonne aide.",
+            "**Une contre-indication qui vous a échappé** : arrêtez, expliquez calmement, et orientez vers la bonne aide.",
             "Notez ce qui s’est passé, quand, et ce que vous avez fait."
           ],
           "picture": "Le sifflet d’un arbitre. Un coup, et le jeu s’arrête, quel que soit le score.",
@@ -42,7 +42,7 @@
             "text": "Quatre signes qui arrêtent la séance."
           },
           "onTheCouch": "Vérifiez au début de chaque nouvelle zone : « Comment trouvez-vous la pression ? » donne une réponse plus sincère que « Ça va ? »",
-          "simpler": "Arrêtez si la peau réagit, si la personne se sent mal, ou s’il y a une douleur vive. Si elle a du mal à respirer, $1 le numéro d’urgence de votre pays."
+          "simpler": "Arrêtez si la peau réagit, si la personne se sent mal, ou s’il y a une douleur vive. Si elle a du mal à respirer, appelez le numéro d’urgence de votre pays."
         }
       ],
       "questions": [
@@ -88,7 +88,7 @@
             "Faire une pause, proposer un mouchoir et demander s’il souhaite continuer",
             "Lui dire de se ressaisir"
           ],
-          "explanation": "Laissez-lui de l’espace et un choix. Chercher les raisons relève du travail d’un conseiller, et vous pouvez suggérer une aide s’il la souhaite."
+          "explanation": "Laissez-lui de l’espace et un choix. Chercher les raisons relève du travail d’un psychologue, et vous pouvez suggérer une aide s’il la souhaite."
         }
       ]
     },
@@ -119,13 +119,13 @@
           "heading": "« Crise de guérison » : ce qui se passe vraiment",
           "paragraphs": [
             "Votre cahier appelle les effets secondaires une **crise de guérison** et dit que c’est bon signe. Connaissez ce terme pour l’examen. Ne l’utilisez pas avec les clients, car il peut masquer un vrai problème.",
-            "**Fréquent et léger** : fatigue, soif, sensation de légèreté ou d’émotion, et courbatures. La peau rose pendant un moment est normal aussi. Votre cahier indique que cela doit s’estomper en 24 heures environ. Les courbatures après un travail profond peuvent durer un peu plus longtemps.",
-            "**Pas normal** : douleur qui s’aggrave, gros bleus ou bleus inexpliqués, engourdissement ou faiblesse, mollet gonflé, mal de tête violent, fièvre, douleur dans la poitrine ou essoufflement. Ces signes demandent une aide médicale. Ce ne sont pas des « toxines qui sortent ».",
+            "**Fréquent et léger** : fatigue, soif, étourdissements, émotivité, et courbatures. Une peau rose pendant un moment est normale aussi. Votre cahier indique que cela doit s’estomper en 24 heures environ. Les courbatures après un travail profond peuvent durer un peu plus longtemps.",
+            "**Anormal** : douleur qui s’aggrave, gros bleus ou bleus inexpliqués, engourdissement ou faiblesse, mollet gonflé, mal de tête violent, fièvre, douleur dans la poitrine ou essoufflement. Ces signes demandent une aide médicale. Ce ne sont pas des « toxines qui sortent ».",
             "Les études montrent que les dommages dus au massage sont rares mais réels, donc prenez au sérieux un client qui dit que quelque chose ne va pas. Pas de massage supplémentaire tant que ce n’a pas été vérifié."
           ],
-          "picture": "Une paire de chaussures neuves. Un peu de raideur est normal. Un talon qui saigne n’est pas « l’usure normale ».",
+          "picture": "Une paire de chaussures neuves. Un peu de raideur est normal. Un talon qui saigne ne veut pas dire que les chaussures « se font ».",
           "memoryAid": {
-            "title": "Léger et qui s’estompe, c’est bon. Fort ou qui grandit, appelez",
+            "title": "Léger et qui s’estompe, c’est bon. Fort ou qui s’aggrave, appelez",
             "text": "Le test pour chaque effet secondaire."
           },
           "onTheCouch": "Dites : « Vous pourriez avoir un peu mal ou être fatigué demain. Si quelque chose s’aggrave ou vous inquiète, appelez-moi, ou votre ligne locale de conseil santé non urgent ».",
@@ -153,7 +153,7 @@
             "Buvez plus d’eau et ne vous en occupez pas",
             "Faites-le vérifier, s’il vous plaît, et je ne le traiterai pas avant"
           ],
-          "explanation": "Une douleur qui grandit est un avertissement, pas la preuve d’une guérison. La qualifier de bon signe pourrait retarder des soins nécessaires."
+          "explanation": "Une douleur qui s’aggrave est un avertissement, pas la preuve d’une guérison. La qualifier de bon signe pourrait retarder des soins nécessaires."
         },
         {
           "id": "m43-q2-3",
@@ -206,7 +206,7 @@
           "paragraphs": [
             "Les **conseils après séance** concernent aujourd’hui. Les **soins à domicile** concernent les semaines entre les visites.",
             "Donnez une ou deux choses, pas dix. Rendez chacune **précise**. « Buvez davantage » ne marche pas. « Un verre d’eau à chaque repas cette semaine » marche.",
-            "Reliez cela à la journée du client : « étirez-vous et faites rouler vos épaules chaque fois que la bouilloire bout ».",
+            "Reliez cela à la journée du client : « levez-vous et faites rouler vos épaules chaque fois que la bouilloire bout ».",
             "Idées : un étirement, une marche, un changement de hauteur de bureau, un bain chaud avant de dormir, un exercice de respiration, un sommeil plus régulier. Pour l’alimentation, les médicaments ou le moral, orientez vers la bonne personne."
           ],
           "picture": "Un seul post-it sur le frigo, et non un manuel au fond d’un tiroir.",
@@ -224,7 +224,7 @@
             "**Échauffez-vous d’abord**, par une marche ou après un exercice. **Entrez dans l’étirement lentement** en expirant. **Arrêtez à une légère tension**, jamais à la douleur. **Tenez immobile** : la routine du NHS tient 15 à 20 secondes, et votre cahier indique 15 à 30. **Ne faites pas de rebonds.** Faites les deux côtés.",
             "**Étirement actif** : le client fait le travail. **Étirement passif** : quelqu’un d’autre ou un objet le fait, donc il doit dire si cela fait mal.",
             "Les étirements améliorent la souplesse. Ne promettez pas qu’ils préviennent les blessures.",
-            "Montrez, observez-les faire, et corrigez. N’enseignez pas d’étirements pour une blessure récente. Les femmes enceintes et les personnes ayant une maladie doivent demander à un kinésithérapeute ou à un professionnel de santé lesquels leur conviennent."
+            "Montrez, observez-les faire, et corrigez. N’enseignez pas d’étirements pour une blessure récente. Les personnes enceintes et les personnes ayant une maladie doivent demander à un kinésithérapeute ou à un professionnel de santé lesquels leur conviennent."
           ],
           "picture": "Ouvrir doucement un tiroir. Lent et régulier gagne. Si vous tirez brusquement, il se bloque.",
           "memoryAid": {
@@ -243,7 +243,7 @@
             "Buvez davantage",
             "Un verre d’eau à chaque repas cette semaine",
             "Soyez en meilleure santé",
-            "Changez tout votre régime"
+            "Changez toute votre alimentation"
           ],
           "explanation": "Il dit quoi, quand et pendant combien de temps. Les conseils vagues sont faciles à approuver et faciles à oublier."
         },
@@ -292,7 +292,7 @@
           "paragraphs": [
             "Un bon dossier permet à un autre thérapeute de comprendre ce qui s’est passé sans avoir à vous le demander.",
             "**Consultation** : coordonnées, santé, objectifs, consentement signé. **Évaluation** : ce que la personne a dit et ce que vous avez constaté. Utilisez **SOAP** si cela vous aide : Subjectif, Objectif, Évaluation, Plan. **Soin** : date, zones, techniques, support, pression, réaction et toute réaction indésirable. **Conseils** donnés. **Plan** pour la prochaine fois. **Lettres** et courriels.",
-            "Un **schéma corporel** est rapide : tracez le contour avec des symboles, et ajoutez une légende.",
+            "Un **schéma corporel** est rapide : annotez la silhouette avec des symboles, et ajoutez une légende.",
             "Rédigez le jour même. Votre cahier indique dans les 24 heures.",
             "Restez aux faits : « sensible 6 sur 10 à l’omoplate gauche » et non « se plaint beaucoup ». Le client a le droit de le lire."
           ],
@@ -328,7 +328,7 @@
           "heading": "Quand un client demande à les voir",
           "paragraphs": [
             "Les clients peuvent demander une copie de ce que vous conservez à leur sujet. Ils n’ont pas à dire pourquoi, et c’est en général **gratuit**.",
-            "Vous devez répondre dès que possible, et au plus tard dans **un mois**. Si la demande est complexe, vous pouvez prendre deux mois de plus, mais vous devez en donner la raison dans le premier mois.",
+            "Vous devez répondre dès que possible, et dans un délai d’**un mois** au maximum. Si la demande est complexe, vous pouvez prendre deux mois de plus, mais vous devez en donner la raison dans le premier mois.",
             "Donnez une **copie** et gardez l’original. Vérifiez qui demande avant d’envoyer quoi que ce soit."
           ],
           "picture": "Une bibliothèque qui prête des photocopies, et jamais le seul exemplaire.",
@@ -337,7 +337,7 @@
             "text": "Les trois faits à connaître."
           },
           "onTheCouch": "Relisez vos trois derniers dossiers comme si vous étiez le client. Y a-t-il quelque chose qui vous gênerait ?",
-          "simpler": "Les gens peuvent voir leurs dossiers. Donnez-leur une copie, en général gratuitement, dans un mois."
+          "simpler": "Les gens peuvent voir leurs dossiers. Donnez-leur une copie, en général gratuitement, dans un délai d’un mois."
         }
       ],
       "questions": [
@@ -365,14 +365,14 @@
         },
         {
           "id": "m43-q4-3",
-          "prompt": "Un client demande une copie de ses notes. Que s’applique-t-il ?",
+          "prompt": "Un client demande une copie de son dossier. Que dit la règle ?",
           "options": [
-            "Donner une copie dans un mois, en général gratuitement",
+            "Donner une copie dans un délai d’un mois, en général gratuitement",
             "Refuser, car elles sont à vous",
             "Facturer ce que vous voulez",
             "Remettre les originaux"
           ],
-          "explanation": "Les gens ont le droit à leurs propres données. Vous gardez les originaux, car vous pourriez en avoir besoin plus tard."
+          "explanation": "Les gens ont le droit d’accéder à leurs propres données. Vous gardez les originaux, car vous pourriez en avoir besoin plus tard."
         },
         {
           "id": "m43-q4-4",
@@ -401,7 +401,7 @@
           ],
           "picture": "Un footballeur qui ajuste son jeu pendant le match, puis revoit le replay le lundi.",
           "memoryAid": {
-            "title": "DANS le moment, SUR le bus du retour",
+            "title": "DANS le moment, SUR le chemin du retour",
             "text": "Dans l’action, sur l’action."
           },
           "onTheCouch": "Après chaque client en pratique, notez trois lignes : ce qui a bien marché, ce qui n’a pas marché, et la suite.",
@@ -411,11 +411,11 @@
           "id": "m43-l5-models",
           "heading": "Quatre modèles à connaître",
           "paragraphs": [
-            "**Kolb** (1984) : un cercle. **Faire** quelque chose, **revoir** cela, **apprendre** de cela, **appliquer** cela, et recommencer.",
+            "**Kolb** (1984) : un cercle. **Faire** quelque chose, y **réfléchir**, en **tirer une leçon**, l’**appliquer**, et recommencer.",
             "**Gibbs** (1988) : six étapes. **Description, Sentiments, Évaluation, Analyse, Conclusion, Plan d’action.** Bon pour les travaux écrits.",
             "**Quoi ? Et alors ? Et maintenant ?** Trois questions, associées à Borton, **Driscoll** et **Rolfe**. Que s’est-il passé ? Pourquoi est-ce important ? Que vais-je faire ?",
             "**Dewey** est venu plus tôt, et voyait la réflexion comme une pensée attentive et active sur l’expérience.",
-            "**Exemple avec trois questions.** Quoi : la cliente a dit que la pression faisait mal. Et alors : je n’avais pas convenu d’une échelle, donc elle a supporté. Et maintenant : je convie une échelle de 1 à 10 avant de commencer."
+            "**Exemple avec trois questions.** Quoi : le client a dit que la pression faisait mal. Et alors : je n’avais pas convenu d’une échelle, donc il a supporté. Et maintenant : je conviendrai d’une échelle de 1 à 10 avant de commencer."
           ],
           "picture": "Un rond-point (Kolb), un escalier en six marches (Gibbs), et trois pierres de gué (Quoi, Et alors, Et maintenant).",
           "memoryAid": {
@@ -457,7 +457,7 @@
         },
         {
           "id": "m43-q5-2",
-          "prompt": "Que vient en premier dans le cycle de Gibbs ?",
+          "prompt": "Qu’est-ce qui vient en premier dans le cycle de Gibbs ?",
           "options": [
             "Plan d’action",
             "Analyse",
@@ -500,7 +500,7 @@
           "paragraphs": [
             "Ayez un objectif **à court terme** (ce mois-ci), un objectif **à moyen terme** (cette année) et un objectif **à long terme** (trois à cinq ans).",
             "Rendez chacun **SMART** : Spécifique, Mesurable, Atteignable, Réaliste, Temporellement défini. « Progresser sur les jambes » devient « réaliser dix massages de jambe d’entraînement d’ici le 31 mars et obtenir un retour écrit sur cinq d’entre eux ».",
-            "Utilisez **SWOT** (AFOM en français) pour voir où vous en êtes. **Forces** et **Faiblesses** concernent vous. **Opportunités** et **Menaces** viennent de l’extérieur.",
+            "Utilisez **SWOT** (AFOM en français) pour voir où vous en êtes. **Forces** et **Faiblesses** vous concernent. **Opportunités** et **Menaces** viennent de l’extérieur.",
             "Par exemple : force, bon à l’écoute. Faiblesse, drapage lent. Opportunité, un club de course à proximité. Menace, trois autres thérapeutes en ville."
           ],
           "picture": "Un GPS. Il doit savoir où vous êtes (SWOT) et où vous allez (SMART).",
@@ -515,13 +515,13 @@
           "id": "m43-l6-cpd",
           "heading": "DPC : ne jamais cesser d’apprendre",
           "paragraphs": [
-            "Le **DPC** (développement professionnel continu) désigne **continuing professional development** en anglais : les apprentissages que vous faites après avoir obtenu votre diplôme. Les organismes professionnels le demandent en général au renouvellement, et les assureurs aussi.",
+            "Le **DPC** (**développement professionnel continu**), ou CPD en anglais (continuing professional development), désigne les apprentissages que vous faites après avoir obtenu votre diplôme. Les organismes professionnels le demandent en général au renouvellement, et parfois les assureurs aussi.",
             "Cela peut être une formation, de la lecture, l’observation d’un collègue, les premiers secours ou une nouvelle technique. Les compétences de gestion comptent aussi, comme la comptabilité et le marketing.",
             "Tenez un **plan de DPC** (ce que j’apprendrai, pourquoi, et pour quand) et un **registre de DPC** (date, heures, ce que j’ai appris, comment cela a changé mon travail, attestation).",
             "Prenez soin de votre **développement personnel** aussi : confiance en soi, gestion du temps et repos.",
             "Une étude sur des thérapeutes expérimentés a placé « rechercher un apprentissage utile » à côté de bonnes relations avec les clients, d’un bon sens des affaires et d’un solide réseau."
           ],
-          "picture": "Aiguiser un couteau de cuisine. Un peu souvent le garde sûr et utile.",
+          "picture": "Aiguiser un couteau de cuisine. Un peu, mais souvent : il reste sûr et utile.",
           "memoryAid": {
             "title": "Planifier, faire, consigner, utiliser",
             "text": "Un DPC qui n’est pas utilisé n’est qu’une attestation."
@@ -551,13 +551,13 @@
             "Un objectif",
             "Une opportunité"
           ],
-          "explanation": "Elle vient de l’extérieur et pourrait vous amener des clients, c’est donc une opportunité. Forces et faiblesses concernent vous ou votre activité."
+          "explanation": "Elle vient de l’extérieur et pourrait vous amener des clients, c’est donc une opportunité. Forces et faiblesses concernent votre personne ou votre activité."
         },
         {
           "id": "m43-q6-3",
-          "prompt": "Que signifie CPD ?",
+          "prompt": "Que signifie CPD (DPC en français) ?",
           "options": [
-            "Continuing professional development",
+            "Développement professionnel continu",
             "Données personnelles du client",
             "Médecin physique certifié",
             "Consentement, confidentialité, dignité"

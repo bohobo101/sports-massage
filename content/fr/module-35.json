@@ -8,14 +8,14 @@
           "id": "m35-l1-arts",
           "heading": "ARTS : quatre questions dans l’ordre",
           "paragraphs": [
-            "Votre cours regroupe l’évaluation manuelle sous le sigle **ARTS**. **Asymétrie** : qu’est-ce qui paraît différent entre la gauche et la droite ? **Amplitude** : jusqu’où cela bouge-t-il, en actif, en passif et contre résistance ? **Tendresse** : qu’est-ce que vous sentez, et où est-ce douloureux ? **Tests spéciaux** : quel test supplémentaire répondrait à la question qui reste ?",
+            "Votre cours regroupe l’évaluation manuelle sous le sigle **ARTS**. **Asymétrie** : qu’est-ce qui paraît différent entre la gauche et la droite ? **Amplitude** (range en anglais) : jusqu’où cela bouge-t-il, en actif, en passif et contre résistance ? **Sensibilité** (tenderness en anglais) : qu’est-ce que vous sentez, et où est-ce douloureux ? **Tests spéciaux** : quel test supplémentaire répondrait à la question qui reste ?",
             "Les tests spéciaux viennent en dernier pour une raison. Ils n’ont de sens qu’une fois que vous avez écouté, observé, fait bouger et palpé. Un test sans question n’est qu’un tour de main.",
             "La palpation a ses propres outils : les doigts à plat pour les tissus superficiels, le bout des doigts pour le détail, une pince pour faire rouler un muscle, la main à plat pour les grandes zones, le coude pour la profondeur, et le dos de la main pour comparer la chaleur."
           ],
           "picture": "Un détective avec quatre carnets : on regarde, on bouge, on palpe, puis on teste.",
           "memoryAid": {
             "title": "ARTS",
-            "text": "Asymétrie, Amplitude, Tendresse, Tests spéciaux. Les lettres donnent l’ordre de travail."
+            "text": "Asymétrie, Amplitude (Range), Sensibilité (Tenderness), Tests spéciaux. Les lettres donnent l’ordre de travail."
           },
           "onTheCouch": "Écrivez les quatre lettres dans la marge de vos notes et remplissez chaque ligne à chaque fois. Testez d’abord le côté confortable, pour que le client sache à quoi ressemble la normale.",
           "simpler": "Cherchez les différences, vérifiez le mouvement, cherchez les zones sensibles, puis faites un test supplémentaire si une question reste ouverte."
@@ -41,8 +41,8 @@
           "heading": "La sensation de fin de course : comment une articulation dit stop",
           "paragraphs": [
             "La **sensation de fin de course** est ce que vos mains perçoivent à la toute fin d’un mouvement passif. Elle vous indique ce qui arrête l’articulation.",
-            "Les sensations normales sont : **dure**, un os contre un os, comme lorsque le coude se tend ; **rapprochement des tissus mous**, un muscle qui s’écrase contre un muscle, comme lorsque le genou ou le coude se plient ; **étirement tissulaire**, un arrêt ferme mais élastique, comme lorsque la cheville se fléchit vers le haut. Votre cours distingue **ferme** (muscle ou tendon) et **capsulaire** (cuir, de la capsule articulaire).",
-            "Les sensations d’alerte sont : **vide**, lorsque le client vous arrête à cause de la douleur avant que vous ne rencontriez une barrière ; **spasme**, lorsque le muscle se crispe brusquement ; **blocage élastique**, un rebond avant la fin de course, comme dans un ménisque déchiré. Un arrêt dur ou cuir-like qui arrive trop tôt est aussi anormal, par exemple avec un ostéophyte ou une épaule gelée."
+            "Les sensations normales sont : **dure**, un os contre un os, comme lorsque le coude se tend ; **rapprochement des tissus mous**, un muscle qui s’écrase contre un muscle, comme lorsque le genou ou le coude se plient ; **étirement tissulaire**, un arrêt ferme mais élastique, comme lorsque la cheville se fléchit vers le haut. Votre cours distingue **ferme** (muscle ou tendon) et **capsulaire** (consistance de cuir, venant de la capsule articulaire).",
+            "Les sensations d’alerte sont : **vide**, lorsque le client vous arrête à cause de la douleur avant que vous ne rencontriez une barrière ; **spasme**, lorsque le muscle se crispe brusquement ; **blocage élastique**, un rebond avant la fin de course, comme dans un ménisque déchiré. Un arrêt dur ou de consistance de cuir qui arrive trop tôt est aussi anormal, par exemple avec un ostéophyte ou une épaule gelée."
           ],
           "picture": "Des portes qui se ferment. L’une claque sur son cadre, une autre s’arrête sur un coussin, une troisième étire un élastique, et une dernière rebondit parce qu’une chaussure la bloque.",
           "memoryAid": {
@@ -59,7 +59,7 @@
           "prompt": "Que signifie ARTS ?",
           "options": [
             "Cheville, côte, cuisse, colonne",
-            "Asymétrie, amplitude, tendresse, tests spéciaux",
+            "Asymétrie, amplitude, sensibilité, tests spéciaux",
             "Demander, reposer, traiter, étirer",
             "Actif, résisté, testé, douloureux"
           ],
@@ -112,7 +112,7 @@
             "Adaptez le test à la tâche. Monter les escaliers ou entrer dans la baignoire : monter sur une marche, ou essayer un petit squat sur une jambe. Se lever d’une chaise : passer de la position assise à debout. Atteindre une étagère ou se brosser les cheveux : lever le bras au-dessus de la tête, ou le **test de grattage d’Apley**, une main par-dessus l’épaule et l’autre remontant le long du dos.",
             "Observez le fléchissement de la cheville, l’alignement du genou, si le bassin bascule, et si le corps se penche pour éviter la partie difficile. « Je peux maintenant mettre mes chaussettes debout » est un meilleur résultat que « je me sens plus souple »."
           ],
-          "picture": "Un examen de conduite sur les routes que vous conduisez vraiment, et non sur un circuit de course.",
+          "picture": "Un examen de conduite sur les routes sur lesquelles vous roulez vraiment, et non sur un circuit de course.",
           "memoryAid": {
             "title": "Tâche, test, retest",
             "text": "Choisissez leur tâche, testez-la, traitez, puis testez à nouveau."
@@ -125,7 +125,7 @@
           "heading": "Descente de marche, genou contre le mur et squat",
           "paragraphs": [
             "**Test de descente de marche :** le client se tient sur une marche basse sur une jambe, et abaisse lentement l’autre talon vers le sol. Vous observez le contrôle. Il provoque souvent une douleur de la rotule chez les personnes qui en souffrent.",
-            "**Test genou contre le mur :** une fente à demi-genou ou debout, face à un mur. Le client pousse le genou avant pour toucher le mur, le talon restant au sol. Mesurez de la pointe du gros orteil jusqu’au mur, et comparez les côtés. Environ 12 cm est une mesure courante pour une bonne flexion de cheville. Une gêne à l’avant évoque l’articulation. Un étirement à l’arrière évoque le soléaire.",
+            "**Test genou contre le mur :** une fente, un genou au sol ou debout, face à un mur. Le client pousse le genou avant pour toucher le mur, le talon restant au sol. Mesurez de la pointe du gros orteil jusqu’au mur, et comparez les côtés. Environ 12 cm est une mesure courante pour une bonne flexion de cheville. Un pincement à l’avant évoque l’articulation. Un étirement à l’arrière évoque le soléaire.",
             "**Squat :** montre hanches, genoux et chevilles qui travaillent ensemble. Des talons qui se lèvent pointent souvent vers les chevilles."
           ],
           "picture": "Un ascenseur qui descend en douceur, sans lâcher le dernier étage.",
@@ -140,8 +140,8 @@
           "id": "m35-l2-upper",
           "heading": "Élévation de la jambe tendue, cou et ange au mur",
           "paragraphs": [
-            "**Élévation active de la jambe tendue :** le client est allongé sur le dos et lève une jambe tendue. Il existe deux versions. Dans le bilan de mouvement, vous voyez jusqu’où monte la jambe, ce qui montre la longueur et le contrôle des ischio-jambiers. Dans la version pelvienne, chaque jambe ne se lève que de 5 cm. Si c’est douloureux et qu’une pression des deux côtés du bassin rend le mouvement plus facile, les articulations sacro-iliaques peuvent nécessiter un contrôle par un kinésithérapeute. Le test se fait allongé sur le dos, jamais sur le ventre.",
-            "**Mobilité du cou :** mouvements actifs uniquement. Menton vers la poitrine, regard vers le haut, rotation de chaque côté, oreille vers chaque épaule. Faites-les lentement, et arrêtez à la moindre vertige, sensation de malaise ou fourmillement dans le bras.",
+            "**Élévation active de la jambe tendue :** le client est allongé sur le dos et lève une jambe tendue. Il existe deux versions. Dans le bilan de mouvement, vous voyez jusqu’où monte la jambe, ce qui montre la longueur et le contrôle des ischio-jambiers. Dans la version pelvienne, chaque jambe ne se lève que de 5 cm. Si c’est douloureux et qu’une pression des deux côtés du bassin rend le mouvement plus facile, les articulations du bassin peuvent nécessiter un contrôle par un kinésithérapeute. Le test se fait allongé sur le dos, jamais sur le ventre.",
+            "**Mobilité du cou :** mouvements actifs uniquement. Menton vers la poitrine, regard vers le haut, rotation de chaque côté, oreille vers chaque épaule. Faites-les lentement, et arrêtez au moindre vertige, sensation de malaise ou fourmillement dans le bras.",
             "**Ange au mur :** le client s’appuie contre un mur et fait glisser les bras vers le haut et vers le bas, en gardant le contact. Cela montre comment les épaules et le haut du dos bougent. C’est aussi un exercice utile."
           ],
           "picture": "Faire un ange dans la neige, debout, avec un mur à la place de la neige.",
@@ -208,7 +208,7 @@
           "id": "m35-l3-seven",
           "heading": "L’évaluation fonctionnelle du mouvement",
           "paragraphs": [
-            "L’**évaluation fonctionnelle du mouvement**, ou FMS, observe sept mouvements : le **squat profond**, le **pas par-dessus la haie**, la **fente alignée**, la **mobilité de l’épaule**, l’**élévation active de la jambe tendue**, la **pompe de stabilité du tronc** et la **stabilité rotatoire**.",
+            "L’**évaluation fonctionnelle du mouvement**, ou FMS, observe sept mouvements : le **squat profond**, le **passage de haie**, la **fente en ligne**, la **mobilité de l’épaule**, l’**élévation active de la jambe tendue**, les **pompes avec stabilité du tronc** et la **stabilité rotatoire**.",
             "Chacun est noté de 0 à 3. Trois est excellent, deux signifie qu’il est fait avec une aide ou une compensation, un signifie qu’il ne peut pas être fait correctement, et **zéro signifie que cela a fait mal**. Le total le plus élevé est 21. La douleur vaut toujours zéro, quelle que soit la qualité du geste, et doit faire l’objet d’un suivi.",
             "Soyez honnête sur ce qu’il peut faire. Une revue a montré que le score ne prédit pas de façon fiable qui sera blessé. Utilisez-le pour voir comment une personne bouge et pour lancer une discussion, pas pour prédire l’avenir."
           ],
@@ -226,7 +226,7 @@
           "paragraphs": [
             "**Les genoux rentrent vers l’intérieur** (effondrement en valgus) lors d’un squat ou d’une fente : votre cours l’associe à un moyen fessier faible, à des adducteurs raides ou à un mauvais contrôle du pied.",
             "**Le haut du corps se plie vers l’avant** ou **les talons se soulèvent** : associés à des chevilles raides, des fléchisseurs de hanche raides ou un haut du dos raide.",
-            "**Le bas du dos s’affaisse** (hyperextension lombaire) lors d’une pompe ou d’un chien d’arrêt : associé à un contrôle du tronc faible. Dans le **chien d’arrêt** (à quatre pattes, en tendant le bras et la jambe opposés), un **roulis de hanche** signifie que le bassin penche d’un côté. Dans une **planche**, regardez une ligne droite qui s’affaisse ou qui se cabre.",
+            "**Le bas du dos s’affaisse** (hyperextension lombaire) lors d’une pompe ou d’un bird dog : associé à un contrôle du tronc faible. Dans le **bird dog** (à quatre pattes, en tendant le bras et la jambe opposés), une **bascule latérale du bassin** signifie que le bassin penche d’un côté. Dans un **gainage (planche)**, vérifiez la ligne du corps : une ligne droite qui s’affaisse, ou des fesses trop hautes.",
             "Ce sont des pistes de départ, pas des verdicts. Testez l’hypothèse. Si vous pensez que les chevilles bloquent le squat, glissez une petite cale sous les talons et regardez à nouveau."
           ],
           "picture": "Une chaîne de personnes qui se passent des seaux. Celui qui renverse n’est pas toujours celui qui est lent.",
@@ -307,16 +307,16 @@
         },
         {
           "id": "m35-l4-ankle",
-          "heading": "Bump, Thompson, bascule de l’astragale et windlass",
+          "heading": "Bump, Thompson, bascule du talus et windlass",
           "paragraphs": [
             "**Test du bump** (aussi appelé percussion du talon) : soutenez la jambe juste au-dessus de la cheville, et tapotez le talon avec le talon de votre main. Une douleur dans le tibia, la cheville ou l’os du talon peut signaler une fracture. Dans une étude sur les fractures de fatigue du tibia, un test positif était assez convaincant, mais il en a manqué beaucoup. Un test négatif ne met donc personne hors de cause.",
             "**Test de Thompson :** le client est allongé sur le ventre, les pieds dépassant du bord. Pressez le mollet. Le pied doit se fléchir vers le bas. S’il ne le fait pas, le tendon d’Achille est peut-être rompu. Orientez en urgence.",
-            "**Test de bascule de l’astragale :** le pied pendant, basculez le talon vers l’intérieur, d’abord pied légèrement pointé, puis à plat, puis fléchi vers le haut. Une douleur ou un écartement supplémentaire comparé à l’autre côté suggère une lésion ligamentaire. La position à plat teste le **ligament calcanéo-fibulaire**. Basculer le talon vers l’extérieur teste le **ligament deltoïde**.",
-            "**Test du windlass :** le client se tient avec la plante du pied sur le bord d’une marche, les orteils libres. Fléchissez le gros orteil vers le haut. Une douleur le long de la plante ou au talon suggère que l’aponévrose plantaire est irritée."
+            "**Test de bascule du talus :** le pied pendant, basculez le talon vers l’intérieur, d’abord pied légèrement pointé, puis à plat, puis fléchi vers le haut. Une douleur ou un écartement supplémentaire comparé à l’autre côté suggère une lésion ligamentaire. La position à plat teste le **ligament calcanéofibulaire**. Basculer le talon vers l’extérieur teste le **ligament deltoïdien**.",
+            "**Test du windlass :** le client se tient avec l’avant-pied sur le bord d’une marche, les orteils libres. Fléchissez le gros orteil vers le haut. Une douleur le long de la plante ou au talon suggère que le fascia plantaire est irrité."
           ],
           "picture": "Un treuil de navire qui enroule une chaîne d’ancre. Plier le gros orteil tend la plante comme un câble.",
           "memoryAid": {
-            "title": "Os, tendon, ligament, aponévrose",
+            "title": "Os, tendon, ligament, fascia",
             "text": "Un tissu pour chaque test."
           },
           "onTheCouch": "Dans le test de Thompson, pressez les deux mollets. Le pied sain vous montre l’amplitude à attendre.",
@@ -350,12 +350,12 @@
           "id": "m35-q4-3",
           "prompt": "Quel ligament est testé en basculant le talon vers l’intérieur, le pied à plat ?",
           "options": [
-            "Calcanéo-fibulaire",
-            "Deltoïde",
+            "Calcanéofibulaire",
+            "Deltoïdien",
             "Croisé antérieur",
             "Collatéral médial"
           ],
-          "explanation": "En position à plat, basculer vers l’intérieur sollicite le ligament calcanéo-fibulaire, sur le côté externe. Basculer vers l’extérieur sollicite le ligament deltoïde, sur le côté interne."
+          "explanation": "En position à plat, basculer vers l’intérieur sollicite le ligament calcanéofibulaire, sur le côté externe. Basculer vers l’extérieur sollicite le ligament deltoïdien, sur le côté interne."
         },
         {
           "id": "m35-q4-4",
@@ -363,10 +363,10 @@
           "options": [
             "La bandelette ilio-tibiale",
             "Le tendon du biceps",
-            "L’aponévrose plantaire",
-            "Le tendon rotulien"
+            "Le fascia plantaire",
+            "Le tendon patellaire"
           ],
-          "explanation": "Plier le gros orteil vers le haut tend l’aponévrose plantaire. Si elle est irritée, cela réveille la douleur."
+          "explanation": "Plier le gros orteil vers le haut tend le fascia plantaire. S’il est irrité, cela réveille la douleur."
         }
       ]
     },
@@ -380,7 +380,7 @@
           "paragraphs": [
             "**Test du tiroir antérieur :** le client est allongé sur le dos, le genou plié à 90 degrés et le pied à plat. Le pied est maintenu immobile. Tirez le haut du tibia vers l’avant. Un glissement supplémentaire comparé à l’autre genou, avec un arrêt mou et spongieux, suggère une rupture du LCA.",
             "**Test de Lachman :** le genou n’est plié qu’à environ 20 à 30 degrés. Une main stabilise la cuisse, et l’autre tire le tibia vers l’avant. Là encore, recherchez un glissement supplémentaire et un arrêt mou.",
-            "Le Lachman est en général le meilleur test, car les ischio-jambiers retiennent moins facilement le tibia. Dans une étude, il a détecté environ 88 pour cent des ruptures, et le tiroir antérieur environ 78 pour cent. Le test du tiroir n’est pas fiable sur un genou fraîchement blessé et gonflé."
+            "Le Lachman est en général le meilleur test, car les ischio-jambiers retiennent moins facilement le tibia. Dans une étude, il a détecté environ 88 pour cent des ruptures, et le tiroir antérieur environ 78 pour cent. Le test du tiroir n’est pas fiable sur un genou récemment blessé et gonflé."
           ],
           "picture": "Tirer un tiroir de cuisine. Il doit s’arrêter avec un clac, et non continuer à glisser dans la mousse.",
           "memoryAid": {
@@ -437,7 +437,7 @@
             "Le ménisque",
             "Le tendon d’Achille",
             "Le nerf sciatique",
-            "Le tendon rotulien"
+            "Le tendon patellaire"
           ],
           "explanation": "Appuyer vers le bas écrase le ménisque entre les os. Une douleur qui augmente en soulevant et tournant évoque plutôt un ligament."
         },
@@ -448,7 +448,7 @@
             "Collatéral latéral",
             "Croisé postérieur",
             "Collatéral médial",
-            "Calcanéo-fibulaire"
+            "Calcanéofibulaire"
           ],
           "explanation": "Ouvrir le côté interne du genou étire le ligament collatéral médial."
         }
@@ -463,7 +463,7 @@
           "heading": "Le test de Thomas : longueur des fléchisseurs de hanche",
           "paragraphs": [
             "Le client est allongé sur le dos au bout de la table, et serre un genou contre la poitrine jusqu’à ce que le bas du dos soit plat. L’autre jambe pend. Vous observez la jambe qui pend.",
-            "**La cuisse se soulève de la table :** les fléchisseurs profonds de hanche, le iliopsoas, sont peut-être raccourcis. **Le genou se tend au lieu de pendre à environ 90 degrés :** le droit fémoral est peut-être raccourci. **La cuisse dérive vers l’extérieur :** le tenseur du fascia lata et la bandelette ilio-tibiale sont peut-être raccourcis.",
+            "**La cuisse se soulève de la table :** les fléchisseurs profonds de hanche, l’iliopsoas, sont peut-être raccourcis. **Le genou se tend au lieu de pendre à environ 90 degrés :** le droit fémoral est peut-être raccourci. **La cuisse dérive vers l’extérieur :** le tenseur du fascia lata et la bandelette ilio-tibiale sont peut-être raccourcis.",
             "Gardez le bassin immobile. Si le dos se cambre, le test ne dit pas la vérité. Sa fiabilité varie d’un examinateur à l’autre : comparez donc la gauche et la droite, et ne vous fiez pas à lui seul."
           ],
           "picture": "Une bascule. Serrez un genou et voyez si l’autre extrémité se soulève.",
@@ -485,24 +485,24 @@
           "picture": "Un pont-levis qui ne descend pas complètement. Le pont n’est pas toujours la partie bloquée.",
           "memoryAid": {
             "title": "Ober passe par-dessus et descend",
-            "text": "Jambe par-dessus, dos, et descente."
+            "text": "Jambe par-dessus, vers l’arrière, puis vers le bas."
           },
           "onTheCouch": "Ne laissez pas le bassin basculer vers l’arrière. C’est la façon la plus fréquente d’obtenir une fausse réponse. Travaillez les fessiers et le TFL, puis refaites le test.",
           "simpler": "Allongé sur le côté, la jambe du dessus doit redescendre vers la table. Si elle reste en l’air, la hanche externe est raide. Ce n’est pas toujours la bandelette ilio-tibiale."
         },
         {
           "id": "m35-l6-slump",
-          "heading": "Petit rappel : le test d’affaissement",
+          "heading": "Petit rappel : le test de slump",
           "paragraphs": [
-            "Vous avez déjà vu le test d’affaissement dans la leçon sur la tension nerveuse. Le client est assis, arrondit le dos, rentre le menton, puis tend un genou et fléchit la cheville vers le haut. Si cela réveille sa douleur habituelle ou ses fourmillements, et que lever la tête la soulage, un nerf est probablement sensible.",
+            "Vous avez déjà vu le test de slump dans la leçon sur la tension nerveuse. Le client est assis, arrondit le dos, rentre le menton, puis tend un genou et fléchit la cheville vers le haut. Si cela réveille sa douleur habituelle ou ses fourmillements, et que lever la tête la soulage, un nerf est probablement sensible.",
             "Un étirement à l’arrière de la cuisse seul est normal. Le changement lorsque la tête bouge est ce qui compte, car bouger la tête ne peut pas étirer l’ischio-jambier."
           ],
           "picture": "Une ficelle qui va de la tête au talon. Desserrez-la en haut, et la traction en bas s’estompe.",
           "memoryAid": {
-            "title": "Tête haute, douleur basse",
+            "title": "Tête levée, douleur apaisée",
             "text": "Si lever la tête soulage la jambe, pensez au nerf."
           },
-          "onTheCouch": "Faites-le lentement, et arrêtez au premier symptôme familier. Ne consolidez pas un nerf irrité comme traitement. Un nouvel engourdissement ou une faiblesse va chez un médecin généraliste.",
+          "onTheCouch": "Faites-le lentement, et arrêtez au premier symptôme familier. N’étirez pas un nerf irrité comme traitement. Un engourdissement ou une faiblesse d’apparition récente doit être vu par un médecin généraliste.",
           "simpler": "Affaissez-vous, menton baissé, tendez le genou. Si regarder vers le haut soulage la douleur de la jambe, un nerf est impliqué."
         }
       ],
@@ -516,7 +516,7 @@
             "Grand fessier",
             "Soléaire"
           ],
-          "explanation": "Le droit fémoral traverse la hanche et le genou. S’il est raccourci, le genou se tend. Une cuisse qui se soulève indiquerait plutôt le iliopsoas."
+          "explanation": "Le droit fémoral traverse la hanche et le genou. S’il est raccourci, le genou se tend. Une cuisse qui se soulève indiquerait plutôt l’iliopsoas."
         },
         {
           "id": "m35-q6-2",
@@ -542,7 +542,7 @@
         },
         {
           "id": "m35-q6-4",
-          "prompt": "Quel constat suggère un nerf dans le test d’affaissement ?",
+          "prompt": "Quel constat suggère un nerf dans le test de slump ?",
           "options": [
             "L’ischio-jambier paraît étiré",
             "Le dos paraît chaud",
@@ -576,19 +576,19 @@
         },
         {
           "id": "m35-l7-elbow",
-          "heading": "Mill, Cozen et Phalen",
+          "heading": "Mills, Cozen et Phalen",
           "paragraphs": [
-            "**Test de Mill** pour le coude du tennisman : tournez la paume du client vers le bas, fléchissez le poignet, et tendez le coude. Une douleur au coude externe est positive. C’est vous qui bougez.",
+            "**Test de Mills** pour le coude du tennisman : tournez la paume du client vers le bas, fléchissez le poignet, et tendez le coude. Une douleur au coude externe est positive. C’est vous qui bougez.",
             "**Test de Cozen** en est le partenaire. Le client serre le poing et relève le poignet vers l’arrière pendant que vous résistez. Une douleur au coude externe est positive. C’est le client qui fait le travail.",
             "Pour le coude du golfeur, inversez : résistez à la flexion du poignet vers la paume, et recherchez une douleur côté interne.",
             "**Test de Phalen** pour le canal carpien : les dos des mains sont pressés l’un contre l’autre, les poignets pleinement fléchis, pendant 60 secondes. Des fourmillements dans le pouce, l’index, le majeur et la moitié de l’annulaire sont positifs. C’est le **nerf médian**. Votre document cite ici le nerf radial, ce qui est une erreur."
           ],
           "picture": "Le test de Phalen, c’est une prière à l’envers.",
           "memoryAid": {
-            "title": "Mill étire, Cozen contracte",
-            "text": "Mill est une élongation passive. Cozen est un effort actif."
+            "title": "Mills étire, Cozen contracte",
+            "text": "Mills est un étirement passif. Cozen est un effort actif."
           },
-          "onTheCouch": "Chronométrez le test de Phalen, et arrêtez dès que les fourmillements commencent. Un engourdissement durable, ou un muscle du pouce qui s’amincit, va chez un médecin généraliste.",
+          "onTheCouch": "Chronométrez le test de Phalen, et arrêtez dès que les fourmillements commencent. Un engourdissement durable, ou un muscle du pouce qui s’amincit, doit être vu par un médecin généraliste.",
           "simpler": "Étirez le poignet vers le bas pour tester le coude du tennisman. Tenez les poignets fléchis pendant une minute pour tester le canal carpien. Des fourmillements côté pouce signifient le nerf médian."
         }
       ],
@@ -624,18 +624,18 @@
             "Ulnaire",
             "Sciatique"
           ],
-          "explanation": "Le nerf médian traverse le canal carpien et dessert le pouce, l’index, le majeur et la moitié de l’annulaire."
+          "explanation": "Le nerf médian traverse le canal carpien et innerve le pouce, l’index, le majeur et la moitié de l’annulaire."
         },
         {
           "id": "m35-q7-4",
-          "prompt": "Quelle est la différence entre les tests de Mill et de Cozen ?",
+          "prompt": "Quelle est la différence entre les tests de Mills et de Cozen ?",
           "options": [
-            "Mill concerne le genou et Cozen la hanche",
-            "Mill teste le coude interne et Cozen les os du poignet",
-            "Mill est un étirement passif et Cozen un effort résisté",
+            "Mills concerne le genou et Cozen la hanche",
+            "Mills teste le coude interne et Cozen les os du poignet",
+            "Mills est un étirement passif et Cozen un effort résisté",
             "Il n’y a aucune différence"
           ],
-          "explanation": "Les deux recherchent une douleur du coude du tennisman. Dans Mill, vous bougez le bras, et dans Cozen le client pousse contre vous."
+          "explanation": "Les deux recherchent une douleur du coude du tennisman. Dans le test de Mills, vous bougez le bras, et dans celui de Cozen le client pousse contre vous."
         }
       ]
     },
@@ -648,7 +648,7 @@
           "heading": "Le test de pression de dix secondes",
           "paragraphs": [
             "Votre cours utilise un **test de pression de dix secondes** pour décider quoi faire d’un point sensible. Convenez d’une échelle où 0 est rien et 10 est insupportable. Pressez lentement jusqu’à ce que le client dise environ 7. Maintenez dix secondes, ou jusqu’à 20 si le point est là depuis longtemps. Demandez ce qui se passe.",
-            "**La douleur augmente :** considérez le point comme irrité. Relâchez immédiatement, et ne pressez plus jamais à cet endroit. **La douleur reste la même :** votre cours lit cela comme un tissu épaissi ou cicatriciel, et passe aux frictions. **La douleur s’estompe :** votre cours lit cela comme un point gâchette, prêt à être relâché.",
+            "**La douleur augmente :** considérez le point comme irrité. Relâchez immédiatement, et n’y appuyez plus. **La douleur reste la même :** votre cours l’interprète comme un tissu épaissi ou cicatriciel, et passe aux frictions. **La douleur s’estompe :** votre cours l’interprète comme un point gâchette, prêt à être relâché.",
             "Vous pouvez aussi presser, puis revérifier le mouvement. Si une articulation bouge mieux après, ce muscle faisait probablement partie de la restriction.",
             "C’est une règle pratique issue de l’enseignement, non un test prouvé. Il ne peut pas confirmer une inflammation ou un tissu cicatriciel, et 7 est un plafond, non un objectif. Beaucoup de clients vont bien avec moins."
           ],
@@ -671,11 +671,11 @@
           ],
           "picture": "La méthode 1 consiste à s’appuyer sur une porte lente jusqu’à ce qu’elle s’ouvre. La méthode 2 consiste à frapper poliment, encore et encore.",
           "memoryAid": {
-            "title": "20 et suivre, 5 sur 2 relâché",
+            "title": "20 et suivre, 5 appuyé, 2 relâché",
             "text": "Les chiffres de chaque méthode."
           },
           "onTheCouch": "Limitez-vous à un ou deux points par séance, et prévenez que la zone peut être sensible un ou deux jours. Évitez l’avant du cou, les saillies osseuses et tout endroit qui picote.",
-          "simpler": "Maintenez le point et suivez-le à mesure qu’il s’apaise, ou pressez et relâchez à répétition. Restez dans le supportable. Terminez par des gestes lisses."
+          "simpler": "Maintenez le point et suivez-le à mesure qu’il s’apaise, ou pressez et relâchez à répétition. Restez dans le supportable. Terminez par des gestes fluides."
         },
         {
           "id": "m35-l8-cycle",
@@ -714,7 +714,7 @@
             "Une infection",
             "Un point gâchette qui répond"
           ],
-          "explanation": "Votre cours lit une réponse qui s’estompe comme un point gâchette, et passe aux techniques de relâchement."
+          "explanation": "Votre cours interprète une réponse qui s’estompe comme un point gâchette, et passe aux techniques de relâchement."
         },
         {
           "id": "m35-q8-3",
@@ -749,8 +749,8 @@
           "heading": "McKenzie : en général vers l’arrière",
           "paragraphs": [
             "Les **exercices de McKenzie** viennent d’un kinésithérapeute, Robin McKenzie, qui les a mis au point dans les années 1950. Ils sont surtout connus pour l’**extension**, qui consiste à cambrer doucement le dos, mais la méthode complète est un système d’évaluation. Elle recherche la direction qui fait remonter les symptômes de la jambe vers la colonne, et non les faire descendre. On parle de **centralisation**, et c’est un bon signe.",
-            "La version du cours progresse lentement. Allongé sur le ventre pendant cinq minutes, avec un coussin sous le ventre si besoin. Appuyé sur les coudes pendant cinq minutes, comme pour lire un livre. Puis dix pompes, les hanches restant au sol. Terminez en vous entraînant à vous tenir assis bien droit.",
-            "Une revue a trouvé qu’il soulageait la douleur de dos durable à court terme, et améliorait la fonction à plus long terme. Il fonctionne mieux lorsque la direction convient à la personne."
+            "La version du cours progresse lentement. Allongé sur le ventre pendant cinq minutes, avec un coussin sous le ventre si besoin. Appuyé sur les coudes pendant cinq minutes, comme pour lire un livre. Puis, dix fois, redressez le buste en poussant sur les bras, les hanches restant au sol. Terminez en vous entraînant à vous tenir assis bien droit.",
+            "Une revue a trouvé que la méthode soulageait la douleur de dos durable à court terme, et améliorait la fonction à plus long terme. Elle fonctionne mieux lorsque la direction convient à la personne."
           ],
           "picture": "Un phoque sur un rocher : à plat, puis en appui sur les coudes, puis le torse relevé.",
           "memoryAid": {
@@ -771,9 +771,9 @@
           "picture": "McKenzie est un phoque, Williams est un cloporte qui se replie.",
           "memoryAid": {
             "title": "Williams plie, McKenzie lève",
-            "text": "W pour se replier, M pour la forme de phoque."
+            "text": "M comme Monter le torse. W, c’est un M retourné : on fait l’inverse."
           },
-          "onTheCouch": "Demandez quelle direction est la plus confortable, pencher en avant ou en arrière, et respectez-la. Ne poussez jamais à travers la douleur. Orientez pour une faiblesse de la jambe, un engourdissement, ou des troubles de la vessie ou de l’intestin.",
+          "onTheCouch": "Demandez quelle direction est la plus confortable, pencher en avant ou en arrière, et respectez-la. Ne forcez jamais malgré la douleur. Orientez pour une faiblesse de la jambe, un engourdissement, ou des troubles de la vessie ou de l’intestin.",
           "simpler": "Les exercices de Williams arrondissent le dos vers l’avant. Ils peuvent convenir aux personnes qui ont mal en se penchant en arrière."
         }
       ],
@@ -802,7 +802,7 @@
         },
         {
           "id": "m35-q9-3",
-          "prompt": "Un client qui fait des pompes sur le ventre sent la douleur descendre plus bas dans la jambe. Que doit-il faire ?",
+          "prompt": "Un client allongé sur le ventre, qui redresse le buste en poussant sur les bras, sent la douleur descendre plus bas dans la jambe. Que doit-il faire ?",
           "options": [
             "Arrêter, et retourner voir la personne qui lui a donné les exercices",
             "En faire deux fois plus",

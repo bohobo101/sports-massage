@@ -13,7 +13,7 @@
             "**Intimité** : une porte qui ferme, des fenêtres occultées, et un endroit pour se changer. Affichez un panneau « séance en cours ».",
             "**Sol** : propre, sec, sans tapis qui glissent ni câbles qui traînent. L’huile rend le sol glissant, essuyez donc les gouttes immédiatement.",
             "**Lavage** : vous avez besoin d’eau chaude courante, de savon et d’un moyen de sécher vos mains à proximité.",
-            "**Rangement et déchets** : un placard pour le linge propre, une poubelle séparée avec couvercle pour le linge utilisé, et une poubelle avec sac. Rangez les dossiers clients sous clé."
+            "**Rangement et déchets** : un placard pour le linge propre, un bac séparé avec couvercle pour le linge utilisé, et une poubelle avec sac. Rangez les dossiers clients sous clé."
           ],
           "picture": "Une petite chambre d’hôtel. Chaque chose a sa place, et rien ne gêne le lit.",
           "memoryAid": {
@@ -21,7 +21,7 @@
             "text": "Si vous pouvez faire le tour les bras écartés, la place est suffisante."
           },
           "onTheCouch": "Allongez-vous sur votre propre table et regardez le plafond, puis asseyez-vous et regardez autour de vous. Vous repérerez l’ampoule trop vive, le courant d’air et le coin poussiéreux.",
-          "simpler": "Laissez de la place pour faire le tour de la table. Gardez la pièce privée, propre et sèche, avec un endroit où vous laver les mains."
+          "simpler": "Laissez de la place pour faire le tour de la table. Préservez l’intimité, gardez la pièce propre et sèche, et prévoyez un endroit où vous laver les mains."
         },
         {
           "id": "m40-l1-senses",
@@ -98,9 +98,9 @@
           "id": "m40-l2-choose",
           "heading": "Quelle table ?",
           "paragraphs": [
-            "**Hauteur** : tenez-vous à côté, le bras pendant et le poing relâché. Vos phalanges doivent effleurer le dessus. Abaissez la table pour le travail profond ou pour un grand client. Relevez-la pour le travail léger.",
+            "**Hauteur** : tenez-vous à côté, le bras pendant et le poing relâché. Vos phalanges doivent effleurer le dessus. Abaissez la table pour le travail profond ou pour un client corpulent. Relevez-la pour le travail léger.",
             "Les recherches sur la posture des masseurs confirment que la hauteur de table compte. Une table réglable par pédale ou par moteur est la plus respectueuse de votre dos.",
-            "**Largeur** : environ 61 cm est la norme, selon votre cahier. Plus large convient aux grands clients, mais vous devez aller plus loin.",
+            "**Largeur** : environ 61 cm est la norme, selon votre cahier. Une table plus large convient aux clients corpulents, mais vous devez tendre les bras plus loin.",
             "**Charge** : vérifiez la limite du fabricant. Votre cahier indique environ 225 kg comme valeur typique. N’oubliez pas que votre propre poids, quand vous vous penchez, compte aussi.",
             "**Dossier** : utile pour les clients qui ne peuvent pas rester allongés à plat. Une table plate est plus légère à transporter.",
             "**Rembourrage** : une mousse ferme qui ne s’affaisse pas jusqu’à la planche. Ajoutez un support de visage, des coussins d’appui et des repose-bras.",
@@ -111,14 +111,14 @@
             "title": "Les phalanges effleurent la table",
             "text": "Le test rapide de la hauteur."
           },
-          "onTheCouch": "Avant chaque client, regardez qui arrive et réglez la hauteur. Un client à la poitrine large se couche plus haut qu’un client mince.",
+          "onTheCouch": "Avant chaque client, regardez qui arrive et réglez la hauteur. Un client à la cage thoracique profonde est plus haut une fois allongé qu’un client mince.",
           "simpler": "Vos phalanges doivent juste toucher le dessus de la table. Vérifiez le poids qu’elle supporte. Une table réglable est idéale."
         },
         {
           "id": "m40-l2-care",
           "heading": "Liste de matériel et entretien",
           "paragraphs": [
-            "**Matériel** : table et housses, papier de couverture, au moins deux grandes serviettes par client, une couverture, des oreillers et des coussins d’appui, de l’huile en flacons à pompe, des mouchoirs, des lingettes, du gel hydroalcoolique, une poubelle, un chariot, une horloge, de l’eau et des gobelets, des formulaires de consultation, une trousse de premiers secours.",
+            "**Matériel** : table et housses, drap d’examen en papier, au moins deux grandes serviettes par client, une couverture, des oreillers et des coussins d’appui, un produit de massage en flacons à pompe, des mouchoirs, des lingettes, du gel hydroalcoolique, une poubelle, un chariot, une horloge, de l’eau et des gobelets, des formulaires de consultation, une trousse de premiers secours.",
             "**Entretien de la table** : essuyez le vinyle avec un chiffon doux et de l’eau savonneuse, puis utilisez un désinfectant autorisé par le fabricant. Pas de solvants, car ils fissurent le vinyle.",
             "**Sécurité** : vérifiez les pieds, les verrous, les câbles et les charnières avant chaque séance. Si quelque chose est desserré, retirez la table de l’usage."
           ],
@@ -156,9 +156,9 @@
         },
         {
           "id": "m40-q2-3",
-          "prompt": "Vous avez un client très large aujourd’hui. Comment modifier la table ?",
+          "prompt": "Vous avez un client très corpulent aujourd’hui. Comment modifier la table ?",
           "options": [
-            "La abaisser",
+            "L’abaisser",
             "La relever",
             "L’incliner sur un côté",
             "Retirer le rembourrage"
@@ -186,12 +186,12 @@
           "id": "m40-l3-types",
           "heading": "Choisir le bon glissement",
           "paragraphs": [
-            "Un **support de massage** permet à vos mains de glisser sans tirer sur la peau ni arracher les poils.",
-            "**Huile** : long glissement, un peu va loin. Peut tacher et rancir.",
+            "Un **support de massage** permet à vos mains de glisser sans tirer sur la peau ni sur les poils.",
+            "**Huile** : long glissement, une petite quantité suffit. Peut tacher et rancir.",
             "**Crème ou lotion** : pénètre plus vite, donc vous en remettez davantage. Bonne pour les mains, les pieds et le visage.",
             "**Poudre** : prise sèche et pression plus profonde, convient à la peau grasse. Ne la secouez jamais dans l’air, car respirer de la poussière irrite.",
             "**Gel** : à base d’eau, léger, et sèche vite. Moins bon pour la peau sèche.",
-            "**Baume ou cire** : glissement faible et forte prise, donc bon pour le travail profond et la rééducation. Cela peut arracher les poils. Retirez-la avec une spatule propre, et vérifiez l’absence d’huiles de fruits à coque."
+            "**Baume ou cire** : glissement faible et forte prise, donc bon pour le travail profond et thérapeutique. Cela peut tirer les poils. Prélevez le produit avec une spatule propre, et vérifiez l’absence d’huiles de fruits à coque."
           ],
           "picture": "Patins à glace, baskets et chaussures d’escalade. L’huile glisse, la crème est entre les deux, la cire accroche.",
           "memoryAid": {
@@ -220,7 +220,7 @@
             "text": "Si vous voulez une seule huile légère qui ne vient pas d’un fruit à coque, commencez par les pépins de raisin."
           },
           "onTheCouch": "Gardez une huile légère sans fruit à coque et une cire. Cela couvre la plupart des clients sportifs.",
-          "simpler": "L’huile de pépins de raisin est légère et convient à la plupart des gens. L’huile d’amande est une huile de fruit à coque : ne l’utilisez pas si la personne est allergique."
+          "simpler": "L’huile de pépins de raisin est légère et convient à la plupart des gens. L’huile d’amande est une huile de fruit à coque : ne l’utilisez pas si la personne est allergique aux fruits à coque."
         }
       ],
       "questions": [
@@ -244,7 +244,7 @@
             "Tournesol",
             "Amande douce"
           ],
-          "explanation": "L’huile d’amande peut conserver une partie des protéines de la noix, surtout lorsqu’elle est peu raffinée. Vérifiez aussi les cires et les mélanges, qui peuvent en contenir."
+          "explanation": "L’huile d’amande peut conserver une partie des protéines du fruit à coque, surtout lorsqu’elle est peu raffinée. Vérifiez aussi les cires et les mélanges, qui peuvent en contenir."
         },
         {
           "id": "m40-q3-3",
@@ -282,7 +282,7 @@
             "**Test cutané**, tel que l’enseigne votre cahier : lavez et séchez le pli du coude, appliquez un peu du produit, laissez agir 24 heures, et regardez s’il y a rougeur, démangeaison ou boutons. En cas de réaction, n’utilisez pas le produit.",
             "Les réactions cutanées peuvent mettre des heures, voire des jours, à apparaître. Un test sans réaction réduit le risque sans l’éliminer. **Ne faites jamais de test cutané à une personne ayant une allergie grave connue** à un ingrédient. Écartez simplement le produit.",
             "Si la peau réagit pendant une séance : arrêtez, essuyez le produit, lavez à l’eau, et refroidissez la zone avec un linge humide. Donnez au client le nom du produit.",
-            "**$1 le numéro d’urgence de votre pays** si les lèvres, la langue ou la gorge gonflent, si la respiration est difficile, ou si la personne s’effondre. Si elle a un stylo d’adrénaline, elle doit l’utiliser immédiatement."
+            "**Appelez le numéro d’urgence de votre pays** si les lèvres, la langue ou la gorge gonflent, si la respiration est difficile, ou si la personne s’effondre. Si elle a un stylo d’adrénaline, elle doit l’utiliser immédiatement."
           ],
           "picture": "Tester une goutte de peinture au dos d’une porte avant de peindre la pièce.",
           "memoryAid": {
@@ -290,7 +290,7 @@
             "text": "Où, combien de temps, et ce que vous cherchez."
           },
           "onTheCouch": "Gardez la liste complète des ingrédients de chaque produit dans un classeur. Si un client réagit, vous pouvez la lui montrer en quelques secondes.",
-          "simpler": "Essayez un peu à l’intérieur du coude pendant un jour. Si cela rougit ou démange, n’utilisez pas le produit. Si quelqu’un ne peut plus respirer, $1 le numéro d’urgence de votre pays."
+          "simpler": "Essayez un peu à l’intérieur du coude pendant un jour. Si cela rougit ou démange, n’utilisez pas le produit. Si quelqu’un ne peut plus respirer, appelez le numéro d’urgence de votre pays."
         },
         {
           "id": "m40-l4-store",

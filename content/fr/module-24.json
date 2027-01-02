@@ -31,7 +31,7 @@
             "title": "Elle fuse, elle picote, elle affaiblit",
             "text": "Une douleur qui fuse dans une jambe, des fourmillements ou un engourdissement, et une faiblesse suggèrent qu’un nerf est concerné."
           },
-          "onTheCouch": "$1 le numéro d’urgence de votre pays ou allez aux urgences en cas d’engourdissement autour des fesses ou des organes génitaux, de perte de sensibilité dans les jambes, ou de perte du contrôle de la vessie ou des intestins. Conseillez le médecin traitant si la douleur ne s’améliore pas après quelques semaines.",
+          "onTheCouch": "Appelez le numéro d’urgence de votre pays ou allez aux urgences en cas d’engourdissement autour des fesses ou des organes génitaux, de perte de sensibilité dans les jambes, ou de perte du contrôle de la vessie ou des intestins. Conseillez le médecin traitant si la douleur ne s’améliore pas après quelques semaines.",
           "simpler": "Une hernie discale peut causer une douleur au dos, et parfois une douleur, des fourmillements ou une faiblesse dans une jambe. Beaucoup de gens ne savent jamais qu’ils en ont une. Un engourdissement autour des fesses, ou une perte du contrôle de la vessie ou des intestins, est une urgence."
         }
       ],
@@ -269,7 +269,7 @@
           "id": "m24-l4-referral",
           "heading": "Signes d’orientation à ne pas manquer",
           "paragraphs": [
-            "Envoyez le client aux urgences, ou appel$1 le numéro d’urgence de votre pays, en cas de sciatique des deux côtés, de faiblesse ou d’engourdissement sévère ou qui s’aggrave dans les deux jambes, d’engourdissement autour des organes génitaux ou des fesses, ou de nouveaux problèmes de contrôle de la vessie ou des intestins. Cela peut être le signe d’une compression nerveuse grave.",
+            "Envoyez le client aux urgences, ou appeler le numéro d’urgence de votre pays, en cas de sciatique des deux côtés, de faiblesse ou d’engourdissement sévère ou qui s’aggrave dans les deux jambes, d’engourdissement autour des organes génitaux ou des fesses, ou de nouveaux problèmes de contrôle de la vessie ou des intestins. Cela peut être le signe d’une compression nerveuse grave.",
             "Conseillez le médecin traitant si la douleur s’aggrave, empêche les activités habituelles, ou ne s’améliore pas après quelques semaines. Sinon, le conseil habituel est de continuer à bouger, car la sciatique se calme en général en quelques semaines à quelques mois."
           ],
           "picture": "Un feu tricolore avec un signal d’alerte très clair. Le rouge signifie arrêter et orienter immédiatement.",
@@ -298,7 +298,7 @@
           "prompt": "Un client présente de nouveaux problèmes de vessie et un engourdissement autour des fesses. Que faites-vous ?",
           "options": [
             "Masser le bas du dos",
-            "L’envoyer aux urgences ou appel$1 le numéro d’urgence de votre pays",
+            "L’envoyer aux urgences ou appeler le numéro d’urgence de votre pays",
             "Prévoir un suivi dans un mois",
             "Lui demander de s’étirer"
           ],

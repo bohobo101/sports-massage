@@ -149,7 +149,7 @@
             "title": "Sciatique, le plus gros câble",
             "text": "Imaginez une grosse corde qui quitte le bas du dos, se glisse sous le piriforme dans la fesse, descend à l’arrière de la cuisse et se divise en deux juste au-dessus de l’arrière du genou."
           },
-          "onTheCouch": "Certains signes demandent des soins d’urgence, pas un massage. Le NHS recommande de se rendre aux urgences ou d’appel$1 le numéro d’urgence de votre pays en cas de sciatique des deux côtés, d’engourdissement autour des organes génitaux ou des fesses, ou de nouveaux problèmes pour contrôler la vessie ou l’intestin. Arrêtez, ne traitez pas, et orientez le client vers de l’aide immédiatement.",
+          "onTheCouch": "Certains signes demandent des soins d’urgence, pas un massage. Le NHS recommande de se rendre aux urgences ou d’appeler le numéro d’urgence de votre pays en cas de sciatique des deux côtés, d’engourdissement autour des organes génitaux ou des fesses, ou de nouveaux problèmes pour contrôler la vessie ou l’intestin. Arrêtez, ne traitez pas, et orientez le client vers de l’aide immédiatement.",
           "simpler": "Le nerf sciatique est le plus gros nerf du corps. Il part du bas du dos, passe sous un muscle de la fesse et descend à l’arrière de la cuisse, puis se divise en deux près du genou. La sciatique est une douleur ou des fourmillements quand ce nerf est irrité."
         },
         {
@@ -211,7 +211,7 @@
             "Vous le reprogrammez la semaine prochaine",
             "Vous arrêtez et l’orientez vers une aide médicale urgente"
           ],
-          "explanation": "Vous arrêtez et l’orientez vers une aide urgente. Le NHS range ces signes parmi les raisons de se rendre aux urgences ou d’appel$1 le numéro d’urgence de votre pays. Un massage doux, des étirements ou un report retardent des soins pour un problème rachidien grave possible."
+          "explanation": "Vous arrêtez et l’orientez vers une aide urgente. Le NHS range ces signes parmi les raisons de se rendre aux urgences ou d’appeler le numéro d’urgence de votre pays. Un massage doux, des étirements ou un report retardent des soins pour un problème rachidien grave possible."
         }
       ]
     },

@@ -24,13 +24,13 @@
           "heading": "Du cuir chevelu au nez",
           "paragraphs": [
             "L’**occipito-frontal** a deux ventres : le **frontal**, sur le front, et l’**occipital**, à l’arrière de la tête. Il n’y a pas de muscle sur le dessus, seulement une large aponévrose plate qui les relie. Il bouge le cuir chevelu et lève les sourcils.",
-            "L’**orbiculaire de l’œil** est un anneau autour de chaque œil, et il le ferme. Le **releveur de la paupière supérieure** fait l’inverse et relève la paupière supérieure.",
-            "Le **sourcilier** ramène les sourcils en un froncement. Le **procerus** est placé entre les sourcils et tire leurs extrémités internes vers le bas, ce qui plisse le haut du nez. Le **nasal** entoure le nez : il comprime l’arête et peut faire battre les ailes du nez."
+            "L’**orbiculaire de l’œil** est un anneau autour de chaque œil, et il le ferme. L’**élévateur de la paupière supérieure** fait l’inverse et relève la paupière supérieure.",
+            "Le **corrugateur du sourcil** ramène les sourcils en un froncement. Le **procerus** est placé entre les sourcils et tire leurs extrémités internes vers le bas, ce qui plisse le haut du nez. Le **nasal** recouvre le nez : il comprime l’arête et peut faire battre les ailes du nez."
           ],
           "picture": "Un chapeau avec une sangle sur le dessus : un coussinet à l’avant, un coussinet à l’arrière, et une sangle plate entre les deux.",
           "memoryAid": {
-            "title": "Le frontal lève, le sourcilier fronce",
-            "text": "Le frontal lève les sourcils par surprise. Le sourcilier les plisse comme du carton ondulé."
+            "title": "Le frontal lève, le corrugateur fronce",
+            "text": "Le frontal lève les sourcils par surprise. Le corrugateur les plisse comme du carton ondulé."
           },
           "onTheCouch": "Dans un massage du cuir chevelu, vous faites glisser la peau et cette aponévrose plate sur le crâne. Allez lentement, et utilisez le bout des doigts.",
           "simpler": "Le muscle du front lève vos sourcils. Un anneau autour de chaque œil le ferme. Des petits muscles entre les sourcils vous font froncer."
@@ -64,11 +64,11 @@
           "prompt": "Quel muscle ferme l’œil ?",
           "options": [
             "Orbiculaire de l’œil",
-            "Releveur de la paupière supérieure",
+            "Élévateur de la paupière supérieure",
             "Orbiculaire des lèvres",
             "Frontal"
           ],
-          "explanation": "L’orbiculaire de l’œil est l’anneau autour de l’œil. L’orbiculaire des lèvres est l’anneau autour de la bouche, et le releveur de la paupière supérieure relève la paupière. Pensez à « oculaire »."
+          "explanation": "L’orbiculaire de l’œil est l’anneau autour de l’œil. L’orbiculaire des lèvres est l’anneau autour de la bouche, et l’élévateur de la paupière supérieure relève la paupière. Pensez à « oculaire »."
         },
         {
           "id": "m36-q1-4",
@@ -76,10 +76,10 @@
           "options": [
             "Occipital",
             "Nasal",
-            "Sourcilier",
+            "Corrugateur du sourcil",
             "Masséter"
           ],
-          "explanation": "Le sourcilier ramène les sourcils vers le centre et vers le bas. L’occipital est à l’arrière de la tête, le nasal travaille le nez et le masséter ferme la mâchoire. Un froncement est un signal pour demander si la pression est trop forte."
+          "explanation": "Le corrugateur ramène les sourcils vers le centre et vers le bas. L’occipital est à l’arrière de la tête, le nasal travaille le nez et le masséter ferme la mâchoire. Un froncement est un signal pour demander si la pression est trop forte."
         }
       ]
     },
@@ -92,23 +92,23 @@
           "heading": "Les muscles autour de la bouche",
           "paragraphs": [
             "L’**orbiculaire des lèvres** est l’anneau autour des lèvres. Il les ferme et les fait avancer.",
-            "Les muscles qui élèvent : le **zygomatique** va de l’os de la pommette à la commissure des lèvres, et la tire vers le haut et l’arrière pour former un sourire. Le **releveur de l’angle de la bouche** relève la commissure, et le **releveur de la lèvre supérieure** relève la lèvre du haut. Le **risorius** tire la commissure vers le côté, en un rictus.",
-            "Les muscles qui abaissent : le **abaisseur de l’angle de la bouche**, que votre cahier appelle aussi triangulaire, tire la commissure vers le bas. L’**abaisseur de la lèvre inférieure** tire la lèvre du bas vers le bas.",
-            "Le **mentonnier**, au menton, pousse la lèvre inférieure vers le haut dans une moue. Le **buccinateur** forme une grande partie de la joue. Il la presse vers l’intérieur, ce qui permet de siffler, de souffler, et de garder la nourriture entre les dents. Le **peaucier** est une fine nappe sur l’avant du cou. Il tire les commissures vers le bas et plisse la peau du cou."
+            "Les muscles qui élèvent : le **zygomatique** va de l’os de la pommette à la commissure des lèvres, et la tire vers le haut et l’arrière pour former un sourire. L’**élévateur de l’angle de la bouche** relève la commissure, et l’**élévateur de la lèvre supérieure** relève la lèvre du haut. Le **risorius** tire la commissure vers le côté, en un rictus.",
+            "Les muscles qui abaissent : l’**abaisseur de l’angle de la bouche**, que votre cahier appelle aussi triangulaire, tire la commissure vers le bas. L’**abaisseur de la lèvre inférieure** tire la lèvre du bas vers le bas.",
+            "Le **mentonnier**, au menton, pousse la lèvre inférieure vers le haut dans une moue. Le **buccinateur** forme une grande partie de la joue. Il la presse vers l’intérieur, ce qui permet de siffler, de souffler, et de garder la nourriture entre les dents. Le **platysma** est une fine nappe sur l’avant du cou. Il tire les commissures vers le bas et plisse la peau du cou."
           ],
           "picture": "La bouche d’une marionnette avec des fils : deux qui montent vers les pommettes, un de chaque côté vers l’extérieur, et deux qui descendent vers le menton.",
           "memoryAid": {
-            "title": "Le releveur lève, l’abaisseur abaisse",
-            "text": "Le nom vous dit le travail. Angle est la commissure, labii est la lèvre."
+            "title": "L’élévateur lève, l’abaisseur abaisse",
+            "text": "Le nom vous dit le travail. « Anguli » désigne la commissure (l’angle), « labii » la lèvre."
           },
           "onTheCouch": "Dans un massage du visage, de petits gestes vers le haut, de la commissure des lèvres jusqu’à la pommette, suivent le zygomatique.",
-          "simpler": "Les muscles de la pommette tirent votre bouche pour sourire. Ceux du menton la tirent vers le bas. Un anneau autour des lèvres les ferme."
+          "simpler": "Les muscles de la pommette tirent votre bouche vers le haut pour sourire. Ceux du menton la tirent vers le bas. Un anneau autour des lèvres les ferme."
         },
         {
           "id": "m36-l2-chewing",
           "heading": "Les muscles de la mâchoire",
           "paragraphs": [
-            "Le **masséter** est le principal muscle de la mastication. Il élève la mandibule, l’os de la mâchoire inférieure, pour fermer la bouche.",
+            "Le **masséter** est le principal muscle de la mastication. Il élève la **mandibule**, l’os de la mâchoire inférieure, pour fermer la bouche.",
             "Le **temporal** s’étale sur la tempe et aide. Il ramène aussi la mâchoire vers l’arrière. Posez les doigts sur vos tempes et serrez les dents, vous le sentirez.",
             "Plus en profondeur, les muscles **ptérygoïdiens** aident aussi. Le **ptérygoïdien médial** aide à élever la mâchoire, et le **ptérygoïdien latéral** aide à l’ouvrir et à la faire glisser d’un côté à l’autre. Vous ne pouvez pas les masser directement depuis l’extérieur."
           ],
@@ -129,9 +129,9 @@
             "Abaisseur de l’angle de la bouche",
             "Zygomatique",
             "Mentonnier",
-            "Sourcilier"
+            "Corrugateur du sourcil"
           ],
-          "explanation": "Le zygomatique va de la pommette à la commissure. L’abaisseur de l’angle fait l’inverse, le mentonnier pousse la lèvre inférieure vers le haut dans une moue, et le sourcilier travaille les sourcils."
+          "explanation": "Le zygomatique va de la pommette à la commissure. L’abaisseur de l’angle fait l’inverse, le mentonnier pousse la lèvre inférieure vers le haut dans une moue, et le corrugateur travaille les sourcils."
         },
         {
           "id": "m36-q2-2",
@@ -157,14 +157,14 @@
         },
         {
           "id": "m36-q2-4",
-          "prompt": "Que vous apprend le nom « releveur de la lèvre supérieure » ?",
+          "prompt": "Que vous apprend le nom « élévateur de la lèvre supérieure » ?",
           "options": [
             "Il abaisse la lèvre inférieure",
             "Il ferme l’œil",
             "Il relève la lèvre supérieure",
             "Il ouvre la mâchoire"
           ],
-          "explanation": "Releveur signifie qui relève, labii signifie de la lèvre, et superioris signifie supérieure. Les noms latins décrivent souvent le travail, et les découper vous fait gagner beaucoup d’apprentissage."
+          "explanation": "Élévateur signifie qui relève, labii signifie de la lèvre, et superioris signifie supérieure. Les noms latins décrivent souvent le travail, et les découper vous fait gagner beaucoup d’apprentissage."
         }
       ]
     },
@@ -177,7 +177,7 @@
           "heading": "Pourquoi les muscles ont des formes différentes",
           "paragraphs": [
             "La façon dont les faisceaux de fibres sont disposés détermine le comportement d’un muscle.",
-            "Les muscles **parallèles** ont des faisceaux qui suivent leur longueur. Certains sont des sangles plates, comme le couturier. D’autres ont un ventre renflé et sont dits **fusiformes**, comme le biceps brachial.",
+            "Les muscles **parallèles** ont des faisceaux qui suivent leur longueur. Certains sont des sangles plates, comme le sartorius. D’autres ont un ventre renflé et sont dits **fusiformes**, comme le biceps brachial.",
             "Les muscles **circulaires** sont des anneaux qui referment une ouverture, comme celui autour de la bouche.",
             "Les muscles **convergents** s’étalent largement et se rejoignent en un point, comme le grand pectoral.",
             "Les muscles **pennés** ressemblent à une plume, les fibres rejoignant le tendon en biais. Ils ne peuvent pas déplacer le tendon aussi loin, mais ils logent davantage de fibres, donc ils produisent plus de tension pour leur taille. Le deltoïde a plusieurs plumes ensemble, c’est pourquoi on dit qu’il est **multipenné**."
@@ -302,7 +302,7 @@
           "prompt": "Vous pressez une cheville gonflée et un creux reste. Le client ne sait pas pourquoi elle est gonflée. Que faites-vous ?",
           "options": [
             "Masser fermement vers le cœur",
-            "Ne rien faire de plus et suggérer un médecin généraliste",
+            "Ne pas masser et suggérer un médecin généraliste",
             "Appliquer une friction profonde",
             "L’ignorer, car c’est toujours normal"
           ],

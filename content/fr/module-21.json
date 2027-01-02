@@ -264,12 +264,12 @@
             "Jo, 45 ans, court beaucoup. Il y a trois jours, Jo revient d’un vol de 9 heures. Maintenant, le mollet gauche fait mal à Jo, il bat, il semble un peu gonflé et plus foncé que le droit, et il est chaud. Jo pense à une crampe et vous demande de « le masser pour l’enlever ».",
             "Le récit d’abord (module 18). Interrogez sur le vol, les opérations, les médicaments et la respiration. Jo prend la pilule contraceptive combinée. Le NHS cite les trajets de plus de 4 heures en avion, en voiture ou en train, et la pilule combinée, parmi les facteurs qui augmentent le risque de **TVP**.",
             "Comparez avec ce que vous savez. Les DOMS suivent un entraînement intense ou inhabituel, surtout la course en descente (module 17), et Jo n’a pas couru depuis avant le voyage. La douleur de Jo est dans une seule jambe, avec gonflement, chaleur et peau plus foncée, qui sont les signes de TVP du NHS.",
-            "Plan : pas de massage sur cette jambe (module 21.2). Expliquez calmement pourquoi, et conseillez à Jo de demander un rendez-vous urgent chez le médecin traitant ou d’$1 votre ligne locale de conseil santé non urgent. Si Jo a le souffle court ou une douleur thoracique, c’est le numéro d’urgence de votre pays, car le caillot a pu atteindre les poumons. Notez ce que vous avez vu et ce que vous avez conseillé."
+            "Plan : pas de massage sur cette jambe (module 21.2). Expliquez calmement pourquoi, et conseillez à Jo de demander un rendez-vous urgent chez le médecin traitant ou d’Appelez votre ligne locale de conseil santé non urgent. Si Jo a le souffle court ou une douleur thoracique, c’est le numéro d’urgence de votre pays, car le caillot a pu atteindre les poumons. Notez ce que vous avez vu et ce que vous avez conseillé."
           ],
           "picture": "La valise de Jo encore près de la porte, avec une étiquette « 9 heures », et à côté d’un mollet normal, un mollet rouge, gonflé et brillant.",
           "memoryAid": {
             "title": "Long voyage, un mollet chaud, on ne touche pas",
-            "text": "Un mollet chaud après un long voyage est un panneau stop, pas un nœud. $1 votre ligne locale de conseil santé non urgent, et le numéro d’urgence de votre pays si la respiration se dégrade."
+            "text": "Un mollet chaud après un long voyage est un panneau stop, pas un nœud. Appelez votre ligne locale de conseil santé non urgent, et le numéro d’urgence de votre pays si la respiration se dégrade."
           },
           "onTheCouch": "Même si un client est sûr qu’il s’agit d’une crampe, vous pouvez dire : « Je ne vais pas travailler cette jambe aujourd’hui, car ces signes doivent être vérifiés par un médecin d’abord. Je préfère la prudence, et vous revoir une fois que vous aurez été examiné. »",
           "simpler": "Un mollet gonflé, chaud et douloureux après un long vol pourrait être un caillot. Ne le massez pas. Envoyez le client chez un médecin traitant en urgence ou à votre ligne locale de conseil santé non urgent, et au numéro d’urgence de votre pays s’il est essoufflé ou a une douleur thoracique."
@@ -306,7 +306,7 @@
         },
         {
           "id": "m21-q4-2",
-          "prompt": "Quand Jo doit-il appel$1 le numéro d’urgence de votre pays plutôt que votre ligne locale de conseil santé non urgent ?",
+          "prompt": "Quand Jo doit-il appeler le numéro d’urgence de votre pays plutôt que votre ligne locale de conseil santé non urgent ?",
           "options": [
             "S’il a besoin d’un arrêt de travail",
             "S’il devient essoufflé ou a une douleur thoracique",

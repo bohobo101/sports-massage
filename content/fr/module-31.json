@@ -32,7 +32,7 @@
             "title": "Repos, attelle, puis mouvement",
             "text": "Repos et attelle d’abord, puis exercices doux."
           },
-          "simpler": "Reposez le poignet et portez une attelle pendant quelques semaines, puis faites des exercices doux. Cela s’améliore souvent sans chirurgie. Orientez le client si cela ne s’améliore pas."
+          "simpler": "Reposez le poignet et portez une attelle pendant environ deux semaines, puis faites des exercices doux. Cela s’améliore souvent sans chirurgie. Orientez le client si cela ne s’améliore pas."
         }
       ],
       "questions": [
@@ -71,12 +71,12 @@
         },
         {
           "id": "m31-q1-4",
-          "prompt": "Quelle est l’étape habituelle du traitement ?",
+          "prompt": "Quelle est la première étape habituelle du traitement ?",
           "options": [
             "La chirurgie tout de suite",
             "Le repos, souvent avec une attelle pendant 10 à 14 jours",
             "Des poids lourds",
-            "Un frottement profond sur le tendon"
+            "Une friction profonde sur le tendon"
           ],
           "explanation": "Le repos et une attelle pendant environ 10 à 14 jours sont le premier traitement. Les exercices viennent ensuite."
         }
@@ -111,7 +111,7 @@
           "picture": "Un genou en jour de repos, qui laisse le cartilage de croissance se calmer.",
           "memoryAid": {
             "title": "Repos, glace, étirements",
-            "text": "Arrêter l’activité, appliquer de la glace, étirer avec un kinésithérapeute."
+            "text": "Réduire l’activité, appliquer de la glace, étirer avec un kinésithérapeute."
           },
           "onTheCouch": "Demandez au parent ou au jeune client quelles activités font mal, et convenez d’un plan de repos avec le kinésithérapeute.",
           "simpler": "Évitez l’activité douloureuse, utilisez de la glace et des antalgiques, et faites des étirements avec un kinésithérapeute. Orientez tout jeune client pour un bilan avant de soigner le genou."

@@ -10,7 +10,7 @@
           "paragraphs": [
             "Le **rond pronateur** traverse la face antérieure de l’avant-bras près du coude. Il tourne la paume vers le bas et aide à plier le coude. Pensez à verser d’un pichet.",
             "Le **supinateur** s’enroule autour du haut du radius, à l’arrière de l’avant-bras. Il tourne la paume vers le haut. La branche profonde du nerf radial passe entre ses deux couches.",
-            "Plus haut, le **coraco-brachial** va de l’apophyse coracoïde de l’omoplate jusqu’au milieu de l’os du bras, à sa face interne. Il plie le bras vers l’avant et le rapproche du corps."
+            "Plus haut, le **coraco-brachial** va du processus coracoïde de l’omoplate jusqu’au milieu de l’os du bras, à sa face interne. Il plie le bras vers l’avant et le rapproche du corps."
           ],
           "picture": "Un torchon qu’on essore : une main le tord dans un sens, l’autre le tord dans l’autre.",
           "memoryAid": {
@@ -25,14 +25,14 @@
           "heading": "Lire les noms longs",
           "paragraphs": [
             "Les noms des muscles de l’avant-bras sont des instructions. **Extenseur radial court du carpe** signifie : étend, au poignet (carpe), du côté du radius, le court.",
-            "**Extenseur commun des doigts** redresse les doigts et aide à étendre le poignet. Vous l’utilisez pour lâcher quelque chose. **Fléchisseur superficiel des doigts** fait l’inverse et plie les doigts, comme pour taper sur un clavier."
+            "L’**extenseur des doigts** redresse les doigts et aide à étendre le poignet. Vous l’utilisez pour lâcher quelque chose. Le **fléchisseur superficiel des doigts** fait l’inverse et plie les doigts, comme pour taper sur un clavier."
           ],
           "picture": "Une adresse postale lue ligne par ligne : ce que fait le muscle, où il se trouve, de quel côté, et sa longueur.",
           "memoryAid": {
             "title": "Digits et carpes",
             "text": "Digitorum veut dire doigts. Carpi veut dire carpiens, les os du poignet."
           },
-          "onTheCouch": "Demandez au client de lever les doigts comme s’il jouait du piano. Vous sentirez l’extenseur commun des doigts bouger à l’arrière de l’avant-bras.",
+          "onTheCouch": "Demandez au client de lever les doigts comme s’il jouait du piano. Vous sentirez l’extenseur des doigts bouger à l’arrière de l’avant-bras.",
           "simpler": "Les noms longs des muscles indiquent ce qu’ils font et où ils se trouvent. Digitorum concerne les doigts. Carpi concerne le poignet."
         },
         {
@@ -58,14 +58,14 @@
           "options": [
             "Rond pronateur",
             "Supinateur",
-            "Extenseur commun des doigts",
+            "Extenseur des doigts",
             "Coraco-brachial"
           ],
-          "explanation": "Le supinateur tourne la paume vers le haut, comme pour tenir un bol de soupe. Le rond pronateur fait l’inverse, l’extenseur commun redresse les doigts, et le coraco-brachial bouge le bras."
+          "explanation": "Le supinateur tourne la paume vers le haut, comme pour tenir un bol de soupe. Le rond pronateur fait l’inverse, l’extenseur des doigts redresse les doigts, et le coraco-brachial bouge le bras."
         },
         {
           "id": "m44-q1-2",
-          "prompt": "Que fait l’extenseur commun des doigts ?",
+          "prompt": "Que fait l’extenseur des doigts ?",
           "options": [
             "Plie le coude",
             "Tourne la paume vers le bas",
@@ -100,34 +100,34 @@
     },
     {
       "id": "m44-l2-lower-leg-foot",
-      "title": "Muscles qui plient les orteils et autres petits muscles de la jambe",
+      "title": "Muscles qui bougent les orteils et autres petits muscles de la jambe",
       "sections": [
         {
           "id": "m44-l2-lifters",
           "heading": "Les releveurs des orteils, à l’avant",
           "paragraphs": [
-            "**Hallux** est le gros orteil, donc hallucis veut dire du gros orteil. **Extenseur propre du gros orteil** lève le gros orteil. **Extenseur commun des orteils** lève les quatre autres orteils.",
-            "Ils se trouvent tous deux à l’avant de la jambe, avec le jambier antérieur, et ils aident à lever le pied. Ils empêchent vos orteils d’accrocher les marches."
+            "**Hallux** est le gros orteil, donc hallucis veut dire du gros orteil. Le **long extenseur de l’hallux** lève le gros orteil. Le **long extenseur des orteils** lève les quatre autres orteils.",
+            "Ils se trouvent tous deux à l’avant de la jambe, avec le tibial antérieur, et ils aident à lever le pied. Ils empêchent vos orteils d’accrocher les marches."
           ],
           "picture": "Deux fils de marionnette le long du tibia : un vers le gros orteil, et un qui se divise en quatre.",
           "memoryAid": {
             "title": "Hallux, la tête des orteils",
             "text": "Un hallux à chaque pied, le plus gros. Digitorum couvre les quatre petits doigts."
           },
-          "onTheCouch": "Demandez au client de ne lever que le gros orteil. Le cordon qui ressort sur le dessus du pied est le tendon de l’extenseur propre du gros orteil.",
+          "onTheCouch": "Demandez au client de ne lever que le gros orteil. Le cordon qui ressort sur le dessus du pied est le tendon du long extenseur de l’hallux.",
           "simpler": "Un muscle de devant lève le gros orteil. Un autre lève les autres. Ils vous évitent de trébucher."
         },
         {
           "id": "m44-l2-benders",
           "heading": "Les fléchisseurs des orteils, à l’arrière",
           "paragraphs": [
-            "Sous le mollet, en profondeur, il y a trois muscles. Le **fléchisseur propre du gros orteil** plie le gros orteil, que vous utilisez pour vous pousser. Le **fléchisseur commun des orteils** plie les autres orteils. Le **jambier postérieur** est le plus fort des trois.",
+            "Sous le mollet, en profondeur, il y a trois muscles. Le **long fléchisseur de l’hallux** plie le gros orteil, que vous utilisez pour vous pousser. Le **long fléchisseur des orteils** plie les autres orteils. Le **tibial postérieur** est le plus fort des trois.",
             "Le **plantaire** est un minuscule muscle derrière le genou, doté du tendon le plus long du corps. Il aide faiblement à pointer le pied, et environ une personne sur dix n’en a pas."
           ],
           "picture": "Un long lacet attaché à une petite perle : le plantaire est la perle, et son tendon le lacet.",
           "memoryAid": {
             "title": "Tom, Dick et Harry",
-            "text": "Jambier postérieur, fléchisseur commun des orteils, fléchisseur propre du gros orteil : les trois profonds."
+            "text": "**T**ibialis posterior, flexor **D**igitorum longus, flexor **H**allucis longus, soit le tibial postérieur, le long fléchisseur des orteils et le long fléchisseur de l’hallux : les trois profonds."
           },
           "onTheCouch": "On atteint ces muscles profonds à travers le mollet, donc réchauffez d’abord le mollet et entrez lentement. N’appuyez jamais profondément sur un mollet chaud, gonflé et douloureux : arrêtez et faites-le examiner, car cela pourrait être un caillot.",
           "simpler": "Les muscles profonds du mollet plient vos orteils et vous aident à vous pousser du sol."
@@ -136,25 +136,25 @@
       "questions": [
         {
           "id": "m44-q2-1",
-          "prompt": "Que lève l’extenseur propre du gros orteil ?",
+          "prompt": "Que lève le long extenseur de l’hallux ?",
           "options": [
             "Les quatre petits orteils",
             "Le gros orteil",
             "Le talon",
             "La rotule"
           ],
-          "explanation": "Hallucis signifie du gros orteil. L’extenseur commun des orteils lève les quatre autres."
+          "explanation": "Hallucis signifie du gros orteil. Le long extenseur des orteils lève les quatre autres."
         },
         {
           "id": "m44-q2-2",
           "prompt": "Quel muscle plie le gros orteil quand vous vous poussez ?",
           "options": [
-            "Extenseur propre du gros orteil",
+            "Long extenseur de l’hallux",
             "Plantaire",
-            "Jambier antérieur",
-            "Fléchisseur propre du gros orteil"
+            "Tibial antérieur",
+            "Long fléchisseur de l’hallux"
           ],
-          "explanation": "Fléchisseur plie, et hallucis désigne le gros orteil. L’extenseur le lève, et le jambier antérieur lève le pied."
+          "explanation": "Fléchisseur plie, et hallucis désigne le gros orteil. L’extenseur le lève, et le tibial antérieur lève le pied."
         },
         {
           "id": "m44-q2-3",
@@ -172,11 +172,11 @@
           "prompt": "Quels sont les trois muscles profonds qui plient les orteils et le pied dans cette leçon ?",
           "options": [
             "Gastrocnémien, soléaire et plantaire",
-            "Jambier antérieur et les deux extenseurs des orteils",
-            "Jambier postérieur, fléchisseur commun des orteils et fléchisseur propre du gros orteil",
+            "Tibial antérieur et les deux extenseurs des orteils",
+            "Tibial postérieur, long fléchisseur des orteils et long fléchisseur de l’hallux",
             "Les deux fibulaires et le soléaire"
           ],
-          "explanation": "Ce sont Tom, Dick et Harry. Le gastrocnémien, le soléaire et le plantaire sont plus proches de la surface, et le jambier antérieur est à l’avant."
+          "explanation": "Ce sont Tom, Dick et Harry. Le gastrocnémien, le soléaire et le plantaire sont plus proches de la surface, et le tibial antérieur est à l’avant."
         }
       ]
     },
@@ -186,24 +186,24 @@
       "sections": [
         {
           "id": "m44-l3-sebum",
-          "heading": "Sébum et couche acide",
+          "heading": "Sébum et manteau acide",
           "paragraphs": [
             "Les **glandes sébacées** sont de minuscules glandes à huile, surtout à côté des poils. Leur huile s’appelle le **sébum**. Elle garde la couche externe de la peau souple et aide à l’imperméabiliser.",
-            "La sueur et le sébum forment ensemble un film fin et légèrement acide à la surface de la peau, appelé la **couche acide**. Elle aide à protéger des microbes."
+            "La sueur et le sébum forment ensemble un film fin et légèrement acide à la surface de la peau, appelé le **manteau acide**. Il aide à protéger des microbes."
           ],
           "picture": "Un imperméable ciré. La cire garde le tissu souple et tient la pluie à distance.",
           "memoryAid": {
-            "title": "« Mantle » veut dire manteau",
-            "text": "La couche acide est un manteau très fin, légèrement acide, sur tout le corps."
+            "title": "Un manteau sur la peau",
+            "text": "Le manteau acide est une cape très fine, légèrement acide, sur tout le corps."
           },
-          "onTheCouch": "Votre cahier dit que le massage pousse les glandes à produire davantage de sébum. Retenez-le comme la réponse du manuel. Une grande partie de la douceur ressentie par le client tout de suite vient simplement de votre huile.",
+          "onTheCouch": "Votre cahier dit que le massage pousse les glandes à produire davantage de sébum. Retenez-le comme la réponse du manuel. Une grande partie de la douceur ressentie par le client tout de suite peut simplement venir de votre huile.",
           "simpler": "Votre peau fabrique sa propre huile. Mêlée à la sueur, elle forme un fin bouclier."
         },
         {
           "id": "m44-l3-bumps",
           "heading": "Chair de poule, desquamation et rougeur",
           "paragraphs": [
-            "Chaque poil a un minuscule muscle, l’**arrecteur du poil** (votre cahier écrit érecteur du poil). Quand vous avez froid ou êtes ému, il tire le poil vers le haut et fait la chair de poule. Vous ne le contrôlez pas.",
+            "Chaque poil a un minuscule muscle, l’**arrecteur du poil** (votre cahier écrit érecteur du poil). Quand vous avez froid ou que l’émotion vous saisit, il tire le poil vers le haut et fait la chair de poule. Vous ne le contrôlez pas.",
             "La **desquamation** est la chute des cellules mortes de la couche externe de la peau. Le frottement aide les cellules détachées à s’en aller.",
             "L’**érythème** est une rougeur causée par davantage de sang dans les petits vaisseaux de surface. Le massage peut la provoquer, et une légère rougeur est attendue. La rougeur peut aussi signaler une blessure, une infection ou une inflammation."
           ],
@@ -230,7 +230,7 @@
         },
         {
           "id": "m44-q3-2",
-          "prompt": "À quoi sert la couche acide ?",
+          "prompt": "À quoi sert le manteau acide ?",
           "options": [
             "Mobiliser les articulations",
             "Transporter l’oxygène dans le sang",
@@ -272,9 +272,9 @@
           "heading": "Longs mots, sens simples",
           "paragraphs": [
             "**Hyper** signifie trop. **L’hyperlordose** est un creux du bas du dos exagéré. **L’hyperkyphose** est un haut du dos exagérément arrondi. La lordose et la cyphose, prises seules, sont aussi les noms des courbes normales.",
-            "Attention à une erreur : la liste de postures de votre manuel donne un bassin basculé vers l’arrière pour le dos creux, et vers l’avant pour le dos plat. La pratique habituelle, et celle de cette application, est l’inverse. Vérifiez avec votre tuteur laquelle l’examen attend.",
+            "Attention à une erreur : la liste de postures de votre manuel donne un bassin basculé vers l’arrière pour le dos creux, et vers l’avant pour le dos plat. L’enseignement habituel, et celui de cette application, est l’inverse. Vérifiez avec votre tuteur laquelle l’examen attend.",
             "**Genu** signifie genou. **Le genu valgum** est le genou cagneux : les genoux se touchent et les chevilles restent écartées. **Le genu varum** est le genou arqué : les genoux restent écartés.",
-            "**Cervicalgie** signifie douleur de la nuque. **Lumbago** signifie douleur lombaire. Ces mots désignent l’endroit qui fait mal, et non la cause."
+            "**Cervicalgie** signifie douleur du cou. **Lumbago** signifie douleur lombaire. Ces mots désignent l’endroit qui fait mal, et non la cause."
           ],
           "picture": "Une étiqueteuse qui n’imprime qu’en latin. Retirez l’étiquette, et un mot simple se trouve dessous.",
           "memoryAid": {
@@ -335,7 +335,7 @@
           "options": [
             "Un disque s’est déplacé",
             "La nuque a été blessée",
-            "Le client a de l’arthrose",
+            "Le client a de l’arthrite",
             "Le bas du dos fait mal, mais on ne sait pas pourquoi"
           ],
           "explanation": "C’est un ancien nom de la douleur lombaire. Il ne désigne aucune cause, donc il faut quand même évaluer."
@@ -347,7 +347,7 @@
             "Ses signaux sont bloqués un moment, mais il n’est pas coupé",
             "Il est coupé en deux",
             "Il devient une cicatrice définitive",
-            "Il pousse une deuxième branche"
+            "Une deuxième branche lui pousse"
           ],
           "explanation": "C’est un blocage temporaire, le nerf reste intact, et c’est pourquoi il guérit en général."
         },
@@ -372,14 +372,14 @@
           "id": "m44-l5-ladder",
           "heading": "Rendre un exercice plus facile ou plus difficile",
           "paragraphs": [
-            "**Progresser** un exercice, c’est le rendre plus difficile. **Régresser**, c’est le rendre plus facile. Votre manuel donne trois façons de progresser : de l’immobile au mouvement, d’un muscle à tout le corps, et de l’exercice simple à une tâche de la vie réelle.",
+            "**Faire progresser** un exercice, c’est le rendre plus difficile. **Le faire régresser**, c’est le rendre plus facile. Votre manuel donne trois façons de le faire progresser : de l’immobile au mouvement, d’un muscle à tout le corps, et de l’exercice simple à une tâche de la vie réelle.",
             "Il donne aussi un ordre : obtenir d’abord la **stabilité** avant le mouvement, puis un mouvement de bonne qualité, puis la force. Pour l’équilibre, commencez sur un sol ferme, les deux pieds posés et avec un appui. Retirez ensuite l’appui, puis passez à un seul pied.",
-            "Pour régresser une pompe, utilisez les genoux, une caisse ou un mur. Pour régresser une fente, tenez-vous à un mur ou reculez le pied."
+            "Pour faciliter une pompe, utilisez les genoux, une caisse ou un mur. Pour faciliter une fente, tenez-vous à un mur ou faites le pas vers l’arrière."
           ],
           "picture": "Une échelle : montez d’un barreau quand c’est facile, redescendez quand cela fait mal ou que l’on vacille.",
           "memoryAid": {
             "title": "Immobile, entier, réel",
-            "text": "Tenez-le immobile, utilisez tout le corps, puis passez à la vie réelle."
+            "text": "Tenez la position immobile, utilisez tout le corps, puis passez à la vie réelle."
           },
           "onTheCouch": "Observez le client faire trois répétitions avant qu’il parte. Si la troisième paraît moins bonne que la première, redescendez d’un barreau.",
           "simpler": "Rendez les exercices plus difficiles petit à petit. Si un exercice est trop dur, il existe toujours une version plus facile."
@@ -407,7 +407,7 @@
           "id": "m44-l5-roller",
           "heading": "Rouleaux en mousse et course en eau profonde",
           "paragraphs": [
-            "Le **SMR** de votre manuel signifie **self-myofascial release**, c’est-à-dire l’auto-relâchement myofascial, et désigne en général un rouleau en mousse. Une revue de 32 études a constaté que le rouleau augmente l’amplitude de mouvement et semble utile pour récupérer après un effort intense. Les bénéfices à long terme ne sont pas connus.",
+            "Le **SMR** de votre manuel signifie **self-myofascial release**, c’est-à-dire l’auto-libération myofasciale, et désigne en général un rouleau en mousse. Une revue de 32 études a constaté que le rouleau augmente l’amplitude de mouvement et semble utile pour récupérer après un effort intense. Les bénéfices à long terme ne sont pas connus.",
             "Votre manuel dit qu’il allonge la bandelette ilio-tibiale. Cette bandelette est très résistante, donc dites plutôt « cela peut donner une impression de relâchement ».",
             "La **course en eau profonde** consiste à courir avec une ceinture flottante sans toucher le fond. Elle soulage les jambes, et une revue a constaté qu’elle développe la condition physique à peu près aussi bien que la course sur terre."
           ],
@@ -423,14 +423,14 @@
       "questions": [
         {
           "id": "m44-q5-1",
-          "prompt": "Que signifie régresser un exercice ?",
+          "prompt": "Que signifie faire régresser un exercice ?",
           "options": [
             "Le rendre plus difficile",
             "Le rendre plus facile",
             "Arrêter l’exercice pour de bon",
             "Le faire plus vite"
           ],
-          "explanation": "Régresser, c’est revenir à une version plus facile. Le rendre plus difficile, c’est le progresser."
+          "explanation": "Faire régresser, c’est revenir à une version plus facile. Le rendre plus difficile, c’est le faire progresser."
         },
         {
           "id": "m44-q5-2",
@@ -438,7 +438,7 @@
           "options": [
             "Rhomboïdes",
             "Biceps",
-            "Jambier antérieur",
+            "Tibial antérieur",
             "Moyen fessier"
           ],
           "explanation": "Écarter la jambe sur le côté est l’abduction de hanche, et c’est le moyen fessier qui la réalise. L’étirement du haut du dos concerne les rhomboïdes."

@@ -90,7 +90,7 @@
           "id": "m28-l2-spine",
           "heading": "Colonne : choisir ce que le client fera",
           "paragraphs": [
-            "Le **chien d’arrêt** et la **planche** sont deux choix courants. Le chien d’arrêt, à quatre pattes, avec le bras et la jambe opposés tendus, travaille les extenseurs du dos et les muscles fessiers. La planche travaille aussi les abdominaux. Le module 22 en dit plus sur la planche.",
+            "Le **bird dog** et le **gainage (planche)** sont deux choix courants. Le bird dog, à quatre pattes, avec le bras et la jambe opposés tendus, travaille les extenseurs du dos et les muscles fessiers. Le gainage travaille aussi les abdominaux. Le module 22 en dit plus sur le gainage.",
             "On entend parfois que toute personne souffrant du dos a besoin d’exercices spécifiques pour le tronc. Une revue Cochrane a montré qu’ils donnent à peu près les mêmes résultats que d’autres types d’exercices. Choisissez donc ce que le client aime, peut faire sans danger et continuera à faire. Arrêtez si la douleur s’étend ou si de nouveaux symptômes apparaissent."
           ],
           "picture": "Un chien qui montre un oiseau : une patte avant tendue, la patte arrière opposée étirée derrière, parfaitement immobile.",
@@ -98,8 +98,8 @@
             "title": "Le meilleur, c’est celui qu’on fait",
             "text": "Aucun type d’exercice n’est nettement meilleur pour une lombalgie chronique, alors choisissez celui qui sera fait."
           },
-          "onTheCouch": "Commencez par quelques secondes de chien d’arrêt, et surveillez les tremblements ou un dos qui s’affaisse. Pour le rendre plus facile, ne bougez que la jambe.",
-          "simpler": "Le chien d’arrêt et la planche travaillent tous deux le dos et le tronc. Aucun type d’exercice n’est nettement meilleur pour le dos, donc choisissez celui que le client aime et continuera à faire."
+          "onTheCouch": "Commencez par quelques secondes de bird dog, et surveillez les tremblements ou un dos qui s’affaisse. Pour le rendre plus facile, ne bougez que la jambe.",
+          "simpler": "Le bird dog et le gainage travaillent tous deux le dos et le tronc. Aucun type d’exercice n’est nettement meilleur pour le dos, donc choisissez celui que le client aime et continuera à faire."
         },
         {
           "id": "m28-l2-hip",
@@ -134,11 +134,11 @@
           "prompt": "Quel muscle est généralement ciblé pour renforcer le côté de la hanche ?",
           "options": [
             "Le moyen fessier",
-            "Le peaucier du cou",
+            "Le platysma",
             "Le masséter",
             "Le diaphragme"
           ],
-          "explanation": "Le moyen fessier est le muscle habituellement ciblé pour le côté de la hanche. Le peaucier du cou, le masséter et le diaphragme ne sont pas des muscles de la hanche."
+          "explanation": "Le moyen fessier est le muscle habituellement ciblé pour le côté de la hanche. Le platysma, le masséter et le diaphragme ne sont pas des muscles de la hanche."
         },
         {
           "id": "m28-q2-3",
@@ -153,14 +153,14 @@
         },
         {
           "id": "m28-q2-4",
-          "prompt": "Quels muscles le chien d’arrêt travaille-t-il surtout ?",
+          "prompt": "Quels muscles le bird dog travaille-t-il surtout ?",
           "options": [
             "Les extenseurs du dos et les muscles fessiers",
             "Les biceps et les triceps",
             "Les muscles du mollet",
             "Les fléchisseurs du cou"
           ],
-          "explanation": "Le chien d’arrêt travaille les muscles le long du dos et les fessiers. Le bras se tend, mais les biceps et les triceps ne sont pas la cible principale."
+          "explanation": "Le bird dog travaille les muscles le long du dos et les fessiers. Le bras se tend, mais les biceps et les triceps ne sont pas la cible principale."
         }
       ]
     },
@@ -216,11 +216,11 @@
           "prompt": "Quel groupe musculaire est souvent ciblé pour renforcer le genou ?",
           "options": [
             "Les quadriceps",
-            "Le peaucier du cou",
+            "Le platysma",
             "Le trapèze seul",
-            "Le releveur de l’omoplate"
+            "L’élévateur de la scapula"
           ],
-          "explanation": "Les quadriceps sont souvent ciblés pour renforcer le genou. Le peaucier, le trapèze et le releveur de l’omoplate ne sont pas des muscles du genou."
+          "explanation": "Les quadriceps sont souvent ciblés pour renforcer le genou. Le platysma, le trapèze et l’élévateur de la scapula ne sont pas des muscles du genou."
         },
         {
           "id": "m28-q3-3",
@@ -269,8 +269,8 @@
           "id": "m28-l4-arm",
           "heading": "Coude, poignet et main",
           "paragraphs": [
-            "Pour le **coude du joueur de tennis**, les exercices qui renforcent les muscles de l’avant-bras peuvent aider, une fois que le client a réduit ce qui aggrave la douleur. Augmentez la charge lentement, sur plusieurs semaines.",
-            "Pour le **syndrome du canal carpien**, il existe peu de preuves que des exercices de la main soulagent les symptômes. Le port d’une attelle de nuit et la réduction des prises de force viennent d’abord. Arrêtez tout exercice de la main qui provoque un engourdissement, des fourmillements ou une douleur vive."
+            "Pour le coude du tennisman, les exercices qui renforcent les muscles de l’avant-bras peuvent aider, une fois que le client a réduit ce qui aggrave la douleur. Augmentez la charge lentement, sur plusieurs semaines.",
+            "Pour le syndrome du canal carpien, quelques preuves, peu nombreuses, indiquent que des exercices de la main soulagent les symptômes. Le port d’une attelle de nuit et la réduction des prises de force viennent d’abord. Arrêtez tout exercice de la main qui provoque un engourdissement, des fourmillements ou une douleur vive."
           ],
           "picture": "Apprendre une gamme au piano. Lent, léger et régulier vaut mieux que fort et une fois par mois.",
           "memoryAid": {
@@ -278,7 +278,7 @@
             "text": "Réduisez d’abord l’irritation, puis renforcez le muscle."
           },
           "onTheCouch": "Demandez au client de vous montrer comment il tient un sac ou un téléphone. Changez une habitude à la fois.",
-          "simpler": "Pour le coude du joueur de tennis, allégez la charge puis renforcez l’avant-bras. Pour le canal carpien, les exercices de la main peuvent un peu aider. Arrêtez s’il y a un engourdissement, des fourmillements ou une douleur vive."
+          "simpler": "Pour le coude du tennisman, allégez la charge puis renforcez l’avant-bras. Pour le canal carpien, les exercices de la main peuvent un peu aider. Arrêtez s’il y a un engourdissement, des fourmillements ou une douleur vive."
         }
       ],
       "questions": [

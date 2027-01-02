@@ -2,7 +2,7 @@
   "lessons": [
     {
       "id": "m33-l1-shoulder-injuries",
-      "title": "Rythme de l’épaule, luxation et articulation acromio-claviculaire",
+      "title": "Rythme de l’épaule, luxation et articulation acromioclaviculaire",
       "sections": [
         {
           "id": "m33-l1-rhythm",
@@ -38,10 +38,10 @@
         },
         {
           "id": "m33-l1-acj",
-          "heading": "L’articulation acromio-claviculaire",
+          "heading": "L’articulation acromioclaviculaire",
           "paragraphs": [
-            "L’**articulation acromio-claviculaire**, ou ACJ, est l’endroit où la clavicule rencontre la pointe de l’épaule. La blessure habituelle est une chute directement sur l’épaule. Les médecins parlent de disjonction de l’épaule, qui est différente d’une luxation.",
-            "Le **grade 1** est une entorse des ligaments sans changement de position. Le **grade 2** déchire les ligaments acromio-claviculaires et étire en partie le jeu suivant, les ligaments coraco-claviculaires, avec une petite bosse. Le **grade 3** déchire complètement les deux groupes, et il y a une bosse plus grande sur le dessus de l’épaule. Les grades 4 à 6 sont plus rares et plus graves.",
+            "L’**articulation acromioclaviculaire**, ou articulation AC, est l’endroit où la clavicule rencontre la pointe de l’épaule. La blessure habituelle est une chute directement sur l’épaule. Les médecins parlent de disjonction de l’épaule, qui est différente d’une luxation.",
+            "Le **grade 1** est une entorse des ligaments sans changement de position. Le **grade 2** déchire les ligaments acromioclaviculaires et étire en partie le jeu suivant, les ligaments coraco-claviculaires, avec une petite bosse. Le **grade 3** déchire complètement les deux groupes, et il y a une bosse plus grande sur le dessus de l’épaule. Les grades 4 à 6 sont plus rares et plus graves.",
             "La plupart des personnes retrouvent une bonne fonction sans chirurgie, même si la bosse persiste."
           ],
           "picture": "Une équerre de tablette qui se desserre du mur. D’abord un peu lâche, puis à moitié décrochée, puis la tablette tombe et l’équerre reste plantée.",
@@ -50,7 +50,7 @@
             "text": "Aucune, petite, grande : 1, 2, 3."
           },
           "onTheCouch": "Orientez toute blessure récente pour une évaluation. Plus tard, détendez le trapèze supérieur, le deltoïde et les pectoraux, et évitez toute pression directe sur l’articulation elle-même.",
-          "simpler": "L’articulation acromio-claviculaire est la bosse au sommet de l’épaule. Une chute dessus peut étirer ou déchirer ses ligaments. Plus la bosse est grosse, en général, plus la blessure est importante."
+          "simpler": "L’articulation acromioclaviculaire est la bosse au sommet de l’épaule. Une chute dessus peut étirer ou déchirer ses ligaments. Plus la bosse est grosse, en général, plus la blessure est importante."
         }
       ],
       "questions": [
@@ -78,14 +78,14 @@
         },
         {
           "id": "m33-q1-3",
-          "prompt": "Quelle description correspond à une blessure de l’articulation acromio-claviculaire de grade 3 ?",
+          "prompt": "Quelle description correspond à une blessure de l’articulation acromioclaviculaire de grade 3 ?",
           "options": [
             "Les deux groupes de ligaments sont déchirés et il y a une bosse plus grande",
-            "Les ligaments sont entorsés et rien n’a bougé",
+            "Les ligaments sont étirés et rien n’a bougé",
             "La tête de l’os est sortie de la cavité de l’épaule",
             "Le tendon du biceps est déchiré"
           ],
-          "explanation": "Au grade 3, les ligaments acromio-claviculaires et coraco-claviculaires sont tous deux complètement déchirés, si bien que la clavicule reste nettement surélevée. Une tête d’os sortie de sa cavité est une luxation."
+          "explanation": "Au grade 3, les ligaments acromioclaviculaires et coraco-claviculaires sont tous deux complètement déchirés, si bien que la clavicule reste nettement surélevée. Une tête d’os sortie de sa cavité est une luxation."
         },
         {
           "id": "m33-q1-4",
@@ -108,7 +108,7 @@
           "id": "m33-l2-tear",
           "heading": "Ce qui se rompt, et ce qu’on voit",
           "paragraphs": [
-            "Le biceps a deux tendons à l’épaule. Le **chef long** s’insère en haut de la cavité et traverse l’articulation. Le **chef court** s’insère sur l’apophyse coracoïde. C’est le chef long qui se rompt en général.",
+            "Le biceps a deux tendons à l’épaule. Le **chef long** s’insère en haut de la cavité et traverse l’articulation. Le **chef court** s’insère sur le processus coracoïde. C’est le chef long qui se rompt en général.",
             "Beaucoup de ruptures résultent d’une usure lente avec l’âge et d’un usage répété. D’autres surviennent brusquement, en soulevant une charge lourde ou en tombant sur un bras tendu.",
             "On peut entendre un claquement, ressentir une douleur vive au bras, voir des bleus, des crampes et une faiblesse. Le muscle peut se rassembler plus près du coude. Cette bosse s’appelle la **déformation de Popeye**. Le chef court tient en général bon, si bien que la plupart des personnes peuvent encore utiliser le bras."
           ],
@@ -124,7 +124,7 @@
           "id": "m33-l2-test",
           "heading": "Test de Ludington",
           "paragraphs": [
-            "Le **test de Ludington** compare les deux tendons du chef long. La personne joint les mains au-dessus de la tête, de sorte que les bras soient soutenus. Vous posez vos doigts sur l’avant de chaque haut de bras, sur les tendons du chef long.",
+            "Le **test de Ludington** compare les deux tendons du chef long. La personne joint les mains sur le dessus de la tête, de sorte que les bras soient soutenus. Vous posez vos doigts sur l’avant de chaque haut de bras, sur les tendons du chef long.",
             "Elle contracte puis relâche doucement les deux biceps ensemble. Si vous sentez le tendon se tendre d’un côté mais pas de l’autre, le chef long du côté silencieux est peut-être rompu.",
             "Il n’existe pas de bonnes recherches sur sa précision : considérez-le donc comme un indice. La bosse visible et le récit sont souvent plus clairs."
           ],
@@ -133,7 +133,7 @@
             "title": "Tête, mains, vibration",
             "text": "Mains sur la tête, contraction, et sentez les deux tendons vibrer."
           },
-          "onTheCouch": "Demandez d’abord, utilisez le bout des doigts légèrement, et ne testez jamais une blessure fraîche, contusionnée ou douloureuse. Orientez ce cas-là.",
+          "onTheCouch": "Demandez d’abord, utilisez le bout des doigts légèrement, et ne testez jamais une blessure récente, contusionnée ou douloureuse. Orientez ce cas-là.",
           "simpler": "Mains sur la tête, contractez les deux bras, et sentez les deux tendons. Si un côté ne se tend pas, le tendon peut être rompu."
         }
       ],
@@ -144,10 +144,10 @@
           "options": [
             "Le tendon du chef court",
             "Le tendon du chef long",
-            "Le tendon inséré sur l’apophyse coracoïde",
+            "Le tendon inséré sur le processus coracoïde",
             "Le ventre entier du muscle"
           ],
-          "explanation": "Le chef long traverse l’articulation de l’épaule, il est donc plus exposé. Le chef court, inséré sur l’apophyse coracoïde, se rompt rarement."
+          "explanation": "Le chef long traverse l’articulation de l’épaule, il est donc plus exposé. Le chef court, inséré sur le processus coracoïde, se rompt rarement."
         },
         {
           "id": "m33-q2-2",
@@ -158,7 +158,7 @@
             "Un bout de doigt plié",
             "Une bosse du haut du bras où le biceps est descendu vers le coude"
           ],
-          "explanation": "Lorsque le chef long se rompt, le muscle se rassemble plus bas dans le bras. Un coude gonflé à la pointe est une bursite olécrânienne, et une bosse au sommet de l’épaule est une lésion de l’articulation acromio-claviculaire."
+          "explanation": "Lorsque le chef long se rompt, le muscle se rassemble plus bas dans le bras. Un coude gonflé à la pointe est une bursite olécrânienne, et une bosse au sommet de l’épaule est une lésion de l’articulation acromioclaviculaire."
         },
         {
           "id": "m33-q2-3",
@@ -208,7 +208,7 @@
           "id": "m33-l3-olec",
           "heading": "Bursite olécrânienne",
           "paragraphs": [
-            "L’**olécrane** est la pointe osseuse du coude. Une fine bourse le recouvre. Un coup, ou le fait de s’appuyer longtemps dessus, peut la remplir de liquide. C’est la **bursite olécrânienne**.",
+            "L’**olécrâne** est la pointe osseuse du coude. Une fine bourse le recouvre. Un coup, ou le fait de s’appuyer longtemps dessus, peut la remplir de liquide. C’est la **bursite olécrânienne**.",
             "Le gonflement est souvent le premier signe, et il peut ressembler à un œuf mou sur la pointe du coude. La douleur suit lorsque la bourse se tend, surtout à la pression ou en pliant. La goutte et la polyarthrite rhumatoïde peuvent aussi la provoquer.",
             "Si elle est rouge, chaude et douloureuse, elle peut être infectée. L’infection peut gagner le sang et rendre quelqu’un très malade, elle nécessite donc des soins médicaux le jour même."
           ],
@@ -217,7 +217,7 @@
             "title": "Chaud, rouge, orienter",
             "text": "Un gonflement froid peut être vu par un médecin généraliste. Un gonflement chaud et rouge est urgent."
           },
-          "onTheCouch": "Ne massez jamais le gonflement et n’écrasez jamais. Vérifiez la chaleur, la rougeur et la peau lésée. Protégez le coude sur la table, et suggérez d’arrêter de s’y appuyer.",
+          "onTheCouch": "Ne massez ni ne pressez jamais le gonflement. Vérifiez la chaleur, la rougeur et la peau lésée. Protégez le coude sur la table, et suggérez d’arrêter de s’y appuyer.",
           "simpler": "Le coussinet de la pointe du coude gonfle. N’appuyez pas dessus. S’il est chaud et rouge, demandez une aide médicale le jour même."
         }
       ],
@@ -278,7 +278,7 @@
           "paragraphs": [
             "Les muscles sont regroupés dans des loges entourées d’un fascia résistant qui s’étire à peine. Si la pression monte à l’intérieur, la circulation sanguine baisse. C’est le **syndrome des loges**. Il est plus fréquent à la jambe, mais l’avant-bras peut aussi être touché.",
             "La forme **chronique** survient à l’effort et disparaît au repos. Votre cours décrit un avant-bras « gonflé » chez les personnes qui serrent fort pendant de longues périodes, avec un tissu tendu et ferme, et parfois des doigts engourdis.",
-            "La forme **aiguë** suit une blessure, ou un bandage ou un plâtre trop serré. La douleur est bien plus forte qu’on ne l’attendrait, et pire encore lorsque le muscle est étiré. C’est une urgence : $1 le numéro d’urgence de votre pays ou rendez-vous aux urgences."
+            "La forme **aiguë** suit une blessure, ou un bandage ou un plâtre trop serré. La douleur est bien plus forte qu’on ne l’attendrait, et pire encore lorsque le muscle est étiré. C’est une urgence : appelez le numéro d’urgence de votre pays ou rendez-vous aux urgences."
           ],
           "picture": "Un boudin qui gonfle à l’intérieur d’une peau qui ne se détend pas.",
           "memoryAid": {
@@ -286,14 +286,14 @@
             "text": "Si la douleur est bien plus grande que la blessure, demandez de l’aide maintenant."
           },
           "onTheCouch": "Ne massez jamais un membre très tendu et très douloureux. Pour la forme liée à l’effort, suggérez un médecin généraliste, et souvenez-vous de vos propres avant-bras : les thérapeutes serrent pour gagner leur vie.",
-          "simpler": "Un gonflement dans un espace serré coupe la circulation. Si cela survient brusquement avec une douleur terrible, $1 le numéro d’urgence de votre pays. Si cela n’arrive qu’à l’effort, consultez un médecin généraliste."
+          "simpler": "Un gonflement dans un espace serré coupe la circulation. Si cela survient brusquement avec une douleur terrible, appelez le numéro d’urgence de votre pays. Si cela n’arrive qu’à l’effort, consultez un médecin généraliste."
         },
         {
           "id": "m33-l4-fingers",
           "heading": "Blessures des doigts",
           "paragraphs": [
-            "Un **doigt entorsé** est douloureux, gonflé, ecchymosé, et difficile à bouger ou à serrer. Une douleur vive soudaine avec un craquement peut signifier un **doigt cassé**. Ne cherchez pas à savoir lequel c’est en tirant dessus. $1 votre ligne locale de conseil santé non urgent si une fracture est possible.",
-            "Dans le **doigt en marteau**, un coup sur le bout du doigt déchire le tendon qui le redresse. Le bout pend, et la personne peut le relever avec l’autre main, mais pas toute seule. Il nécessite une attelle, idéalement un traitement dans la semaine. Sans cela, le doigt peut rester raide ou déformé.",
+            "Un doigt atteint d’une **entorse** est douloureux, gonflé, ecchymosé, et difficile à bouger ou à serrer. Une douleur vive soudaine avec un craquement peut signifier un **doigt fracturé**. Ne cherchez pas à savoir lequel c’est en tirant dessus. Appelez votre ligne locale de conseil santé non urgent si une fracture est possible.",
+            "Dans le **doigt en maillet**, un coup sur le bout du doigt déchire le tendon qui le redresse. Le bout pend, et la personne peut le relever avec l’autre main, mais pas toute seule. Il nécessite une attelle, idéalement un traitement dans la semaine. Sans cela, le doigt peut rester raide ou déformé.",
             "Pour une entorse simple, les premiers soins sont le repos, une poche de glace enveloppée pendant 20 minutes au plus, et le retrait des bagues. Après quelques jours, un mouvement doux aide à éviter la raideur."
           ],
           "picture": "Une marionnette dont le fil du haut a été coupé. Le bout du doigt hoche la tête et ne se relève pas.",
@@ -301,8 +301,8 @@
             "title": "Bagues retirées, bout levé ?",
             "text": "Retirez les bagues tôt. Puis demandez : le bout peut-il se relever tout seul ?"
           },
-          "onTheCouch": "Ne massez pas et ne tirez pas sur un doigt fraîchement blessé. Un bout de doigt qui pend, ou un doigt qui pointe dans le mauvais sens, va vers un professionnel de santé, même si cela paraît petit.",
-          "simpler": "Un doigt peut être entorsé, cassé, ou avoir un tendon rompu. Un bout de doigt qui pend a besoin d’une attelle rapidement. En cas de doute, faites-le vérifier."
+          "onTheCouch": "Ne massez pas et ne tirez pas sur un doigt blessé récemment. Un bout de doigt qui pend, ou un doigt qui pointe dans le mauvais sens, va vers un professionnel de santé, même si cela paraît petit.",
+          "simpler": "Un doigt peut avoir une entorse, une fracture ou un tendon rompu. Un bout de doigt qui pend a besoin d’une attelle rapidement. En cas de doute, faites-le vérifier."
         }
       ],
       "questions": [
@@ -330,7 +330,7 @@
         },
         {
           "id": "m33-q4-3",
-          "prompt": "Qu’est-ce que le doigt en marteau ?",
+          "prompt": "Qu’est-ce que le doigt en maillet ?",
           "options": [
             "Une déchirure du tendon qui redresse le bout du doigt",
             "Un kyste dans la paume",

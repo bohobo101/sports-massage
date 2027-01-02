@@ -26,7 +26,7 @@
           "paragraphs": [
             "Le massage apparaît dans de très anciens documents d’Égypte, de Chine, d’Inde, de Grèce et de Rome. La Chine avait un département officiel de massage en 581 de notre ère. Le médecin grec **Galien** en a aussi parlé.",
             "En Suède, **Pehr Henrik Ling** (1776 à 1839) enseignait la gymnastique médicale. De nombreux livres le présentent comme le père du massage suédois, et votre cahier peut le faire aussi. Les historiens disent aujourd’hui que c’est une erreur.",
-            "Le praticien néerlandais **Johann Georg Mezger** a donné en 1868 les noms français : effleurage, pétrissage, friction, tapotement et vibration."
+            "Le praticien néerlandais **Johann Georg Mezger** a utilisé en 1868 les noms français : effleurage, pétrissage, friction, tapotement et vibration."
           ],
           "picture": "Un relais. L’Égypte, la Chine, l’Inde, la Grèce et Rome se passent le témoin avant qu’il n’atteigne les salles et les cabinets d’Europe.",
           "memoryAid": {
@@ -100,10 +100,10 @@
           "picture": "Trois listes de lecture sur un même téléphone : lente, classique et entraînement. Le haut-parleur est le même, mais l’ambiance change.",
           "memoryAid": {
             "title": "Globale, classique, objectif",
-            "text": "Le holistique prend la personne entière. Le suédois donne les gestes classiques. Le sportif a un objectif."
+            "text": "Le massage holistique prend la personne entière. Le suédois donne les gestes classiques. Le sportif a un objectif."
           },
           "onTheCouch": "Demandez : « Aujourd’hui, est-ce plutôt pour vous détendre, ou pour corriger quelque chose ? » La réponse vous indique quel style doit prendre la tête.",
-          "simpler": "Le holistique est lent et apaisant. Le suédois utilise les cinq gestes classiques. Le massage sportif répond à un problème ou à un objectif."
+          "simpler": "Le massage holistique est lent et apaisant. Le suédois utilise les cinq gestes classiques. Le massage sportif répond à un problème ou à un objectif."
         },
         {
           "id": "m38-l2-energy",
@@ -149,7 +149,7 @@
           "prompt": "Un client croit que le massage débloque l’énergie. Quelle est une bonne réponse ?",
           "options": [
             "Respecter son point de vue, et décrire ce que le massage peut raisonnablement faire",
-            "Se moquer gentiment",
+            "En rire",
             "Promettre de la débloquer contre un supplément",
             "Dire que c’est médicalement prouvé"
           ],
@@ -193,7 +193,7 @@
           "heading": "Travailler avec d’autres aides",
           "paragraphs": [
             "Le massage se place à côté des autres soins. Il ne les remplace pas. Votre cahier répartit les options entre soins médicaux, thérapies physiques comme la kinésithérapie, thérapies de la parole, et autres thérapies complémentaires.",
-            "Vers qui orienter : le médecin généraliste ou votre ligne locale de conseil santé non urgent pour des symptômes, un kinésithérapeute pour une blessure, une diététicienne pour l’alimentation, un coach sportif pour la forme, un psychologue ou un conseiller pour la détresse.",
+            "Vers qui orienter : le médecin généraliste ou votre ligne locale de conseil santé non urgent pour des symptômes, un kinésithérapeute pour une blessure, un professionnel de la diététique pour l’alimentation, un coach sportif pour la forme, un psychologue ou un conseiller pour la détresse.",
             "Ne dites jamais à un client d’arrêter un médicament ou de manquer un rendez-vous. Ne laissez pas le massage retarder une visite chez le médecin.",
             "Demandez l’autorisation du client avant de contacter qui que ce soit d’autre à son sujet."
           ],
@@ -233,7 +233,7 @@
           "id": "m38-q3-3",
           "prompt": "Un client veut de l’aide pour son alimentation en vue d’un marathon. Que faut-il faire ?",
           "options": [
-            "Suggérer une diététicienne",
+            "Suggérer un professionnel de la diététique",
             "Lui rédiger un plan de repas complet",
             "Lui dire d’arrêter les glucides",
             "Dire que l’alimentation n’a rien à voir avec le sport"
@@ -331,7 +331,7 @@
           "id": "m38-q4-4",
           "prompt": "Dans l’étude des thérapeutes expérimentés, lequel fait partie des quatre facteurs de réussite ?",
           "options": [
-            "Le divan le plus cher",
+            "La table la plus chère",
             "Travailler seul, sans contact avec d’autres",
             "De bonnes relations avec les clients",
             "Utiliser la pression la plus forte"
@@ -399,7 +399,7 @@
           "options": [
             "Vous pencher par-dessus le client",
             "Étirer vos bras le plus loin possible",
-            "Passer ce côté",
+            "Ignorer ce côté",
             "Faire le tour jusqu’à ce côté"
           ],
           "explanation": "Se pencher par-dessus vous oblige à plier et tordre le corps, ce qui sollicite votre dos. Les recherches en ergonomie conseillent de l’éviter."
@@ -437,7 +437,7 @@
           "heading": "Quand personne d’autre n’est là",
           "paragraphs": [
             "Vous êtes un **travailleur isolé** si vous travaillez sans quelqu’un à proximité. Les déplacements à domicile, une salle de soins chez soi et les consultations tardives comptent tous.",
-            "Travailler seul est légal et fréquent. Les risques sont les mêmes pour tout le monde, mais il n’y a personne pour vous aider si quelque chose tourne mal.",
+            "Travailler seul est légal et fréquent. Les risques sont les mêmes que pour n’importe qui, mais il n’y a personne pour vous aider si quelque chose tourne mal.",
             "Les recommandations de la HSE demandent de réfléchir à la violence, à la maladie ou à un accident, et à leur effet sur le bien-être mental."
           ],
           "picture": "Marcher seul sur un sentier de montagne. C’est très bien, à condition que quelqu’un connaisse votre itinéraire et l’heure de votre retour.",
@@ -445,7 +445,7 @@
             "title": "Qui, où, quand on rentre",
             "text": "Quelqu’un doit toujours connaître ces trois choses."
           },
-          "onTheCouch": "Envoyez à une amie l’adresse et l’heure de fin avant un déplacement à domicile, et convenez de ce qu’elle fait si vous ne donnez pas de nouvelles après.",
+          "onTheCouch": "Envoyez à un proche l’adresse et l’heure de fin avant un déplacement à domicile, et convenez de ce que cette personne fera si vous ne donnez pas de nouvelles après.",
           "simpler": "Travailler seul est très bien si quelqu’un sait où vous êtes et quand vous finirez."
         },
         {
@@ -455,7 +455,7 @@
             "Avant : notez le nom complet du client, son numéro de téléphone et son adresse. Parlez aux nouveaux clients au téléphone. Écrivez dans votre annonce que le massage est professionnel et non sexuel, si vous le jugez utile.",
             "Pendant : gardez votre téléphone chargé et à portée de main, et sachez par où sortir. Asseyez-vous plus près de la porte que le client.",
             "Après : contactez votre binôme. Des applications font ce suivi à votre place.",
-            "Vous pouvez mettre fin à toute séance. Si quelqu’un a un comportement sexuel ou menaçant, arrêtez, quittez la pièce, et $1 le numéro d’urgence de votre pays si vous êtes en danger. Notez-le et signalez-le.",
+            "Vous pouvez mettre fin à toute séance. Si quelqu’un a un comportement sexuel ou menaçant, arrêtez, quittez la pièce, et appelez le numéro d’urgence de votre pays si vous êtes en danger. Notez-le et signalez-le.",
             "Si un accompagnant rassurerait l’un de vous deux, proposez-en un."
           ],
           "picture": "Un plongeur avec son binôme sur le bateau. Le binôme compte les minutes.",
@@ -473,7 +473,7 @@
           "prompt": "Lequel de ces cas fait de vous un travailleur isolé ?",
           "options": [
             "Travailler à côté d’un autre thérapeute dans un cabinet",
-            "Recevoir un client à son domicile sans collègue présent",
+            "Se rendre seul chez un client sans collègue présent",
             "Enseigner dans une salle de classe pleine",
             "Partager un bureau d’accueil"
           ],
@@ -486,7 +486,7 @@
             "Éteindre votre téléphone pour ne pas le déranger",
             "Laisser vos clés de voiture à la maison",
             "Accepter de rester aussi longtemps qu’il le souhaite",
-            "Indiquer à quelqu’un l’adresse et l’heure de votre fin"
+            "Indiquer à quelqu’un l’adresse et l’heure à laquelle vous finirez"
           ],
           "explanation": "Si quelque chose tourne mal, quelqu’un s’en apercevra et saura où vous êtes. Votre téléphone doit rester allumé et à portée de main."
         },
@@ -495,11 +495,11 @@
           "prompt": "Un client fait une remarque sexuelle et ne s’arrête pas. Que faites-vous ?",
           "options": [
             "Mettre fin à la séance et quitter la pièce",
-            "Continuer calmement pour éviter de l’ennuyer",
+            "Continuer calmement pour éviter un conflit",
             "Travailler plus vite pour finir",
             "Rire et changer de sujet à chaque fois"
           ],
-          "explanation": "Vous pouvez mettre fin à toute séance à tout moment, pour votre sécurité. Ensuite, notez-le et signalez-le, et $1 le numéro d’urgence de votre pays si vous êtes en danger."
+          "explanation": "Vous pouvez mettre fin à toute séance à tout moment, pour votre sécurité. Ensuite, notez-le et signalez-le, et appelez le numéro d’urgence de votre pays si vous êtes en danger."
         },
         {
           "id": "m38-q6-4",

@@ -27,7 +27,7 @@
           "heading": "Si vous embauchez quelqu’un",
           "paragraphs": [
             "Le jour où vous employez quelqu’un, d’autres règles s’appliquent.",
-            "**Assurance responsabilité civile employeur** d’au moins 5 millions de livres, sinon vous pouvez être amendé jusqu’à 2 500 livres par jour sans assurance.",
+            "**Assurance responsabilité civile employeur** d’au moins 5 millions de livres, sinon vous risquez une amende pouvant aller jusqu’à 2 500 livres par jour sans assurance.",
             "L’**affiche de la loi sur la santé et la sécurité** au mur, ou la brochure remise à chaque salarié.",
             "Une politique écrite de santé et de sécurité, et des évaluations des risques écrites, dès que vous avez **cinq salariés ou plus**.",
             "Des locaux à une température raisonnable, en général d’au moins 16 °C pour un travail en intérieur. Les clients déshabillés ont besoin d’une température plus élevée.",
@@ -100,14 +100,14 @@
             "Un **danger** est tout ce qui peut causer un dommage. Un **risque** est la probabilité de ce dommage, et sa gravité.",
             "De l’huile sur le sol est un danger. Une personne qui glisse dessus et se casse la hanche, c’est le risque.",
             "Les cinq étapes de la HSE : **identifier** les dangers, **évaluer** les risques, les **maîtriser**, **consigner** vos constats, et **réexaminer** les mesures.",
-            "Pensez aux personnes qui demandent davantage d’attention : enfants, personnes âgées, femmes enceintes et personnes handicapées."
+            "Pensez aux personnes qui demandent davantage d’attention : enfants, personnes âgées, personnes enceintes et personnes handicapées."
           ],
           "picture": "Un requin dans la mer est un danger. Nager à côté de lui est un risque. Le regarder depuis la plage n’en est pas vraiment un.",
           "memoryAid": {
-            "title": "Cinq étapes, dans l’ordre",
+            "title": "Ici, Éviter Maintes Chutes Rassure",
             "text": "Identifier, Évaluer, Maîtriser, Consigner, Réexaminer."
           },
-          "onTheCouch": "Traversez votre salle comme si vous étiez cliente : porte, sol, table, câbles, bougies, huiles. Cette traversée est la première étape.",
+          "onTheCouch": "Traversez votre salle comme le ferait un client : porte, sol, table, câbles, bougies, huiles. Cette traversée est la première étape.",
           "simpler": "Un danger est quelque chose qui peut vous blesser. Le risque est la probabilité que cela arrive. Repérez-le, jugez-le, corrigez-le, notez-le, puis vérifiez à nouveau."
         },
         {
@@ -160,7 +160,7 @@
             "Porter des gants",
             "Dire aux gens de faire attention"
           ],
-          "explanation": "Éliminer vient en premier, car il ne reste rien qui puisse mal tourner. Les panneaux, les gants et les rappels dépendent de ce que les gens font correctement à chaque fois."
+          "explanation": "Éliminer vient en premier, car il ne reste rien qui puisse mal tourner. Les panneaux, les gants et les rappels ne fonctionnent que si les gens font ce qu’il faut à chaque fois."
         },
         {
           "id": "m39-q2-4",
@@ -186,7 +186,7 @@
             "Les employeurs doivent disposer de secours adaptés. Pour un petit lieu à faible risque, cela peut être une trousse de secours bien garnie et une **personne désignée** qui s’en occupe et appelle à l’aide.",
             "Si vous travaillez seul, gardez une trousse, connaissez l’adresse à donner au numéro d’urgence de votre pays, et suivez une formation aux premiers secours. Beaucoup d’organismes professionnels l’exigent.",
             "Consignez chaque accident dans un **registre des accidents** : qui, quoi, quand, où, et ce que vous avez fait.",
-            "Les accidents graves doivent être déclarés au titre du **RIDDOR**. Cela couvre les décès, les blessures spécifiées comme la plupart des fractures (pas celles des doigts, des pouces ou des orteils), et une personne extérieure hospitalisée pour un soin à cause du travail.",
+            "Les accidents graves doivent être déclarés au titre du **RIDDOR**. Cela couvre les décès, les blessures spécifiées comme la plupart des fractures (pas celles des doigts, des pouces ou des orteils), et une personne extérieure emmenée à l’hôpital pour y être soignée à cause du travail.",
             "La déclaration doit parvenir dans un délai de **10 jours**. Si un salarié ne peut pas faire son travail habituel pendant **plus de sept jours**, le délai est de **15 jours**."
           ],
           "picture": "Trois boîtes sur une étagère : une verte pour les pansements, un carnet pour les notes, et un téléphone rouge pour les cas graves.",
@@ -224,7 +224,7 @@
             "Dans l’année",
             "Il n’est pas nécessaire de déclarer"
           ],
-          "explanation": "Une personne extérieure hospitalisée à la suite d’un accident du travail doit être déclarée, et la déclaration doit parvenir dans les 10 jours. Le délai de 15 jours s’applique lorsqu’un salarié est absent plus de sept jours."
+          "explanation": "Une personne extérieure emmenée à l’hôpital à la suite d’un accident lié au travail doit être déclarée, et la déclaration doit parvenir dans les 10 jours. Le délai de 15 jours s’applique lorsqu’un salarié est absent plus de sept jours."
         },
         {
           "id": "m39-q3-2",
@@ -278,7 +278,7 @@
           ],
           "picture": "Quatre parapluies pour quatre sortes de pluie : les soins, les chutes, les produits et le personnel.",
           "memoryAid": {
-            "title": "Quatre assurances, quatre risques",
+            "title": "Fais Peu de Paperasse Ennuyeuse",
             "text": "Faute professionnelle, Public, Produits, Employeurs."
           },
           "onTheCouch": "Photographiez vos certificats et gardez-les sur votre téléphone. Les lieux et les événements les demandent à court préavis.",
@@ -304,7 +304,7 @@
           "id": "m39-l4-equality",
           "heading": "Traiter chacun équitablement",
           "paragraphs": [
-            "L’**Equality Act 2010** protège neuf caractéristiques : l’âge, le handicap, le changement de genre, le mariage et le partenariat civil, la grossesse et la maternité, la race, la religion ou les convictions, le sexe, et l’orientation sexuelle.",
+            "L’**Equality Act 2010** protège neuf caractéristiques : l’âge, le handicap, la réassignation de genre, le mariage et le partenariat civil, la grossesse et la maternité, la race, la religion ou les convictions, le sexe, et l’orientation sexuelle.",
             "Vous ne devez pas refuser un client ni le traiter moins bien pour l’une de ces raisons. Vous devez aussi prévoir des **aménagements raisonnables** pour les personnes handicapées, comme une table plus basse ou un formulaire en gros caractères.",
             "Vous pouvez tout de même refuser pour une raison de sécurité, comme une contre-indication, ou à cause d’un comportement. Dites pourquoi, et consignez-le.",
             "Votre cahier note que la loi comporte quelques exceptions. Elles sont étroites, donc vérifiez auprès de votre organisme professionnel avant de vous en prévaloir, par exemple pour un service réservé à un seul sexe."
@@ -334,10 +334,10 @@
           "id": "m39-q4-2",
           "prompt": "Quelle raison de refuser un client est acceptable ?",
           "options": [
-            "Elle a 70 ans",
-            "Elle utilise un fauteuil roulant",
-            "Elle est homosexuelle",
-            "Elle a de la fièvre"
+            "La personne a 70 ans",
+            "La personne utilise un fauteuil roulant",
+            "La personne est homosexuelle",
+            "La personne a de la fièvre"
           ],
           "explanation": "La fièvre est une raison de sécurité et s’applique à toute personne. Les autres sont protégées par l’Equality Act, et un refus pour ces motifs serait une discrimination."
         },
@@ -357,7 +357,7 @@
           "prompt": "Lequel est un aménagement raisonnable ?",
           "options": [
             "Facturer plus cher aux clients handicapés",
-            "Demander à une cliente handicapée d’aller ailleurs",
+            "Demander à un client handicapé d’aller ailleurs",
             "Abaisser la table pour quelqu’un qui a du mal à y monter",
             "Soigner une personne sur le sol sans lui demander"
           ],
@@ -375,15 +375,15 @@
           "paragraphs": [
             "Un **agent pathogène** est un organisme minuscule qui peut causer une maladie. La plupart des microbes sont inoffensifs ou utiles.",
             "**Bactéries** : des cellules isolées. L’impétigo en est un exemple.",
-            "**Virus** : beaucoup plus petits, et ils ont besoin de cellules vivantes pour se multiplier. Le rhume, les verrues et les boutons de fièvre en sont des exemples.",
-            "**Champignons** : le pied d’athlète et la teigne. La teigne n’est pas un ver.",
+            "**Virus** : beaucoup plus petits, et ils ont besoin de cellules vivantes pour se multiplier. Le rhume, les verrues et l’herpès labial en sont des exemples.",
+            "**Champignons** : le pied d’athlète et la dermatophytose (teigne). La teigne n’est pas un ver.",
             "**Parasites** : ils vivent sur ou dans un autre organisme. Les acariens de la gale en sont un exemple.",
             "Dans votre salle, ils se transmettent par les mains, les serviettes, les housses de repose-visage, les gouttelettes et les pots de crème ouverts. Brisez la chaîne en vous lavant les mains, en utilisant du linge propre pour chaque client, et en restant chez vous quand vous êtes malade. Après une diarrhée ou des vomissements, attendez au moins deux jours après le dernier épisode."
           ],
           "picture": "Quatre invités non conviés à une fête. Ils sont tous entrés par les mains de quelqu’un.",
           "memoryAid": {
-            "title": "Bactéries, virus, champignons, parasites",
-            "text": "Quatre groupes à retenir, dans l’ordre."
+            "title": "Bien Vérifier Chaque Plaie",
+            "text": "Bactéries, Virus, Champignons, Parasites."
           },
           "onTheCouch": "Utilisez une spatule ou une pompe pour les crèmes. Tremper les doigts dans le pot partage des microbes avec chaque client suivant.",
           "simpler": "Les microbes peuvent être des bactéries, des virus, des champignons ou de minuscules organismes. Ils se transmettent par les mains et les serviettes. Lavez et changez tout entre deux personnes."
@@ -398,7 +398,7 @@
             "La **stérilisation** tue tout, y compris les spores résistantes. Les instruments médicaux en ont besoin, souvent avec de la vapeur sous pression dans un **autoclave**. Votre cahier cite aussi les billes de verre chaudes et les armoires UV, que vous pouvez rencontrer dans les salons de beauté.",
             "Le massage touche une peau intacte, donc un lavage et une désinfection soigneux suffisent en général. Laissez le désinfectant agir pendant le temps indiqué sur l’étiquette."
           ],
-          "picture": "Ranger après une fête : essuyer le renversé, vaporiser la table, ou brûler la maison. Le dernier détruit tout, mais il est rarement nécessaire.",
+          "picture": "Ranger après une fête : essuyer ce qui a coulé, vaporiser la table, ou brûler la maison. Le dernier détruit tout, mais il est rarement nécessaire.",
           "memoryAid": {
             "title": "Nettoyer, puis tuer la plupart, puis tout tuer",
             "text": "Nettoyer, désinfecter, stériliser, par force croissante."

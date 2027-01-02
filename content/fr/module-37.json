@@ -12,7 +12,7 @@
             "Glandes à connaître : l’**hypophyse** et la **pinéale**, dans la tête ; la **thyroïde** et les **parathyroïdes**, dans le cou ; les **surrénales**, au-dessus des reins ; le **pancréas** ; et les ovaires ou les testicules.",
             "Avec le système nerveux, les hormones maintiennent le milieu intérieur du corps stable. Cet équilibre s’appelle l’**homéostasie**."
           ],
-          "picture": "Le système nerveux est un appel téléphonique. Le système endocrinien est une lettre envoyée par la poste : plus lent, et elle atteint de nombreuses adresses.",
+          "picture": "Le système nerveux est un appel téléphonique. Le système endocrinien est une lettre envoyée par la poste : plus lente, et elle atteint de nombreuses adresses.",
           "memoryAid": {
             "title": "Les nerfs téléphonent, les hormones envoient une lettre",
             "text": "Rapide et précis, ou lent et large."
@@ -109,14 +109,14 @@
           "heading": "Dans quel sens masser",
           "paragraphs": [
             "Le gros intestin dessine un cadre autour du ventre. Il monte du côté droit du client (**côlon ascendant**), traverse sous les côtes (**côlon transverse**), puis descend du côté gauche (**côlon descendant**).",
-            "Les gestes sur le ventre suivent donc le même trajet. Vu depuis le pied de la table, en regardant le client, c’est dans le **sens horaire**.",
+            "Les gestes sur le ventre suivent donc le même trajet. Vu de dessus, en regardant le client, c’est dans le **sens horaire**.",
             "Il existe un certain appui de la recherche. Une carte des revues de recherche indique que le massage du ventre a amélioré les scores de constipation et la qualité de vie, bien que la preuve reste limitée.",
             "Ne massez pas le ventre en cas de douleur inexpliquée, de masse, de chirurgie récente ou d’occlusion possible."
           ],
           "picture": "Un cadre de tableau dont le bord du bas manque. Partez du coin inférieur droit du client, et tournez comme une horloge.",
           "memoryAid": {
             "title": "Monter à droite, traverser, descendre à gauche",
-            "text": "Sens horaire, vu depuis le pied de la table."
+            "text": "Sens horaire, vu de dessus."
           },
           "onTheCouch": "Utilisez une main à plat, chaude et lente, et demandez au client de plier les genoux sur un coussin d’appui pour que le ventre se détende.",
           "simpler": "Le gros intestin monte à droite, traverse, et descend à gauche. Massez le ventre dans le même sens, dans le sens horaire."
@@ -193,9 +193,9 @@
           "id": "m37-l3-protect",
           "heading": "Où ils se trouvent, et pourquoi on y va doucement",
           "paragraphs": [
-            "Les reins sont situés de chaque côté de la colonne, à l’arrière de l’abdomen, environ de la douzième vertèbre dorsale à la troisième lombaire. Le rein droit est un peu plus bas à cause du foie. Les côtes inférieures ne recouvrent que la partie haute.",
-            "Soyez donc léger dans le creux entre la dernière côte et l’os iliaque. Une percussion forte, comme des coups de poing ou de tranche, n’a pas sa place là.",
-            "Une **infection rénale** peut ressembler à une douleur de dos. Les indices sont une douleur sur le côté ou le bas du dos avec une forte fièvre, des nausées, ou des changements dans les mictions. Ne massez pas. Le client a besoin d’une aide médicale rapidement."
+            "Les reins sont situés de chaque côté de la colonne, à l’arrière de l’abdomen, environ de la douzième vertèbre thoracique à la troisième lombaire. Le rein droit est un peu plus bas à cause du foie. Les côtes inférieures ne recouvrent que la partie haute.",
+            "Ayez donc la main légère dans le creux entre la dernière côte et l’os iliaque. Une percussion forte, comme les percussions avec les poings ou les hachures, n’a pas sa place là.",
+            "Une **infection rénale** peut ressembler à une douleur de dos. Les indices sont une douleur sur le côté ou le bas du dos avec de la fièvre, des nausées, ou des changements dans les mictions. Ne massez pas. Le client a besoin d’une aide médicale rapidement."
           ],
           "picture": "Deux poings rentrés sous le bas des dernières côtes, avec leur moitié inférieure qui dépasse.",
           "memoryAid": {
@@ -276,7 +276,7 @@
         },
         {
           "id": "m37-l4-pregnancy",
-          "heading": "Clientes enceintes",
+          "heading": "Personnes enceintes",
           "paragraphs": [
             "Pendant la grossesse, les ligaments se ramollissent et s’étirent, ce qui peut solliciter le bas du dos et le bassin. Les douleurs de dos sont très fréquentes, et le NHS cite le massage parmi ce qui peut aider.",
             "Cela nécessite tout de même des précautions. Votre cahier conseille une prudence accrue pendant les 16 premières semaines, d’éviter le ventre et le bas du dos, et d’obtenir l’accord d’un médecin généraliste en cas de problèmes antérieurs.",
@@ -285,8 +285,8 @@
           ],
           "picture": "Une tente dont les cordes de haubanage ont été desserrées. Elle tient toujours debout, mais les mâts subissent davantage de contrainte.",
           "memoryAid": {
-            "title": "Formé, assuré, allongée sur le côté",
-            "text": "Trois vérifications avant de traiter une cliente enceinte."
+            "title": "Formation, assurance, position sur le côté",
+            "text": "Trois vérifications avant de traiter une personne enceinte."
           },
           "onTheCouch": "Posez la question à tout le monde, et pas seulement aux personnes qui paraissent enceintes. Certaines n’en ont encore parlé à personne, et d’autres peuvent trouver la question difficile : expliquez donc pourquoi vous la posez.",
           "simpler": "La grossesse assouplit les ligaments, si bien que le dos fait mal. Le massage peut aider, mais il faut une formation et une assurance supplémentaires avant de le pratiquer."
@@ -306,7 +306,7 @@
         },
         {
           "id": "m37-q4-2",
-          "prompt": "Vous venez d’obtenir votre diplôme en massage sportif, et une cliente enceinte souhaite un soin. Que faut-il faire ?",
+          "prompt": "Vous venez d’obtenir votre diplôme en massage sportif, et une personne enceinte souhaite un soin. Que faut-il faire ?",
           "options": [
             "La traiter exactement comme d’habitude",
             "Ne faire que du travail profond sur le ventre",
@@ -330,7 +330,7 @@
           "id": "m37-q4-4",
           "prompt": "Qui devez-vous interroger sur la grossesse ou les règles, si votre formulaire les mentionne ?",
           "options": [
-            "Seulement les personnes qui paraissent femmes",
+            "Seulement les personnes qui ont l’air de femmes",
             "Seulement les personnes de plus de 30 ans",
             "Tout le monde, avec une raison de poser la question",
             "Personne, on devine"
@@ -356,7 +356,7 @@
           ],
           "picture": "Une lampe de poche dans une pièce sombre. Certains coins sont bien éclairés, d’autres faiblement, et certains pas encore.",
           "memoryAid": {
-            "title": "Humeur, mouvement, courbatures",
+            "title": "Moral, mouvement, muscles moins douloureux",
             "text": "Trois M, avec le meilleur appui."
           },
           "onTheCouch": "Dites : « Beaucoup de personnes se sentent plus souples et plus détendues, et cela peut apaiser les courbatures un moment. » C’est vrai, et cela reste engageant.",
@@ -373,12 +373,12 @@
             "**« Il renforce l’immunité » ou « il fortifie le cœur ».** Pas assez de preuves pour les affirmer à un client.",
             "Si un examen demande l’effet classique du manuel, comme un retour plus rapide du sang vers le cœur, donnez la réponse du manuel. Avec les clients, restez sur ce qui est démontré."
           ],
-          "picture": "Deux chapeaux sur une patère : un chapeau d’examen et un chapeau de cliente. Ils sont tous les deux à vous, et vous savez lequel porter.",
+          "picture": "Deux chapeaux sur une patère : un chapeau d’examen et un chapeau de client. Ils sont tous les deux à vous, et vous savez lequel porter.",
           "memoryAid": {
             "title": "Chapeau d’examen, chapeau de client",
             "text": "Apprenez la liste pour le test. Ne promettez que la partie prouvée."
           },
-          "onTheCouch": "Si un client dit « cela a éliminé toutes les toxines », vous pouvez répondre : « Je suis content que vous alliez mieux. Il est plus probable que vos muscles et vos nerfs se soient apaisés. »",
+          "onTheCouch": "Si un client dit « cela a éliminé toutes les toxines », vous pouvez répondre : « Je me réjouis que vous alliez mieux. Il est plus probable que vos muscles et vos nerfs se soient apaisés. »",
           "simpler": "Certaines choses dites sur le massage ne sont pas prouvées, comme éliminer les toxines ou l’acide lactique. Ne les promettez pas."
         }
       ],

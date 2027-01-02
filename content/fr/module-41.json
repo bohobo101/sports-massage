@@ -14,15 +14,15 @@
             "**Grasse** : brillante, pores plus grands, boutons. Les **glandes sébacées** produisent plus d’huile. Utilisez une huile légère, un gel ou une poudre, et évitez les boutons.",
             "**Mixte** : grasse au centre du visage (la **zone T**), plus sèche ailleurs.",
             "**Sensible** : picote, rougit ou démange facilement. Utilisez des produits simples, sans parfum, et faites un test cutané.",
-            "**Mature** : plus fine, plus sèche et moins souple, avec une quantité plus faible d’acide hyaluronique, qui retient l’eau, selon votre cahier. Elle se marque et se déchire plus facilement, donc utilisez plus de glissement et moins de friction."
+            "**Mature** : plus fine, plus sèche et moins souple, avec une quantité plus faible d’acide hyaluronique, qui retient l’eau, selon votre cahier. Elle fait des bleus et se déchire plus facilement, donc utilisez plus de glissement, sans tirer sur la peau."
           ],
           "picture": "Des fruits dans un bol : un raisin charnu, un abricot sec, une pomme brillante, et une pêche qui marque quand on appuie.",
           "memoryAid": {
             "title": "Nourrir le sec, ménager le brillant",
             "text": "Des produits riches pour la peau sèche, légers pour la peau grasse."
           },
-          "onTheCouch": "Sentez l’avant-bras avant de choisir. Si votre main accroche, ajoutez du glissement.",
-          "simpler": "La peau sèche a besoin d’une huile plus riche. La peau grasse en a besoin de moins. La peau mature est fine, alors soyez doux."
+          "onTheCouch": "Touchez l’avant-bras avant de choisir. Si votre main accroche, ajoutez du glissement.",
+          "simpler": "La peau sèche a besoin d’une huile plus riche. La peau grasse en a besoin de moins. La peau mature est fine, alors allez-y doucement."
         },
         {
           "id": "m41-l1-colour",
@@ -35,10 +35,10 @@
           "picture": "Un stylo rouge sur du papier blanc, puis sur du papier brun. C’est la même encre, mais elle ne paraît pas la même.",
           "memoryAid": {
             "title": "Ne regardez pas seulement, touchez",
-            "text": "La chaleur, le gonflement et la douleur se voient sur toutes les couleurs de peau."
+            "text": "La chaleur, le gonflement et la douleur existent sur toutes les couleurs de peau."
           },
           "onTheCouch": "Utilisez le dos de votre main pour comparer la température des deux mollets de chaque client.",
-          "simpler": "La couleur de peau dépend de la mélanine. La rougeur peut être difficile à voir sur une peau foncée, alors sentez aussi la chaleur et le gonflement."
+          "simpler": "La couleur de peau dépend de la mélanine. La rougeur peut être difficile à voir sur une peau foncée, alors cherchez aussi la chaleur et le gonflement au toucher."
         }
       ],
       "questions": [
@@ -100,8 +100,8 @@
             "**Plate** : une **macule** est une petite zone de couleur modifiée et plate, comme une tache de rousseur. Une zone plate plus grande s’appelle une **tache**.",
             "**En relief et pleine** : une **papule** mesure jusqu’à 1 cm. Un **nodule** est plus gros et plus profond. Une **plaque** est en relief, large et à sommet plat.",
             "**En relief avec du contenu** : une **vésicule** est une petite cloque, et une **bulle** est une cloque de plus de 1 cm. Une **pustule** contient du pus.",
-            "Un **urticaire** (« weal » en anglais) est une bosse gonflée et qui démange, qui va et vient, comme les plaques d’urticaire ou une piqûre d’ortie.",
-            "**Ouverte** : une **fissure** est une crevasse. Un **ulcère** est une perte de peau plus profonde qui cicatrise avec une cicatrice."
+            "Une **papule urticarienne** (« weal » en anglais) est une bosse gonflée qui démange, et qui va et vient, comme dans l’urticaire ou après une piqûre d’ortie.",
+            "**Ouverte** : une **fissure** est une crevasse. Un **ulcère** est une perte de peau plus profonde qui guérit en laissant une cicatrice."
           ],
           "picture": "Un paysage vu d’un avion : champs plats, petites collines, montagnes, étangs, fissures et cratères.",
           "memoryAid": {
@@ -113,7 +113,7 @@
         },
         {
           "id": "m41-l2-moles",
-          "heading": "Grains de beauté : vous pourriez être le premier à le remarquer",
+          "heading": "Grains de beauté : vous pourriez les remarquer avant tout le monde",
           "paragraphs": [
             "Vous voyez des dos que leurs propriétaires ne voient jamais. C’est une vraie occasion d’aider.",
             "La plupart des grains de beauté sont bénins : ronds ou ovales, avec un bord lisse. Les signes d’alerte sont un changement de **taille, de forme ou de couleur**, des bords irréguliers, plusieurs couleurs, des démangeaisons, des saignements ou une croûte.",
@@ -139,7 +139,7 @@
             "Une fissure de la peau",
             "Une bosse pleine de pus"
           ],
-          "explanation": "Les macules ne se sentent pas, comme une tache de rousseur. Une grande cloque est une bulle, une fissure est une fissure, et un bouton rempli de pus est une pustule."
+          "explanation": "Les macules ne se sentent pas au toucher, comme une tache de rousseur. Une grande cloque est une bulle, une crevasse est une fissure, et un bouton rempli de pus est une pustule."
         },
         {
           "id": "m41-q2-2",
@@ -169,10 +169,10 @@
           "options": [
             "Fissure",
             "Ulcère",
-            "Urticaire",
+            "Papule urticarienne",
             "Plaque"
           ],
-          "explanation": "Les urticaires sont en relief, qui démangent et apparaissent vite, comme dans une réaction allergique. Arrêtez, essuyez l’huile, et surveillez le gonflement du visage ou les difficultés respiratoires."
+          "explanation": "Les papules urticariennes sont en relief, démangent et apparaissent vite, comme dans une réaction allergique. Arrêtez, essuyez l’huile, et surveillez le gonflement du visage ou les difficultés respiratoires."
         }
       ]
     },
@@ -184,22 +184,22 @@
           "id": "m41-l3-catching",
           "heading": "Celles qui se transmettent",
           "paragraphs": [
-            "Reportez tout le massage tant que celles-ci ne sont pas guéries, ou évitez la zone si elle est petite et couverte. En cas de doute, reprenez rendez-vous.",
+            "Reportez tout le massage tant que celles-ci ne sont pas guéries, ou évitez la zone si elle est petite et couverte. En cas de doute, reportez la séance.",
             "**Impétigo** : des plaies qui éclatent et laissent des croûtes brun doré, comme des flocons de maïs collés. Très contagieux. Pas de massage.",
             "**Gale** : démangeaisons intenses, pires la nuit, avec de minuscules traînées et des boutons, souvent entre les doigts. Les acariens se transmettent par contact étroit avec la peau. Pas de massage tant qu’elle n’est pas traitée.",
             "**Zona** : une éruption douloureuse de cloques sur **un seul côté** du corps. Pas de massage tant qu’elle est active.",
-            "**Cellulite** (infection) : peau douloureuse, chaude et gonflée, souvent avec un malaise. Soins médicaux urgents. Pas de massage.",
-            "**Teigne** et **pied d’athlète** : mycoses. Évitez la zone, lavez-vous les mains et changez le linge. Un pharmacien peut aider.",
-            "**Boutons de fièvre** : contagieux jusqu’à cicatrisation. Ne touchez pas le visage.",
-            "**Verrues et mycoses plantaires** : évitez l’endroit."
+            "**Cellulite infectieuse** : peau douloureuse, chaude et gonflée, souvent avec une sensation d’être malade. Soins médicaux urgents. Pas de massage.",
+            "**Dermatophytose (teigne)** et **pied d’athlète** : mycoses. Évitez la zone, lavez-vous les mains et changez le linge. Un pharmacien peut aider.",
+            "**Herpès labial** (boutons de fièvre) : contagieux jusqu’à cicatrisation. Ne touchez pas le visage.",
+            "**Verrues, y compris plantaires** : évitez l’endroit."
           ],
           "picture": "Des panneaux de peinture fraîche. Certains disent « ne pas entrer dans la pièce », d’autres « ne pas toucher ce mur ».",
           "memoryAid": {
             "title": "Croûte, démangeaison, un côté, chaud",
-            "text": "Impétigo, gale, zona, cellulite : les quatre qui annulent la séance."
+            "text": "Impétigo, gale, zona, cellulite infectieuse : les quatre qui annulent la séance."
           },
-          "onTheCouch": "Si vous en trouvez un en cours de séance, arrêtez, lavez-vous les mains, expliquez calmement, et changez la housse de la table.",
-          "simpler": "Certains problèmes de peau peuvent se transmettre. Ne masser pas une personne ayant un impétigo, la gale, un zona ou une peau chaude et gonflée."
+          "onTheCouch": "Si vous en trouvez une en cours de séance, arrêtez, lavez-vous les mains, expliquez calmement, et changez la housse de la table.",
+          "simpler": "Certains problèmes de peau peuvent se transmettre. Ne massez pas une personne ayant un impétigo, la gale, un zona ou une peau chaude et gonflée."
         },
         {
           "id": "m41-l3-not-catching",
@@ -208,9 +208,9 @@
             "Les personnes concernées sont souvent gênées. Votre attitude calme compte.",
             "**Psoriasis** : plaques sèches et qui pèlent, aux reflets argentés. Non contagieux.",
             "**Eczéma** : peau sèche, qui démange et se fendille. Non contagieux. La **dermatite de contact** est un type déclenché par un contact avec une substance, donc vérifiez vos produits.",
-            "**Couperose** : rougeurs et petits vaisseaux brisés sur le visage. La chaleur, les frottements et les produits peuvent picoter.",
+            "**Rosacée** : rougeurs et petits vaisseaux brisés sur le visage. La chaleur, les frottements et les produits peuvent provoquer des picotements.",
             "**Acné** : boutons et peau grasse sur le visage, la poitrine et le dos. Évitez les boutons sensibles.",
-            "**Milium** : petites bosses blanches, généralement bénignes. Les **verrues séborrhéiques** sont des marques cireuses, d’aspect collé, qui apparaissent avec l’âge. Si l’une est nouvelle ou change, conseillez de consulter un médecin.",
+            "**Grains de milium** : petites bosses blanches, généralement bénignes. Les **verrues séborrhéiques** sont des marques cireuses, d’aspect collé, qui apparaissent avec l’âge. Si l’une est nouvelle ou change, conseillez de consulter un médecin.",
             "Si la peau est **intacte et confortable**, vous pouvez masser avec un produit simple que le client supporte déjà. Si elle est **entamée, suintante ou douloureuse**, évitez la zone."
           ],
           "picture": "Un trottoir fissuré. Marchez là où il est solide, et contournez les trous.",
@@ -239,7 +239,7 @@
           "prompt": "Lequel de ces problèmes ne peut PAS être transmis par un client ?",
           "options": [
             "La gale",
-            "La teigne",
+            "La dermatophytose (teigne)",
             "L’impétigo",
             "Le psoriasis"
           ],
@@ -282,12 +282,12 @@
             "**Contre-indication locale** : évitez cette zone, traitez le reste. Exemples : un hématome, une plaie, une verrue, une entorse récente.",
             "**Contre-indication générale ou totale** : tout le corps est concerné. Pas de massage aujourd’hui. Exemples : fièvre, grippe, diarrhée, varicelle, rougeole, oreillons.",
             "**Contre-indication absolue** : le danger est bien plus grand que tout bénéfice. Exemple : une suspicion de caillot.",
-            "**Absolue chronique** : le terme de votre cahier pour une maladie de longue durée où le massage pourrait aggraver les choses, comme une insuffisance rénale, sauf accord de l’équipe médicale.",
+            "**Contre-indication absolue chronique** : le terme de votre cahier pour une maladie de longue durée où le massage pourrait aggraver les choses, comme une insuffisance rénale, sauf accord de l’équipe médicale.",
             "**Le consentement compte aussi.** Une personne ivre, droguée ou qui ne comprend pas ce que vous proposez ne peut pas y consentir. Pour les adultes, partez du principe qu’ils peuvent décider, sauf raison de penser le contraire."
           ],
           "picture": "Panneaux routiers : ralentir, route barrée, ville fermée, pont coupé.",
           "memoryAid": {
-            "title": "Adapter, sauter, annuler, renvoyer",
+            "title": "Adapter, éviter, annuler, orienter",
             "text": "Prudence, locale, totale, absolue."
           },
           "onTheCouch": "Notez une petite lettre à côté de chaque élément de votre fiche : P, L, T ou A. Votre plan se rédige ensuite tout seul.",
@@ -298,7 +298,7 @@
           "heading": "Zones à risque sur tout corps",
           "paragraphs": [
             "Certaines zones ont des nerfs, des vaisseaux ou des organes proches de la surface. Allez-y légèrement, ou évitez-les, même chez une personne en bonne santé.",
-            "**Devant et côté du cou** : grosses artères et nerfs. **Aisselle.** **Devant du coude.** **Pli interne du coude** (nerf du « petit os »). **Aine**, en haut de la face interne de la cuisse. **Creux du genou.** **Zone des reins.** **Ventre** : l’aorte passe devant la colonne vertébrale. **Creux à la base de la gorge.**",
+            "**Devant et côté du cou** : grosses artères et nerfs. **Aisselle.** **Devant du coude.** **Face interne du coude** (le nerf qui provoque une décharge quand on se cogne). **Aine**, en haut de la face interne de la cuisse. **Creux du genou.** **Zone des reins.** **Ventre** : l’aorte passe devant la colonne vertébrale. **Creux à la base de la gorge.**",
             "Si vous sentez un pouls sous vos doigts, changez de place. Si le client ressent des fourmillements ou une décharge électrique, changez de place."
           ],
           "picture": "Câbles et tuyaux derrière un mur. On ne perce pas là où ils passent.",
@@ -317,15 +317,15 @@
             "**Anticoagulants** (warfarine, rivaroxaban, héparine) : bleus et saignements faciles. Pression légère, pas de travail profond.",
             "**Antidouleurs et anti-inflammatoires** : le client peut ne pas sentir que vous appuyez trop fort.",
             "**Corticoïdes au long cours** : la peau et les autres tissus peuvent devenir fragiles. Allez plus doucement.",
-            "**Myorelaxants** : les sensations sont émoussées."
+            "**Myorelaxants** : les retours du client sont moins fiables."
           ],
           "picture": "Un détecteur de fumée couvert d’une chaussette. L’alarme de douleur du client est plus discrète, donc vous devez surveiller de plus près.",
           "memoryAid": {
-            "title": "Fin, engourdi, fragile",
+            "title": "Fluide, endormi, fragile",
             "text": "Sang fluidifié, douleur endormie, tissu affaibli. Les trois veulent dire plus léger."
           },
           "onTheCouch": "Demandez quand a été prise la dernière dose d’antidouleur. Si c’était il y a une heure, son « ça va » n’est peut-être pas fiable.",
-          "simpler": "Certains médicaments font bleuir. D’autres cachent la douleur. Demandez, et appuyez moins."
+          "simpler": "Certains médicaments provoquent des bleus. D’autres cachent la douleur. Demandez, et appuyez moins."
         }
       ],
       "questions": [
@@ -336,7 +336,7 @@
             "Une contre-indication absolue",
             "Une contre-indication locale",
             "Pas un problème, donc appuyez dessus",
-            "Une raison d’$1 le numéro d’urgence de votre pays"
+            "Une raison d’appeler le numéro d’urgence de votre pays"
           ],
           "explanation": "Laissez l’hématome tranquille et travaillez ailleurs. Ce serait différent s’il fait beaucoup de bleus sans raison connue, ce qui demande l’avis d’un médecin."
         },
@@ -355,7 +355,7 @@
           "id": "m41-q4-3",
           "prompt": "Pourquoi utiliser une pression plus légère avec une personne sous warfarine ?",
           "options": [
-            "Elle se marque et saigne plus facilement",
+            "Elle a des bleus et saigne plus facilement",
             "Sa peau est toujours grasse",
             "Ses muscles sont plus forts",
             "Cela annule le médicament"
@@ -383,9 +383,9 @@
           "id": "m41-l5-circulation",
           "heading": "La liste de la circulation",
           "paragraphs": [
-            "**Hypertension** : souvent sans symptômes. Si elle est **traitée et stable**, un massage doux est en général une prudence. Si elle est **très élevée ou non contrôlée**, pas de massage tant qu’un médecin n’a pas donné son accord. Votre cahier la classe en contre-indication totale, suivez donc cela à l’examen.",
+            "**Hypertension** : souvent sans symptômes. Si elle est **traitée et stable**, un massage doux relève en général de la prudence. Si elle est **très élevée ou non contrôlée**, pas de massage tant qu’un médecin n’a pas donné son accord. Votre cahier la classe en contre-indication totale, suivez donc cela à l’examen.",
             "**Insuffisance cardiaque, angine de poitrine, infarctus récent** : accord médical d’abord. Une personne en insuffisance cardiaque peut ne pas pouvoir rester allongée à plat. Un gonflement des jambes dû au cœur ne doit pas être poussé vers le haut.",
-            "**Phlébite, caillot dans une veine** : ne jamais masser. Soins médicaux le jour même.",
+            "**TVP, un caillot dans une veine** : ne jamais masser. Soins médicaux le jour même.",
             "**Varices** : pas de pression sur la veine ni juste en dessous. Des gestes plus légers ailleurs sont en général possibles.",
             "**Maladie de Raynaud** : les doigts et les orteils changent de couleur au froid. Gardez-les au chaud et soyez doux. Si elle est causée par une autre maladie, demandez l’avis d’un médecin.",
             "**Hémophilie** ou anticoagulants : risque de saignement. Accord médical, et rien de profond."
@@ -400,21 +400,21 @@
         },
         {
           "id": "m41-l5-emergency",
-          "heading": "Quand $1 le numéro d’urgence de votre pays",
+          "heading": "Quand appeler le numéro d’urgence de votre pays",
           "paragraphs": [
-            "**AVC** : pensez **FAST**. **F**ace qui s’affaisse, **A**rm (bras) faible, **S**peech (parole) qui traîne, **T**ime (temps) : $1 le numéro d’urgence de votre pays. Appelez même si cela passe.",
+            "**AVC** : pensez **VITE** (**FAST** en anglais). **V**isage qui s’affaisse, **I**ncapacité à lever un bras, **T**rouble de la parole, **E**n urgence : appelez le numéro d’urgence de votre pays. Appelez même si cela passe.",
             "**Crise cardiaque** : douleur dans la poitrine qui ne s’arrête pas, qui peut se propager au bras, au cou, à la mâchoire ou au dos, avec sueurs, nausées ou essoufflement.",
             "**Embolie pulmonaire** : essoufflement soudain ou douleur dans la poitrine, peut-être avec une jambe gonflée.",
-            "Arrêtez, $1 le numéro d’urgence de votre pays, restez avec la personne, et déverrouillez la porte pour les secours. Ne la laissez pas conduire.",
+            "Arrêtez, appelez le numéro d’urgence de votre pays, restez avec la personne, et déverrouillez la porte pour les secours. Ne la laissez pas conduire.",
             "Après un AVC, plusieurs mois plus tard, un massage peut être possible avec l’accord de son équipe médicale. La sensibilité peut être modifiée d’un côté, donc elle ne remarquera peut-être pas si vous appuyez trop fort."
           ],
           "picture": "Un exercice d’incendie. On s’entraîne pour que les mains sachent quoi faire.",
           "memoryAid": {
-            "title": "FAST",
-            "text": "Face, Arm, Speech, Time."
+            "title": "VITE",
+            "text": "Visage, Incapacité du bras, Trouble de la parole, En urgence."
           },
-          "onTheCouch": "Écrivez FAST et l’adresse de votre salle sur une carte, et gardez-la sur le chariot.",
-          "simpler": "Un visage qui s’affaisse, un bras faible ou une parole qui traîne : $1 le numéro d’urgence de votre pays. Une douleur dans la poitrine qui ne passe pas aussi."
+          "onTheCouch": "Écrivez VITE et l’adresse de votre salle sur une carte, et gardez-la sur le chariot.",
+          "simpler": "Un visage qui s’affaisse, un bras faible ou une parole qui traîne : appelez le numéro d’urgence de votre pays. Une douleur dans la poitrine qui ne passe pas aussi."
         }
       ],
       "questions": [
@@ -423,7 +423,7 @@
           "prompt": "Pendant une séance, le bras gauche d’un client s’affaiblit et sa parole devient pâteuse. Cela passe en cinq minutes. Que faites-vous ?",
           "options": [
             "Terminer le massage doucement",
-            "$1 le numéro d’urgence de votre pays",
+            "Appeler le numéro d’urgence de votre pays",
             "Lui conseiller de voir un médecin la semaine prochaine",
             "Lui donner une boisson sucrée et reprendre rendez-vous"
           ],
@@ -453,7 +453,7 @@
         },
         {
           "id": "m41-q5-4",
-          "prompt": "Quel signe correspond à une phlébite ?",
+          "prompt": "Quel signe correspond à une TVP ?",
           "options": [
             "Les deux mollets douloureux après une course",
             "Un bleu d’un coup de pied qui s’estompe",
@@ -473,10 +473,10 @@
           "heading": "Affections des nerfs et du cerveau",
           "paragraphs": [
             "**Engourdissement ou sensation modifiée** : n’appuyez pas là où le client ne sent rien. Si personne ne connaît la cause, orientez-le d’abord.",
-            "**Diabète** : trop de sucre sur la durée peut abîmer les nerfs, souvent dans les pieds. Vérifiez les coupures que le client n’a pas senties, évitez les zones d’injection, et demandez ce qu’il fait si son taux de sucre baisse.",
+            "**Diabète** : trop de sucre sur la durée peut abîmer les nerfs, souvent dans les pieds. Recherchez les coupures que le client n’a pas senties, évitez les zones d’injection, et demandez ce qu’il fait si son taux de sucre baisse.",
             "**Sclérose en plaques** : engourdissements, spasmes, fatigue et poussées. Évitez le massage pendant une poussée. En période calme, un travail doux avec l’accord de son équipe.",
             "**Parkinson** : raideur musculaire, tremblements et mouvements lents. Accord médical, travail doux, et aide supplémentaire pour monter et descendre de la table.",
-            "**Épilepsie** : demandez ce qui déclenche une crise, et ce qu’il faut faire si elle survient. Si elle arrive : protégez la personne d’une chute, ne la maintenez pas, chronométrez. $1 le numéro d’urgence de votre pays si elle dure plus longtemps que d’habitude, ou plus de 5 minutes si vous ne savez pas."
+            "**Épilepsie** : demandez ce qui déclenche une crise, et ce qu’il faut faire si elle survient. Si elle arrive : protégez la personne d’une chute, ne la maintenez pas, chronométrez. Appelez le numéro d’urgence de votre pays si elle dure plus longtemps que d’habitude, ou plus de 5 minutes si vous ne savez pas."
           ],
           "picture": "Une ligne téléphonique qui grésille. Le message « vous appuyez trop fort » risque de ne pas passer.",
           "memoryAid": {
@@ -496,29 +496,29 @@
             "**Arthrose** : on peut travailler autour de l’articulation quand elle est calme. Laissez-la quand elle est chaude et gonflée.",
             "**Polyarthrite rhumatoïde** : une maladie immunitaire qui fait gonfler les articulations, par poussées. Pas de massage sur une articulation en poussée. Soyez très doux près du cou et demandez l’avis d’un médecin.",
             "**Goutte** : une articulation soudainement très douloureuse et chaude, souvent le gros orteil. Ne la touchez pas.",
-            "**Myosite ossifiante** : formation d’os dans un muscle après un choc violent. Une bosse ferme et douloureuse après une contusion musculaire signifie pas de massage, et un contrôle.",
+            "**Myosite ossifiante** : formation d’os dans un muscle après un choc violent. Une bosse ferme et douloureuse après une contusion musculaire signifie pas de massage, et un avis médical.",
             "**Articulation chaude et gonflée avec de la fièvre** peut être une infection articulaire. Soins médicaux urgents."
           ],
           "picture": "Une tasse en porcelaine, une tasse fêlée et une bouilloire qui vient de bouillir. On manipule chacune différemment.",
           "memoryAid": {
-            "title": "Articulation chaude, mains loin",
+            "title": "Articulation chaude, on n’y touche pas",
             "text": "Vaut pour la goutte, une poussée et une infection."
           },
-          "onTheCouch": "Baissez la table et laissez aux clients âgés le temps et un coup de main pour se retourner. Une chute fait plus de dégâts qu’une caresse de la paume.",
+          "onTheCouch": "Baissez la table et laissez aux clients âgés le temps et un coup de main pour se retourner. Une chute fait plus de dégâts qu’un geste de la paume.",
           "simpler": "Des os fragiles demandent des mains légères. Ne massez jamais une articulation chaude et gonflée. Laissez les fractures et les entorses récentes tranquilles."
         }
       ],
       "questions": [
         {
           "id": "m41-q6-1",
-          "prompt": "Une cliente diabétique ne sent pas votre toucher sur la plante du pied. Que faites-vous ?",
+          "prompt": "Un client diabétique ne sent pas votre toucher sur la plante du pied. Que faites-vous ?",
           "options": [
-            "Appuyer plus fort jusqu’à ce qu’elle le sente",
+            "Appuyer plus fort jusqu’à ce qu’il le sente",
             "Éviter la pression là et lui conseiller d’en parler à son équipe de diabétologie",
             "Utiliser des serviettes chaudes pour la réveiller",
             "Ignorer et continuer"
           ],
-          "explanation": "Sans sensation, elle ne peut pas vous signaler une pression ou une chaleur excessive. La perte de sensation dans les pieds doit aussi être contrôlée."
+          "explanation": "Sans sensation, il ne peut pas vous signaler une pression ou une chaleur excessive. La perte de sensation dans les pieds doit aussi être contrôlée."
         },
         {
           "id": "m41-q6-2",
@@ -551,7 +551,7 @@
             "Le maintenir immobile",
             "Éloigner les objets durs"
           ],
-          "explanation": "Maintenir une personne peut la blesser. Protégez-la, chronométrez, et $1 le numéro d’urgence de votre pays si la crise dépasse sa durée habituelle ou cinq minutes."
+          "explanation": "Maintenir une personne peut la blesser. Protégez-la, chronométrez, et appelez le numéro d’urgence de votre pays si la crise dépasse sa durée habituelle ou cinq minutes."
         }
       ]
     },
@@ -563,7 +563,7 @@
           "id": "m41-l7-conditions",
           "heading": "Cancer, VIH et microbes du quotidien",
           "paragraphs": [
-            "**Cancer** : aucune preuve n’établit que le massage propage la maladie. Ce n’est tout de même pas une séance normale. Le client doit d’abord en parler à son oncologue ou à son infirmière. Pas de pression profonde. Évitez les tumeurs, la peau abîmée ou meurtrie, et toute zone sous radiothérapie. Un gonflement appelé **lymphœdème** demande un spécialiste. Une formation complémentaire est prudente.",
+            "**Cancer** : aucune preuve n’établit que le massage propage la maladie. Ce n’est tout de même pas une séance normale. Le client doit d’abord en parler à son oncologue ou à son équipe infirmière. Pas de pression profonde. Évitez les tumeurs, la peau abîmée ou meurtrie, et toute zone sous radiothérapie. Un gonflement appelé **lymphœdème** demande un spécialiste. Une formation complémentaire est prudente.",
             "**VIH** : il ne se transmet pas par le toucher. Une personne sous traitement efficace, avec une charge virale indétectable, ne peut pas le transmettre. Une hygiène normale suffit. Couvrez toute coupure sur vos mains, comme avec tout le monde.",
             "**Hépatite, varicelle, rougeole, oreillons, grippe, rhume** : pas de massage tant qu’ils ne sont pas guéris et qu’ils ne sont plus contagieux.",
             "**Bosse inconnue** : évitez-la et conseillez un médecin traitant.",
@@ -616,7 +616,7 @@
             "Le massage va propager la maladie",
             "Un travail profond va aider à la dissoudre",
             "Aucun thérapeute ne peut jamais vous traiter",
-            "Merci de vérifier d’abord avec votre équipe de soins, et je resterai léger"
+            "Merci de vérifier d’abord avec votre équipe de soins, et je garderai une pression légère"
           ],
           "explanation": "Aucune recherche n’a prouvé que le massage propage le cancer. Les pressions profondes et les zones traitées doivent être évitées, et leur équipe connaît les détails."
         },
@@ -633,7 +633,7 @@
         },
         {
           "id": "m41-q7-4",
-          "prompt": "Un client vous propose de signer un formulaire pour que vous masseriez une suspicion de caillot. Que faites-vous ?",
+          "prompt": "Un client vous propose de signer un formulaire pour que vous massiez une suspicion de caillot. Que faites-vous ?",
           "options": [
             "Accepter, puisqu’il a signé",
             "Faire une séance plus courte",

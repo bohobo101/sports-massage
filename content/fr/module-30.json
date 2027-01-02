@@ -23,7 +23,7 @@
           "id": "m30-l1-lifting",
           "heading": "Soulever, déplacer et votre table",
           "paragraphs": [
-            "Les blessures liées à la manutention sont fréquentes dans le métier de masseur. La loi dit qu’un employeur doit éviter, dans la mesure du raisonnablement possible, les manutentions à risque. Si elles ne peuvent pas être évitées, la tâche doit être **évaluée** et le risque **réduit**, et l’évaluation doit être revue si le travail change.",
+            "Les blessures liées à la manutention sont fréquentes dans le métier de masseur. La loi dit qu’un employeur doit **éviter**, dans la mesure du raisonnablement possible, les manutentions à risque. Si elles ne peuvent pas être évitées, la tâche doit être **évaluée** et le risque **réduit**, et l’évaluation doit être revue si le travail change.",
             "Pour vous, cela signifie utiliser un chariot pour le matériel lourd, déplacer la table avec le bon outil ou à plusieurs, et transporter le matériel en plusieurs fois plutôt que de vous surcharger."
           ],
           "picture": "Un chariot est un auxiliaire à roulettes. Laissez-le porter le plus lourd.",
@@ -32,7 +32,7 @@
             "text": "Évitez le port à risque, évaluez ce qui reste, réduisez le risque."
           },
           "onTheCouch": "Si vous travaillez lors d’un événement sportif ou en déplacement, prévoyez comment vous transporterez votre matériel avant de quitter la maison.",
-          "simpler": "Évitez de soulever des charges risquées. Si vous devez le faire, vérifiez le risque, rendez la charge plus petite, et utilisez un chariot ou faites deux allers-retours."
+          "simpler": "Évitez de soulever des charges à risque. Si vous devez le faire, vérifiez le risque, réduisez la charge, et utilisez un chariot ou faites deux allers-retours."
         }
       ],
       "questions": [
@@ -88,7 +88,7 @@
       "sections": [
         {
           "id": "m30-l2-adults",
-          "heading": "Que faire si vous êtes inquiet pour un adulte",
+          "heading": "Que faire si un adulte vous inquiète",
           "paragraphs": [
             "Lorsqu’une collectivité locale a des raisons de soupçonner qu’un adulte ayant des besoins de soins et de soutien est exposé à de la maltraitance ou à de la négligence, et qu’il ne peut pas se protéger, elle doit mener elle-même des enquêtes, ou les faire mener. La **maltraitance** comprend la maltraitance financière.",
             "Votre rôle n’est pas d’enquêter. Notez ce que vous avez vu et entendu, et transmettez votre inquiétude à la personne chargée de la protection dans votre structure, ou à la collectivité locale."
@@ -99,7 +99,7 @@
             "text": "Remarquez l’inquiétude, notez les faits, signalez-la au responsable de la protection."
           },
           "onTheCouch": "Si un client paraît effrayé, couvert de bleus, ou incapable de s’exprimer, arrêtez-vous, n’en parlez pas devant d’autres personnes, et suivez votre procédure de protection.",
-          "simpler": "Si vous êtes inquiet pour un adulte, notez ce que vous avez vu, et signalez-le à la personne responsable de la protection ou à la collectivité. Vous n’enquêtez pas."
+          "simpler": "Si un adulte vous inquiète, notez ce que vous avez vu, et signalez-le à la personne responsable de la protection ou à la collectivité. Vous n’enquêtez pas."
         },
         {
           "id": "m30-l2-chaperone",
@@ -119,7 +119,7 @@
       "questions": [
         {
           "id": "m30-q2-1",
-          "prompt": "Si vous êtes inquiet pour un client adulte, quelle est votre première tâche ?",
+          "prompt": "Si un client adulte vous inquiète, quelle est votre première tâche ?",
           "options": [
             "Enquêter vous-même",
             "Noter ce que vous avez vu et prévenir le responsable de la protection ou la collectivité",
@@ -225,7 +225,7 @@
           "id": "m30-q3-3",
           "prompt": "Quelle est une première réponse raisonnable à une réclamation de client ?",
           "options": [
-            "Répondre par l’argument contraire",
+            "Contredire le client",
             "Écouter, rester calme et noter",
             "Rayer le client de votre carnet",
             "Publier la réclamation en ligne"
@@ -245,7 +245,7 @@
             "Le matériel de travail, comme une table de massage, un chariot ou un appareil électrique, doit être maintenu en bon état de marche et réparé. Le règlement sur la fourniture et l’utilisation de l’équipement de travail indique que l’entretien des machines doit être consigné dans un registre.",
             "Avant chaque client, vérifiez que la table est stable et que les réglages fonctionnent. Signalez toute panne et retirez le matériel défectueux de l’usage jusqu’à sa réparation."
           ],
-          "picture": "Une table avec un pied bancal est un accident qui n’attend que vous. Réparez-la avant l’arrivée du client.",
+          "picture": "Une table avec un pied bancal est un accident qui ne demande qu’à arriver. Réparez-la avant l’arrivée du client.",
           "memoryAid": {
             "title": "Vérifier, signaler, réparer",
             "text": "Vérifiez avant usage, signalez les pannes, réparez avant de réutiliser."
@@ -339,15 +339,15 @@
           "id": "m30-l5-kit",
           "heading": "Nettoyer votre matériel",
           "paragraphs": [
-            "Les conditions de licence des collectivités pour les locaux de massage fixent la base. Les conditions 2023 de Greenwich indiquent que les tables doivent être essuyées avec un désinfectant adapté entre chaque client, que les serviettes doivent être changées entre chaque client, et que le papier de couverture de table doit être changé entre chaque client. Celles de Richmond indiquent que le matériel doit être entretenu selon les conseils du fabricant, avec des registres tenus à jour, et que les stérilisateurs de table doivent être étalonnés. Ces règles s’appliquent dans ces arrondissements : vérifiez donc les conditions de votre propre collectivité."
+            "Les conditions de licence des collectivités pour les locaux de massage fixent la base. Les conditions 2023 de Greenwich indiquent que les tables doivent être essuyées avec un désinfectant adapté entre chaque client, que les serviettes doivent être changées entre chaque client, et que le drap d’examen en papier doit être changé entre chaque client. Celles de Richmond indiquent que le matériel doit être entretenu selon les conseils du fabricant, avec des registres tenus à jour, et que les stérilisateurs de table doivent être étalonnés. Ces règles s’appliquent dans ces arrondissements : vérifiez donc les conditions de votre propre collectivité."
           ],
           "memoryAid": {
             "title": "Essuyer, changer, consigner",
-            "text": "Essuyez la table, changez les serviettes et le papier de couverture, et tenez les registres."
+            "text": "Essuyez la table, changez les serviettes et le drap d’examen en papier, et tenez les registres."
           },
           "onTheCouch": "Nettoyez la surface de la table et le coussin d’appui après chaque client, et lavez les serviettes à chaud entre chaque client.",
           "picture": "Un outil propre est un outil en qui l’on peut avoir confiance. Lavez-le, puis séchez-le.",
-          "simpler": "Essuyez la table entre chaque client, changez les serviettes et le papier de couverture, et faites entretenir le matériel. Votre collectivité peut avoir ses propres règles : vérifiez-les."
+          "simpler": "Essuyez la table entre chaque client, changez les serviettes et le drap d’examen en papier, et faites entretenir le matériel. Votre collectivité peut avoir ses propres règles : vérifiez-les."
         }
       ],
       "questions": [
@@ -422,7 +422,7 @@
           "paragraphs": [
             "La page de Healthdirect indique que si vous voulez utiliser le massage sportif pour une affection de santé ou après une blessure, vous devez d’abord en parler à un médecin ou à un kinésithérapeute. Signalez à votre thérapeute toute blessure ou affection, pour qu’il puisse adapter le soin."
           ],
-          "picture": "Une ordonnance posée sur la table : vérifier d’abord, puis soigner.",
+          "picture": "Un mot du médecin posé sur la table : vérifier d’abord, puis soigner.",
           "memoryAid": {
             "title": "Demander d’abord, toujours signaler",
             "text": "Consultez d’abord un médecin ou un kinésithérapeute, et signalez toujours vos blessures au thérapeute."
@@ -472,7 +472,7 @@
             "Rien",
             "Expliquer quels effets attendre",
             "Le faire payer deux fois",
-            "Lui dire de courir un marathon"
+            "Lui dire de faire une course"
           ],
           "explanation": "Expliquer ce qu’il faut attendre aide le client à savoir si ce qu’il ressent est normal."
         }

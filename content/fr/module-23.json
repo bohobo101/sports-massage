@@ -145,7 +145,7 @@
           "prompt": "Un client qui a mal à la jambe signale un engourdissement nouveau autour des fesses et des difficultés à uriner. Que faites-vous ?",
           "options": [
             "Faire d’abord le test d’affaissement",
-            "Arrêter, et l’envoyer aux urgences ou appel$1 le numéro d’urgence de votre pays",
+            "Arrêter, et l’envoyer aux urgences ou appeler le numéro d’urgence de votre pays",
             "Masser doucement et faire le point la semaine prochaine",
             "Lui conseiller de voir son médecin traitant dans un mois"
           ],
