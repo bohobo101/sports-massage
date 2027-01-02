@@ -9,6 +9,7 @@ import { markOpened, recordQuiz, updateExplanation, useLearning, type Vote } fro
 import type { Lesson, Question, Section } from '../lessons/types';
 import { APP_NAME } from '../config';
 import ReportFact from '../../components/ReportFact';
+import WatchOut from '../components/WatchOut';
 import SupportCard from '../kit-shared/components/SupportCard';
 import becks from '../../assets/becks.jpg';
 
@@ -247,6 +248,7 @@ export function LessonView({ lesson, lessons }: { lesson: Lesson; lessons: Lesso
               <p>{s.onTheCouch}</p>
             </div>
           )}
+          <WatchOut sectionId={s.id} />
           <ExplanationFeedback section={s} />
           <ReportFact lesson={lesson} section={s} />
         </section>
