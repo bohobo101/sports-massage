@@ -145,11 +145,61 @@ export const WORDING = {
  */
 export const WORDING_FR = {
   footerHeading: 'Faites une bonne action et laissez un pourboire',
-  footer: 'Aidez Becks à garder cette appli gratuite pour tout le monde en laissant un pourboire.',
-  footerLink: 'Laisser un pourboire',
-  pillLink: 'Gratuit, sans publicité. Laisser un pourboire',
+  footer: 'Aidez Becks à garder cette appli gratuite pour tout le monde en laissant un pourboire de 3 £.',
+  footerLink: 'Laisser un pourboire de 3 £',
+  pillLink: 'Gratuit, sans publicité. Laissez un pourboire de 3 £',
   newTab: ' (ouvre Ko-fi dans un nouvel onglet)',
+  heading: 'J’espère que cette appli vous est utile',
+  cardBody: 'Bonjour, je suis Becks. Cette appli est gratuite et sans publicité, alors si elle vous plaît, un pourboire de 3 £ m’aide à couvrir les frais.',
+  cardButton: 'Offrir un thé à Becks',
+  dismiss: 'Je ne peux pas me le permettre pour l’instant',
+  donated: 'J’ai déjà fait un don',
+  dismissNote: 'Message masqué.',
+  donatedNote: 'Merci. Vous ne reverrez plus ce message.',
+  supportHeading: 'Psst, cette appli vous plaît ?',
+  supportNote: 'Bonjour, je suis Becks. Cette appli est gratuite et sans publicité, alors si elle vous plaît, un pourboire de 3 £ m’aide à couvrir les frais.',
 } as const;
 
+/**
+ * SUGGESTION ONLY, for B3x to approve or reword (PLAYBOOK section 3.1 and 4.7): the Spanish wording of the footer tip box,
+ * used on pages in Spanish (tú form, suggested). Same keys as WORDING_FR.
+ */
+export const WORDING_ES = {
+  footerHeading: 'Haz una buena obra y deja una propina',
+  footer: 'Ayuda a Becks a mantener esta aplicación gratuita para todo el mundo dejando una propina de 3 £.',
+  footerLink: 'Dejar una propina de 3 £',
+  pillLink: 'Gratis, sin anuncios. Deja una propina de 3 £',
+  newTab: ' (abre Ko-fi en una pestaña nueva)',
+  heading: 'Espero que esta aplicación te resulte útil',
+  cardBody: 'Hola, soy Becks. Esta aplicación es gratuita y no tiene anuncios, así que si te gusta, una propina de 3 £ me ayuda a pagar los gastos.',
+  cardButton: 'Invita a Becks a una taza de té',
+  dismiss: 'Ahora mismo no me lo puedo permitir',
+  donated: 'Ya he donado',
+  dismissNote: 'Mensaje oculto.',
+  donatedNote: 'Gracias. No volverás a ver este mensaje.',
+  supportHeading: 'Psst, ¿te gusta esta aplicación?',
+  supportNote: 'Hola, soy Becks. Esta aplicación es gratuita y no tiene anuncios, así que si te gusta, una propina de 3 £ me ayuda a pagar los gastos.',
+} as const;
+
+export type KofiLang = 'en' | 'fr' | 'es' | 'de';
 /** The Ko-fi wording for a page language. Falls back to English. */
-export const wordingFor = (lang: 'en' | 'fr' = 'en') => (lang === 'fr' ? { ...WORDING, ...WORDING_FR } : WORDING);
+/** SUGGESTION ONLY, B3x to approve or reword: the German wording (du form), same keys as WORDING. */
+export const WORDING_DE = {
+  footerHeading: 'Tu etwas Gutes und hinterlass ein Trinkgeld',
+  footer: 'Hinterlass ein Trinkgeld von 3 £, damit Becks die laufenden Kosten decken und diese App für alle kostenlos bleiben kann.',
+  footerLink: 'Ein Trinkgeld von 3 £ hinterlassen',
+  pillLink: 'Kostenlos, keine Werbung. Ein Trinkgeld von 3 £ hinterlassen',
+  heading: 'Ich hoffe, du findest diese App nützlich',
+  cardBody: 'Hallo, ich bin Becks. Diese App ist kostenlos und werbefrei. Wenn sie dir gefällt, hilft mir ein Trinkgeld von 3 £, die laufenden Kosten zu decken.',
+  cardButton: 'Becks einen Tee spendieren',
+  dismiss: 'Ich kann es mir gerade nicht leisten',
+  donated: 'Ich habe schon gespendet',
+  dismissNote: 'Nachricht ausgeblendet.',
+  donatedNote: 'Danke. Du siehst diese Nachricht nicht mehr.',
+  supportHeading: 'Psst, gefällt dir diese App?',
+  supportNote: 'Hallo, ich bin Becks. Diese App ist kostenlos und werbefrei. Wenn sie dir gefällt, hilft mir ein Trinkgeld von 3 £, die laufenden Kosten zu decken.',
+  newTab: ' (öffnet Ko-fi in einem neuen Tab)',
+} as const;
+
+export const wordingFor = (lang: KofiLang = 'en') =>
+  lang === 'fr' ? { ...WORDING, ...WORDING_FR } : lang === 'es' ? { ...WORDING, ...WORDING_ES } : lang === 'de' ? { ...WORDING, ...WORDING_DE } : WORDING;

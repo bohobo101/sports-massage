@@ -81,7 +81,7 @@ function LessonsView({ LESSONS, MODULES }: LessonData) {
                         <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d={MODULE_ICONS[num]} /></svg>
                         <span>
                           <small>{done === total ? 'All passed' : begun ? `${done} of ${total} passed` : `${total} ${total === 1 ? 'lesson' : 'lessons'}`}</small>
-                          <strong>{m.title}</strong>
+                          <strong>{t(m.title)}</strong>
                         </span>
                         {begun && <span className="kit-tile-bar" aria-hidden="true"><span style={{ width: `${(done / total) * 100}%` }} /></span>}
                       </a>

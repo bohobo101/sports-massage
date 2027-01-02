@@ -22,14 +22,14 @@ function ModulePageView({ LESSONS, MODULES }: LessonData) {
   const learning = useLearning();
   const m = moduleByNumber(Number(normalise(usePath()).slice('/modules/'.length)), MODULES);
   // The title is set here too, because the module list may load after the route is chosen.
-  useEffect(() => { if (m) document.title = pageTitle(m.title, APP_NAME); }, [m]);
+  useEffect(() => { if (m) document.title = pageTitle(t(m.title), APP_NAME); }, [m, t]);
   if (!m) return <NotFound />;
   const lessons = m.lessons.map((id) => lessonById(id, LESSONS)).filter((l): l is NonNullable<typeof l> => Boolean(l));
   const questions = lessons.reduce((n, l) => n + l.questions.length, 0);
   return (
     <>
       <p className="back"><a href="/lessons">{t('Back to lessons')}</a></p>
-      <h1>{m.title}</h1>
+      <h1>{t(m.title)}</h1>
       <p className="lead">{lessons.length} {lessons.length === 1 ? 'lesson' : 'lessons'} · {questions} check {questions === 1 ? 'question' : 'questions'}</p>
       <ul className="lesson-rows">
         {lessons.map((l) => {

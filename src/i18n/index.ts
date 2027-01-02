@@ -1,6 +1,9 @@
 import { useLang } from '../kit-shared/components/Language';
 import { tr } from '../kit-shared/lib/lang';
-import { DICTS } from './text';
+import { DICTS as SCREEN } from './text';
+import { MODULE_TITLES } from './modules';
+
+const DICTS = { fr: { ...SCREEN.fr, ...MODULE_TITLES.fr }, es: { ...SCREEN.es, ...MODULE_TITLES.es }, de: { ...SCREEN.de, ...MODULE_TITLES.de } };
 
 /** Fills {name} placeholders, e.g. t('{n} waiting', { n: 2 }). */
 function fill(text: string, vars?: Record<string, string | number>): string {

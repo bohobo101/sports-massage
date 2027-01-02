@@ -31,6 +31,7 @@ import NotFound from './pages/NotFound';
 import Privacy from './pages/Privacy';
 import Settings from './pages/Settings';
 import { useT, LanguageAsk, ASK_HEADINGS } from './i18n';
+import { useLang } from './kit-shared/components/Language';
 import Superusers from './pages/Superusers';
 
 /** Teacher feedback button: only rendered for superusers (`superusers/{uid}` in Firestore). */
@@ -81,6 +82,7 @@ const TABS = [['/', 'Home', 'home'], ['/lessons', 'Lessons', 'book'], ['/practis
 
 export default function App() {
   const t = useT();
+  const lang = useLang();
   const path = normalise(usePath());
   const route = ROUTES[path] ?? lessonRoute(path) ?? moduleRoute(path) ?? NOT_FOUND;
   const main = useRef<HTMLElement>(null);
@@ -92,13 +94,15 @@ export default function App() {
 
   // On route change: new title, page view (only sent after consent), and focus the h1 so screen readers hear the new page.
   useEffect(() => {
-    document.title = route.title;
+    // Lesson and module pages set their own title once the text has loaded, in the learner's language.
+    if (lang === 'en') document.title = route.title;
+    else if (!/^\/(lessons|modules)\//.test(path)) document.title = `${t(route.title.split(': ')[0])}: ${APP_NAME}`;
     trackPage(path);
     if (first.current) { first.current = false; return; }
     window.scrollTo(0, 0);
     const h1 = main.current?.querySelector<HTMLElement>('h1');
     if (h1) { h1.tabIndex = -1; h1.focus(); }
-  }, [path, route.title]);
+  }, [path, route.title, lang]);
 
   const canInst = useSyncExternalStore(subscribe, canInstall, () => false);
   const tabs: NavItem[] = TABS.map(([href, label, icon]) => ({ href, label: t(label), icon, current: path === href || (href === '/lessons' && /^\/(lessons|modules)\//.test(path)) }));
