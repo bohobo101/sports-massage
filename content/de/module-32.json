@@ -1,3 +1,509 @@
 {
-  "lessons": []
+  "lessons": [
+    {
+      "id": "m32-l1-side-posture",
+      "title": "Haltung von der Seite: Hohlkreuz, Flachrücken und Sway-Back",
+      "sections": [
+        {
+          "id": "m32-l1-what",
+          "heading": "Was ein Haltungstyp ist und was nicht",
+          "paragraphs": [
+            "Stellt sich eine Klientin seitlich zu dir, sollte die Wirbelsäule sanfte Kurven bilden: nach vorn im Nacken, nach hinten im oberen Rücken, nach vorn im unteren Rücken. Ein **Haltungstyp** ist ein Name dafür, wie diese Kurven beim entspannten Stehen häufig von der üblichen Form abweichen.",
+            "Die vier Typen in der Seitenansicht sind **lordotisch** (dein Kurs nennt es Hohlkreuz), **kyphotisch**, **Flachrücken** und **Sway-Back-Haltung**. Sie beschreiben Gewohnheit und Muskelbalance. Sie sind etwas anderes als strukturelle Probleme, bei denen die Knochen selbst anders geformt sind.",
+            "Eine Kurve ist für sich genommen kein Fehler. Eine Kurve im unteren Rücken von 40 bis 60 Grad ist typisch, und die meisten Menschen mit einer tieferen Kurve haben keine Beschwerden und brauchen keine Behandlung."
+          ],
+          "picture": "Vier Personen an einer Bushaltestelle, von der Seite gesehen: Eine streckt den Po heraus, eine ist über ein Handy gebeugt, eine ist flach gebügelt, und eine lehnt sich mit den Hüften an eine unsichtbare Stange.",
+          "memoryAid": {
+            "title": "Erst die Form benennen",
+            "text": "Schau auf die Kurve, dann auf das Becken, dann frage, wie es der Klientin geht. Die Form allein ist nie die Diagnose."
+          },
+          "onTheCouch": "Betrachte die Klientin im entspannten Stand von der Seite und schreibe in einfachen Worten auf, was du siehst. Behandle die Haltung als einen Hinweis neben ihrer Geschichte und ihrer Bewegung.",
+          "simpler": "Menschen stehen in unterschiedlichen Formen. Vier häufige Formen von der Seite haben Namen. Eine Form kann andeuten, welche Muskeln kurz oder lang sind, sie beweist aber nicht, was Schmerzen verursacht."
+        },
+        {
+          "id": "m32-l1-three",
+          "heading": "Hohlkreuz, Flachrücken und Sway-Back unterscheiden",
+          "paragraphs": [
+            "**Hohlkreuz (lordotisch):** Die Kurve im unteren Rücken ist tiefer, und das Becken kippt nach vorn, wie eine Schüssel, aus der vorn Wasser läuft. Hüftbeuger und unterer Rücken sind tendenziell verkürzt. Bauchmuskeln, großer Gesäßmuskel und ischiocrurale Muskulatur sind tendenziell verlängert.",
+            "**Flachrücken:** Die Kurve im unteren Rücken ist abgeflacht, ebenso der untere Teil des oberen Rückens. Das Becken steht gerade oder kippt weniger nach vorn als üblich. Ischiocrurale Muskulatur und großer Gesäßmuskel sind tendenziell verkürzt, die Hüftbeuger verlängert.",
+            "**Sway-Back:** Das ganze Becken schiebt sich nach vorn, während der Oberkörper dahinter nach hinten driftet. Der gerundete Teil des oberen Rückens ist länger und reicht bis in den oberen Teil des unteren Rückens.",
+            "Eine Warnung zur Wortwahl. Manche Gesundheitsseiten verwenden „swayback“ als anderen Namen für eine tiefe Kurve im unteren Rücken. In der Haltungsbeurteilung ist Sway-Back ein eigener Typ. Sagt jemand das Wort zu dir, frage, was gemeint ist."
+          ],
+          "picture": "Eine Wasserschüssel für das Becken. Beim Hohlkreuz läuft vorn etwas heraus, beim Flachrücken bleibt sie gerade, und beim Sway-Back wird die ganze Schüssel nach vorn getragen.",
+          "memoryAid": {
+            "title": "Kippen, flach, schieben",
+            "text": "Hohlkreuz kippt, Flachrücken flacht ab, Sway-Back schiebt."
+          },
+          "onTheCouch": "Nutze die Lotlinie: Stell dir eine Schnur vor, die an Ohr, Schulter, Hüfte, Knie und Knöchel vorbeihängt. Beim Sway-Back liegen die Hüften vor der Schnur und der Brustkorb dahinter.",
+          "simpler": "Hohlkreuz heißt tiefe Kurve mit nach vorn gekipptem Becken. Flachrücken heißt kaum eine Kurve. Sway-Back heißt, die Hüften sind nach vorn gerutscht und der Brustkorb ist nach hinten gewandert."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m32-q1-1",
+          "prompt": "Von der Seite kippt das Becken einer Klientin nach vorn, und die Kurve im unteren Rücken ist tief. Welcher Typ ist das?",
+          "options": [
+            "Flachrücken",
+            "Hohlkreuz (lordotisch)",
+            "Sway-Back",
+            "Skoliose"
+          ],
+          "answer": 1,
+          "explanation": "Eine tiefere Kurve im unteren Rücken mit nach vorn gekipptem Becken ist der lordotische Typ oder das Hohlkreuz. Beim Flachrücken geht die Kurve verloren, beim Sway-Back schiebt sich das Becken nach vorn, und Skoliose ist eine seitliche Kurve."
+        },
+        {
+          "id": "m32-q1-2",
+          "prompt": "Was unterscheidet Sway-Back vom Hohlkreuz?",
+          "options": [
+            "Die Wirbelsäule biegt sich zur Seite",
+            "Der untere Rücken ist völlig gerade und das Becken kippt nach oben",
+            "Die Schultern stehen unterschiedlich hoch",
+            "Das ganze Becken schiebt sich nach vorn und der Oberkörper driftet nach hinten"
+          ],
+          "answer": 3,
+          "explanation": "Beim Sway-Back verschiebt sich das Becken als Ganzes nach vorn. Beim Hohlkreuz kippt es stattdessen. Eine seitliche Biegung oder ungleiche Schultern würden an eine Skoliose denken lassen."
+        },
+        {
+          "id": "m32-q1-3",
+          "prompt": "Welche Muskeln sind beim Hohlkreuz tendenziell verkürzt?",
+          "options": [
+            "Die Hüftbeuger",
+            "Die ischiocrurale Muskulatur",
+            "Die Bauchmuskeln",
+            "Der große Gesäßmuskel"
+          ],
+          "answer": 0,
+          "explanation": "Bei nach vorn gekipptem Becken befinden sich die Hüftbeuger in verkürzter Position. Ischiocrurale Muskulatur, Bauchmuskeln und großer Gesäßmuskel sind tendenziell verlängert."
+        },
+        {
+          "id": "m32-q1-4",
+          "prompt": "Eine Klientin hat eine tiefe Kurve im unteren Rücken und gar keine Schmerzen. Was sagst du ihr am besten?",
+          "options": [
+            "Ihr Rücken wird bald geschädigt sein",
+            "Sie muss jede Bewegung einstellen",
+            "Viele Menschen haben eine tiefere Kurve ohne Beschwerden und brauchen keine Behandlung",
+            "Du kannst die Kurve in einer Sitzung begradigen"
+          ],
+          "answer": 2,
+          "explanation": "Die meisten Menschen mit einer tieferen Kurve haben keine Beschwerden und brauchen keine Behandlung. Einer Klientin wegen ihrer Form Angst zu machen, ist unfreundlich und durch die Evidenz nicht gestützt."
+        }
+      ]
+    },
+    {
+      "id": "m32-l2-upper-back",
+      "title": "Rund, verdreht und gekreuzt: Kyphose, Skoliose und oberes Kreuzsyndrom",
+      "sections": [
+        {
+          "id": "m32-l2-kyphosis",
+          "heading": "Kyphose: der runde obere Rücken",
+          "paragraphs": [
+            "Der obere Rücken ist bei allen leicht gerundet. Eine natürliche Kurve liegt bei etwa 20 bis 45 Grad. **Kyphose** ist der gängige Name für eine größere Kurve, die gebeugt oder rund aussieht.",
+            "Die **posturale Kyphose** ist die häufigste Form und zeigt sich oft im Jugendalter. Die Kurve ist gleichmäßig und lässt sich oft aufrichten, wenn man die Person bittet, sich groß zu machen. Beim **Morbus Scheuermann** ist es anders: Die Vorderseite der Wirbel wächst langsamer als die Rückseite, sodass die Knochen keilförmig werden. Eine Kyphose kann auch auf eine Verletzung, Arthritis oder Osteoporose folgen.",
+            "Eine starke Kurve kann heftige Rückenschmerzen und Atemprobleme verursachen. Wer glaubt, eine Kyphose zu haben, sollte zur Hausarztpraxis gehen."
+          ],
+          "picture": "Ein Stapel quadratischer Toastscheiben ergibt einen geraden Turm. Schneide jede Scheibe keilförmig, und der Turm biegt sich. Das ist Scheuermann.",
+          "memoryAid": {
+            "title": "Kann sie sich groß machen?",
+            "text": "Eine haltungsbedingte Rundung ändert sich meist beim Aufrichten. Eine strukturelle nicht."
+          },
+          "onTheCouch": "Bitte die Klientin, sich so groß zu machen, wie es angenehm geht. Bleibt die Kurve fest, ist sie neu oder ist die Klientin älter oder hat Osteoporose, halte den Druck leicht und schlage einen Besuch in der Hausarztpraxis vor. Biete zusätzliche Kissen an, damit sie bequem liegen kann.",
+          "simpler": "Kyphose heißt, dass der obere Rücken runder ist als üblich. Meist ist es eine Gewohnheit und lässt sich durch Aufrichten korrigieren. Manchmal haben sich die Knochen verformt, und das gehört in die Hausarztpraxis."
+        },
+        {
+          "id": "m32-l2-scoliosis",
+          "heading": "Skoliose: die Kurve, die sich zur Seite dreht",
+          "paragraphs": [
+            "Bei der **Skoliose** dreht und biegt sich die Wirbelsäule zur Seite. Sie kann in jedem Alter auftreten, beginnt aber am häufigsten zwischen 10 und 15 Jahren.",
+            "Achte auf ungleiche Schultern, eine hervorstehende Schulter oder Hüfte, auf einer Seite hervorstehende Rippen, ein Neigen zu einer Seite oder Kleidung, die nie gerade fällt. Erwachsene mit Skoliose haben häufiger als Kinder Rückenschmerzen dabei.",
+            "Meist ist sie kein Zeichen für etwas Ernstes, und leichte Kurven brauchen vielleicht keine Behandlung. Allgemeine Bewegung tut gut und sollte nicht gemieden werden, außer eine Ärztin oder ein Arzt rät davon ab. Es ist nicht klar, ob Rückenübungen die Kurve selbst verbessern, versprich das also auch nicht von der Massage."
+          ],
+          "picture": "Ein Mantel auf einem schiefen Bügel. Eine Schulter hängt immer tiefer, und der Saum liegt nie gerade.",
+          "memoryAid": {
+            "title": "S wie seitwärts",
+            "text": "Skoliose geht zur Seite und verdreht sich auch."
+          },
+          "onTheCouch": "Bemerkst du Zeichen, die noch niemand untersucht hat, schlage ruhig die Hausarztpraxis vor. Weiß die Klientin schon davon, frage, was angenehm ist, stütze die Hohlräume mit Kissen und behandle die schmerzenden Muskeln, nicht die Kurve.",
+          "simpler": "Skoliose ist eine Wirbelsäule, die sich zur Seite biegt und verdreht. Sie ist oft leicht. Massage kann schmerzende Muskeln entlasten, richtet aber die Wirbelsäule nicht gerade."
+        },
+        {
+          "id": "m32-l2-upper",
+          "heading": "Oberes Kreuzsyndrom: die Schreibtischhaltung",
+          "paragraphs": [
+            "Das **obere Kreuzsyndrom** (Upper Crossed Syndrome) beschreibt drei Dinge zusammen: Der Kopf schiebt sich nach vorn, die Schultern runden sich, und die Kurve im oberen Rücken nimmt zu. Das Kreuz entsteht, wenn man eine Linie durch die tendenziell verkürzten Muskeln zieht und eine zweite durch die tendenziell verlängerten.",
+            "Bei dieser Haltung sind Brustmuskeln, Musculi suboccipitales, Musculus sternocleidomastoideus und Skalenusmuskeln tendenziell verkürzt. Musculi rhomboidei, vorderer Sägemuskel sowie mittlerer und unterer Trapezmuskel sind tendenziell verlängert.",
+            "Jetzt der ehrliche Teil. Eine Übersichtsarbeit zu korrigierenden Übungen fand, dass sich die Haltung deutlich verbesserte, Schmerz und Funktion aber nicht verlässlich. Nutze das Muster also zur Planung deiner Arbeit und beurteile den Erfolg danach, wie sich die Klientin fühlt und bewegt."
+          ],
+          "picture": "Eine Schildkröte, die aufs Handy schaut: Kopf raus, Schultern rund, Panzer gewölbt.",
+          "memoryAid": {
+            "title": "Vorn kurz, hinten lang",
+            "text": "Die Brustvorderseite ist kurz und fest. Die Muskeln zwischen den Schulterblättern sind lang und müde."
+          },
+          "onTheCouch": "Arbeite an Brust und Nackenrückseite ebenso wie an der schmerzenden Stelle zwischen den Schulterblättern. Ergänze eine Bewegung, die der Klientin Freude macht, und prüfe erneut die Bewegung, die ihr wichtig ist.",
+          "simpler": "Das obere Kreuzsyndrom ist die Schreibtischhaltung: Kopf nach vorn, Schultern rund, oberer Rücken gekrümmt. Die Brust ist oft verkürzt und der obere Rücken oft gedehnt."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m32-q2-1",
+          "prompt": "Welches Zeichen spricht für eine posturale statt einer strukturellen Kyphose?",
+          "options": [
+            "Die Kurve ändert sich nie",
+            "Die Kurve wird kleiner, wenn sich die Person aufrichtet",
+            "Die Wirbel sind keilförmig",
+            "Die Wirbelsäule dreht sich zur Seite"
+          ],
+          "answer": 1,
+          "explanation": "Die posturale Kyphose ist gleichmäßig und lässt sich oft durch Aufrichten korrigieren. Keilförmige Wirbel gehören zum Morbus Scheuermann, und eine seitliche Verdrehung ist eine Skoliose."
+        },
+        {
+          "id": "m32-q2-2",
+          "prompt": "Welcher Befund passt zur Skoliose?",
+          "options": [
+            "Beide Schultern runden sich gleichmäßig",
+            "Ein flacher unterer Rücken",
+            "Beide Füße drehen nach außen",
+            "Rippen oder eine Schulter stehen auf einer Seite hervor"
+          ],
+          "answer": 3,
+          "explanation": "Skoliose ist eine seitliche Kurve mit Drehung, daher sieht eine Seite anders aus als die andere. Eine gleichmäßige Rundung beider Schultern passt eher zum oberen Kreuzsyndrom oder zur Kyphose."
+        },
+        {
+          "id": "m32-q2-3",
+          "prompt": "Welche Muskeln sind beim oberen Kreuzsyndrom tendenziell verkürzt?",
+          "options": [
+            "Brustmuskeln und Musculi suboccipitales",
+            "Musculi rhomboidei und unterer Trapezmuskel",
+            "Ischiocrurale Muskulatur und Gesäßmuskeln",
+            "Vorderer Sägemuskel und mittlerer Trapezmuskel"
+          ],
+          "answer": 0,
+          "explanation": "Die Brustvorderseite und die Schädelbasis verkürzen sich tendenziell. Musculi rhomboidei, vorderer Sägemuskel sowie mittlerer und unterer Trapezmuskel sind tendenziell verlängert."
+        },
+        {
+          "id": "m32-q2-4",
+          "prompt": "Was sagt die Evidenz zu korrigierenden Übungen beim oberen Kreuzsyndrom?",
+          "options": [
+            "Sie heilen Nackenschmerzen jedes Mal",
+            "Sie verschlechtern die Haltung",
+            "Die Haltung verbessert sich, Schmerz und Funktion aber nicht verlässlich",
+            "Es wurde nie untersucht"
+          ],
+          "answer": 2,
+          "explanation": "Die Übersichtsarbeit fand deutliche Haltungsänderungen, aber uneinheitliche Vorteile für Schmerz und Funktion. Deshalb prüfst du erneut, was der Klientin wichtig ist."
+        }
+      ]
+    },
+    {
+      "id": "m32-l3-facets",
+      "title": "Facettengelenke, Wirbelgleiten und alltägliche Rückenschmerzen",
+      "sections": [
+        {
+          "id": "m32-l3-facet",
+          "heading": "Schmerz an den Facettengelenken",
+          "paragraphs": [
+            "**Facettengelenke** sind die kleinen Gelenke auf der Rückseite der Wirbelsäule. Sie stabilisieren sie und führen Beugen und Drehen. Ihre Enden sind von Knorpel überzogen. Nutzt er sich ab, kann das Gelenk schmerzhaft und steif werden. Das nennt man **Facettengelenkarthrose**.",
+            "Der Hinweis ist die Richtung. Der Schmerz wird bei **Extension** (Zurücklehnen) und **Rotation** (Drehen) stärker. Er sitzt nahe der Wirbelsäule, kann dumpf oder stechend sein und ist druckempfindlich. Er kann auch in einiger Entfernung gespürt werden, das nennt man übertragenen Schmerz.",
+            "Wahrscheinlicher ist sie ab 45 Jahren und bei körperlicher Arbeit, früheren Rückenverletzungen oder Bandscheibenverschleiß. In seltenen Fällen kann sie auf Nerven oder das Rückenmark drücken und Schwäche in Armen oder Beinen oder Probleme mit Blase oder Darm verursachen. Das ist ein Notfall."
+          ],
+          "picture": "Dachziegel, die sich überlappen. Lehnst du dich zurück, werden sie zusammengedrückt. Sind die Ziegel abgenutzt, reiben sie.",
+          "memoryAid": {
+            "title": "Zurück und drehen",
+            "text": "Facetten melden sich, wenn du dich zurücklehnst und drehst."
+          },
+          "onTheCouch": "Ist Zurücklehnen und Drehen die schmerzhafte Richtung, vermeide Lagerungen, die den unteren Rücken ins Hohlkreuz zwingen. Ein Kissen unter dem Bauch in Bauchlage kann helfen.",
+          "simpler": "Facettengelenke sind kleine Gelenke hinten an der Wirbelsäule. Sind sie abgenutzt, tut Zurücklehnen und Drehen am meisten weh."
+        },
+        {
+          "id": "m32-l3-slip",
+          "heading": "Spondylolisthesis: ein Wirbel gleitet nach vorn",
+          "paragraphs": [
+            "Bei der **Spondylolisthesis** (sprich: Spon-dy-lo-lis-THE-sis) gleitet ein Wirbel nach vorn. Am häufigsten ist das im unteren Rücken. Es ist nicht dasselbe wie ein Bandscheibenvorfall.",
+            "Der Schmerz ist oft beim Stehen oder Gehen stärker und lässt beim Sitzen oder Vorbeugen nach. Er kann ins Gesäß oder in die Oberschenkel ausstrahlen, die ischiocrurale Muskulatur kann verspannt sein, und in einem Bein kann Taubheit oder Kribbeln auftreten. Manche Menschen haben keine Beschwerden.",
+            "Bei jungen Menschen kann es mit einer **Spondylolyse** beginnen, einem Ermüdungsbruch in einer dünnen Knochenbrücke namens Pars. Sportarten, bei denen der Rücken oft ins Hohlkreuz geht, wie Turnen und Gewichtheben, erhöhen die Wahrscheinlichkeit."
+          ],
+          "picture": "Eine Schublade in einer Kommode, die ein Stück herausgerutscht ist und nicht mehr bündig sitzt.",
+          "memoryAid": {
+            "title": "Listhese heißt Gleiten",
+            "text": "Lyse ist der Bruch. Listhese ist das Gleiten."
+          },
+          "onTheCouch": "Eine jugendliche Turnerin mit einseitigem Rückenschmerz beim Überstrecken muss zur Ärztin oder zum Arzt, nicht zur Tiefenmassage. Vermeide bei bereits Diagnostizierten, den Rücken in die Extension zu zwingen, und arbeite nach dem Rat ihrer Physiotherapie.",
+          "simpler": "Ein Wirbel ist etwas nach vorn gerutscht. Stehen und Überstrecken tun oft weh. Sitzen oder Vorbeugen hilft oft. Vor einer Massage braucht es eine richtige Abklärung."
+        },
+        {
+          "id": "m32-l3-everyday",
+          "heading": "Alltägliche Rückenschmerzen und wann sie nicht alltäglich sind",
+          "paragraphs": [
+            "Rückenschmerzen sind sehr häufig und bessern sich meist innerhalb weniger Wochen. Oft gibt es keine einzelne klare Ursache. Die Behandlung im NHS kann Bewegung und **manuelle Therapie** umfassen, bei der eine ausgebildete Person Muskeln und Gelenke massiert und bewegt.",
+            "Rate zur Hausarztpraxis, wenn sich der Schmerz nach einigen Wochen nicht gebessert hat, nachts oder nach Ruhe schlimmer ist, von zwischen den Schulterblättern kommt, mit einer Formveränderung oder unerklärtem Gewichtsverlust einhergeht oder beim Husten oder Niesen stärker wird.",
+            "Schicke die Person noch am selben Tag dringend zu Hilfe, wenn sie dabei Fieber hat oder sich krank fühlt. Bei Schwäche, Kribbeln oder Taubheit in beiden Beinen, Gefühlsverlust im Bereich der Genitalien oder des Afters, neuen Veränderungen von Blase oder Darm, Brustschmerz oder Schmerz nach einem schweren Unfall den örtlichen Notruf wählen oder in die Notaufnahme gehen."
+          ],
+          "picture": "Eine Ampel. Grün ist ein gewöhnlicher Schmerz, der nachlässt. Gelb ist die Hausarztpraxis. Rot ist beide Beine, Sattelbereich taub, Blase oder Darm.",
+          "memoryAid": {
+            "title": "Beide, unten, Blase",
+            "text": "Beide Beine, Taubheit unten und Veränderungen von Blase oder Darm: stoppen und schicken."
+          },
+          "onTheCouch": "Stelle die Fragen zu den Warnzeichen jedes Mal, auch bei einer Klientin, die du kennst. Ist eine Antwort Ja, massiere nicht. Erkläre warum und hilf ihr, Versorgung zu bekommen.",
+          "simpler": "Die meisten Rückenschmerzen bessern sich. Sind beide Beine schwach oder taub oder haben sich Blase, Darm oder Sattelbereich verändert, ist es ein Notfall."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m32-q3-1",
+          "prompt": "Welche Bewegungen verschlimmern Facettengelenkschmerzen meist?",
+          "options": [
+            "Vorbeugen im Sitzen",
+            "Zurücklehnen und Drehen",
+            "Still liegen",
+            "Die Knöchel bewegen"
+          ],
+          "answer": 1,
+          "explanation": "Extension und Rotation drücken die Facettengelenke zusammen. Vorbeugen entlastet sie meist."
+        },
+        {
+          "id": "m32-q3-2",
+          "prompt": "Was ist bei der Spondylolisthesis passiert?",
+          "options": [
+            "Eine Bandscheibe hat sich zwischen zwei Knochen hervorgedrückt",
+            "Die Wirbelsäule hat sich zur Seite verdreht",
+            "Ein Hüftmuskel ist gerissen",
+            "Ein Wirbel ist nach vorn geglitten"
+          ],
+          "answer": 3,
+          "explanation": "Spondylolisthesis ist ein Gleiten eines Wirbels nach vorn. Ein Bandscheibenproblem und eine Skoliose sind andere Erkrankungen."
+        },
+        {
+          "id": "m32-q3-3",
+          "prompt": "Was lindert den Schmerz bei Spondylolisthesis oft?",
+          "options": [
+            "Sitzen oder Vorbeugen",
+            "Lange stehen",
+            "Nach hinten überstrecken",
+            "Schnell bergauf gehen"
+          ],
+          "answer": 0,
+          "explanation": "Der Schmerz ist oft beim Stehen oder Gehen stärker und lässt beim Sitzen oder Vorbeugen nach."
+        },
+        {
+          "id": "m32-q3-4",
+          "prompt": "Eine Klientin mit Rückenschmerzen sagt, beide Beine fühlen sich schwach an und sie kann kaum Wasser lassen. Was tust du?",
+          "options": [
+            "Den unteren Rücken kräftig massieren",
+            "Einen Termin für nächste Woche vereinbaren",
+            "Aufhören und ihr Notfallhilfe holen",
+            "Die ischiocrurale Muskulatur dehnen"
+          ],
+          "answer": 2,
+          "explanation": "Schwäche in beiden Beinen mit Blasenveränderungen kann Druck auf die Nerven am unteren Ende der Wirbelsäule bedeuten. Das ist ein Fall für den Notruf oder die Notaufnahme."
+        }
+      ]
+    },
+    {
+      "id": "m32-l4-sij-piriformis",
+      "title": "Gesäßschmerz: das Iliosakralgelenk und der Musculus piriformis",
+      "sections": [
+        {
+          "id": "m32-l4-sij",
+          "heading": "Das Iliosakralgelenk",
+          "paragraphs": [
+            "Die beiden **Iliosakralgelenke** verbinden die Wirbelsäule mit dem Becken, dort, wo das Kreuzbein auf das Darmbein trifft. Sie gehören zu den größten Gelenken des Körpers. Entzündet sich eines oder beide, nennt man das **Sakroiliitis**.",
+            "Der Schmerz sitzt im unteren Rücken und Gesäß und kann in Hüfte oder Oberschenkel ausstrahlen. Er ist oft nach langem Sitzen oder Stehen oder beim Drehen der Hüfte stärker. Morgensteifigkeit von mehr als einer Stunde ist ein wichtiger Hinweis.",
+            "Arthritis ist die Hauptursache, darunter **Morbus Bechterew**, bei dem es ein frühes Zeichen sein kann. Es kann auch in der Schwangerschaft vorkommen, wenn Hormone die Gelenke lockern."
+          ],
+          "picture": "Zwei Schlusssteine, einer auf jeder Seite, eingekeilt, wo der Bogen des Beckens auf die Säule der Wirbelsäule trifft.",
+          "memoryAid": {
+            "title": "Eine Stunde am Morgen",
+            "text": "Ein paar Minuten steif ist normal. Mehr als eine Stunde steif ist ein Grund für die Hausarztpraxis."
+          },
+          "onTheCouch": "Frage, wie lange die Morgensteifigkeit dauert. Eine jüngere Klientin mit langer Morgensteifigkeit und Gesäßschmerz sollte zur Hausarztpraxis. Arbeite sanft rund um die Gesäßmuskeln und versuche nie, das Gelenk zu knacken.",
+          "simpler": "Die Iliosakralgelenke verbinden Wirbelsäule und Becken. Schmerzen sie, spürst du es tief unten und im Gesäß. Lange Morgensteifigkeit gehört in die Hausarztpraxis."
+        },
+        {
+          "id": "m32-l4-piri",
+          "heading": "Piriformis-Syndrom",
+          "paragraphs": [
+            "Der **Musculus piriformis** ist ein flacher, schmaler Muskel tief im Gesäß. Der Nervus ischiadicus verläuft meist direkt darunter. Beim **Piriformis-Syndrom** drückt der Muskel auf den Nerv und verursacht Schmerz, Brennen, Kribbeln oder Taubheit im Gesäß und die Beinrückseite hinunter.",
+            "Es fühlt sich sehr wie eine Ischialgie vom Rücken an, aber die Engstelle liegt im Gesäß. Es ist nicht sehr häufig. Man schätzt, dass es nur etwa 0,3 bis 6 Prozent der Schmerzen im unteren Rücken verursacht. Langes Sitzen, Treppensteigen, Gehen und Laufen können es auslösen.",
+            "Es gibt keinen einzelnen Test, der es beweist. Ärztinnen und Ärzte finden es, indem sie andere Ursachen ausschließen. Beim **FAIR-Test** liegt die Person auf der gesunden Seite, die obere Hüfte und das Knie sind 90 Grad gebeugt. Die Hüfte wird über den Körper bewegt und nach innen gedreht. Schmerz dort, wo der Nerv auf den Piriformis trifft, ist ein positives Ergebnis."
+          ],
+          "picture": "Ein Gartenschlauch, der unter einer Fußmatte verläuft. Steht jemand auf der Matte, kommt weiter unten weniger Wasser an.",
+          "memoryAid": {
+            "title": "FAIR-Druck",
+            "text": "Flexion, ADduktion, Innenrotation: Die FAIR-Position bringt den Piriformis auf Dehnung."
+          },
+          "onTheCouch": "Zur Behandlung können Ruhe, Dehnen und Kräftigen sowie ergänzend Massage gehören. Arbeite zuerst langsam an den Gesäßmuskeln. Löst dein Druck ein Kribbeln das Bein hinunter aus, geh von dieser Stelle weg. Taubheit oder Schwäche, die sich ausbreitet, gehört in die Hausarztpraxis.",
+          "simpler": "Ein kleiner tiefer Gesäßmuskel kann auf den großen Beinnerv drücken. Es fühlt sich wie Ischialgie an. Es ist ziemlich selten, also erst auf Rückenprobleme prüfen."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m32-q4-1",
+          "prompt": "Welcher Hinweis bei Iliosakralschmerz sollte dich zur Hausarztpraxis raten lassen?",
+          "options": [
+            "Nach einem kurzen Spaziergang besser fühlen",
+            "Morgensteifigkeit von mehr als einer Stunde",
+            "Leichtes Ziehen nach der Gartenarbeit",
+            "Zwei Minuten Steifigkeit beim Aufwachen"
+          ],
+          "answer": 1,
+          "explanation": "Steifigkeit von mehr als einer Stunde spricht für eine entzündliche Ursache wie den Morbus Bechterew, und das braucht eine ärztliche Abklärung."
+        },
+        {
+          "id": "m32-q4-2",
+          "prompt": "Wo wird der Nervus ischiadicus beim Piriformis-Syndrom eingeengt?",
+          "options": [
+            "Im Nacken durch eine Bandscheibe",
+            "In der Kniekehle",
+            "Am Knöchel",
+            "Im Gesäß durch den Piriformis"
+          ],
+          "answer": 3,
+          "explanation": "Der Nerv verläuft meist unter dem Piriformis, tief im Gesäß, und dort wird er gedrückt."
+        },
+        {
+          "id": "m32-q4-3",
+          "prompt": "Wofür stehen die Buchstaben im FAIR-Test?",
+          "options": [
+            "Flexion, Adduktion, Innenrotation",
+            "Vorn, quer, innen, hinten",
+            "Flexion, Abduktion, Außenrotation",
+            "Fuß, Knöchel, Spann, Rotation"
+          ],
+          "answer": 0,
+          "explanation": "Die Hüfte wird gebeugt, über den Körper bewegt und nach innen gedreht. Dadurch wird der Piriformis über dem Nerv gedehnt."
+        },
+        {
+          "id": "m32-q4-4",
+          "prompt": "Dein Druck auf das Gesäß löst bei der Klientin ein Kribbeln das Bein hinunter aus. Was solltest du tun?",
+          "options": [
+            "Fester drücken, bis es aufhört",
+            "Ihr sagen, das heißt, es wirkt",
+            "Von der Stelle weggehen und sanfter arbeiten",
+            "Zwei Minuten halten"
+          ],
+          "answer": 2,
+          "explanation": "Kribbeln bedeutet, dass du einen Nerv reizt. Nervenbeschwerden sind ein Grund, sich zurückzunehmen, nicht durchzudrücken."
+        }
+      ]
+    },
+    {
+      "id": "m32-l5-hip-groin",
+      "title": "Leistenzerrung, Hernie, schnappende Hüfte und Bursitis an der Hüfte",
+      "sections": [
+        {
+          "id": "m32-l5-groin",
+          "heading": "Leisten- und Hüftzerrungen",
+          "paragraphs": [
+            "Eine **Hüftzerrung** ist ein überdehnter oder gerissener Muskel rund um die Hüfte. Oft sind die Adduktoren an der Oberschenkelinnenseite, die Hüftbeuger vorn und die unteren Bauchmuskeln betroffen. Der Riss liegt häufig nahe der Stelle, wo der Muskel in seine Sehne übergeht.",
+            "Sie kann plötzlich entstehen, durch eine Dehnung, einen Sturz oder einen Schlag, oder langsam durch wiederholte Belastung. Einmal gezerrt, verletzt sich der Muskel leichter wieder.",
+            "Für die ersten zwei bis drei Tage gilt **PRICE**: Protection (Schutz), Rest (Ruhe), Ice (Eis), Compression (Kompression) und Elevation (Hochlagern). Vermeide in diesen ersten Tagen Wärme, Alkohol und Massage. Dann beginnt die Bewegung, sobald sie möglich ist, ohne dass Schmerz sie stoppt."
+          ],
+          "picture": "Ein neues Seil, das dort ausfranst, wo es den Haken trifft. Die Schwachstelle ist die Verbindung.",
+          "memoryAid": {
+            "title": "PRICE vor dem Preis",
+            "text": "Schützen, ruhen, kühlen, komprimieren, hochlagern. Massage kommt später."
+          },
+          "onTheCouch": "Massiere eine frische Leistenzerrung nicht. Später: immer erklären, Einwilligung einholen, sicher abdecken und eine Begleitperson oder eine Selbstmassage anbieten, denn dies ist ein intimer Bereich.",
+          "simpler": "Eine Leistenzerrung ist ein gezerrter Muskel an der Oberschenkelinnenseite oder Hüfte. Ein paar Tage ruhen und kühlen. Massage wartet, bis die frühe Schwellungsphase vorbei ist."
+        },
+        {
+          "id": "m32-l5-hernias",
+          "heading": "Hernie oder „Sportlerleiste“?",
+          "paragraphs": [
+            "Bei einer echten **Hernie** drückt sich ein Teil eines Organs, etwa des Darms, durch eine Schwachstelle in der Muskelwand. Eine **Leistenhernie** zeigt sich in der Leiste und eine **Schenkelhernie** oben am Oberschenkel nahe der Leiste. Es kann eine Beule geben, die beim Husten größer und im Liegen kleiner wird, mit einem schweren, ziehenden Gefühl.",
+            "Wer glaubt, eine Hernie zu haben, sollte zur Hausarztpraxis gehen. Treten Schmerzen mit geschwollenem Bauch, Erbrechen, Verstopfung oder hohem Fieber auf, ist dringend Hilfe nötig.",
+            "Eine **Sportlerleiste** ist keine echte Hernie. Sie ist eine Zerrung oder ein Riss im Weichgewebe des Unterbauchs oder der Leiste, durch heftiges Drehen oder Richtungswechsel. Es gibt keine Vorwölbung. Sie bessert sich in Ruhe, kehrt beim Sport zurück und schmerzt bei einem Sit-up gegen Widerstand. Dein Kurs nennt sie auch Fußballerhernie oder Gilmore’s Groin."
+          ],
+          "picture": "Ein Fahrradschlauch, der sich durch einen Riss im Reifen wölbt, ist eine echte Hernie. Ein ausgefranster Reifen ohne Wölbung ist eine Sportlerleiste.",
+          "memoryAid": {
+            "title": "Beule oder keine Beule",
+            "text": "Beule heißt echte Hernie und Hausarztpraxis. Keine Beule, aber Leistenschmerz beim Drehen, kann eine Sportlerleiste sein, und auch die braucht eine Abklärung."
+          },
+          "onTheCouch": "Drücke nie auf eine Beule in der Leiste und versuche nicht, sie zurückzuschieben. Halte dich fern und verweise weiter.",
+          "simpler": "Eine echte Hernie ist etwas Inneres, das durch eine Schwachstelle herausdrückt. Sie macht eine Beule. Eine Sportlerleiste ist ein Riss ohne Beule. Beide brauchen eine richtige Abklärung."
+        },
+        {
+          "id": "m32-l5-snap",
+          "heading": "Schnappende Hüfte",
+          "paragraphs": [
+            "Eine **schnappende Hüfte** ist ein Schnappen oder Knacken beim Gehen, beim Aufstehen vom Stuhl oder beim Schwingen des Beins. Es entsteht, wenn eine Sehne oder ein Muskel über einen Knochenvorsprung gleitet.",
+            "Außen schnappt das Iliotibialband über den **großen Trochanter**. Das ist die häufigste Stelle. Vorn kann es der gerade Schenkelmuskel oder die Sehne des Musculus iliopsoas sein. Hinten, seltener, bleibt eine Sehne der ischiocruralen Muskulatur am Sitzbein hängen. Tänzerinnen und Tänzer neigen besonders dazu.",
+            "Meist ist es schmerzlos und harmlos, kann aber zu einer Bursitis führen. Haken, Blockieren oder Schmerz tief in der Leiste kann ein gerissenes **Labrum** bedeuten, den Knorpelrand der Gelenkpfanne, und das braucht eine ärztliche Abklärung."
+          ],
+          "picture": "Eine Gitarrensaite, die über einen Fingerknöchel gezogen wird: pling.",
+          "memoryAid": {
+            "title": "Außen, vorn, hinten",
+            "text": "Band außen, Hüftbeuger vorn, ischiocrurale Sehne hinten."
+          },
+          "onTheCouch": "Bitte die Klientin, dir das Schnappen zu zeigen, und fühle mit flacher Hand, wo es passiert. Arbeite an den Muskeln, die zu dieser Sehne gehören, nicht am Knochenpunkt.",
+          "simpler": "Eine Sehne schnappt über einen Knochenvorsprung und klickt. Tut es nicht weh, ist es meist harmlos. Blockiert die Hüfte oder schmerzt es tief innen, verweise weiter."
+        },
+        {
+          "id": "m32-l5-bursa",
+          "heading": "Bursitis an der Hüfte",
+          "paragraphs": [
+            "Eine **Bursa** ist ein kleiner flüssigkeitsgefüllter Beutel, der Gewebe über Knochen gleiten lässt. Bei der **Trochanterbursitis** schmerzt der über dem knöchernen Punkt der Hüfte. Bei der **Iliopsoas-Bursitis** sitzt der Schmerz in der Leiste.",
+            "Die äußere Form schmerzt an der Hüftspitze und die Oberschenkelaußenseite hinunter. Sie ist schlimmer nachts, beim Liegen auf dieser Seite, beim Aufstehen vom Stuhl und bei langem Gehen, Treppen oder Kniebeugen. Sie ist bei Frauen und im mittleren Alter oder später häufiger.",
+            "Erste Schritte sind Ruhe von dem, was sie reizt, Eis und Zeit. Geh zur Hausarztpraxis, wenn es sich nach ein bis zwei Wochen nicht gebessert hat, wenn sich das Gelenk nicht bewegen lässt oder wenn Fieber oder ein heiß-fröstelndes Gefühl auftreten."
+          ],
+          "picture": "Ein winziger Wasserballon zwischen einem Regal und einer Schiebetür. Quetschst du ihn den ganzen Tag, schwillt er an.",
+          "memoryAid": {
+            "title": "Nachtschmerz auf der Seite",
+            "text": "Nachts auf dieser Seite schmerzhaft? Denk an die Bursa."
+          },
+          "onTheCouch": "Drücke nicht auf die schmerzende Bursa. Lagere die Klientin auf der anderen Seite mit einem Kissen zwischen den Knien und arbeite an den Muskeln drumherum.",
+          "simpler": "Eine Bursa ist ein Flüssigkeitspolster. An der Hüfte kann es schmerzen, vor allem nachts, wenn du darauf liegst. Lass das schmerzende Polster in Ruhe und arbeite drumherum."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m32-q5-1",
+          "prompt": "Was sollte in den ersten zwei bis drei Tagen nach einer Leistenzerrung vermieden werden?",
+          "options": [
+            "In ein Handtuch gewickeltes Eis",
+            "Massage und Wärme",
+            "Ruhe",
+            "Ein stützender Verband"
+          ],
+          "answer": 1,
+          "explanation": "Wärme, Alkohol und Massage können in den ersten Tagen die Schwellung verstärken. Eis, Ruhe und Kompression gehören zu PRICE."
+        },
+        {
+          "id": "m32-q5-2",
+          "prompt": "Eine Klientin hat eine Beule in der Leiste, die beim Husten größer und im Liegen kleiner wird. Was solltest du tun?",
+          "options": [
+            "Sie zurückdrücken",
+            "Tiefe Friktion darauf anwenden",
+            "Die Adduktoren kräftig dehnen",
+            "Nicht darauf arbeiten und sie bitten, zur Hausarztpraxis zu gehen"
+          ],
+          "answer": 3,
+          "explanation": "Das ist die übliche Geschichte einer Hernie. Drücke nie darauf. Die Hausarztpraxis muss sie beurteilen, und Erbrechen, ein geschwollener Bauch oder Fieber dazu sind dringend."
+        },
+        {
+          "id": "m32-q5-3",
+          "prompt": "Welche Struktur verursacht die häufigste Form der schnappenden Hüfte?",
+          "options": [
+            "Das Iliotibialband, das über den großen Trochanter gleitet",
+            "Die Patellarsehne unter der Kniescheibe",
+            "Die Achillessehne an der Ferse",
+            "Die Bizepssehne an der Schulter"
+          ],
+          "answer": 0,
+          "explanation": "Das Gleiten des Iliotibialbands über den großen Trochanter außen an der Hüfte ist die häufigste Ursache."
+        },
+        {
+          "id": "m32-q5-4",
+          "prompt": "Welche Schilderung passt am besten zur Trochanterbursitis?",
+          "options": [
+            "Kribbeln in Daumen und den ersten zwei Fingern",
+            "Schmerz unter der Ferse bei den ersten Schritten des Tages",
+            "Schmerz außen an der Hüfte, nachts beim Liegen auf der Seite schlimmer",
+            "Eine Vorwölbung in der Leiste beim Husten"
+          ],
+          "answer": 2,
+          "explanation": "Schmerz an der Hüftspitze, nachts und beim Liegen darauf schlimmer, passt zu einer gereizten äußeren Bursa an der Hüfte."
+        }
+      ]
+    }
+  ]
 }

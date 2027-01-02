@@ -1,3 +1,97 @@
-{
-  "lessons": []
-}
+{"lessons":[
+{"id":"m36-l1-face-upper","title":"Gesichtsmuskeln: Kopfhaut, Augen und Nase","sections":[
+{"id":"m36-l1-expression","heading":"Muskeln, die Haut bewegen statt Knochen","paragraphs":[
+"Die meisten Muskeln ziehen am Knochen. Die Muskeln der **Mimik** sind anders. Sie beginnen am Schädel und enden in der Haut, deshalb bewegt sich dein Gesicht, wenn sie sich verkürzen.",
+"Darum sagt dir das Gesicht einer Klientin so viel. Ein Stirnrunzeln oder Zusammenzucken auf der Liege ist eine Reihe kleiner Muskeln, die an der Haut ziehen."],
+"memoryAid":{"title":"Vom Schädel zur Haut","text":"Gesichtsmuskeln beginnen am Schädel und enden in der Haut. Körpermuskeln gehen von Knochen zu Knochen."},
+"onTheCouch":"Beobachte das Gesicht der Klientin in Rückenlage. Eine angespannte Stirn kann dir verraten, dass der Druck zu stark ist, bevor sie es sagt.",
+"simpler":"Gesichtsmuskeln sind an einem Ende am Schädel und am anderen an der Haut befestigt. Ziehen sie, bewegt sich die Haut und es entsteht ein Ausdruck.",
+"picture":"Ein Theatervorhang. Zieh an der Schnur, und der Stoff bewegt sich, während die Wand dahinter stillsteht."},
+{"id":"m36-l1-upper-map","heading":"Von der Kopfhaut zur Nase","paragraphs":[
+"Der **Musculus occipitofrontalis** hat zwei Bäuche: den **Musculus frontalis** an der Stirn und den **Musculus occipitalis** am Hinterkopf. Über dem Scheitel liegt kein Muskel, nur eine breite flache Sehne, die beide verbindet. Er bewegt die Kopfhaut und hebt die Augenbrauen.",
+"Der **Musculus orbicularis oculi** ist ein Ring um jedes Auge und schließt es. Der **Musculus levator palpebrae superioris** tut das Gegenteil und hebt das Oberlid.",
+"Der **Musculus corrugator supercilii** zieht die Augenbrauen zum Stirnrunzeln zusammen. Der **Musculus procerus** liegt zwischen den Augenbrauen und zieht ihre inneren Enden nach unten, sodass sich der Nasenrücken oben kräuselt. Der **Musculus nasalis** bedeckt die Nase: Er drückt den Nasenrücken zusammen und kann die Nasenlöcher weiten."],
+"memoryAid":{"title":"Frontalis hebt, Corrugator runzelt","text":"Der Frontalis hebt die Brauen vor Überraschung. Der Corrugator runzelt sie wie Wellpappe."},
+"onTheCouch":"Bei einer Kopfhautmassage verschiebst du die Haut und die flache Sehne über dem Schädel. Geh langsam vor und nutze die Fingerbeeren.",
+"simpler":"Der Stirnmuskel hebt deine Augenbrauen. Ein Ring um jedes Auge schließt es. Kleine Muskeln zwischen den Brauen lassen dich die Stirn runzeln.",
+"picture":"Ein Hut mit einem Band über den Scheitel: ein Polster vorn, eins hinten und ein flaches Band dazwischen."}],
+"questions":[
+{"id":"m36-q1-1","prompt":"Was unterscheidet die mimischen Muskeln von den meisten anderen Muskeln?","options":["Sie werden vom Herzen gesteuert","Sie setzen in der Haut an und bewegen so das Gesicht","Sie haben keine Nervenversorgung","Sie setzen nur an den Zähnen an"],"answer":1,"explanation":"Sie beginnen am Schädel und enden in der Haut, also bewegt ihre Verkürzung die Haut. Eine Nervenversorgung haben sie trotzdem, wie jeder Skelettmuskel."},
+{"id":"m36-q1-2","prompt":"Was verbindet den Frontalis über den Scheitel mit dem Occipitalis?","options":["Ein dritter Muskelbauch","Der Trapezmuskel","Eine Gelenkkapsel","Eine breite flache Sehne"],"answer":3,"explanation":"Die beiden Bäuche sind durch eine flache Sehne verbunden, die Aponeurosis epicranialis. Oft wird ein Muskel vermutet, aber auf dem Scheitel gibt es keinen. Der Trapezmuskel endet hinten am Schädel."},
+{"id":"m36-q1-3","prompt":"Welcher Muskel schließt das Auge?","options":["Musculus orbicularis oculi","Musculus levator palpebrae superioris","Musculus orbicularis oris","Musculus frontalis"],"answer":0,"explanation":"Der Orbicularis oculi ist der Ring um das Auge. Der Orbicularis oris ist der Ring um den Mund, und der Levator palpebrae superioris hebt das Lid. Denk an oculi, okular."},
+{"id":"m36-q1-4","prompt":"Während du arbeitest, ziehen sich die Augenbrauen der Klientin zu einem Stirnrunzeln zusammen. Welcher Muskel tut das vor allem?","options":["Musculus occipitalis","Musculus nasalis","Musculus corrugator supercilii","Musculus masseter"],"answer":2,"explanation":"Der Corrugator supercilii zieht die Brauen nach innen und unten. Der Occipitalis liegt am Hinterkopf, der Nasalis bewegt die Nase und der Masseter schließt den Kiefer. Ein Stirnrunzeln ist dein Signal, nach dem Druck zu fragen."}]},
+{"id":"m36-l2-face-lower","title":"Gesichtsmuskeln: lächeln, Mund verziehen und kauen","sections":[
+{"id":"m36-l2-mouth","heading":"Die Muskeln rund um den Mund","paragraphs":[
+"Der **Musculus orbicularis oris** ist der Ring um die Lippen. Er schließt und spitzt sie.",
+"Muskeln, die heben: Der **Musculus zygomaticus** läuft vom Wangenknochen zum Mundwinkel und zieht ihn nach oben und hinten zum Lächeln. Der **Musculus levator anguli oris** hebt den Mundwinkel, der **Musculus levator labii superioris** die Oberlippe. Der **Musculus risorius** zieht den Mundwinkel beim Grinsen zur Seite.",
+"Muskeln, die senken: Der **Musculus depressor anguli oris**, den dein Arbeitsbuch auch Triangularis nennt, zieht den Mundwinkel nach unten. Der **Musculus depressor labii inferioris** zieht die Unterlippe nach unten.",
+"Der **Musculus mentalis** am Kinn schiebt beim Schmollen die Unterlippe hoch. Der **Musculus buccinator** bildet einen großen Teil der Wange. Er drückt die Wange ein, sodass du pfeifen, pusten und Essen zwischen den Zähnen halten kannst. Das **Platysma** ist eine dünne Platte über der Halsvorderseite. Es zieht die Mundwinkel nach unten und kräuselt die Halshaut."],
+"memoryAid":{"title":"Levator hebt, Depressor senkt","text":"Der Name sagt die Aufgabe. Anguli ist der Winkel, labii die Lippe."},
+"onTheCouch":"Bei einer Gesichtsmassage folgen kleine Streichungen nach oben vom Mundwinkel zum Wangenknochen dem Zygomaticus.",
+"simpler":"Muskeln vom Wangenknochen ziehen deinen Mund zum Lächeln nach oben. Muskeln vom Kinn ziehen ihn nach unten. Ein Ring um die Lippen schließt sie.",
+"picture":"Der Mund einer Marionette mit Fäden: zwei hoch zu den Wangenknochen, je einer zur Seite und zwei hinunter zum Kinn."},
+{"id":"m36-l2-chewing","heading":"Die Kiefermuskeln","paragraphs":[
+"Der **Musculus masseter** ist der wichtigste Kaumuskel. Er hebt den Unterkiefer (die **Mandibula**), um den Mund zu schließen.",
+"Der **Musculus temporalis** fächert sich über der Schläfe auf und hilft mit. Er zieht den Kiefer auch nach hinten. Leg die Finger an die Schläfen und beiß zusammen, dann spürst du ihn.",
+"Weiter innen helfen auch die **Flügelmuskeln** (Musculi pterygoidei). Der **Musculus pterygoideus medialis** hilft, den Kiefer zu heben, und der **Musculus pterygoideus lateralis** hilft, ihn zu öffnen und seitlich zu verschieben. Von außen kannst du sie nicht direkt massieren."],
+"memoryAid":{"title":"Masseter mahlt, Temporalis an der Schläfe","text":"Beide schließen den Kiefer. Der an der Schläfe zieht ihn auch zurück."},
+"onTheCouch":"Sanfte Kreise über Masseter und Temporalis können für eine Klientin, die die Zähne zusammenbeißt, wunderbar sein. Kiefersperre oder Schmerz, der nicht nachlässt, gehört zur Zahnarzt- oder Hausarztpraxis.",
+"simpler":"Der kräftige Muskel am Kieferwinkel und der an der Schläfe schließen beide den Mund. Beiß zusammen und fühl, wie sie sich wölben.",
+"picture":"Ein Sandwichtoaster. Masseter und Temporalis ziehen den Deckel zu."}],
+"questions":[
+{"id":"m36-q2-1","prompt":"Welcher Muskel zieht den Mundwinkel zum Lächeln nach oben und hinten?","options":["Musculus depressor anguli oris","Musculus zygomaticus","Musculus mentalis","Musculus corrugator supercilii"],"answer":1,"explanation":"Der Zygomaticus läuft vom Wangenknochen zum Mundwinkel. Der Depressor anguli oris tut das Gegenteil, der Mentalis schiebt beim Schmollen die Unterlippe hoch und der Corrugator bewegt die Brauen."},
+{"id":"m36-q2-2","prompt":"Welcher ist der wichtigste Kaumuskel?","options":["Musculus buccinator","Platysma","Musculus risorius","Musculus masseter"],"answer":3,"explanation":"Der Masseter hebt den Unterkiefer. Der Buccinator ist die verlockende Antwort: Er hilft, indem er Essen zwischen den Zähnen hält, schließt aber den Kiefer nicht."},
+{"id":"m36-q2-3","prompt":"Du legst die Finger an die Schläfen und beißt zusammen. Was spürst du sich wölben?","options":["Musculus temporalis","Musculus frontalis","Musculus sternocleidomastoideus","Musculus orbicularis oculi"],"answer":0,"explanation":"Der Temporalis fächert sich über der Schläfe auf und hilft, den Kiefer zu schließen. Der Frontalis liegt höher an der Stirn und der Sternocleidomastoideus am Hals."},
+{"id":"m36-q2-4","prompt":"Was sagt dir der Name Musculus levator labii superioris?","options":["Er senkt die Unterlippe","Er schließt das Auge","Er hebt die Oberlippe","Er öffnet den Kiefer"],"answer":2,"explanation":"Levator heißt Heber, labii heißt der Lippe und superioris heißt obere. Lateinische Namen beschreiben oft die Aufgabe, wer sie zerlegt, spart viel Lernen."}]},
+{"id":"m36-l3-shapes","title":"Muskelformen, Tonus und Heilung","sections":[
+{"id":"m36-l3-fibre-shapes","heading":"Warum Muskeln verschiedene Formen haben","paragraphs":[
+"Wie die Faserbündel liegen, bestimmt, wie sich ein Muskel verhält.",
+"**Parallele** Muskeln haben Bündel, die in Längsrichtung verlaufen. Manche sind flache Bänder, wie der Sartorius. Manche haben eine dicke Mitte und heißen **spindelförmig**, wie der Biceps brachii.",
+"**Kreisförmige** Muskeln sind Ringe, die eine Öffnung schließen, wie der um den Mund.",
+"**Konvergente** Muskeln sind breit gefächert und laufen in einem Punkt zusammen, wie der Pectoralis major.",
+"**Gefiederte** Muskeln sehen aus wie eine Feder, mit Fasern, die schräg in die Sehne münden. Sie können die Sehne nicht so weit bewegen, packen aber mehr Fasern hinein und erzeugen so für ihre Größe mehr Spannung. Der Deltamuskel hat mehrere Federn zusammen und heißt deshalb **mehrfach gefiedert**."],
+"memoryAid":{"title":"Penna heißt Feder","text":"Federmuskeln sind stark, bewegen aber nicht weit. Lange parallele bewegen weiter."},
+"onTheCouch":"Streiche entlang der Fasern, um ihnen zu folgen, und quer, um über sie zu arbeiten. Das geht nur, wenn du weißt, wie sie verlaufen, stell dir also zuerst die Form vor.",
+"simpler":"Muskeln gibt es als Bänder, Bälle, Ringe, Fächer und Federn. Lange bewegen ein Gelenk weiter. Federförmige sind für ihre Größe stark.",
+"picture":"Ein Band, ein Rugbyball, ein Donut, ein Handfächer und eine Feder, auf deiner Liege ausgelegt."},
+{"id":"m36-l3-tone-and-size","heading":"Tonus, Wachstum, Schwund und Reparatur","paragraphs":[
+"Muskelgewebe hat vier Eigenschaften. **Erregbarkeit**: Es reagiert auf ein Signal. **Kontraktilität**: Es kann sich mit Kraft verkürzen. **Dehnbarkeit**: Es lässt sich dehnen. **Elastizität**: Es federt zurück.",
+"Ein ruhender Muskel ist nie völlig schlaff. Einige motorische Einheiten arbeiten abwechselnd, das ergibt den **Muskeltonus** und hält deine Haltung. Sehr niedriger oder sehr hoher Tonus kann von Nerven- oder Hirnerkrankungen kommen, plötzliche Veränderungen brauchen also ärztliche Abklärung.",
+"Durch Training werden die Fasern dicker. Das ist **Hypertrophie**. Viele neue Muskelzellen wachsen dabei nicht. Ohne Gebrauch schrumpft der Muskel, das ist **Atrophie**. Verlust im Alter ist **Sarkopenie**.",
+"Nach Schäden helfen **Satellitenzellen**, die Fasern zu reparieren. Ist der Schaden zu groß, füllt Narbengewebe die Lücke. Das ist **Fibrose**."],
+"memoryAid":{"title":"Hyper wächst, A ist weg","text":"Hypertrophie: Muskel wächst. Atrophie: Muskel verschwindet."},
+"onTheCouch":"Vergleiche beide Seiten. Ein nach einer Verletzung dünnerer Oberschenkel kann Atrophie sein, dann braucht die Klientin neben Massage Kräftigung mit der Physiotherapie.",
+"simpler":"Muskeln können Reize wahrnehmen, sich verkürzen, dehnen und zurückfedern. Auch in Ruhe sind sie leicht an. Training macht die Fasern dicker und Ruhe macht sie dünner.",
+"picture":"Ein nächtlicher Wachdienst. Immer nur ein paar Wachleute sind auf Streife, sie wechseln sich ab, sodass das Gebäude stets bewacht ist und niemand ausgelaugt wird."}],
+"questions":[
+{"id":"m36-q3-1","prompt":"Welche Faseranordnung packt die meiste Kraft in ihre Größe?","options":["Parallel","Gefiedert","Kreisförmig","Spindelförmig"],"answer":1,"explanation":"Gefiederte Muskeln fassen mehr Fasern und erzeugen für ihre Größe mehr Spannung, bewegen die Sehne aber weniger weit. Spindelförmig ist eine Art des parallelen Muskels."},
+{"id":"m36-q3-2","prompt":"Was ist Hypertrophie?","options":["Viele ganz neue Muskelzellen entstehen","Der Muskel schrumpft durch Nichtgebrauch","Ein Muskel ohne Tonus","Die Muskelfasern werden dicker"],"answer":3,"explanation":"Training fügt den vorhandenen Fasern Eiweiß hinzu. Dass viele neue Zellen wachsen, ist ein häufiger Irrtum. Schrumpfen ist Atrophie."},
+{"id":"m36-q3-3","prompt":"Der Pectoralis major breitet sich über die Brust aus und läuft am Arm in einem Punkt zusammen. Welche Form ist das?","options":["Konvergent","Kreisförmig","Gefiedert","Spindelförmig"],"answer":0,"explanation":"Breite Fasern, die in einem Ansatz zusammenlaufen, bilden einen konvergenten Muskel. Gefiederte Muskeln haben Fasern, die entlang der Länge in eine Sehne münden, wie bei einer Feder."},
+{"id":"m36-q3-4","prompt":"Was ist Muskeltonus?","options":["Wie groß ein Muskel aussieht","Wie weit sich ein Muskel dehnen kann","Die leichte Spannung im Muskel auch in Ruhe","Schmerz nach dem Training"],"answer":2,"explanation":"Der Tonus entsteht durch einige motorische Einheiten, die abwechselnd arbeiten, auch wenn du ruhst. Im Fitnessstudio meint man mit dem Wort, wie ein Muskel aussieht, das ist etwas anderes."}]},
+{"id":"m36-l4-feel","title":"Wie sich Problemgewebe anfühlt","sections":[
+{"id":"m36-l4-textures","heading":"Eine Landkarte für deine Fingerspitzen","paragraphs":[
+"Dein Arbeitsbuch listet auf, was Therapierende häufig unter ihren Händen beschreiben. Behandle das als Beschreibungen, nicht als Diagnosen, denn Studien zu Rückenschmerzen zeigen, dass Untersuchende oft uneins sind, was sie fühlen.",
+"**Gesund**: weich und federnd. **Allgemeine Spannung**: fest, schwer zu bewegen, manchmal druckempfindlich oder kitzlig.",
+"**Spasmus**: ein plötzliches Anspannen, das die Klientin nicht abschalten kann.",
+"**Narbengewebe**: der Flicken des Körpers nach einer Verletzung. Ein frischer Flicken kann sich fest und leicht nachgiebig anfühlen. Ein alter kann härter sein.",
+"**Adhäsionen**: Stränge aus narbenähnlichem Gewebe, die Flächen verbinden, die getrennt sein sollten. Oft wird jede feste Stelle Adhäsion genannt, doch echte Adhäsionen entstehen nach Verletzung, Infektion oder Operation, und du kannst einer Klientin nicht versprechen, dass Massage sie auflöst.",
+"**Körnig oder knirschend**: oft „Kristalle“ genannt. Echte Kristalle gibt es bei Gicht, die ein Gelenk heiß und sehr schmerzhaft macht. Ein Knirschen am Schulterblatt ist kein Beweis für Kristalle."],
+"memoryAid":{"title":"Beschreiben, nicht diagnostizieren","text":"Sag „das fühlt sich fest und druckempfindlich an“ und nicht „du hast eine Adhäsion“."},
+"onTheCouch":"Schreib auf, was du gefühlt hast, wo und was die Klientin berichtet hat. „Fester Strang, Innenrand des rechten Schulterblatts, Druckschmerz 5 von 10“ ist eine nützliche Notiz.",
+"simpler":"Guter Muskel ist weich und federnd. Verspannter Muskel ist fest. Narben fühlen sich härter an. Sag, was du fühlst, aber rate nicht die Ursache.",
+"picture":"Brot in verschiedenen Stadien: weicher Teig, fester Teig und eine Kruste."},
+{"id":"m36-l4-stop-signs","heading":"Empfindungen, die Stopp bedeuten","paragraphs":[
+"**Ödem** ist zusätzliche Flüssigkeit im Gewebe. Drücke sanft mit dem Finger und heb ihn ab: Bleibt eine Delle, ist das ein Zeichen dafür. Flüssigkeit kann vom langen Stehen kommen oder von einem Gerinnsel oder Herz-, Nieren- oder Leberproblemen. Ist die Ursache unbekannt, massiere nicht. Rate zur Hausarztpraxis. Schwellung mit Atemnot ist ein Fall für den örtlichen Notruf.",
+"**Entzündung**: heiß, rot, geschwollen und schmerzhaft. Rötung ist auf brauner oder schwarzer Haut schwerer zu sehen, fühle also nach Wärme. Lass die Stelle in Ruhe.",
+"**Eine Delle oder Lücke** in einem Muskel nach plötzlichem Schmerz kann ein Riss sein. Nicht massieren. Schicke die Klientin zur ärztlichen Hilfe.",
+"**Stechender oder anhaltender Schmerz** beim Drücken heißt aufhören."],
+"memoryAid":{"title":"Delle, Hitze, Lücke, Stechen","text":"Jedes der vier heißt Hände weg und den Grund herausfinden."},
+"onTheCouch":"Findest du eine Delle, die bleibt, hör auf, sag der Klientin ruhig, was dir aufgefallen ist, schreib es auf und verweise an die Hausarztpraxis.",
+"simpler":"Hör auf, wenn die Haut eine Delle behält, sich heiß anfühlt, eine Lücke im Muskel hat oder stechend schmerzt. Lass die Person untersuchen.",
+"picture":"Vier rote Ampeln: eine Delle, Hitze, eine Lücke und ein stechender Schmerz."}],
+"questions":[
+{"id":"m36-q4-1","prompt":"Du drückst auf einen geschwollenen Knöchel und eine Delle bleibt. Die Klientin weiß nicht, warum er geschwollen ist. Was tust du?","options":["Kräftig Richtung Herz massieren","Nicht anfassen und zur Hausarztpraxis raten","Tiefe Friktion anwenden","Es ignorieren, weil es immer normal ist"],"answer":1,"explanation":"Eine bleibende Delle ist ein Zeichen für Flüssigkeit. Die Ursache kann harmlos sein oder das Herz, die Nieren, die Leber oder ein Gerinnsel, deshalb muss sie zuerst abgeklärt werden. Die Flüssigkeit weiterzuschieben könnte gefährlich sein."},
+{"id":"m36-q4-2","prompt":"Welche Notiz entspricht guter Praxis?","options":["Kristalle in der rechten Schulter","Klientin hat Adhäsionen","Schlechte Schulter, habe sie repariert","Fester Strang am rechten Schulterblatt, Druckschmerz 5 von 10"],"answer":3,"explanation":"Die beste Notiz sagt, was du gefühlt hast, wo und wie es für die Klientin war. Kristalle oder Adhäsionen zu benennen ist eine Vermutung, die du mit den Fingern nicht beweisen kannst."},
+{"id":"m36-q4-3","prompt":"Was sind echte Adhäsionen?","options":["Stränge aus narbenähnlichem Gewebe, die Flächen verbinden, die getrennt sein sollten","Jeder Muskel, der sich verspannt anfühlt","Kristalle aus Milchsäure","Tropfen zusätzlicher Flüssigkeit"],"answer":0,"explanation":"Adhäsionen sind inneres Narbengewebe, meist nach Operation, Infektion oder Verletzung. Verspannte Muskeln werden Adhäsionen genannt, aber das ist ein lockerer Sprachgebrauch. Zusätzliche Flüssigkeit ist ein Ödem."},
+{"id":"m36-q4-4","prompt":"Bei einer Beinbeugermassage fühlst du eine Delle im Muskel, und die Klientin sagt, es habe gestern „geknallt“. Was nun?","options":["Quer über die Lücke reiben, um sie zu schließen","Den Beinbeuger kräftig dehnen","Aufhören und sie zur ärztlichen Hilfe schicken","Rundherum Perkussion anwenden"],"answer":2,"explanation":"Eine Lücke nach plötzlichem Knall kann ein gerissener Muskel sein. Er muss abgeklärt werden. Friktion, Dehnung oder Perkussion könnten einen frischen Riss verschlimmern."}]}
+]}

@@ -1,3 +1,491 @@
 {
-  "lessons": []
+  "lessons": [
+    {
+      "id": "m44-l1-forearm-hand",
+      "title": "Muskeln von Unterarm und Hand",
+      "sections": [
+        {
+          "id": "m44-l1-turners",
+          "heading": "Die Muskeln, die deine Handfläche drehen",
+          "paragraphs": [
+            "Der **Musculus pronator teres** überquert die Vorderseite des Unterarms nahe dem Ellenbogen. Er dreht die Handfläche nach unten und hilft, den Ellenbogen zu beugen. Denk ans Eingießen aus einem Krug.",
+            "Der **Musculus supinator** windet sich an der Rückseite des Unterarms um das obere Ende der Speiche. Er dreht die Handfläche nach oben. Der tiefe Ast des Radialnervs verläuft zwischen seinen zwei Schichten.",
+            "Weiter oben verläuft der **Musculus coracobrachialis** vom Processus coracoideus des Schulterblatts zur Mitte der Innenseite des Oberarmknochens. Er führt den Arm nach vorn und zieht ihn an die Seite."
+          ],
+          "picture": "Ein Handtuch wird ausgewrungen: eine Hand dreht in die eine Richtung, die andere dreht zurück.",
+          "memoryAid": {
+            "title": "Supination: Suppe halten",
+            "text": "Mit der Handfläche nach oben kannst du eine Schale Suppe halten. Bei Pronation schüttest du sie aus."
+          },
+          "onTheCouch": "Bearbeite die Vorderseite des Unterarms, während er mit der Handfläche nach oben liegt, und dreh ihn dann nach unten, um an die Rückseite zu kommen. Halte den Druck nahe dem Ellenbogen leicht, wo Nerven dicht an den Muskeln verlaufen.",
+          "simpler": "Ein Unterarmmuskel dreht deine Handfläche nach unten, ein anderer nach oben."
+        },
+        {
+          "id": "m44-l1-long-ones",
+          "heading": "Die langen Namen lesen",
+          "paragraphs": [
+            "Namen am Unterarm sind Anleitungen. **Musculus extensor carpi radialis brevis** heißt: streckt, am Handgelenk (carpi), auf der Speichenseite, der kurze.",
+            "Der **Musculus extensor digitorum** streckt die Finger und hilft, das Handgelenk zu strecken. Du nutzt ihn, um etwas loszulassen. Der **Musculus flexor digitorum superficialis** tut das Gegenteil und beugt die Finger, wie beim Tippen."
+          ],
+          "picture": "Eine Postadresse, Zeile für Zeile gelesen: was er tut, wo, welche Seite und wie lang.",
+          "memoryAid": {
+            "title": "Digiti und Carpi",
+            "text": "Digitorum meint die Finger. Carpi meint die Handwurzelknochen."
+          },
+          "onTheCouch": "Bitte die Klientin, die Finger zu heben, als spielte sie Klavier. Du spürst, wie sich der Musculus extensor digitorum an der Rückseite des Unterarms bewegt.",
+          "simpler": "Lange Muskelnamen sagen, was der Muskel tut und wo. Digitorum betrifft die Finger. Carpi betrifft das Handgelenk."
+        },
+        {
+          "id": "m44-l1-pads",
+          "heading": "Die zwei Ballen der Handfläche",
+          "paragraphs": [
+            "Die **Thenar**-Muskeln bilden den fleischigen Ballen an der Daumenwurzel und bewegen den Daumen. Einer davon, der **Musculus opponens pollicis**, führt den Daumen zu den Fingern, sodass du eine Münze aufheben kannst.",
+            "Die **Hypothenar**-Muskeln bilden den Ballen auf der Kleinfingerseite und bewegen den kleinen Finger."
+          ],
+          "picture": "Zwei Kissen auf der Handfläche: ein großes unter dem Daumen und ein schmales unter dem kleinen Finger.",
+          "memoryAid": {
+            "title": "Thenar ist der Daumenballen",
+            "text": "Der Hypothenar ist die andere Seite, beim kleinen Finger."
+          },
+          "onTheCouch": "Das sind auch deine eigenen Arbeitsmuskeln. Schmerzt dein Daumenballen nach einer Behandlung, nutz öfter den Unterarm oder eine lockere Faust.",
+          "simpler": "Der Ballen unter dem Daumen bewegt den Daumen. Der auf der anderen Seite bewegt den kleinen Finger."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m44-q1-1",
+          "prompt": "Welcher Muskel dreht die Handfläche nach oben?",
+          "options": [
+            "Musculus pronator teres",
+            "Musculus supinator",
+            "Musculus extensor digitorum",
+            "Musculus coracobrachialis"
+          ],
+          "answer": 1,
+          "explanation": "Der Supinator dreht die Handfläche nach oben, als hielte man Suppe. Der Pronator teres tut das Gegenteil, der Extensor digitorum streckt die Finger, und der Coracobrachialis bewegt den Oberarm."
+        },
+        {
+          "id": "m44-q1-2",
+          "prompt": "Was macht der Musculus extensor digitorum?",
+          "options": [
+            "Er beugt den Ellenbogen",
+            "Er dreht die Handfläche nach unten",
+            "Er zieht den Daumen über die Handfläche",
+            "Er streckt die Finger"
+          ],
+          "answer": 3,
+          "explanation": "Extensor heißt Strecker, digitorum heißt der Finger. Den Ellenbogen zu beugen und die Handfläche nach unten zu drehen sind Aufgaben des Pronator teres, und der Daumen hat eigene kleine Muskeln."
+        },
+        {
+          "id": "m44-q1-3",
+          "prompt": "Welcher Muskel führt den Daumen zu den Fingerspitzen?",
+          "options": [
+            "Musculus opponens pollicis",
+            "Musculus supinator",
+            "Die Hypothenar-Gruppe",
+            "Musculus extensor carpi radialis brevis"
+          ],
+          "answer": 0,
+          "explanation": "Der Opponens stellt den Daumen den Fingern gegenüber. Die Hypothenar-Gruppe bewegt den kleinen Finger, der Supinator dreht die Handfläche nach oben, und der Extensor carpi radialis brevis arbeitet am Handgelenk."
+        },
+        {
+          "id": "m44-q1-4",
+          "prompt": "Wo liegen die Hypothenar-Muskeln?",
+          "options": [
+            "An der Daumenwurzel",
+            "Auf der Rückseite des Unterarms",
+            "Auf der Kleinfingerseite der Handfläche",
+            "Zwischen den Schulterblättern"
+          ],
+          "answer": 2,
+          "explanation": "Sie bilden den Ballen auf der Kleinfingerseite. Der Ballen an der Daumenwurzel ist die Thenar-Gruppe."
+        }
+      ]
+    },
+    {
+      "id": "m44-l2-lower-leg-foot",
+      "title": "Zehenbeweger und andere kleine Beinmuskeln",
+      "sections": [
+        {
+          "id": "m44-l2-lifters",
+          "heading": "Die Zehenheber vorn",
+          "paragraphs": [
+            "**Hallux** ist die große Zehe, hallucis heißt also der großen Zehe. Der **Musculus extensor hallucis longus** hebt die große Zehe. Der **Musculus extensor digitorum longus** hebt die anderen vier Zehen.",
+            "Beide liegen mit dem Musculus tibialis anterior an der Vorderseite des Unterschenkels, und beide helfen, den Fuß anzuheben. Sie halten deine Zehen von den Treppenstufen fern."
+          ],
+          "picture": "Zwei Marionettenfäden am Schienbein: einer zur großen Zehe und einer, der sich in vier teilt.",
+          "memoryAid": {
+            "title": "Hallux, der Chef der Zehen",
+            "text": "Ein Hallux an jedem Fuß, der größte. Digitorum deckt die vier kleinen Zehen ab."
+          },
+          "onTheCouch": "Bitte die Klientin, nur die große Zehe zu heben. Der Strang, der auf dem Fußrücken hervortritt, ist die Sehne des Extensor hallucis longus.",
+          "simpler": "Ein vorderer Muskel hebt die große Zehe. Ein anderer hebt den Rest. Sie verhindern, dass du stolperst."
+        },
+        {
+          "id": "m44-l2-benders",
+          "heading": "Die Zehenbeuger hinten",
+          "paragraphs": [
+            "Tief unter der Wade liegen drei Muskeln. Der **Musculus flexor hallucis longus** beugt die große Zehe, die du zum Abstoßen nutzt. Der **Musculus flexor digitorum longus** beugt die anderen Zehen. Der **Musculus tibialis posterior** ist der stärkste der drei.",
+            "Der **Musculus plantaris** ist ein winziger Muskelbauch hinter dem Knie mit der längsten Sehne des Körpers. Er hilft schwach, den Fuß nach unten zu strecken, und etwa jeder zehnte Mensch hat ihn nicht."
+          ],
+          "picture": "Ein langer Schnürsenkel an einer kleinen Perle: Der Plantaris ist die Perle, seine Sehne der Senkel.",
+          "memoryAid": {
+            "title": "Tom, Dick und Harry",
+            "text": "Tibialis posterior, flexor Digitorum longus, flexor Hallucis longus: die drei tiefen."
+          },
+          "onTheCouch": "Diese tiefen Muskeln erreichst du durch die Wade, wärm also zuerst die Wade und sinke langsam ein. Drück nie tief in eine heiße, geschwollene, schmerzende Wade: Hör auf und lass sie abklären, denn es könnte ein Gerinnsel sein.",
+          "simpler": "Tiefe Wadenmuskeln beugen deine Zehen und helfen dir, dich vom Boden abzustoßen."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m44-q2-1",
+          "prompt": "Was hebt der Musculus extensor hallucis longus?",
+          "options": [
+            "Die vier kleineren Zehen",
+            "Die große Zehe",
+            "Die Ferse",
+            "Die Kniescheibe"
+          ],
+          "answer": 1,
+          "explanation": "Hallucis heißt der großen Zehe. Der Extensor digitorum longus hebt die anderen vier."
+        },
+        {
+          "id": "m44-q2-2",
+          "prompt": "Welcher Muskel beugt beim Abstoßen die große Zehe?",
+          "options": [
+            "Musculus extensor hallucis longus",
+            "Musculus plantaris",
+            "Musculus tibialis anterior",
+            "Musculus flexor hallucis longus"
+          ],
+          "answer": 3,
+          "explanation": "Flexor beugt, hallucis ist die große Zehe. Der Extensor hebt sie, und der Tibialis anterior hebt den Fuß."
+        },
+        {
+          "id": "m44-q2-3",
+          "prompt": "Was ist das Besondere am Musculus plantaris?",
+          "options": [
+            "Er hat eine sehr lange Sehne, und manche Menschen haben ihn nicht",
+            "Er ist der stärkste Wadenmuskel",
+            "Er streckt das Knie",
+            "Er hebt die vier kleinen Zehen"
+          ],
+          "answer": 0,
+          "explanation": "Sein Bauch ist kurz, seine Sehne die längste im Körper, und manchen fehlt er. Die großen Wadenmuskeln leisten die meiste Arbeit."
+        },
+        {
+          "id": "m44-q2-4",
+          "prompt": "Welche drei Muskeln bilden die tiefen Zehen- und Fußbeuger dieser Lektion?",
+          "options": [
+            "Gastrocnemius, Soleus und Plantaris",
+            "Tibialis anterior und die zwei Zehenstrecker",
+            "Tibialis posterior, Flexor digitorum longus und Flexor hallucis longus",
+            "Die zwei Fibularis-Muskeln und Soleus"
+          ],
+          "answer": 2,
+          "explanation": "Das sind Tom, Dick und Harry. Gastrocnemius, Soleus und Plantaris liegen näher an der Oberfläche, und der Tibialis anterior liegt vorn."
+        }
+      ]
+    },
+    {
+      "id": "m44-l3-skin-extras",
+      "title": "Extras zur Haut: Talg, Gänsehaut und Rötung",
+      "sections": [
+        {
+          "id": "m44-l3-sebum",
+          "heading": "Talg und der Säureschutzmantel",
+          "paragraphs": [
+            "**Talgdrüsen** sind winzige Öldrüsen, meist neben Haaren. Ihr Öl heißt **Talg**. Er hält die äußere Haut geschmeidig und hilft, sie wasserdicht zu machen.",
+            "Schweiß und Talg helfen, einen dünnen, leicht sauren Film auf der Haut zu bilden, den **Säureschutzmantel**. Er hilft, dich vor Keimen zu schützen."
+          ],
+          "picture": "Eine gewachste Regenjacke. Das Wachs hält den Stoff geschmeidig und das Wetter draußen.",
+          "memoryAid": {
+            "title": "Mantel heißt Umhang",
+            "text": "Der Säureschutzmantel ist ein sehr dünner, leicht saurer Umhang über den ganzen Körper."
+          },
+          "onTheCouch": "Dein Arbeitsbuch sagt, Massage lasse die Drüsen mehr Talg bilden. Lern das als Lehrbuchantwort. Ein großer Teil der Geschmeidigkeit, die eine Klientin sofort spürt, kann einfach dein Öl sein.",
+          "simpler": "Deine Haut bildet ihr eigenes Öl. Mit Schweiß gemischt ergibt es einen dünnen Schutzschild."
+        },
+        {
+          "id": "m44-l3-bumps",
+          "heading": "Gänsehaut, Abschuppung und Rötung",
+          "paragraphs": [
+            "Jedes Haar hat einen winzigen Muskel, den **Haarbalgmuskel** (arrector pili, dein Arbeitsbuch schreibt erector pili). Wenn dir kalt ist oder du gerührt bist, richtet er das Haar auf und erzeugt eine Gänsehaut. Du steuerst ihn nicht.",
+            "**Desquamation** ist das Abschuppen toter Zellen von der äußeren Haut. Reiben hilft, lose Zellen abzulösen.",
+            "Ein **Erythem** ist eine Rötung durch mehr Blut in den kleinen oberflächlichen Gefäßen. Massage kann es auslösen, eine leichte Rötung ist zu erwarten. Rötung kann auch Verletzung, Infektion oder Entzündung bedeuten."
+          ],
+          "picture": "Ein Igel, der seine Stacheln aufstellt: Jedes Haar steht, weil ein kleiner Muskel daran zieht.",
+          "memoryAid": {
+            "title": "Haare aufrichten",
+            "text": "Der Arrector pili richtet Haare auf. Erythem ist rot, wie die Erythrozyten, die roten Blutkörperchen."
+          },
+          "onTheCouch": "Gänsehaut heißt oft, dass der Klientin kalt ist. Deck sie zu. Ist eine Rötung heiß, schmerzhaft, breitet sie sich aus oder war sie schon vor deinem Beginn da, massiere sie nicht.",
+          "simpler": "Winzige Muskeln erzeugen Gänsehaut. Die Haut stößt alte Zellen ab. Reiben färbt die Haut eine Weile rosa."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m44-q3-1",
+          "prompt": "Was ist Talg?",
+          "options": [
+            "Eine Muskelschicht unter der Haut",
+            "Das Öl der Talgdrüsen",
+            "Eine Art Schweiß, die nur in den Handflächen gebildet wird",
+            "Der Farbstoff einer Bräune"
+          ],
+          "answer": 1,
+          "explanation": "Talg ist das Hautöl. Der Farbstoff einer Bräune ist Melanin."
+        },
+        {
+          "id": "m44-q3-2",
+          "prompt": "Wobei hilft der Säureschutzmantel?",
+          "options": [
+            "Die Gelenke zu bewegen",
+            "Sauerstoff im Blut zu transportieren",
+            "Die Haare lockig wachsen zu lassen",
+            "Die Haut vor Keimen zu schützen"
+          ],
+          "answer": 3,
+          "explanation": "Er ist ein dünner, leicht saurer Film, der Keime fernhalten hilft. Den Sauerstoff transportieren rote Blutkörperchen."
+        },
+        {
+          "id": "m44-q3-3",
+          "prompt": "Wodurch entsteht Gänsehaut?",
+          "options": [
+            "Kleine Muskeln richten die Haare auf",
+            "Schweiß trocknet auf der Haut",
+            "Tote Zellen fallen ab",
+            "Talgdrüsen schwellen an"
+          ],
+          "answer": 0,
+          "explanation": "Die Arrectores pilorum ziehen an den Haaren. Das Abschuppen toter Zellen ist die Desquamation."
+        },
+        {
+          "id": "m44-q3-4",
+          "prompt": "Was ist ein Erythem?",
+          "options": [
+            "Das Schälen abgestorbener Haut",
+            "Ein gespannter Strang im Muskel",
+            "Rötung durch mehr Blut in den oberflächlichen Gefäßen",
+            "Eine Art Massageöl"
+          ],
+          "answer": 2,
+          "explanation": "Ein Erythem ist eine Rötung. Das Schälen ist die Desquamation."
+        }
+      ]
+    },
+    {
+      "id": "m44-l4-textbook-words",
+      "title": "Lehrbuchwörter und Behauptungen mit Vorsicht",
+      "sections": [
+        {
+          "id": "m44-l4-words",
+          "heading": "Lange Wörter, einfache Bedeutungen",
+          "paragraphs": [
+            "**Hyper** heißt zu viel. **Hyperlordose** ist ein besonders tiefes Hohlkreuz im unteren Rücken. **Hyperkyphose** ist ein besonders runder oberer Rücken. Lordose und Kyphose allein sind auch die Namen der normalen Krümmungen.",
+            "Achte auf einen Fehler: Die Haltungsliste in deinem Handbuch gibt dem Hohlkreuz ein nach hinten gekipptes Becken und dem Flachrücken ein nach vorn gekipptes. Die übliche Lehre, und die in dieser App, ist umgekehrt. Frag deine Ausbilderin, welche die Prüfung verlangt.",
+            "**Genu** heißt Knie. **Genu valgum** ist das X-Bein: Die Knie berühren sich und die Knöchel bleiben auseinander. **Genu varum** ist das O-Bein: Die Knie bleiben auseinander.",
+            "**Zervikalgie** heißt Nackenschmerz. **Lumbago** heißt Schmerz im unteren Rücken. Sie benennen die schmerzende Stelle und nicht die Ursache."
+          ],
+          "picture": "Ein Etikettendrucker, der nur Latein druckt. Zieh das Etikett ab, darunter steht ein einfaches Wort.",
+          "memoryAid": {
+            "title": "X zusammen, O auseinander",
+            "text": "ValGUM: Die Knie kleben zusammen wie Gummi (X-Bein). VaRUM: Zwischen den Knien ist Raum für ein Rumfass (O-Bein)."
+          },
+          "onTheCouch": "Schreib das Fachwort in deine Notizen und sag der Klientin das einfache. „X-Beine“ ist eine Beschreibung, sag es also freundlich oder gar nicht.",
+          "simpler": "Große Wörter bedeuten oft etwas Einfaches. Lumbago ist einfach Rückenschmerz."
+        },
+        {
+          "id": "m44-l4-nerve-joint",
+          "heading": "Neurapraxie und Hypermobilität",
+          "paragraphs": [
+            "Eine **Neurapraxie** ist eine vorübergehende Blockade in einem Nerv, oft durch einen Schlag oder Druck. Der Nerv selbst ist nicht durchtrennt. Er erholt sich meist vollständig, oft in sechs bis acht Wochen. Dein Handbuch verwendet das Wort lockerer, für Kribbeln und andere Nervensymptome.",
+            "**Hypermobilität** heißt sehr bewegliche Gelenke. Manche Menschen haben keine Probleme. Andere haben Schmerzen, und die wichtigste Behandlung ist der Aufbau von Kraft und Fitness."
+          ],
+          "picture": "Ein geknickter Gartenschlauch: Das Wasser stoppt, aber der Schlauch ist ganz. Ein hypermobiles Gelenk ist eine Tür mit lockeren Scharnieren.",
+          "memoryAid": {
+            "title": "Nur Pause, nicht kaputt",
+            "text": "NeurAPRAXIE: Der Nerv ist eine Weile außer Betrieb, nicht zerbrochen."
+          },
+          "onTheCouch": "Schwäche, Taubheit oder Kribbeln muss sich eine Hausärztin, ein Hausarzt oder eine Physiotherapeutin ansehen. Dehne bei einer hypermobilen Klientin nicht bis zum Bewegungsende, nur weil das Gelenk es zulässt.",
+          "simpler": "Ein gequetschter Nerv kann eine Weile ausfallen und sich dann erholen. Sehr biegsame Gelenke brauchen eher Kraft als Dehnung."
+        },
+        {
+          "id": "m44-l4-claims",
+          "heading": "Behauptungen mit Vorsicht",
+          "paragraphs": [
+            "**Grundsubstanz** ist das wässrige Gel um die Fasern im Bindegewebe. Gewebe, das teils federt und teils fließt, ist **viskoelastisch**. **Kriechen** ist langsames Dehnen unter gleichmäßiger Last. Dein Handbuch sagt, Bindegewebsmassage baue Gewebe so um. Kriechen ist real, beweist aber nicht, dass deine Hände etwas dauerhaft verändern.",
+            "Dein Arbeitsbuch sagt, Massage setze **Endorphine** frei, die körpereigenen Schmerzmittel. Das ist die Prüfungsantwort. Die Studien sind klein und widersprechen sich: Eine mit 12 Personen fand einen mäßigen Anstieg von etwa einer Stunde, eine mit 21 fand keine Veränderung.",
+            "Die **Kraniosakraltherapie** behauptet, einen Rhythmus in den Schädelknochen zu spüren. Die Forschung hat keine Wirkung gefunden, und Druck auf den Schädel kann schaden. Lass die Finger davon.",
+            "**Active Release Technique** ist laut deinem Handbuch eine patentierte Mischung vertrauter Techniken, die nur registrierte Anwender nutzen dürfen."
+          ],
+          "picture": "Ein Ladenregal mit drei Schildern: bewiesen, vielleicht und im Regal lassen.",
+          "memoryAid": {
+            "title": "Prüfungsantwort, Klientinnenantwort",
+            "text": "Lerne beide. Schreib die eine in der Prüfung und sag der Klientin die ehrliche."
+          },
+          "onTheCouch": "Sag: „Viele fühlen sich danach lockerer und entspannter.“ Sag nicht „Ich setze deine Endorphine frei“ oder „Ich schmelze deine Faszien“.",
+          "simpler": "Manche Behauptungen in den Büchern sind nicht bewiesen. Lern sie für die Prüfung und sei ehrlich zu Klientinnen."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m44-q4-1",
+          "prompt": "Was bedeutet Genu valgum?",
+          "options": [
+            "O-Bein",
+            "X-Bein",
+            "Plattfuß",
+            "Steifer Nacken"
+          ],
+          "answer": 1,
+          "explanation": "Die Knie kleben zusammen wie Gummi. O-Bein ist Genu varum."
+        },
+        {
+          "id": "m44-q4-2",
+          "prompt": "Was sagt dir Lumbago?",
+          "options": [
+            "Eine Bandscheibe ist verrutscht",
+            "Der Nacken wurde verletzt",
+            "Die Klientin hat Arthritis",
+            "Der untere Rücken schmerzt, aber nicht warum"
+          ],
+          "answer": 3,
+          "explanation": "Es ist ein alter Name für Schmerzen im unteren Rücken. Er nennt keine Ursache, du musst also trotzdem befunden."
+        },
+        {
+          "id": "m44-q4-3",
+          "prompt": "Was passiert mit dem Nerv bei einer Neurapraxie?",
+          "options": [
+            "Seine Signale sind eine Weile blockiert, aber er ist nicht durchtrennt",
+            "Er ist zweigeteilt",
+            "Er wird dauerhaft zu Narbengewebe",
+            "Er bildet einen zweiten Ast"
+          ],
+          "answer": 0,
+          "explanation": "Es ist eine vorübergehende Blockade, und der Nerv bleibt intakt, deshalb erholt er sich meist."
+        },
+        {
+          "id": "m44-q4-4",
+          "prompt": "Was zeigen die Studien zu Massage und Endorphinen?",
+          "options": [
+            "Jedes Mal einen großen Anstieg",
+            "Dass es keine Endorphine gibt",
+            "Kleine Studien mit gemischten Ergebnissen",
+            "Dass Massage Schmerzen einen Monat lang blockiert"
+          ],
+          "answer": 2,
+          "explanation": "Eine kleine Studie fand einen mäßigen Anstieg für etwa eine Stunde, eine andere keine Veränderung. Gib in der Prüfung die Lehrbuchantwort und sei bei Klientinnen vorsichtig."
+        }
+      ]
+    },
+    {
+      "id": "m44-l5-exercise-extras",
+      "title": "Extras zum Training: Steigern, Dehnen und die Faszienrolle",
+      "sections": [
+        {
+          "id": "m44-l5-ladder",
+          "heading": "Eine Übung leichter oder schwerer machen",
+          "paragraphs": [
+            "Eine Übung **steigern** (progredieren) heißt, sie schwerer zu machen. Sie **erleichtern** (regredieren) heißt, sie leichter zu machen. Dein Handbuch nennt drei Wege zu steigern: vom Stillen zur Bewegung, von einem Muskel zum ganzen Körper und von einer einfachen Übung zu einer Alltagsaufgabe.",
+            "Es nennt auch eine Reihenfolge: erst **Stabilität** vor Bewegung, dann gute Bewegungsqualität, dann Kraft. Beim Gleichgewicht beginne auf festem Boden mit zwei Füßen und Halt. Dann nimm den Halt weg und geh auf einen Fuß.",
+            "Um einen Liegestütz zu erleichtern, nutz die Knie, einen Kasten oder eine Wand. Um einen Ausfallschritt zu erleichtern, halte dich an der Wand oder tritt nach hinten."
+          ],
+          "picture": "Eine Leiter: eine Stufe hoch, wenn es leicht ist, eine Stufe runter, wenn es wehtut oder wackelt.",
+          "memoryAid": {
+            "title": "Still, ganz, echt",
+            "text": "Ruhig halten, den ganzen Körper nutzen, dann alltagsnah machen."
+          },
+          "onTheCouch": "Lass die Klientin vor dem Gehen drei Wiederholungen vormachen. Sieht die dritte schlechter aus als die erste, geh eine Stufe zurück.",
+          "simpler": "Mach Übungen Schritt für Schritt schwerer. Ist eine zu schwer, gibt es immer eine leichtere Version."
+        },
+        {
+          "id": "m44-l5-examples",
+          "heading": "Die Übungen, die dein Handbuch nennt",
+          "paragraphs": [
+            "**Innere Einheit** nennt dein Handbuch die tiefen Rumpfmuskeln. Dazu gehören **Musculus transversus abdominis**, **Musculus multifidus**, der Beckenboden und das Zwerchfell.",
+            "**Schulterblattstabilisierung** heißt, das Schulterblatt zuerst ruhig an den Rippen zu halten und dann die Armbewegung hinzuzufügen.",
+            "**Seitschritt mit Band:** Leg ein kleines Band über die Knöchel und geh seitwärts. Das Bein zur Seite zu führen, trainiert den **mittleren Gesäßmuskel**.",
+            "**Hüftbeugerdehnung:** Streck in Schrittstellung mit geradem Rücken ein Bein nach hinten, bis die Vorderseite dieser Hüfte gedehnt wird.",
+            "**Dehnung des oberen Rückens:** Verschränk die Finger vor dir auf Schulterhöhe, runde den oberen Rücken und zieh die Schulterblätter auseinander. Das ist für Trapezmuskel und Musculi rhomboidei.",
+            "**Chinese Plank**, wie dein Handbuch ihn lehrt: Lieg auf dem Rücken, ein Bein fast gestreckt, drück diese Ferse nach unten und halte, das andere Knie zur Brust gezogen. Das trainiert die ischiocrurale Muskulatur und die Gesäßmuskeln ohne Bewegung."
+          ],
+          "picture": "Ein Krebs, der mit einem Gummiband um die Knöchel seitwärts läuft: Das ist der mittlere Gesäßmuskel bei der Arbeit.",
+          "memoryAid": {
+            "title": "Erst Blatt, dann Arm",
+            "text": "Erst das Schulterblatt setzen, dann den Arm bewegen."
+          },
+          "onTheCouch": "Wähl ein oder zwei, nicht alle sechs. Keine Übung sollte Schmerzen machen. Wenn doch, hör auf und rate zur Physiotherapie oder Hausarztpraxis.",
+          "simpler": "Das sind einfache Übungen für zu Hause für Hüfte, Rücken und Schulter. Wähl ein oder zwei."
+        },
+        {
+          "id": "m44-l5-roller",
+          "heading": "Faszienrollen und Laufen im Wasser",
+          "paragraphs": [
+            "**SMR** steht in deinem Handbuch für **myofasziale Selbstmassage** (self-myofascial release), meist mit einer Faszienrolle. Eine Übersicht über 32 Studien fand, dass Rollen den Bewegungsumfang vergrößert und für die Erholung nach hartem Training nützlich scheint. Langzeitnutzen sind nicht bekannt.",
+            "Dein Handbuch sagt, es verlängere das Iliotibialband. Dieses Band ist sehr fest, sag also lieber „es fühlt sich vielleicht lockerer an“.",
+            "**Aquajogging im tiefen Wasser** heißt, mit einem Auftriebsgürtel zu laufen, ohne den Boden zu berühren. Es entlastet die Beine, und eine Übersicht fand, dass es die Fitness etwa so gut aufbaut wie Laufen an Land."
+          ],
+          "picture": "Ein Nudelholz für Menschen und eine Comicläuferin, deren Füße nie den Boden berühren.",
+          "memoryAid": {
+            "title": "Rollen für Reichweite",
+            "text": "Die Faszienrolle gibt kurzfristig mehr Bewegungsumfang. Sie ist kein Heilmittel."
+          },
+          "onTheCouch": "Sorgt sich eine verletzte Läuferin um ihre Fitness, rate ihr, ihre Physiotherapeutin nach Aquajogging zu fragen. Wer nicht gut schwimmt, braucht Aufsicht.",
+          "simpler": "Eine Faszienrolle kann dir eine Weile freiere Bewegung verschaffen. Laufen im tiefen Wasser hält dich fit, ohne die Beine zu stoßen."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m44-q5-1",
+          "prompt": "Was heißt es, eine Übung zu regredieren?",
+          "options": [
+            "Sie schwerer machen",
+            "Sie leichter machen",
+            "Mit dem Training ganz aufhören",
+            "Sie schneller ausführen"
+          ],
+          "answer": 1,
+          "explanation": "Regredieren heißt, zu einer leichteren Version zurückzugehen. Schwerer machen ist Progression."
+        },
+        {
+          "id": "m44-q5-2",
+          "prompt": "Für welchen Muskel ist der Seitschritt mit Band vor allem gedacht?",
+          "options": [
+            "Musculi rhomboidei",
+            "Bizeps",
+            "Musculus tibialis anterior",
+            "Mittlerer Gesäßmuskel"
+          ],
+          "answer": 3,
+          "explanation": "Zur Seite zu treten ist Hüftabduktion, und die macht der mittlere Gesäßmuskel. Die Dehnung des oberen Rückens ist die für die Rhomboiden."
+        },
+        {
+          "id": "m44-q5-3",
+          "prompt": "Was kommt beim Training einer instabilen Schulter vor den Armbewegungen?",
+          "options": [
+            "Das Schulterblatt ruhig halten",
+            "Das schwerste Gewicht heben",
+            "Im tiefen Wasser laufen",
+            "Die Wade dehnen"
+          ],
+          "answer": 0,
+          "explanation": "Dein Handbuch lehrt zuerst das Schulterblatt und dann den Arm, weil sich der Arm vom Schulterblatt aus bewegt."
+        },
+        {
+          "id": "m44-q5-4",
+          "prompt": "Was sagt die Forschung zum Rollen mit der Faszienrolle?",
+          "options": [
+            "Es verlängert das Iliotibialband dauerhaft",
+            "Es heilt gerissene Bänder",
+            "Es vergrößert den Bewegungsumfang, Langzeitnutzen sind aber nicht bekannt",
+            "Es hat keine Wirkung auf die Bewegung"
+          ],
+          "answer": 2,
+          "explanation": "Übersichten finden nach dem Rollen mehr Bewegungsumfang. Eine dauerhafte Veränderung ist nicht belegt, und das Iliotibialband ist sehr fest."
+        }
+      ]
+    }
+  ]
 }
