@@ -165,7 +165,7 @@ export const MODULE_30_LESSONS: Lesson[] = [
           'Practically: store records securely, do not share them without consent, and keep only what you need.',
         ],
         picture: 'A client file is a locked diary, not a noticeboard.',
-        memoryAid: { title: 'Six principles, one locked drawer', text: 'Lawful, fair, purposeful, minimal, accurate, time-limited, secure.' },
+        memoryAid: { title: 'Seven words, one locked drawer', text: 'Lawful, fair, purposeful, minimal, accurate, time-limited, secure.' },
         onTheCouch: 'Ask the client to confirm their details at each visit, and check nothing has changed.',
         simpler: 'Keep client records safe and private. Only keep what you need, keep it accurate, and do not share it without permission.',
       },
