@@ -1,3 +1,147 @@
 {
-  "lessons": []
+  "lessons": [
+    {
+      "id": "m22-l1-movement-legs",
+      "title": "Grupos de movimiento: caderas y piernas",
+      "sections": [
+        {
+          "id": "m22-l1-squat",
+          "heading": "La sentadilla: la postura de la silla y cada silla en la que te sientas",
+          "paragraphs": [
+            "Has conocido estos músculos por dónde viven. Ahora conócelos otra vez por lo que hacen juntos. Un **grupo de movimiento** es un equipo de músculos que comparten una tarea, aunque vivan en sitios distintos.",
+            "Una **sentadilla** dobla a la vez las caderas, las rodillas y los tobillos. En yoga es la postura de la silla. En la vida es sentarse, ponerse de pie y levantarse del váter.",
+            "Al bajar, los **cuádriceps** y el **glúteo mayor** se alargan mientras trabajan, como frenos. Eso es una contracción excéntrica (un músculo que se alarga mientras trabaja), del Módulo 4. Al subir se acortan y empujan: los cuádriceps estiran las rodillas y el glúteo mayor extiende las caderas.",
+            "Los **erectores de la columna** evitan que el tronco se doble hacia delante. Haz una pausa a mitad de camino, como en la postura de la silla, y todo el equipo se queda quieto pero sigue trabajando: una contracción isométrica."
+          ],
+          "picture": "Una emperatriz baja a su trono con un vestido muy pesado. No puede dejarse caer. Sus cuádriceps y glúteos la bajan despacio, y su espalda se mantiene regia y erguida hasta abajo.",
+          "memoryAid": {"title": "Cada Gran Emperatriz", "text": "Cuádriceps, Glúteo mayor, Erectores de la columna: el equipo de la sentadilla. Imagina a una emperatriz sentándose despacio en su trono."},
+          "onTheCouch": "Si alguien dice «me duele al levantarme de la silla», ya tienes una lista que repasar: cuádriceps, glúteo mayor, erectores de la columna y las articulaciones de cadera y rodilla que mueven. Es un sitio por donde empezar a mirar, no un diagnóstico.",
+          "simpler": "Sentarse y levantarse es una sentadilla. La parte delantera de los muslos (cuádriceps) y las nalgas (glúteo mayor) te bajan despacio y te suben empujando. Los músculos de la espalda evitan que el tronco se vaya hacia delante."
+        },
+        {
+          "id": "m22-l1-hinge",
+          "heading": "La bisagra: la pinza de pie y recoger los calcetines",
+          "paragraphs": [
+            "Una **bisagra** te dobla por las caderas mientras las rodillas se mantienen casi estiradas. En yoga es la pinza de pie. En la vida es agacharte a recoger un calcetín, y en el gimnasio es el peso muerto.",
+            "Los **isquiotibiales** empiezan en los huesos de sentarse y cruzan la parte de atrás de la cadera, así que al doblarte hacia delante se alargan. Junto con el **glúteo mayor** controlan la bajada y luego extienden las caderas para subirte. Los **erectores de la columna** controlan la columna.",
+            "Una sorpresa. Cuando alguien se deja colgar del todo en una flexión completa hacia delante, los erectores de la columna de la zona lumbar a menudo se callan. Los ligamentos y los discos, y los propios músculos estirados, cargan con más peso. Se llama **fenómeno de flexión-relajación**."
+          ],
+          "picture": "Una puerta de jardín puesta de lado. Las caderas son la bisagra, el tronco es la puerta y los isquiotibiales son el muelle fuerte que impide que se abra de golpe y la vuelve a cerrar.",
+          "memoryAid": {"title": "Inclina El Gozne", "text": "Isquiotibiales, Erectores de la columna, Glúteo mayor: el equipo de la bisagra, todos en la parte de atrás del cuerpo. La sentadilla dobla mucho las rodillas, la bisagra apenas."},
+          "onTheCouch": "Quien siente un tirón detrás de los muslos en la pinza de pie está notando cómo se alargan los isquiotibiales. Pregunta exactamente dónde lo siente. Hormigueo, entumecimiento o dolor que baja por la pierna no es un estiramiento normal, así que para y deriva.",
+          "simpler": "Doblarse hacia delante desde las caderas con las rodillas casi estiradas es una bisagra. Los isquiotibiales, las nalgas y los músculos de la espalda controlan la bajada y te suben. Los tres están en la parte de atrás del cuerpo."
+        },
+        {
+          "id": "m22-l1-lunge",
+          "heading": "La zancada: Guerrero 1 y subir escaleras de dos en dos",
+          "paragraphs": [
+            "En una **zancada** cada pierna hace una tarea distinta. En yoga, piensa en Guerrero 1 o en la zancada baja.",
+            "La pierna de delante hace su propia sentadilla. Los **cuádriceps** controlan la rodilla y el **glúteo mayor** controla la cadera. El **glúteo medio** ayuda a mantener la estabilidad desde el lado.",
+            "La pierna de atrás está estirada detrás de ti, así que esa cadera está en extensión. Eso alarga los flexores de cadera de delante, sobre todo el **iliopsoas**.",
+            "El **recto femoral** cruza la cadera y la rodilla. En la zancada baja, doblar además la rodilla de atrás lo estira por los dos extremos."
+          ],
+          "picture": "Un esgrimista que se lanza a fondo. La pierna de delante pelea, doblada y firme. La de atrás se queda detrás, y la parte delantera de esa cadera se abre como una puerta.",
+          "memoryAid": {"title": "La de delante pelea, la cadera de atrás se despliega", "text": "Pierna de delante: trabajan cuádriceps y glúteos. Cadera de atrás: el iliopsoas y el recto femoral se alargan."},
+          "onTheCouch": "Quien pasa el día sentado puede notar un estiramiento fuerte delante de la cadera de atrás en una zancada. Es la zona del iliopsoas y el recto femoral del Módulo 13. Cuando alguien diga «me duelen las zancadas», pregunta siempre qué pierna y si estaba delante o detrás.",
+          "simpler": "En una zancada, la pierna de delante trabaja como en una sentadilla, con los músculos del muslo y la nalga. La de atrás está estirada detrás, lo que alarga los músculos de delante de esa cadera."
+        },
+        {
+          "id": "m22-l1-balance",
+          "heading": "Sobre una pierna: la postura del árbol y ponerte los pantalones",
+          "paragraphs": [
+            "Estar de pie sobre una pierna parece no hacer nada. No es así. En yoga es la postura del árbol, y en la vida es la mitad de cada paso que das.",
+            "El **glúteo medio** de la pierna de apoyo mantiene la pelvis nivelada. Lo conociste como la bandeja del camarero en la Lección 15.2.",
+            "Más abajo, el tobillo hace correcciones diminutas. El **peroneo largo**, en la parte externa de la pierna, ayuda a que el tobillo no se doble, con su compañero el **peroneo corto**.",
+            "La pierna levantada del árbol está flexionada en la cadera, girada hacia fuera y doblada en la rodilla. Es la postura del sastre del Módulo 14, así que el **sartorio** ayuda a colocarla ahí."
+          ],
+          "picture": "Un flamenco con chaleco de camarero. La cadera lleva la bandeja de bebidas perfectamente nivelada mientras el tobillo se tambalea por debajo, haciendo correcciones diminutas sin parar.",
+          "memoryAid": {"title": "La cadera sujeta, el tobillo se tambalea", "text": "El glúteo medio del lado de apoyo mantiene la pelvis nivelada. El peroneo largo y los demás músculos del tobillo hacen las pequeñas correcciones tambaleantes."},
+          "onTheCouch": "Pide a tu cliente que se ponga sobre una pierna junto a la camilla, con algo a lo que agarrarse. Observa la pelvis y el tobillo, compara ambos lados y anota lo que ves. El tambaleo por sí solo no te dice qué músculo está débil.",
+          "simpler": "Al estar sobre una pierna, el glúteo medio de ese lado mantiene las caderas niveladas. Los músculos del tobillo hacen pequeñas correcciones para que no te caigas."
+        }
+      ],
+      "questions": [
+        {"id": "m22-q1-1", "prompt": "Sentadilla: ¿qué hacen los cuádriceps mientras bajas despacio a la postura de la silla?", "options": ["Se acortan para tirar de ti hacia abajo", "Se alargan mientras trabajan, como un freno", "Se desconectan y dejan que actúe la gravedad", "Doblan las rodillas"], "explanation": "Se alargan mientras trabajan, una contracción excéntrica. Los cuádriceps solo pueden estirar la rodilla, no doblarla. La gravedad te baja y los cuádriceps controlan la velocidad. Si se desconectaran, te caerías al suelo."},
+        {"id": "m22-q1-2", "prompt": "Sentadilla: ¿qué equipo representa «Cada Gran Emperatriz»?", "options": ["Cuádriceps, grácil, sóleo", "Cuadrado lumbar, glúteo medio, sartorio", "Cuádriceps, glúteo mayor, erectores de la columna", "Cuádriceps, gastrocnemio, semitendinoso"], "explanation": "Cuádriceps para las rodillas, glúteo mayor para las caderas y erectores para el tronco. Las otras tres listas también empiezan por C y G, así que esas dos letras no bastan. Lo decide el equipo de músculos. El grácil y el sartorio son músculos finos en forma de cinta, y el cuadrado lumbar sobre todo inclina de lado y estabiliza la zona lumbar."},
+        {"id": "m22-q1-3", "prompt": "Bisagra: ¿por qué la pinza de pie con las rodillas casi estiradas estira los isquiotibiales?", "options": ["Empiezan en los huesos de sentarse y cruzan la parte de atrás de la cadera", "Levantan la rodilla hacia el pecho", "Se insertan en la columna lumbar", "Están en la parte delantera del muslo"], "explanation": "Al doblarte hacia delante, los huesos de sentarse se alejan de la rodilla y los isquiotibiales se alargan. Levantar la rodilla e insertarse en la columna lumbar describen al iliopsoas. La parte delantera del muslo es de los cuádriceps."},
+        {"id": "m22-q1-4", "prompt": "Bisagra: ¿qué suele pasar con los erectores lumbares cuando alguien se deja colgar del todo en una flexión completa hacia delante?", "options": ["Trabajan al máximo", "Se callan y otros tejidos cargan con más peso", "Doblan las rodillas", "Tiran del tronco más hacia abajo"], "explanation": "A menudo se callan: el fenómeno de flexión-relajación. «Trabajan al máximo» es la opción tentadora, porque sí trabajan en la bajada. No cruzan la rodilla, y estiran la columna en vez de tirar de ella hacia abajo."},
+        {"id": "m22-q1-5", "prompt": "Zancada: ¿qué músculo se está alargando delante de la cadera de atrás?", "options": ["Glúteo mayor", "Bíceps femoral", "Iliopsoas", "Tibial anterior"], "explanation": "El iliopsoas flexiona la cadera, así que extenderla lo alarga: la cadera de atrás se despliega. El glúteo mayor y el bíceps femoral están detrás de la cadera y el muslo. El tibial anterior está en la espinilla y no llega a la cadera."},
+        {"id": "m22-q1-6", "prompt": "Zancada: en la zancada baja, tu cliente dobla también la rodilla de atrás. ¿Qué músculo se estira más, porque cruza la cadera y la rodilla?", "options": ["Recto femoral", "Vasto lateral", "Sóleo", "Glúteo medio"], "explanation": "El recto femoral es el único cuádriceps que llega hasta la pelvis, así que se estira por los dos extremos. El vasto lateral cruza solo la rodilla, el sóleo solo la zona del tobillo y el glúteo medio solo la cadera."},
+        {"id": "m22-q1-7", "prompt": "Sobre una pierna: estás en la postura del árbol sobre la pierna izquierda. ¿Qué músculo mantiene la pelvis nivelada?", "options": ["Glúteo medio derecho", "Glúteo medio izquierdo", "Sartorio derecho", "Bíceps femoral izquierdo"], "explanation": "El izquierdo: el lado de apoyo lleva la bandeja. El glúteo medio derecho es la confusión clásica. El lado derecho levantado es el que cae, así que la gente mira ahí. El sartorio derecho ayuda a colocar la pierna levantada, y el bíceps femoral dobla la rodilla y ayuda a extender la cadera."},
+        {"id": "m22-q1-8", "prompt": "Sobre una pierna: ¿qué músculo de la parte externa de la pierna ayuda a que el tobillo no se doble?", "options": ["Peroneo largo", "Grácil", "Semimembranoso", "Vasto medial"], "explanation": "El peroneo largo baja por fuera de la pierna y gira la planta hacia fuera, lo que resiste una torcedura hacia dentro. El grácil, el semimembranoso y el vasto medial son músculos del muslo que no llegan al tobillo."}
+      ]
+    },
+    {
+      "id": "m22-l2-movement-trunk-arms",
+      "title": "Grupos de movimiento: tronco y brazos",
+      "sections": [
+        {
+          "id": "m22-l2-push",
+          "heading": "El empuje: la plancha y empujar un coche averiado",
+          "paragraphs": [
+            "Un **empuje** aleja algo de tu pecho, o tu pecho del suelo. En yoga es la plancha y la bajada lenta a la plancha baja (Chaturanga).",
+            "Los principales motores son el **pectoral mayor**, la parte delantera (**anterior**) del **deltoides** y el **tríceps braquial**. Los pectorales y el deltoides mueven el brazo en el hombro. El tríceps estira el codo.",
+            "El **serrato anterior** desliza las escápulas hacia delante alrededor de las costillas y ayuda a sujetarlas contra la caja torácica.",
+            "Al bajar, los motores principales se alargan de forma controlada, como los cuádriceps en una sentadilla. Mientras, los músculos abdominales, incluidos los **oblicuos**, evitan que se te hunda el centro."
+          ],
+          "picture": "Estás empujando un coche averiado. El pecho, la parte delantera de los hombros y la trasera de los brazos empujan, las escápulas se deslizan hacia delante por las costillas y el vientre se tensa para que no te dobles por la mitad.",
+          "memoryAid": {"title": "El suelo recibe las PATaS", "text": "Pectoral mayor, Anterior (deltoides), Tríceps, Serrato anterior: el equipo del empuje, PATaS. En la plancha, tus manos hacen de patas delanteras."},
+          "onTheCouch": "Quien acaba de empezar con flexiones o con mucho Chaturanga puede tener agujetas en el pecho, la parte delantera del hombro y la trasera del brazo. Ese es el equipo del empuje. Revisa todo, no solo el punto que señala.",
+          "simpler": "Empujar usa el pecho (pectoral mayor), la parte delantera del hombro (deltoides anterior) y la trasera del brazo (tríceps). El serrato anterior mueve las escápulas hacia delante, y los músculos de la tripa mantienen el cuerpo recto."
+        },
+        {
+          "id": "m22-l2-reach",
+          "heading": "El alcance: el perro boca abajo y el estante de arriba",
+          "paragraphs": [
+            "Un **alcance** por encima de la cabeza necesita mover dos cosas: el brazo y la escápula. En yoga lo verás en el perro boca abajo y en cualquier postura con los brazos junto a las orejas.",
+            "El **deltoides** levanta el brazo. El **serrato anterior** y el **trapecio** hacen equipo para girar la escápula de modo que la cavidad mire hacia arriba. Se llama **rotación hacia arriba**, y sin ella el brazo no puede subir del todo.",
+            "El **dorsal ancho** tira de un brazo levantado hacia abajo, así que tiene que alargarse para dejar subir el brazo.",
+            "El perro boca abajo añade las piernas. Las caderas están flexionadas, las rodillas casi estiradas y los talones buscan el suelo, así que los **isquiotibiales** y el **gastrocnemio** también se alargan."
+          ],
+          "picture": "Buscas la lata de galletas en el estante de arriba. El brazo sube, la escápula gira por debajo como una antena parabólica que se orienta al cielo y los dorsales del costado van soltando como una cuerda.",
+          "memoryAid": {"title": "Levanta y gira, el dorsal suelta", "text": "El deltoides levanta el brazo. El serrato anterior y el trapecio giran la escápula. El dorsal ancho tiene que soltar y alargarse."},
+          "onTheCouch": "Si alguien no puede estirar el brazo por encima de la cabeza con comodidad, no mires solo la articulación del hombro. Observa desde atrás cómo se mueve la escápula, compara los lados y piensa también en los dorsales. Una pérdida repentina de movimiento, o dolor tras una caída, hay que derivarlos.",
+          "simpler": "Para llegar arriba, el deltoides levanta el brazo mientras el serrato anterior y el trapecio giran la escápula hacia arriba. El dorsal ancho tiene que estirarse. El perro boca abajo también estira los isquiotibiales y los gemelos."
+        },
+        {
+          "id": "m22-l2-twist",
+          "heading": "La torsión: la torsión sentada y dar marcha atrás con el coche",
+          "paragraphs": [
+            "Una **torsión** gira el tronco en el plano transversal. En yoga es la torsión sentada. En la vida es mirar por encima del hombro para dar marcha atrás con el coche.",
+            "Los oblicuos trabajan como una pareja en diagonal. Para girar a la derecha, el **oblicuo interno** derecho trabaja con el **oblicuo externo** izquierdo. Para girar a la izquierda, se cambian.",
+            "Así que el oblicuo interno te gira hacia su propio lado, y el externo te gira hacia el lado contrario. Sus fibras van en ángulos distintos, pero trabajan juntos como una pareja en diagonal a través del vientre.",
+            "La espalda también ayuda: los **erectores de la columna** sobre todo extienden la columna, así que tienen un papel menor en el giro."
+          ],
+          "picture": "La banda de una ganadora de concurso, que va de las costillas izquierdas a la cadera derecha. Tensa la banda y el hombro izquierdo se ve arrastrado hacia la derecha.",
+          "memoryAid": {"title": "Mismo lado por dentro, otro lado por fuera", "text": "¿Giras a la derecha? Lo hacen el oblicuo interno derecho (mismo lado) y el externo izquierdo (otro lado). El interno está dentro, el externo fuera."},
+          "onTheCouch": "Quienes juegan al golf o al tenis, o reman por un solo lado, giran mucho. Si girar hacia un lado resulta incómodo, recuerda la pareja: el músculo que trabaja puede estar en el lado contrario al del giro.",
+          "simpler": "Para girar a la derecha, usas el oblicuo de dentro del lado derecho y el de fuera del lado izquierdo. Para girar a la izquierda, al revés. Trabajan como una pareja en diagonal."
+        },
+        {
+          "id": "m22-l2-backbend",
+          "heading": "La extensión hacia atrás: la cobra y estirarse tras un viaje largo",
+          "paragraphs": [
+            "Una **extensión hacia atrás** extiende la columna. En yoga, piensa en la cobra: tumbado boca abajo y levantando el pecho.",
+            "Los **erectores de la columna** hacen la elevación, y en la cobra los brazos pueden ayudar empujando contra el suelo. En posturas que también llevan las caderas hacia atrás, como el puente, el **glúteo mayor** extiende las caderas.",
+            "La parte delantera del cuerpo tiene que alargarse para permitirlo. El **recto del abdomen** te enrolla hacia delante, así que doblarte hacia atrás lo estira.",
+            "Es lo contrario de un abdominal. En un abdominal, la parte delantera trabaja y la espalda se alarga. En una extensión hacia atrás se cambian los papeles, como las parejas de agonista y antagonista del Módulo 4."
+          ],
+          "picture": "Una cobra que sale de la cesta de un encantador de serpientes. Por toda la espalda, los músculos la levantan. Por toda la tripa, la piel se desenrolla como una alfombra.",
+          "memoryAid": {"title": "La espalda trabaja, el frente se desenrolla", "text": "Extensión hacia atrás: trabajan los erectores de la columna y se alarga el recto del abdomen. Abdominal: trabaja el frente y se alarga la espalda."},
+          "onTheCouch": "Pregunta qué siente tu cliente en una extensión hacia atrás y dónde. Es de esperar un estiramiento por delante. El dolor en la zona lumbar, o síntomas que bajan por una pierna, es motivo para dejar de probar ese movimiento y pensar en derivar.",
+          "simpler": "En una extensión hacia atrás, los músculos a lo largo de la columna (erectores) te levantan y los músculos de la tripa (recto del abdomen) se estiran. En un abdominal es al revés."
+        }
+      ],
+      "questions": [
+        {"id": "m22-q2-1", "prompt": "Empuje: ¿qué equipo forma las PATaS que van al suelo?", "options": ["Piriforme, aductores, TFL, sartorio", "Pectoral mayor, deltoides anterior, tríceps, serrato anterior", "Pectoral menor, bíceps, trapecio, supraespinoso", "Psoas, abdominales, trapecio, sóleo"], "explanation": "Pectoral mayor, Anterior (deltoides), Tríceps, Serrato anterior. El piriforme y compañía son músculos de la cadera. El bíceps dobla el codo, así que es un músculo de tracción. El psoas levanta la rodilla y el sóleo pone el pie en punta."},
+        {"id": "m22-q2-2", "prompt": "Empuje: a una alumna de yoga se le hunde el centro hacia el suelo en la plancha. ¿Qué músculos deberían sostenerlo?", "options": ["Los abdominales, incluidos los oblicuos", "Los romboides", "Los isquiotibiales", "El bíceps braquial"], "explanation": "Los abdominales sujetan la parte delantera del tronco contra la gravedad. Los romboides juntan las escápulas, los isquiotibiales doblan la rodilla y extienden la cadera, y el bíceps braquial dobla el codo. Ninguno impide que el vientre caiga."},
+        {"id": "m22-q2-3", "prompt": "Alcance: ¿qué pareja gira la escápula hacia arriba cuando levantas el brazo por encima de la cabeza?", "options": ["Romboides y dorsal ancho", "Pectoral menor y bíceps braquial", "Serrato anterior y trapecio", "Tríceps y redondo menor"], "explanation": "El serrato anterior y el trapecio trabajan en pareja para girar la cavidad hacia arriba. Los romboides giran la escápula al revés, y el dorsal ancho baja el brazo. El pectoral menor tira del hombro hacia delante y abajo."},
+        {"id": "m22-q2-4", "prompt": "Alcance: ¿qué músculo tiene que alargarse para dejar subir el brazo por encima de la cabeza?", "options": ["Deltoides", "Dorsal ancho", "Supraespinoso", "Serrato anterior"], "explanation": "El dorsal ancho tira de un brazo levantado hacia abajo, así que debe soltar y alargarse. El deltoides y el supraespinoso levantan el brazo, y el serrato anterior gira la escápula, así que los tres están trabajando para subirlo."},
+        {"id": "m22-q2-5", "prompt": "Torsión: miras por encima del hombro derecho para dar marcha atrás. ¿Qué pareja gira tu tronco?", "options": ["Oblicuo interno derecho y oblicuo externo izquierdo", "Oblicuo interno izquierdo y oblicuo externo derecho", "Los dos oblicuos externos", "Los dos oblicuos internos"], "explanation": "Mismo lado por dentro, otro lado por fuera. El interno izquierdo con el externo derecho te gira a la izquierda, que es el cambio tentador. Dos externos o dos internos tirarían en direcciones contrarias, así que sus giros se anulan."},
+        {"id": "m22-q2-6", "prompt": "Torsión: ¿en qué plano ocurre la torsión sentada?", "options": ["Sagital", "Frontal", "Transversal", "En ninguno"], "explanation": "Transversal, el plano del giro. El sagital es para doblarse hacia delante y atrás, como en la pinza y la cobra. El frontal es para movimientos de lado a lado, como una inclinación lateral."},
+        {"id": "m22-q2-7", "prompt": "Extensión hacia atrás: en la cobra, ¿qué hace el recto del abdomen?", "options": ["Levanta el pecho del suelo", "Se alarga mientras se abre la parte delantera del cuerpo", "Gira el tronco", "Extiende las caderas"], "explanation": "Se alarga: la espalda trabaja, el frente se desenrolla. Levantar el pecho es tarea de los erectores de la columna, con ayuda de los brazos. Girar el tronco es sobre todo cosa de los oblicuos, y extender las caderas, del glúteo mayor."},
+        {"id": "m22-q2-8", "prompt": "Extensión hacia atrás: ¿qué músculo extiende las caderas para subirte al puente?", "options": ["Glúteo mayor", "Iliopsoas", "Recto femoral", "Pectoral mayor"], "explanation": "El glúteo mayor es el principal extensor de la cadera. El iliopsoas y el recto femoral flexionan la cadera, así que el puente más bien los alarga. El pectoral mayor mueve el brazo."}
+      ]
+    }
+  ]
 }

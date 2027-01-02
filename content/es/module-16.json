@@ -1,3 +1,81 @@
-{
-  "lessons": []
-}
+{"lessons":[
+{"id":"m16-l1-inflammation","title":"La inflamación","sections":[
+{"id":"m16-l1-signs","heading":"Las señales que puedes ver y notar","paragraphs":[
+"La **inflamación** es la respuesta del cuerpo a un daño. No necesita una infección: un músculo roto o un esguince de tobillo también la desencadenan.",
+"Las cuatro señales clásicas son calor, enrojecimiento, dolor e hinchazón. A veces se añade una quinta, la pérdida de función.",
+"La inflamación es útil. Retira los restos, aísla la zona y trae los **factores de coagulación** que inician la reparación."],
+"picture":"Golpearte el dedo del pie contra la cama. En pocos minutos está caliente, rojo, palpitando, hinchado, y no puedes doblarlo bien.",
+"memoryAid":{"title":"La prueba del dedo golpeado","text":"Caliente, rojo, duele, hinchado y no funciona: calor, enrojecimiento, dolor, hinchazón y pérdida de función. Si puedes marcar todo esto, estás ante una inflamación."},
+"onTheCouch":"Si una zona está caliente, roja e hinchada, está inflamada de forma activa. No des masaje directamente encima. Pregunta qué pasó y cuándo, y trabaja en otro sitio o deriva si no estás seguro.",
+"simpler":"La inflamación es la forma en que el cuerpo reacciona a una lesión. Las señales son calor, enrojecimiento, dolor, hinchazón y a veces pérdida de función. Es parte de la curación, no solo un problema."},
+{"id":"m16-l1-why","heading":"Por qué aparece cada señal","paragraphs":[
+"Las células dañadas liberan sustancias químicas. La **histamina** ensancha los vasos sanguíneos de la zona (**vasodilatación**), así que entra más sangre. Esa sangre extra causa el calor y el enrojecimiento.",
+"La histamina además vuelve permeables los capilares. El plasma se filtra al tejido y se convierte en la hinchazón (**edema**).",
+"Las **prostaglandinas** también ensanchan los vasos y son una causa importante del dolor. Analgésicos como el ibuprofeno y la aspirina actúan reduciendo la producción de prostaglandinas."],
+"picture":"Una autopista en la que de repente se abren carriles extra (vasodilatación). Entra más tráfico, la carretera se pone caliente y roja de luces de freno, y el arcén con fugas deja que los coches se derramen a la cuneta (hinchazón).",
+"memoryAid":{"title":"La histamina abre las compuertas","text":"Histamina: tuberías más anchas (calor y enrojecimiento) y tuberías con fugas (hinchazón). Prostaglandinas: los mensajeros del dolor que el ibuprofeno baja de volumen."},
+"onTheCouch":"A veces los clientes toman analgésicos antiinflamatorios antes de una sesión. El dolor es una de tus guías para la presión, así que pregunta por analgésicos en la consulta inicial y ten más cautela si han tomado alguno.",
+"simpler":"La histamina ensancha los vasos sanguíneos (calor y enrojecimiento) y los vuelve permeables (hinchazón). Las prostaglandinas causan gran parte del dolor. El ibuprofeno actúa reduciendo las prostaglandinas."},
+{"id":"m16-l1-cells","heading":"El equipo de limpieza, y cuando dura demasiado","paragraphs":[
+"Los **neutrófilos**, un tipo de glóbulo blanco, llegan pronto. Después se llama a los **macrófagos** para retirar los restos.",
+"La **inflamación aguda** es una respuesta de corta duración a una lesión.",
+"Si la causa no se resuelve, la inflamación puede volverse crónica. La **inflamación crónica** se relaciona con la destrucción de tejido y la **fibrosis** (tejido extra parecido al de una cicatriz). Entre las causas están los irritantes que persisten y las enfermedades **autoinmunes** como la artritis reumatoide."],
+"picture":"Después de una fiesta, los primeros amigos en llegar recogen el desorden deprisa (neutrófilos). Luego aparecen los limpiadores profesionales con aspiradoras y bolsas de basura para terminar el trabajo (macrófagos).",
+"memoryAid":{"title":"Neutrófilos primero, macrófagos a fregar","text":"La limpieza empieza con los neutrófilos y sigue con los macrófagos («macro» significa grande) para la gran limpieza."},
+"onTheCouch":"Un cliente con artritis reumatoide puede tener brotes. Durante un brote, las articulaciones afectadas están inflamadas, así que evita trabajarlas y sigue el consejo de tu médico.",
+"simpler":"Primero llegan los neutrófilos y luego los macrófagos limpian. La inflamación aguda es de corta duración. La crónica dura demasiado y puede dañar el tejido."}],
+"questions":[
+{"id":"m16-q1-1","prompt":"¿Cuál NO es una de las cuatro señales clásicas de la inflamación?","options":["Calor","Enrojecimiento","Hinchazón","Picor"],"explanation":"El picor no está en la lista. La prueba del dedo golpeado es calor, enrojecimiento, dolor e hinchazón, con la pérdida de función añadida a veces como quinta."},
+{"id":"m16-q1-2","prompt":"¿Qué causa la hinchazón en la inflamación?","options":["Acumulación de grasa","Capilares permeables que dejan salir plasma al tejido","Espasmo muscular","Crecimiento del hueso"],"explanation":"Capilares permeables: la histamina hace que dejen salir plasma al tejido. La grasa, el espasmo y el crecimiento del hueso no causan la hinchazón rápida de una lesión."},
+{"id":"m16-q1-3","prompt":"¿Qué sustancias son una causa importante del dolor inflamatorio y disminuyen con el ibuprofeno?","options":["Prostaglandinas","Histamina","Colágeno","Neutrófilos"],"explanation":"Las prostaglandinas, los mensajeros del dolor. La histamina es la respuesta tentadora porque también ensancha los vasos, pero el ibuprofeno actúa sobre las prostaglandinas. El colágeno es una proteína estructural y los neutrófilos son células."},
+{"id":"m16-q1-4","prompt":"¿Qué células llegan pronto y cuáles vienen a retirar los restos?","options":["Primero macrófagos, luego neutrófilos","Primero neutrófilos, luego macrófagos","Glóbulos rojos, luego plaquetas","Fibroblastos, luego neutrófilos"],"explanation":"Neutrófilos primero, macrófagos a fregar. Macrófagos primero es la misma pareja en el orden equivocado. Los glóbulos rojos y las plaquetas no son el equipo de limpieza, y los fibroblastos son los albañiles de la próxima lección."}]},
+{"id":"m16-l2-healing","title":"Cómo se cura el tejido blando","sections":[
+{"id":"m16-l2-phases","heading":"Cuatro fases que se solapan","paragraphs":[
+"Sangrado: dura aproximadamente de 6 a 8 horas tras la lesión (hasta 24 horas en una lesión por aplastamiento).",
+"Inflamación: empieza en las primeras 6 a 8 horas, alcanza su punto máximo entre 1 y 3 días y se va calmando en unas semanas.",
+"**Proliferación**: empieza de 24 a 48 horas después de la lesión y dura hasta 2 o 3 semanas. Crecen vasos sanguíneos nuevos y se deposita tejido nuevo.",
+"**Remodelación**: empieza hacia el punto máximo de la proliferación y continúa mucho tiempo, organizando poco a poco el tejido nuevo en una cicatriz. Las fases se solapan en vez de pasar limpiamente de una a la siguiente."],
+"picture":"Una tubería de agua rota en una casa. Primero la fuga (sangrado). Luego la brigada de emergencia y los limpiadores (inflamación). Después los albañiles levantan paredes nuevas (proliferación). Por último, los pintores pasan meses lijando, pintando y rematando (remodelación).",
+"memoryAid":{"title":"Fuga, brigada, albañiles, pintores","text":"Sangrado (la fuga), inflamación (la brigada de emergencia), proliferación (los albañiles), remodelación (los pintores, que son los que más tardan)."},
+"onTheCouch":"Pregunta siempre cuándo ocurrió una lesión. Hace días significa que estás en la fase de inflamación o al principio de la construcción. Hace semanas o meses significa remodelación, cuando el tejido está listo para más trabajo.",
+"simpler":"El tejido blando se cura en cuatro etapas que se solapan: sangrado (horas), inflamación (días), construcción de tejido nuevo (hasta unas semanas) y remodelación en una cicatriz (mucho tiempo)."},
+{"id":"m16-l2-collagen","heading":"Colágeno: primero provisional, después más fuerte","paragraphs":[
+"Los **fibroblastos** son las células constructoras. En la proliferación fabrican primero **colágeno tipo III**, un tipo rápido y más débil.",
+"A medida que el tejido madura fabrican menos tipo III y más del **colágeno tipo I**, más fuerte.",
+"Incluso después de la remodelación, el tejido cicatricial rara vez recupera toda la resistencia del tejido original."],
+"picture":"Los albañiles ponen andamios y contrachapado provisional (tipo III) para cerrar el hueco deprisa. Más tarde lo cambian por ladrillo de verdad (tipo I). La pared es sólida, pero nunca tan buena como la original.",
+"memoryAid":{"title":"El tres es temporal, el uno es el bueno","text":"El colágeno tipo III entra primero como parche rápido. El tipo I es el fuerte que lo sustituye."},
+"onTheCouch":"Por eso las lesiones antiguas pueden notarse distintas bajo tus manos: una cicatriz nunca es del todo igual que el tejido original. Pregunta por lesiones antiguas cuando notes un cambio de textura.",
+"simpler":"Unas células constructoras llamadas fibroblastos depositan primero colágeno tipo III, débil, y luego lo cambian por el tipo I, más fuerte. El tejido cicatricial rara vez llega a ser tan fuerte como el original."}],
+"questions":[
+{"id":"m16-q2-1","prompt":"¿Cuál es el orden correcto de las fases de curación?","options":["Inflamación, sangrado, remodelación, proliferación","Sangrado, inflamación, proliferación, remodelación","Proliferación, sangrado, inflamación, remodelación","Sangrado, remodelación, inflamación, proliferación"],"explanation":"Fuga, brigada, albañiles, pintores: sangrado, inflamación, proliferación, remodelación. Las demás cambian el orden. Recuerda también que las fases se solapan."},
+{"id":"m16-q2-2","prompt":"¿Cuándo suele alcanzar su punto máximo la inflamación tras una lesión?","options":["En la primera hora","Entre 1 y 3 días","A las 3 semanas","Después de 6 meses"],"explanation":"Entre 1 y 3 días. En la primera hora, lo principal es el sangrado. A las 3 semanas está terminando la proliferación, y a los 6 meses se está de lleno en la remodelación."},
+{"id":"m16-q2-3","prompt":"¿Qué colágeno se deposita primero, como parche rápido?","options":["Tipo I","Tipo III","Tipo II","Elastina"],"explanation":"El tipo III: el tres es temporal. El tipo I es el más fuerte que lo sustituye después. El tipo II no forma parte de esta historia de curación, y la elastina es otra proteína distinta."},
+{"id":"m16-q2-4","prompt":"¿Qué resistencia tiene una cicatriz totalmente remodelada en comparación con el tejido original?","options":["Siempre mayor","Exactamente la misma","Rara vez tanta","No tiene resistencia"],"explanation":"Rara vez tanta: la pared de ladrillo es sólida, pero nunca como la original. «Mayor» y «la misma» son mitos optimistas, y una cicatriz desde luego tiene resistencia."}]},
+{"id":"m16-l3-peace-love","title":"Ayudar a la curación: PEACE y LOVE","sections":[
+{"id":"m16-l3-peace","heading":"Justo después de la lesión: PEACE","paragraphs":[
+"Blaise Dubois y Jean-Francois Esculier escribieron **PEACE** y **LOVE** para las lesiones de tejido blando en el British Journal of Sports Medicine. Mucha gente aprendió el método más antiguo, **RICE** (reposo, hielo, compresión, elevación).",
+"La P es **Proteger**: limita el movimiento durante 1 a 3 días aproximadamente, dejando que el dolor te guíe.",
+"La E es **Elevar**: levanta la extremidad por encima del corazón. Las pruebas son débiles, pero el riesgo es bajo.",
+"La A es Antiinflamatorios: evítalos. La inflamación es parte de la curación, y los autores dicen que no hay pruebas de alta calidad a favor del hielo en las lesiones de tejido blando. Nunca le digas a un cliente que deje un medicamento recetado.",
+"PEACE es un enfoque más nuevo. El NHS todavía aconseja hielo hasta 20 minutos cada 2 o 3 horas, así que conoce los dos. También dice que se evite el masaje los primeros dos días.",
+"La C es **Comprimir**, con esparadrapo o vendas, para limitar la hinchazón. La E es Educar: la recuperación activa supera al tratamiento pasivo, y las expectativas realistas importan."],
+"picture":"Un signo de la paz en alto sobre un tobillo recién torcido que descansa en un cojín, envuelto en una venda, con un cartelito que dice «deja trabajar a la brigada».",
+"memoryAid":{"title":"Primero PEACE, mientras trabaja la brigada","text":"Proteger, Elevar, Antiinflamatorios fuera, Comprimir, Educar. Haya paz (PEACE) mientras la inflamación hace su trabajo."},
+"onTheCouch":"PEACE dice que protejas una lesión reciente y evites tratamientos que apaguen la inflamación. Eso significa nada de trabajo profundo sobre una lesión reciente. Educa al cliente y deriva si la lesión parece grave.",
+"simpler":"Para una lesión reciente, PEACE: protégela, elévala, evita los antiinflamatorios, comprímela y aprende qué esperar. Es un enfoque más nuevo que RICE. El NHS todavía aconseja hielo, así que conoce los dos."},
+{"id":"m16-l3-love","heading":"Pasados los primeros días: LOVE","paragraphs":[
+"La L es **Load (carga)**: recupera pronto el movimiento y el ejercicio, según lo permitan los síntomas.",
+"La O es **Optimismo**: las expectativas positivas ayudan, mientras que el miedo y el ánimo bajo pueden frenar la recuperación.",
+"La V es **Vascularización**: empieza ejercicio aeróbico sin dolor unos días después de la lesión para aumentar el flujo de sangre.",
+"La E es Ejercicio: reconstruye la movilidad, la fuerza y el equilibrio."],
+"picture":"Una pista de correr con forma de corazón. El cliente trota suavemente alrededor (carga y vascularización), sonriendo (optimismo), y luego hace ejercicios de equilibrio en el centro (ejercicio).",
+"memoryAid":{"title":"Vuelve a enamorarte (LOVE) del movimiento","text":"Load (carga), Optimismo, Vascularización, Ejercicio. Después de la paz llega el amor: volver a moverse."},
+"onTheCouch":"Aquí es donde mejor encaja el masaje, en las fases de curación más avanzadas junto a un plan activo. Sé la voz optimista de la sala y anima a los clientes a seguir con los ejercicios que les mandó su fisioterapeuta.",
+"simpler":"Pasados los primeros días, LOVE: carga la lesión poco a poco, mantén el ánimo, activa la circulación con ejercicio cardiovascular suave y haz ejercicios para recuperar la fuerza y el equilibrio."}],
+"questions":[
+{"id":"m16-q3-1","prompt":"En PEACE, ¿qué representa la A?","options":["Aplicar hielo","Evitar los antiinflamatorios","Descansar siempre","Evaluar"],"explanation":"Antiinflamatorios: evítalos, porque la inflamación es parte de la curación. «Aplicar hielo» es la tentadora, por RICE. El NHS todavía aconseja hielo, pero no forma parte de PEACE. «Descansar siempre» va contra cargar pronto."},
+{"id":"m16-q3-2","prompt":"En LOVE, ¿qué representa la V?","options":["Vascularización","Velocidad","Vibración","Visualización"],"explanation":"Vascularización: ejercicio cardiovascular sin dolor para llevar sangre a la zona. Las demás suenan creíbles, pero no están en las siglas."},
+{"id":"m16-q3-3","prompt":"Un cliente se torció el tobillo ayer y lo tiene caliente e hinchado. ¿Qué encaja mejor?","options":["Masaje de fricción profunda sobre el ligamento","PEACE: proteger, elevar, comprimir, educar y evitar el trabajo profundo en la zona","Hielo durante una hora y luego correr","No hacer caso"],"explanation":"PEACE, y nada de trabajo profundo sobre una lesión reciente. La fricción profunda sobre un ligamento con inflamación aguda va contra proteger. Una hora es mucho más que los 20 minutos que el NHS aconseja para el hielo, correr es demasiado pronto y no hacer caso desaprovecha la ocasión de educar."},
+{"id":"m16-q3-4","prompt":"¿Por qué aparece el optimismo en LOVE?","options":["Solo es una palabra bonita","El miedo y el ánimo bajo pueden frenar la recuperación, y las expectativas positivas ayudan","Reduce directamente la hinchazón","Sustituye al ejercicio"],"explanation":"Los autores señalan que el miedo, el catastrofismo y el ánimo bajo pueden frenar la recuperación. No es relleno, no actúa directamente sobre la hinchazón y funciona junto al ejercicio, no en su lugar."}]}
+]}

@@ -1,3 +1,126 @@
+{"lessons": [
 {
-  "lessons": []
+"id": "m44-l1-forearm-hand",
+"title": "Músculos del antebrazo y la mano",
+"sections": [
+{"id": "m44-l1-turners", "heading": "Los músculos que giran la palma", "paragraphs": [
+"El **pronador redondo** cruza la parte delantera del antebrazo cerca del codo. Gira la palma hacia abajo y ayuda a doblar el codo. Piensa en verter agua de una jarra.",
+"El **supinador** rodea la parte alta del radio por detrás del antebrazo. Gira la palma hacia arriba. La rama profunda del nervio radial pasa entre sus dos capas.",
+"Más arriba, el **coracobraquial** va desde la apófisis coracoides del omóplato hasta la mitad de la cara interna del hueso del brazo. Lleva el brazo hacia delante y lo acerca al costado."
+], "picture": "Una toalla que se escurre: una mano la retuerce hacia un lado y la otra hacia el otro.", "memoryAid": {"title": "El SUPinador sostiene la SOPa", "text": "Con la palma arriba puedes sostener un cuenco de sopa. Si pronas, la derramas."}, "onTheCouch": "Trabaja la parte delantera del antebrazo con la palma hacia arriba y luego gírala hacia abajo para llegar a la parte de atrás. Presiona suave cerca del codo, donde los nervios pasan junto a los músculos.", "simpler": "Un músculo del antebrazo gira la palma hacia abajo y otro la gira hacia arriba."},
+{"id": "m44-l1-long-ones", "heading": "Leer los nombres largos", "paragraphs": [
+"Los nombres del antebrazo son instrucciones. **Extensor carpi radialis brevis** (extensor radial corto del carpo) significa: extiende, en la muñeca (carpo), del lado del radio, el corto.",
+"El **extensor de los dedos** estira los dedos y ayuda a extender la muñeca. Lo usas para soltar algo. El **flexor superficial de los dedos** hace lo contrario y dobla los dedos, como al teclear."
+], "picture": "Una dirección postal leída línea a línea: qué hace, dónde, de qué lado y cómo de largo.", "memoryAid": {"title": "Dedos y carpos", "text": "Digitorum quiere decir de los dedos. Carpi quiere decir del carpo, los huesos de la muñeca."}, "onTheCouch": "Pide a tu cliente que levante los dedos como si tocara el piano. Notarás moverse el extensor de los dedos en la parte de atrás del antebrazo.", "simpler": "Los nombres largos de los músculos dicen qué hace el músculo y dónde. Digitorum se refiere a los dedos. Carpi se refiere a la muñeca."},
+{"id": "m44-l1-pads", "heading": "Las dos almohadillas de la palma", "paragraphs": [
+"Los músculos **tenares** forman la almohadilla carnosa de la base del pulgar y mueven el pulgar. Uno de ellos, el **oponente del pulgar**, lleva el pulgar al encuentro de los dedos, lo que te permite coger una moneda.",
+"Los músculos **hipotenares** forman la almohadilla del lado del meñique y mueven el dedo meñique."
+], "picture": "Dos cojines en la palma: uno grande bajo el pulgar y otro delgado bajo el meñique.", "memoryAid": {"title": "Tenar, para tener", "text": "El pulgar te deja tener las cosas en la mano. El hipotenar es el otro lado."}, "onTheCouch": "También son tus propios músculos de trabajo. Si te duele la almohadilla del pulgar después de un tratamiento, usa más el antebrazo o el puño flojo.", "simpler": "La almohadilla de debajo del pulgar mueve el pulgar. La del otro lado mueve el meñique."}
+],
+"questions": [
+{"id": "m44-q1-1", "prompt": "¿Qué músculo gira la palma hacia arriba?", "options": ["Pronador redondo", "Supinador", "Extensor de los dedos", "Coracobraquial"], "explanation": "El supinador gira la palma hacia arriba, como para sostener sopa. El pronador redondo hace lo contrario, el extensor de los dedos estira los dedos y el coracobraquial mueve el brazo."},
+{"id": "m44-q1-2", "prompt": "¿Qué hace el extensor de los dedos?", "options": ["Doblar el codo", "Girar la palma hacia abajo", "Llevar el pulgar a través de la palma", "Estirar los dedos"], "explanation": "Extensor quiere decir que estira, y digitorum, de los dedos. Doblar el codo y girar la palma hacia abajo son tareas del pronador redondo, y el pulgar tiene sus propios músculos pequeños."},
+{"id": "m44-q1-3", "prompt": "¿Qué músculo lleva el pulgar al encuentro de las yemas de los dedos?", "options": ["Oponente del pulgar", "Supinador", "El grupo hipotenar", "Extensor radial corto del carpo"], "explanation": "El oponente opone el pulgar a los dedos. El grupo hipotenar mueve el meñique, el supinador gira la palma hacia arriba y el extensor radial corto del carpo trabaja la muñeca."},
+{"id": "m44-q1-4", "prompt": "¿Dónde están los músculos hipotenares?", "options": ["En la base del pulgar", "En la parte de atrás del antebrazo", "En el lado del meñique de la palma", "Entre los omóplatos"], "explanation": "Forman la almohadilla del lado del meñique. La de la base del pulgar es el grupo tenar."}
+]
+},
+{
+"id": "m44-l2-lower-leg-foot",
+"title": "Músculos de los dedos del pie y otros pequeños de la pierna",
+"sections": [
+{"id": "m44-l2-lifters", "heading": "Los que levantan los dedos, por delante", "paragraphs": [
+"**Hallux** es el dedo gordo del pie, así que hallucis quiere decir del dedo gordo. El **extensor largo del dedo gordo** levanta el dedo gordo. El **extensor largo de los dedos** levanta los otros cuatro.",
+"Los dos están en la parte delantera de la pierna junto al tibial anterior, y los dos ayudan a levantar el pie. Evitan que los dedos tropiecen con los escalones."
+], "picture": "Dos hilos de marioneta que bajan por la espinilla: uno va al dedo gordo y otro se divide en cuatro.", "memoryAid": {"title": "Hallux, el jefe de los dedos", "text": "Hay un hallux en cada pie, el más grande. Digitorum abarca los cuatro dedos pequeños."}, "onTheCouch": "Pide a tu cliente que levante solo el dedo gordo. El cordón que se marca en el empeine es el tendón del extensor largo del dedo gordo.", "simpler": "Un músculo de delante levanta el dedo gordo. Otro levanta los demás. Evitan que tropieces."},
+{"id": "m44-l2-benders", "heading": "Los que doblan los dedos, por detrás", "paragraphs": [
+"En lo profundo de la pantorrilla hay tres músculos. El **flexor largo del dedo gordo** dobla el dedo gordo, que usas para impulsarte. El **flexor largo de los dedos** dobla los otros dedos. El **tibial posterior** es el más fuerte de los tres.",
+"El **plantar** es un vientre muscular diminuto detrás de la rodilla con el tendón más largo del cuerpo. Ayuda débilmente a llevar la punta del pie hacia abajo, y aproximadamente una de cada diez personas no lo tiene."
+], "picture": "Un cordón largo atado a una cuenta pequeña: el plantar es la cuenta y su tendón es el cordón.", "memoryAid": {"title": "Tom, Dick y Harry", "text": "Tibial posterior, flexor largo de los Dedos, flexor largo del dedo gordo (Hallux): los tres profundos."}, "onTheCouch": "A estos músculos profundos se llega a través de la pantorrilla, así que caliéntala primero y hunde las manos despacio. Nunca presiones hondo en una pantorrilla caliente, hinchada y dolorida: para y que la revisen, porque podría ser un coágulo.", "simpler": "Los músculos profundos de la pantorrilla doblan los dedos y te ayudan a impulsarte desde el suelo."}
+],
+"questions": [
+{"id": "m44-q2-1", "prompt": "¿Qué levanta el extensor largo del dedo gordo?", "options": ["Los cuatro dedos pequeños", "El dedo gordo", "El talón", "La rótula"], "explanation": "Hallucis quiere decir del dedo gordo. El extensor largo de los dedos levanta los otros cuatro."},
+{"id": "m44-q2-2", "prompt": "¿Qué músculo dobla el dedo gordo cuando te impulsas?", "options": ["Extensor largo del dedo gordo", "Plantar", "Tibial anterior", "Flexor largo del dedo gordo"], "explanation": "Flexor dobla y hallucis es el dedo gordo. El extensor lo levanta, y el tibial anterior levanta el pie."},
+{"id": "m44-q2-3", "prompt": "¿Qué tiene de especial el plantar?", "options": ["Tiene un tendón muy largo y algunas personas no lo tienen", "Es el músculo más fuerte de la pantorrilla", "Estira la rodilla", "Levanta los cuatro dedos pequeños"], "explanation": "Su vientre es corto, su tendón es el más largo del cuerpo y a algunas personas les falta. Los músculos grandes de la pantorrilla hacen casi todo el trabajo."},
+{"id": "m44-q2-4", "prompt": "¿Qué tres músculos forman los flexores profundos de dedos y pie de esta lección?", "options": ["Gastrocnemio, sóleo y plantar", "Tibial anterior y los dos extensores de los dedos", "Tibial posterior, flexor largo de los dedos y flexor largo del dedo gordo", "Los dos músculos peroneos y el sóleo"], "explanation": "Son Tom, Dick y Harry. El gastrocnemio, el sóleo y el plantar están más cerca de la superficie, y el tibial anterior está delante."}
+]
+},
+{
+"id": "m44-l3-skin-extras",
+"title": "Más sobre la piel: grasa, piel de gallina y enrojecimiento",
+"sections": [
+{"id": "m44-l3-sebum", "heading": "El sebo y el manto ácido", "paragraphs": [
+"Las **glándulas sebáceas** son glándulas de grasa diminutas, casi siempre junto a los pelos. Su aceite se llama **sebo**. Mantiene suave la capa externa de la piel y ayuda a impermeabilizarla.",
+"El sudor y el sebo ayudan a formar una película fina y ligeramente ácida sobre la piel, llamada **manto ácido**. Ayuda a protegerte de los gérmenes."
+], "picture": "Un chubasquero encerado. La cera mantiene flexible la tela y deja fuera el mal tiempo.", "memoryAid": {"title": "Manto quiere decir capa", "text": "El manto ácido es una capa muy fina y un poco agria sobre todo el cuerpo."}, "onTheCouch": "Tu cuaderno dice que el masaje hace que las glándulas produzcan más sebo. Apréndelo como la respuesta del libro. Buena parte de la suavidad que la persona nota al momento puede ser simplemente tu aceite.", "simpler": "Tu piel fabrica su propio aceite. Mezclado con el sudor, forma un escudo fino."},
+{"id": "m44-l3-bumps", "heading": "Piel de gallina, descamación y enrojecimiento", "paragraphs": [
+"Cada pelo tiene un músculo diminuto, el **músculo erector del pelo** (arrector pili; tu cuaderno escribe erector pili). Cuando tienes frío o te emocionas, levanta el pelo y forma la piel de gallina. No lo controlas.",
+"La **descamación** es el desprendimiento de células muertas de la capa externa de la piel. Frotar ayuda a que se desprendan las células sueltas.",
+"El **eritema** es el enrojecimiento causado por más sangre en los vasitos de la superficie. El masaje puede causarlo, y es de esperar un leve rubor. El enrojecimiento también puede indicar lesión, infección o inflamación."
+], "picture": "Un erizo que levanta sus púas: cada pelo se pone de pie porque un músculo pequeño tira de él.", "memoryAid": {"title": "Pelos erectos", "text": "El erector del pelo lo pone erecto. El eritema es rojo, como los eritrocitos, los glóbulos rojos."}, "onTheCouch": "La piel de gallina suele indicar que tu cliente tiene frío. Tápale. Si el enrojecimiento está caliente, duele, se extiende o ya estaba antes de empezar, no des masaje ahí.", "simpler": "Unos músculos diminutos producen la piel de gallina. La piel suelta células viejas. Frotar pone la piel rosada un rato."}
+],
+"questions": [
+{"id": "m44-q3-1", "prompt": "¿Qué es el sebo?", "options": ["Una capa de músculo bajo la piel", "El aceite que fabrican las glándulas sebáceas", "Un tipo de sudor que solo hay en las palmas", "El pigmento del bronceado"], "explanation": "El sebo es la grasa de la piel. El pigmento del bronceado es la melanina."},
+{"id": "m44-q3-2", "prompt": "¿Para qué ayuda el manto ácido?", "options": ["Para mover las articulaciones", "Para llevar oxígeno en la sangre", "Para que el pelo crezca rizado", "Para proteger la piel de los gérmenes"], "explanation": "Es una película fina y ligeramente ácida que ayuda a mantener fuera los gérmenes. Son los glóbulos rojos los que llevan el oxígeno."},
+{"id": "m44-q3-3", "prompt": "¿Qué produce la piel de gallina?", "options": ["Músculos pequeños que ponen de pie los pelos", "El sudor al secarse sobre la piel", "Células muertas que se caen", "Glándulas de grasa que se hinchan"], "explanation": "Los músculos erectores tiran de los pelos. El desprendimiento de células muertas es la descamación."},
+{"id": "m44-q3-4", "prompt": "¿Qué es el eritema?", "options": ["El pelado de la piel muerta", "Una banda tensa en un músculo", "Enrojecimiento por más sangre en los vasos superficiales", "Un tipo de aceite de masaje"], "explanation": "El eritema es enrojecimiento. Pelarse es descamación."}
+]
+},
+{
+"id": "m44-l4-textbook-words",
+"title": "Palabras de libro y afirmaciones que tratar con cuidado",
+"sections": [
+{"id": "m44-l4-words", "heading": "Palabras largas, significados sencillos", "paragraphs": [
+"**Hiper** quiere decir demasiado. La **hiperlordosis** es un hueco muy pronunciado en la zona lumbar. La **hipercifosis** es una parte alta de la espalda muy redondeada. Lordosis y cifosis por sí solas son también los nombres de las curvas normales.",
+"Cuidado con un desliz: la lista de posturas de tu manual da a la espalda hundida una pelvis inclinada hacia atrás y a la espalda plana una inclinada hacia delante. La enseñanza habitual, y la de esta aplicación, es al revés. Pregunta a tu tutor cuál quiere el examen.",
+"**Genu** quiere decir rodilla. El **genu valgo** son las rodillas en X: las rodillas se tocan y los tobillos quedan separados. El **genu varo** son las piernas arqueadas: las rodillas quedan separadas.",
+"**Cervicalgia** quiere decir dolor de cuello. **Lumbago** quiere decir dolor en la zona baja de la espalda. Nombran el sitio que duele y no la causa."
+], "picture": "Una etiquetadora que solo imprime en latín. Despegas la etiqueta y debajo hay una palabra sencilla.", "memoryAid": {"title": "Goma y ron", "text": "ValGo: las rodillas se pegan como con Goma. VaRo: cabe un barril de Ron entre las rodillas."}, "onTheCouch": "Escribe la palabra técnica en tus notas y di la sencilla a tu cliente. «Rodillas en X» es una descripción, así que dilo con amabilidad o no lo digas.", "simpler": "Las palabras grandes a menudo significan algo sencillo. Lumbago es solo dolor de espalda."},
+{"id": "m44-l4-nerve-joint", "heading": "Neurapraxia e hipermovilidad", "paragraphs": [
+"La **neurapraxia** es un bloqueo temporal de un nervio, a menudo por un golpe o por presión. El nervio en sí no está cortado. Suele recuperarse del todo, a menudo en seis a ocho semanas. Tu manual usa la palabra de forma más amplia, para el hormigueo y otros síntomas nerviosos.",
+"La **hipermovilidad** significa articulaciones muy flexibles. Algunas personas no tienen problemas. Otras tienen dolor, y el tratamiento principal es ganar fuerza y forma física."
+], "picture": "Una manguera doblada: el agua se corta, pero el tubo está entero. Una articulación hipermóvil es una puerta con las bisagras flojas.", "memoryAid": {"title": "A practicar otra vez", "text": "NeurAPRAXIA: el nervio está sin práctica un tiempo, no roto."}, "onTheCouch": "La debilidad, el entumecimiento o el hormigueo necesitan que los vea un médico o un fisioterapeuta. Con un cliente hipermóvil, no estires hasta el final del recorrido solo porque la articulación te deja.", "simpler": "Un nervio aplastado puede dejar de funcionar un tiempo y luego recuperarse. Las articulaciones muy flexibles necesitan más fuerza que estiramientos."},
+{"id": "m44-l4-claims", "heading": "Afirmaciones que tratar con cuidado", "paragraphs": [
+"La **sustancia fundamental** es el gel acuoso que rodea las fibras del tejido conjuntivo. Un tejido que en parte es elástico y en parte fluye es **viscoelástico**. La **fluencia** es el estiramiento lento bajo una carga constante. Tu manual dice que el masaje del tejido conjuntivo remodela el tejido de esta forma. La fluencia es real, pero eso no demuestra que tus manos produzcan un cambio duradero.",
+"Tu cuaderno dice que el masaje libera **endorfinas**, los analgésicos del propio cuerpo. Esa es la respuesta del examen. Los estudios son pequeños y no coinciden: uno con 12 personas halló una subida modesta que duraba alrededor de una hora, y otro con 21 no halló ningún cambio.",
+"La **terapia craneosacral** afirma sentir un ritmo en los huesos del cráneo. La investigación no ha hallado que funcione, y presionar el cráneo puede causar daño. Déjala en paz.",
+"La **técnica de liberación activa** es, según tu manual, una mezcla patentada de técnicas conocidas, y solo pueden usarla sus profesionales registrados."
+], "picture": "Un estante de tienda con tres etiquetas: demostrado, quizá y déjalo en el estante.", "memoryAid": {"title": "Respuesta de examen, respuesta al cliente", "text": "Aprende las dos. Escribe una en el examen y di la sincera a tu cliente."}, "onTheCouch": "Di «muchas personas se sienten más sueltas y relajadas después». No digas «estoy liberando tus endorfinas» ni «estoy derritiendo tu fascia».", "simpler": "Algunas afirmaciones de los libros no están demostradas. Apréndelas para el examen y sé sincero con tus clientes."}
+],
+"questions": [
+{"id": "m44-q4-1", "prompt": "¿Qué quiere decir genu valgo?", "options": ["Piernas arqueadas", "Rodillas en X", "Pies planos", "Cuello rígido"], "explanation": "Las rodillas se pegan, como con goma. Las piernas arqueadas son el genu varo."},
+{"id": "m44-q4-2", "prompt": "¿Qué te dice la palabra lumbago?", "options": ["Se ha salido un disco", "El cuello se ha lesionado", "El cliente tiene artritis", "Duele la zona baja de la espalda, pero no por qué"], "explanation": "Es un nombre antiguo del dolor lumbar. No nombra una causa, así que todavía tienes que valorar."},
+{"id": "m44-q4-3", "prompt": "¿Qué le pasa al nervio en la neurapraxia?", "options": ["Sus señales se bloquean un tiempo, pero no está cortado", "Está cortado en dos", "Se convierte para siempre en tejido cicatricial", "Le sale una segunda rama"], "explanation": "Es un bloqueo temporal y el nervio sigue intacto, y por eso suele recuperarse."},
+{"id": "m44-q4-4", "prompt": "¿Qué muestran los estudios sobre masaje y endorfinas?", "options": ["Una gran subida siempre", "Que las endorfinas no existen", "Estudios pequeños con resultados dispares", "Que el masaje bloquea el dolor durante un mes"], "explanation": "Un estudio pequeño halló una subida modesta durante una hora y otro no halló cambios. Da la respuesta del libro en el examen y ten cuidado con tus clientes."}
+]
+},
+{
+"id": "m44-l5-exercise-extras",
+"title": "Más sobre ejercicio: progresiones, estiramientos y el rodillo de espuma",
+"sections": [
+{"id": "m44-l5-ladder", "heading": "Hacer un ejercicio más fácil o más difícil", "paragraphs": [
+"**Progresar** un ejercicio es hacerlo más difícil. **Regresarlo** es hacerlo más fácil. Tu manual da tres formas de progresar: de quieto a en movimiento, de un músculo a todo el cuerpo, y de un ejercicio sencillo a una tarea de la vida real.",
+"También da un orden: consigue **estabilidad** antes que movimiento, luego movimiento de buena calidad y después fuerza. Para el equilibrio, empieza en un suelo firme con dos pies y con apoyo. Después quita el apoyo y pasa a un solo pie.",
+"Para regresar una flexión de brazos, usa las rodillas, un cajón o una pared. Para regresar una zancada, sujétate a una pared o da el paso hacia atrás."
+], "picture": "Una escalera de mano: sube un peldaño cuando sea fácil y baja cuando duela o tambalee.", "memoryAid": {"title": "Quieto, entero, real", "text": "Mantenlo quieto, usa todo el cuerpo y luego llévalo a la vida real."}, "onTheCouch": "Mira a tu cliente hacer tres repeticiones antes de irse. Si la tercera sale peor que la primera, baja un peldaño.", "simpler": "Haz los ejercicios más difíciles poco a poco. Si uno cuesta demasiado, siempre hay una versión más fácil."},
+{"id": "m44-l5-examples", "heading": "Los ejercicios que nombra tu manual", "paragraphs": [
+"**Unidad interna** es como llama tu manual a los músculos profundos del tronco. Incluyen el **transverso del abdomen**, el **multífido**, el suelo pélvico y el diafragma.",
+"**Estabilización de la escápula** significa sujetar primero el omóplato firme contra las costillas y luego añadir el movimiento del brazo.",
+"**Paso lateral con banda:** coloca una banda pequeña por encima de los tobillos y da pasos hacia un lado. Llevar la pierna hacia el lado trabaja el **glúteo medio**.",
+"**Estiramiento de los flexores de cadera:** con un pie delante y otro detrás y la espalda recta, lleva una pierna hacia atrás hasta que se estire la parte delantera de esa cadera.",
+"**Estiramiento de la parte alta de la espalda:** entrelaza los dedos por delante a la altura de los hombros, redondea la parte alta de la espalda y separa los omóplatos. Es para el trapecio y los romboides.",
+"**Plancha china**, como la enseña tu manual: túmbate boca arriba con una pierna casi estirada, presiona ese talón contra el suelo y mantén, con la otra rodilla llevada al pecho. Trabaja los isquiotibiales y los glúteos sin moverte."
+], "picture": "Un cangrejo que camina de lado con una goma en los tobillos: ese es el glúteo medio trabajando.", "memoryAid": {"title": "Primero el omóplato, luego el brazo", "text": "Estabiliza el omóplato y después mueve el brazo."}, "onTheCouch": "Elige uno o dos, no los seis. Ningún ejercicio debe causar dolor. Si duele, para y sugiere ir a un fisioterapeuta o al médico.", "simpler": "Son ejercicios sencillos para casa para la cadera, la espalda y el hombro. Elige uno o dos."},
+{"id": "m44-l5-roller", "heading": "Rodillos de espuma y correr en el agua", "paragraphs": [
+"**SMR** en tu manual significa **autoliberación miofascial** (self-myofascial release), que suele querer decir un rodillo de espuma. Una revisión de 32 estudios halló que usar el rodillo aumenta la amplitud de movimiento y parece útil para recuperarse tras un ejercicio intenso. No se conocen los beneficios a largo plazo.",
+"Tu manual dice que alarga la banda iliotibial. Esa banda es muy dura, así que mejor di «puede que la notes más suelta».",
+"**Correr en aguas profundas** es correr con un cinturón flotador sin tocar el fondo. Quita carga a las piernas, y una revisión halló que mejora la forma física más o menos igual que correr en tierra."
+], "picture": "Un rodillo de cocina para personas y un corredor de dibujos animados cuyos pies nunca tocan el suelo.", "memoryAid": {"title": "Rodillo para el recorrido", "text": "El rodillo de espuma da amplitud a corto plazo. No es una cura."}, "onTheCouch": "A un corredor lesionado que se preocupa por su forma física, sugiérele que pregunte a su fisioterapeuta por la carrera en aguas profundas. Quien no nade bien necesita supervisión.", "simpler": "Un rodillo de espuma puede ayudarte a moverte con más libertad un rato. Correr en agua profunda te mantiene en forma sin castigar las piernas."}
+],
+"questions": [
+{"id": "m44-q5-1", "prompt": "¿Qué significa regresar un ejercicio?", "options": ["Hacerlo más difícil", "Hacerlo más fácil", "Dejar de hacer ejercicio para siempre", "Hacerlo más rápido"], "explanation": "Regresar es volver a una versión más fácil. Hacerlo más difícil es progresarlo."},
+{"id": "m44-q5-2", "prompt": "¿Para qué músculo es sobre todo el paso lateral con banda?", "options": ["Romboides", "Bíceps", "Tibial anterior", "Glúteo medio"], "explanation": "Dar un paso hacia el lado es la abducción de cadera, y la hace el glúteo medio. El estiramiento de la parte alta de la espalda es el de los romboides."},
+{"id": "m44-q5-3", "prompt": "¿Qué va antes de los movimientos del brazo cuando entrenas un hombro inestable?", "options": ["Mantener firme el omóplato", "Levantar el peso más grande", "Correr en aguas profundas", "Estirar la pantorrilla"], "explanation": "Tu manual enseña primero el omóplato y después el brazo, porque el brazo se mueve desde el omóplato."},
+{"id": "m44-q5-4", "prompt": "¿Qué dice la investigación sobre el rodillo de espuma?", "options": ["Alarga para siempre la banda iliotibial", "Cura los ligamentos rotos", "Aumenta la amplitud de movimiento, pero no se conocen los beneficios a largo plazo", "No tiene ningún efecto sobre el movimiento"], "explanation": "Las revisiones hallan más amplitud después de usar el rodillo. No se ha demostrado un cambio duradero, y la banda iliotibial es muy dura."}
+]
 }
+]}

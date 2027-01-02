@@ -1,3 +1,119 @@
 {
-  "lessons": []
+  "lessons": [
+    {
+      "id": "m20-l1-goals",
+      "title": "Fijar objetivos con tu cliente",
+      "sections": [
+        {
+          "id": "m20-l1-why-goals",
+          "heading": "Por qué los objetivos van primero",
+          "paragraphs": [
+            "Un **plan de tratamiento** empieza con un objetivo. Fijar objetivos orienta el tratamiento hacia un resultado concreto y puede llevar a una mejor recuperación y a clientes más contentos.",
+            "Fijar objetivos es una negociación entre tú y tu cliente (y a veces su familia o quien le entrena). No es algo que decidas en su lugar.",
+            "Tu valoración del Módulo 18 alimenta directamente esto: la historia de tu cliente y tus hallazgos te dicen qué es realista."
+          ],
+          "picture": "Un GPS. Antes de planear una ruta, tienes que escribir un destino. Sin destino no hay ruta.",
+          "memoryAid": {"title": "El destino antes que la ruta", "text": "Acuerda con tu cliente adónde vais (el objetivo) antes de planear cómo llegar (el tratamiento)."},
+          "onTheCouch": "Pregunta «¿Qué te gustaría poder hacer que ahora no puedes?». Alguien que juega al fútbol podría decir «jugar 90 minutos sin que se me cargue el isquiotibial». Ese es su destino.",
+          "simpler": "Acuerda un objetivo con tu cliente antes de planear el tratamiento. Los objetivos se fijan juntos, no se le imponen."
+        },
+        {
+          "id": "m20-l1-smart",
+          "heading": "Objetivos SMART",
+          "paragraphs": [
+            "Una forma muy usada de escribir objetivos es **SMART**: eSpecífico, Medible, Alcanzable, Relevante y con plazo (Time-bound).",
+            "Un método práctico construye un objetivo con hasta cuatro partes: la actividad, el apoyo necesario, una medida del rendimiento y el tiempo para lograrlo.",
+            "«Sentirme mejor» es un deseo. «Correr 5 km sin dolor en el gemelo en 6 semanas» es un objetivo SMART."
+          ],
+          "picture": "Una diana con un dardo que dice «correr 5 km sin dolor en 6 semanas» clavado en el centro, mientras «sentirme mejor» ni ha tocado la diana.",
+          "memoryAid": {"title": "SMART da en el blanco", "text": "eSpecífico, Medible, Alcanzable, Relevante, con plazo (Time-bound). Si no puedes saber cuándo lo has logrado, no es SMART."},
+          "onTheCouch": "Escribe el objetivo SMART en el apartado Plan de tus notas SOAP y comprueba el progreso respecto a él en cada sesión.",
+          "simpler": "Los objetivos SMART son específicos, medibles, alcanzables, relevantes y con plazo, como «correr 5 km sin dolor en el gemelo en 6 semanas»."
+        }
+      ],
+      "questions": [
+        {"id": "m20-q1-1", "prompt": "¿Qué significa la M de SMART?", "options": ["Masaje", "Medible", "Músculo", "Motivador"], "explanation": "Medible: puedes saber cuándo lo has logrado. Motivador suena plausible, pero no está en SMART, y masaje y músculo son solo palabras del tema."},
+        {"id": "m20-q1-2", "prompt": "¿Cuál es un objetivo SMART?", "options": ["Sentirme mejor", "Ponerme más en forma pronto", "Correr 5 km sin dolor en el gemelo en 6 semanas", "Darme muchos masajes"], "explanation": "Es específico, medible y con plazo. «Sentirme mejor» y «ponerme más en forma pronto» no se pueden medir, y «darme muchos masajes» es un tratamiento, no un resultado."},
+        {"id": "m20-q1-3", "prompt": "¿Quién fija los objetivos al planificar el tratamiento?", "options": ["El terapeuta por su cuenta", "Tu cliente y tú, juntos", "Solo quien entrena a tu cliente", "Nadie: no hacen falta objetivos"], "explanation": "Fijar objetivos es una negociación entre terapeuta y cliente, a veces también con la familia o quien le entrena. Decidir por una sola parte ignora el punto de vista de la otra, y los objetivos sí importan."},
+        {"id": "m20-q1-4", "prompt": "En las notas SOAP, ¿dónde encaja mejor el objetivo de tu cliente?", "options": ["Solo en Subjetivo", "Objetivo (apartado O)", "Plan", "No debe anotarse"], "explanation": "El Plan recoge lo que viene después y a qué aspiras. El objetivo puede salir de lo que dice tu cliente (Subjetivo), pero su sitio es el plan. El apartado Objetivo es para tus hallazgos."}
+      ]
+    },
+    {
+      "id": "m20-l2-timing",
+      "title": "El momento: antes de competir, después y entre pruebas",
+      "sections": [
+        {
+          "id": "m20-l2-pre",
+          "heading": "Antes de la competición",
+          "paragraphs": [
+            "La investigación sobre masaje deportivo suele agruparse según el momento: antes de una prueba, durante la actividad, en la recuperación posterior y en la rehabilitación de lesiones.",
+            "Una revisión de 2018 de Mine y colaboradores no encontró pruebas de que el masaje antes de la actividad mejore la **fuerza máxima**, el esprint o el salto en personas jóvenes sanas.",
+            "Un masaje **previo a la competición** más largo (de más de unos 9 minutos) tendía a empeorar los resultados de fuerza, esprint y salto. Así que el masaje previo debe ser corto y no hay que confiar en él para mejorar el rendimiento."
+          ],
+          "picture": "Un velocista en la línea de salida, medio dormido en una camilla tras un masaje largo, lento y relajante, mientras los demás ya van pista adelante.",
+          "memoryAid": {"title": "Antes de la carrera, corto y ágil", "text": "Antes de competir: que sea corto. Los masajes largos antes de esprintar o saltar tendían a empeorar el rendimiento."},
+          "onTheCouch": "En una carrera, el masaje previo debe ser breve y ágil, nunca una sesión larga, profunda y relajante. No pruebes técnicas nuevas con un deportista justo antes de competir.",
+          "simpler": "El masaje antes de una prueba no parece mejorar la fuerza, el esprint ni el salto, y los masajes largos pueden empeorarlos. Mantén corto el masaje previo."
+        },
+        {
+          "id": "m20-l2-post",
+          "heading": "Después de la competición y entre medias",
+          "paragraphs": [
+            "Después de un ejercicio intenso es donde el masaje tiene mayor respaldo: menos dolor muscular (Guo, Módulo 17).",
+            "Una revisión de 2023 de Dakić y colaboradores concluyó que usar el masaje para mejorar directamente el rendimiento es cuestionable. Puede ayudar más de forma indirecta, al facilitar que los deportistas se recuperen, se relajen y se mantengan concentrados.",
+            "Una revisión anterior de Brummitt encontró que las pruebas sobre el masaje deportivo son escasas, así que los planes deben basarse en lo que la persona necesita y en cómo responde, no en grandes promesas."
+          ],
+          "picture": "Alguien que corre cruza la meta y cae directo en un sillón cómodo, con un cartel que dice «zona de recuperación: aquí brilla el masaje».",
+          "memoryAid": {"title": "El sitio del masaje es después de la carrera", "text": "La mejor prueba es para el dolor muscular tras un ejercicio intenso. El masaje ayuda más a recuperarse y relajarse que a rendir más."},
+          "onTheCouch": "Para un cliente habitual con entrenamiento semanal, reserva sesiones de recuperación después de sus días más duros. Pregunta cómo se sintió después y ajusta la próxima vez.",
+          "simpler": "El masaje es más útil después de un ejercicio intenso, para el dolor muscular y la relajación. No mejora mucho el rendimiento de forma directa."
+        }
+      ],
+      "questions": [
+        {"id": "m20-q2-1", "prompt": "¿Qué encontró la revisión de Mine sobre el masaje antes de la actividad en personas jóvenes sanas?", "options": ["Mejora mucho la velocidad de esprint", "No hay pruebas de que mejore la fuerza, el esprint o el salto", "Duplica la altura del salto", "Previene todas las lesiones"], "explanation": "Sin pruebas de mejora, y los masajes más largos tendían a empeorar las cosas. Las otras opciones son afirmaciones optimistas que la revisión no respaldó."},
+        {"id": "m20-q2-2", "prompt": "¿Qué solía ocurrir con un masaje previo de más de unos 9 minutos?", "options": ["Mejores resultados", "Peores resultados de fuerza, esprint y salto", "Ningún cambio", "Menos lesiones"], "explanation": "El masaje previo más largo tendía a tener efectos negativos. Por eso «antes de la carrera, corto y ágil». La revisión no encontró mejores resultados ni menos lesiones."},
+        {"id": "m20-q2-3", "prompt": "Según Dakić y colaboradores, ¿cómo ayuda más el masaje a los deportistas?", "options": ["Mejorando directamente el rendimiento", "De forma indirecta, ayudando a la recuperación, la relajación y la concentración", "Creando músculo", "Sustituyendo al entrenamiento"], "explanation": "De forma indirecta: recuperación, relajación y concentración. La mejora directa del rendimiento se consideró cuestionable, y el masaje ni crea músculo ni sustituye al entrenamiento."},
+        {"id": "m20-q2-4", "prompt": "Alguien que esprinta pide un masaje profundo de 30 minutos justo antes de su carrera. ¿Qué encaja mejor con las pruebas?", "options": ["Hacerlo: cuanto más largo, mejor", "Proponer una sesión corta y ágil, y dejar el trabajo largo para después", "Aplicar fricción profunda en el isquiotibial", "Negarte a dar cualquier masaje"], "explanation": "Corto y ágil antes, el trabajo largo después. El masaje previo largo tendía a empeorar el esprint, la fricción profunda antes de una carrera no es sensata y una sesión breve está bien."}
+      ]
+    },
+    {
+      "id": "m20-l3-putting-together",
+      "title": "Adaptar el tratamiento a la fase de curación",
+      "sections": [
+        {
+          "id": "m20-l3-stage",
+          "heading": "Deja que la fase de curación decida",
+          "paragraphs": [
+            "Las fases de curación del Módulo 16 son tu mejor guía para saber qué hacer.",
+            "En los primeros días (sangrado e **inflamación**, con un pico entre el día 1 y el 3), sigue **PEACE**: protege la zona y evita el trabajo profundo en ella. Puedes seguir trabajando otras zonas.",
+            "Durante la **proliferación** (desde unas 24 a 48 horas hasta 2 o 3 semanas), se está formando tejido nuevo. Todavía es el colágeno de tipo III, más débil, así que trabaja con suavidad alrededor de la zona. Unos días después de la lesión, empieza **LOVE** poco a poco: movimiento y ejercicio sin dolor.",
+            "La **remodelación** continúa luego durante mucho tiempo. Es cuando el tejido está listo para un trabajo manual más firme, mientras la carga y el ejercicio de LOVE continúan."
+          ],
+          "picture": "Una obra. Los primeros días hay un cartel de «prohibido el paso» alrededor del cemento fresco. Más tarde los obreros trabajan y puedes ayudar con cuidado. Meses después, ya han llegado los pintores y puedes meterte de lleno.",
+          "memoryAid": {"title": "Cemento fresco, no pisar", "text": "Primeros días: PEACE. Tras unos días: empieza LOVE poco a poco. De semanas a meses: trabajo manual más firme."},
+          "onTheCouch": "Pregunta siempre cuándo ocurrió la lesión. Una distensión de isquiotibiales de ayer significa nada de trabajo profundo sobre ella. Una de hace tres meses, ya en remodelación, puede tratarse con más firmeza junto a su fortalecimiento.",
+          "simpler": "Usa la fase de curación para elegir el tratamiento. Lesiones recientes: protege y evita el trabajo profundo. Tras unos días: empieza el movimiento suave. Lesiones antiguas en remodelación: más trabajo manual junto al ejercicio."
+        },
+        {
+          "id": "m20-l3-review",
+          "heading": "Trata, revisa, ajusta",
+          "paragraphs": [
+            "Un plan nunca es fijo. En cada sesión, comprueba el progreso respecto al objetivo SMART y vuelve a valorar.",
+            "Si las cosas mejoran, sigue adelante y progresa. Si no, cambia el plan o deriva.",
+            "Este ciclo de valorar, planificar, tratar y revisar es lo que convierte un masaje en un tratamiento."
+          ],
+          "picture": "Un GPS recalculando: «Has salido de la ruta prevista. Recalculando». El destino es el mismo, pero la ruta cambia.",
+          "memoryAid": {"title": "Recalculando", "text": "Valora, planifica, trata, revisa. Si te has salido de la ruta, recalcula: cambia el plan o deriva, pero mantén el destino."},
+          "onTheCouch": "Si el dolor de gemelo de tu cliente no mejora tras varias sesiones, no repitas sin más el mismo masaje. Vuelve a valorar, piensa en la carga y en las señales de alarma, y deriva a un fisioterapeuta o al médico de cabecera si hace falta.",
+          "simpler": "Comprueba el progreso en cada sesión. Si funciona, sigue. Si no, cambia el plan o deriva."
+        }
+      ],
+      "questions": [
+        {"id": "m20-q3-1", "prompt": "Tu cliente se distendió el gemelo ayer. ¿Qué es lo más adecuado?", "options": ["Trabajo profundo justo sobre la distensión", "PEACE, nada de trabajo profundo en la zona, y puedes trabajar en otras", "Tapotement en el gemelo", "Decirle que salga a esprintar para quitárselo"], "explanation": "Cemento fresco, no pisar: una lesión de un día necesita protección. El trabajo profundo y el tapotement sobre ella van contra PEACE, y esprintar la cargaría demasiado pronto."},
+        {"id": "m20-q3-2", "prompt": "¿Cuándo está el tejido listo para un trabajo manual más firme junto con ejercicio?", "options": ["En la primera hora", "En el pico de la inflamación", "Durante la remodelación, de semanas a meses después", "Nunca"], "explanation": "La remodelación es cuando llegan los pintores. La primera hora y el pico de inflamación del día 1 al 3 son fase PEACE, y «nunca» ignora que las lesiones antiguas se benefician del trabajo."},
+        {"id": "m20-q3-3", "prompt": "Tras varias sesiones, tu cliente no mejora. ¿Qué debes hacer?", "options": ["Repetir exactamente el mismo masaje", "Volver a valorar, cambiar el plan o derivar", "Apretar más fuerte", "Dejar de atenderle sin explicaciones"], "explanation": "Recalculando: vuelve a valorar y luego cambia el plan o deriva. Repetir o apretar más ignora el aviso, y abandonar a tu cliente le deja sin ayuda."},
+        {"id": "m20-q3-4", "prompt": "¿Cuál es el orden correcto del ciclo de tratamiento?", "options": ["Tratar, valorar, planificar, revisar", "Valorar, planificar, tratar, revisar", "Planificar, tratar, valorar, revisar", "Revisar, tratar, planificar, valorar"], "explanation": "Valorar, planificar, tratar, revisar. Tratar antes de valorar es el atajo tentador, pero necesitas las pistas antes de elegir la ruta."}
+      ]
+    }
+  ]
 }

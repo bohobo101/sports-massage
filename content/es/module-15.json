@@ -1,3 +1,86 @@
-{
-  "lessons": []
-}
+{"lessons":[
+{"id":"m15-l1-posture","title":"La postura","sections":[
+{"id":"m15-l1-what","heading":"Qué es de verdad la postura","paragraphs":[
+"La **postura** es la posición de tu cuerpo en el espacio que te mantiene en equilibrio, tanto si estás quieto como si te mueves. Es en gran parte automática: tus músculos se ajustan continuamente contra la gravedad sin que pienses en ello.",
+"La **postura estática** es mantener una posición quieta, como al hacer cola. La **postura dinámica** es mantener el equilibrio mientras te mueves, como al caminar o estirarte para alcanzar algo."],
+"picture":"Un funambulista. Aunque esté «quieto» sobre la cuerda, hace pequeñas correcciones constantes. Tu cuerpo hace lo mismo todo el día, solo que en suelo firme.",
+"memoryAid":{"title":"La estática se está quieta, la dinámica danza","text":"La postura estática es estarse quieto. La postura dinámica es mantener el equilibrio mientras danzas por ahí. Las dos son en gran parte automáticas."},
+"onTheCouch":"Observa cómo están de pie y cómo entran los clientes al llegar. Cómo se sostienen cuando no piensan en ello te dice más que pedirles que «se pongan rectos».",
+"simpler":"La postura es cómo tu cuerpo se mantiene en equilibrio, tanto quieto (estática) como en movimiento (dinámica). Ocurre en gran parte sin que pienses en ello."},
+{"id":"m15-l1-plumb","heading":"La línea de plomada","paragraphs":[
+"Una forma habitual de revisar la postura de pie de lado es una **línea de plomada**: una línea vertical imaginaria.",
+"En el modelo estándar, la línea pasa por el lóbulo de la oreja, la punta del hombro (**acromion**), el **trocánter mayor** de la cadera, justo por delante del lado exterior de la rodilla y el **maléolo lateral** del tobillo.",
+"Este ideal es un punto de referencia, no una regla. Physiopedia señala que el estándar se debate, y casi nadie se alinea a la perfección."],
+"picture":"Un soldado en posición de firmes junto a la plomada de un albañil colgada del techo. El cordel pasa por la oreja, el hombro, la cadera, la rodilla y el tobillo, de arriba abajo.",
+"memoryAid":{"title":"Oye, Hoy Cada Recluta Tiembla","text":"Oreja, Hombro, Cadera, Rodilla, Tobillo: los puntos de la plomada de arriba abajo en un soldado en posición de firmes."},
+"onTheCouch":"Anota dónde quedan las referencias del cliente respecto a la línea, por ejemplo la oreja bastante por delante del hombro. Registra lo que ves en sus notas y vuelve a comprobarlo en sesiones posteriores.",
+"simpler":"Vista de lado, una «buena» postura de pie alinea oreja, hombro, cadera, rodilla y tobillo en una línea vertical. Es una guía, no un objetivo perfecto."},
+{"id":"m15-l1-types","heading":"Posturas comunes y una advertencia sincera","paragraphs":[
+"**Postura de cabeza adelantada**: la barbilla sobresale, con el cuello doblado por abajo y echado hacia atrás por arriba.",
+"Cifosis: un redondeo exagerado de la parte alta de la espalda. Lordosis: una curva hacia dentro exagerada en la parte baja de la espalda, con la pelvis inclinada hacia delante (**inclinación anterior**).",
+"Espalda plana: la curva lumbar se aplana y la pelvis se inclina hacia atrás (**inclinación posterior**). **Postura sway back**: la pelvis se inclina hacia atrás y las caderas y rodillas se empujan hacia atrás en **hiperextensión**.",
+"La parte sincera: la investigación sobre si la postura causa dolor es poco clara e inconsistente. Existen algunas asociaciones débiles, como la postura de cabeza adelantada con el dolor de cuello, pero una postura no es un diagnóstico."],
+"picture":"Una fila de personajes en una parada de autobús: una tortuga que asoma la cabeza (cabeza adelantada), un mecanógrafo encorvado sobre el teclado (cifosis), un pato que saca el trasero (lordosis), una tabla de planchar tiesa (espalda plana) y un adolescente desgarbado con las caderas echadas hacia delante (sway back).",
+"memoryAid":{"title":"Tortuga, mecanógrafo, pato, tabla de planchar, adolescente desgarbado","text":"La cabeza adelantada es la tortuga. La cifosis es el mecanógrafo encorvado sobre el teclado. La lordosis es el trasero del pato. La espalda plana es la tabla de planchar. El sway back es el adolescente desgarbado."},
+"onTheCouch":"Nunca le digas a un cliente que su postura le está «causando» el dolor. Describe lo que ves, trata los tejidos que notes tensos o sensibles y deriva si el dolor persiste o no tiene explicación.",
+"simpler":"Las posturas comunes son la cabeza adelantada, la cifosis (parte alta de la espalda redondeada), la lordosis (gran curva lumbar), la espalda plana y el sway back. La investigación no ha demostrado que la postura por sí sola cause dolor de forma clara."}],
+"questions":[
+{"id":"m15-q1-1","prompt":"¿Por qué referencias pasa la línea de plomada vista de lado, de arriba abajo?","options":["Oreja, hombro, cadera, rodilla, tobillo","Nariz, pecho, ombligo, rodilla, dedos","Oreja, codo, cadera, talón","Barbilla, esternón, pubis, tobillo"],"explanation":"Oye, Hoy Cada Recluta Tiembla: oreja, hombro, cadera, rodilla, tobillo. La línea de nariz, pecho y ombligo es una vista de frente, no de lado. El codo se mueve con el brazo, así que no es una referencia fija."},
+{"id":"m15-q1-2","prompt":"¿Qué postura tiene una curva hacia dentro exagerada en la parte baja de la espalda con la pelvis inclinada hacia delante?","options":["Espalda plana","Sway back","Lordosis","Cifosis"],"explanation":"La lordosis, el trasero del pato. La espalda plana y el sway back tienen la pelvis inclinada hacia atrás, lo contrario. La cifosis es el redondeo de la parte alta de la espalda."},
+{"id":"m15-q1-3","prompt":"¿Qué dice la investigación sobre la postura y el dolor?","options":["Una mala postura siempre causa dolor","La relación es poco clara e inconsistente","La postura no tiene nada que ver con el cuerpo","Solo la cifosis causa dolor"],"explanation":"La relación es poco clara e inconsistente, con solo algunas asociaciones débiles. «Siempre causa dolor» es el mito tentador. La postura sigue importando como información, y no se ha demostrado que ninguna postura concreta cause dolor."},
+{"id":"m15-q1-4","prompt":"Mantener el equilibrio mientras te estiras hacia una estantería es un ejemplo de…","options":["Postura estática","Postura dinámica","Cifosis","Espalda plana"],"explanation":"Postura dinámica, mantener el equilibrio mientras te mueves. La postura estática es quedarse quieto. La cifosis y la espalda plana son tipos de postura, no clases de equilibrio."}]},
+{"id":"m15-l2-walking","title":"El ciclo de la marcha","sections":[
+{"id":"m15-l2-phases","heading":"Apoyo y oscilación","paragraphs":[
+"Caminar es un ciclo que se repite con dos fases para cada pierna. En la **fase de apoyo** alguna parte del pie está en el suelo. En la **fase de oscilación** el pie está en el aire, avanzando.",
+"En la marcha normal, el apoyo supone cerca del 60% del ciclo y la oscilación cerca del 40%.",
+"Durante cerca del 20% del ciclo los dos pies están en el suelo: un 10% al principio del apoyo y un 10% al final. Son las **fases de doble apoyo**."],
+"picture":"Un gráfico de barras pintado en la acera: una barra verde larga para el apoyo (60) y una azul más corta para la oscilación (40), con dos pequeñas zonas de solape donde las dos huellas están en el suelo.",
+"memoryAid":{"title":"Sesenta abajo, cuarenta arriba","text":"Marcha: 60% apoyo (en el suelo), 40% oscilación (en el aire). Los dos pies en el suelo dos veces en cada ciclo, un 10% cada vez."},
+"onTheCouch":"En unos segundos puedes ver a un cliente cruzar la sala caminando. Mira una pierna cada vez: ¿pasa el mismo tiempo en el suelo que la otra?",
+"simpler":"Cada pierna pasa cerca del 60% de un paso en el suelo (apoyo) y el 40% en el aire (oscilación). Los dos pies están a la vez en el suelo durante momentos breves."},
+{"id":"m15-l2-stance","heading":"Cinco momentos en el suelo","paragraphs":[
+"Physiopedia divide el apoyo en cinco partes: **contacto inicial** (choque de talón), **respuesta de carga** (pie plano), **apoyo medio**, **apoyo terminal** (despegue del talón) y **preoscilación** (despegue de los dedos).",
+"La oscilación tiene tres partes: **oscilación inicial**, **oscilación media** y **oscilación final**.",
+"En el contacto inicial los músculos dorsiflexores del tobillo trabajan de forma excéntrica, alargándose con control para que el pie baje con suavidad en vez de dar una palmada contra el suelo.",
+"En la preoscilación los flexores plantares (pantorrilla) impulsan, y los isquiotibiales empiezan a doblar la rodilla preparándose para la oscilación."],
+"picture":"Un sello de huella que rueda: el talón estampa, todo el pie se aplana, te apoyas encima, el talón se despega y, por último, los dedos dan el último empujón.",
+"memoryAid":{"title":"Camina y dilo","text":"Levántate y da tres pasos lentos, diciendo cada parte mientras tu pie la hace: talón choca, pie plano, te apoyas encima, talón sube, dedos se van. Las cinco partes del apoyo, en orden, como una huella que rueda del talón a los dedos."},
+"onTheCouch":"Corredores y caminantes cargan las pantorrillas en cada impulso y los músculos de la espinilla en cada choque de talón. Son sitios habituales donde encontrar tensión en quien camina o corre mucho.",
+"simpler":"En el suelo, el pie hace choque de talón, pie plano, apoyo medio, despegue del talón y despegue de los dedos. Los músculos de la espinilla bajan el pie con suavidad al chocar el talón y la pantorrilla impulsa al final."},
+{"id":"m15-l2-pelvis","heading":"Mantener la pelvis nivelada","paragraphs":[
+"Cuando un pie se despega del suelo, estás un instante sobre una sola pierna. El **glúteo medio** de la pierna de apoyo impide que la pelvis caiga por el otro lado.",
+"Es la bandeja del camarero del módulo 13. Si el glúteo medio está débil, el lado contrario de la pelvis cae a cada paso: una **marcha de Trendelenburg**."],
+"picture":"Otra vez el camarero, ahora caminando con brío. Cada vez que levanta un pie, la mano del lado de apoyo mantiene nivelada la bandeja con las bebidas.",
+"memoryAid":{"title":"El lado de apoyo sujeta la bandeja","text":"El glúteo medio de la pierna sobre la que te apoyas mantiene nivelada la pelvis. La caída se ve en el otro lado."},
+"onTheCouch":"Si notas que una cadera se hunde cuando entra un cliente, anota sobre qué pierna se apoyaba cuando cayó. Ese es el lado que hay que mencionar en tus notas o en la derivación.",
+"simpler":"Cuando al caminar te apoyas sobre una pierna, el glúteo medio de ese lado mantiene niveladas las caderas. Si está débil, la otra cadera cae."}],
+"questions":[
+{"id":"m15-q2-1","prompt":"En la marcha normal, ¿qué parte aproximada del ciclo es apoyo?","options":["40%","50%","60%","80%"],"explanation":"Cerca del 60%: sesenta abajo, cuarenta arriba. El 40% es la oscilación, el cambio tentador. 50% y 80% no son el reparto normal."},
+{"id":"m15-q2-2","prompt":"¿Cuál es el orden correcto del apoyo?","options":["Despegue de los dedos, despegue del talón, pie plano, choque de talón, apoyo medio","Choque de talón, pie plano, apoyo medio, despegue del talón, despegue de los dedos","Apoyo medio, choque de talón, despegue de los dedos, pie plano, despegue del talón","Pie plano, choque de talón, despegue del talón, apoyo medio, despegue de los dedos"],"explanation":"Talón choca, pie plano, el medio aguanta, talón sube, dedos se van. Empezar por el despegue de los dedos es la misma lista al revés, y las demás están desordenadas."},
+{"id":"m15-q2-3","prompt":"¿Qué hacen los dorsiflexores al chocar el talón?","options":["Impulsar el cuerpo hacia delante","Bajar el pie con suavidad trabajando de forma excéntrica","Levantar la rodilla","Nada, descansan"],"explanation":"Se alargan con control para que el pie no dé una palmada contra el suelo. Impulsar hacia delante es tarea de la pantorrilla al despegar los dedos. Levantar la rodilla es cosa de los flexores de cadera, y desde luego no están descansando."},
+{"id":"m15-q2-4","prompt":"¿Qué porcentaje del ciclo de la marcha tiene los dos pies en el suelo?","options":["Cerca del 20%","Cerca del 60%","Ninguno","Cerca del 40%"],"explanation":"Cerca del 20%, dos momentos de doble apoyo de un 10% cada uno. El 60% es el apoyo de una pierna y el 40% la oscilación. «Ninguno» es la carrera, que llega en la próxima lección."}]},
+{"id":"m15-l3-running","title":"Correr y los patrones musculares","sections":[
+{"id":"m15-l3-flip","heading":"Correr da la vuelta a la proporción","paragraphs":[
+"Al correr no hay doble apoyo. En su lugar hay **fases de vuelo**, cuando los dos pies están en el aire.",
+"Al correr, la oscilación ocupa cerca del 62% del ciclo y el apoyo solo cerca del 38%. Al caminar era al revés, 60% de apoyo.",
+"Las fuerzas también son mayores. La **fuerza de reacción del suelo** al correr puede llegar a cerca del 250% del peso corporal.",
+"Correr exige más equilibrio, fuerza y rango articular que caminar. Al aumentar la velocidad, el tronco se inclina hacia delante y el **centro de masa** desciende."],
+"picture":"Un canguro que pasa a saltos junto a alguien que pasea un carrito de bebé. El canguro pasa casi todo el tiempo en el aire, con los dos pies despegados entre salto y salto. Quien pasea siempre tiene un pie en el suelo.",
+"memoryAid":{"title":"Caminar deja un pie en el suelo, correr despega","text":"Caminar: cada pie está en el suelo cerca del 60% del tiempo, y hay momentos con los dos pies apoyados. Correr: cada pie está en el suelo solo cerca del 40% del tiempo, y hay momentos con los dos pies en el aire (vuelo)."},
+"onTheCouch":"Cada zancada al correr aterriza con hasta dos veces y media el peso corporal, así que los músculos de las piernas trabajan mucho en cada paso. Pregunta a los corredores por su distancia semanal y cualquier aumento reciente.",
+"simpler":"Al caminar siempre hay un pie en el suelo. Al correr hay momentos con los dos pies en el aire. Al correr, cada pie está menos tiempo en el suelo y aterriza con mucha más fuerza."},
+{"id":"m15-l3-crossed","heading":"Patrones cruzados: una idea útil, usada con cautela","paragraphs":[
+"**Janda** describió en 1987 dos patrones musculares comunes, conocidos como síndrome cruzado superior e inferior.",
+"**Cruzado superior**: trapecio superior, **elevador de la escápula**, pectorales y **suboccipitales** tensos, con flexores profundos del cuello y trapecio inferior débiles.",
+"**Cruzado inferior**: flexores de cadera y extensores lumbares tensos, con abdominales profundos y glúteos débiles. Este patrón va unido a una **anteversión pélvica**.",
+"No son diagnósticos médicos, y la investigación no los respalda del todo. Trátalos como una forma de organizar lo que notas, no como prueba de lo que va mal."],
+"picture":"Dibuja una gran X sobre la vista lateral de una persona a la altura de los hombros. Un trazo de la X une los músculos tensos (parte trasera del cuello y delantera del pecho). El otro une los débiles (parte delantera del cuello y trapecio inferior). Dibuja una segunda X en las caderas de la misma forma.",
+"memoryAid":{"title":"Dibuja la X","text":"Imagina a alguien de lado y dibújale una X encima. X superior: una línea une la nuca con el pecho, y los dos extremos están tensos (trapecio superior, pectorales). La otra une la parte delantera del cuello con la mitad de la espalda, y los dos extremos están débiles (flexores profundos del cuello, trapecio inferior). X inferior, el mismo truco alrededor de la pelvis: zona lumbar y flexores de cadera tensos, abdominales y glúteos débiles."},
+"onTheCouch":"Alguien que trabaja sentado, con los pectorales y el trapecio superior tensos, encaja en el patrón superior. El masaje puede aliviar el lado tenso, pero el lado débil necesita ejercicio, así que sugiere derivar a un fisioterapeuta o entrenador en vez de pautar ejercicio tú, salvo que tengas la titulación.",
+"simpler":"Cruzado superior: pecho y parte alta de los hombros tensos, parte delantera del cuello y parte baja de los hombros débiles. Cruzado inferior: flexores de cadera y zona lumbar tensos, barriga y nalgas débiles. Son ideas útiles, no diagnósticos."}],
+"questions":[
+{"id":"m15-q3-1","prompt":"¿Qué tiene correr que no tiene caminar?","options":["Doble apoyo","Una fase de vuelo con los dos pies en el aire","Una fase de apoyo","Una fase de oscilación"],"explanation":"Una fase de vuelo, el canguro en el aire. El doble apoyo es propio de la marcha y la carrera lo pierde. Tanto caminar como correr tienen apoyo y oscilación."},
+{"id":"m15-q3-2","prompt":"Al correr, ¿qué fase es más larga?","options":["El apoyo","La oscilación","Son iguales","El doble apoyo"],"explanation":"La oscilación, cerca del 62%. El apoyo es la fase más larga al caminar, que es la confusión tentadora. Al correr no hay doble apoyo."},
+{"id":"m15-q3-3","prompt":"En el síndrome cruzado superior, ¿qué músculos se suelen describir como tensos?","options":["Flexores profundos del cuello y trapecio inferior","Trapecio superior y pectorales","Glúteos y abdominales","Isquiotibiales y pantorrillas"],"explanation":"El trapecio superior y los pectorales (con el elevador de la escápula y los suboccipitales). Los flexores profundos del cuello y el trapecio inferior son la diagonal débil de la misma X. Los glúteos y abdominales son el lado débil del cruzado inferior."},
+{"id":"m15-q3-4","prompt":"¿Cómo deberías usar la idea del síndrome cruzado con los clientes?","options":["Como un diagnóstico para decírselo al cliente","Como una forma de organizar lo que observas, no como prueba","Ignorarla por completo","Solo con corredores"],"explanation":"Como una forma de organizar lo que observas. No es un diagnóstico médico y las pruebas son incompletas, así que no la presentes como tal. Aun así puede ser útil, así que ignorarla del todo es tirar una herramienta práctica, y no es exclusiva de los corredores."}]}
+]}

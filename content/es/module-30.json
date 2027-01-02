@@ -1,3 +1,482 @@
 {
-  "lessons": []
+  "lessons": [
+    {
+      "id": "m30-l1-law-and-safety",
+      "title": "Salud, seguridad y manipulación de cargas",
+      "sections": [
+        {
+          "id": "m30-l1-coshh",
+          "heading": "Productos con los que puedes hacerte daño",
+          "paragraphs": [
+            "Los aceites, las cremas, los aerosoles de limpieza y la lejía son **sustancias peligrosas para la salud** según la normativa COSHH. La ley dice que un empleador debe **prevenir** la exposición a ellas o, cuando eso no sea razonablemente posible, **controlarla** de forma adecuada.",
+            "En la práctica, eso significa llevar un registro de los productos que usas, guardarlos de forma segura, usar guantes o delantal cuando los necesites y asegurarte de que quien los use haya recibido formación."
+          ],
+          "picture": "Un bote de limpieza con una calavera es una advertencia, no un adorno. Léela antes de abrirlo.",
+          "memoryAid": {
+            "title": "Primero prevenir, luego controlar",
+            "text": "Si puedes evitar la exposición, hazlo. Si no puedes, contrólala."
+          },
+          "onTheCouch": "Revisa la etiqueta de cada aceite, crema y limpiador antes de usarlo y ten una lista de los productos de tu sala.",
+          "simpler": "Algunos productos pueden hacerte daño. La ley dice que hay que impedir que la gente se exponga a ellos y, si no se puede impedir, controlarlo. Guárdalos bien y lee las etiquetas."
+        },
+        {
+          "id": "m30-l1-lifting",
+          "heading": "Levantar, mover y tu camilla",
+          "paragraphs": [
+            "Las lesiones por manipulación de cargas son habituales en el trabajo de masaje. La ley dice que un empleador debe **evitar** la manipulación manual arriesgada en la medida en que sea razonablemente posible. Si no se puede evitar, hay que **evaluar** la tarea y **reducir** el riesgo, y revisar la evaluación si el trabajo cambia.",
+            "Para ti, eso significa usar un carrito para el material pesado, mover la camilla con la herramienta adecuada o con ayuda y llevar el equipo en más de un viaje en lugar de sobrecargarte."
+          ],
+          "picture": "Un carrito es un ayudante con ruedas. Deja que haga el trabajo pesado.",
+          "memoryAid": {
+            "title": "Evita, evalúa, reduce",
+            "text": "Evita la carga arriesgada, evalúa lo que quede y reduce el riesgo."
+          },
+          "onTheCouch": "Si trabajas en un evento deportivo o a domicilio, planifica cómo llevarás tu equipo antes de salir de casa.",
+          "simpler": "Intenta no levantar nada arriesgado. Si tienes que levantar algo, comprueba el riesgo, redúcelo y usa un carrito o haz dos viajes."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m30-q1-1",
+          "prompt": "Según la normativa COSHH, ¿qué debe hacer un empleador ante la exposición a una sustancia peligrosa?",
+          "options": [
+            "Ignorarla si el producto es popular",
+            "Prevenirla o, cuando no sea razonablemente posible, controlarla de forma adecuada",
+            "Solo avisar al cliente",
+            "Quitar la etiqueta"
+          ],
+          "explanation": "La normativa COSHH exige prevenir la exposición o, cuando no sea razonablemente posible, controlarla adecuadamente."
+        },
+        {
+          "id": "m30-q1-2",
+          "prompt": "¿Qué paso va primero según el reglamento de manipulación manual de cargas (Manual Handling Operations Regulations)?",
+          "options": [
+            "Levantarlo rápido",
+            "Evitar la manipulación manual peligrosa en la medida en que sea razonablemente posible",
+            "Comprar una camilla más grande",
+            "Pedir al cliente que lo cargue"
+          ],
+          "explanation": "El primer deber es evitar la manipulación manual peligrosa en la medida en que sea razonablemente posible. Solo después evalúas y reduces el riesgo que quede."
+        },
+        {
+          "id": "m30-q1-3",
+          "prompt": "¿Cuál es la mejor forma de llevar una carga pesada de material a un evento deportivo?",
+          "options": [
+            "Un solo viaje grande con todo",
+            "Usar la técnica correcta y hacer varios viajes",
+            "Arrastrarla por el suelo",
+            "Pedir a un desconocido que lo lleve todo"
+          ],
+          "explanation": "Repartir la carga en varios viajes y usar un carrito reduce el riesgo de lesión."
+        },
+        {
+          "id": "m30-q1-4",
+          "prompt": "¿Cuál es el objetivo principal del folleto INDG143 del HSE sobre manipulación de cargas?",
+          "options": [
+            "Vender carritos",
+            "Ayudar a los empleadores a cumplir sus deberes según el reglamento de manipulación manual de cargas",
+            "Sustituir el reglamento",
+            "Fijar la altura de las camillas"
+          ],
+          "explanation": "El INDG143 se dirige a los empleadores y les ayuda a cumplir sus deberes sobre manipulación de cargas. No sustituye al reglamento."
+        }
+      ]
+    },
+    {
+      "id": "m30-l2-safeguarding",
+      "title": "Protección, acompañantes y adultos vulnerables",
+      "sections": [
+        {
+          "id": "m30-l2-adults",
+          "heading": "Qué hacer si te preocupa un adulto",
+          "paragraphs": [
+            "Cuando una autoridad local tiene motivos para sospechar que un adulto con necesidades de cuidado y apoyo está en riesgo de maltrato o abandono y no puede protegerse, debe llevar a cabo, u organizar, las averiguaciones. El **maltrato** incluye el abuso económico.",
+            "Tu trabajo no es investigar. Anota lo que viste y oíste y traslada tu preocupación a la persona responsable de protección en tu lugar de trabajo o a la autoridad local."
+          ],
+          "picture": "Eres la alarma de incendios, no el bombero. Da la alarma y deja que entren quienes tienen ese trabajo.",
+          "memoryAid": {
+            "title": "Observa, anota, avisa",
+            "text": "Observa lo que preocupa, anota los hechos y avisa al responsable de protección."
+          },
+          "onTheCouch": "Si un cliente parece asustado, tiene moratones o no puede hablar por sí mismo, para, no lo comentes delante de otras personas y sigue tu protocolo de protección.",
+          "simpler": "Si te preocupa un adulto, anota lo que viste y díselo a la persona encargada de protección o al ayuntamiento. Tú no investigas."
+        },
+        {
+          "id": "m30-l2-chaperone",
+          "heading": "Acompañantes",
+          "paragraphs": [
+            "El cuaderno del curso enseña que no debes trabajar a solas con un menor o un adulto vulnerable, y que un acompañante puede protegeros tanto al cliente como a ti. Esto es una indicación del curso, y su fuente pública está aún por comprobar, así que esta lección todavía no está marcada como revisada."
+          ],
+          "picture": "Un segundo par de ojos en la sala, que vela por los dos.",
+          "memoryAid": {
+            "title": "Nunca a solas",
+            "text": "Con un menor o un adulto vulnerable, una segunda persona se queda en la sala."
+          },
+          "onTheCouch": "Pide al acompañante que se quede en la sala durante toda la sesión y que firme el registro.",
+          "simpler": "Con menores o adultos vulnerables, cuenta con un acompañante. No deberías estar a solas con ellos."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m30-q2-1",
+          "prompt": "Si te preocupa un cliente adulto, ¿cuál es tu primera tarea?",
+          "options": [
+            "Investigarlo tú",
+            "Anotar lo que viste y decírselo al responsable de protección o al ayuntamiento",
+            "Publicarlo en internet",
+            "Ignorarlo si el cliente no dice nada"
+          ],
+          "explanation": "Registra los hechos y traslada la preocupación. Investigar no es el papel del terapeuta."
+        },
+        {
+          "id": "m30-q2-2",
+          "prompt": "Según la Care Act 2014, ¿quién debe hacer averiguaciones sobre un adulto en riesgo de maltrato o abandono?",
+          "options": [
+            "El terapeuta de masaje",
+            "La autoridad local",
+            "La familia del cliente",
+            "Solo el médico de cabecera del cliente"
+          ],
+          "explanation": "El artículo 42 asigna el deber de averiguación a la autoridad local."
+        },
+        {
+          "id": "m30-q2-3",
+          "prompt": "¿Incluye el «maltrato» en la Care Act el abuso económico?",
+          "options": [
+            "No, solo el maltrato físico",
+            "Sí",
+            "Solo en menores",
+            "Solo si el cliente está en el hospital"
+          ],
+          "explanation": "La ley dice que el maltrato incluye el abuso económico."
+        },
+        {
+          "id": "m30-q2-4",
+          "prompt": "¿Qué dice el cuaderno del curso sobre trabajar con un menor o un adulto vulnerable?",
+          "options": [
+            "Trabaja a solas para que se relajen",
+            "No trabajes nunca a solas, usa un acompañante",
+            "Trabaja solo cuando un progenitor esté en la sala de al lado",
+            "Sáltate la consulta"
+          ],
+          "explanation": "El cuaderno dice que nunca se trabaje con un menor o un adulto vulnerable sin acompañante."
+        }
+      ]
+    },
+    {
+      "id": "m30-l3-records-and-complaints",
+      "title": "Fichas de clientes, datos y quejas",
+      "sections": [
+        {
+          "id": "m30-l3-data",
+          "heading": "Guardar las fichas de clientes conforme a la ley",
+          "paragraphs": [
+            "Las fichas de clientes contienen información de salud, que es sensible. El RGPD del Reino Unido (UK GDPR) establece seis principios, entre ellos que los datos se usen de forma leal y lícita, se mantengan exactos, no se conserven más de lo necesario y se guarden de forma segura.",
+            "En la práctica: guarda las fichas en un lugar seguro, no las compartas sin consentimiento y conserva solo lo que necesites."
+          ],
+          "picture": "La ficha de un cliente es un diario con candado, no un tablón de anuncios.",
+          "memoryAid": {
+            "title": "Seis principios, un cajón cerrado",
+            "text": "Lícito, leal, con un fin, mínimo, exacto, limitado en el tiempo y seguro."
+          },
+          "onTheCouch": "Pide a tu cliente que confirme sus datos en cada visita y comprueba que nada haya cambiado.",
+          "simpler": "Guarda las fichas de clientes de forma segura y privada. Conserva solo lo que necesites, mantenlo exacto y no lo compartas sin permiso."
+        },
+        {
+          "id": "m30-l3-complaints",
+          "heading": "Cuando un cliente se queja",
+          "paragraphs": [
+            "Los terapeutas registrados aceptan quedar sujetos al Código de conducta, ética y desempeño del CNHC. El cuaderno del curso aconseja escuchar, mantener la calma y afrontar las opiniones negativas en positivo.",
+            "Guarda una nota escrita de la queja y de lo que hiciste al respecto. El código completo recoge los detalles, y conviene leerlo antes de tratar una queja formal."
+          ],
+          "picture": "Una queja es una opinión con un abrigo áspero.",
+          "memoryAid": {
+            "title": "Escucha, anota, responde",
+            "text": "Deja que se expliquen, escríbelo y luego responde con calma."
+          },
+          "onTheCouch": "Da las gracias a tu cliente por decírtelo y luego anota lo que dijo con sus propias palabras.",
+          "simpler": "Si alguien se queja, escucha, anótalo y responde con calma. Consulta el código profesional para los detalles."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m30-q3-1",
+          "prompt": "¿Cuál de estos es uno de los principios del RGPD del Reino Unido?",
+          "options": [
+            "Conservar los datos todo el tiempo que quieras",
+            "Los datos se mantienen exactos",
+            "Compartir los datos con quien los pida",
+            "Guardar las fichas en un tablón público"
+          ],
+          "explanation": "La exactitud es uno de los principios. Otros son la licitud, la minimización de datos y la limitación del plazo de conservación."
+        },
+        {
+          "id": "m30-q3-2",
+          "prompt": "¿Qué exige el código del CNHC a las personas registradas?",
+          "options": [
+            "Nada, es solo un consejo",
+            "Que acepten quedar sujetas al Código de conducta, ética y desempeño",
+            "Que todos los masajes sean gratis",
+            "Que nunca atiendan a clientes en casa"
+          ],
+          "explanation": "Las personas registradas aceptan quedar sujetas al código antes de inscribirse en el registro."
+        },
+        {
+          "id": "m30-q3-3",
+          "prompt": "¿Cuál es una primera respuesta sensata a la queja de un cliente?",
+          "options": [
+            "Discutir",
+            "Escuchar, mantener la calma y anotarlo",
+            "Borrar al cliente de tu agenda",
+            "Publicar la queja en internet"
+          ],
+          "explanation": "Escuchar con calma y registrar la queja es la mejor primera respuesta."
+        }
+      ]
+    },
+    {
+      "id": "m30-l4-equipment",
+      "title": "Tu equipo y tus productos",
+      "sections": [
+        {
+          "id": "m30-l4-kit",
+          "heading": "Mantener el equipo seguro",
+          "paragraphs": [
+            "El equipo de trabajo, como una camilla de masaje, un carrito o un aparato eléctrico, debe mantenerse en buen estado de funcionamiento y repararse. El reglamento sobre el suministro y uso de equipos de trabajo (Provision and Use of Work Equipment Regulations) dice que el mantenimiento de la maquinaria debe anotarse en un registro.",
+            "Antes de cada cliente, comprueba que la camilla esté estable y que los ajustes funcionen. Informa de cualquier fallo y retira del uso el equipo roto hasta que esté reparado."
+          ],
+          "picture": "Una camilla con una pata floja es un accidente a la espera. Arréglala antes de que llegue tu cliente.",
+          "memoryAid": {
+            "title": "Comprueba, informa, repara",
+            "text": "Comprueba antes de usar, informa de los fallos y repara antes de volver a usar."
+          },
+          "onTheCouch": "Prueba la altura y el bloqueo de la camilla antes de que suba tu cliente. Si cede, no la uses.",
+          "simpler": "Revisa tu equipo antes de cada cliente. Si está roto, informa y retíralo del uso hasta que esté arreglado."
+        },
+        {
+          "id": "m30-l4-products",
+          "heading": "Productos peligrosos",
+          "paragraphs": [
+            "Los productos de limpieza y algunos productos de masaje pueden ser peligrosos para la salud. La guía COSHH del HSE trata la evaluación de riesgos, los equipos de protección, las fichas de datos de seguridad y la formación del personal para estos productos.",
+            "Ten una lista de los productos que usas, guárdalos de forma segura y lee la ficha de datos de seguridad de cada uno."
+          ],
+          "picture": "La etiqueta de un bote es una señal de advertencia, no un elemento de diseño.",
+          "memoryAid": {
+            "title": "Evalúa, protege, forma",
+            "text": "Evalúa el riesgo, protégete y forma a quien use el producto."
+          },
+          "onTheCouch": "Revisa la etiqueta de cada limpiador y producto de masaje y ten las fichas de datos de seguridad a mano.",
+          "simpler": "Algunos productos pueden hacerte daño. Haz una lista, consulta la ficha de seguridad de cada uno, guárdalos bien y usa protección cuando la ficha lo indique."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m30-q4-1",
+          "prompt": "¿Qué debes hacer con una camilla de masaje que se tambalea o cede?",
+          "options": [
+            "Usarla con cuidado",
+            "Informar y retirarla del uso hasta repararla",
+            "Poner un libro bajo la pata",
+            "Decirle a tu cliente que se agarre"
+          ],
+          "explanation": "El equipo roto debe retirarse del uso y repararse. Apañarse con él pone en riesgo a tu cliente y a ti."
+        },
+        {
+          "id": "m30-q4-2",
+          "prompt": "¿Qué dice el reglamento sobre los registros de mantenimiento de la maquinaria?",
+          "options": [
+            "No hacen falta",
+            "Deben anotarse en un registro actualizado",
+            "Solo los guarda el cliente",
+            "Se queman cada semana"
+          ],
+          "explanation": "El mantenimiento de la maquinaria debe anotarse en un registro que se mantenga al día."
+        },
+        {
+          "id": "m30-q4-3",
+          "prompt": "¿Qué documento da la información de salud y seguridad de un producto?",
+          "options": [
+            "El recibo",
+            "La ficha de datos de seguridad",
+            "La lista de precios",
+            "La ficha del cliente"
+          ],
+          "explanation": "La ficha de datos de seguridad recoge la información de salud y seguridad de un producto."
+        },
+        {
+          "id": "m30-q4-4",
+          "prompt": "¿Qué abarca la guía COSHH del HSE sobre productos peligrosos?",
+          "options": [
+            "Solo el precio",
+            "Evaluación de riesgos, equipos de protección, fichas de datos de seguridad y formación",
+            "Nada sobre productos",
+            "Solo el color de la etiqueta"
+          ],
+          "explanation": "La guía COSHH abarca la evaluación de riesgos, la protección, las fichas de datos de seguridad y la formación."
+        }
+      ]
+    },
+    {
+      "id": "m30-l5-hygiene",
+      "title": "Higiene: tus manos y tu equipo",
+      "sections": [
+        {
+          "id": "m30-l5-hands",
+          "heading": "Lavarte las manos",
+          "paragraphs": [
+            "Lávate las manos con agua y jabón suficiente para cubrir toda la superficie, y frota las palmas, el dorso de las manos, entre los dedos, los pulgares y las yemas. El manual escocés de control de infecciones dice que los pasos del lavado deben durar al menos 15 segundos. Aclara, sécate con una toalla y cierra el grifo con el codo.",
+            "Lávate las manos antes y después de cada cliente."
+          ],
+          "picture": "Una canción de 15 segundos en la cabeza mientras las manos hacen el trabajo.",
+          "memoryAid": {
+            "title": "Quince segundos, toda la mano",
+            "text": "Jabón, frota toda la superficie, aclara, seca y cierra el grifo con el codo."
+          },
+          "onTheCouch": "Lávate antes de tocar a tu cliente y otra vez al terminar, para que nunca reciba los gérmenes de quien vino antes.",
+          "simpler": "Lávate las manos con jabón al menos 15 segundos, cubre toda la superficie, aclara, seca y cierra el grifo con el codo. Hazlo antes y después de cada cliente."
+        },
+        {
+          "id": "m30-l5-kit",
+          "heading": "Limpiar tu equipo",
+          "paragraphs": [
+            "Las condiciones de las licencias municipales para locales de masaje marcan el mínimo. Las condiciones de Greenwich de 2023 dicen que las camillas deben limpiarse con un desinfectante adecuado entre clientes, y que las toallas y el papel de camilla deben cambiarse entre clientes. Las condiciones de Richmond dicen que el equipo debe revisarse y mantenerse según las indicaciones del fabricante, con registros, y que los esterilizadores de sobremesa deben calibrarse. Estas normas se aplican en esos distritos, así que consulta las condiciones de tu propio ayuntamiento."
+          ],
+          "picture": "Una herramienta limpia es una herramienta de la que te puedes fiar. Lávala y luego sécala.",
+          "memoryAid": {
+            "title": "Limpia, cambia, registra",
+            "text": "Limpia la camilla, cambia las toallas y el papel de camilla y guarda los registros."
+          },
+          "onTheCouch": "Limpia la superficie de la camilla y el cojín cilíndrico después de cada cliente, y lava las toallas en caliente entre clientes.",
+          "simpler": "Limpia la camilla entre clientes, cambia las toallas y el papel de camilla y mantén el equipo revisado. Tu ayuntamiento puede tener sus propias normas, así que consúltalas."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m30-q5-1",
+          "prompt": "¿Cuánto deben durar los pasos del lavado de manos según el manual escocés de control de infecciones?",
+          "options": [
+            "Dos segundos",
+            "Al menos 15 segundos",
+            "Exactamente un minuto",
+            "Hasta que el agua salga fría"
+          ],
+          "explanation": "El manual dice que los pasos 3 a 8 deben durar al menos 15 segundos."
+        },
+        {
+          "id": "m30-q5-2",
+          "prompt": "¿Cómo debes cerrar el grifo después de lavarte las manos?",
+          "options": [
+            "Con las manos mojadas",
+            "Con el codo",
+            "Con una toalla sucia",
+            "Dejarlo abierto"
+          ],
+          "explanation": "El método usa el codo para que las manos limpias no toquen el grifo."
+        },
+        {
+          "id": "m30-q5-3",
+          "prompt": "Según las condiciones de la licencia de Greenwich, ¿qué hay que hacer con la camilla entre clientes?",
+          "options": [
+            "Nada",
+            "Limpiarla con un desinfectante adecuado",
+            "Cubrirla con plástico",
+            "Dejarla al sol"
+          ],
+          "explanation": "Las condiciones dicen que las camillas deben limpiarse con un desinfectante adecuado entre clientes."
+        },
+        {
+          "id": "m30-q5-4",
+          "prompt": "Según las condiciones de la licencia de Richmond, ¿cuándo hay que lavarse las manos?",
+          "options": [
+            "Solo al empezar el día",
+            "Justo antes de realizar cada tratamiento",
+            "Solo si se ven sucias",
+            "Nunca si llevas guantes"
+          ],
+          "explanation": "Las condiciones de Richmond dicen que las manos deben mantenerse limpias y lavarse justo antes de realizar cualquier tratamiento."
+        }
+      ]
+    },
+    {
+      "id": "m30-l6-aftercare",
+      "title": "Después del masaje: lo que pueden notar los clientes",
+      "sections": [
+        {
+          "id": "m30-l6-after",
+          "heading": "Efectos posteriores esperables",
+          "paragraphs": [
+            "La página de Healthdirect menciona moratones, dolor y cansancio como posibles efectos secundarios del masaje deportivo, según las técnicas que se usen. Dice que es posible sentir cierta molestia durante la sesión y que los clientes deben avisar si tienen dolor.",
+            "Cuenta a tu cliente qué esperar antes de empezar, para que las primeras horas no le pillen por sorpresa."
+          ],
+          "picture": "Un buen entrenamiento te deja cansado y un poco rígido. El masaje puede hacer lo mismo.",
+          "memoryAid": {
+            "title": "Moratón, dolor, cansancio",
+            "text": "Las tres cosas que la mayoría de los clientes nota después."
+          },
+          "onTheCouch": "Antes de que tu cliente se vista, dile qué efectos posteriores esperar y cuándo contactar contigo o con tu médico.",
+          "simpler": "Después de un masaje deportivo, un cliente puede notar moratones, dolor o cansancio. Díselo de antemano. La licencia de Greenwich dice que debes dar consejos de cuidado posterior después de cada tratamiento, incluido qué hacer si hay una mala reacción, y darlos por escrito si puedes."
+        },
+        {
+          "id": "m30-l6-refer",
+          "heading": "Cuándo pedir consejo",
+          "paragraphs": [
+            "La página de Healthdirect dice que, si quieres usar el masaje deportivo para un problema de salud o después de una lesión, primero debes hablar con un médico o un fisioterapeuta. Cuenta a tu terapeuta cualquier lesión o enfermedad, para que pueda ajustar el tratamiento."
+          ],
+          "picture": "Una nota del médico sobre la camilla: primero comprueba, luego trata.",
+          "memoryAid": {
+            "title": "Pregunta primero, cuenta siempre",
+            "text": "Consulta antes con un médico o fisio, y cuenta siempre tus lesiones al terapeuta."
+          },
+          "onTheCouch": "Si un cliente tiene un problema de salud o una lesión que no conocías, para, explícalo y sugiere que consulte con tu médico o fisioterapeuta antes de continuar.",
+          "simpler": "Si un cliente tiene una lesión o una enfermedad, debe consultar antes con un médico o un fisio. También debe contárselo a su terapeuta."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m30-q6-1",
+          "prompt": "¿Cuál de estos aparece como posible efecto secundario del masaje deportivo?",
+          "options": [
+            "Moratones",
+            "Aumento permanente de peso",
+            "Pérdida de audición",
+            "Mejor vista"
+          ],
+          "explanation": "Los moratones, el dolor y el cansancio aparecen como posibles efectos secundarios."
+        },
+        {
+          "id": "m30-q6-2",
+          "prompt": "¿Qué debe hacer un cliente con una lesión antes de un masaje deportivo?",
+          "options": [
+            "Reservar la sesión más larga",
+            "Hablar primero con un médico o un fisioterapeuta",
+            "Saltarse la consulta",
+            "Preguntar a un amigo"
+          ],
+          "explanation": "La página aconseja hablar primero con un médico o un fisioterapeuta, sobre todo después de una lesión."
+        },
+        {
+          "id": "m30-q6-3",
+          "prompt": "¿Por qué hay que informar al terapeuta de una lesión o enfermedad?",
+          "options": [
+            "Para que pueda ajustar el tratamiento",
+            "Para que pueda subir el precio",
+            "Para que el cliente se salte la consulta",
+            "No cambia nada"
+          ],
+          "explanation": "Informar al terapeuta le permite ajustar el tratamiento para que el cliente esté seguro."
+        },
+        {
+          "id": "m30-q6-4",
+          "prompt": "¿Qué debes hacer antes de que tu cliente se vista?",
+          "options": [
+            "Nada",
+            "Explicarle qué efectos posteriores puede esperar",
+            "Cobrarle dos veces",
+            "Decirle que corra una carrera"
+          ],
+          "explanation": "Explicar qué esperar ayuda a tu cliente a saber si lo que siente es normal."
+        }
+      ]
+    }
+  ]
 }
