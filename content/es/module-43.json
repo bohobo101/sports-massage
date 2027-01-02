@@ -15,12 +15,12 @@
 ], "picture": "Un largo viaje en tren. La gente ronca, se sorbe la nariz y necesita el baño, y un buen revisor no hace caso.", "memoryAid": {"title": "Nótalo, normalidad y adelante", "text": "Tu reacción marca la suya."}, "onTheCouch": "Practica decir «es completamente normal» con voz neutra y amable.", "simpler": "La gente puede dormirse, tener gases o necesitar el baño. Es normal. Mantén la calma y sigue."},
 {"id": "m43-l1-stop-now", "heading": "Señales para parar", "paragraphs": [
 "**Reacción en la piel**: para, limpia el producto, refresca la piel con un paño húmedo y dile qué llevaba.",
-"**Hinchazón de la cara o la lengua, o dificultad para respirar**: llame al número de emergencias de su zona o de su país de inmediato.",
-"**Desmayo o mareo**: túmbale con las piernas en alto (de lado si hay embarazo), abre una ventana y dale tiempo. Si no recupera el conocimiento en un minuto, llame al número de emergencias de su zona o de su país.",
+"**Hinchazón de la cara o la lengua, o dificultad para respirar**: llama al número de emergencias de tu zona o de tu país de inmediato.",
+"**Desmayo o mareo**: túmbale con las piernas en alto (de lado si hay embarazo), abre una ventana y dale tiempo. Si no recupera el conocimiento en un minuto, llama al número de emergencias de tu zona o de tu país.",
 "**Dolor agudo, hormigueo o entumecimiento**: para, quítate de ahí y averigua más antes de continuar.",
 "**Una contraindicación que se te pasó**: para, explícalo con calma e indica dónde pedir la ayuda adecuada.",
 "Anota qué pasó, cuándo y qué hiciste."
-], "picture": "El silbato de un árbitro. Un pitido y el juego se detiene, vaya como vaya el marcador.", "memoryAid": {"title": "Sarpullido, semblante hinchado, soponcio, sensación punzante", "text": "Cuatro S que detienen la sesión."}, "onTheCouch": "Pregunta al empezar cada zona nueva: «¿Qué tal la presión?» consigue más verdad que «¿está bien así?».", "simpler": "Para si la piel reacciona, la persona se marea o hay dolor agudo. Si le cuesta respirar, llame al número de emergencias de su zona o de su país."}
+], "picture": "El silbato de un árbitro. Un pitido y el juego se detiene, vaya como vaya el marcador.", "memoryAid": {"title": "Sarpullido, semblante hinchado, soponcio, sensación punzante", "text": "Cuatro S que detienen la sesión."}, "onTheCouch": "Pregunta al empezar cada zona nueva: «¿Qué tal la presión?» consigue más verdad que «¿está bien así?».", "simpler": "Para si la piel reacciona, la persona se marea o hay dolor agudo. Si le cuesta respirar, llama al número de emergencias de tu zona o de tu país."}
 ],
 "questions": [
 {"id": "m43-q1-1", "prompt": "Un cliente se queda dormido durante el masaje. ¿Qué haces?", "options": ["Sacudirle para que despierte enseguida", "Dejarle dormir y despertarle con suavidad al final", "Usar percusión para despertarle", "Marcharte del edificio"], "explanation": "Dormirse es señal de que se siente a salvo. Puede despertar aturdido, así que dale un momento."},

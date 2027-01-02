@@ -72,7 +72,7 @@
 {"id": "m38-l3-others", "heading": "Trabajar junto a otras ayudas",
 "paragraphs": [
 "El masaje va al lado de otros cuidados. No los sustituye. Tu cuaderno agrupa las opciones en atención médica, terapias físicas como la fisioterapia, terapias habladas y otras terapias complementarias.",
-"A quién derivar: médico de cabecera o su línea local de consejo sanitario no urgente para los síntomas, fisioterapeuta para las lesiones, dietista para la alimentación, entrenador personal para la forma física, psicólogo o consejero para el malestar emocional.",
+"A quién derivar: médico de cabecera o tu línea local de consejo sanitario  para los síntomas, fisioterapeuta para las lesiones, dietista para la alimentación, entrenador personal para la forma física, psicólogo o consejero para el malestar emocional.",
 "No le digas nunca a un cliente que deje un medicamento o que falte a una cita. No dejes que el masaje retrase una visita al médico.",
 "Pide permiso al cliente antes de contactar con nadie más sobre él."
 ],
@@ -169,7 +169,7 @@
 "Antes: apunta el nombre completo, el teléfono y la dirección del cliente. Habla por teléfono con los clientes nuevos. Escribe en tu anuncio que el masaje es profesional y no sexual, si crees que te hace falta.",
 "Durante: ten el móvil cargado y a mano, y conoce la salida. Siéntate más cerca de la puerta que el cliente.",
 "Después: avisa a tu contacto de confianza. Hay aplicaciones que lo hacen por ti.",
-"Puedes terminar cualquier sesión. Si alguien se comporta de forma sexual o amenazante, para, sal de la sala y, si corres peligro, llame al número de emergencias de su zona o de su país. Anótalo y denúncialo.",
+"Puedes terminar cualquier sesión. Si alguien se comporta de forma sexual o amenazante, para, sal de la sala y, si corres peligro, llama al número de emergencias de tu zona o de tu país. Anótalo y denúncialo.",
 "Si la presencia de un acompañante haría que cualquiera de los dos se sintiera más seguro, ofrécelo."
 ],
 "picture": "Un buceador con un compañero en el barco. El compañero cuenta los minutos.",
@@ -180,7 +180,7 @@
 "questions": [
 {"id": "m38-q6-1", "prompt": "¿Cuál de estas situaciones significa que trabajas a solas?", "options": ["Trabajar junto a otro terapeuta en una clínica", "Atender a un cliente en su casa sin ningún compañero", "Dar clase en un aula llena", "Compartir un mostrador de recepción"], "explanation": "Quien trabaja a solas no tiene a nadie cerca para ayudar. Que esté el cliente no cuenta como apoyo."},
 {"id": "m38-q6-2", "prompt": "¿Cuál es el paso más útil antes de una visita a domicilio a un cliente nuevo?", "options": ["Apagar el móvil para no molestar", "Dejar las llaves del coche en casa", "Aceptar quedarte todo el tiempo que quiera", "Decirle a alguien la dirección y cuándo terminarás"], "explanation": "Si algo va mal, alguien lo notará y sabrá dónde estás. El móvil debe estar encendido y a mano."},
-{"id": "m38-q6-3", "prompt": "Un cliente hace un comentario sexual y no para. ¿Qué haces?", "options": ["Terminar la sesión y salir de la sala", "Seguir en silencio para no incomodar", "Trabajar más rápido para acabar", "Reírte y cambiar de tema cada vez"], "explanation": "Puedes terminar cualquier sesión en cualquier momento, por tu seguridad. Después anótalo y denúncialo, y llame al número de emergencias de su zona o de su país si corres peligro."},
+{"id": "m38-q6-3", "prompt": "Un cliente hace un comentario sexual y no para. ¿Qué haces?", "options": ["Terminar la sesión y salir de la sala", "Seguir en silencio para no incomodar", "Trabajar más rápido para acabar", "Reírte y cambiar de tema cada vez"], "explanation": "Puedes terminar cualquier sesión en cualquier momento, por tu seguridad. Después anótalo y denúncialo, y llama al número de emergencias de tu zona o de tu país si corres peligro."},
 {"id": "m38-q6-4", "prompt": "¿Cuál es el principal peligro añadido de trabajar a solas?", "options": ["Trabajar a solas va contra la ley", "Los clientes siempre se quejan más", "No hay nadie que ayude si algo va mal", "Los aceites se vuelven más peligrosos"], "explanation": "Es legal y los peligros son los habituales. La diferencia es que la ayuda está más lejos, así que lo planificas."}
 ]}
 ]}
