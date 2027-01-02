@@ -2,6 +2,13 @@
 // Anatomy lessons and module content are translated per module (content/<lang>/), not here.
 export const DICTS: Record<'fr' | 'es' | 'de', Record<string, string>> = {
   fr: {
+    "Common mix-ups": "Confusions fréquentes",
+    "All common mix-ups": "Toutes les confusions fréquentes",
+    "Test yourself": "Testez-vous",
+    "Show the answer": "Voir la réponse",
+    "Watch out": "Attention",
+    "The things people muddle most often in anatomy and massage.": "Ce que l’on confond le plus souvent en anatomie et en massage.",
+    "things people often muddle": "choses souvent confondues",
     "Home": "Accueil",
     "Lessons": "Leçons",
     "Practise": "S’entraîner",
