@@ -32,7 +32,6 @@ import NotFound from './pages/NotFound';
 import Privacy from './pages/Privacy';
 import Settings from './pages/Settings';
 import { useT, LanguageAsk, ASK_HEADINGS } from './i18n';
-import { useLang } from './kit-shared/components/Language';
 import Superusers from './pages/Superusers';
 
 /** Teacher feedback button: only rendered for superusers (`superusers/{uid}` in Firestore). */
@@ -84,7 +83,6 @@ const TABS = [['/', 'Home', 'home'], ['/lessons', 'Lessons', 'book'], ['/practis
 
 export default function App() {
   const t = useT();
-  const lang = useLang();
   const path = normalise(usePath());
   const route = ROUTES[path] ?? lessonRoute(path) ?? moduleRoute(path) ?? NOT_FOUND;
   const main = useRef<HTMLElement>(null);
@@ -96,15 +94,15 @@ export default function App() {
 
   // On route change: new title, page view (only sent after consent), and focus the h1 so screen readers hear the new page.
   useEffect(() => {
-    // Lesson and module pages set their own title once the text has loaded, in the learner's language.
-    if (lang === 'en') document.title = route.title;
-    else if (!/^\/(lessons|modules)\//.test(path)) document.title = `${t(route.title.split(': ')[0])}: ${APP_NAME}`;
+    // Titles read "Page: app name". The page part is translated; lesson titles arrive already translated.
+    const name = route.title.split(`: ${APP_NAME}`)[0];
+    document.title = pageTitle(t(name), APP_NAME);
     trackPage(path);
     if (first.current) { first.current = false; return; }
     window.scrollTo(0, 0);
     const h1 = main.current?.querySelector<HTMLElement>('h1');
     if (h1) { h1.tabIndex = -1; h1.focus(); }
-  }, [path, route.title, lang]);
+  }, [path, route.title]);
 
   const canInst = useSyncExternalStore(subscribe, canInstall, () => false);
   const tabs: NavItem[] = TABS.map(([href, label, icon]) => ({ href, label: t(label), icon, current: path === href || (href === '/lessons' && /^\/(lessons|modules)\//.test(path)) }));
@@ -125,7 +123,7 @@ export default function App() {
       <main id="main" ref={main} tabIndex={-1} className="wrap">
         <LanguageAsk headings={ASK_HEADINGS} />
         <CrashGuard key={path} title={STANDARD.crash.title} body={`${STANDARD.crash.saved} ${STANDARD.crash.body}`} action={STANDARD.crash.action}
-          others={[{ label: t('All lessons'), href: '/lessons' }, { label: t('Home'), href: '/' }, { label: STANDARD.crash.tell, href: '/feedback' }]}><Page /></CrashGuard>
+          others={[{ label: t('All lessons'), href: '/lessons' }, { label: t('Home'), href: '/' }, { label: t(STANDARD.crash.tell), href: '/feedback' }]}><Page /></CrashGuard>
       </main>
       <TabBar tabs={tabs} />
       <TeacherSlot path={path} />

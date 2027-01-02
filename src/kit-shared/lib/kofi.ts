@@ -115,6 +115,8 @@ export const NBSP = '\u00a0';
  * The ☕, 😔, 😇 and ❤ are decoration and live in the components, hidden from screen readers.
  */
 export const WORDING = {
+  /** Alt text for the photo of Becks (suggested wording). */
+  photoAlt: 'Becks, who makes this app',
   /** Footer box. */
   footerHeading: 'Boost your good karma by leaving a tip',
   footer: 'Leave a £3 tip to help Becks cover the running costs and keep this app free for everyone.',
@@ -144,6 +146,8 @@ export const WORDING = {
  * used on pages in French. Same keys as WORDING. Kept in step with WORDING by the playbook wording table.
  */
 export const WORDING_FR = {
+  /** Alt text for the photo of Becks (suggested wording). */
+  photoAlt: 'Becks, qui a créé cette appli',
   footerHeading: 'Faites une bonne action et laissez un pourboire',
   footer: 'Aidez Becks à garder cette appli gratuite pour tout le monde en laissant un pourboire de 3 £.',
   footerLink: 'Laisser un pourboire de 3 £',
@@ -165,6 +169,8 @@ export const WORDING_FR = {
  * used on pages in Spanish (tú form, suggested). Same keys as WORDING_FR.
  */
 export const WORDING_ES = {
+  /** Alt text for the photo of Becks (suggested wording). */
+  photoAlt: 'Becks, quien creó esta aplicación',
   footerHeading: 'Haz una buena obra y deja una propina',
   footer: 'Ayuda a Becks a mantener esta aplicación gratuita para todo el mundo dejando una propina de 3 £.',
   footerLink: 'Dejar una propina de 3 £',
@@ -185,6 +191,8 @@ export type KofiLang = 'en' | 'fr' | 'es' | 'de';
 /** The Ko-fi wording for a page language. Falls back to English. */
 /** SUGGESTION ONLY, B3x to approve or reword: the German wording (du form), same keys as WORDING. */
 export const WORDING_DE = {
+  /** Alt text for the photo of Becks (suggested wording). */
+  photoAlt: 'Becks, von der diese App stammt',
   footerHeading: 'Tu etwas Gutes und hinterlass ein Trinkgeld',
   footer: 'Hinterlass ein Trinkgeld von 3 £, damit Becks die laufenden Kosten decken und diese App für alle kostenlos bleiben kann.',
   footerLink: 'Ein Trinkgeld von 3 £ hinterlassen',

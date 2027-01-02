@@ -38,7 +38,7 @@ export default function AppHeader({ appName, logoSrc, homeHref = '/', tabs = [],
       <div className="kit-bar-wrap" ref={box}>
         <div className="kit-bar-in">
           {renderLink({ href: homeHref, className: 'kit-brand', children: <>
-            <img src={logoSrc} alt="" width={40} height={40} /><span>{appName}</span><span className="kit-sr-only">, home</span></> })}
+            <img src={logoSrc} alt="" width={40} height={40} /><span>{appName}</span><span className="kit-sr-only">, {t('home')}</span></> })}
           {tabs.length > 0 && (
             <nav aria-label={t('Main')}><ul className="kit-top-links">
               {tabs.map((t) => <li key={t.href}>{renderLink({ href: t.href, current: t.current, children: <><NavIcon name={t.icon} /><span>{t.label}</span></> })}</li>)}
@@ -62,7 +62,7 @@ export default function AppHeader({ appName, logoSrc, homeHref = '/', tabs = [],
           {tip && (
             <div className="kit-menu-tip">
               <a href={tip.href} target="_blank" rel="noopener" data-placement="menu" onClick={() => { close(); tip.onClick?.(); }}>
-                <span aria-hidden="true">☕</span><span>Free, no ads. Leave a £3 tip</span><span aria-hidden="true">↗</span><span className="kit-sr-only"> (opens Ko-fi in a new tab)</span>
+                <span aria-hidden="true">☕</span><span>{t('Free, no ads. Leave a £3\u00a0tip')}</span><span aria-hidden="true">↗</span><span className="kit-sr-only"> {t('(opens Ko-fi in a new tab)')}</span>
               </a>
             </div>
           )}

@@ -6,7 +6,7 @@
   "type": "module",
   "scripts": {
     "typecheck": "tsc --noEmit",
-    "test": "node src/kit-shared/check-shared.mjs && vitest run",
+    "test": "node src/kit-shared/check-shared.mjs && vite-node scripts/i18n-check.mjs && vitest run",
     "dev": "vite",
     "build": "vite build && node scripts/seo.mjs && node scripts/stamp-sw.mjs",
     "preview": "vite preview --port 4173 --strictPort",
@@ -24,6 +24,7 @@
     "jsdom": "^31.0.1",
     "typescript": "^5.6.3",
     "vite": "^8.4.2",
+    "vite-node": "^6.0.0",
     "vitest": "^5.1.2"
   },
   "dependencies": {

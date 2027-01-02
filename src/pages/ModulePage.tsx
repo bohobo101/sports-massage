@@ -30,15 +30,15 @@ function ModulePageView({ LESSONS, MODULES }: LessonData) {
     <>
       <p className="back"><a href="/lessons">{t('Back to lessons')}</a></p>
       <h1>{t(m.title)}</h1>
-      <p className="lead">{lessons.length} {lessons.length === 1 ? 'lesson' : 'lessons'} · {questions} check {questions === 1 ? 'question' : 'questions'}</p>
+      <p className="lead">{t(lessons.length === 1 ? '{n} lesson' : '{n} lessons', { n: lessons.length })} · {t(questions === 1 ? '{n} check question' : '{n} check questions', { n: questions })}</p>
       <ul className="lesson-rows">
         {lessons.map((l) => {
           const r = learning.quizzes[l.id];
-          const status = r ? (r.passed ? 'Passed' : 'Revise and try again') : learning.opened[l.id] ? 'Started' : '';
+          const status = r ? (r.passed ? t('Passed') : t('Revise and try again')) : learning.opened[l.id] ? t('Started') : '';
           return (
             <li key={l.id} className="kit-stripe-row">
               <a className="kit-stripe-title" href={`/lessons/${l.id}`}>{r?.passed && <span className="passed-tick" aria-hidden="true">✓ </span>}{l.title}</a>
-              <span className="kit-time">{l.minutes} minutes{status && ` · ${status}`} <LessonMarks marks={lessonMarks(learning, l.id)} /></span>
+              <span className="kit-time">{t('{n} minutes', { n: l.minutes })}{status && ` · ${status}`} <LessonMarks marks={lessonMarks(learning, l.id)} /></span>
               <span className="kit-stripe-action"><FavouriteToggle kind="lessons" id={l.id} label={l.title} /></span>
             </li>
           );

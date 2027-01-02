@@ -10,7 +10,7 @@ export default function SupportSection({ photoSrc, className = '', lang = 'en' }
   const WORDING = wordingFor(lang);
   return (
     <section className={`${className} kofi-card`.trim()} aria-labelledby="kofi-support-heading">
-      <img className="kofi-card-photo" src={photoSrc} alt="Becks, who makes this app" width={48} height={48} loading="lazy" decoding="async" />
+      <img className="kofi-card-photo" src={photoSrc} alt={WORDING.photoAlt} width={48} height={48} loading="lazy" decoding="async" />
       <div>
         <h2 id="kofi-support-heading" className="kofi-card-heading">{WORDING.supportHeading}</h2>
         <p>{WORDING.supportNote}{NBSP}<span aria-hidden="true">❤</span></p>

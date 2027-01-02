@@ -1,3 +1,5 @@
+import { useLang } from '../src/kit-shared/components/Language';
+import { useT } from '../src/i18n';
 import type { ReactNode } from 'react';
 import TipBox from '../src/kit-shared/components/TipBox';
 import { STANDARD } from '../lib/standard';
@@ -9,22 +11,24 @@ import { FooterFold } from './FooterFold';
  */
 export default function Footer({ contactEmail, feedbackHref, privacyHref = '/privacy', web = true, iosHint = false, termsHref, credits, children }:
   { contactEmail?: string; feedbackHref?: string; privacyHref?: string; web?: boolean; iosHint?: boolean; termsHref?: string; credits?: ReactNode; children?: ReactNode }) {
+  const t = useT();
+  const lang = useLang();
   return (
     <>
-      {web && <TipBox photoSrc="/images/bex-avatar.jpg" />}
+      {web && <TipBox photoSrc="/images/bex-avatar.jpg" lang={lang} />}
       <footer className="kit-footer">
       <div className="kit-footer-card">
-        {feedbackHref && <p><a href={feedbackHref}>{STANDARD.links.feedback}</a></p>}
-        <h2 className="kit-footer-heading">Footer</h2>
+        {feedbackHref && <p><a href={feedbackHref}>{t(STANDARD.links.feedback)}</a></p>}
+        <h2 className="kit-footer-heading">{t('Footer')}</h2>
         <FooterFold>
           {credits}
-          {iosHint && <p>{STANDARD.iosHint}</p>}
+          {iosHint && <p>{t(STANDARD.iosHint)}</p>}
           {children}
         </FooterFold>
         <p>
-          <a href={privacyHref}>{STANDARD.links.privacy}</a>
-          {contactEmail && <> <span aria-hidden="true">·</span> <a href={`mailto:${contactEmail}`}>{STANDARD.links.contact}</a></>}
-          {termsHref && <> <span aria-hidden="true">·</span> <a href={termsHref}>{STANDARD.links.terms}</a></>}
+          <a href={privacyHref}>{t(STANDARD.links.privacy)}</a>
+          {contactEmail && <> <span aria-hidden="true">·</span> <a href={`mailto:${contactEmail}`}>{t(STANDARD.links.contact)}</a></>}
+          {termsHref && <> <span aria-hidden="true">·</span> <a href={termsHref}>{t(STANDARD.links.terms)}</a></>}
         </p>
       </div>
     </footer>
