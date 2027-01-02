@@ -1,3 +1,269 @@
 {
-  "lessons": []
+  "lessons": [
+    {
+      "id": "m18-l1-consultation",
+      "title": "Das Gespräch und SOAP-Notizen",
+      "sections": [
+        {
+          "id": "m18-l1-story",
+          "heading": "Lass die Klientin die Geschichte erzählen",
+          "paragraphs": [
+            "Die Einschätzung beginnt, bevor deine Hände jemanden berühren. Die eigene Schilderung der Klientin zu ihrem Problem heißt der **subjektive** Teil, weil sie von der Klientin selbst stammt.",
+            "Hilfreiche Fragen sind: Wo ist es, wann hat es angefangen, wie ist es passiert, was macht es besser oder schlimmer, und hat es sich verändert? Frag auch nach Sport, Training, Arbeit und Gesundheit.",
+            "Halte fest, was die Klientin sagt, sachlich und ohne zu urteilen. Wenn sie ihre Übungen nicht gemacht hat, schreib das klar auf, statt „Klientin faul“ zu notieren."
+          ],
+          "picture": "Ein Detektiv mit Notizbuch sitzt einer Klientin gegenüber und fragt: „Wo warst du, als der Schmerz begann?“ und notiert jeden Hinweis.",
+          "memoryAid": {
+            "title": "Detektivfragen: wo, wann, wie",
+            "text": "Wo tut es weh, wann hat es angefangen, wie ist es passiert? Dann: Was macht es besser, was macht es schlimmer? Ein guter Detektiv fragt, bevor er sucht."
+          },
+          "onTheCouch": "Eine Läuferin sagt, ihr Wadenschmerz hat letzte Woche angefangen, nachdem sie Bergintervalle eingebaut hat, und er lässt nach, sobald sie warm ist. Diese Hinweise deuten schon auf ein Problem mit der Trainingsbelastung hin, bevor du die Wade angefasst hast.",
+          "simpler": "Beginne, indem du die Klientin nach ihrem Problem fragst: wo, wann, wie es passiert ist und was es besser oder schlimmer macht. Schreib auf, was sie sagt, ohne zu urteilen."
+        },
+        {
+          "id": "m18-l1-soap",
+          "heading": "SOAP-Notizen",
+          "paragraphs": [
+            "Viele Therapeutinnen und Therapeuten halten jede Sitzung mit **SOAP** fest: Subjective (subjektiv), Objective (objektiv), Assessment (Einschätzung), Plan.",
+            "Subjektiv ist die Schilderung der Klientin. Objektiv ist, was du beobachtest, misst und testest, so genau, dass eine andere Therapeutin oder ein anderer Therapeut es nachvollziehen kann. Einschätzung ist dein fachliches Urteil und die Begründung dafür. Plan ist, was als Nächstes geschieht: Behandlung, Übungen für zu Hause, wie oft und ob eine Überweisung nötig ist.",
+            "Vage Notizen wie „Klientin verbessert sich“ oder „Behandlung fortsetzen“ sind häufige Fehler. Schreib auf, was sich verbessert hat und woran du es erkennst."
+          ],
+          "picture": "Ein Stück Seife mit den vier Buchstaben S, O, A, P darauf, das ein schmutziges Notizbuch sauber schrubbt.",
+          "memoryAid": {
+            "title": "SOAP hält deine Notizen sauber",
+            "text": "Subjektiv (sie sagt), Objektiv (du findest), Einschätzung (du denkst), Plan (du tust als Nächstes). Sagen, finden, denken, tun."
+          },
+          "onTheCouch": "S: „Rechter Oberschenkel-Beuger seit dem Spiel am Samstag verspannt.“ O: „Gestrecktes Beinheben rechts 60 Grad, links 75.“ E: „Wahrscheinlich Verspannung nach dem Spiel, keine Anzeichen für einen Riss.“ P: „Heute massieren, in einer Woche überprüfen, bei stechendem Schmerz verweisen.“",
+          "simpler": "SOAP-Notizen: Subjektiv (was die Klientin sagt), Objektiv (was du findest), Einschätzung (was du denkst), Plan (was als Nächstes passiert)."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m18-q1-1",
+          "prompt": "Wofür steht das S in SOAP-Notizen?",
+          "options": [
+            "Symptome",
+            "Subjektiv",
+            "Sport",
+            "Dehnen"
+          ],
+          "answer": 1,
+          "explanation": "Subjektiv: was die Klientin sagt. „Symptome“ ist verlockend, weil die Klientin tatsächlich Symptome beschreibt, aber das S ist der Name für ihre gesamte Schilderung. Sport und Dehnen gehören nicht zu SOAP."
+        },
+        {
+          "id": "m18-q1-2",
+          "prompt": "Was gehört in den objektiven Teil?",
+          "options": [
+            "„Es tut weh, wenn ich laufe“",
+            "Gestrecktes Beinheben rechts 60 Grad, links 75",
+            "„Wahrscheinlich Verspannung der Beinbeuger“",
+            "Überprüfung in einer Woche"
+          ],
+          "answer": 1,
+          "explanation": "Eine Messung, die du gefunden hast, ist objektiv. „Es tut weh, wenn ich laufe“ ist das, was die Klientin sagt (subjektiv), „wahrscheinlich Verspannung der Beinbeuger“ ist dein Urteil (Einschätzung), und „Überprüfung in einer Woche“ ist der Plan."
+        },
+        {
+          "id": "m18-q1-3",
+          "prompt": "Welche Notiz ist besser?",
+          "options": [
+            "Klientin verbessert sich",
+            "Behandlung fortsetzen",
+            "Schmerz beim Laufen von 6 auf 3 von 10 gesunken seit der letzten Woche",
+            "Klientin hat die Übungen nicht gemacht, faul"
+          ],
+          "answer": 2,
+          "explanation": "Sie sagt, was sich verbessert hat und um wie viel. „Klientin verbessert sich“ und „Behandlung fortsetzen“ sind die vagen Notizen, die man vermeiden sollte, und „faul“ ist ein Urteil, keine Tatsache."
+        },
+        {
+          "id": "m18-q1-4",
+          "prompt": "Welche Frage passt am besten zu den Detektivfragen zu Beginn einer Beratung?",
+          "options": [
+            "„Wie ist es passiert?“",
+            "„Soll ich mit Tiefengewebsmassage anfangen?“",
+            "„Möchten Sie Öl oder Lotion?“",
+            "„Ist das Ihre erste Sportmassage?“ als einzige Frage"
+          ],
+          "answer": 0,
+          "explanation": "Wo, wann, wie: „Wie ist es passiert?“ ist ein zentraler Hinweis. Die Wahl der Technik kommt erst, nachdem du Hinweise gesammelt hast. Öl oder Lotion ist eine Komfortfrage, und nur nach früheren Massagen zu fragen verpasst die Verletzungsgeschichte."
+        }
+      ]
+    },
+    {
+      "id": "m18-l2-testing",
+      "title": "Bewegung prüfen: aktiv, passiv, gegen Widerstand",
+      "sections": [
+        {
+          "id": "m18-l2-three-tests",
+          "heading": "Drei Arten, ein Gelenk zu bewegen",
+          "paragraphs": [
+            "James Cyriax, ein britischer Arzt, der oft als Vater der **orthopädischen Medizin** gilt, entwickelte ein System namens **selektive Gewebespannungsprüfung** (selective tissue tension testing).",
+            "**Aktive Bewegung**: Die Klientin bewegt das Gelenk selbst. **Passive Bewegung**: Du bewegst es, während die Klientin entspannt. **Bewegung gegen Widerstand**: Die Klientin drückt gegen deine Hand, während das Gelenk stillsteht (eine **isometrische Kontraktion**).",
+            "Die Idee ist, dass jede Prüfung unterschiedliche Gewebe belastet. Kontraktiles Gewebe sind Muskeln und ihre Sehnenansätze. Inertes Gewebe sind Strukturen, die sich nicht zusammenziehen, etwa Bänder, die Gelenkkapsel und Schleimbeutel."
+          ],
+          "picture": "Ein Puppenspiel. Aktiv: Die Puppe tanzt von allein. Passiv: Du bewegst die Fäden, und die Puppe wird schlaff. Gegen Widerstand: Die Puppe drückt gegen deine Hand, bewegt sich aber nicht.",
+          "memoryAid": {
+            "title": "Sie bewegen, du bewegst, niemand bewegt sich",
+            "text": "Aktiv: Sie bewegen es. Passiv: Du bewegst es, während sie entspannen. Gegen Widerstand: Sie drücken, du hältst, niemand bewegt sich. Nur Muskeln können drücken, deshalb prüft der Widerstandstest den Muskel."
+          },
+          "onTheCouch": "Bevor du eine schmerzende Schulter massierst, prüfe die drei Tests sanft und vergleiche mit der anderen Seite. Sie helfen dir zu entscheiden, welches Gewebe du in den Mittelpunkt stellst und ob du verweisen musst.",
+          "simpler": "Aktiv: Die Klientin bewegt sich. Passiv: Du bewegst sie, während sie entspannt. Gegen Widerstand: Sie drückt gegen dich, und nichts bewegt sich. Jede Prüfung belastet unterschiedliche Gewebe."
+        },
+        {
+          "id": "m18-l2-patterns",
+          "heading": "Die Muster lesen",
+          "paragraphs": [
+            "Schmerz beim Test gegen Widerstand weist auf **kontraktiles Gewebe** (Muskel oder Sehne) hin, weil nur sich zusammenziehendes Gewebe stark arbeitet, während das Gelenk stillsteht.",
+            "Schmerz bei aktiver und passiver Bewegung in dieselbe Richtung weist auf **inertes Gewebe** hin, etwa ein Band oder die Kapsel, weil es in beiden Fällen gedehnt oder gequetscht wird.",
+            "Schmerz bei aktiver Bewegung in einer Richtung und bei passiver Bewegung in die Gegenrichtung weist auf kontraktiles Gewebe hin: Der Muskel schmerzt, wenn er arbeitet, und erneut, wenn du ihn dehnst.",
+            "Ein Warnhinweis: Studien haben nicht belegt, dass dieses System gültig ist, und wie gut verschiedene Therapeutinnen und Therapeuten übereinstimmen, ist umstritten. Nutze es als Orientierung neben der Schilderung der Klientin, nicht als letzte Antwort."
+          ],
+          "picture": "Ein Hamstring, der zweimal stöhnt: einmal, wenn die Klientin das Knie gegen deine Hand beugt (arbeitend), und ein weiteres Mal, wenn du das gestreckte Bein anhebst (dehnend, die Gegenrichtung).",
+          "memoryAid": {
+            "title": "Gleiche Richtung, Band. Gegenrichtung, Muskel",
+            "text": "Aktiv und passiv tun in dieselbe Richtung weh: Verdacht auf Band oder Kapsel. Aktiv in einer Richtung, passiv in der anderen: Verdacht auf Muskel. Gegen Widerstand tut es weh: wieder Muskel."
+          },
+          "onTheCouch": "Wenn das Beugen des Knies gegen Widerstand den Beinbeuger schmerzen lässt und das passive Beinheben gestreckt ebenfalls, deutet das Muster auf den Beinbeuger-Muskel hin. Passt das Muster nicht oder hat die Klientin starke Schmerzen, verweise.",
+          "simpler": "Schmerz gegen Widerstand deutet auf Muskel oder Sehne. Aktiver und passiver Schmerz in dieselbe Richtung deutet auf Band oder Kapsel. Diese Muster sind eine Orientierung, kein Beweis."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m18-q2-1",
+          "prompt": "Was passiert bei einem Test gegen Widerstand?",
+          "options": [
+            "Die Klientin entspannt, und du bewegst das Gelenk",
+            "Die Klientin drückt gegen deine Hand, während das Gelenk stillsteht",
+            "Die Klientin bewegt das Gelenk selbst",
+            "Du dehnst das Gelenk so weit wie möglich"
+          ],
+          "answer": 1,
+          "explanation": "Drück gegen mich: Die Klientin drückt, und nichts bewegt sich (isometrisch). Wenn die Klientin entspannt, während du das Gelenk bewegst, ist das passiv. Bewegt sie es selbst, ist es aktiv, und bis zum Ende des Bewegungsumfangs zu dehnen ist kein Test gegen Widerstand."
+        },
+        {
+          "id": "m18-q2-2",
+          "prompt": "Was ist in Cyriax’ System inertes Gewebe?",
+          "options": [
+            "Bizepsmuskel",
+            "Ein Band",
+            "Die Achillessehne",
+            "Ein Beinbeugemuskel"
+          ],
+          "answer": 1,
+          "explanation": "Ein Band kann sich nicht zusammenziehen, also ist es inert. Muskeln sind kontraktil, und ihre Sehnen ebenfalls, deshalb ist die Achillessehne die verlockende falsche Antwort."
+        },
+        {
+          "id": "m18-q2-3",
+          "prompt": "Aktive und passive Bewegung tun beide in dieselbe Richtung weh. Was deutet das an?",
+          "options": [
+            "Muskel",
+            "Inertes Gewebe wie Band oder Kapsel",
+            "Nichts",
+            "DOMS"
+          ],
+          "answer": 1,
+          "explanation": "Gleiche Richtung, Band. Auf einen Muskel deutet aktiv in einer und passiv in der anderen Richtung oder Schmerz beim Test gegen Widerstand. Ein schmerzhaftes Muster ist nicht nichts, und DOMS ist ein allgemeiner Muskelschmerz nach dem Training."
+        },
+        {
+          "id": "m18-q2-4",
+          "prompt": "Wie sicher ist das Mustersystem von Cyriax?",
+          "options": [
+            "Es ist bewiesen und immer richtig",
+            "Es ist eine nützliche Orientierung, aber seine Gültigkeit ist nicht belegt",
+            "Es ist verboten worden",
+            "Es funktioniert nur am Knie"
+          ],
+          "answer": 1,
+          "explanation": "Eine Orientierung, kein Beweis: Studien haben nicht gezeigt, dass es gültig ist, und die Zuverlässigkeit ist umstritten. Es ist nicht immer richtig, es wurde nicht verboten, und es wird bei vielen Gelenken genutzt, auch bei der Schulter."
+        }
+      ]
+    },
+    {
+      "id": "m18-l3-red-flags",
+      "title": "Warnzeichen: wann du anhältst und verweist",
+      "sections": [
+        {
+          "id": "m18-l3-what",
+          "heading": "Was Warnzeichen sind",
+          "paragraphs": [
+            "**Warnzeichen** (Red Flags) sind Anzeichen und Symptome, die auf etwas Ernstes hindeuten können, etwa Krebs, eine Infektion, einen Bruch oder eine Nervenkompression als Ursache der Schmerzen.",
+            "Beispiele sind eine Krebserkrankung in der Vorgeschichte, ungewollter Gewichtsverlust, Fieber oder Schüttelfrost und Schmerzen, die sich nicht bessern. Ein Alter über 50 verstärkt die Sorge, wenn weitere Hinweise hinzukommen.",
+            "Warnzeichen sind Screening-Hilfen, keine Diagnose. Manche zählen allein: Eine frühere Krebserkrankung war in einer BMJ-Übersicht das stärkste einzelne Warnzeichen für Wirbelsäulenkrebs. Andere bedeuten allein weniger: In einer Studie hing nächtlicher Schmerz mit keiner bestimmten Diagnose zusammen. Mehrere zusammen sollten deinen Verdacht erhöhen."
+          ],
+          "picture": "Ein Linienrichter hebt eine rote Flagge. Bei einer kleinen Flagge schaut sich der Schiedsrichter die Sache genauer an. Bei einer großen pfeift er und unterbricht das Spiel, auch wenn es die einzige Flagge ist.",
+          "memoryAid": {
+            "title": "Große Flaggen stoppen das Spiel",
+            "text": "Manche Zeichen stoppen das Spiel allein: taubes Sattelareal, neue Blasen- oder Darmveränderungen, Verdacht auf eine tiefe Venenthrombose. Rückenschmerzen mit früherem Krebs: erst zur Hausärztin oder zum Hausarzt, bevor du behandelst. Andere Zeichen: genauer nachfragen, und bei Unsicherheit verweisen."
+          },
+          "onTheCouch": "Eine Klientin über 50 mit Rückenschmerzen, die erwähnt, dass sie ohne Grund abgenommen hat und früher an Krebs erkrankt war, muss vor deiner Behandlung zur Hausärztin oder zum Hausarzt. Du stellst keine Diagnose: Du bemerkst und verweist.",
+          "simpler": "Warnzeichen sind Hinweise auf etwas Ernstes, etwa eine frühere Krebserkrankung, ungewollten Gewichtsverlust oder Fieber. Manche bedeuten schon allein: anhalten und verweisen. Bei anderen nachfragen und bei Unsicherheit verweisen."
+        },
+        {
+          "id": "m18-l3-emergencies",
+          "heading": "Zwei, die du niemals übersehen darfst",
+          "paragraphs": [
+            "**Cauda-equina-Syndrom**: Das Nervenbündel am unteren Ende des Rückenmarks wird eingeklemmt. Warnzeichen sind Taubheit oder Kribbeln im Genital-, Gesäß- oder Innenschenkelbereich (**Sattelanästhesie**), Veränderungen der Blasen- oder Darmkontrolle sowie Schwäche oder Taubheit in beiden Beinen. Es ist ein Notfall: Schick die Klientin sofort in die Notaufnahme (A&E), weil Verzögerung dauerhafte Schäden verursachen kann.",
+            "**Tiefe Venenthrombose** (**TVT**): ein Blutgerinnsel in einer tiefen Vene, meist im Bein. Anzeichen sind pochender Schmerz, Schwellung und warme Haut in einem Bein, meist in der Wade oder im Oberschenkel. Der NHS sagt, einen dringenden Termin bei der Hausärztin oder dem Hausarzt zu vereinbaren oder die lokale Gesundheitsberatung anzurufen, und den lokalen Notruf anzurufen, wenn zusätzlich Atemnot oder Brustschmerzen auftreten, weil sich das Gerinnsel bis zur Lunge bewegt haben könnte.",
+            "Massiere nie ein Bein, bei dem du den Verdacht auf eine TVT hast."
+          ],
+          "picture": "Der Schwanz eines Pferdes (cauda equina heißt lateinisch Pferdeschwanz), um einen Sattel gewickelt. Und eine einzelne geschwollene, rote, heiße Wade, die wie eine Warnlampe leuchtet.",
+          "memoryAid": {
+            "title": "Sattel, Blase, Beine: sofort Notaufnahme. Heiße Wade: Finger weg",
+            "text": "Taubes Sattelareal, Blasen- oder Darmveränderungen oder schwache Beine: sofort in die Notaufnahme. Eine heiße, geschwollene, schmerzende Wade: nicht anfassen, dringend abklären lassen."
+          },
+          "onTheCouch": "Wenn eine Klientin mit Rückenschmerzen Taubheit um das Gesäß oder Probleme beim Wasserlassen erwähnt, halte an und sag ihr, sie soll heute in die Notaufnahme. Ist eine Wade heiß, geschwollen und schmerzhaft, massiere sie nicht: Schick sie zu einer dringenden ärztlichen Beratung.",
+          "simpler": "Das Cauda-equina-Syndrom (taubes Sattelareal, Blasen- oder Darmveränderungen, schwache Beine) braucht sofort die Notaufnahme. Eine TVT (ein heißes, geschwollenes, schmerzendes Bein) braucht dringend Hilfe, und man massiert es nie."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m18-q3-1",
+          "prompt": "Wie solltest du Warnzeichen verstehen?",
+          "options": [
+            "Jedes einzelne beweist eine ernste Krankheit",
+            "Sie sind Screening-Hilfen: Manche stoppen die Behandlung allein, bei anderen genauer nachfragen",
+            "Sie sind für Massagetherapeutinnen und -therapeuten nicht wichtig",
+            "Nur Ärztinnen und Ärzte müssen sie kennen"
+          ],
+          "answer": 1,
+          "explanation": "Große Flaggen stoppen das Spiel: Ein taubes Sattelareal, neue Blasen- oder Darmveränderungen oder eine vermutete TVT reichen allein. Bei anderen nachfragen und bei Unsicherheit verweisen. Eine Flagge beweist keine Krankheit, und Massagetherapeutinnen und -therapeuten bemerken solche Zeichen oft als Erste, deshalb sind sie für dich wichtig."
+        },
+        {
+          "id": "m18-q3-2",
+          "prompt": "Eine Klientin mit Rückenschmerzen erwähnt Taubheit um das Gesäß und Schwierigkeiten beim Wasserlassen. Was tust du?",
+          "options": [
+            "Den unteren Rücken sanft massieren",
+            "Für nächste Woche einen Termin machen",
+            "Ihr sagen, sie soll sofort in die Notaufnahme gehen",
+            "Ein heißes Bad vorschlagen"
+          ],
+          "answer": 2,
+          "explanation": "Taubheit im Sattelbereich zusammen mit Blasenveränderungen sind Warnzeichen eines Cauda-equina-Syndroms, also ein Notfall. Sanftes Massieren, eine Woche warten oder ein heißes Bad kosten alle wertvolle Zeit."
+        },
+        {
+          "id": "m18-q3-3",
+          "prompt": "Welche Zeichen passen zu einer TVT?",
+          "options": [
+            "Ziehen in beiden Waden nach einem langen Lauf",
+            "Pochender Schmerz, Schwellung und warme Haut in einer Wade",
+            "Steife Beinbeuger am Tag nach dem Sprint",
+            "Ein blauer Fleck am Schienbein nach einem Tritt"
+          ],
+          "answer": 1,
+          "explanation": "Eine heiße, geschwollene, schmerzende Wade. Ziehen in beiden Waden nach einem Lauf ist eher ein normales Trainingsgefühl, steife Beinbeuger am nächsten Tag klingen nach DOMS, und ein Bluterguss nach einem Tritt hat eine offensichtliche Ursache."
+        },
+        {
+          "id": "m18-q3-4",
+          "prompt": "Eine Klientin mit vermuteter TVT wird zusätzlich atemlos und hat Brustschmerzen. Was rät der NHS?",
+          "options": [
+            "Einen Hausarzttermin für nächste Woche machen",
+            "den lokalen Notruf anrufen",
+            "Die Wade massieren, um das Gerinnsel zu lösen",
+            "Sich ausruhen und abwarten"
+          ],
+          "answer": 1,
+          "explanation": "den lokalen Notruf anrufen: Das Gerinnsel könnte bis zur Lunge gewandert sein. Ein Termin nächste Woche ist viel zu langsam, Massage könnte alles verschlimmern, und Abwarten ist gefährlich."
+        }
+      ]
+    }
+  ]
 }
