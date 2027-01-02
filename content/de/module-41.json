@@ -13,7 +13,7 @@
             "**Trocken**: rau, schuppig, kann rissig werden oder spannen. Fast alle über 60 haben etwas davon. Nimm ein reichhaltigeres Öl oder eine Creme.",
             "**Fettig**: glänzend, größere Poren, Pickel. Die **Talgdrüsen** produzieren mehr Öl. Nimm ein leichtes Öl, Gel oder Puder und meide wunde Pickel.",
             "**Mischhaut**: fettig in der Gesichtsmitte (der **T-Zone**), sonst trockener.",
-            "**Empfindlich**: brennt, rötet sich oder juckt leicht. Nimm schlichte, unparfümierte Produkte und mach einen Patchtest.",
+            "**Empfindlich**: brennt, rötet sich oder juckt leicht. Nimm schlichte, unparfümierte Produkte und mach einen Hauttest.",
             "**Reife Haut**: dünner, trockener und weniger elastisch, laut deinem Arbeitsbuch mit weniger wasserbindender Hyaluronsäure. Sie bekommt leichter blaue Flecken und reißt leichter, nimm also mehr Gleitfähigkeit und weniger Zug."
           ],
           "picture": "Obst in einer Schale: eine pralle Traube, eine Trockenaprikose, ein glänzender Apfel und ein Pfirsich, der Spuren zeigt, wenn du drückst.",
@@ -117,7 +117,7 @@
         },
         {
           "id": "m41-l2-moles",
-          "heading": "Muttermale: Vielleicht siehst du es als Erste",
+          "heading": "Muttermale: Vielleicht siehst du sie zuerst",
           "paragraphs": [
             "Du siehst Rücken, die ihre Besitzer nie sehen. Das ist eine echte Gelegenheit zu helfen.",
             "Die meisten Muttermale sind harmlos: rund oder oval, mit glattem Rand. Warnzeichen sind eine Veränderung von **Größe, Form oder Farbe**, unregelmäßige Ränder, mehrere Farben, Juckreiz, Bluten oder Krustenbildung.",
@@ -144,7 +144,7 @@
             "Eine Erhebung voller Eiter"
           ],
           "answer": 1,
-          "explanation": "Makulae kann man nicht ertasten, wie eine Sommersprosse. Eine große Blase ist eine Bulla, ein Riss eine Fissur und eine Eiterbeule eine Pustel."
+          "explanation": "Makulae kann man nicht ertasten, wie eine Sommersprosse. Eine große Blase ist eine Bulla, ein Riss eine Fissur und ein Eiterpickel eine Pustel."
         },
         {
           "id": "m41-q2-2",
@@ -326,7 +326,7 @@
           "heading": "Medikamente, die deinen Druck verändern",
           "paragraphs": [
             "Frag immer: „Was nimmst du ein?“ Sag nie jemandem, er solle etwas absetzen.",
-            "**Blutverdünner** (Warfarin, Rivaroxaban, Heparin): leichte Blutergüsse und Blutungen. Leichter Druck, keine Tiefenarbeit.",
+            "**Blutverdünner** (Warfarin, Rivaroxaban, Heparin): Blutergüsse und Blutungen entstehen leicht. Leichter Druck, keine Tiefenarbeit.",
             "**Schmerz- und Entzündungsmittel**: Die Klientin spürt vielleicht nicht, dass du zu fest drückst.",
             "**Langzeit-Kortison**: Haut und anderes Gewebe können empfindlich werden. Arbeite leichter.",
             "**Muskelrelaxanzien**: Die Rückmeldung ist gedämpft."
@@ -519,7 +519,7 @@
             "**Myositis ossificans**: Knochenbildung im Muskel nach einem harten Stoß. Ein fester, schmerzhafter Knoten nach einem Pferdekuss bedeutet keine Massage und eine Untersuchung.",
             "**Heißes, geschwollenes Gelenk mit Fieber** könnte eine Gelenkinfektion sein. Dringend ärztliche Hilfe."
           ],
-          "picture": "Eine Porzellantasse, ein gesprungener Becher und ein gerade gekochter Wasserkessel. Jedes fasst du anders an.",
+          "picture": "Eine Porzellantasse, ein gesprungener Becher und ein Wasserkessel, der gerade gekocht hat. Jedes fasst du anders an.",
           "memoryAid": {
             "title": "Heißes Gelenk, Hände weg",
             "text": "Gilt für Gicht, Schub und Infektion gleichermaßen."

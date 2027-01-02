@@ -316,7 +316,7 @@
           "heading": "Behauptungen mit Vorsicht",
           "paragraphs": [
             "**Grundsubstanz** ist das wässrige Gel um die Fasern im Bindegewebe. Gewebe, das teils federt und teils fließt, ist **viskoelastisch**. **Kriechen** ist langsames Dehnen unter gleichmäßiger Last. Dein Handbuch sagt, Bindegewebsmassage baue Gewebe so um. Kriechen ist real, beweist aber nicht, dass deine Hände etwas dauerhaft verändern.",
-            "Dein Arbeitsbuch sagt, Massage setze **Endorphine** frei, die körpereigenen Schmerzmittel. Das ist die Prüfungsantwort. Die Studien sind klein und widersprechen sich: Eine mit 12 Personen fand einen mäßigen Anstieg von etwa einer Stunde, eine mit 21 fand keine Veränderung.",
+            "Dein Arbeitsbuch sagt, Massage setze **Endorphine** frei, die körpereigenen Schmerzmittel. Das ist die Prüfungsantwort. Die Studien sind klein und widersprechen sich: Eine mit 12 Personen fand einen mäßigen Anstieg, der etwa eine Stunde anhielt, eine mit 21 fand keine Veränderung.",
             "Die **Kraniosakraltherapie** behauptet, einen Rhythmus in den Schädelknochen zu spüren. Die Forschung hat keine Wirkung gefunden, und Druck auf den Schädel kann schaden. Lass die Finger davon.",
             "**Active Release Technique** ist laut deinem Handbuch eine patentierte Mischung vertrauter Techniken, die nur registrierte Anwender nutzen dürfen."
           ],
@@ -349,7 +349,7 @@
             "Eine Bandscheibe ist verrutscht",
             "Der Nacken wurde verletzt",
             "Die Klientin hat Arthritis",
-            "Der untere Rücken schmerzt, aber nicht warum"
+            "Dass der untere Rücken schmerzt, aber nicht, warum"
           ],
           "answer": 3,
           "explanation": "Es ist ein alter Name für Schmerzen im unteren Rücken. Er nennt keine Ursache, du musst also trotzdem befunden."
@@ -388,7 +388,7 @@
           "id": "m44-l5-ladder",
           "heading": "Eine Übung leichter oder schwerer machen",
           "paragraphs": [
-            "Eine Übung **steigern** (progredieren) heißt, sie schwerer zu machen. Sie **erleichtern** (regredieren) heißt, sie leichter zu machen. Dein Handbuch nennt drei Wege zu steigern: vom Stillen zur Bewegung, von einem Muskel zum ganzen Körper und von einer einfachen Übung zu einer Alltagsaufgabe.",
+            "Eine Übung **steigern** (progredieren) heißt, sie schwerer zu machen. Sie **erleichtern** (regredieren) heißt, sie leichter zu machen. Dein Handbuch nennt drei Wege zu steigern: von der Ruhe zur Bewegung, von einem Muskel zum ganzen Körper und von einer einfachen Übung zu einer Alltagsaufgabe.",
             "Es nennt auch eine Reihenfolge: erst **Stabilität** vor Bewegung, dann gute Bewegungsqualität, dann Kraft. Beim Gleichgewicht beginne auf festem Boden mit zwei Füßen und Halt. Dann nimm den Halt weg und geh auf einen Fuß.",
             "Um einen Liegestütz zu erleichtern, nutz die Knie, einen Kasten oder eine Wand. Um einen Ausfallschritt zu erleichtern, halte dich an der Wand oder tritt nach hinten."
           ],
@@ -414,7 +414,7 @@
           "picture": "Ein Krebs, der mit einem Gummiband um die Knöchel seitwärts läuft: Das ist der mittlere Gesäßmuskel bei der Arbeit.",
           "memoryAid": {
             "title": "Erst Blatt, dann Arm",
-            "text": "Erst das Schulterblatt setzen, dann den Arm bewegen."
+            "text": "Erst das Schulterblatt stabilisieren, dann den Arm bewegen."
           },
           "onTheCouch": "Wähl ein oder zwei, nicht alle sechs. Keine Übung sollte Schmerzen machen. Wenn doch, hör auf und rate zur Physiotherapie oder Hausarztpraxis.",
           "simpler": "Das sind einfache Übungen für zu Hause für Hüfte, Rücken und Schulter. Wähl ein oder zwei."
@@ -423,7 +423,7 @@
           "id": "m44-l5-roller",
           "heading": "Faszienrollen und Laufen im Wasser",
           "paragraphs": [
-            "**SMR** steht in deinem Handbuch für **myofasziale Selbstmassage** (self-myofascial release), meist mit einer Faszienrolle. Eine Übersicht über 32 Studien fand, dass Rollen den Bewegungsumfang vergrößert und für die Erholung nach hartem Training nützlich scheint. Langzeitnutzen sind nicht bekannt.",
+            "**SMR** steht in deinem Handbuch für **myofasziale Selbstmassage** (self-myofascial release), meist mit einer Faszienrolle. Eine Übersicht über 32 Studien fand, dass Rollen den Bewegungsumfang vergrößert und für die Erholung nach hartem Training nützlich scheint. Ein Langzeitnutzen ist nicht bekannt.",
             "Dein Handbuch sagt, es verlängere das Iliotibialband. Dieses Band ist sehr fest, sag also lieber „es fühlt sich vielleicht lockerer an“.",
             "**Aquajogging im tiefen Wasser** heißt, mit einem Auftriebsgürtel zu laufen, ohne den Boden zu berühren. Es entlastet die Beine, und eine Übersicht fand, dass es die Fitness etwa so gut aufbaut wie Laufen an Land."
           ],
@@ -433,7 +433,7 @@
             "text": "Die Faszienrolle gibt kurzfristig mehr Bewegungsumfang. Sie ist kein Heilmittel."
           },
           "onTheCouch": "Sorgt sich eine verletzte Läuferin um ihre Fitness, rate ihr, ihre Physiotherapeutin nach Aquajogging zu fragen. Wer nicht gut schwimmt, braucht Aufsicht.",
-          "simpler": "Eine Faszienrolle kann dir eine Weile freiere Bewegung verschaffen. Laufen im tiefen Wasser hält dich fit, ohne die Beine zu stoßen."
+          "simpler": "Eine Faszienrolle kann dir eine Weile freiere Bewegung verschaffen. Laufen im tiefen Wasser hält dich fit, ohne harte Stöße für die Beine."
         }
       ],
       "questions": [
@@ -479,7 +479,7 @@
           "options": [
             "Es verlängert das Iliotibialband dauerhaft",
             "Es heilt gerissene Bänder",
-            "Es vergrößert den Bewegungsumfang, Langzeitnutzen sind aber nicht bekannt",
+            "Es vergrößert den Bewegungsumfang, ein Langzeitnutzen ist aber nicht bekannt",
             "Es hat keine Wirkung auf die Bewegung"
           ],
           "answer": 2,

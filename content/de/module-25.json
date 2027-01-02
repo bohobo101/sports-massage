@@ -173,7 +173,7 @@
           "prompt": "Wo spürt man den Schmerz beim Tennisellenbogen?",
           "options": ["An der Innenseite des Ellenbogens", "An der Außenseite des Ellenbogens", "An der Rückseite des Oberarms", "In der Handfläche"],
           "answer": 1,
-          "explanation": "Der Tennisellenbogen sitzt an der Außenseite des Ellenbogens. Die Innenseite hat eine andere Beschwerde, und Oberarmrückseite und Handfläche sind nicht die Stelle."
+          "explanation": "Der Tennisellenbogen sitzt an der Außenseite des Ellenbogens. An der Innenseite sitzt eine andere Erkrankung, und Oberarmrückseite und Handfläche sind nicht die Stelle."
         },
         {
           "id": "m25-q3-2",
@@ -219,7 +219,7 @@
         },
         {
           "id": "m25-l4-care",
-          "heading": "Versorgung und Verweis",
+          "heading": "Versorgung und Weiterverweisung",
           "paragraphs": [
             "Eine nachts getragene Handgelenkschiene ist ein üblicher erster Schritt. Sie hält das Handgelenk gerade, was den Nerv entlastet, und es kann bis zu sechs Wochen dauern, bis sie hilft. Auch weniger kräftiges Greifen, weniger Vibration und weniger wiederholtes Beugen des Handgelenks helfen.",
             "Drücke nicht auf den Tunnel und wende dort keine Friktion an, denn Druck auf den Nerv kann die Beschwerden auslösen. Rate zur Hausärztin oder zum Hausarzt, wenn die Beschwerden zunehmen oder nicht weggehen. Dauerhafte Taubheit, ein schwacher Daumen oder ein Schwund des Muskels am Daumenballen sollten rasch abgeklärt werden."

@@ -371,7 +371,7 @@
         },
         {
           "id": "m42-q4-2",
-          "prompt": "Was bedeutet „supin“?",
+          "prompt": "Was bedeutet „supine“?",
           "options": [
             "Auf dem Bauch, Gesicht nach unten",
             "Auf der Seite",
@@ -379,7 +379,7 @@
             "Auf dem Rücken, Gesicht nach oben"
           ],
           "answer": 3,
-          "explanation": "Supin heißt Rückenlage, Gesicht nach oben. Prone heißt Bauchlage, Gesicht nach unten."
+          "explanation": "Supine heißt Rückenlage, Gesicht nach oben. Prone heißt Bauchlage, Gesicht nach unten."
         },
         {
           "id": "m42-q4-3",

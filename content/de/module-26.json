@@ -32,7 +32,7 @@
             "text": "Stärke die Hüften ebenso wie die Vorderseite des Oberschenkels."
           },
           "onTheCouch": "Schau dir neben dem Knie auch die Hüfte an. Hüft- und Oberschenkelmuskeln helfen beide zu steuern, wo die Kniescheibe sitzt.",
-          "simpler": "Fahr zurück, was wehtut, und stärke dann Hüften und Oberschenkel. Hol dringend Rat, wenn das Knie blockiert, wegknickt, kein Gewicht trägt oder stark geschwollen ist."
+          "simpler": "Reduziere, was wehtut, und stärke dann Hüften und Oberschenkel. Hol dringend Rat, wenn das Knie blockiert, wegknickt, kein Gewicht trägt oder stark geschwollen ist."
         }
       ],
       "questions": [
@@ -52,7 +52,7 @@
         },
         {
           "id": "m26-q1-3",
-          "prompt": "Bei welchem Zeichen braucht die Klientin eine ärztliche Überweisung?",
+          "prompt": "Bei welchem Zeichen muss die Klientin ärztlich abgeklärt werden?",
           "options": ["Schmerz vorn am Knie auf Treppen", "Blockieren oder Wegknicken des Knies", "Leichte Steifheit nach dem Sitzen", "Unbehagen in der Hocke"],
           "answer": 1,
           "explanation": "Blockieren und Wegknicken müssen ärztlich abgeklärt werden. Die anderen Antworten gehören zum üblichen Muster dieser Beschwerde."
@@ -98,7 +98,7 @@
             "text": "Das Band dehnt sich kaum. Die Muskeln an der Hüfte sind der Teil, den du verändern kannst."
           },
           "onTheCouch": "Bitte die Klientin, dir ihre übliche Strecke oder Bewegung zu zeigen, und schlage dann eine Änderung vor, die sie bis zur nächsten Sitzung ausprobieren kann.",
-          "simpler": "Fahr das Laufen oder Radfahren zurück, das es auslöst, und kräftige die Hüfte. Das Band selbst dehnt sich kaum, arbeite also an den Muskeln, die daran ziehen. Ein blockierendes oder stark geschwollenes Knie braucht dringend Rat."
+          "simpler": "Reduziere das Laufen oder Radfahren, das es auslöst, und kräftige die Hüfte. Das Band selbst dehnt sich kaum, arbeite also an den Muskeln, die daran ziehen. Ein blockierendes oder stark geschwollenes Knie braucht dringend Rat."
         }
       ],
       "questions": [
@@ -153,7 +153,7 @@
         },
         {
           "id": "m26-l3-care",
-          "heading": "Versorgung und Verweis",
+          "heading": "Versorgung und Weiterverweisung",
           "paragraphs": [
             "Gepolsterte Schuhe mit guter Gewölbestütze, weniger Stehen und regelmäßige Dehnungen für Wade und Fußsohle sind der übliche Anfang. In einer kleinen Studie brachte langsames Wadenheben mit einem Handtuch unter den Zehen nach drei Monaten bessere Ergebnisse als Dehnen, nach einem Jahr waren beide Gruppen aber ähnlich.",
             "Rate zur Hausärztin oder zum Hausarzt, wenn der Schmerz stark ist, zunimmt oder nach zwei Wochen Selbstpflege nicht besser ist. Auch Kribbeln oder Gefühlsverlust im Fuß gehört zur Hausärztin oder zum Hausarzt, ebenso jeder Fußschmerz bei einer Klientin mit Diabetes."
@@ -207,7 +207,7 @@
           "heading": "Das Sprunggelenk als Scharnier",
           "paragraphs": [
             "Das Sprunggelenk ist ein Scharniergelenk, es bewegt den Fuß also nur nach oben und unten. Das Kippen des Fußes nach innen und außen geschieht in den Gelenken direkt darunter. Bänder auf beiden Seiten halten das Sprunggelenk stabil.",
-            "Etwa neun von zehn Verstauchungen des Sprunggelenks passieren, wenn der Fuß nach innen umknickt und die äußeren Bänder überdehnt, vor allem das **Ligamentum talofibulare anterius** und das **Ligamentum calcaneofibulare**. Modul 17 behandelt das umgeknickte Sprunggelenk ausführlich, diese Lektion ergänzt, wie man es prüft."
+            "Etwa neun von zehn Verstauchungen des Sprunggelenks passieren, wenn der Fuß nach innen umknickt und die äußeren Bänder überdehnt, vor allem das **Ligamentum fibulotalare anterius** und das **Ligamentum calcaneofibulare**. Modul 17 behandelt das umgeknickte Sprunggelenk ausführlich, diese Lektion ergänzt, wie man es prüft."
           ],
           "picture": "Ein Türscharnier mit einem lockeren Stift auf einer Seite. Drückt man falsch, gibt die lockere Seite nach.",
           "memoryAid": {
@@ -219,7 +219,7 @@
         },
         {
           "id": "m26-l4-check",
-          "heading": "Ein einfacher Check und Verweis",
+          "heading": "Ein einfacher Check und Weiterverweisung",
           "paragraphs": [
             "Vergleiche beide Sprunggelenke auf Schwellung, Bluterguss und Druckempfindlichkeit und beobachte, wie die Klientin geht. Bei einer Verstauchung sitzt die Druckempfindlichkeit oft direkt über den verletzten Bändern. Druckschmerz auf dem Knochen ist ein Grund, auf einen Bruch zu prüfen.",
             "Schick die Klientin in die Notaufnahme oder wähle den örtlichen Notruf bei einem Knacken im Moment der Verletzung, veränderter Form, Taubheit oder Kribbeln oder blauer, grauer oder kalter Haut. Wenn sie den Fuß nicht belasten kann, wende dich an die örtliche Gesundheitsberatung ohne Notfall oder die Hausarztpraxis. Massiere in den ersten ein bis zwei Tagen nicht, weil das die Schwellung verstärken kann."
@@ -244,7 +244,7 @@
         {
           "id": "m26-q4-2",
           "prompt": "Eine Klientin kann das Sprunggelenk gar nicht belasten und hat eine sichtbare Fehlstellung. Was tust du?",
-          "options": ["Sanft massieren", "Zur dringenden ärztlichen Abklärung verweisen", "Weglaufen lassen", "Fest wickeln und abwarten"],
+          "options": ["Sanft massieren", "Zur dringenden ärztlichen Abklärung verweisen", "Einfach weitergehen, bis es nachlässt", "Fest wickeln und abwarten"],
           "answer": 1,
           "explanation": "Nicht belasten können und eine Fehlstellung sprechen für einen möglichen Bruch, also verweise dringend. Die anderen Möglichkeiten können schaden."
         },

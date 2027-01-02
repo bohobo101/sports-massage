@@ -43,10 +43,10 @@
             "Anulus fibrosus",
             "Nucleus pulposus",
             "Wirbelkanal",
-            "Gelenkinnenhaut"
+            "Synovialmembran"
           ],
           "answer": 1,
-          "explanation": "Der Nucleus pulposus ist der weiche Kern. Der Anulus fibrosus ist der feste äußere Ring, und die Gelenkinnenhaut gehört zu Gelenken, nicht zu Bandscheiben."
+          "explanation": "Der Nucleus pulposus ist der weiche Kern. Der Anulus fibrosus ist der feste äußere Ring, und die Synovialmembran gehört zu Gelenken, nicht zu Bandscheiben."
         },
         {
           "id": "m24-q1-2",
@@ -174,13 +174,13 @@
     },
     {
       "id": "m24-l3-lower-cross",
-      "title": "Unteres Kreuzmuster und das Becken",
+      "title": "Unteres gekreuztes Muster und das Becken",
       "sections": [
         {
           "id": "m24-l3-pattern",
           "heading": "Das Muster, nicht ein einzelner Muskel",
           "paragraphs": [
-            "Das **untere Kreuzmuster** ist eine Theorie des Arztes Vladimir Janda. Sie besagt, dass Hüftbeuger und Strecker des unteren Rückens eher verkürzt und fest sind, während die tiefen Bauch- und die Gesäßmuskeln eher schwach sind.",
+            "Das **untere gekreuzte Muster** ist eine Theorie des Arztes Vladimir Janda. Sie besagt, dass Hüftbeuger und Strecker des unteren Rückens eher verkürzt und fest sind, während die tiefen Bauch- und die Gesäßmuskeln eher schwach sind.",
             "Es ist ein Muster, nach dem du Ausschau hältst, keine Diagnose. Es gibt keine anerkannten Tests, die es bestätigen, und viele Menschen mit dieser Haltung haben keine Schmerzen, beurteile es also zusammen mit den Beschwerden und Bewegungen der Klientin."
           ],
           "picture": "Ein großer Buchstabe X über jemanden gezeichnet, der seitlich steht. Eine Linie verbindet die beiden festen Bereiche, die andere die beiden schwachen.",
@@ -189,18 +189,18 @@
             "text": "Feste Linie: Hüftbeuger zum unteren Rücken. Schwache Linie: Bauch zum Gesäß. Sie kreuzen sich am Becken."
           },
           "onTheCouch": "Siehst du ein nach vorn gekipptes Becken und eine tiefe Kurve im unteren Rücken, notiere es. Schau dir dann an, wie sich die Klientin bewegt, bevor du entscheidest, dass es eine Rolle spielt.",
-          "simpler": "Das untere Kreuzmuster ist eine häufige Kombination aus festen und schwachen Muskeln rund um Hüften und unteren Rücken. Vorderseite der Hüfte und unterer Rücken sind eher fest, tiefer Bauch und Gesäß eher schwach."
+          "simpler": "Das untere gekreuzte Muster ist eine häufige Kombination aus festen und schwachen Muskeln rund um Hüften und unteren Rücken. Vorderseite der Hüfte und unterer Rücken sind eher fest, tiefer Bauch und Gesäß eher schwach."
         },
         {
           "id": "m24-l3-pelvis",
           "heading": "Was das Becken mit dem Rücken zu tun hat",
           "paragraphs": [
-            "Das Becken verbindet die Wirbelsäule mit den Beinen. In Jandas Theorie kippen die festen und schwachen Muskeln die Vorderseite des Beckens nach unten, was man **anteriore Beckenkippung** nennt. Dann wölbt sich der untere Rücken stärker nach innen, was man verstärkte **Lendenlordose** nennt.",
+            "Das Becken verbindet die Wirbelsäule mit den Beinen. In Jandas Theorie kippen die festen und schwachen Muskeln die Vorderseite des Beckens nach unten, was man **Beckenvorkippung** nennt. Dann wölbt sich der untere Rücken stärker nach innen, was man verstärkte **Lendenlordose** nennt.",
             "Dass das Schmerzen verursacht, ist nicht belegt. Behandle es als einen möglichen Teil des Gesamtbildes und achte darauf, Klientinnen nicht zu sagen, ihre Haltung sei falsch oder geschädigt."
           ],
           "picture": "Eine Schüssel Suppe, an den Hüften gehalten. Kippt die Vorderseite der Schüssel nach unten, läuft die Suppe über deine Zehen, und dein unterer Rücken wölbt sich.",
           "memoryAid": {
-            "title": "Schüssel kippt, Rücken hohlt sich",
+            "title": "Schüssel kippt, Rücken wird hohl",
             "text": "Die Vorderseite des Beckens kippt nach unten, und die Kurve im unteren Rücken wird tiefer."
           },
           "onTheCouch": "Bitte die Klientin, seitlich zu stehen, damit du Becken und unteren Rücken zusammen siehst. Beschreibe, was du siehst, in einfachen, freundlichen Worten.",
@@ -210,7 +210,7 @@
       "questions": [
         {
           "id": "m24-q3-1",
-          "prompt": "Welche Muskeln sind beim unteren Kreuzmuster eher verkürzt und fest?",
+          "prompt": "Welche Muskeln sind beim unteren gekreuzten Muster eher verkürzt und fest?",
           "options": [
             "Tiefe Bauchmuskeln und Gesäßmuskeln",
             "Hüftbeuger und Strecker des unteren Rückens",
@@ -234,7 +234,7 @@
         },
         {
           "id": "m24-q3-3",
-          "prompt": "Ist das untere Kreuzmuster eine Diagnose?",
+          "prompt": "Ist das untere gekreuzte Muster eine Diagnose?",
           "options": [
             "Ja, immer",
             "Nein, es ist ein Muster, nach dem man zusammen mit den Beschwerden Ausschau hält",
@@ -251,7 +251,7 @@
             "Ihr sagen, ihre Haltung schade dem Rücken",
             "Es notieren und nicht als Fehler behandeln",
             "Sie dringend weiterverweisen",
-            "Ein unteres Kreuzsyndrom diagnostizieren"
+            "Ein unteres gekreuztes Syndrom diagnostizieren"
           ],
           "answer": 1,
           "explanation": "Viele Menschen stehen so ohne Schmerzen, notiere es also und mach weiter. Es Schaden zu nennen ist falsch und könnte sie beunruhigen, und das Muster ist keine Diagnose."
@@ -316,7 +316,7 @@
             "Sie bitten, sich zu dehnen"
           ],
           "answer": 1,
-          "explanation": "Das sind Notfallzeichen einer Nervenquetschung, die jetzt im Krankenhaus versorgt werden muss. Massage, Dehnen oder Abwarten könnten bleibende Nervenschäden kosten."
+          "explanation": "Das sind Notfallzeichen einer Nervenquetschung, die jetzt im Krankenhaus versorgt werden muss. Massage, Dehnen oder Abwarten könnten zu bleibenden Nervenschäden führen."
         },
         {
           "id": "m24-q4-3",

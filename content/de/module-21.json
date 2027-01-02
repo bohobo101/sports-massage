@@ -155,10 +155,10 @@
           "id": "m21-q2-3",
           "prompt": "Warum ist ein Verdacht auf TVT eine totale Kontraindikation?",
           "options": [
-            "Er macht die Haut kitzlig",
+            "Sie macht die Haut kitzlig",
             "Massage könnte das Gerinnsel lösen, das dann in die Lunge wandern könnte",
-            "Er ist ansteckend",
-            "Er betrifft nur die Arme"
+            "Sie ist ansteckend",
+            "Sie betrifft nur die Arme"
           ],
           "answer": 1,
           "explanation": "Nicht am Rohr rütteln: Ein gelöstes Gerinnsel könnte eine Lungenembolie verursachen. Eine TVT ist weder ansteckend noch kitzlig, und sie betrifft meist das Bein."
@@ -290,7 +290,7 @@
           "id": "m21-l4-shoulder",
           "heading": "Fall: die Schulter einer Schwimmerin",
           "paragraphs": [
-            "Priya, 34, schwimmt viermal pro Woche im Verein. Seit zwei Monaten hat sich ein Schmerz außen an ihrer rechten Schulter eingeschlichen. Er tut weh, wenn sie den Arm seitlich hebt, auf halbem Weg, und wenn sie über den Kopf greift. Es gab weder Sturz noch Verletzung.",
+            "Priya, 34, schwimmt viermal pro Woche im Verein. Im Laufe von zwei Monaten hat sich ein Schmerz außen an ihrer rechten Schulter eingeschlichen. Er tut weh, wenn sie den Arm seitlich hebt, auf halbem Weg, und wenn sie über den Kopf greift. Es gab weder Sturz noch Verletzung.",
             "Zuerst die Warnzeichen. Die Schulter ist weder heiß noch geschwollen, Priya hat kein Fieber, weder Nachtschweiß noch Gewichtsverlust und weder Brustschmerzen noch Atemnot. Sie kann den Arm noch heben. Schulterschmerzen können vom Herzen oder Nacken kommen, deshalb zählen diese Fragen.",
             "Was passt? Ein Schmerz, der sich bei einer Überkopfsportlerin langsam aufbaut, mit einem **schmerzhaften Bogen** auf halbem Weg beim seitlichen Anheben, macht ein Problem der **Rotatorenmanschette** wahrscheinlicher (Modul 12). Heute nennt man das oft **Rotatorenmanschetten-bezogenen Schulterschmerz**. Belege, dass die Sehne „eingeklemmt“ wird, fehlen, also versprich nicht, eine eingeklemmte Sehne zu befreien.",
             "Plan: Die Hauptbehandlung ist Training, also verweise Priya an die Physiotherapie zur Kräftigung der Rotatorenmanschette und der Muskeln rund ums Schulterblatt. Massage kann diesen Plan unterstützen, zum Beispiel am oberen Rücken und an den Schultermuskeln, soweit es angenehm ist. Vereinbare ein SMART-Ziel, etwa ihre gewohnten Bahnen ohne Schmerzen zu schwimmen."

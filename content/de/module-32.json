@@ -91,7 +91,7 @@
     },
     {
       "id": "m32-l2-upper-back",
-      "title": "Rund, verdreht und gekreuzt: Kyphose, Skoliose und oberes Kreuzsyndrom",
+      "title": "Rund, verdreht und gekreuzt: Kyphose, Skoliose und oberes gekreuztes Syndrom",
       "sections": [
         {
           "id": "m32-l2-kyphosis",
@@ -127,9 +127,9 @@
         },
         {
           "id": "m32-l2-upper",
-          "heading": "Oberes Kreuzsyndrom: die Schreibtischhaltung",
+          "heading": "Oberes gekreuztes Syndrom: die Schreibtischhaltung",
           "paragraphs": [
-            "Das **obere Kreuzsyndrom** (Upper Crossed Syndrome) beschreibt drei Dinge zusammen: Der Kopf schiebt sich nach vorn, die Schultern runden sich, und die Kurve im oberen Rücken nimmt zu. Das Kreuz entsteht, wenn man eine Linie durch die tendenziell verkürzten Muskeln zieht und eine zweite durch die tendenziell verlängerten.",
+            "Das **obere gekreuzte Syndrom** (Upper Crossed Syndrome) beschreibt drei Dinge zusammen: Der Kopf schiebt sich nach vorn, die Schultern runden sich, und die Kurve im oberen Rücken nimmt zu. Das Kreuz entsteht, wenn man eine Linie durch die tendenziell verkürzten Muskeln zieht und eine zweite durch die tendenziell verlängerten.",
             "Bei dieser Haltung sind Brustmuskeln, Musculi suboccipitales, Musculus sternocleidomastoideus und Skalenusmuskeln tendenziell verkürzt. Musculi rhomboidei, vorderer Sägemuskel sowie mittlerer und unterer Trapezmuskel sind tendenziell verlängert.",
             "Jetzt der ehrliche Teil. Eine Übersichtsarbeit zu korrigierenden Übungen fand, dass sich die Haltung deutlich verbesserte, Schmerz und Funktion aber nicht verlässlich. Nutze das Muster also zur Planung deiner Arbeit und beurteile den Erfolg danach, wie sich die Klientin fühlt und bewegt."
           ],
@@ -139,7 +139,7 @@
             "text": "Die Brustvorderseite ist kurz und fest. Die Muskeln zwischen den Schulterblättern sind lang und müde."
           },
           "onTheCouch": "Arbeite an Brust und Nackenrückseite ebenso wie an der schmerzenden Stelle zwischen den Schulterblättern. Ergänze eine Bewegung, die der Klientin Freude macht, und prüfe erneut die Bewegung, die ihr wichtig ist.",
-          "simpler": "Das obere Kreuzsyndrom ist die Schreibtischhaltung: Kopf nach vorn, Schultern rund, oberer Rücken gekrümmt. Die Brust ist oft verkürzt und der obere Rücken oft gedehnt."
+          "simpler": "Das obere gekreuzte Syndrom ist die Schreibtischhaltung: Kopf nach vorn, Schultern rund, oberer Rücken gekrümmt. Die Brust ist oft verkürzt und der obere Rücken oft gedehnt."
         }
       ],
       "questions": [
@@ -165,11 +165,11 @@
             "Rippen oder eine Schulter stehen auf einer Seite hervor"
           ],
           "answer": 3,
-          "explanation": "Skoliose ist eine seitliche Kurve mit Drehung, daher sieht eine Seite anders aus als die andere. Eine gleichmäßige Rundung beider Schultern passt eher zum oberen Kreuzsyndrom oder zur Kyphose."
+          "explanation": "Skoliose ist eine seitliche Kurve mit Drehung, daher sieht eine Seite anders aus als die andere. Eine gleichmäßige Rundung beider Schultern passt eher zum oberen gekreuzten Syndrom oder zur Kyphose."
         },
         {
           "id": "m32-q2-3",
-          "prompt": "Welche Muskeln sind beim oberen Kreuzsyndrom tendenziell verkürzt?",
+          "prompt": "Welche Muskeln sind beim oberen gekreuzten Syndrom tendenziell verkürzt?",
           "options": [
             "Brustmuskeln und Musculi suboccipitales",
             "Musculi rhomboidei und unterer Trapezmuskel",
@@ -181,7 +181,7 @@
         },
         {
           "id": "m32-q2-4",
-          "prompt": "Was sagt die Evidenz zu korrigierenden Übungen beim oberen Kreuzsyndrom?",
+          "prompt": "Was sagt die Evidenz zu korrigierenden Übungen beim oberen gekreuzten Syndrom?",
           "options": [
             "Sie heilen Nackenschmerzen jedes Mal",
             "Sie verschlechtern die Haltung",
@@ -234,8 +234,8 @@
           "heading": "Alltägliche Rückenschmerzen und wann sie nicht alltäglich sind",
           "paragraphs": [
             "Rückenschmerzen sind sehr häufig und bessern sich meist innerhalb weniger Wochen. Oft gibt es keine einzelne klare Ursache. Die Behandlung im NHS kann Bewegung und **manuelle Therapie** umfassen, bei der eine ausgebildete Person Muskeln und Gelenke massiert und bewegt.",
-            "Rate zur Hausarztpraxis, wenn sich der Schmerz nach einigen Wochen nicht gebessert hat, nachts oder nach Ruhe schlimmer ist, von zwischen den Schulterblättern kommt, mit einer Formveränderung oder unerklärtem Gewichtsverlust einhergeht oder beim Husten oder Niesen stärker wird.",
-            "Schicke die Person noch am selben Tag dringend zu Hilfe, wenn sie dabei Fieber hat oder sich krank fühlt. Bei Schwäche, Kribbeln oder Taubheit in beiden Beinen, Gefühlsverlust im Bereich der Genitalien oder des Afters, neuen Veränderungen von Blase oder Darm, Brustschmerz oder Schmerz nach einem schweren Unfall den örtlichen Notruf wählen oder in die Notaufnahme gehen."
+            "Rate zur Hausarztpraxis, wenn sich der Schmerz nach einigen Wochen nicht gebessert hat, nachts oder nach Ruhe schlimmer ist, zwischen den Schulterblättern sitzt, mit einer Formveränderung oder unerklärtem Gewichtsverlust einhergeht oder beim Husten oder Niesen stärker wird.",
+            "Sorge dafür, dass die Person noch am selben Tag dringend Hilfe bekommt, wenn sie dabei Fieber hat oder sich krank fühlt. Bei Schwäche, Kribbeln oder Taubheit in beiden Beinen, Gefühlsverlust im Bereich der Genitalien oder des Afters, neuen Veränderungen von Blase oder Darm, Brustschmerz oder Schmerz nach einem schweren Unfall den örtlichen Notruf wählen oder in die Notaufnahme gehen."
           ],
           "picture": "Eine Ampel. Grün ist ein gewöhnlicher Schmerz, der nachlässt. Gelb ist die Hausarztpraxis. Rot ist beide Beine, Sattelbereich taub, Blase oder Darm.",
           "memoryAid": {
@@ -410,7 +410,7 @@
           "heading": "Hernie oder „Sportlerleiste“?",
           "paragraphs": [
             "Bei einer echten **Hernie** drückt sich ein Teil eines Organs, etwa des Darms, durch eine Schwachstelle in der Muskelwand. Eine **Leistenhernie** zeigt sich in der Leiste und eine **Schenkelhernie** oben am Oberschenkel nahe der Leiste. Es kann eine Beule geben, die beim Husten größer und im Liegen kleiner wird, mit einem schweren, ziehenden Gefühl.",
-            "Wer glaubt, eine Hernie zu haben, sollte zur Hausarztpraxis gehen. Treten Schmerzen mit geschwollenem Bauch, Erbrechen, Verstopfung oder hohem Fieber auf, ist dringend Hilfe nötig.",
+            "Wer glaubt, eine Hernie zu haben, sollte zur Hausarztpraxis gehen. Treten Schmerzen mit geschwollenem Bauch, Erbrechen, Verstopfung oder Fieber auf, ist dringend Hilfe nötig.",
             "Eine **Sportlerleiste** ist keine echte Hernie. Sie ist eine Zerrung oder ein Riss im Weichgewebe des Unterbauchs oder der Leiste, durch heftiges Drehen oder Richtungswechsel. Es gibt keine Vorwölbung. Sie bessert sich in Ruhe, kehrt beim Sport zurück und schmerzt bei einem Sit-up gegen Widerstand. Dein Kurs nennt sie auch Fußballerhernie oder Gilmore’s Groin."
           ],
           "picture": "Ein Fahrradschlauch, der sich durch einen Riss im Reifen wölbt, ist eine echte Hernie. Ein ausgefranster Reifen ohne Wölbung ist eine Sportlerleiste.",

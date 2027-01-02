@@ -32,7 +32,7 @@
             "**Hautreaktion**: aufhören, das Produkt abwischen, die Haut mit einem feuchten Tuch kühlen und sagen, was drin war.",
             "**Schwellung von Gesicht oder Zunge oder Atemnot**: sofort den örtlichen Notruf wählen.",
             "**Ohnmacht oder Schwindel**: flach hinlegen mit hochgelagerten Beinen (bei Schwangeren auf die Seite), ein Fenster öffnen und Zeit geben. Kommt die Person nicht innerhalb einer Minute zu sich, wähle den örtlichen Notruf.",
-            "**Stechender Schmerz, Kribbeln oder Taubheit**: aufhören, Abstand nehmen und mehr herausfinden, bevor du weitermachst.",
+            "**Stechender Schmerz, Kribbeln oder Taubheit**: aufhören, von der Stelle weggehen und mehr herausfinden, bevor du weitermachst.",
             "**Eine übersehene Kontraindikation**: aufhören, ruhig erklären und auf die passende Hilfe verweisen.",
             "Schreib auf, was passiert ist, wann und was du getan hast."
           ],
@@ -132,8 +132,8 @@
             "title": "Mild und abklingend: gut. Stark oder zunehmend: anrufen",
             "text": "Der Test für jede Nachwirkung."
           },
-          "onTheCouch": "Sag: „Vielleicht fühlst du dich morgen etwas wund oder müde. Wenn etwas schlimmer wird oder dich beunruhigt, ruf mich an oder die örtliche Gesundheitsberatung ohne Notfall oder die Hausarztpraxis.“",
-          "simpler": "Müde oder etwas wund zu sein ist häufig und geht vorbei. Zunehmende Schmerzen sind kein gutes Zeichen. Lass es abklären."
+          "onTheCouch": "Sag: „Vielleicht hast du morgen leichten Muskelkater oder bist müde. Wenn etwas schlimmer wird oder dich beunruhigt, ruf mich an oder die örtliche Gesundheitsberatung ohne Notfall oder die Hausarztpraxis.“",
+          "simpler": "Müde zu sein oder leichten Muskelkater zu haben ist häufig und geht vorbei. Zunehmende Schmerzen sind kein gutes Zeichen. Lass es abklären."
         }
       ],
       "questions": [
@@ -143,7 +143,7 @@
           "options": [
             "Am Abend schläfrig sein",
             "Am nächsten Tag eine geschwollene, schmerzende Wade",
-            "Am nächsten Morgen leicht wunde Schultern",
+            "Am nächsten Morgen leichter Muskelkater in den Schultern",
             "Durst haben"
           ],
           "answer": 1,
@@ -541,7 +541,7 @@
             "Achte auch auf deine **persönliche Entwicklung**, etwa Selbstvertrauen, Zeitmanagement und Erholung.",
             "Eine Studie mit erfahrenen Therapeutinnen nannte „wertvolles Lernen suchen“ neben guten Beziehungen zu Klientinnen, Geschäftssinn und einem starken Netzwerk."
           ],
-          "picture": "Ein Küchenmesser schärfen. Wenig und oft hält es sicher und brauchbar.",
+          "picture": "Ein Küchenmesser schärfen. Wenig, aber oft hält es sicher und brauchbar.",
           "memoryAid": {
             "title": "Planen, machen, notieren, nutzen",
             "text": "CPD, die man nicht nutzt, ist nur ein Zertifikat."

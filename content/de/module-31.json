@@ -109,7 +109,7 @@
           "id": "m31-l2-care",
           "heading": "Versorgung und wann weiterverweisen",
           "paragraphs": [
-            "Laut dem Merkblatt wird nicht operiert. Dazu gehören, schmerzauslösende Tätigkeiten zu meiden, entzündungshemmende und einfache Schmerzmittel, Eis und Physiotherapie mit Dehnen. In manchen Fällen werden zur Ruhigstellung Gehstützen oder ein Gehgips eingesetzt.",
+            "Laut dem Merkblatt wird nicht operiert. Zur Behandlung gehören, schmerzauslösende Tätigkeiten zu meiden, entzündungshemmende und einfache Schmerzmittel, Eis und Physiotherapie mit Dehnen. In manchen Fällen werden zur Ruhigstellung Gehstützen oder ein Gehgips eingesetzt.",
             "Oft bleibt eine Beule, nachdem sich die Erkrankung beruhigt hat, und sie beeinträchtigt die Kniefunktion selten."
           ],
           "picture": "Ein Knie am Ruhetag, das der Wachstumsfuge Zeit gibt, sich zu beruhigen.",
@@ -156,7 +156,7 @@
             "Ignorieren, bis es weg ist"
           ],
           "answer": 1,
-          "explanation": "Behandelt wird ohne Operation: Auslösende Tätigkeiten einschränken, Schmerzmittel, Eis und Physiotherapie."
+          "explanation": "Behandelt wird ohne Operation: auslösende Tätigkeiten einschränken, Schmerzmittel, Eis und Physiotherapie."
         },
         {
           "id": "m31-q2-4",

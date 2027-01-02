@@ -8,7 +8,7 @@
           "id": "m27-l1-what",
           "heading": "Was ein Triggerpunkt ist",
           "paragraphs": [
-            "Ein **Triggerpunkt** wird als kleine, sehr druckempfindliche Stelle in einem straffen Muskelstrang beschrieben. Druck darauf kann dort wehtun und manchmal auch anderswo, was man **übertragenen Schmerz** nennt.",
+            "Ein **Triggerpunkt** wird als kleine, sehr druckempfindliche Stelle in einem Hartspannstrang des Muskels beschrieben. Druck darauf kann dort wehtun und manchmal auch anderswo, was man **übertragenen Schmerz** nennt.",
             "Die Druckempfindlichkeit ist echt, aber die Erklärung ist umstritten. Eine Übersichtsarbeit von 2015 hielt die Triggerpunkt-Theorie für widerlegt, auch wenn der Schmerz, den Menschen spüren, nicht widerlegt ist. Eine Übersicht über Tastuntersuchungen ergab außerdem, dass Untersuchende oft uneinig sind, wo die Punkte liegen."
           ],
           "picture": "Eine straffe Gitarrensaite mit einem Knoten. Zupft man den Knoten, schwingt die ganze Saite, und der Klang reicht weiter als der Knoten.",
@@ -16,7 +16,7 @@
             "title": "Empfindlicher Punkt, ferner Schmerz",
             "text": "Ein Triggerpunkt ist dort empfindlich, wo man drückt, und kann anderswo schmerzen."
           },
-          "onTheCouch": "Drücke sanft und frage dann, ob der Schmerz an Ort und Stelle bleibt oder ausstrahlt und ob es der Schmerz ist, wegen dem die Klientin gekommen ist. Schreib auf, was sie sagt.",
+          "onTheCouch": "Drücke sanft und frage dann, ob der Schmerz an Ort und Stelle bleibt oder ausstrahlt und ob es der Schmerz ist, wegen dessen die Klientin gekommen ist. Schreib auf, was sie sagt.",
           "simpler": "Ein Triggerpunkt ist eine empfindliche Stelle in einem straffen Muskelstrang. Druck darauf kann dort und manchmal anderswo wehtun. Fachleute sind sich über die Ursache uneinig."
         },
         {
@@ -24,7 +24,7 @@
           "heading": "Die Idee sicher anwenden",
           "paragraphs": [
             "Die übliche Methode ist gleichmäßiger Druck, der bis zu einem für die Klientin erträglichen Maß gesteigert und gehalten wird, bis der Schmerz nachlässt. Eine Übersicht über 15 Studien ergab, dass dies Nackenschmerzen kurzfristig verringern kann. Über dauerhafte Ergebnisse lässt sich weniger sagen.",
-            "Übertragener Schmerz ist zu erwarten, also warne die Klientin. Hör auf, wenn der Schmerz scharf oder zu stark ist oder wenn Taubheit oder Kribbeln auftritt. Drücke nie über einem vermuteten Bruch oder Blutgerinnsel. Schmerz und Schwellung in einer Wade oder einem Oberschenkel brauchen dringend ärztlichen Rat, keine Massage."
+            "Übertragener Schmerz ist zu erwarten, also warne die Klientin. Hör auf, wenn der Schmerz stechend oder zu stark ist oder wenn Taubheit oder Kribbeln auftritt. Drücke nie über einem vermuteten Bruch oder Blutgerinnsel. Schmerz und Schwellung in einer Wade oder einem Oberschenkel brauchen dringend ärztlichen Rat, keine Massage."
           ],
           "picture": "Einen Dimmer drehen, nicht anknipsen. Langsam steigern, halten und das Licht nachlassen lassen.",
           "memoryAid": {
@@ -32,7 +32,7 @@
             "text": "Steigere den Druck langsam, halte ihn und warte, bis der Schmerz nachlässt."
           },
           "onTheCouch": "Vereinbare vor dem Beginn ein Stoppwort oder Handzeichen, damit die Klientin dich jederzeit anhalten kann.",
-          "simpler": "Drücke langsam und halte, bis der Schmerz nachlässt. Er kann anderswo spürbar sein, also warne die Klientin. Hör auf, wenn er scharf oder zu stark ist oder wenn Taubheit oder Kribbeln auftritt."
+          "simpler": "Drücke langsam und halte, bis der Schmerz nachlässt. Er kann anderswo spürbar sein, also warne die Klientin. Hör auf, wenn er stechend oder zu stark ist oder wenn Taubheit oder Kribbeln auftritt."
         }
       ],
       "questions": [
@@ -53,9 +53,9 @@
         {
           "id": "m27-q1-3",
           "prompt": "Wann solltest du den Druck auf den Triggerpunkt beenden?",
-          "options": ["Wenn die Klientin langsam atmet", "Bei Taubheit, Kribbeln oder scharfem Schmerz", "Wenn in der Nähe ein dumpfes Ziehen zu spüren ist", "Wenn die Klientin eine Frage stellt"],
+          "options": ["Wenn die Klientin langsam atmet", "Bei Taubheit, Kribbeln oder stechendem Schmerz", "Wenn in der Nähe ein dumpfes Ziehen zu spüren ist", "Wenn die Klientin eine Frage stellt"],
           "answer": 1,
-          "explanation": "Taubheit, Kribbeln oder scharfer Schmerz heißt aufhören. Ein dumpfes Ziehen in der Nähe kann normaler übertragener Schmerz sein, also warne die Klientin davor und prüfe, ob es erträglich ist."
+          "explanation": "Taubheit, Kribbeln oder stechender Schmerz heißt aufhören. Ein dumpfes Ziehen in der Nähe kann normaler übertragener Schmerz sein, also warne die Klientin davor und prüfe, ob es erträglich ist."
         },
         {
           "id": "m27-q1-4",
@@ -97,7 +97,7 @@
             "title": "Finde die angenehme Stelle",
             "text": "Die angenehme Stelle ist dort, wo sich die Empfindlichkeit legt."
           },
-          "onTheCouch": "Bitte die Klientin, den empfindlichen Punkt vorher, währenddessen und nachher von zehn zu bewerten. Sag ehrlich, dass es manchen Menschen hilft und die Forschung noch dünn ist.",
+          "onTheCouch": "Bitte die Klientin, den empfindlichen Punkt vorher, währenddessen und nachher auf einer Skala von null bis zehn zu bewerten. Sag ehrlich, dass es manchen Menschen hilft und die Forschung noch dünn ist.",
           "simpler": "Das ist eine sanfte Methode, die eine wunde Stelle vielleicht lindert, aber die Forschung ist schwach. Hör auf, wenn die Position neuen Schmerz, Taubheit, Kribbeln oder Schwindel auslöst."
         }
       ],
@@ -221,7 +221,7 @@
           "id": "m27-l4-use",
           "heading": "Was die Evidenz sagt und was man prüft",
           "paragraphs": [
-            "Die Forschung ist klein. In einer Studie zu lang anhaltenden Kreuzschmerzen halfen Bindegewebsmassage und klassische Massage etwa gleich viel. In einer Studie mit 40 Personen mit Migräne half die Bindegewebsmassage mehr gegen Nackenschmerz und Einschränkung, die manuelle Lymphdrainage mehr bei Schmerzlinderung und Wohlbefinden.",
+            "Die Studien sind klein. In einer Studie zu lang anhaltenden Kreuzschmerzen halfen Bindegewebsmassage und klassische Massage etwa gleich viel. In einer Studie mit 40 Personen mit Migräne half die Bindegewebsmassage mehr gegen Nackenschmerz und Einschränkung, die manuelle Lymphdrainage mehr bei Schmerzlinderung und Wohlbefinden.",
             "Prüfe zuerst die Haut auf Schnitte, Ausschläge, Infektionen oder alles, was du nicht erkennst. Behandle nicht über problematischer Haut oder wenn die Klientin Fieber oder einen vermuteten Bruch hat."
           ],
           "picture": "Zwei verschiedene Busse, die an derselben Haltestelle ankommen. Bei Rückenschmerzen schnitten Bindegewebsmassage und klassische Massage etwa gleich gut ab.",

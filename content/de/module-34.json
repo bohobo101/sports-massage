@@ -4,7 +4,7 @@
 "Zwei Bänder kreuzen sich wie ein X im Knie. Das **vordere Kreuzband** (VKB) verhindert, dass das Schienbein unter dem Oberschenkel nach vorn rutscht, und kontrolliert die Drehung. Das **hintere Kreuzband** (HKB) verhindert, dass das Schienbein nach hinten rutscht. Das HKB ist stärker und wird viel seltener verletzt.",
 "Die meisten Verletzungen des vorderen Kreuzbands passieren, ohne dass jemand die Person berührt. Sie dreht sich, wechselt die Richtung oder landet nach einem Sprung mit fast gestrecktem Bein. Es kann einen Knall geben, Schwellung innerhalb eines Tages und ein Knie, das wegknickt.",
 "Verletzungen des hinteren Kreuzbands brauchen meist große Kraft, etwa wenn ein gebeugtes Knie gegen das Armaturenbrett eines Autos schlägt oder man auf ein gebeugtes Knie stürzt. Das gebeugte Knie kann so aussehen, als sei das Schienbein nach hinten gesackt."],
-"memoryAid":{"title":"VKB landet, HKB Armaturenbrett","text":"Landen und Drehen für das vordere Kreuzband. Ein Schlag auf das gebeugte Schienbein für das hintere."},
+"memoryAid":{"title":"VKB landet, HKB Armaturenbrett","text":"Landen und Drehen für das vordere Kreuzband. Ein Schlag auf das Schienbein bei gebeugtem Knie für das hintere."},
 "onTheCouch":"Ein Knall, schnelle Schwellung und Wegknicken bedeuten: vor jeder Massage verweisen. Nach Diagnose oder Operation folge dem Plan der Physiotherapie und hilf bei Spannung in Oberschenkel und Wade nur, wenn sie zustimmt.",
 "simpler":"Zwei Bänder kreuzen sich im Knie. Das vordere reißt oft bei Drehung oder Landung. Das hintere braucht einen harten Schlag. Ein geschwollenes Knie, das wegknickt, muss untersucht werden.",
 "picture":"Zwei gekreuzte Sicherheitsgurte im Knie. Der vordere verhindert, dass du nach vorn fliegst, der hintere, dass du zurückrutschst."},
@@ -28,7 +28,7 @@
 "Zeichen sind Schmerz am Gelenkspalt, Steifheit, Hängenbleiben oder **Blockierung**, Wegknicken und die Unfähigkeit, ganz zu beugen oder zu strecken. Das äußere Drittel ist gut durchblutet und kann heilen. Die inneren zwei Drittel sind schlecht versorgt und können es meist nicht."],
 "memoryAid":{"title":"Außen heilt, innen hapert","text":"Das Blut erreicht den Rand, nicht die Mitte."},
 "onTheCouch":"Bei einem frischen Meniskusriss rät der NHS, das Knie nicht zu massieren. Verweise ein blockiertes Knie, eines, das kein Gewicht tragen kann, oder eines, das heiß und geschwollen ist. Später bearbeite Oberschenkel und Wade, nicht den Gelenkspalt.",
-"simpler":"Das Knie hat zwei gummiartige Polster. Eine Drehung kann eines reißen, und das Knie kann hängen oder blockieren. Nicht massieren. Untersuchen lassen.",
+"simpler":"Das Knie hat zwei gummiartige Polster. Bei einer Drehung kann eines reißen, und das Knie kann hängen oder blockieren. Nicht massieren. Untersuchen lassen.",
 "picture":"Eine Gummidichtung in einem Wasserhahn. Ist sie gespalten, klemmt der Hahn, tropft und verkeilt sich."},
 {"id":"m34-l2-loose","heading":"Freie Gelenkkörper","paragraphs":[
 "Ein **freier Gelenkkörper** (Gelenkmaus) ist ein kleines Stück Knorpel, Knochen oder beides, das im Gelenk schwimmt. Er kann von einer Verletzung, von Verschleiß oder manchmal ohne klaren Grund stammen.",
@@ -42,7 +42,7 @@
 {"id":"m34-q2-1","prompt":"Welcher Teil des Meniskus heilt am ehesten?","options":["Die inneren zwei Drittel","Das äußere Drittel","Alles gleich gut","Nichts davon, niemals"],"answer":1,"explanation":"Das äußere Drittel ist gut durchblutet. Die inneren zwei Drittel haben wenig Blut, deshalb können Risse dort meist nicht heilen."},
 {"id":"m34-q2-2","prompt":"Was bedeutet echte Blockierung des Knies?","options":["Das Knie knackt, bewegt sich aber frei","Der Oberschenkel ist nach dem Laufen müde","Die Haut fühlt sich straff an","Etwas hindert das Knie daran, sich über den vollen Umfang zu bewegen"],"answer":3,"explanation":"Ein gerissener Meniskuslappen oder ein freier Gelenkkörper kann sich im Gelenk verklemmen und die Bewegung blockieren. Knacken ohne Schmerz oder Blockieren ist etwas anderes."},
 {"id":"m34-q2-3","prompt":"Was rät der NHS zur Massage bei einem frischen Meniskusriss?","options":["Das Knie nicht massieren","Den Gelenkspalt fest massieren","Wärme und Massage zusammen anwenden","Nur nachts massieren"],"answer":0,"explanation":"Der Selbsthilferat des NHS lautet, das Knie nicht zu massieren und zunächst auch Wärme und Alkohol zu meiden."},
-{"id":"m34-q2-4","prompt":"Das Knie einer Klientin steckt halb gebeugt fest. Was tust du?","options":["Es schnell gerade drücken","Tiefe Friktion an der Kniescheibe anwenden","Es so stützen, wie es ist, und dringend ärztliche Hilfe veranlassen","Sie darauf springen lassen"],"answer":2,"explanation":"Ein blockiertes Knie zu erzwingen kann weiteren Schaden anrichten. Das Bein nicht beugen oder strecken zu können ist ein Grund für einen dringenden Termin oder die örtliche Gesundheitsberatung ohne Notfall oder die Hausarztpraxis."}]},
+{"id":"m34-q2-4","prompt":"Das Knie einer Klientin steckt halb gebeugt fest. Was tust du?","options":["Es schnell gerade drücken","Tiefe Friktion an der Kniescheibe anwenden","Es so stützen, wie es ist, und dringend ärztliche Hilfe veranlassen","Sie darauf springen lassen"],"answer":2,"explanation":"Ein blockiertes Knie gewaltsam zu strecken kann weiteren Schaden anrichten. Das Bein nicht beugen oder strecken zu können ist ein Grund für einen dringenden Termin oder die örtliche Gesundheitsberatung ohne Notfall oder die Hausarztpraxis."}]},
 {"id":"m34-l3-kneecap","title":"Die Vorderseite des Knies: Knorpel, Sehne, Schleimbeutel und Muskelschwund","sections":[
 {"id":"m34-l3-chondro","heading":"Chondromalazie der Patella und der Q-Winkel","paragraphs":[
 "Die **Chondromalazie der Patella** ist die Erweichung und der Abbau des Knorpels unter der Kniescheibe. Knorpel hat keine Nerven, er kann also selbst nicht wehtun. Der Schmerz kommt von der Gelenkinnenhaut und dem Knochen darunter. Oft besteht dumpfer Schmerz vorn beim Treppensteigen, bei Kniebeugen und beim langen Sitzen.",
@@ -57,7 +57,7 @@
 "Belastungsübungen sind die wichtigste Behandlung. In einer Studie ging es den Teilnehmenden am besten mit einem Programm in Stufen: zuerst statisches Halten, dann langsame Bewegungen, dann Sprünge, dann Sport. Der Schmerz wurde auf einem für sie akzeptablen Niveau gehalten."],
 "memoryAid":{"title":"Halten, bewegen, springen, spielen","text":"Die vier Stufen, der Reihe nach."},
 "onTheCouch":"Massage des Quadrizeps kann die Belastung angenehmer machen, ersetzt sie aber nicht. Frag, wohin ein Finger zeigt. Die untere Spitze der Kniescheibe spricht für die Sehne. Eine flache Hand über die ganze Vorderseite spricht für Schmerz im Kniescheibengelenk.",
-"simpler":"Das Springerknie ist eine wunde Sehne direkt unter der Kniescheibe. Sie wird besser, wenn man sie langsam in Stufen mehr belastet.",
+"simpler":"Das Springerknie ist eine schmerzende Sehne direkt unter der Kniescheibe. Sie wird besser, wenn man sie langsam in Stufen mehr belastet.",
 "picture":"Ein Bungeeseil, das für zu viele Sprünge benutzt wurde. Es muss wieder aufgebaut werden, nicht in der Schublade liegen."},
 {"id":"m34-l3-bursa","heading":"Präpatellarbursitis: das Hausmädchenknie","paragraphs":[
 "Zwischen Kniescheibe und Haut liegt ein Schleimbeutel. Viel Knien oder ein Stoß kann ihn anschwellen lassen. Das ist die **Präpatellarbursitis**. Wer in Klempnerei, Dachdeckerei, Bodenlegerei oder Gärtnerei arbeitet, bekommt sie oft.",
@@ -85,7 +85,7 @@
 "Um sie zu unterscheiden, verändere die Kniestellung. Ein gestrecktes Knie belastet den Gastrocnemius. Ein gebeugtes Knie nimmt ihn aus der Dehnung und belastet den Soleus. Der Thompson-Test im Modul zu den Spezialtests prüft, ob die Achillessehne intakt ist."],
 "memoryAid":{"title":"Gestreckt für Gastrocnemius, gebeugt für Soleus","text":"Teste und dehne jeden mit dem Knie in seiner eigenen Stellung."},
 "onTheCouch":"In den ersten Tagen keine Massage. Während der Heilung beginne leicht und entfernt vom Riss und arbeite dich näher heran, wie es angenehm ist. Aber zuerst schließe den nächsten Abschnitt aus, jedes einzelne Mal.",
-"simpler":"Der große Wadenmuskel reißt plötzlich ein. Der tiefe wird langsam wund. Ein gestrecktes Knie testet den großen, ein gebeugtes den tiefen.",
+"simpler":"Der große Wadenmuskel reißt plötzlich ein. Der tiefe fängt langsam an zu schmerzen. Ein gestrecktes Knie testet den großen, ein gebeugtes den tiefen.",
 "picture":"Der Gastrocnemius schreit. Der Soleus murrt."},
 {"id":"m34-l4-three","heading":"Zerrung, TVT oder Kompartmentsyndrom","paragraphs":[
 "Eine **TVT** (tiefe Venenthrombose) ist ein Blutgerinnsel in einer tiefen Vene, meist im Bein. Sie verursacht pochenden Schmerz und Schwellung in einem Bein, Haut, die rot, blau oder dunkler als sonst ist, und geschwollene Venen. Farbveränderungen können auf brauner oder schwarzer Haut schwerer zu sehen sein. Massiere nie eine mögliche TVT, denn ein Gerinnsel kann in die Lunge wandern.",
@@ -94,7 +94,7 @@
 "Stelle vier Fragen. Gab es einen klaren Moment der Verletzung? Ist ein Bein geschwollen? Gab es eine lange Reise, eine Operation, Bettruhe, Schwangerschaft, eine Hormonbehandlung oder Krebs? Tut es nur beim Sport weh?"],
 "memoryAid":{"title":"Knall, Flug, Tempo","text":"Ein Knall spricht für eine Zerrung, ein Flug für ein Gerinnsel und Schmerz bei bestimmtem Tempo oder nach bestimmter Strecke für das Kompartment."},
 "onTheCouch":"Wenn du nicht sicher bist, massiere nicht. Sag: „Ich möchte, dass das ärztlich abgeklärt wird, bevor ich es behandle.“ Schreib auf, was du gesehen und was du geraten hast.",
-"simpler":"Wadenschmerz ist nicht immer ein gezerrter Muskel. Ein geschwollenes, wundes, verfärbtes Bein kann ein Gerinnsel sein. Nie massieren. Hilfe holen.",
+"simpler":"Wadenschmerz ist nicht immer ein gezerrter Muskel. Ein geschwollenes, schmerzendes, verfärbtes Bein kann ein Gerinnsel sein. Nie massieren. Hilfe holen.",
 "picture":"Drei Menschen humpeln in deine Praxis. Eine hat einen Knall gehört, eine kommt von einem langen Flug und eine ist bis zum dritten Kilometer beschwerdefrei."}],
 "questions":[
 {"id":"m34-q4-1","prompt":"Welche Kniestellung belastet den Soleus stärker?","options":["Ganz gestreckt","Gebeugt","Durchgedrückt","Es macht keinen Unterschied"],"answer":1,"explanation":"Das Beugen des Knies nimmt den Gastrocnemius aus der Dehnung, sodass der Soleus mehr Arbeit leistet."},
