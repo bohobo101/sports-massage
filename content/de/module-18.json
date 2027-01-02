@@ -256,12 +256,12 @@
           "prompt": "Eine Klientin mit vermuteter TVT wird zusätzlich atemlos und hat Brustschmerzen. Was rät der NHS?",
           "options": [
             "Einen Hausarzttermin für nächste Woche machen",
-            "den lokalen Notruf anrufen",
+            "Den lokalen Notruf anrufen",
             "Die Wade massieren, um das Gerinnsel zu lösen",
             "Sich ausruhen und abwarten"
           ],
           "answer": 1,
-          "explanation": "den lokalen Notruf anrufen: Das Gerinnsel könnte bis zur Lunge gewandert sein. Ein Termin nächste Woche ist viel zu langsam, Massage könnte alles verschlimmern, und Abwarten ist gefährlich."
+          "explanation": "Den lokalen Notruf anrufen: Das Gerinnsel könnte bis zur Lunge gewandert sein. Ein Termin nächste Woche ist viel zu langsam, Massage könnte alles verschlimmern, und Abwarten ist gefährlich."
         }
       ]
     }
