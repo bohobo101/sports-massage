@@ -1,3 +1,359 @@
 {
-  "lessons": []
+  "lessons": [
+    {
+      "id": "m21-l1-consent",
+      "title": "Einwilligung und Klientenunterlagen",
+      "sections": [
+        {
+          "id": "m21-l1-valid",
+          "heading": "Was eine Einwilligung gültig macht",
+          "paragraphs": [
+            "Bevor du jemanden behandelst, brauchst du die **Einwilligung** der Person. Der NHS nennt drei Dinge, die eine Einwilligung gültig machen.",
+            "**Freiwillig**: Die Entscheidung ist die der Klientin selbst, ohne Druck von dir, Freunden oder Familie. **Informiert**: Sie weiß, was die Behandlung umfasst, einschließlich Nutzen und Risiken. **Einwilligungsfähig**: Sie kann die Informationen verstehen und sie nutzen, um eine Entscheidung zu treffen.",
+            "Eine einwilligungsfähige erwachsene Person darf eine Behandlung ablehnen, und diese Entscheidung muss respektiert werden."
+          ],
+          "picture": "Ein dreibeiniger Hocker mit den Aufschriften Freiwillig, Informiert und Fähig. Nimm ein Bein weg, und der Hocker, also deine Einwilligung, kippt um.",
+          "memoryAid": {
+            "title": "Der FIF-Hocker",
+            "text": "Freiwillig, Informiert, Fähig. Alle drei Beine, sonst kippt die Einwilligung um."
+          },
+          "onTheCouch": "Erkläre, was du vorhast und warum, nenne wahrscheinliche Nachwirkungen und frag vor Beginn: „Ist das in Ordnung?“ Frag noch einmal nach, bevor du an einem neuen Bereich arbeitest, und hör auf, wenn die Klientin dich darum bittet.",
+          "simpler": "Eine Einwilligung ist gültig, wenn sie freiwillig ist (eigene Wahl), informiert (die Person weiß, worum es geht, auch um die Risiken) und die Person einwilligungsfähig ist (sie kann verstehen und entscheiden)."
+        },
+        {
+          "id": "m21-l1-records",
+          "heading": "Sorgsam mit Klientenunterlagen umgehen",
+          "paragraphs": [
+            "Deine Anamnese- und **SOAP**-Notizen enthalten Angaben über die Gesundheit deiner Klientinnen.",
+            "Nach der britischen Datenschutz-Grundverordnung (**UK GDPR**) gehören Gesundheitsdaten zu den „**besonderen Kategorien**“ von Daten, die zusätzlichen Schutz brauchen. Das umfasst mehr als Diagnosen: Alles, was etwas über die Gesundheit einer Person verrät, zählt.",
+            "Bewahre Notizen also sicher auf, erhebe nur, was du brauchst, und sag den Klientinnen klar, wie ihre Daten verwendet werden."
+          ],
+          "picture": "Ein abgeschlossener Aktenschrank mit einem goldenen Aufkleber „besondere Kategorie“ auf der Schublade mit den Klientennotizen.",
+          "memoryAid": {
+            "title": "Gesundheitsnotizen bekommen das goldene Schloss",
+            "text": "Gesundheitsdaten sind besondere Datenkategorien. Sie bekommen das extrastarke Schloss: sicher aufbewahren, nur das Nötige speichern und den Klientinnen sagen, wie sie genutzt werden."
+          },
+          "onTheCouch": "Lass keine Klientenformulare auf dem Empfangstresen liegen und plaudere nicht mit anderen Klientinnen über die Verletzung einer Klientin. Bewahre Notizen sicher auf, ob auf Papier oder digital.",
+          "simpler": "Gesundheitsnotizen von Klientinnen sind nach UK GDPR besondere Datenkategorien. Bewahre sie sicher auf und erhebe nur, was du brauchst."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m21-q1-1",
+          "prompt": "Welche drei Dinge machen laut NHS eine Einwilligung gültig?",
+          "options": [
+            "Unterschrieben, datiert, bezeugt",
+            "Freiwillig, informiert, einwilligungsfähig",
+            "Mündlich, schriftlich, aufgezeichnet",
+            "Schnell, einfach, kostenlos"
+          ],
+          "answer": 1,
+          "explanation": "Der FIF-Hocker: freiwillig, informiert, fähig. Unterschrift und Datum können die Einwilligung dokumentieren, machen sie aber allein nicht gültig. Die anderen Antworten sind nicht die Kriterien des NHS."
+        },
+        {
+          "id": "m21-q1-2",
+          "prompt": "Die Partnerin oder der Partner einer Klientin besteht darauf, dass sie eine Massage bekommt, doch die Klientin wirkt zögerlich. Welcher Teil der Einwilligung ist gefährdet?",
+          "options": [
+            "Informiert",
+            "Freiwillig",
+            "Einwilligungsfähig",
+            "Keiner"
+          ],
+          "answer": 1,
+          "explanation": "Freiwillig: Die Entscheidung muss frei von Druck durch Freunde oder Familie sein. Die Klientin ist vielleicht informiert und einwilligungsfähig, aber Druck schlägt das Bein „freiwillig“ weg."
+        },
+        {
+          "id": "m21-q1-3",
+          "prompt": "Um welche Art von Daten handelt es sich bei Gesundheitsnotizen von Klientinnen nach UK GDPR?",
+          "options": [
+            "Gewöhnliche Daten",
+            "Besondere Datenkategorie",
+            "Öffentliche Daten",
+            "Gar keine Daten"
+          ],
+          "answer": 1,
+          "explanation": "Gesundheitsdaten sind eine besondere Datenkategorie und brauchen zusätzlichen Schutz. Sie sind weder gewöhnlich noch öffentlich, und Notizen über Menschen sind eindeutig Daten."
+        },
+        {
+          "id": "m21-q1-4",
+          "prompt": "Eine einwilligungsfähige erwachsene Person sagt mitten in der Massage „Stopp“. Was tust du?",
+          "options": [
+            "Den Bereich schnell noch fertig bearbeiten",
+            "Aufhören und die Entscheidung respektieren",
+            "Sie überreden, weiterzumachen",
+            "Sanfter weitermachen"
+          ],
+          "answer": 1,
+          "explanation": "Aufhören: Eine einwilligungsfähige erwachsene Person darf ablehnen, und eine Einwilligung kann zurückgezogen werden. Zu Ende machen, überreden oder sanfter weitermachen übergeht, was sie gesagt hat."
+        }
+      ]
+    },
+    {
+      "id": "m21-l2-contraindications",
+      "title": "Kontraindikationen: wann du nicht massierst",
+      "sections": [
+        {
+          "id": "m21-l2-types",
+          "heading": "Total, lokal und „Vorsicht“",
+          "paragraphs": [
+            "Eine **Kontraindikation** ist ein Grund, nicht zu behandeln oder nicht auf eine bestimmte Weise zu behandeln.",
+            "**Totale (absolute) Kontraindikationen** bedeuten: gar keine Massage. Fieber und eine akute systemische Infektion sind häufige Beispiele, weil Massage die Infektion ausbreiten und die Beschwerden verschlimmern kann. Ein Verdacht auf **TVT** ist eine weitere, weil die Arbeit am Gewebe das Gerinnsel lösen könnte.",
+            "**Lokale Kontraindikationen** bedeuten: diesen Bereich meiden, aber anderswo darfst du behandeln: offene Wunden, Verbrennungen, ansteckende Hautkrankheiten und die Stelle einer frischen Verletzung. **Relative Kontraindikationen** bedeuten: Du darfst behandeln, passt aber dein Vorgehen an.",
+            "Verschiedene Quellen ordnen manche Zustände unterschiedlichen Gruppen zu. Wenn du unsicher bist, behandle nicht und verweise weiter."
+          ],
+          "picture": "Drei Ampeln. Rot über der ganzen Liege (total: keine Massage). Rot über einer Hautstelle und überall sonst Grün (lokal). Blinkendes Gelb (relativ: vorsichtig vorgehen und anpassen).",
+          "memoryAid": {
+            "title": "Rote Liege, rote Stelle, Gelb",
+            "text": "Total: rote Liege, keine Massage. Lokal: rote Stelle, diesen Bereich meiden. Relativ: Gelb, Behandlung anpassen. Unsicher? Aufhören und verweisen."
+          },
+          "onTheCouch": "Eine Klientin kommt mit erhöhter Temperatur und sagt, sie habe Grippe: Verschiebe den Termin. Eine Klientin mit einer Schürfwunde am Schienbein: Meide die Wunde und behandle den Rest.",
+          "simpler": "Totale Kontraindikationen (wie Fieber oder Verdacht auf TVT) bedeuten: keine Massage. Lokale (wie eine offene Wunde) bedeuten: diesen Bereich meiden. Relative bedeuten: anpassen. Im Zweifel nicht behandeln."
+        },
+        {
+          "id": "m21-l2-dvt",
+          "heading": "Warum die TVT ganz oben steht",
+          "paragraphs": [
+            "Die TVT kennst du aus Modul 18: pochender Schmerz, Schwellung und warme Haut, meist an einer Wade oder einem Oberschenkel.",
+            "Der NHS warnt, dass ein Gerinnsel in die Lunge wandern kann (eine **Lungenembolie**), was sehr ernst ist. Deshalb ist ein Verdacht auf TVT eine totale Kontraindikation für Massage, und deshalb verweist du weiter, statt zu behandeln.",
+            "Wenn eine Klientin eine heiße, geschwollene, schmerzhafte Wade hat, besonders nach einer langen Reise, einer Operation oder längerer Bewegungslosigkeit, massiere sie nicht. Rate ihr, sich dringend ärztlich beraten zu lassen."
+          ],
+          "picture": "Ein Gerinnsel in einer Beinvene wie ein Korken in einem Rohr, mit einem Schild „Nicht am Rohr rütteln“.",
+          "memoryAid": {
+            "title": "Nicht am Rohr rütteln",
+            "text": "Ein vermutetes Gerinnsel ist ein Korken im Rohr. Massage könnte es lösen. Finger weg und dringend verweisen."
+          },
+          "onTheCouch": "Frag im Anamnesebogen nach kürzlichen Operationen, langen Reisen und Beinschwellungen. Wenn dich die Antworten beunruhigen, verweise weiter, bevor du irgendwie am Bein arbeitest.",
+          "simpler": "Ein TVT-Gerinnsel kann in die Lunge wandern, was sehr ernst ist. Massiere nie bei Verdacht auf TVT: Verweise zur dringenden ärztlichen Abklärung."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m21-q2-1",
+          "prompt": "Welches ist eine totale (absolute) Kontraindikation?",
+          "options": [
+            "Eine kleine Schürfwunde am Schienbein",
+            "Fieber mit einer akuten Infektion",
+            "Verspannte Beinbeuger",
+            "Eine alte, verheilte Narbe"
+          ],
+          "answer": 1,
+          "explanation": "Fieber und akute Infektion: rote Liege, keine Massage. Eine Schürfwunde ist eine lokale Kontraindikation (diese Stelle meiden). Verspannte Beinbeuger sind ein Grund zu massieren, und eine alte verheilte Narbe ist keine Kontraindikation."
+        },
+        {
+          "id": "m21-q2-2",
+          "prompt": "Was bedeutet eine lokale Kontraindikation?",
+          "options": [
+            "Gar keine Massage",
+            "Den betroffenen Bereich meiden, anderswo darfst du behandeln",
+            "Dort kräftiger massieren",
+            "Nur diesen Bereich massieren"
+          ],
+          "answer": 1,
+          "explanation": "Rote Stelle: diesen Bereich meiden, den Rest behandeln. „Gar keine Massage“ ist eine totale Kontraindikation, und dort kräftiger oder ausschließlich dort zu massieren, ist genau verkehrt."
+        },
+        {
+          "id": "m21-q2-3",
+          "prompt": "Warum ist ein Verdacht auf TVT eine totale Kontraindikation?",
+          "options": [
+            "Er macht die Haut kitzlig",
+            "Massage könnte das Gerinnsel lösen, das dann in die Lunge wandern könnte",
+            "Er ist ansteckend",
+            "Er betrifft nur die Arme"
+          ],
+          "answer": 1,
+          "explanation": "Nicht am Rohr rütteln: Ein gelöstes Gerinnsel könnte eine Lungenembolie verursachen. Eine TVT ist weder ansteckend noch kitzlig, und sie betrifft meist das Bein."
+        },
+        {
+          "id": "m21-q2-4",
+          "prompt": "Du bist unsicher, ob man bei einem Zustand sicher massieren kann. Was tust du?",
+          "options": [
+            "Leicht massieren und schauen",
+            "Nicht behandeln und verweisen",
+            "Eine andere Klientin fragen",
+            "Während der Sitzung online suchen und weitermachen"
+          ],
+          "answer": 1,
+          "explanation": "Unsicher? Aufhören und verweisen. „Leicht und schauen“ geht trotzdem ein Risiko ein, eine andere Klientin zu fragen bricht die Schweigepflicht, und eine schnelle Suche mitten in der Sitzung ist keine sichere Grundlage für eine Behandlung."
+        }
+      ]
+    },
+    {
+      "id": "m21-l3-professional",
+      "title": "Professionelles Arbeiten und ein Fall, der alles zusammenführt",
+      "sections": [
+        {
+          "id": "m21-l3-code",
+          "heading": "Verhaltenskodizes und dein Kompetenzbereich",
+          "paragraphs": [
+            "In Großbritannien ist der **Complementary and Natural Healthcare Council** (**CNHC**) die freiwillige Aufsichtsstelle für viele komplementäre Therapien. Wer sich in sein Register eintragen lässt, muss sich verpflichten, seinen **Verhaltenskodex** (Code of Conduct, Ethics and Performance) einzuhalten.",
+            "Der Kodex verlangt, die Würde, Individualität und Privatsphäre der Klientinnen zu achten, Informationen vertraulich zu behandeln und vor einer Weitergabe die Einwilligung einzuholen. Er ist auch der Maßstab, wenn sich jemand beschwert.",
+            "Zur Professionalität gehört, deinen **Kompetenzbereich** zu kennen: die Grenzen dessen, wofür du ausgebildet bist. Sportmassagetherapeutinnen und -therapeuten stellen keine medizinischen Diagnosen. Liegt etwas außerhalb deines Bereichs, verweise weiter."
+          ],
+          "picture": "Eine Sportmassagetherapeutin mit einer großen Karte ihres „Kompetenzbereichs“ und einem Wegweiser am Rand, der auf „Hausarztpraxis“, „Physio“ und „Notaufnahme“ zeigt.",
+          "memoryAid": {
+            "title": "Kenne deine Karte, nutze die Wegweiser",
+            "text": "Bleib innerhalb deines Kompetenzbereichs. Am Rand deiner Karte folge den Wegweisern: Hausarztpraxis, Physio oder Notaufnahme."
+          },
+          "onTheCouch": "Wenn eine Klientin fragt: „Ist das ein Knorpelriss?“, kannst du erklären, was du festgestellt hast, und ihr raten, für eine Diagnose zur Physiotherapie oder Hausarztpraxis zu gehen, statt zu raten.",
+          "simpler": "Halte dich an einen Berufskodex (etwa den des CNHC), behandle Klientendaten vertraulich und verweise alles weiter, was außerhalb deiner Ausbildung liegt."
+        },
+        {
+          "id": "m21-l3-case",
+          "heading": "Ein Fall, der alles zusammenführt",
+          "paragraphs": [
+            "Sam, 28, spielt sonntags Fußball. Vor vier Tagen spürte Sam beim Sprinten einen stechenden Schmerz an der Rückseite des rechten Oberschenkels. Die Stelle ist blau und druckempfindlich, Sam kann gehen, aber den Schritt zu verlängern tut weh. Kein Taubheitsgefühl, kein Fieber, und die Wade ist nicht geschwollen.",
+            "Einschätzung (Module 17 und 18): Sams Schilderung zeigt keine Warnzeichen und keine Anzeichen einer TVT, also Einwilligung einholen, dann testen. Ein plötzlicher Schmerz beim Sprinten passt zu einer **Beinbeuger-Zerrung**. Es ist keine Delle oder Lücke tastbar, also sieht es nicht nach Grad 3 aus.",
+            "Plan (Module 16 und 20): Am vierten Tag liegt Sam zwischen dem Höhepunkt der Entzündung und der frühen Proliferation, also keine tiefe Arbeit an der Verletzung. Den Plan mit Sam abstimmen, an anderen Bereichen arbeiten, über **PEACE** und **LOVE** aufklären, gemeinsam mit Sam ein **SMART**-Ziel setzen und für Belastungsübungen an die Physiotherapie verweisen. Nächste Woche erneut prüfen."
+          ],
+          "picture": "Sam auf der Liege, am Bein kleine Klebezettel aus jedem Modul: „Zerrung?“, „keine Warnzeichen“, „Tag 4: nasser Beton“, „SMART-Ziel“, „Einwilligung ✓“.",
+          "memoryAid": {
+            "title": "An einer Hand abzählen",
+            "text": "Jeder Fall, ein Finger nach dem anderen. Daumen: Geschichte anhören und Warnzeichen prüfen. Zeigefinger: Einwilligung einholen, dann testen. Mittelfinger: das Heilungsstadium bestimmen. Ringfinger: den Plan abstimmen. Kleiner Finger: behandeln und überprüfen."
+          },
+          "onTheCouch": "So sieht eine echte Sitzung aus. Jedes Modul gibt dir ein Puzzleteil, und im Fall kommen alle zusammen.",
+          "simpler": "Sam hat sich vor vier Tagen den Beinbeuger gezerrt. Keine Warnzeichen. Für tiefe Arbeit dort ist es zu früh, also rundherum behandeln, aufklären, mit Sam ein Ziel setzen und für Übungen weiterverweisen."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m21-q3-1",
+          "prompt": "Was ist der CNHC?",
+          "options": [
+            "Eine Pflichtlizenz für jede Art von Massage",
+            "Die freiwillige britische Aufsichtsstelle für viele komplementäre Therapien",
+            "Ein NHS-Krankenhaus",
+            "Eine Massagetechnik"
+          ],
+          "answer": 1,
+          "explanation": "Eine freiwillige Aufsichtsstelle: Die Eintragung ist freiwillig, Eingetragene müssen sich aber an ihren Kodex halten. Sie ist weder eine Pflichtlizenz noch ein Krankenhaus oder eine Technik."
+        },
+        {
+          "id": "m21-q3-2",
+          "prompt": "Eine Klientin bittet dich, ihr Knieproblem zu diagnostizieren. Was ist die professionelle Antwort?",
+          "options": [
+            "Die wahrscheinlichste Diagnose raten",
+            "Erklären, was du festgestellt hast, und zur Diagnose weiterverweisen",
+            "Ihr sagen, dass es nichts ist",
+            "Dich weigern, darüber zu sprechen"
+          ],
+          "answer": 1,
+          "explanation": "Bleib in deinem Kompetenzbereich: Teile deine Befunde mit und nutze die Wegweiser. Raten oder Abtun geht über deine Ausbildung hinaus, und sich zu weigern, lässt die Klientin ohne Hilfe."
+        },
+        {
+          "id": "m21-q3-3",
+          "prompt": "Warum wird in Sams Fall nicht tief am Beinbeuger gearbeitet?",
+          "options": [
+            "Beinbeuger brauchen nie Massage",
+            "Nach vier Tagen ist die Verletzung noch früh im Heilungsverlauf",
+            "Sam ist zu jung",
+            "Weil Sonntag ist"
+          ],
+          "answer": 1,
+          "explanation": "Nasser Beton, nicht drauftreten: Tag vier liegt nahe am Höhepunkt der Entzündung und der frühen Proliferation. Beinbeuger profitieren später durchaus von Massage, und Alter oder Wochentag sind nicht der Grund."
+        },
+        {
+          "id": "m21-q3-4",
+          "prompt": "In welcher Reihenfolge arbeitet man jeden Fall durch?",
+          "options": [
+            "Plan, Einwilligung, Geschichte und Warnzeichen, Test, Heilungsstadium",
+            "Geschichte und Warnzeichen, Einwilligung, Test, Heilungsstadium, Plan",
+            "Geschichte, Test, Warnzeichen, Heilungsstadium, Plan, Einwilligung",
+            "Test, Geschichte, Einwilligung, Plan, Warnzeichen"
+          ],
+          "answer": 1,
+          "explanation": "Geschichte und Warnzeichen, Einwilligung, Test, Heilungsstadium, Plan. Die anderen Reihenfolgen testen oder planen, bevor Warnzeichen geprüft und die Einwilligung eingeholt ist, und das ist nicht sicher."
+        }
+      ]
+    },
+    {
+      "id": "m21-l4-more-cases",
+      "title": "Noch zwei Fälle: eine Wade und eine Schulter",
+      "sections": [
+        {
+          "id": "m21-l4-calf",
+          "heading": "Fall: eine schmerzende Wade nach einem Langstreckenflug",
+          "paragraphs": [
+            "Jo, 45, läuft leidenschaftlich gern. Vor drei Tagen kam Jo von einem 9-stündigen Flug zurück. Jetzt tut die linke Wade weh und pocht, sie sieht etwas geschwollen und dunkler aus als die rechte und fühlt sich warm an. Jo hält es für einen Krampf und bittet dich, ihn „wegzureiben“.",
+            "Zuerst die Geschichte (Modul 18). Frag nach dem Flug, Operationen, Medikamenten und der Atmung. Jo nimmt die kombinierte Antibabypille. Der NHS nennt Reisen von über 4 Stunden mit Flugzeug, Auto oder Bahn sowie die kombinierte Pille als Faktoren, die das Risiko einer **TVT** erhöhen.",
+            "Vergleiche mit dem, was du weißt. Muskelkater (DOMS) folgt auf hartes oder ungewohntes Training, besonders auf Bergablaufen (Modul 17), und Jo ist seit vor der Reise nicht gelaufen. Jos Schmerz sitzt in einem Bein, mit Schwellung, Wärme und dunklerer Haut, das sind die TVT-Zeichen des NHS.",
+            "Plan: keine Massage an diesem Bein (Modul 21.2). Erkläre ruhig, warum, und rate Jo, um einen dringenden Termin in der Hausarztpraxis zu bitten oder die örtliche Gesundheitsberatung ohne Notfall zu kontaktieren. Wird Jo kurzatmig oder bekommt Brustschmerzen, heißt das: den örtlichen Notruf wählen, weil das Gerinnsel die Lunge erreicht haben könnte. Schreib auf, was du gesehen und geraten hast."
+          ],
+          "picture": "Jos Koffer steht noch an der Tür, mit einem Anhänger „9 Stunden“, und eine rote, geschwollene, glühende Wade neben einer normalen.",
+          "memoryAid": {
+            "title": "Lange Reise, eine heiße Wade, Finger weg",
+            "text": "Eine einzelne heiße Wade nach einer langen Reise ist ein Stoppschild, kein Knoten. Die örtliche Gesundheitsberatung ohne Notfall oder die Hausarztpraxis anrufen, und bei Atemproblemen den örtlichen Notruf wählen."
+          },
+          "onTheCouch": "Auch wenn eine Klientin sicher ist, dass es ein Krampf ist, kannst du sagen: „Ich arbeite heute nicht an diesem Bein, weil diese Anzeichen erst ärztlich abgeklärt werden müssen. Lieber auf Nummer sicher gehen, und wir sehen uns, sobald du untersucht wurdest.“",
+          "simpler": "Eine geschwollene, warme, pochende Wade nach einem Langstreckenflug könnte ein Gerinnsel sein. Massiere sie nicht. Schick die Klientin zu einem dringenden Termin in die Hausarztpraxis oder zur örtlichen Gesundheitsberatung ohne Notfall, und bei Atemnot oder Brustschmerzen den örtlichen Notruf wählen."
+        },
+        {
+          "id": "m21-l4-shoulder",
+          "heading": "Fall: die Schulter einer Schwimmerin",
+          "paragraphs": [
+            "Priya, 34, schwimmt viermal pro Woche im Verein. Seit zwei Monaten hat sich ein Schmerz außen an ihrer rechten Schulter eingeschlichen. Er tut weh, wenn sie den Arm seitlich hebt, auf halbem Weg, und wenn sie über den Kopf greift. Es gab weder Sturz noch Verletzung.",
+            "Zuerst die Warnzeichen. Die Schulter ist weder heiß noch geschwollen, Priya hat kein Fieber, weder Nachtschweiß noch Gewichtsverlust und weder Brustschmerzen noch Atemnot. Sie kann den Arm noch heben. Schulterschmerzen können vom Herzen oder Nacken kommen, deshalb zählen diese Fragen.",
+            "Was passt? Ein Schmerz, der sich bei einer Überkopfsportlerin langsam aufbaut, mit einem **schmerzhaften Bogen** auf halbem Weg beim seitlichen Anheben, macht ein Problem der **Rotatorenmanschette** wahrscheinlicher (Modul 12). Heute nennt man das oft **Rotatorenmanschetten-bezogenen Schulterschmerz**. Belege, dass die Sehne „eingeklemmt“ wird, fehlen, also versprich nicht, eine eingeklemmte Sehne zu befreien.",
+            "Plan: Die Hauptbehandlung ist Training, also verweise Priya an die Physiotherapie zur Kräftigung der Rotatorenmanschette und der Muskeln rund ums Schulterblatt. Massage kann diesen Plan unterstützen, zum Beispiel am oberen Rücken und an den Schultermuskeln, soweit es angenehm ist. Vereinbare ein SMART-Ziel, etwa ihre gewohnten Bahnen ohne Schmerzen zu schwimmen."
+          ],
+          "picture": "Ein Regenbogen, den Priya beim seitlichen Armheben in die Luft malt, mit einer kleinen Comic-Wolke „Autsch“ genau in der Mitte des Regenbogens.",
+          "memoryAid": {
+            "title": "Bogen heißt Manschette, Fieber, Sturz oder Brust heißt verweisen",
+            "text": "Ein schmerzhafter Bogen weist auf die Rotatorenmanschette hin. Eine heiße Schulter mit Fieber, ein Sturz mit anschließender Schwäche oder Brustschmerzen heißt: verweisen, nicht behandeln."
+          },
+          "onTheCouch": "Wenn eine Klientin mit Schulterschmerzen nach einem Sturz plötzlich den Arm nicht mehr heben kann oder das Gelenk rot und heiß ist und sie sich krank fühlt, hör auf und schick sie noch am selben Tag in ärztliche Behandlung.",
+          "simpler": "Ein langsam zunehmender Schulterschmerz bei einer Schwimmerin, der beim seitlichen Anheben auf halbem Weg wehtut, deutet auf ein Problem der Rotatorenmanschette hin. Warnzeichen prüfen, zur Kräftigung an die Physiotherapie verweisen und den Plan mit Massage unterstützen."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m21-q4-1",
+          "prompt": "Jo hat drei Tage nach einem 9-stündigen Flug eine warme, geschwollene, pochende Wade. Was tust du?",
+          "options": [
+            "Das Bein nicht massieren und zu einem dringenden Termin in der Hausarztpraxis oder zur örtlichen Gesundheitsberatung ohne Notfall raten",
+            "Sanft massieren, um den Krampf zu lösen",
+            "Mit tiefer Friktion den Knoten auflösen",
+            "Abwarten, wie es sich nächste Woche anfühlt"
+          ],
+          "answer": 0,
+          "explanation": "Lange Reise, eine heiße Wade, Finger weg: Das sind TVT-Zeichen, also dringend verweisen und nicht behandeln. Sanfte Massage oder Friktion könnten gefährlich sein, und eine Woche zu warten verzögert die Versorgung."
+        },
+        {
+          "id": "m21-q4-2",
+          "prompt": "Wann sollte Jo statt der Hausarztpraxis den örtlichen Notruf wählen?",
+          "options": [
+            "Wenn eine Krankschreibung gebraucht wird",
+            "Bei Kurzatmigkeit oder Brustschmerzen",
+            "Wenn die Wade morgen noch weh tut",
+            "Wenn die Beine nach einem harten Bergablauf schmerzen"
+          ],
+          "answer": 1,
+          "explanation": "Der NHS sagt: Bei TVT-Beschwerden mit Atemnot oder Brustschmerzen den Notruf wählen, weil das Gerinnsel die Lunge erreicht haben kann. Eine schmerzende Wade allein ist ein dringender Fall für die Hausarztpraxis oder die örtliche Gesundheitsberatung ohne Notfall, Beinschmerzen nach einem harten Bergablauf passen zu Muskelkater, und eine Krankschreibung ist kein Notfall."
+        },
+        {
+          "id": "m21-q4-3",
+          "prompt": "Priya hat einen langsam zunehmenden Schulterschmerz, der auf halbem Weg beim seitlichen Anheben wehtut. Was passt am besten?",
+          "options": [
+            "Eine TVT im Arm",
+            "Gehirnerschütterung",
+            "Rotatorenmanschetten-bezogener Schulterschmerz",
+            "Tendinopathie der Achillessehne"
+          ],
+          "answer": 2,
+          "explanation": "Ein schmerzhafter Bogen bei einer Überkopfsportlerin weist auf die Rotatorenmanschette hin. Eine Achillestendinopathie sitzt am Sprunggelenk, eine TVT verursacht pochenden Schmerz und Schwellung, keinen schmerzhaften Bogen, und eine Gehirnerschütterung ist eine Kopfverletzung."
+        },
+        {
+          "id": "m21-q4-4",
+          "prompt": "Was ist die Hauptbehandlung beim Rotatorenmanschetten-bezogenen Schulterschmerz?",
+          "options": [
+            "Nur tiefe Friktion",
+            "Monatelange völlige Ruhe in einer Schlinge",
+            "Massage, um die „eingeklemmte“ Sehne zu befreien",
+            "Kräftigungstraining, oft mit Physiotherapie"
+          ],
+          "answer": 3,
+          "explanation": "Training ist die Hauptbehandlung, und Massage kann sie unterstützen. Für Friktion allein ist keine Wirkung belegt (Modul 19), monatelange Ruhe ist nicht der Plan, und Belege für eine eingeklemmte Sehne fehlen."
+        }
+      ]
+    }
+  ]
 }

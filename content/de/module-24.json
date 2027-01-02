@@ -1,3 +1,348 @@
 {
-  "lessons": []
+  "lessons": [
+    {
+      "id": "m24-l1-disc",
+      "title": "Bandscheibenvorfall: die verrutschte Bandscheibe",
+      "sections": [
+        {
+          "id": "m24-l1-what",
+          "heading": "Was eine Bandscheibe ist und was schiefgeht",
+          "paragraphs": [
+            "Zwischen den meisten Wirbeln liegt eine Bandscheibe: ein fester äußerer Ring, der **Anulus fibrosus**, um einen weichen Kern, den **Nucleus pulposus**. Modul 11 erklärt die Bausteine, falls du eine Auffrischung brauchst.",
+            "Bei einem **Bandscheibenvorfall** reißt der äußere Ring oder wird schwach, und der weiche Kern drückt nach außen. Presst er auf eine Nervenwurzel, sendet der Nerv Schmerz, Kribbeln oder Taubheit entlang seines Verlaufs ins Bein oder in den Arm."
+          ],
+          "picture": "Ein Marmeladendonut, der an einer Seite zu fest gedrückt wird. Die Marmelade findet die schwache Stelle und quillt heraus, und sie kann auf den Nerv daneben drücken.",
+          "memoryAid": {
+            "title": "Ring hält, Gelee läuft aus",
+            "text": "Der Anulus ist der Ring. Der Nucleus ist das Gelee. Ein gerissener Ring lässt das Gelee auf einen Nerv drücken."
+          },
+          "onTheCouch": "Der Schmerz kann sich über die Zeit aufbauen oder nach einer Verletzung plötzlich beginnen. Frag, welches es war, wohin der Schmerz zieht und ob Kribbeln, Taubheit oder Schwäche da sind.",
+          "simpler": "Eine Bandscheibe ist ein Polster zwischen zwei Knochen der Wirbelsäule. Ihr fester äußerer Ring kann reißen, und die weiche Mitte kann herausdrücken und auf einen Nerv drücken. Das kann Schmerzen, Kribbeln oder Taubheit in einem Bein oder Arm auslösen."
+        },
+        {
+          "id": "m24-l1-signs",
+          "heading": "Anzeichen, die auf einen Vorfall deuten",
+          "paragraphs": [
+            "Schmerzen im unteren Rücken sind oft das erste Zeichen. Drückt die Bandscheibe auf einen Nerv, hat die Klientin vielleicht auch stechende Schmerzen an der Rückseite eines Beins, Kribbeln, Taubheit oder Schwäche. Husten, Niesen oder Bewegen kann den Ischiasschmerz verschlimmern.",
+            "Viele Menschen mit einem Bandscheibenvorfall haben gar keine Beschwerden, und den meisten geht es langsam ohne Operation besser. Sanfte Aktivität hilft bei der Erholung."
+          ],
+          "picture": "Eine Karte des Beins mit einer eingezeichneten Route vom unteren Rücken bis zum Fuß, wie eine Busfahrt mit mehreren Haltestellen.",
+          "memoryAid": {
+            "title": "Schießt, kribbelt, schwächt",
+            "text": "Schmerz, der in ein Bein schießt, Kribbeln oder Taubheit und Schwäche weisen alle darauf hin, dass ein Nerv beteiligt ist."
+          },
+          "onTheCouch": "Bei Taubheit rund ums Gesäß oder die Genitalien, Gefühlsverlust in den Beinen oder Verlust der Kontrolle über Blase oder Darm: den örtlichen Notruf wählen oder in die Notaufnahme gehen. Rate zum Besuch der Hausarztpraxis, wenn der Schmerz nach ein paar Wochen nicht besser ist.",
+          "simpler": "Ein Bandscheibenvorfall kann Rückenschmerzen verursachen und manchmal Schmerzen, Kribbeln oder Schwäche in einem Bein. Viele Menschen merken nie, dass sie einen haben. Taubheit rund ums Gesäß oder Verlust der Kontrolle über Blase oder Darm ist ein Notfall."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m24-q1-1",
+          "prompt": "Wie heißt der weiche Kern einer Bandscheibe?",
+          "options": [
+            "Anulus fibrosus",
+            "Nucleus pulposus",
+            "Wirbelkanal",
+            "Gelenkinnenhaut"
+          ],
+          "answer": 1,
+          "explanation": "Der Nucleus pulposus ist der weiche Kern. Der Anulus fibrosus ist der feste äußere Ring, und die Gelenkinnenhaut gehört zu Gelenken, nicht zu Bandscheiben."
+        },
+        {
+          "id": "m24-q1-2",
+          "prompt": "Welche Beschwerden deuten darauf hin, dass eine Bandscheibe einen Nerv reizt?",
+          "options": [
+            "Ein Ziehen über beide Schultern",
+            "Stechender Schmerz an der Rückseite eines Beins mit Kribbeln im Fuß",
+            "Ein blauer Fleck am Oberschenkel",
+            "Juckende Haut am Rücken"
+          ],
+          "answer": 1,
+          "explanation": "Schmerz, der in ein Bein ausstrahlt, mit Kribbeln deutet darauf hin, dass ein Nerv beteiligt ist. Ein Schulterziehen, ein blauer Fleck oder juckende Haut folgen nicht dem Verlauf eines Nervs vom unteren Rücken."
+        },
+        {
+          "id": "m24-q1-3",
+          "prompt": "Eine Klientin mit Rückenschmerzen hat neue Schwäche und Taubheit in einem Bein. Was ist richtig?",
+          "options": [
+            "Wie einen normalen Massagefall behandeln",
+            "Zur ärztlichen Abklärung verweisen",
+            "Das Bein kräftig dehnen",
+            "Ignorieren, wenn der Schmerz gering ist"
+          ],
+          "answer": 1,
+          "explanation": "Schwäche mit Taubheit deutet auf einen betroffenen Nerv hin, also verweisen. Geringer Schmerz ist hier keine Entwarnung. Sind beide Beine, Blase oder Darm betroffen, ist es ein Notfall."
+        },
+        {
+          "id": "m24-q1-4",
+          "prompt": "Welche Aussage über Bandscheibenvorfälle stimmt?",
+          "options": [
+            "Sie verursachen immer Schmerzen",
+            "Sie müssen immer operiert werden",
+            "Viele Menschen haben einen ohne jede Beschwerde",
+            "Strenge Bettruhe ist die beste Behandlung"
+          ],
+          "answer": 2,
+          "explanation": "Viele Menschen merken nie, dass sie einen haben. Eine Operation ist meist nicht nötig, und sanfte Aktivität hilft, schneller zu genesen als lange Ruhe."
+        }
+      ]
+    },
+    {
+      "id": "m24-l2-whiplash",
+      "title": "Schleudertrauma: Grad 0 bis IV",
+      "sections": [
+        {
+          "id": "m24-l2-what",
+          "heading": "Was ein Schleudertrauma ist",
+          "paragraphs": [
+            "Das **Schleudertrauma** ist eine Nackenverletzung durch eine plötzliche Bewegung des Kopfes. Verkehrsunfälle sind die häufigste Ursache, aber auch Ausrutschen, Stürze und Sportverletzungen können dazu führen.",
+            "Häufige Beschwerden sind Nackenschmerzen, Steifigkeit, Kopfschmerzen sowie Schmerzen oder Muskelverkrampfungen in Schultern und Armen. Sie können erst nach einigen Stunden einsetzen. Den meisten geht es innerhalb von zwei bis drei Monaten besser, manche haben aber länger Beschwerden."
+          ],
+          "picture": "Eine Wackelkopf-Figur auf holpriger Straße. Der Kopf hat keinen Sicherheitsgurt und fliegt bei jedem Halt hin und her.",
+          "memoryAid": {
+            "title": "Erst der Ruck, später der Schmerz",
+            "text": "Der Kopf bewegt sich plötzlich, und der Schmerz kann Stunden brauchen, bis er kommt."
+          },
+          "onTheCouch": "Frag, wie die Verletzung passiert ist und wann die Beschwerden begannen. Alltagsbewegung hilft bei der Erholung, und der NHS rät von Halskrause und langer Ruhe ab.",
+          "simpler": "Das Schleudertrauma ist eine Nackenverletzung durch eine plötzliche Kopfbewegung, oft bei einem Autounfall. Schmerz und Steifigkeit können Stunden brauchen, bis sie beginnen. Den meisten geht es in zwei bis drei Monaten besser."
+        },
+        {
+          "id": "m24-l2-grades",
+          "heading": "Die Grade",
+          "paragraphs": [
+            "Das Schleudertrauma wird oft in Grade von 0 bis IV eingeteilt. **Grad 0** hat keine Beschwerden und keine Befunde. **Grad I** hat Nackenschmerzen oder Steifigkeit ohne körperliche Befunde. Bei **Grad II** kommen körperliche Befunde wie eingeschränkte Beweglichkeit und druckempfindliche Stellen hinzu.",
+            "Bei **Grad III** kommen neurologische Befunde wie Schwäche, abgeschwächte Reflexe oder Taubheit hinzu. **Grad IV** ist ein Bruch oder eine Ausrenkung. Grad III und IV brauchen eine ärztliche Weiterverweisung, ebenso jeder Grad, bei dem du unsicher bist."
+          ],
+          "picture": "Eine Leiter mit fünf Sprossen. Jede Sprosse nach oben fügt ein schlimmeres Zeichen hinzu, und die oberste braucht einen Rettungswagen, keine Massageliege.",
+          "memoryAid": {
+            "title": "Null bis Vier, die Nerven bei Drei",
+            "text": "Nichts bei null. Nur Schmerz bei eins. Körperliche Befunde bei zwei. Nervenzeichen bei drei. Bruch bei vier."
+          },
+          "onTheCouch": "Schwäche, Kribbeln, Probleme beim Gehen oder ein Gefühl wie ein Stromschlag nach einer Nackenverletzung brauchen dringend ärztlichen Rat. Nicht behandeln. Das Einteilen in Grade braucht Übung, und eine Studie von 2021 fand, dass Fachleute oft uneinig waren.",
+          "simpler": "Das Schleudertrauma wird von 0 bis IV eingeteilt. Grad I ist nur Schmerz. Bei Grad II kommen körperliche Befunde hinzu. Bei Grad III kommen Nervenzeichen hinzu, und Grad IV ist ein Bruch oder eine Ausrenkung. Grad III und IV gehören zu Ärztin oder Arzt."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m24-q2-1",
+          "prompt": "Was verursacht ein Schleudertrauma?",
+          "options": [
+            "Langes Stillsitzen",
+            "Eine plötzliche Bewegung des Kopfes",
+            "Schlafen ohne Kissen",
+            "Langsame Nackendehnungen"
+          ],
+          "answer": 1,
+          "explanation": "Ein Schleudertrauma entsteht durch eine plötzliche Kopfbewegung, wie bei einem Autounfall. Langes Sitzen oder eine ungünstige Nacht kann einen steifen Nacken machen, aber das ist kein Schleudertrauma."
+        },
+        {
+          "id": "m24-q2-2",
+          "prompt": "Bei welchem Grad kommen neurologische Zeichen wie Schwäche oder Taubheit hinzu?",
+          "options": [
+            "Grad 0",
+            "Grad I",
+            "Grad II",
+            "Grad III"
+          ],
+          "answer": 3,
+          "explanation": "Bei Grad III treten neurologische Zeichen auf. Grad I ist nur Schmerz, und Grad II bringt körperliche Befunde wie eingeschränkte Beweglichkeit."
+        },
+        {
+          "id": "m24-q2-3",
+          "prompt": "Welcher Grad ist ein Bruch oder eine Ausrenkung?",
+          "options": [
+            "Grad II",
+            "Grad III",
+            "Grad IV",
+            "Grad I"
+          ],
+          "answer": 2,
+          "explanation": "Grad IV ist ein Bruch oder eine Ausrenkung. Grad III lässt sich leicht damit verwechseln, bedeutet aber Nervenzeichen. Beide brauchen ärztliche Versorgung."
+        },
+        {
+          "id": "m24-q2-4",
+          "prompt": "Eine Klientin hatte heute Morgen einen Autounfall und fühlt sich gut. Was sagst du ihr?",
+          "options": [
+            "Sie kann kein Schleudertrauma haben",
+            "Beschwerden können erst nach einigen Stunden beginnen",
+            "Sie sollte vorsichtshalber eine Halskrause tragen",
+            "Sie sollte eine Woche im Bett liegen"
+          ],
+          "answer": 1,
+          "explanation": "Beschwerden beim Schleudertrauma können Stunden brauchen, ein gutes Gefühl jetzt schließt es also nicht aus. Der NHS rät von Halskrausen und langem Ruhigstellen des Nackens ab."
+        }
+      ]
+    },
+    {
+      "id": "m24-l3-lower-cross",
+      "title": "Unteres Kreuzmuster und das Becken",
+      "sections": [
+        {
+          "id": "m24-l3-pattern",
+          "heading": "Das Muster, nicht ein einzelner Muskel",
+          "paragraphs": [
+            "Das **untere Kreuzmuster** ist eine Theorie des Arztes Vladimir Janda. Sie besagt, dass Hüftbeuger und Strecker des unteren Rückens eher verkürzt und fest sind, während die tiefen Bauch- und die Gesäßmuskeln eher schwach sind.",
+            "Es ist ein Muster, nach dem du Ausschau hältst, keine Diagnose. Es gibt keine anerkannten Tests, die es bestätigen, und viele Menschen mit dieser Haltung haben keine Schmerzen, beurteile es also zusammen mit den Beschwerden und Bewegungen der Klientin."
+          ],
+          "picture": "Ein großer Buchstabe X über jemanden gezeichnet, der seitlich steht. Eine Linie verbindet die beiden festen Bereiche, die andere die beiden schwachen.",
+          "memoryAid": {
+            "title": "X markiert das Becken",
+            "text": "Feste Linie: Hüftbeuger zum unteren Rücken. Schwache Linie: Bauch zum Gesäß. Sie kreuzen sich am Becken."
+          },
+          "onTheCouch": "Siehst du ein nach vorn gekipptes Becken und eine tiefe Kurve im unteren Rücken, notiere es. Schau dir dann an, wie sich die Klientin bewegt, bevor du entscheidest, dass es eine Rolle spielt.",
+          "simpler": "Das untere Kreuzmuster ist eine häufige Kombination aus festen und schwachen Muskeln rund um Hüften und unteren Rücken. Vorderseite der Hüfte und unterer Rücken sind eher fest, tiefer Bauch und Gesäß eher schwach."
+        },
+        {
+          "id": "m24-l3-pelvis",
+          "heading": "Was das Becken mit dem Rücken zu tun hat",
+          "paragraphs": [
+            "Das Becken verbindet die Wirbelsäule mit den Beinen. In Jandas Theorie kippen die festen und schwachen Muskeln die Vorderseite des Beckens nach unten, was man **anteriore Beckenkippung** nennt. Dann wölbt sich der untere Rücken stärker nach innen, was man verstärkte **Lendenlordose** nennt.",
+            "Dass das Schmerzen verursacht, ist nicht belegt. Behandle es als einen möglichen Teil des Gesamtbildes und achte darauf, Klientinnen nicht zu sagen, ihre Haltung sei falsch oder geschädigt."
+          ],
+          "picture": "Eine Schüssel Suppe, an den Hüften gehalten. Kippt die Vorderseite der Schüssel nach unten, läuft die Suppe über deine Zehen, und dein unterer Rücken wölbt sich.",
+          "memoryAid": {
+            "title": "Schüssel kippt, Rücken hohlt sich",
+            "text": "Die Vorderseite des Beckens kippt nach unten, und die Kurve im unteren Rücken wird tiefer."
+          },
+          "onTheCouch": "Bitte die Klientin, seitlich zu stehen, damit du Becken und unteren Rücken zusammen siehst. Beschreibe, was du siehst, in einfachen, freundlichen Worten.",
+          "simpler": "Das Becken ist wie eine Schüssel. Kippt die Vorderseite nach unten, wölbt sich der untere Rücken stärker nach innen. Viele Menschen stehen so ohne Schmerzen, es ist also etwas zum Wahrnehmen, kein Fehler."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m24-q3-1",
+          "prompt": "Welche Muskeln sind beim unteren Kreuzmuster eher verkürzt und fest?",
+          "options": [
+            "Tiefe Bauchmuskeln und Gesäßmuskeln",
+            "Hüftbeuger und Strecker des unteren Rückens",
+            "Nur die Wadenmuskeln",
+            "Nur die Nackenbeuger"
+          ],
+          "answer": 1,
+          "explanation": "Hüftbeuger und Strecker des unteren Rückens sind eher fest. Tiefe Bauch- und Gesäßmuskeln sind eher schwach, also das Gegenteil."
+        },
+        {
+          "id": "m24-q3-2",
+          "prompt": "Was passiert in Jandas Theorie mit dem unteren Rücken, wenn die Vorderseite des Beckens nach unten kippt?",
+          "options": [
+            "Die Kurve nach innen wird tiefer",
+            "Die Kurve verschwindet",
+            "Die Wirbel werden kürzer",
+            "Nichts ändert sich"
+          ],
+          "answer": 0,
+          "explanation": "Der untere Rücken wölbt sich stärker nach innen, das nennt man verstärkte Lendenlordose. Ein flacherer Rücken gehört zu einer Beckenkippung in die andere Richtung."
+        },
+        {
+          "id": "m24-q3-3",
+          "prompt": "Ist das untere Kreuzmuster eine Diagnose?",
+          "options": [
+            "Ja, immer",
+            "Nein, es ist ein Muster, nach dem man zusammen mit den Beschwerden Ausschau hält",
+            "Ja, aber nur bei Sportlern",
+            "Nein, weil es immer schmerzfrei ist"
+          ],
+          "answer": 1,
+          "explanation": "Es ist ein Muster, nach dem man Ausschau hält, keine Diagnose. Viele Menschen zeigen es ohne Schmerzen, zur Beurteilung braucht es also auch Beschwerden und Bewegung."
+        },
+        {
+          "id": "m24-q3-4",
+          "prompt": "Eine Klientin hat ein gekipptes Becken, aber keine Schmerzen und bewegt sich gut. Was ist die beste Reaktion?",
+          "options": [
+            "Ihr sagen, ihre Haltung schade dem Rücken",
+            "Es notieren und nicht als Fehler behandeln",
+            "Sie dringend weiterverweisen",
+            "Ein unteres Kreuzsyndrom diagnostizieren"
+          ],
+          "answer": 1,
+          "explanation": "Viele Menschen stehen so ohne Schmerzen, notiere es also und mach weiter. Es Schaden zu nennen ist falsch und könnte sie beunruhigen, und das Muster ist keine Diagnose."
+        }
+      ]
+    },
+    {
+      "id": "m24-l4-sciatica",
+      "title": "Ischiasreizung und Warnzeichen zur Weiterverweisung",
+      "sections": [
+        {
+          "id": "m24-l4-what",
+          "heading": "Ischiasreizung",
+          "paragraphs": [
+            "**Ischialgie** ist ein Schmerz, der dem Ischiasnerv folgt, meist vom Gesäß die Rückseite eines Beins hinunter und oft bis in den Fuß. Kribbeln, Taubheit und Schwäche können dazukommen. Rückenschmerzen allein sind wahrscheinlich keine Ischialgie.",
+            "Ein Bandscheibenvorfall ist die häufigste Ursache, es gibt aber auch andere, in der Wirbelsäule und außerhalb. Der Ischiasnerv ist der größte Nerv des Körpers. Seine Wurzeln verlassen die Wirbelsäule von L4 bis S3, und er besteht aus dem Schienbeinnerv (N. tibialis) und dem Wadenbeinnerv (N. fibularis)."
+          ],
+          "picture": "Ein langer Gartenschlauch mit einem Knick irgendwo auf seiner Länge. Das Wasser staut sich, und den Druck spürt man weit vom Knick entfernt.",
+          "memoryAid": {
+            "title": "L4 bis S3, bis unters Knie",
+            "text": "Die Wurzeln reichen von L4 bis S3, und der Nerv zieht weiter das Bein hinunter."
+          },
+          "onTheCouch": "Notiere den Weg des Schmerzes vom Gesäß bis zum Fuß und ob er sich beim Sitzen, Beugen oder Stehen verändert.",
+          "simpler": "Ischialgie ist ein Schmerz, der dem Ischiasnerv folgt, vom Gesäß die Rückseite eines Beins hinunter. Ein Bandscheibenvorfall ist die häufigste Ursache, es gibt aber auch andere."
+        },
+        {
+          "id": "m24-l4-referral",
+          "heading": "Warnzeichen zur Weiterverweisung, die du nicht übersehen darfst",
+          "paragraphs": [
+            "Schick die Klientin in die Notaufnahme oder wähle den örtlichen Notruf bei Ischialgie auf beiden Seiten, starker oder zunehmender Schwäche oder Taubheit in beiden Beinen, Taubheit rund um die Genitalien oder das Gesäß oder neuen Problemen mit der Blasen- oder Darmkontrolle. Das können Zeichen einer ernsten Nervenquetschung sein.",
+            "Rate zum Besuch der Hausarztpraxis, wenn der Schmerz schlimmer wird, den Alltag behindert oder sich nach ein paar Wochen nicht gebessert hat. Ansonsten lautet der übliche Rat, in Bewegung zu bleiben, denn Ischialgie legt sich meist in einigen Wochen bis wenigen Monaten."
+          ],
+          "picture": "Eine Ampel mit einem sehr deutlichen Warnschild. Rot heißt: aufhören und sofort verweisen.",
+          "memoryAid": {
+            "title": "Blase, Gesäß, beide Beine",
+            "text": "Veränderungen an Blase oder Darm, Taubheit rund ums Gesäß oder Probleme in beiden Beinen: sofort ins Krankenhaus."
+          },
+          "onTheCouch": "Bitte die Klientin, dir unter vier Augen und in einfachen Worten von Veränderungen an Blase oder Darm zu erzählen. Behandle erst, wenn du das geprüft hast.",
+          "simpler": "Manche Zeichen brauchen sofort ein Krankenhaus: neue Blasen- oder Darmprobleme, Taubheit rund um Gesäß oder Genitalien oder Beschwerden in beiden Beinen. Bei gewöhnlicher Ischialgie in Bewegung bleiben und zur Hausarztpraxis gehen, wenn es nach ein paar Wochen nicht besser wird."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m24-q4-1",
+          "prompt": "Welcher Nerv wird am meisten mit Ischialgie verbunden?",
+          "options": [
+            "Nervus radialis",
+            "Ischiasnerv",
+            "Nervus ulnaris",
+            "Nervus medianus"
+          ],
+          "answer": 1,
+          "explanation": "Der Ischiasnerv verläuft die Rückseite des Beins hinunter. Radialis, Ulnaris und Medianus versorgen den Arm."
+        },
+        {
+          "id": "m24-q4-2",
+          "prompt": "Eine Klientin hat neue Blasenprobleme und Taubheit rund ums Gesäß. Was solltest du tun?",
+          "options": [
+            "Den unteren Rücken massieren",
+            "Sie in die Notaufnahme schicken oder den örtlichen Notruf wählen",
+            "In einem Monat einen Folgetermin vereinbaren",
+            "Sie bitten, sich zu dehnen"
+          ],
+          "answer": 1,
+          "explanation": "Das sind Notfallzeichen einer Nervenquetschung, die jetzt im Krankenhaus versorgt werden muss. Massage, Dehnen oder Abwarten könnten bleibende Nervenschäden kosten."
+        },
+        {
+          "id": "m24-q4-3",
+          "prompt": "Warum ist Schmerz entlang des Ischiasnervs kein Beweis dafür, wo das Problem begann?",
+          "options": [
+            "Nerven können keinen Schmerz leiten",
+            "Die Ursache kann weiter oben am Nerv liegen, oft in der Wirbelsäule",
+            "Der Schmerz sitzt immer im Fuß",
+            "Ischialgie ist ein Hautproblem"
+          ],
+          "answer": 1,
+          "explanation": "Der Schmerz wird entlang des Nervs gespürt, aber die Ursache ist oft eine Bandscheibe im unteren Rücken. Nerven leiten durchaus Schmerz, und der Fuß ist nur eine Stelle, an der man ihn spüren kann."
+        },
+        {
+          "id": "m24-q4-4",
+          "prompt": "Was rät der NHS bei gewöhnlicher Ischialgie ohne Notfallzeichen?",
+          "options": [
+            "Lange liegen",
+            "Den normalen Alltag so weit wie möglich fortsetzen",
+            "Jeglichen Sport meiden",
+            "Sofort in die Notaufnahme gehen"
+          ],
+          "answer": 1,
+          "explanation": "Bewegung hilft bei der Erholung, auch wenn sie ein wenig wehtut. Lange Ruhe verlangsamt alles, und die Notaufnahme ist für Notfallzeichen wie Blasenveränderungen oder Beschwerden in beiden Beinen da."
+        }
+      ]
+    }
+  ]
 }

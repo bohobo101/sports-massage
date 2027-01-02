@@ -1,3 +1,261 @@
 {
-  "lessons": []
+  "lessons": [
+    {
+      "id": "m29-l1-trigger-finger",
+      "title": "Schnellender Finger: Haken und Klicken",
+      "sections": [
+        {
+          "id": "m29-l1-what",
+          "heading": "Wie es sich anfühlt",
+          "paragraphs": [
+            "Beim schnellenden Finger bleibt ein Finger oder der Daumen in gebeugter Stellung hängen und klickt oder springt dann beim Strecken. Das wichtigste Zeichen ist dieses Haken, das oft morgens schlimmer ist.",
+            "Die Ursache ist oft unbekannt. Eine Sehne im Finger oder Daumen verdickt sich, sodass sie beim Beugen des Fingers hängen bleibt. Menschen über 40 sowie Menschen mit Diabetes oder rheumatoider Arthritis bekommen es eher."
+          ],
+          "picture": "Ein Abzug an einer Pistole: Er hakt und löst sich dann mit einem Klick.",
+          "memoryAid": {
+            "title": "Haken und Klicken",
+            "text": "Gebeugt festhängen, dann beim Strecken ein Klick."
+          },
+          "onTheCouch": "Bitte die Klientin, dir das Haken zu zeigen, und notiere, ob das Klicken schmerzt oder nur hörbar ist.",
+          "simpler": "Ein Finger bleibt gebeugt hängen und klickt dann beim Strecken. Morgens ist es oft schlimmer, und ab 40 kommt es häufiger vor."
+        },
+        {
+          "id": "m29-l1-care",
+          "heading": "Was zu tun ist",
+          "paragraphs": [
+            "Es kann von selbst besser werden. Häufige erste Schritte sind, belastende Tätigkeiten zu meiden und Schmerzmittel wie Ibuprofen einzunehmen. Zu den Behandlungen gehören eine Schiene, Kortisonspritzen und eine Operation, wenn andere Behandlungen nicht helfen.",
+            "Verweise die Klientin an die Hausarztpraxis, wenn es nicht besser wird oder sie bei Alltagstätigkeiten hindert."
+          ],
+          "picture": "Eine Ampel, die auf Gelb bleibt: beobachten, nicht darüberfahren.",
+          "memoryAid": {
+            "title": "Hilfe holen, wenn es hakt",
+            "text": "Wochenlanges Haken oder Einschränkung im Alltag heißt Hausarztpraxis."
+          },
+          "onTheCouch": "Erzwinge nichts bei einem hängenden Finger. Verweise weiter, wenn die Klientin ihre Hand nicht für Alltagsaufgaben nutzen kann.",
+          "simpler": "Ein schnellender Finger kann sich von selbst beruhigen. Verweise die Klientin an die Hausarztpraxis, wenn er sich nicht bessert oder sie bei alltäglichen Dingen behindert."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m29-q1-1",
+          "prompt": "Was ist das wichtigste Zeichen eines schnellenden Fingers?",
+          "options": [
+            "Ein Finger, der gebeugt hängen bleibt und beim Strecken klickt",
+            "Den ganzen Tag Taubheit in der ganzen Hand",
+            "Eine blaue Fingerkuppe nach kaltem Wetter",
+            "Nur ein schmerzloser Knoten in der Handfläche"
+          ],
+          "answer": 0,
+          "explanation": "Typisch ist ein Finger oder Daumen, der gebeugt hängen bleibt und beim Strecken klickt oder springt."
+        },
+        {
+          "id": "m29-q1-2",
+          "prompt": "Welche Gruppe bekommt eher einen schnellenden Finger?",
+          "options": [
+            "Kinder unter 10",
+            "Menschen über 40 sowie Menschen mit Diabetes oder rheumatoider Arthritis",
+            "Nur Menschen, die Klavier spielen",
+            "Nur Menschen mit gebrochenem Handgelenk"
+          ],
+          "answer": 1,
+          "explanation": "Der NHS nennt Menschen über 40 und Menschen mit Diabetes oder rheumatoider Arthritis als häufiger betroffen."
+        },
+        {
+          "id": "m29-q1-3",
+          "prompt": "Wann sollte die Klientin zur Hausarztpraxis?",
+          "options": [
+            "Nie",
+            "Wenn es nicht besser wird oder den Alltag einschränkt",
+            "Erst nach sechs Jahren",
+            "Nur, wenn sie den Finger gar nicht mehr spürt"
+          ],
+          "answer": 1,
+          "explanation": "Der NHS rät zum Arztbesuch, wenn sich die Beschwerden nicht bessern oder gewohnte Alltagstätigkeiten verhindern."
+        },
+        {
+          "id": "m29-q1-4",
+          "prompt": "Was ist bei einem hängenden Finger ein sinnvolles Vorgehen als Therapeutin oder Therapeut?",
+          "options": [
+            "Ihn ruckartig strecken",
+            "Weiterverweisen, wenn er Alltagsaufgaben beeinträchtigt, und den Finger nicht zwingen",
+            "Ihn kräftig massieren, bis er klickt",
+            "Der Klientin sagen, es sei nichts"
+          ],
+          "answer": 1,
+          "explanation": "Zwinge den Finger nie. Verweise weiter, wenn er den Alltag beeinträchtigt."
+        }
+      ]
+    },
+    {
+      "id": "m29-l2-dupuytren",
+      "title": "Dupuytren-Kontraktur: Wenn die Handfläche zieht",
+      "sections": [
+        {
+          "id": "m29-l2-what",
+          "heading": "Was passiert",
+          "paragraphs": [
+            "Bei der Dupuytren-Kontraktur beugen sich ein oder mehrere Finger langsam zur Handfläche. Meist beginnt es mit Knoten, Dellen oder Strängen in der Handfläche. Am häufigsten sind Ring- und Kleinfinger betroffen, oft an beiden Händen.",
+            "Schmerzen sind selten, aber der gebeugte Finger kann verhindern, dass die Hand flach aufliegt, oder Alltagsaufgaben einschränken."
+          ],
+          "picture": "Ein Seil in der Handfläche, das einen Finger langsam nach unten zieht.",
+          "memoryAid": {
+            "title": "Knoten in der Hand, Ring- und Kleinfinger",
+            "text": "Knoten in der Handfläche, am häufigsten an Ring- und Kleinfinger."
+          },
+          "onTheCouch": "Bitte die Klientin, die Hand flach auf die Liege zu legen, und notiere, ob sie flach aufliegt.",
+          "simpler": "Bei Dupuytren beugen sich Finger langsam zur Handfläche. Es beginnt mit Knoten in der Handfläche, meist an Ring- und Kleinfinger."
+        },
+        {
+          "id": "m29-l2-treatment",
+          "heading": "Behandlung und Überweisung",
+          "paragraphs": [
+            "Frühe Fälle brauchen meist keine Behandlung. Die Hausarztpraxis kann überweisen, wenn der Finger verhindert, dass die Hand flach liegt, oder Alltagsaufgaben beeinträchtigt. Der NHS nennt die operative Entfernung des Gewebes (Fasziektomie), eine Nadelbehandlung (Nadelfasziotomie) und eine Operation, bei der auch Haut entfernt wird (Dermofasziektomie)."
+          ],
+          "picture": "Eine Brücke, die repariert werden kann, aber erst, wenn der Schaden ins Gewicht fällt.",
+          "memoryAid": {
+            "title": "Beobachten, dann weiterverweisen",
+            "text": "Anfangs beobachten. Wenn die Hand nicht mehr funktioniert, weiterverweisen."
+          },
+          "onTheCouch": "Notiere die Knoten und den gebeugten Finger in der Anamnese und verweise dann weiter. Arbeite ohne ärztlichen Rat nicht tief in eine Handfläche mit Kontraktur.",
+          "simpler": "Ein früher Dupuytren braucht oft keine Behandlung. Wird die Hand schwer zu gebrauchen, kann die Hausarztpraxis zu einer Fachärztin oder einem Facharzt überweisen, für Behandlungen wie Operation oder Nadelung."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m29-q2-1",
+          "prompt": "Welche Finger sind bei der Dupuytren-Kontraktur am häufigsten betroffen?",
+          "options": [
+            "Daumen und Zeigefinger",
+            "Ring- und Kleinfinger",
+            "Nur der Mittelfinger",
+            "Alle fünf gleich häufig"
+          ],
+          "answer": 1,
+          "explanation": "Am häufigsten sind Ring- und Kleinfinger betroffen."
+        },
+        {
+          "id": "m29-q2-2",
+          "prompt": "Womit beginnt eine Dupuytren-Kontraktur meist?",
+          "options": [
+            "Mit einer Blase",
+            "Mit Knoten, Dellen oder Strängen in der Handfläche",
+            "Mit einem Ausschlag zwischen den Fingern",
+            "Mit einem Bluterguss unter dem Nagel"
+          ],
+          "answer": 1,
+          "explanation": "Meist beginnt sie mit Knoten, Dellen oder Strängen in der Handfläche."
+        },
+        {
+          "id": "m29-q2-3",
+          "prompt": "Wann würde die Hausarztpraxis meist an eine Fachstelle überweisen?",
+          "options": [
+            "Beim ersten Knoten",
+            "Wenn ein gebeugter Finger verhindert, dass die Hand flach liegt, oder Alltagsaufgaben beeinträchtigt",
+            "Erst nach einem Knochenbruch",
+            "Nie"
+          ],
+          "answer": 1,
+          "explanation": "Eine Überweisung wird empfohlen, wenn der gebeugte Finger verhindert, dass die Hand flach liegt, oder den Alltag beeinträchtigt."
+        },
+        {
+          "id": "m29-q2-4",
+          "prompt": "Welche ist eine der Behandlungsmöglichkeiten des NHS?",
+          "options": [
+            "Nadelfasziotomie",
+            "Eine Heilung mit kaltem Wasser",
+            "Nur tägliches Dehnen des ganzen Arms",
+            "Antibiotika"
+          ],
+          "answer": 0,
+          "explanation": "Die Nadelfasziotomie ist eine der drei wichtigsten Möglichkeiten, neben der Fasziektomie und der Dermofasziektomie."
+        }
+      ]
+    },
+    {
+      "id": "m29-l3-tos",
+      "title": "Thoracic-outlet-Syndrom: die eingeklemmten Nerven",
+      "sections": [
+        {
+          "id": "m29-l3-what",
+          "heading": "Wo es entsteht und wie es sich anfühlt",
+          "paragraphs": [
+            "Das Thoracic-outlet-Syndrom entsteht, wenn Nerven oder Blutgefäße im Raum oberhalb der Rippen eingeengt werden. Zu den Beschwerden können Schmerzen in Nacken, Schulter, Arm oder Hand, Taubheit oder Kribbeln, Schwäche, Schwellung und Farbveränderungen der Hand gehören.",
+            "Ursachen sind unter anderem verspannte Muskeln oder Bänder, eine ungünstige Haltung, Verletzungen, sich wiederholende Armbewegungen und bei manchen Menschen eine zusätzliche Rippe."
+          ],
+          "picture": "Ein Schlauch, der dort gequetscht wird, wo er den Wasserhahn verlässt: Der Fluss staut sich hinter der Engstelle.",
+          "memoryAid": {
+            "title": "Oben eingeklemmt",
+            "text": "Nerven und Gefäße oberhalb der Rippen gequetscht."
+          },
+          "onTheCouch": "Taubheit, Farbveränderung oder Schwellung im Arm sind ein Grund zum Weiterverweisen, nicht zum Massieren dieser Stelle.",
+          "simpler": "Die Nerven und Blutgefäße oberhalb der Rippen können eingeklemmt werden. Das kann Schmerzen, Taubheit und Schwäche in Arm und Hand verursachen."
+        },
+        {
+          "id": "m29-l3-care",
+          "heading": "Was du als Therapeutin oder Therapeut tust",
+          "paragraphs": [
+            "Physiotherapie mit Dehnen und Kräftigen hilft oft. Laut NHS kann eine Operation erwogen werden, wenn die Nervenbeschwerden trotz Physiotherapie anhalten, wenn die Blutgefäße stark betroffen sind oder wenn eine Verletzung oder eine zusätzliche Rippe die Ursache ist.",
+            "Deine Aufgabe ist es, die Zeichen zu erkennen, nicht am betroffenen Bereich zu arbeiten, bis eine medizinische Fachperson die Klientin gesehen hat, und weiterzuverweisen."
+          ],
+          "picture": "Ein Schiedsrichter, der pfeift und den Arzt ruft.",
+          "memoryAid": {
+            "title": "Erkennen, stoppen, schicken",
+            "text": "Zeichen erkennen, Bereich auslassen, Klientin zu einer medizinischen Fachperson schicken."
+          },
+          "onTheCouch": "Frage zu Beginn jeder Sitzung nach Armbeschwerden und notiere jede Veränderung.",
+          "simpler": "Hat eine Klientin Taubheit, Schwäche oder Farbveränderungen im Arm, verweise sie an eine Ärztin oder einen Arzt. Physiotherapie ist oft die erste Behandlung."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m29-q3-1",
+          "prompt": "Wo entsteht die Enge beim Thoracic-outlet-Syndrom?",
+          "options": [
+            "Am Knie",
+            "Im Raum oberhalb der Rippen",
+            "An der Ferse",
+            "Nur am Handgelenk"
+          ],
+          "answer": 1,
+          "explanation": "Nerven oder Blutgefäße werden an der oberen Brustkorböffnung eingeengt, dem Raum oberhalb der Rippen."
+        },
+        {
+          "id": "m29-q3-2",
+          "prompt": "Was ist eine Beschwerde beim Thoracic-outlet-Syndrom?",
+          "options": [
+            "Taubheit, Kribbeln oder Schwäche in Arm oder Hand",
+            "Plötzlicher Hörverlust",
+            "Trockene Augen",
+            "Karies"
+          ],
+          "answer": 0,
+          "explanation": "Taubheit, Kribbeln und Schwäche in Arm oder Hand sind typische Beschwerden."
+        },
+        {
+          "id": "m29-q3-3",
+          "prompt": "Welche erste Behandlung nennt der NHS in der Regel?",
+          "options": [
+            "Sofortige Operation",
+            "Physiotherapie mit Dehnen und Kräftigen",
+            "Nur Eis",
+            "Gar nichts"
+          ],
+          "answer": 1,
+          "explanation": "Physiotherapie, bei der Dehnen und Kräftigen erlernt werden, ist die erste Behandlung. Bei anhaltenden Beschwerden folgt eine Operation."
+        },
+        {
+          "id": "m29-q3-4",
+          "prompt": "Eine Klientin hat Taubheit und eine Farbveränderung im Arm. Was solltest du tun?",
+          "options": [
+            "Die Schulter tief massieren",
+            "An eine Ärztin oder einen Arzt verweisen und den betroffenen Bereich nicht bearbeiten",
+            "Es ignorieren",
+            "Ihr sagen, sie solle härter trainieren"
+          ],
+          "answer": 1,
+          "explanation": "Verweise weiter und lass den betroffenen Bereich aus, bis eine medizinische Fachperson die Klientin untersucht hat."
+        }
+      ]
+    }
+  ]
 }

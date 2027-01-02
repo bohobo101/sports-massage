@@ -1,3 +1,347 @@
 {
-  "lessons": []
+  "lessons": [
+    {
+      "id": "m22-l1-movement-legs",
+      "title": "Bewegungsgruppen: Hüften und Beine",
+      "sections": [
+        {
+          "id": "m22-l1-squat",
+          "heading": "Die Kniebeuge: Stuhlhaltung und jeder Stuhl, auf dem du sitzt",
+          "paragraphs": [
+            "Diese Muskeln hast du nach ihrem Wohnort kennengelernt. Lerne sie jetzt noch einmal nach dem kennen, was sie gemeinsam tun. Eine **Bewegungsgruppe** ist ein Team von Muskeln, die sich eine Aufgabe teilen, auch wenn sie an verschiedenen Orten sitzen.",
+            "Eine **Kniebeuge** beugt Hüften, Knie und Sprunggelenke gleichzeitig. Im Yoga ist es die Stuhlhaltung. Im Alltag ist es Hinsetzen, Aufstehen und vom Klo hochkommen.",
+            "Auf dem Weg nach unten werden **Quadrizeps** und **großer Gesäßmuskel** länger, während sie arbeiten, wie Bremsen. Das ist eine exzentrische Kontraktion (ein Muskel wird unter Arbeit länger) aus Modul 4. Auf dem Weg nach oben verkürzen sie sich und schieben: Der Quadrizeps streckt die Knie und der große Gesäßmuskel streckt die Hüften.",
+            "Der **Rückenstrecker** verhindert, dass dein Rumpf nach vorn kippt. Hältst du auf halbem Weg an, wie in der Stuhlhaltung, steht das ganze Team still, arbeitet aber weiter: eine isometrische Kontraktion."
+          ],
+          "picture": "Die Queen, wie sie sich in einem sehr schweren Gewand auf den Thron senkt. Sie darf nicht plumpsen. Ihr Quadrizeps und ihr Gesäß lassen sie langsam hinab, und ihr Rücken bleibt die ganze Zeit majestätisch aufrecht.",
+          "memoryAid": {
+            "title": "Queen Geht Runter",
+            "text": "Quadrizeps, Gesäßmuskel (großer), Rückenstrecker: das Kniebeuge-Team. Stell dir vor, wie sich die Queen langsam auf ihren Thron setzt."
+          },
+          "onTheCouch": "Wenn eine Klientin sagt: „Es tut weh, vom Stuhl aufzustehen“, hast du jetzt eine Liste zum Durchdenken: Quadrizeps, großer Gesäßmuskel, Rückenstrecker und die Hüft- und Kniegelenke, die sie bewegen. Das ist ein Ausgangspunkt für die Suche, keine Diagnose.",
+          "simpler": "Hinsetzen und Aufstehen ist eine Kniebeuge. Die Vorderseite der Oberschenkel (Quadrizeps) und das Gesäß (großer Gesäßmuskel) lassen dich langsam hinab und drücken dich wieder hoch. Die Rückenmuskeln verhindern, dass dein Rumpf nach vorn kippt."
+        },
+        {
+          "id": "m22-l1-hinge",
+          "heading": "Die Hüftbeuge: Vorbeuge und die Socken aufheben",
+          "paragraphs": [
+            "Eine **Hüftbeuge** knickt dich in den Hüften ab, während die Knie fast gestreckt bleiben. Im Yoga ist es die Vorbeuge. Im Alltag ist es, sich nach einer Socke zu bücken, und im Fitnessstudio das Kreuzheben.",
+            "Die **Beinbeuger** entspringen an den Sitzbeinhöckern und ziehen hinten über die Hüfte, deshalb werden sie beim Vorbeugen gedehnt. Zusammen mit dem **großen Gesäßmuskel** kontrollieren sie den Weg nach unten und ziehen dann die Hüften gerade, um dich hochzubringen. Der **Rückenstrecker** kontrolliert die Wirbelsäule.",
+            "Hier kommt eine Überraschung. Wenn man in einer vollen Vorbeuge ganz nach unten hängt, werden die Rückenstrecker im unteren Rücken oft still. Die Bänder und Bandscheiben sowie die gedehnten Muskeln selbst übernehmen mehr von der Last. Das nennt man das **Flexions-Relaxations-Phänomen**."
+          ],
+          "picture": "Ein umgelegtes Gartentor. Die Hüften sind das Scharnier, der Rumpf ist das Tor, und die Beinbeuger sind die starke Feder, die es daran hindert, aufzuschlagen, und es wieder zuzieht.",
+          "memoryAid": {
+            "title": "Bitte Richtig Gebeugt",
+            "text": "Beinbeuger, Rückenstrecker, Gesäßmuskel: das Hüftbeuge-Team, alles auf der Körperrückseite. Bei der Kniebeuge werden die Knie stark gebeugt, bei der Hüftbeuge kaum."
+          },
+          "onTheCouch": "Eine Klientin, die in der Vorbeuge ein Ziehen hinten am Oberschenkel spürt, spürt die Beinbeuger länger werden. Frag genau, wo sie es spürt. Kribbeln, Taubheit oder ein Schmerz, der ins Bein schießt, ist keine normale Dehnung, also hör auf und verweise weiter.",
+          "simpler": "Sich mit fast gestreckten Knien aus den Hüften nach vorn zu beugen ist eine Hüftbeuge. Beinbeuger, Gesäß und Rückenmuskeln kontrollieren den Weg nach unten und ziehen dich wieder hoch. Alle drei liegen auf der Körperrückseite."
+        },
+        {
+          "id": "m22-l1-lunge",
+          "heading": "Der Ausfallschritt: Krieger 1 und zwei Treppenstufen auf einmal",
+          "paragraphs": [
+            "Beim **Ausfallschritt** haben die beiden Beine verschiedene Aufgaben. Im Yoga denk an Krieger 1 oder den tiefen Ausfallschritt.",
+            "Das vordere Bein macht seine eigene Kniebeuge. Der **Quadrizeps** kontrolliert das Knie, der **große Gesäßmuskel** die Hüfte. Der **mittlere Gesäßmuskel** hilft, alles von der Seite her stabil zu halten.",
+            "Das hintere Bein ist hinter dir ausgestreckt, diese Hüfte ist also gestreckt. Dadurch werden die Hüftbeuger an der Vorderseite gedehnt, vor allem der **Musculus iliopsoas**.",
+            "Der **gerade Schenkelmuskel** (Rectus femoris) zieht über Hüfte und Knie. Im tiefen Ausfallschritt dehnt ihn das zusätzliche Beugen des hinteren Knies an beiden Enden."
+          ],
+          "picture": "Ein Fechter im Ausfall. Das vordere Bein kämpft, gebeugt und gespannt. Das hintere Bein bleibt zurück, und vorn an dieser Hüfte öffnet sich alles wie eine Tür.",
+          "memoryAid": {
+            "title": "Vorderes Bein kämpft, hintere Hüfte öffnet sich",
+            "text": "Vorderes Bein: Quadrizeps und Gesäß arbeiten. Hintere Hüfte: Iliopsoas und gerader Schenkelmuskel werden länger."
+          },
+          "onTheCouch": "Klientinnen, die den ganzen Tag sitzen, spüren im Ausfallschritt vielleicht eine starke Dehnung vorn an der hinteren Hüfte. Das ist der Bereich von Iliopsoas und geradem Schenkelmuskel aus Modul 13. Sagt eine Klientin „Ausfallschritte tun weh“, frag immer, welches Bein und ob es vorn oder hinten war.",
+          "simpler": "Beim Ausfallschritt arbeitet das vordere Bein wie bei einer Kniebeuge mit Oberschenkel- und Gesäßmuskeln. Das hintere Bein ist hinter dir gestreckt, wodurch die Muskeln vorn an dieser Hüfte gedehnt werden."
+        },
+        {
+          "id": "m22-l1-balance",
+          "heading": "Der Einbeinstand: der Baum und das Hosen-Anziehen",
+          "paragraphs": [
+            "Auf einem Bein zu stehen sieht nach Nichtstun aus. Ist es aber nicht. Im Yoga ist es der Baum, und im Alltag ist es die Hälfte jedes Schrittes, den du machst.",
+            "Der **mittlere Gesäßmuskel** am Standbein hält das Becken waagerecht. Du kennst ihn als Kellnertablett aus Lektion 15.2.",
+            "Weiter unten korrigiert das Sprunggelenk ständig winzig nach. Der **lange Wadenbeinmuskel** (Fibularis longus) außen am Unterschenkel hilft mit seinem Partner, dem **kurzen Wadenbeinmuskel** (Fibularis brevis), ein Umknicken des Sprunggelenks zu verhindern.",
+            "Das angehobene Bein im Baum ist in der Hüfte gebeugt, nach außen gedreht und im Knie gebeugt. Das ist die Schneidersitz-Position aus Modul 14, also hilft der **Schneidermuskel** (Sartorius), es dorthin zu bringen."
+          ],
+          "picture": "Ein Flamingo in Kellnerweste. Die Hüfte hält das Getränketablett genau waagerecht, während das Sprunggelenk darunter wackelt und ständig winzig nachkorrigiert.",
+          "memoryAid": {
+            "title": "Hüfte hält, Sprunggelenk wackelt",
+            "text": "Der mittlere Gesäßmuskel auf der Standseite hält das Becken waagerecht. Der lange Wadenbeinmuskel und die anderen Muskeln am Sprunggelenk machen die wackligen kleinen Korrekturen."
+          },
+          "onTheCouch": "Bitte eine Klientin, neben der Liege auf einem Bein zu stehen, mit etwas zum Festhalten. Beobachte Becken und Sprunggelenk, vergleiche beide Seiten und schreib auf, was du siehst. Wackeln allein sagt dir nicht, welcher Muskel schwach ist.",
+          "simpler": "Wenn du auf einem Bein stehst, hält der mittlere Gesäßmuskel auf dieser Seite deine Hüften waagerecht. Die Muskeln rund ums Sprunggelenk korrigieren ständig ein wenig, damit du nicht umfällst."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m22-q1-1",
+          "prompt": "Kniebeuge: Was tut der Quadrizeps, wenn du dich langsam in die Stuhlhaltung senkst?",
+          "options": [
+            "Er verkürzt sich und zieht dich nach unten",
+            "Er wird unter Arbeit länger, wie eine Bremse",
+            "Er schaltet ab und lässt die Schwerkraft machen",
+            "Er beugt die Knie"
+          ],
+          "answer": 1,
+          "explanation": "Er wird unter Arbeit länger, eine exzentrische Kontraktion. Der Quadrizeps kann das Knie nur strecken, nicht beugen. Die Schwerkraft senkt dich, der Quadrizeps bestimmt, wie schnell. Würde er abschalten, würdest du auf den Boden fallen."
+        },
+        {
+          "id": "m22-q1-2",
+          "prompt": "Kniebeuge: Welches Team steht hinter „Queen Geht Runter“?",
+          "options": [
+            "Quadrizeps, Musculus gracilis, Soleus",
+            "Musculus quadratus lumborum, mittlerer Gesäßmuskel, Schneidermuskel",
+            "Quadrizeps, großer Gesäßmuskel, Rückenstrecker",
+            "Quadrizeps, Gastrocnemius, Musculus semitendinosus"
+          ],
+          "answer": 2,
+          "explanation": "Quadrizeps für die Knie, großer Gesäßmuskel für die Hüften, Rückenstrecker für den Rumpf. Andere Listen beginnen ähnlich, deshalb entscheidet nicht der Anfangsbuchstabe allein, sondern das Muskelteam. Gracilis und Schneidermuskel sind schlanke bandförmige Muskeln, und der Quadratus lumborum neigt vor allem den unteren Rücken zur Seite und stabilisiert ihn."
+        },
+        {
+          "id": "m22-q1-3",
+          "prompt": "Hüftbeuge: Warum dehnt die Vorbeuge mit fast gestreckten Knien die Beinbeuger?",
+          "options": [
+            "Sie entspringen an den Sitzbeinhöckern und ziehen hinten über die Hüfte",
+            "Sie heben das Knie zur Brust",
+            "Sie setzen an der Lendenwirbelsäule an",
+            "Sie liegen auf der Vorderseite des Oberschenkels"
+          ],
+          "answer": 0,
+          "explanation": "Beim Vorbeugen entfernen sich die Sitzbeinhöcker vom Knie, also werden die Beinbeuger länger. Das Knie anheben und an der Lendenwirbelsäule ansetzen beschreibt beides den Iliopsoas. Vorn am Oberschenkel sitzt der Quadrizeps."
+        },
+        {
+          "id": "m22-q1-4",
+          "prompt": "Hüftbeuge: Was passiert oft mit dem unteren Rückenstrecker, wenn jemand in einer vollen Vorbeuge ganz nach unten hängt?",
+          "options": [
+            "Er arbeitet am stärksten",
+            "Er wird still, und andere Gewebe übernehmen mehr von der Last",
+            "Er beugt die Knie",
+            "Er zieht den Rumpf weiter nach unten"
+          ],
+          "answer": 1,
+          "explanation": "Er wird oft still: das Flexions-Relaxations-Phänomen. „Er arbeitet am stärksten“ ist verlockend, weil er auf dem Weg nach unten arbeitet. Er zieht nicht über das Knie, und er streckt die Wirbelsäule, statt sie nach unten zu ziehen."
+        },
+        {
+          "id": "m22-q1-5",
+          "prompt": "Ausfallschritt: Welcher Muskel wird vorn an der hinteren Hüfte gedehnt?",
+          "options": [
+            "Großer Gesäßmuskel",
+            "Musculus biceps femoris",
+            "Musculus iliopsoas",
+            "Musculus tibialis anterior"
+          ],
+          "answer": 2,
+          "explanation": "Der Iliopsoas beugt die Hüfte, also wird er beim Strecken der Hüfte länger: Die hintere Hüfte öffnet sich. Großer Gesäßmuskel und Biceps femoris liegen hinten an Hüfte und Oberschenkel. Der Tibialis anterior sitzt am Schienbein und erreicht die Hüfte nicht."
+        },
+        {
+          "id": "m22-q1-6",
+          "prompt": "Ausfallschritt: Eine Klientin im tiefen Ausfallschritt beugt zusätzlich das hintere Knie. Welchen Muskel dehnt das noch mehr, weil er über Hüfte und Knie zieht?",
+          "options": [
+            "Gerader Schenkelmuskel",
+            "Musculus vastus lateralis",
+            "Soleus",
+            "Mittlerer Gesäßmuskel"
+          ],
+          "answer": 0,
+          "explanation": "Der gerade Schenkelmuskel ist der einzige Teil des Quadrizeps, der bis zum Becken reicht, deshalb wird er an beiden Enden gedehnt. Der Vastus lateralis zieht nur über das Knie, der Soleus nur über den Bereich des Sprunggelenks und der mittlere Gesäßmuskel nur über die Hüfte."
+        },
+        {
+          "id": "m22-q1-7",
+          "prompt": "Einbeinstand: Du stehst im Baum auf dem linken Bein. Welcher Muskel hält dein Becken waagerecht?",
+          "options": [
+            "Rechter mittlerer Gesäßmuskel",
+            "Linker mittlerer Gesäßmuskel",
+            "Rechter Schneidermuskel",
+            "Linker Musculus biceps femoris"
+          ],
+          "answer": 1,
+          "explanation": "Der linke: Die Standseite hält das Tablett. Der rechte mittlere Gesäßmuskel ist die klassische Verwechslung. Die angehobene rechte Seite ist die, die absinken würde, deshalb schaut man dorthin. Der rechte Schneidermuskel hilft, das angehobene Bein zu positionieren, und der Biceps femoris beugt das Knie und hilft, die Hüfte zu strecken."
+        },
+        {
+          "id": "m22-q1-8",
+          "prompt": "Einbeinstand: Welcher Muskel außen am Unterschenkel hilft, das Sprunggelenk vor dem Umknicken zu bewahren?",
+          "options": [
+            "Langer Wadenbeinmuskel",
+            "Musculus gracilis",
+            "Musculus semimembranosus",
+            "Musculus vastus medialis"
+          ],
+          "answer": 0,
+          "explanation": "Der lange Wadenbeinmuskel läuft außen am Unterschenkel entlang und dreht die Fußsohle nach außen, was einem Umknicken nach innen entgegenwirkt. Gracilis, Semimembranosus und Vastus medialis sind Oberschenkelmuskeln, die das Sprunggelenk nicht erreichen."
+        }
+      ]
+    },
+    {
+      "id": "m22-l2-movement-trunk-arms",
+      "title": "Bewegungsgruppen: Rumpf und Arme",
+      "sections": [
+        {
+          "id": "m22-l2-push",
+          "heading": "Das Drücken: das Brett und ein liegengebliebenes Auto anschieben",
+          "paragraphs": [
+            "Beim **Drücken** schiebst du etwas von deiner Brust weg oder deine Brust vom Boden weg. Im Yoga ist es das Brett (Plank) und das langsame Absenken ins tiefe Brett (Chaturanga).",
+            "Die Hauptbeweger sind der **große Brustmuskel**, der vordere (**anteriore**) Teil des **Deltamuskels** und der **Trizeps**. Brustmuskel und Deltamuskel bewegen den Arm im Schultergelenk. Der Trizeps streckt den Ellenbogen.",
+            "Der **vordere Sägemuskel** lässt die Schulterblätter um die Rippen nach vorn gleiten und hilft, sie am Brustkorb zu halten.",
+            "Beim Absenken werden die Hauptbeweger kontrolliert länger, genau wie der Quadrizeps bei der Kniebeuge. Währenddessen verhindern die Bauchmuskeln, darunter die **schrägen Bauchmuskeln**, dass deine Mitte durchhängt."
+          ],
+          "picture": "Du schiebst ein liegengebliebenes Auto an. Brust, Vorderseite der Schultern und Rückseite der Arme schieben alle mit, deine Schulterblätter gleiten um die Rippen nach vorn, und dein Bauch ist angespannt, damit du nicht in der Mitte einknickst.",
+          "memoryAid": {
+            "title": "Brav Drücken, Tief Senken",
+            "text": "Brustmuskel, vorderer Deltamuskel, Trizeps, Sägemuskel: das Drück-Team. Im Brett geben deine Hände dem Boden ordentlich Druck."
+          },
+          "onTheCouch": "Eine Klientin, die gerade mit Liegestützen oder viel Chaturanga angefangen hat, hat vielleicht Muskelkater an der Brust, vorn an der Schulter und hinten am Oberarm. Das ist das Drück-Team. Prüfe alles davon, nicht nur die Stelle, auf die sie zeigt.",
+          "simpler": "Beim Drücken arbeiten die Brust (großer Brustmuskel), die Vorderseite der Schulter (vorderer Deltamuskel) und die Rückseite des Arms (Trizeps). Der vordere Sägemuskel bewegt die Schulterblätter nach vorn, und die Bauchmuskeln halten den Körper gerade."
+        },
+        {
+          "id": "m22-l2-reach",
+          "heading": "Das Überkopfgreifen: herabschauender Hund und das oberste Regal",
+          "paragraphs": [
+            "Für ein **Greifen über Kopf** müssen sich zwei Dinge bewegen: der Arm und das Schulterblatt. Im Yoga siehst du es im herabschauenden Hund und in jeder Haltung mit den Armen neben den Ohren.",
+            "Der **Deltamuskel** hebt den Arm. Der **vordere Sägemuskel** und der **Trapezmuskel** arbeiten zusammen, um das Schulterblatt so zu drehen, dass sich die Gelenkpfanne nach oben wendet. Das nennt man **Aufwärtsrotation**, und ohne sie kann der Arm nicht ganz nach oben.",
+            "Der **breite Rückenmuskel** zieht einen erhobenen Arm wieder nach unten, deshalb muss er länger werden, damit der Arm nach oben kann.",
+            "Der herabschauende Hund nimmt die Beine dazu. Die Hüften sind gebeugt, die Knie fast gestreckt und die Fersen streben zum Boden, deshalb werden auch **Beinbeuger** und **Gastrocnemius** gedehnt."
+          ],
+          "picture": "Du greifst nach der Keksdose auf dem obersten Regal. Dein Arm geht hoch, darunter dreht sich dein Schulterblatt wie eine Satellitenschüssel zum Himmel, und der breite Rückenmuskel an deiner Seite gibt nach wie ein Seil.",
+          "memoryAid": {
+            "title": "Heben und drehen, der Breite lässt los",
+            "text": "Der Deltamuskel hebt den Arm. Vorderer Sägemuskel und Trapezmuskel drehen das Blatt. Der breite Rückenmuskel muss loslassen und länger werden."
+          },
+          "onTheCouch": "Wenn eine Klientin nicht angenehm über Kopf greifen kann, schau nicht nur auf das Schultergelenk. Beobachte von hinten die Bewegung des Schulterblatts, vergleiche die Seiten und denk auch an den breiten Rückenmuskel. Ein plötzlicher Bewegungsverlust oder Schmerzen nach einem Sturz müssen weiterverwiesen werden.",
+          "simpler": "Beim Hochgreifen hebt der Deltamuskel den Arm, während vorderer Sägemuskel und Trapezmuskel das Schulterblatt nach oben drehen. Der breite Rückenmuskel muss sich dehnen. Der herabschauende Hund dehnt außerdem Beinbeuger und Waden."
+        },
+        {
+          "id": "m22-l2-twist",
+          "heading": "Die Drehung: Drehsitz und rückwärts einparken",
+          "paragraphs": [
+            "Eine **Drehung** bewegt den Rumpf in der Transversalebene. Im Yoga ist es der Drehsitz. Im Alltag ist es der Blick über die Schulter beim Rückwärtsfahren.",
+            "Die schrägen Bauchmuskeln arbeiten als diagonales Paar. Um nach rechts zu drehen, arbeitet der rechte **Musculus obliquus internus** mit dem linken **Musculus obliquus externus**. Für die Drehung nach links tauschst du sie.",
+            "Der innere schräge Bauchmuskel dreht dich also zu seiner eigenen Seite, der äußere zur Gegenseite. Ihre Fasern verlaufen in verschiedenen Winkeln, aber sie arbeiten als ein diagonales Paar über den Bauch zusammen.",
+            "Auch der Rücken hilft: Der **Rückenstrecker** streckt hauptsächlich die Wirbelsäule, deshalb spielt er bei der Drehung eine kleinere Rolle."
+          ],
+          "picture": "Eine Schärpe an einer Schönheitskönigin, von den linken Rippen hinunter zur rechten Hüfte. Zieh die Schärpe fest, und die linke Schulter wird nach rechts herumgezogen.",
+          "memoryAid": {
+            "title": "Gleiche Seite innen, andere Seite außen",
+            "text": "Drehung nach rechts? Der rechte (gleiche Seite) innere und der linke (andere Seite) äußere schräge Bauchmuskel machen das. Internus heißt innen, externus heißt außen."
+          },
+          "onTheCouch": "Golfer, Tennisspielerinnen und Ruderer, die nur auf einer Seite rudern, drehen sich viel. Ist die Drehung in eine Richtung unangenehm, denk an das Paar: Der arbeitende Muskel liegt vielleicht auf der Seite gegenüber der Drehrichtung.",
+          "simpler": "Für eine Drehung nach rechts nutzt du den inneren schrägen Bauchmuskel rechts und den äußeren links. Nach links ist es umgekehrt. Sie arbeiten als diagonales Paar."
+        },
+        {
+          "id": "m22-l2-backbend",
+          "heading": "Die Rückbeuge: die Kobra und sich nach langer Autofahrt strecken",
+          "paragraphs": [
+            "Eine **Rückbeuge** streckt die Wirbelsäule nach hinten. Im Yoga denk an die Kobra: Du liegst auf dem Bauch und hebst die Brust.",
+            "Der **Rückenstrecker** hebt an, und in der Kobra können die Arme helfen, indem sie sich in den Boden drücken. In Haltungen, die auch die Hüften mit nach hinten nehmen, etwa der Brücke, streckt der **große Gesäßmuskel** die Hüften.",
+            "Die Körpervorderseite muss länger werden, damit das möglich ist. Der **gerade Bauchmuskel** rollt dich nach vorn ein, deshalb wird er beim Zurückbeugen gedehnt.",
+            "Das ist das Gegenteil eines Sit-ups. Beim Sit-up arbeitet die Vorderseite und der Rücken wird länger. Bei der Rückbeuge tauschen sie die Aufgaben, wie die Agonist-Antagonist-Paare in Modul 4."
+          ],
+          "picture": "Eine Kobra, die aus dem Korb eines Schlangenbeschwörers aufsteigt. Auf ihrem ganzen Rücken ziehen Muskeln sie hoch. Auf ihrem ganzen Bauch rollt sich die Haut aus wie ein Teppich.",
+          "memoryAid": {
+            "title": "Rücken arbeitet, Vorderseite rollt sich aus",
+            "text": "Rückbeuge: Rückenstrecker arbeitet, gerader Bauchmuskel wird länger. Sit-up: Vorderseite arbeitet, Rücken wird länger."
+          },
+          "onTheCouch": "Frag, was eine Klientin in einer Rückbeuge spürt und wo. Eine Dehnung an der Vorderseite ist zu erwarten. Schmerzen im unteren Rücken oder Beschwerden, die ins Bein ziehen, sind ein Grund, diese Bewegung nicht weiter zu testen und an eine Weiterverweisung zu denken.",
+          "simpler": "Bei der Rückbeuge heben dich die Muskeln entlang der Wirbelsäule (Rückenstrecker) an, und die Bauchmuskeln (gerader Bauchmuskel) werden gedehnt. Beim Sit-up ist es umgekehrt."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m22-q2-1",
+          "prompt": "Drücken: Welches Team steckt hinter „Brav Drücken, Tief Senken“?",
+          "options": [
+            "Piriformis, Adduktoren, TFL, Schneidermuskel",
+            "Großer Brustmuskel, vorderer Deltamuskel, Trizeps, vorderer Sägemuskel",
+            "Kleiner Brustmuskel, Bizeps, Trapezmuskel, Supraspinatus",
+            "Psoas, Bauchmuskeln, Trapezmuskel, Soleus"
+          ],
+          "answer": 1,
+          "explanation": "Brustmuskel, vorderer Deltamuskel, Trizeps, Sägemuskel. Piriformis und Co. sind Hüftmuskeln. Der Bizeps beugt den Ellenbogen und ist deshalb ein Zugmuskel. Der Psoas hebt das Knie, der Soleus streckt den Fuß."
+        },
+        {
+          "id": "m22-q2-2",
+          "prompt": "Drücken: Bei einer Yogaschülerin hängt im Brett die Körpermitte zum Boden durch. Welche Muskeln sollten sie halten?",
+          "options": [
+            "Bauchmuskeln, einschließlich der schrägen Bauchmuskeln",
+            "Musculi rhomboidei",
+            "Beinbeuger",
+            "Bizeps"
+          ],
+          "answer": 0,
+          "explanation": "Die Bauchmuskeln stützen die Vorderseite des Rumpfes gegen die Schwerkraft. Die Rhomboiden ziehen die Schulterblätter zusammen, die Beinbeuger beugen das Knie und strecken die Hüfte, und der Bizeps beugt den Ellenbogen. Keiner davon verhindert, dass der Bauch absackt."
+        },
+        {
+          "id": "m22-q2-3",
+          "prompt": "Greifen: Welches Paar dreht das Schulterblatt nach oben, wenn du den Arm über den Kopf hebst?",
+          "options": [
+            "Musculi rhomboidei und breiter Rückenmuskel",
+            "Kleiner Brustmuskel und Bizeps",
+            "Vorderer Sägemuskel und Trapezmuskel",
+            "Trizeps und Musculus teres minor"
+          ],
+          "answer": 2,
+          "explanation": "Vorderer Sägemuskel und Trapezmuskel arbeiten als Paar, um die Gelenkpfanne nach oben zu drehen. Die Rhomboiden drehen das Blatt andersherum, und der breite Rückenmuskel zieht den Arm nach unten. Der kleine Brustmuskel zieht die Schulter nach vorn und unten."
+        },
+        {
+          "id": "m22-q2-4",
+          "prompt": "Greifen: Welcher Muskel muss länger werden, damit der Arm über den Kopf kann?",
+          "options": [
+            "Deltamuskel",
+            "Breiter Rückenmuskel",
+            "Supraspinatus",
+            "Vorderer Sägemuskel"
+          ],
+          "answer": 1,
+          "explanation": "Der breite Rückenmuskel zieht einen erhobenen Arm nach unten, deshalb muss er loslassen und länger werden. Deltamuskel und Supraspinatus heben den Arm, und der vordere Sägemuskel dreht das Schulterblatt, diese drei arbeiten also daran, ihn hinaufzubringen."
+        },
+        {
+          "id": "m22-q2-5",
+          "prompt": "Drehung: Du schaust beim Rückwärtsfahren über die rechte Schulter. Welches Paar dreht deinen Rumpf?",
+          "options": [
+            "Rechter Musculus obliquus internus und linker Musculus obliquus externus",
+            "Linker Musculus obliquus internus und rechter Musculus obliquus externus",
+            "Beide äußeren schrägen Bauchmuskeln",
+            "Beide inneren schrägen Bauchmuskeln"
+          ],
+          "answer": 0,
+          "explanation": "Gleiche Seite innen, andere Seite außen. Das Paar linker innerer und rechter äußerer dreht dich nach links, das ist die verlockende Verwechslung. Zwei äußere oder zwei innere würden in entgegengesetzte Richtungen ziehen, sodass sich ihre Drehungen aufheben."
+        },
+        {
+          "id": "m22-q2-6",
+          "prompt": "Drehung: In welcher Ebene findet ein Drehsitz statt?",
+          "options": [
+            "Sagittalebene",
+            "Frontalebene",
+            "Transversalebene",
+            "In keiner davon"
+          ],
+          "answer": 2,
+          "explanation": "Transversalebene, die Ebene der Drehung. Die Sagittalebene steht für Beugen nach vorn und hinten, wie Vorbeuge und Kobra. Die Frontalebene steht für Bewegungen zur Seite, etwa eine Seitneigung."
+        },
+        {
+          "id": "m22-q2-7",
+          "prompt": "Rückbeuge: Was tut der gerade Bauchmuskel in der Kobra?",
+          "options": [
+            "Er hebt die Brust vom Boden",
+            "Er wird länger, während sich die Körpervorderseite öffnet",
+            "Er dreht den Rumpf",
+            "Er streckt die Hüften"
+          ],
+          "answer": 1,
+          "explanation": "Er wird länger: Rücken arbeitet, Vorderseite rollt sich aus. Die Brust hebt der Rückenstrecker, mit Hilfe der Arme. Den Rumpf drehen vor allem die schrägen Bauchmuskeln, und die Hüften streckt der große Gesäßmuskel."
+        },
+        {
+          "id": "m22-q2-8",
+          "prompt": "Rückbeuge: Welcher Muskel streckt die Hüften und hebt dich in die Brücke?",
+          "options": [
+            "Großer Gesäßmuskel",
+            "Musculus iliopsoas",
+            "Gerader Schenkelmuskel",
+            "Großer Brustmuskel"
+          ],
+          "answer": 0,
+          "explanation": "Der große Gesäßmuskel ist der Hauptstrecker der Hüfte. Iliopsoas und gerader Schenkelmuskel beugen beide die Hüfte, werden in der Brücke also gedehnt. Der große Brustmuskel bewegt den Arm."
+        }
+      ]
+    }
+  ]
 }
