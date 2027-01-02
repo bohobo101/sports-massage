@@ -1,3 +1,332 @@
 {
-  "lessons": []
+  "lessons": [
+    {
+      "id": "m27-l1-trigger-points",
+      "title": "Teoría de los puntos gatillo: el nudo que duele",
+      "sections": [
+        {
+          "id": "m27-l1-what",
+          "heading": "Qué es un punto gatillo",
+          "paragraphs": [
+            "Un **punto gatillo** se describe como un punto pequeño y muy sensible en una banda tensa del músculo. Al presionarlo puede doler ahí y a veces en otro sitio, lo que se llama **dolor referido**.",
+            "La sensibilidad es real, pero la explicación está en discusión. Una revisión de 2015 dijo que la teoría de los puntos gatillo ha quedado refutada, aunque el dolor que siente la gente no. Una revisión de la exploración manual también halló que los examinadores a menudo no se ponen de acuerdo sobre dónde están los puntos."
+          ],
+          "picture": "Una cuerda de guitarra tensa con un nudo. Pulsa el nudo y vibra toda la cuerda, y el sonido llega más lejos que el nudo.",
+          "memoryAid": {
+            "title": "Punto sensible, dolor a distancia",
+            "text": "Un punto gatillo es sensible donde presionas y puede doler en otro sitio."
+          },
+          "onTheCouch": "Presiona con suavidad y pregunta si el dolor se queda donde está o viaja, y si es el dolor por el que vino. Anota lo que te diga.",
+          "simpler": "Un punto gatillo es un punto sensible en una banda tensa del músculo. Al presionarlo puede doler ahí y a veces en otro sitio. Los expertos no se ponen de acuerdo sobre su causa."
+        },
+        {
+          "id": "m27-l1-use",
+          "heading": "Cómo usar la idea con seguridad",
+          "paragraphs": [
+            "El método habitual es una presión constante, aumentada hasta un nivel que tu cliente tolere y mantenida hasta que el dolor ceda. Una revisión de 15 estudios halló que esto puede reducir el dolor de cuello a corto plazo. Sobre los resultados duraderos hay menos que decir.",
+            "Puede aparecer dolor referido, así que avisa a tu cliente. Para si el dolor es agudo o excesivo, o si hay entumecimiento u hormigueo. Nunca presiones sobre una posible fractura o un coágulo de sangre. El dolor y la hinchazón en una pantorrilla o un muslo necesitan consejo médico urgente, no masaje."
+          ],
+          "picture": "Girar un regulador de luz, no darle a un interruptor. Sube poco a poco, mantén y deja que el brillo se apague.",
+          "memoryAid": {
+            "title": "Sube, mantén, cede",
+            "text": "Aumenta la presión despacio, mantenla y espera a que el dolor ceda."
+          },
+          "onTheCouch": "Acuerda una palabra o una señal con la mano para parar antes de empezar, para que tu cliente pueda detenerte en cualquier momento.",
+          "simpler": "Presiona despacio y mantén hasta que el dolor ceda. Puede sentirse en otro sitio, así que avisa a tu cliente. Para si es agudo o excesivo, o si hay entumecimiento u hormigueo."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m27-q1-1",
+          "prompt": "¿Qué es el dolor referido?",
+          "options": [
+            "Dolor que se siente en un lugar distinto de donde está el problema",
+            "Dolor por un hueso roto",
+            "Dolor que solo dura un segundo",
+            "Dolor causado por el frío"
+          ],
+          "explanation": "El dolor referido se siente en un lugar distinto de su origen. Las otras opciones describen cosas diferentes."
+        },
+        {
+          "id": "m27-q1-2",
+          "prompt": "¿Cómo deberías describir a un cliente la teoría de los puntos gatillo?",
+          "options": [
+            "Como un hecho probado",
+            "Como una idea sobre la que los expertos aún discrepan, aunque la molestia es real",
+            "Como prueba de que el dolor es imaginario",
+            "Como un diagnóstico"
+          ],
+          "explanation": "La molestia es real, pero la explicación se discute. Decir que está probada es pasarse por un lado, y decir que el dolor es imaginario es pasarse por el otro."
+        },
+        {
+          "id": "m27-q1-3",
+          "prompt": "¿Cuándo debes dejar de presionar un punto gatillo?",
+          "options": [
+            "Cuando tu cliente respira despacio",
+            "Cuando hay entumecimiento, hormigueo o dolor agudo",
+            "Cuando se siente un dolor sordo cerca",
+            "Cuando tu cliente hace una pregunta"
+          ],
+          "explanation": "El entumecimiento, el hormigueo o un dolor agudo significan parar. Un dolor sordo cerca puede ser dolor referido normal, así que avisa de ello y comprueba que sea tolerable."
+        },
+        {
+          "id": "m27-q1-4",
+          "prompt": "Tu cliente tiene un dolor palpitante e hinchazón en una pantorrilla. ¿Qué haces?",
+          "options": [
+            "Presionar con firmeza el punto dolorido",
+            "No dar masaje y decirle que busque consejo médico urgente",
+            "Usar una presión más ligera",
+            "Estirar la pantorrilla y revisar la semana que viene"
+          ],
+          "explanation": "Pueden ser signos de un coágulo de sangre, que necesita consejo médico urgente. Ningún masaje ni estiramiento, por ligero que sea, es seguro hasta que se descarte un coágulo."
+        }
+      ]
+    },
+    {
+      "id": "m27-l2-prt",
+      "title": "Técnica de liberación posicional: encontrar la posición cómoda",
+      "sections": [
+        {
+          "id": "m27-l2-what",
+          "heading": "Llevar el cuerpo a un punto cómodo",
+          "paragraphs": [
+            "La **técnica de liberación posicional (PRT)** está muy relacionada con la técnica de **strain-counterstrain**, que el osteópata Lawrence Jones desarrolló en 1955. Buscas un punto sensible y luego mueves el cuerpo de forma pasiva hasta una posición de comodidad, en la que el tejido queda acortado y la sensibilidad baja.",
+            "Mantén esa posición, a menudo unos 90 segundos en counterstrain, luego devuelve a tu cliente despacio a la posición neutra y vuelve a comprobar el punto. Se llama técnica indirecta, porque te alejas de la tensión en lugar de ir hacia ella."
+          ],
+          "picture": "Desenredar un collar. Lo sostienes en la posición en la que los nudos se aflojan y luego lo sacas despacio.",
+          "memoryAid": {
+            "title": "Busca, pliega, mantén, vuelve",
+            "text": "Busca el punto sensible, pliega el cuerpo alrededor de él, mantén y vuelve despacio."
+          },
+          "onTheCouch": "Pide a tu cliente que puntúe la sensibilidad antes y después. Un cambio de varios puntos en una escala sencilla merece anotarse.",
+          "simpler": "Busca un punto dolorido y mueve a tu cliente hasta una posición en la que deje de doler. Mantenla alrededor de un minuto y medio, devuélvelo despacio y vuelve a comprobar el punto."
+        },
+        {
+          "id": "m27-l2-when",
+          "heading": "Qué dicen las pruebas y cuándo parar",
+          "paragraphs": [
+            "Una revisión de cinco ensayos pequeños halló pruebas de baja calidad de que el counterstrain puede reducir la sensibilidad al presionar un punto. En el dolor lumbar, las pruebas de que la PRT aporte algo a otro tratamiento son muy inciertas, y no se ha demostrado que funcione por sí sola.",
+            "Es suave, así que puede venir bien a un cliente que no quiere presión firme. Para si la posición provoca un dolor nuevo, entumecimiento, hormigueo o mareo, y deriva primero si algo del historial te preocupa."
+          ],
+          "picture": "Un calzo para una silla que cojea. Buscas el punto en el que deja de tambalearse.",
+          "memoryAid": {
+            "title": "Busca el punto cómodo",
+            "text": "El punto cómodo es donde la sensibilidad se calma."
+          },
+          "onTheCouch": "Pide a tu cliente que puntúe el punto sensible del uno al diez antes, durante y después. Dile con sinceridad que a algunas personas les ayuda y que la investigación todavía es escasa.",
+          "simpler": "Es un método suave que puede aliviar un punto dolorido, pero la investigación es débil. Para si la posición causa un dolor nuevo, entumecimiento, hormigueo o mareo."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m27-q2-1",
+          "prompt": "¿Qué posición buscas en la liberación posicional?",
+          "options": [
+            "El estiramiento máximo",
+            "Una posición de comodidad, en la que baja la sensibilidad",
+            "La posición que más duele",
+            "De pie y en posición erguida"
+          ],
+          "explanation": "Acortas el tejido hasta que baja la sensibilidad. Un estiramiento fuerte hace lo contrario, porque va hacia la tensión."
+        },
+        {
+          "id": "m27-q2-2",
+          "prompt": "¿Cuándo debes parar una liberación posicional?",
+          "options": [
+            "Cuando la sensibilidad se alivia",
+            "Cuando la posición provoca un dolor nuevo, entumecimiento u hormigueo",
+            "Cuando tu cliente se relaja",
+            "Cuando la has mantenido diez segundos"
+          ],
+          "explanation": "Los síntomas nuevos significan parar. Que la sensibilidad se alivie y que tu cliente se relaje es lo que buscas, y diez segundos es menos de lo que se suele mantener."
+        },
+        {
+          "id": "m27-q2-3",
+          "prompt": "¿Qué debes hacer después de mantener la posición?",
+          "options": [
+            "Devolver a tu cliente despacio y volver a comprobar el punto",
+            "Traerlo de vuelta rápidamente",
+            "Presionar el punto con toda tu fuerza",
+            "Terminar sin comprobar"
+          ],
+          "explanation": "Vuelve despacio a la posición neutra y comprueba de nuevo para ver qué ha cambiado. Una vuelta rápida o una presión fuerte podrían traer de vuelta la molestia, y sin comprobar no aprendes nada."
+        },
+        {
+          "id": "m27-q2-4",
+          "prompt": "¿Qué solidez tienen las pruebas sobre la liberación posicional?",
+          "options": [
+            "Muy sólidas",
+            "Limitadas, con estudios pequeños y de baja calidad",
+            "Se ha demostrado que no sirve",
+            "Nunca se ha estudiado"
+          ],
+          "explanation": "Las revisiones hallaron cierto beneficio sobre la sensibilidad, pero los estudios eran pequeños y de baja calidad. Eso no demuestra que funcione, ni que no funcione."
+        }
+      ]
+    },
+    {
+      "id": "m27-l3-transverse",
+      "title": "Fricciones transversales: trabajar a través de las fibras",
+      "sections": [
+        {
+          "id": "m27-l3-what",
+          "heading": "Qué es una fricción transversal",
+          "paragraphs": [
+            "Una **fricción transversal** es un movimiento pequeño y profundo que cruza la línea de las fibras, no que la sigue. Se asocia a James Cyriax y se usa sobre todo en tendones y ligamentos. Tu dedo y la piel de tu cliente se mueven juntos, así que no te deslizas sobre la piel.",
+            "El objetivo tradicional es prevenir o deshacer las **adherencias**, que son bandas de tejido parecido a una cicatriz que pegan unas capas con otras. Eso no se ha demostrado. Una revisión Cochrane solo encontró dos ensayos pequeños, con 57 personas, y no había pruebas suficientes para decir si ayuda."
+          ],
+          "picture": "Tocar una cuerda de guitarra meciéndola de lado a lado con la yema de un dedo, sin deslizarte nunca a lo largo de ella.",
+          "memoryAid": {
+            "title": "A través, no a lo largo",
+            "text": "Muévete a través de las fibras, con el dedo y la piel como una sola cosa."
+          },
+          "onTheCouch": "Quédate dentro de lo que tu cliente tolere. Dile que las pruebas son limitadas y acordad cómo vais a valorar si está ayudando.",
+          "simpler": "Una fricción transversal es un movimiento pequeño y profundo a través de las fibras de un tendón o un ligamento. Se ha usado para soltar tejido cicatricial, pero la investigación no ha demostrado que funcione."
+        },
+        {
+          "id": "m27-l3-timing",
+          "heading": "El momento y cuándo no usarla",
+          "paragraphs": [
+            "Deja en paz una lesión reciente. El NHS desaconseja el masaje durante los primeros dos días tras un esguince o una distensión, porque puede aumentar la hinchazón.",
+            "No uses fricciones sobre piel rota, infectada o enferma, articulaciones inflamadas como en la artritis reumatoide, bursitis, depósitos de calcio en tejidos blandos o un nervio atrapado como en el síndrome del túnel carpiano."
+          ],
+          "picture": "Un cartel de «recién pintado» en un banco. Vuelve cuando esté seco y nunca te sientes en la parte marcada como rota.",
+          "memoryAid": {
+            "title": "Piel, articulaciones, bolsas, nervios",
+            "text": "Antes de empezar, descarta problemas de piel, articulaciones inflamadas, bursitis y nervios atrapados."
+          },
+          "onTheCouch": "Pregunta cómo notó la zona tras la última sesión y si la hinchazón ha bajado.",
+          "simpler": "No des masaje a una lesión reciente durante los primeros dos días. Evita las fricciones sobre piel en mal estado, articulaciones inflamadas, bursitis o un nervio atrapado."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m27-q3-1",
+          "prompt": "¿En qué dirección se mueve una fricción transversal?",
+          "options": [
+            "A lo largo de las fibras",
+            "A través de las fibras",
+            "Solo arriba y abajo por la columna",
+            "En círculo alrededor de la articulación"
+          ],
+          "explanation": "Transversal significa a través. Moverse a lo largo de las fibras es otra maniobra, y ni subir por la columna ni el círculo son la dirección."
+        },
+        {
+          "id": "m27-q3-2",
+          "prompt": "¿Qué son las adherencias?",
+          "options": [
+            "Bandas de tejido parecido a una cicatriz que pegan unas capas con otras",
+            "Huesos que se han fusionado",
+            "Células sanguíneas de más",
+            "Verrugas colgantes de la piel"
+          ],
+          "explanation": "Las adherencias son bandas de tejido que hacen que las capas se peguen. No son hueso, sangre ni crecimientos de la piel."
+        },
+        {
+          "id": "m27-q3-3",
+          "prompt": "¿Cuándo debes evitar las fricciones transversales?",
+          "options": [
+            "En un problema de tendón antiguo con la piel sana",
+            "Sobre una bursitis o un nervio atrapado",
+            "Cuando tu cliente está relajado",
+            "Cuando has explicado los límites de las pruebas"
+          ],
+          "explanation": "La bursitis y los nervios atrapados son motivos para evitar las fricciones. Un problema de tendón antiguo es donde se han usado tradicionalmente."
+        },
+        {
+          "id": "m27-q3-4",
+          "prompt": "¿Qué dijo la revisión Cochrane sobre la fricción transversal profunda en los tendones?",
+          "options": [
+            "Deshace todas las adherencias",
+            "No hay pruebas suficientes para saber si ayuda",
+            "Debería sustituir al ejercicio",
+            "Funciona para todo el mundo"
+          ],
+          "explanation": "Solo se encontraron dos ensayos pequeños, así que la respuesta sincera es que no lo sabemos. La idea de que deshace adherencias es tradicional y no se ha demostrado."
+        }
+      ]
+    },
+    {
+      "id": "m27-l4-connective",
+      "title": "Masaje del tejido conjuntivo: enganchar y tirar bajo la piel",
+      "sections": [
+        {
+          "id": "m27-l4-what",
+          "heading": "Enganchar y tirar del tejido bajo la piel",
+          "paragraphs": [
+            "El **masaje del tejido conjuntivo (MTC)** vino de Alemania, donde se llama Bindegewebsmassage. Trabaja la piel y el tejido que hay justo debajo. El terapeuta usa el dedo corazón doblado para enganchar el tejido y hacer trazos de tracción cortos y largos.",
+            "En los ensayos que leímos, el cliente estaba en posición erguida sobre un asiento, y el tratamiento empezaba en la base de la columna antes de subir por la espalda. La idea es que tirar de esta capa desencadena reflejos que afectan al flujo sanguíneo y al dolor, incluso en otras partes del cuerpo. Eso sigue siendo una teoría."
+          ],
+          "picture": "Enganchar con un dedo el borde de una sábana ajustable y tirar, de modo que se mueva una arruga al otro lado de la cama.",
+          "memoryAid": {
+            "title": "Engancha, tira, empieza abajo",
+            "text": "Engancha con el dedo corazón, tira del tejido y empieza en la base de la columna."
+          },
+          "onTheCouch": "Es una habilidad práctica, así que apréndela con tu profesor antes de usarla. Avisa a tu cliente de que se siente como un tirón y no se parece a un masaje corriente.",
+          "simpler": "El masaje del tejido conjuntivo engancha y tira, con un dedo doblado, de la capa que hay justo bajo la piel. A menudo empieza en la base de la columna."
+        },
+        {
+          "id": "m27-l4-use",
+          "heading": "Qué dicen las pruebas y qué revisar",
+          "paragraphs": [
+            "La investigación es escasa. En un ensayo sobre dolor lumbar de larga duración, el MTC y el masaje clásico ayudaron en una medida parecida. En un ensayo con 40 personas con migraña, el MTC hizo más por el dolor de cuello y la discapacidad, mientras que el drenaje linfático manual hizo más por el alivio del dolor y el bienestar.",
+            "Revisa primero la piel en busca de cortes, erupciones, infección o cualquier cosa que no reconozcas. No trates sobre piel con problemas, ni si tu cliente tiene fiebre o una posible fractura."
+          ],
+          "picture": "Dos autobuses distintos que llegan a la misma parada. Para el dolor de espalda, el MTC y el masaje clásico lo hicieron más o menos igual de bien.",
+          "memoryAid": {
+            "title": "Primero revisa la piel",
+            "text": "Busca cortes, erupciones y cambios antes de empezar."
+          },
+          "onTheCouch": "Anota el color de la piel antes y después. Pregunta por enfermedades y medicamentos que afecten a la piel y consulta con un médico si tienes dudas.",
+          "simpler": "Estudios pequeños sugieren que a algunas personas les ayuda más o menos tanto como un masaje corriente. Revisa primero la piel y no trates sobre cortes, erupciones o infecciones."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m27-q4-1",
+          "prompt": "¿Sobre qué trabaja el masaje del tejido conjuntivo?",
+          "options": [
+            "La piel y el tejido que hay justo debajo",
+            "Los huesos",
+            "Solo los músculos más profundos",
+            "Solo las articulaciones"
+          ],
+          "explanation": "Trabaja la piel y el tejido justo debajo. No presiona a fondo en el músculo ni mueve articulaciones o huesos."
+        },
+        {
+          "id": "m27-q4-2",
+          "prompt": "¿Qué maniobra es típica del masaje del tejido conjuntivo?",
+          "options": [
+            "Golpes rápidos con el canto de la mano",
+            "Enganchar y tirar con un dedo doblado",
+            "Pases largos y deslizantes con aceite",
+            "Amasamiento con las dos manos"
+          ],
+          "explanation": "El dedo doblado engancha el tejido y tira. Los golpes, los pases con aceite y el amasamiento son del masaje clásico."
+        },
+        {
+          "id": "m27-q4-3",
+          "prompt": "¿Qué debes revisar primero?",
+          "options": [
+            "La piel, en busca de cortes, erupciones o infección",
+            "El número de calzado de tu cliente",
+            "Su fuerza de agarre",
+            "Su equilibrio"
+          ],
+          "explanation": "Las maniobras tiran directamente de la piel, así que debe estar sana. La fuerza de agarre y el equilibrio son útiles en otras valoraciones, pero no te dicen si esto es seguro."
+        },
+        {
+          "id": "m27-q4-4",
+          "prompt": "En el dolor lumbar de larga duración, ¿cómo quedó el MTC frente al masaje clásico en un ensayo de 2023?",
+          "options": [
+            "El MTC fue mucho mejor",
+            "Los dos fueron parecidos",
+            "El MTC empeoró a la gente",
+            "Solo ayudó el masaje clásico"
+          ],
+          "explanation": "Los dos grupos mejoraron en una medida parecida. Fue un solo ensayo pequeño, así que es una orientación y no la última palabra."
+        }
+      ]
+    }
+  ]
 }

@@ -29,7 +29,7 @@ function screenStrings() {
   const found = new Map();
   for (const file of screenFiles) {
     const src = readFileSync(join(root, file), 'utf8');
-    for (const m of src.matchAll(/\bt\(\s*(['"])((?:\\.|(?!\1).)*)\1\s*\)/g)) {
+    for (const m of src.matchAll(/\bt\(\s*(['"])((?:\\.|(?!\1).)*)\1\s*[,)]/g)) {
       const text = m[2].replace(/\\(.)/g, '$1');
       if (!found.has(file)) found.set(file, new Set());
       found.get(file).add(text);
@@ -106,4 +106,66 @@ for (const lang of LANGS) {
   if (gaps.length) console.log(`    not done: ${gaps.join(', ')}`);
 }
 
-if (strict && (missing || modulesMissing)) process.exit(1);
+// Wording checks on the translated text. Each one comes from an error that reached a pull request (Jan 2027).
+const WORDING = [
+  { name: 'placeholder left by a bulk replace', re: /\$\d|\{\{|__[A-Z]+__/ },
+  { name: 'UK health number in a translation', re: /\b(999|111)\b/ },
+  { name: 'capitalised command mid-sentence', langs: ['fr'], re: /(?:[a-zà-ÿ,;] |d[’'])(Appelez|Composez|Contactez|Consultez)(?![\p{L}])/u },
+  { name: 'capitalised command mid-sentence', langs: ['es'], re: /[a-záéíóúñ,] (Llam[ae]|Contact[ae]|Acud[ae])(?![\p{L}])/u },
+  { name: 'wrong form after que', langs: ['es'], re: /(?<![\p{L}])[Qq]ue (llama al|contacta con)(?![\p{L}])/u },
+  { name: 'usted command (the app uses tú)', langs: ['es'], re: /(?<![\p{L}])(Llame|Acuda) (al|a)(?![\p{L}])/u },
+  { name: 'missing elision', langs: ['fr'], re: /(?<![\p{L}’'-])(le|la|Le|La) (hyper|hypo|homme|humérus|[aeiouéèêâ])(?!nz)/u },
+  { name: 'doubled word', re: /(?<![\p{L}-])(?!(?:nous|vous|die|der|das|Buenas)(?![\p{L}]))(\p{L}{3,}) \1(?![\p{L}-])/u },
+];
+
+// Every string in a module, with its JSON path.
+function* walk(value, path = '') {
+  if (typeof value === 'string') yield [path, value];
+  else if (value && typeof value === 'object') {
+    for (const [k, v] of Object.entries(value)) yield* walk(v, `${path}.${k}`);
+  }
+}
+
+// A memory aid that spells a list ("A, B, C: ...") with an acrostic title needs one word per item.
+function acrosticGap(aid) {
+  const terms = aid.text.split(':')[0].split(', ').map((t) => t.trim());
+  if (terms.length < 5 || terms.some((t) => t.split(' ').length > 2)) return false;
+  const initial = (w) => w.replace(/^[dl]’/i, '').normalize('NFD')[0].toUpperCase();
+  const words = aid.title.split(/\s+/).filter((w) => /^\p{L}/u.test(w));
+  const matches = words.filter((w, i) => terms[i] && initial(w) === initial(terms[i])).length;
+  if (matches < 4) return false; // the title is not an acrostic
+  return matches < terms.length;
+}
+
+let wording = 0;
+console.log('\nWording checks (translated modules)');
+for (const lang of LANGS) {
+  const dir = join(root, 'content', lang);
+  if (!existsSync(dir)) continue;
+  for (const file of readdirSync(dir).filter((f) => f.endsWith('.json')).sort()) {
+    let data;
+    try { data = JSON.parse(readFileSync(join(dir, file), 'utf8')); } catch { continue; } // reported above
+    const report = (name, path, text) => {
+      wording++;
+      console.log(`  ${lang}/${file} ${path}: ${name}: ${text.slice(0, 90)}`);
+    };
+    const aids = (v) => {
+      if (!v || typeof v !== 'object') return;
+      if (v.memoryAid?.title && v.memoryAid?.text && acrosticGap(v.memoryAid)) report('acrostic does not match its list', v.id ?? '', v.memoryAid.title);
+      Object.values(v).forEach(aids);
+    };
+    aids(data);
+    for (const [path, text] of walk(data)) {
+      if (path.endsWith('.id')) continue;
+      for (const c of WORDING) {
+        if ((!c.langs || c.langs.includes(lang)) && c.re.test(text)) report(c.name, path, text);
+      }
+      if (/\.(explanation|heading|title|prompt)$|\.options\.\d+$/.test(path) && /^(den|die|der|le|la|el|appel|llam)[ez]? /.test(text)) {
+        report('starts with a lower-case letter', path, text);
+      }
+    }
+  }
+}
+console.log(`  total: ${wording}`);
+
+if (strict && (missing || modulesMissing || wording)) process.exit(1);

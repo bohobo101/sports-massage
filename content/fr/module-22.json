@@ -1,3 +1,331 @@
 {
-  "lessons": []
+  "lessons": [
+    {
+      "id": "m22-l1-movement-legs",
+      "title": "Groupes de mouvement : hanches et jambes",
+      "sections": [
+        {
+          "id": "m22-l1-squat",
+          "heading": "L’accroupissement : la posture de la chaise, et chaque chaise où vous vous asseyez",
+          "paragraphs": [
+            "Vous avez rencontré ces muscles selon l’endroit où ils se trouvent. Retrouvez-les maintenant selon ce qu’ils font ensemble. Un **groupe de mouvement** est une équipe de muscles qui partagent une même fonction, même quand ils se situent à des endroits différents.",
+            "Un **accroupissement** fléchit les hanches, les genoux et les chevilles en même temps. En yoga, c’est la posture de la chaise. Dans la vie, c’est s’asseoir, se relever et sortir des toilettes.",
+            "À la descente, le **quadriceps** et le **grand fessier** s’allongent en travaillant, comme des freins. C’est une contraction excentrique (un muscle qui s’allonge en travaillant), vue au module 4. À la remontée, ils se raccourcissent et poussent : le quadriceps redresse les genoux, et le grand fessier redresse les hanches.",
+            "Les **érecteurs du rachis** empêchent le tronc de se replier vers l’avant. Arrêtez-vous à mi-course, comme dans la posture de la chaise : toute l’équipe reste immobile mais continue de travailler : une contraction isométrique."
+          ],
+          "picture": "La Reine, qui s’assoit lentement sur un trône, avec une lourde robe. Elle ne peut pas s’effondrer. Son quadriceps et ses fessiers la descendent lentement, et son dos reste droit et royal jusqu’en bas.",
+          "memoryAid": {
+            "title": "Quadriceps, Grand fessier, Érecteurs : la Reine s’assoit",
+            "text": "Quadriceps, grand fessier, érecteurs du rachis : l’équipe de l’accroupissement. Imaginez la Reine qui s’assoit lentement sur son trône."
+          },
+          "onTheCouch": "Si un client dit « j’ai mal quand je me lève d’une chaise », vous avez une liste à examiner : quadriceps, grand fessier, érecteurs du rachis, et les articulations de la hanche et du genou qu’ils mettent en mouvement. C’est un point de départ, pas un diagnostic.",
+          "simpler": "S’asseoir et se relever est un accroupissement. Le devant des cuisses (quadriceps) et les fesses (grand fessier) vous descendent lentement et vous remontent. Les muscles du dos empêchent le tronc de basculer vers l’avant."
+        },
+        {
+          "id": "m22-l1-hinge",
+          "heading": "La charnière : la flexion avant, et ramasser ses chaussettes",
+          "paragraphs": [
+            "Une **charnière** plie le corps au niveau des hanches pendant que les genoux restent presque tendus. En yoga, c’est la flexion avant. Dans la vie, c’est se pencher pour ramasser une chaussette, et à la salle de sport, c’est le soulevé de terre.",
+            "Les **ischio-jambiers** partent de la tubérosité ischiatique et passent à l’arrière de la hanche, donc plier vers l’avant les allonge. Avec le **grand fessier**, ils contrôlent la descente, puis tirent les hanches pour vous relever. Les **érecteurs du rachis** contrôlent la colonne.",
+            "Voici une surprise. Quand on se laisse pendre complètement dans une flexion avant complète, les érecteurs du bas du dos se taisent souvent. Les ligaments et les disques, ainsi que les muscles étirés eux-mêmes, prennent davantage de la charge. On appelle cela le **phénomène de flexion-relâchement**."
+          ],
+          "picture": "Un portail de jardin couché sur le côté. Les hanches sont la charnière, le tronc est le portail, et les ischio-jambiers sont le grand ressort qui l’empêche de claquer en s’ouvrant et le ramène en position fermée.",
+          "memoryAid": {
+            "title": "La charnière : tout à l’arrière",
+            "text": "Ischio-jambiers, érecteurs du rachis, grand fessier : l’équipe de la charnière, tous à l’arrière du corps. L’accroupissement plie beaucoup les genoux, la charnière les plie à peine."
+          },
+          "onTheCouch": "Un client qui sent une tension derrière les cuisses en flexion avant sent les ischio-jambiers s’allonger. Demandez-lui précisément où il le sent. Des fourmillements, un engourdissement ou une douleur qui descend dans la jambe ne sont pas un étirement normal : arrêtez et orientez.",
+          "simpler": "Se plier vers l’avant depuis les hanches, genoux presque tendus, est une charnière. Les ischio-jambiers, les fessiers et les muscles du dos contrôlent la descente et vous remontent. Les trois sont à l’arrière du corps."
+        },
+        {
+          "id": "m22-l1-lunge",
+          "heading": "La fente : le guerrier 1, et monter les escaliers deux marches à la fois",
+          "paragraphs": [
+            "Dans une **fente**, les deux jambes font des travaux différents. En yoga, pensez au guerrier 1 ou à la fente basse.",
+            "La jambe avant fait un accroupissement à elle seule. Le **quadriceps** contrôle le genou, et le **grand fessier** contrôle la hanche. Le **moyen fessier** aide à garder l’équilibre sur le côté.",
+            "La jambe arrière est tendue derrière vous, donc la hanche arrière est en extension. Cela allonge les fléchisseurs de hanche à l’avant, principalement l’**iliopsoas**.",
+            "Le **droit fémoral** traverse la hanche et le genou. Dans la fente basse, plier aussi le genou arrière l’étire aux deux extrémités."
+          ],
+          "picture": "Un escrimeur en fente. La jambe avant prend le combat, pliée et bien calée. La jambe arrière traîne derrière, et l’avant de cette hanche s’ouvre comme une porte.",
+          "memoryAid": {
+            "title": "La jambe avant combat, la hanche arrière s’ouvre",
+            "text": "Jambe avant : le quadriceps et les fessiers travaillent. Hanche arrière : l’iliopsoas et le droit fémoral s’allongent."
+          },
+          "onTheCouch": "Les clients qui restent assis toute la journée peuvent sentir un fort étirement à l’avant de la hanche arrière dans une fente. C’est la zone de l’iliopsoas et du droit fémoral vue au module 13. Quand un client dit « les fentes me font mal », demandez toujours quelle jambe, et si elle était devant ou derrière.",
+          "simpler": "Dans une fente, la jambe avant travaille comme un accroupissement, avec les muscles de la cuisse et des fesses. La jambe arrière est tendue derrière vous, ce qui allonge les muscles à l’avant de cette hanche."
+        },
+        {
+          "id": "m22-l1-balance",
+          "heading": "L’appui sur une jambe : la posture de l’arbre, et enfiler son pantalon",
+          "paragraphs": [
+            "Se tenir sur une jambe ressemble à ne rien faire. Ce n’est pas le cas. En yoga, c’est la posture de l’arbre, et dans la vie, c’est la moitié de chaque pas que vous faites.",
+            "Le **moyen fessier** de la jambe d’appui garde le bassin à niveau. Vous l’avez rencontré comme le plateau du serveur dans la leçon 15.2.",
+            "Plus bas, la cheville fait de minuscules corrections. Le **long fibulaire**, sur l’extérieur de la jambe, aide à empêcher la cheville de se retourner, avec son partenaire, le **court fibulaire**.",
+            "La jambe levée dans l’arbre est fléchie à la hanche, tournée vers l’extérieur et pliée au genou. C’est la position du tailleur du module 14, donc le **couturier** aide à la mettre en place."
+          ],
+          "picture": "Un flamant rose en gilet de serveur. La hanche tient le plateau de boissons parfaitement à niveau, pendant que la cheville oscille en dessous, en faisant sans cesse de minuscules corrections.",
+          "memoryAid": {
+            "title": "La hanche tient, la cheville oscille",
+            "text": "Le moyen fessier du côté d’appui garde le bassin à niveau. Le long fibulaire et les autres muscles de la cheville font les petites corrections qui font osciller."
+          },
+          "onTheCouch": "Demandez à un client de se tenir sur une jambe à côté de la table, en se tenant à quelque chose. Observez le bassin et la cheville, comparez les deux côtés et notez ce que vous voyez. Une oscillation seule ne vous dit pas quel muscle est faible.",
+          "simpler": "Quand vous vous tenez sur une jambe, le moyen fessier de ce côté garde vos hanches à niveau. Les muscles autour de la cheville font de petites corrections pour vous empêcher de tomber."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m22-q1-1",
+          "prompt": "Accroupissement : que font les quadriceps quand vous descendez lentement dans la posture de la chaise ?",
+          "options": [
+            "Ils se raccourcissent pour vous tirer vers le bas",
+            "Ils s’allongent en travaillant, comme un frein",
+            "Ils se relâchent et laissent la gravité faire le travail",
+            "Ils plient les genoux"
+          ],
+          "explanation": "Ils s’allongent en travaillant : c’est une contraction excentrique. Le quadriceps ne peut que redresser le genou, pas le plier. C’est la gravité qui fait descendre, et le quadriceps contrôle la vitesse. S’il se relâchait, vous tomberiez sur le sol."
+        },
+        {
+          "id": "m22-q1-2",
+          "prompt": "Accroupissement : quelle équipe correspond à « Quadriceps, Grand fessier, Érecteurs » ?",
+          "options": [
+            "Quadriceps, gracile, soléaire",
+            "Carré des lombes, moyen fessier, couturier",
+            "Quadriceps, grand fessier, érecteurs du rachis",
+            "Quadriceps, gastrocnémien, demi-tendineux"
+          ],
+          "explanation": "Le quadriceps pour les genoux, le grand fessier pour les hanches, les érecteurs du rachis pour le tronc. D’autres listes contiennent aussi un muscle en Q ou en G, donc les lettres ne suffisent pas : c’est l’équipe musculaire qui décide. Le gracile et le couturier sont des muscles fins en sangle, et le carré des lombes sert surtout à se pencher sur le côté et à stabiliser le bas du dos."
+        },
+        {
+          "id": "m22-q1-3",
+          "prompt": "Charnière : pourquoi la flexion avant avec les genoux presque tendus allonge-t-elle les ischio-jambiers ?",
+          "options": [
+            "Ils partent de la tubérosité ischiatique et passent à l’arrière de la hanche",
+            "Ils lèvent le genou vers la poitrine",
+            "Ils s’attachent à la colonne lombaire",
+            "Ils se trouvent sur le devant de la cuisse"
+          ],
+          "explanation": "Plier vers l’avant éloigne les tubérosités ischiatiques du genou, donc les ischio-jambiers s’allongent. Lever le genou et s’attacher à la colonne lombaire décrivent l’iliopsoas. Le devant de la cuisse abrite le quadriceps."
+        },
+        {
+          "id": "m22-q1-4",
+          "prompt": "Charnière : que se passe-t-il souvent pour les érecteurs du bas du rachis quand on se laisse pendre complètement en flexion avant ?",
+          "options": [
+            "Ils travaillent le plus fort",
+            "Ils se taisent, et d’autres tissus prennent davantage de charge",
+            "Ils plient les genoux",
+            "Ils tirent le tronc encore plus bas"
+          ],
+          "explanation": "Ils se taisent souvent : c’est le phénomène de flexion-relâchement. « Travaillent le plus fort » est la réponse tentante, car ils travaillent bien pendant la descente. Ils ne traversent pas le genou, et ils redressent la colonne au lieu de la tirer vers le bas."
+        },
+        {
+          "id": "m22-q1-5",
+          "prompt": "Fente : quel muscle est allongé à l’avant de la hanche arrière ?",
+          "options": [
+            "Le grand fessier",
+            "Le biceps fémoral",
+            "L’iliopsoas",
+            "Le tibial antérieur"
+          ],
+          "explanation": "L’iliopsoas fléchit la hanche, donc l’étendre l’allonge : la hanche arrière s’ouvre. Le grand fessier et le biceps fémoral se trouvent à l’arrière de la hanche et de la cuisse. Le tibial antérieur est sur le tibia et n’atteint pas la hanche."
+        },
+        {
+          "id": "m22-q1-6",
+          "prompt": "Fente : dans la fente basse, un client plie aussi le genou arrière. Quel muscle est davantage étiré, parce qu’il traverse la hanche et le genou ?",
+          "options": [
+            "Le droit fémoral",
+            "Le vaste latéral",
+            "Le soléaire",
+            "Le moyen fessier"
+          ],
+          "explanation": "Le droit fémoral est le seul quadriceps qui remonte jusqu’au bassin, donc il est étiré aux deux extrémités. Le vaste latéral ne traverse que le genou, le soléaire seulement la région de la cheville, et le moyen fessier seulement la hanche."
+        },
+        {
+          "id": "m22-q1-7",
+          "prompt": "Appui sur une jambe : vous êtes dans la posture de l’arbre sur la jambe gauche. Quel muscle garde votre bassin à niveau ?",
+          "options": [
+            "Le moyen fessier droit",
+            "Le moyen fessier gauche",
+            "Le couturier droit",
+            "Le biceps fémoral gauche"
+          ],
+          "explanation": "Le gauche : le côté d’appui tient le plateau. Le moyen fessier droit est la confusion classique. C’est le côté levé, le droit, qui s’abaisse, donc on regarde là. Le couturier droit aide à placer la jambe levée, et le biceps fémoral plie le genou et aide à étendre la hanche."
+        },
+        {
+          "id": "m22-q1-8",
+          "prompt": "Appui sur une jambe : quel muscle, sur l’extérieur de la jambe, aide à empêcher la cheville de se retourner ?",
+          "options": [
+            "Le long fibulaire",
+            "Le gracile",
+            "Le demi-membraneux",
+            "Le vaste médial"
+          ],
+          "explanation": "Le long fibulaire descend sur l’extérieur de la jambe et tourne la plante vers l’extérieur, ce qui résiste à un retournement vers l’intérieur. Le gracile, le demi-membraneux et le vaste médial sont des muscles de la cuisse qui n’atteignent pas la cheville."
+        }
+      ]
+    },
+    {
+      "id": "m22-l2-movement-trunk-arms",
+      "title": "Groupes de mouvement : tronc et bras",
+      "sections": [
+        {
+          "id": "m22-l2-push",
+          "heading": "La poussée : la planche, et pousser une voiture en panne",
+          "paragraphs": [
+            "Une **poussée** éloigne quelque chose de votre poitrine, ou votre poitrine du sol. En yoga, c’est la planche, et la descente lente vers la planche basse (chaturanga).",
+            "Les principaux moteurs sont le **grand pectoral**, la partie antérieure du **deltoïde** et le **triceps brachial**. Les pectoraux et le deltoïde déplacent le bras à l’épaule. Le triceps redresse le coude.",
+            "Le **dentelé antérieur** fait glisser les omoplates vers l’avant autour des côtes et aide à les maintenir contre la cage thoracique.",
+            "À la descente, les principaux moteurs s’allongent en contrôlant le mouvement, comme les quadriceps dans un accroupissement. Pendant ce temps, les muscles abdominaux, y compris les **obliques**, empêchent votre taille de s’affaisser."
+          ],
+          "picture": "Vous poussez une voiture en panne. La poitrine, l’avant des épaules et l’arrière des bras poussent, vos omoplates glissent vers l’avant autour des côtes, et votre ventre est gainé pour ne pas vous plier au milieu.",
+          "memoryAid": {
+            "title": "Le sol reçoit quatre PATS",
+            "text": "Pectoral majeur, Antérieur du deltoïde, Triceps, Serratus (dentelé) antérieur : l’équipe de la poussée. Dans la planche, vos mains donnent au sol quatre petites tapes fermes."
+          },
+          "onTheCouch": "Un client qui vient de commencer les pompes ou beaucoup de chaturanga peut avoir mal en travers de la poitrine, à l’avant de l’épaule et à l’arrière du haut du bras. C’est l’équipe de la poussée. Vérifiez tout, et pas seulement l’endroit qu’il désigne.",
+          "simpler": "Pousser utilise la poitrine (grand pectoral), l’avant de l’épaule (deltoïde antérieur) et l’arrière du bras (triceps). Le dentelé antérieur fait avancer les omoplates, et les muscles du ventre gardent le corps droit."
+        },
+        {
+          "id": "m22-l2-reach",
+          "heading": "Le bras tendu : le chien tête en bas, et l’étagère du haut",
+          "paragraphs": [
+            "Une **élévation** du bras au-dessus de la tête a besoin de deux éléments pour bouger : le bras et l’omoplate. En yoga, vous la verrez dans le chien tête en bas et dans toute posture avec les bras levés près des oreilles.",
+            "Le **deltoïde** lève le bras. Le **dentelé antérieur** et le **trapèze** s’associent pour faire pivoter l’omoplate afin que la cavité se tourne vers le haut. C’est la **rotation vers le haut**, et sans elle, le bras ne peut pas monter complètement.",
+            "Le **grand dorsal** ramène vers le bas un bras levé, donc il doit s’allonger pour laisser le bras monter.",
+            "Le chien tête en bas ajoute les jambes. Les hanches sont fléchies, les genoux presque tendus, et les talons cherchent le sol, donc les **ischio-jambiers** et le **gastrocnémien** s’allongent aussi."
+          ],
+          "picture": "Un bras tendu pour attraper la boîte de biscuits sur l’étagère du haut. Le bras monte, l’omoplate pivote dessous comme une antenne parabolique qui se tourne vers le ciel, et les grands dorsaux le long du corps se déroulent comme une corde.",
+          "memoryAid": {
+            "title": "Lever et pivoter, les dorsaux lâchent",
+            "text": "Le deltoïde lève le bras. Le dentelé antérieur et le trapèze font pivoter l’omoplate. Le grand dorsal doit lâcher et s’allonger."
+          },
+          "onTheCouch": "Si un client ne peut pas atteindre confortablement au-dessus de la tête, ne regardez pas seulement l’articulation de l’épaule. Observez le mouvement de l’omoplate par-derrière, comparez les côtés, et pensez aussi aux grands dorsaux. Une perte soudaine de mouvement, ou une douleur après une chute, demande une orientation.",
+          "simpler": "Pour lever le bras, le deltoïde le monte pendant que le dentelé antérieur et le trapèze tournent l’omoplate vers le haut. Le grand dorsal doit s’étirer. Le chien tête en bas étire aussi les ischio-jambiers et les mollets."
+        },
+        {
+          "id": "m22-l2-twist",
+          "heading": "La torsion : la torsion assise, et faire marche arrière en voiture",
+          "paragraphs": [
+            "Une **torsion** fait tourner le tronc dans le plan transverse. En yoga, c’est la torsion assise. Dans la vie, c’est regarder par-dessus son épaule pour faire marche arrière en voiture.",
+            "Les obliques travaillent comme une paire diagonale. Pour tourner vers la droite, l’**oblique interne** droit travaille avec l’**oblique externe** gauche. Pour tourner vers la gauche, on inverse.",
+            "Ainsi, l’oblique interne vous tourne vers son propre côté, et l’oblique externe vous tourne vers le côté opposé. Leurs fibres suivent des angles différents, mais elles travaillent ensemble comme une seule paire diagonale à travers le ventre.",
+            "Le dos aide aussi : les **érecteurs du rachis** étendent surtout la colonne, donc ils jouent un rôle moindre dans la rotation."
+          ],
+          "picture": "Une écharpe de concours de beauté, qui court de la côte gauche jusqu’à la hanche droite. Serrez l’écharpe, et l’épaule gauche est tirée vers la droite.",
+          "memoryAid": {
+            "title": "Même côté dedans, côté opposé dehors",
+            "text": "Pour tourner à droite : l’oblique interne droit (même côté) et l’oblique externe gauche (côté opposé) font le travail. Interne, c’est à l’intérieur ; externe, c’est à l’extérieur."
+          },
+          "onTheCouch": "Les golfeurs, les joueurs de tennis et les rameurs qui rament d’un seul côté tournent beaucoup. Si tourner dans un sens est inconfortable, rappelez-vous la paire : le muscle qui travaille peut se trouver du côté opposé au sens de la rotation.",
+          "simpler": "Pour tourner à droite, on utilise l’oblique interne à droite et l’oblique externe à gauche. Pour tourner à gauche, c’est l’inverse. Ils travaillent comme une paire diagonale."
+        },
+        {
+          "id": "m22-l2-backbend",
+          "heading": "La cambrure : le cobra, et s’étirer après un long trajet en voiture",
+          "paragraphs": [
+            "Une **cambrure** étend la colonne. En yoga, pensez au cobra : allongé sur le ventre, vous soulevez la poitrine.",
+            "Les **érecteurs du rachis** font le soulèvement, et dans le cobra les bras peuvent aider en appuyant sur le sol. Dans les postures qui ramènent aussi les hanches en arrière, comme le pont, le **grand fessier** étend les hanches.",
+            "L’avant du corps doit s’allonger pour le permettre. Le **grand droit de l’abdomen** vous courbe vers l’avant, donc se cambrer l’étire.",
+            "C’est l’inverse d’un redressement assis. Dans un redressement assis, l’avant travaille et l’arrière s’allonge. Dans une cambrure, les rôles s’inversent, comme les paires agoniste et antagoniste du module 4."
+          ],
+          "picture": "Un cobra qui se dresse hors du panier d’un charmeur de serpents. Tout le long du dos, des muscles le tirent vers le haut. Tout le long du ventre, la peau se déroule comme un tapis.",
+          "memoryAid": {
+            "title": "Le dos travaille, le ventre se déroule",
+            "text": "Cambrure : les érecteurs du rachis travaillent, le grand droit de l’abdomen s’allonge. Redressement assis : l’avant travaille, l’arrière s’allonge."
+          },
+          "onTheCouch": "Demandez ce que le client ressent dans une cambrure, et où. Un étirement sur le devant est attendu. Une douleur dans le bas du dos, ou des sensations qui descendent dans une jambe, sont une raison d’arrêter ce mouvement et de penser à une orientation.",
+          "simpler": "Dans une cambrure, les muscles le long de la colonne (érecteurs du rachis) vous soulèvent et les muscles du ventre (grand droit de l’abdomen) s’étirent. Dans un redressement assis, c’est l’inverse."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m22-q2-1",
+          "prompt": "Poussée : quelle équipe donne au sol quatre PATS ?",
+          "options": [
+            "Piriforme, adducteurs, TFL, couturier",
+            "Grand pectoral, deltoïde antérieur, triceps, dentelé antérieur",
+            "Petit pectoral, biceps, trapèze, supra-épineux",
+            "Psoas, abdominaux, trapèze, soléaire"
+          ],
+          "explanation": "Pectoral majeur, Antérieur du deltoïde, Triceps, Serratus (dentelé) antérieur. Le piriforme et ses compagnons sont des muscles de la hanche. Le biceps plie le coude, c’est donc un muscle de traction. Le psoas lève le genou et le soléaire pointe le pied."
+        },
+        {
+          "id": "m22-q2-2",
+          "prompt": "Poussée : dans la planche, le ventre d’une élève de yoga s’affaisse vers le sol. Quels muscles devraient le soutenir ?",
+          "options": [
+            "Les muscles abdominaux, y compris les obliques",
+            "Les rhomboïdes",
+            "Les ischio-jambiers",
+            "Le biceps brachial"
+          ],
+          "explanation": "Les abdominaux gainent l’avant du tronc contre la gravité. Les rhomboïdes rapprochent les omoplates, les ischio-jambiers plient le genou et étendent la hanche, et le biceps brachial plie le coude. Aucun de ces muscles n’empêche le ventre de tomber."
+        },
+        {
+          "id": "m22-q2-3",
+          "prompt": "Bras tendu : quelle paire fait pivoter l’omoplate vers le haut quand vous levez le bras au-dessus de la tête ?",
+          "options": [
+            "Rhomboïdes et grand dorsal",
+            "Petit pectoral et biceps brachial",
+            "Dentelé antérieur et trapèze",
+            "Triceps et petit rond"
+          ],
+          "explanation": "Le dentelé antérieur et le trapèze travaillent ensemble pour tourner la cavité vers le haut. Les rhomboïdes font pivoter l’omoplate dans l’autre sens, et le grand dorsal ramène le bras vers le bas. Le petit pectoral tire l’épaule vers l’avant et vers le bas."
+        },
+        {
+          "id": "m22-q2-4",
+          "prompt": "Bras tendu : quel muscle doit s’allonger pour laisser le bras monter au-dessus de la tête ?",
+          "options": [
+            "Le deltoïde",
+            "Le grand dorsal",
+            "Le supra-épineux",
+            "Le dentelé antérieur"
+          ],
+          "explanation": "Le grand dorsal ramène un bras levé vers le bas, donc il doit lâcher et s’allonger. Le deltoïde et le supra-épineux lèvent le bras, et le dentelé antérieur fait pivoter l’omoplate : ces trois muscles travaillent donc pour le monter là-haut."
+        },
+        {
+          "id": "m22-q2-5",
+          "prompt": "Torsion : vous regardez par-dessus votre épaule droite pour faire marche arrière. Quelle paire fait tourner votre tronc ?",
+          "options": [
+            "Oblique interne droit et oblique externe gauche",
+            "Oblique interne gauche et oblique externe droit",
+            "Les deux obliques externes",
+            "Les deux obliques internes"
+          ],
+          "explanation": "Même côté dedans, côté opposé dehors. La paire oblique interne gauche et oblique externe droit vous fait tourner à gauche, c’est l’inversion tentante. Deux obliques externes, ou deux obliques internes, tireraient dans des sens opposés, et leurs effets s’annuleraient."
+        },
+        {
+          "id": "m22-q2-6",
+          "prompt": "Torsion : dans quel plan a lieu la torsion assise ?",
+          "options": [
+            "Sagittal",
+            "Frontal",
+            "Transverse",
+            "Aucun des trois"
+          ],
+          "explanation": "Transverse, le plan de la rotation. Le sagittal concerne les flexions avant et arrière, comme la flexion avant et le cobra. Le frontal concerne les mouvements de côté à côté, comme une inclinaison latérale."
+        },
+        {
+          "id": "m22-q2-7",
+          "prompt": "Cambrure : dans le cobra, que fait le grand droit de l’abdomen ?",
+          "options": [
+            "Il soulève la poitrine du sol",
+            "Il s’allonge pendant que le devant du corps s’ouvre",
+            "Il tourne le tronc",
+            "Il étend les hanches"
+          ],
+          "explanation": "Il s’allonge : le dos travaille, le ventre se déroule. Soulever la poitrine est le rôle des érecteurs du rachis, avec l’aide des bras. Tourner le tronc relève surtout des obliques, et étendre les hanches est le rôle du grand fessier."
+        },
+        {
+          "id": "m22-q2-8",
+          "prompt": "Cambrure : quel muscle étend la hanche pour vous soulever dans le pont ?",
+          "options": [
+            "Le grand fessier",
+            "L’iliopsoas",
+            "Le droit fémoral",
+            "Le grand pectoral"
+          ],
+          "explanation": "Le grand fessier est le principal extenseur de la hanche. L’iliopsoas et le droit fémoral fléchissent tous deux la hanche, donc le pont les allonge au contraire. Le grand pectoral déplace le bras."
+        }
+      ]
+    }
+  ]
 }

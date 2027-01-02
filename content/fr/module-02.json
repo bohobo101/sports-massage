@@ -1,3 +1,311 @@
 {
-  "lessons": []
+  "lessons": [
+    {
+      "id": "m2-l1-living-bone",
+      "title": "L’os est vivant",
+      "sections": [
+        {
+          "id": "m2-l1-not-scaffolding",
+          "heading": "Pas des bâtons secs",
+          "paragraphs": [
+            "Oubliez le squelette poussiéreux d’une salle de sciences. L’os qui est en vous est un **tissu vivant**, avec des vaisseaux sanguins, des nerfs et des cellules qui travaillent toute la journée.",
+            "Votre squelette vous maintient debout face à la gravité, offre aux muscles un point d’appui pour tirer, et protège les organes fragiles comme le cerveau, le cœur et les poumons.",
+            "C’est aussi un garde-manger. L’os stocke des minéraux comme le calcium et le phosphate, et abrite la moelle qui fabrique les cellules du sang.",
+            "L’os est enveloppé d’une peau résistante appelée le **périoste**. Les tendons et les ligaments s’y ancrent, et c’est ainsi que la traction d’un muscle atteint l’os."
+          ],
+          "picture": "Un chantier qui ne ferme jamais. Des échafaudages montent dans un coin pendant que de vieux murs tombent dans un autre, et le bâtiment n’a jamais tout à fait la même forme deux ans de suite.",
+          "memoryAid": {
+            "title": "Péri veut dire autour",
+            "text": "Périoste : péri veut dire autour (comme une clôture de périmètre), ostéum veut dire os. C’est l’enveloppe résistante qui court autour de chaque os, comme une clôture."
+          },
+          "onTheCouch": "Quand vous appuyez sur un repère osseux comme le tibia, vous appuyez sur le périoste, qui contient des nerfs. Travaillez le muscle à côté de l’os, et non l’os lui-même.",
+          "simpler": "L’os est vivant. Il soutient le corps, protège les organes, stocke le calcium et fabrique les cellules du sang. Sa peau extérieure est le périoste, où s’attachent les tendons et les ligaments."
+        },
+        {
+          "id": "m2-l1-cells",
+          "heading": "Les bâtisseurs et les démolisseurs",
+          "paragraphs": [
+            "Trois types de cellules osseuses se partagent le travail.",
+            "Les **ostéoblastes** bâtissent. Ils déposent de l’os neuf, en fabriquant le collagène et les sels de calcium qui forment sa matrice.",
+            "Les **ostéoclastes** déblaient. Ils dégradent l’os vieux, endommagé ou devenu inutile.",
+            "Les **ostéocytes** sont les gardiens : des cellules osseuses matures, enfermées dans la matrice dure, qui veillent sur elle.",
+            "L’équilibre constant entre construction et déblaiement remodèle lentement vos os tout au long de la vie. On parle de **remodelage**."
+          ],
+          "picture": "Deux équipes sur le chantier. Les Bâtisseurs arrivent avec briques et ciment. Les Démolisseurs arrivent avec des boulets de démolition. Celle qui arrive en plus grand nombre décide si le bâtiment grandit ou rétrécit.",
+          "memoryAid": {
+            "title": "Les bâtisseurs bâtissent, les démolisseurs démolissent",
+            "text": "Ostéoblastes bâtissent. Ostéoclastes déblaient. Ostéocytes restent en place et gardent les lieux rangés."
+          },
+          "onTheCouch": "Vous ne pouvez pas sentir ces cellules, mais elles expliquent pourquoi l’os se répare après une fracture, et pourquoi un client immobilisé peut avoir un os plus fragile pendant un temps.",
+          "simpler": "Les ostéoblastes fabriquent l’os. Les ostéoclastes le dégradent. Les ostéocytes l’entretiennent. L’équilibre entre eux remodèle l’os en permanence."
+        },
+        {
+          "id": "m2-l1-use-it",
+          "heading": "S’en servir ou le perdre",
+          "paragraphs": [
+            "L’os change de forme et de solidité selon la charge qu’on lui impose. Plus de contrainte, os plus solide. Moins de contrainte, os plus fragile. Cette idée s’appelle souvent **loi de Wolff**.",
+            "L’exercice régulier augmente la densité osseuse, et l’entraînement de résistance (soulever, pousser, porter) a un effet plus important que le cardio, comme le vélo.",
+            "Retirez la charge et ce sont les démolisseurs qui gagnent. Un os cassé maintenu dans un plâtre s’amincit. Les astronautes dans l’espace peuvent perdre environ 1 % de leur densité osseuse chaque mois."
+          ],
+          "picture": "Une jambe dans un plâtre, avec de petits ostéoclastes en boulets de démolition qui font la fête à l’intérieur, parce que les bâtisseurs sont rentrés chez eux : personne ne demande à l’os de porter quoi que ce soit.",
+          "memoryAid": {
+            "title": "Charger pour garder",
+            "text": "Chargez l’os et les bâtisseurs gagnent. Laissez-le au repos et les démolisseurs gagnent. Chargez pour garder."
+          },
+          "onTheCouch": "Un client qui sort tout juste d’un plâtre peut avoir un os plus fin dans ce membre. Votre pression et les exercices qu’il fait doivent augmenter progressivement, sous la conduite de son équipe médicale.",
+          "simpler": "L’os se renforce quand il porte une charge et s’affaiblit quand il n’en porte pas. Un membre dans le plâtre perd de l’os, parce que les ostéoclastes l’emportent."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m2-q1-1",
+          "prompt": "Quelles cellules fabriquent du nouvel os ?",
+          "options": [
+            "Les ostéoclastes",
+            "Les ostéoblastes",
+            "Les ostéocytes",
+            "Les chondrocytes"
+          ],
+          "explanation": "Les ostéoblastes bâtissent (les Bâtisseurs bâtissent). Les ostéoclastes font l’inverse et déblaient l’os. Les ostéocytes entretiennent l’os mature plutôt que de le bâtir, et les chondrocytes sont des cellules du cartilage, pas de l’os."
+        },
+        {
+          "id": "m2-q1-2",
+          "prompt": "L’avant-bras d’un client est resté six semaines dans un plâtre. Quelles cellules ont pris le dessus dans cet os ?",
+          "options": [
+            "Les ostéoblastes",
+            "Les ostéocytes",
+            "Les ostéoclastes",
+            "Les globules rouges"
+          ],
+          "explanation": "Sans charge, ce sont les démolisseurs qui gagnent : les ostéoclastes ont pris le dessus et l’os s’amincit. Les ostéoblastes gagneraient si l’os était chargé. Les ostéocytes entretiennent l’os sans décider de l’équilibre, et les globules rouges se fabriquent dans la moelle sans remodeler l’os."
+        },
+        {
+          "id": "m2-q1-3",
+          "prompt": "Quel type d’exercice a le plus grand effet sur la densité osseuse ?",
+          "options": [
+            "Les étirements doux",
+            "L’entraînement de résistance",
+            "La natation",
+            "Le repos"
+          ],
+          "explanation": "L’entraînement de résistance charge l’os le plus fortement, et son effet est plus important que celui du cardio. Les étirements et la natation sollicitent peu l’os, et le repos supprime la charge, ce qui amincit l’os."
+        },
+        {
+          "id": "m2-q1-4",
+          "prompt": "Qu’est-ce que le périoste ?",
+          "options": [
+            "La moelle à l’intérieur de l’os",
+            "La peau résistante qui entoure un os",
+            "Un type de cellule osseuse",
+            "Le cartilage d’une articulation"
+          ],
+          "explanation": "Péri veut dire autour : le périoste est la peau fibreuse qui entoure l’os, là où s’attachent les tendons et les ligaments. La moelle est à l’intérieur de l’os, les cellules osseuses sont les ostéoblastes, les ostéoclastes et les ostéocytes, et le cartilage articulaire est un tissu distinct."
+        }
+      ]
+    },
+    {
+      "id": "m2-l2-two-skeletons",
+      "title": "Le squelette axial et le squelette appendiculaire",
+      "sections": [
+        {
+          "id": "m2-l2-two-halves",
+          "heading": "Un mât et ce qui y est accroché",
+          "paragraphs": [
+            "Un adulte a 206 os. Les enfants en ont davantage, car certains os se soudent en grandissant.",
+            "Nous les répartissons en deux groupes. Le **squelette axial** est le mât central : le crâne, la colonne vertébrale, les côtes et le sternum. Il compte 80 os et protège le cerveau, la moelle épinière, le cœur et les poumons.",
+            "Le **squelette appendiculaire** est tout ce qui est accroché à ce mât : les bras et les jambes, ainsi que les **ceintures** qui les rattachent. Cela fait 126 os.",
+            "L’omoplate, la clavicule et le bassin sont appendiculaires, et non axiaux. Leur rôle est d’accrocher les membres au corps."
+          ],
+          "picture": "Un portemanteau. Le mât est le squelette axial. Les manteaux accrochés aux crochets sont les bras et les jambes, et les crochets eux-mêmes sont les ceintures.",
+          "memoryAid": {
+            "title": "Axe et appendices",
+            "text": "Axial fait penser à axe, la ligne qui traverse le milieu : crâne, colonne, côtes, sternum. Appendiculaire fait penser à appendice, ce qui pend sur le côté : membres et ceintures."
+          },
+          "onTheCouch": "Ces mots vous aident à dire où se trouve un problème. Un haut du dos raide est dans le squelette axial. Un poignet douloureux est dans le squelette appendiculaire.",
+          "simpler": "Squelette axial : crâne, colonne, côtes et sternum, au centre du corps. Squelette appendiculaire : bras, jambes et les ceintures qui les accrochent."
+        },
+        {
+          "id": "m2-l2-upper-limb",
+          "heading": "Os de l’épaule et du bras",
+          "paragraphs": [
+            "La ceinture scapulaire compte deux os : la **clavicule** et l’**omoplate**.",
+            "L’articulation où la clavicule rejoint le sternum est le seul lien osseux entre tout le bras et le squelette axial. Tout le reste tient par le muscle et le ligament. La clavicule est aussi l’os le plus souvent fracturé du corps.",
+            "L’**humérus** est l’os du bras. L’avant-bras compte deux os : le **radius** du côté du pouce et l’**ulna** du côté de l’auriculaire.",
+            "L’ulna est l’os principal du coude. Le radius est l’os principal du poignet."
+          ],
+          "picture": "Un autocollant « Radical ! » collé le long du côté du pouce de votre avant-bras.",
+          "memoryAid": {
+            "title": "Pouce en l’air, c’est radical",
+            "text": "Faites le pouce en l’air : le radius longe le côté du pouce. L’ulna s’aligne avec le petit doigt."
+          },
+          "onTheCouch": "Comme l’omoplate tient par le muscle plutôt que par l’os, les muscles qui l’entourent (vous les verrez au module 5) font beaucoup de travail de maintien et sont souvent raides.",
+          "simpler": "Ceinture scapulaire : clavicule et omoplate. Bras : humérus. Avant-bras : radius (côté du pouce) et ulna (côté de l’auriculaire)."
+        },
+        {
+          "id": "m2-l2-lower-limb",
+          "heading": "Os de la hanche et de la jambe",
+          "paragraphs": [
+            "Le **bassin** est la ceinture de la hanche qui relie les jambes à la colonne.",
+            "Le **fémur** est l’os de la cuisse, le plus long et le plus solide du corps.",
+            "La **rotule** (patella) se loge dans le tendon du quadriceps, le gros muscle de l’avant de la cuisse.",
+            "La partie basse de la jambe compte deux os. Le **tibia** (os de la jambe) se trouve du côté interne et porte le poids. La **fibula** se trouve du côté externe et est beaucoup plus fine. Elle ne porte qu’une petite part du poids du corps."
+          ],
+          "picture": "Un lémurien assis sur votre cuisse, qui enlace votre fémur. En dessous, un gros tronc d’arbre (tibia) avec une fine brindille (fibula) appuyée sur son côté externe.",
+          "memoryAid": {
+            "title": "Fémur, lémurien ; la fibula fabule",
+            "text": "Fémur rime avec lémur, et un lémurien s’accroche à votre cuisse. La fibula raconte un petit mensonge : elle ressemble à un os de jambe mais ne porte presque rien."
+          },
+          "onTheCouch": "Le devant du tibia a très peu de muscle par-dessus. Évitez de faire pression sur l’os et travaillez plutôt le muscle à côté.",
+          "simpler": "Le bassin relie les jambes à la colonne. Le fémur est l’os de la cuisse. La patella (rotule) est l’os à l’avant du genou. Le tibia est le gros os de la jambe. La fibula est le fin os du côté externe."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m2-q2-1",
+          "prompt": "Les côtes font partie de quelle partie du squelette ?",
+          "options": [
+            "Appendiculaire",
+            "Axial",
+            "Ceinture pelvienne",
+            "Ceinture scapulaire"
+          ],
+          "explanation": "Les côtes font partie du squelette axial, avec le crâne, la colonne et le sternum. Appendiculaire désigne les membres et les ceintures, et les côtes ne sont ni l’un ni l’autre."
+        },
+        {
+          "id": "m2-q2-2",
+          "prompt": "Lequel de ces os fait partie du squelette appendiculaire ?",
+          "options": [
+            "Le sternum",
+            "Le crâne",
+            "L’omoplate",
+            "La vertèbre"
+          ],
+          "explanation": "L’omoplate fait partie de la ceinture scapulaire, qui accroche le bras au corps, donc elle est appendiculaire. On est tenté de la classer axiale parce qu’elle se trouve dans le dos, mais le sternum, le crâne et les vertèbres sont les os axiaux."
+        },
+        {
+          "id": "m2-q2-3",
+          "prompt": "Quel os de l’avant-bras se trouve du côté du pouce ?",
+          "options": [
+            "L’ulna",
+            "L’humérus",
+            "Le radius",
+            "La fibula"
+          ],
+          "explanation": "Pouce en l’air, c’est radical : le radius est du côté du pouce. L’ulna est du côté de l’auriculaire, l’humérus est l’os du bras, et la fibula se trouve dans la jambe."
+        },
+        {
+          "id": "m2-q2-4",
+          "prompt": "Quel os de la partie basse de la jambe est fin et ne porte qu’une petite part du poids du corps ?",
+          "options": [
+            "Le tibia",
+            "Le fémur",
+            "La rotule",
+            "La fibula"
+          ],
+          "explanation": "La fibula fabule : elle ressemble à un os de jambe mais ne porte qu’une petite part du poids du corps. Le tibia est l’os porteur principal, le fémur est l’os de la cuisse, et la rotule est le genou."
+        }
+      ]
+    },
+    {
+      "id": "m2-l3-spine-counts",
+      "title": "La colonne vertébrale : régions et nombres",
+      "sections": [
+        {
+          "id": "m2-l3-regions",
+          "heading": "Cinq régions, de haut en bas",
+          "paragraphs": [
+            "La colonne vertébrale a cinq régions. De haut en bas : **cervicale** (cou), **thoracique** (poitrine), **lombaire** (bas du dos), **sacrum** et **coccyx** (os du coccyx).",
+            "Les nombres sont 7 cervicales, 12 thoraciques et 5 lombaires. Ces 24 vertèbres peuvent chacune bouger un peu.",
+            "En dessous, 5 vertèbres sont soudées en un seul sacrum, et 4 le sont en coccyx.",
+            "Nous désignons chaque vertèbre par la lettre de sa région et un numéro, en comptant vers le bas : C1 à C7, T1 à T12, L1 à L5."
+          ],
+          "picture": "On s’habille de haut en bas : un Col autour du cou (cervicales), un T-shirt sur les côtes (thoraciques), une Ceinture autour du bas du dos (lombaires), un Siège pour s’asseoir (sacrum) et une petite Queue repliée en bas (coccyx).",
+          "memoryAid": {
+            "title": "Cartels transportant de lourds sacs de coke",
+            "text": "Propre à B3x : Cartels Transportant de Lourds Sacs de Coke. Cervicales 7, Thoraciques 12, Lombaires 5, Sacrum 5 soudées, Coccyx 4 soudées."
+          },
+          "onTheCouch": "Les thérapeutes utilisent tout le temps ces repères. « Tension autour de C7 » désigne la base du cou, là où se trouve la grosse bosse quand le client baisse le menton.",
+          "simpler": "Cou 7, poitrine 12, bas du dos 5, puis le sacrum (5 soudées) et le coccyx (4 soudées)."
+        },
+        {
+          "id": "m2-l3-differences",
+          "heading": "Pourquoi chaque région a un aspect différent",
+          "paragraphs": [
+            "Les vertèbres cervicales ont de petits corps. Les deux premières sont particulières : C1 (l’**atlas**) n’a pas de corps et soutient le crâne, et C2 (l’**axis**) porte une dent appelée dent de l’axis, autour de laquelle tourne C1.",
+            "Les vertèbres thoraciques ont des facettes où s’attachent les côtes, et de longs processus épineux qui descendent en biais.",
+            "Les vertèbres lombaires ont les corps les plus gros et les plus épais, parce qu’elles portent le plus gros du poids du corps."
+          ],
+          "picture": "Une pile de cubes où chaque cube est plus grand en descendant, parce qu’il porte davantage de la tour au-dessus de lui.",
+          "memoryAid": {
+            "title": "L’atlas porte le monde",
+            "text": "Dans le mythe, Atlas porte le monde. C1, l’atlas, porte votre tête. C2, l’axis, est le pivot autour duquel elle tourne."
+          },
+          "onTheCouch": "La région lombaire supporte le plus de charge, c’est donc un endroit fréquent où les clients signalent des douleurs.",
+          "simpler": "Les vertèbres du cou sont petites. Celles de la poitrine se rattachent aux côtes. Celles du bas du dos sont les plus grosses, car elles portent le plus de poids."
+        },
+        {
+          "id": "m2-l3-curves",
+          "heading": "Quatre courbures",
+          "paragraphs": [
+            "Vue de côté, la colonne présente quatre courbures, qui l’aident à amortir la charge comme un ressort.",
+            "Les courbures thoracique et sacrée sont là dès avant la naissance. Les courbures cervicale et lombaire se développent ensuite, quand le bébé relève la tête puis apprend à se tenir debout.",
+            "Trop de courbure a un nom. La **cyphose** est un excès d’arrondi de la colonne thoracique. La **lordose** est un excès de creux de la colonne lombaire. La **scoliose** est une courbure latérale accompagnée d’une torsion."
+          ],
+          "picture": "Un bébé sur le ventre qui relève la tête (ce qui forme la courbure du cou), puis un tout-petit debout (ce qui forme la courbure du bas du dos).",
+          "memoryAid": {
+            "title": "Bas, clavier, S",
+            "text": "LOrdose, c’est le creux du bas du dos (LOmbaire). La cyphose, c’est la bosse du haut du dos quand on est penché sur un Clavier. La scoliose fait un S : elle se courbe de côté."
+          },
+          "onTheCouch": "Vous remarquerez un haut du dos arrondi ou un creux profond dans le bas du dos quand un client se tient debout. Notez ce que vous voyez, mais ne posez pas de diagnostic : cela relève de l’évaluation du module 18.",
+          "simpler": "La colonne a quatre courbures. La cyphose est un excès d’arrondi du haut du dos, la lordose un excès de creux du bas du dos, et la scoliose une courbure latérale."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m2-q3-1",
+          "prompt": "Combien y a-t-il de vertèbres lombaires ?",
+          "options": [
+            "7",
+            "12",
+            "5",
+            "4"
+          ],
+          "explanation": "Cartels Transportant de Lourds Sacs de Coke : 7, 12, 5, 5, 4. Lombaires est le L, donc 5. Sept correspond aux cervicales, 12 aux thoraciques, et 4 au coccyx soudé."
+        },
+        {
+          "id": "m2-q3-2",
+          "prompt": "Les vertèbres de quelle région se rattachent aux côtes ?",
+          "options": [
+            "Cervicales",
+            "Thoraciques",
+            "Lombaires",
+            "Sacrées"
+          ],
+          "explanation": "Thoraciques, la région en T-shirt qui couvre les côtes. Cervicales correspond au cou, lombaires au bas du dos et sacrées au siège, et aucune de ces régions ne porte de côtes."
+        },
+        {
+          "id": "m2-q3-3",
+          "prompt": "Pourquoi les vertèbres lombaires sont-elles les plus grosses ?",
+          "options": [
+            "Elles protègent le cœur",
+            "Elles portent le plus gros du poids du corps",
+            "Elles se rattachent au crâne",
+            "Elles sont soudées entre elles"
+          ],
+          "explanation": "Plus la vertèbre est basse, plus elle porte de poids, donc les corps lombaires sont les plus gros. Les côtes et le sternum protègent le cœur, C1 se rattache au crâne, et les vertèbres lombaires ne sont pas soudées (le sacrum et le coccyx le sont)."
+        },
+        {
+          "id": "m2-q3-4",
+          "prompt": "Un excès de creux dans le bas du dos s’appelle comment ?",
+          "options": [
+            "Cyphose",
+            "Scoliose",
+            "Lordose",
+            "Ostéoporose"
+          ],
+          "explanation": "LOrdose, dans le bas du dos (LOmbaire). La cyphose est un excès d’arrondi plus haut, la scoliose est une courbure latérale, et l’ostéoporose est un os fragile, pas une courbure."
+        }
+      ]
+    }
+  ]
 }

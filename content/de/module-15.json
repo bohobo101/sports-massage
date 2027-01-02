@@ -1,3 +1,302 @@
 {
-  "lessons": []
+  "lessons": [
+    {
+      "id": "m15-l1-posture",
+      "title": "Haltung",
+      "sections": [
+        {
+          "id": "m15-l1-what",
+          "heading": "Was Haltung wirklich ist",
+          "paragraphs": [
+            "Die **Haltung** (Posture) ist die Lage deines Körpers im Raum, die dich im Gleichgewicht hält, ob du still stehst oder dich bewegst. Sie läuft größtenteils automatisch ab: Deine Muskeln gleichen ständig die Schwerkraft aus, ohne dass du darüber nachdenkst.",
+            "Die **statische Haltung** ist das Halten einer ruhigen Position, etwa beim Anstehen. Die **dynamische Haltung** bedeutet, im Gleichgewicht zu bleiben, während du dich bewegst, etwa beim Gehen oder Greifen."
+          ],
+          "picture": "Eine Seiltänzerin. Selbst wenn sie auf dem Seil „still“ steht, macht sie winzige, ständige Korrekturen. Dein Körper tut dasselbe den ganzen Tag, nur auf festem Boden.",
+          "memoryAid": {
+            "title": "Statisch steht, dynamisch tanzt",
+            "text": "Statische Haltung heißt still stehen. Dynamische Haltung heißt, im Gleichgewicht zu bleiben, während du dich bewegst. Beides läuft größtenteils automatisch ab."
+          },
+          "onTheCouch": "Beobachte Klientinnen, wie sie beim Eintreten stehen und gehen. Wie sie sich halten, wenn sie nicht darüber nachdenken, sagt dir mehr, als sie aufzufordern, sich „gerade hinzustellen“.",
+          "simpler": "Haltung bedeutet, wie dein Körper sich im Gleichgewicht hält, sowohl im Stehen (statisch) als auch in Bewegung (dynamisch). Das geschieht meist, ohne dass du darüber nachdenkst."
+        },
+        {
+          "id": "m15-l1-plumb",
+          "heading": "Das Lot",
+          "paragraphs": [
+            "Eine verbreitete Methode, die Haltung im Stehen von der Seite zu prüfen, ist das **Lot**: eine gedachte senkrechte Linie.",
+            "Im Standardmodell verläuft die Linie durch das Ohrläppchen, die Schulterspitze (**Akromion**), den **Trochanter major** (großer Rollhügel) der Hüfte, knapp an der Außenseite des Knies vorbei und durch den **Außenknöchel** (Malleolus lateralis).",
+            "Dieses Ideal ist ein Bezugspunkt, keine Regel. Physiopedia weist darauf hin, dass der Standard umstritten ist und fast niemand perfekt in einer Linie steht."
+          ],
+          "picture": "Ein Soldat steht stramm neben einem Maurerlot, das von der Decke hängt. Die Schnur fällt am Ohr, an der Schulter, an der Hüfte, am Knie und am Knöchel vorbei, von oben nach unten.",
+          "memoryAid": {
+            "title": "Ohne Sorgen Hüpfen Kinder Kreuz und quer",
+            "text": "Ohr, Schulter, Hüfte, Knie, Knöchel: Die Lotlinie verläuft bei einem stramm stehenden Soldaten von oben nach unten durch diese Punkte."
+          },
+          "onTheCouch": "Halte fest, wo die Orientierungspunkte einer Klientin im Vergleich zur Linie liegen, etwa wenn das Ohr deutlich vor der Schulter liegt. Notiere, was du siehst, und prüfe es bei späteren Sitzungen erneut.",
+          "simpler": "Von der Seite verläuft bei einer „guten“ Standhaltung Ohr, Schulter, Hüfte, Knie und Knöchel auf einer senkrechten Linie. Sie ist eine Orientierung, kein perfektes Ziel."
+        },
+        {
+          "id": "m15-l1-types",
+          "heading": "Häufige Haltungen und eine ehrliche Warnung",
+          "paragraphs": [
+            "**Kopfvorhaltung** (Forward Head Posture): Das Kinn ragt nach vorn, der Hals ist unten nach vorn gebeugt und oben nach hinten geneigt.",
+            "Kyphose: eine übertriebene Rundung des oberen Rückens. Lordose: eine übertriebene Krümmung nach innen im unteren Rücken, mit nach vorn gekipptem Becken (**Vorwärtskippung**).",
+            "Flachrücken: Die Lendenkrümmung ist abgeflacht, und das Becken ist nach hinten gekippt (**Rückwärtskippung**). Sway-Back-Haltung: Das Becken kippt nach hinten, und Hüfte und Knie werden in die **Hyperextension** gedrückt.",
+            "Die ehrliche Seite: Die Forschung, ob Haltung Schmerzen verursacht, ist unklar und widersprüchlich. Es gibt einige schwache Zusammenhänge, etwa zwischen vorgeschobenem Kopf und Nackenschmerzen, aber eine Haltung ist keine Diagnose."
+          ],
+          "picture": "Eine Reihe von Figuren an einer Bushaltestelle: eine Schildkröte, die den Kopf nach vorn streckt (vorgeschobener Kopf), eine Schreibkraft über der Tastatur gebeugt (Kyphose), eine Ente, die den Po herausstreckt (Lordose), ein steifes Bügelbrett (Flachrücken) und ein schlaksiger Teenager mit nach vorn geschobenen Hüften (Swayback).",
+          "memoryAid": {
+            "title": "Schildkröte, Schreibkraft, Ente, Bügelbrett, Schlaks",
+            "text": "Der vorgeschobene Kopf ist die Schildkröte. Kyphose ist die Schreibkraft über der Tastatur. Lordose ist die Ente mit dem Po. Flachrücken ist das Bügelbrett. Swayback ist der Schlaks."
+          },
+          "onTheCouch": "Sag einer Klientin nie, ihre Haltung „verursache“ ihre Schmerzen. Beschreibe, was du siehst, behandle das Gewebe, das sich verspannt oder druckempfindlich anfühlt, und verweise weiter, wenn die Schmerzen anhalten oder ungeklärt sind.",
+          "simpler": "Häufige Haltungen sind der vorgeschobene Kopf, Kyphose (runder oberer Rücken), Lordose (starke Lendenkrümmung), Flachrücken und Swayback. Die Forschung hat nicht klar gezeigt, dass eine Haltung allein Schmerzen verursacht."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m15-q1-1",
+          "prompt": "Durch welche Orientierungspunkte verläuft das Lot in der Seitenansicht von oben nach unten?",
+          "options": [
+            "Ohr, Schulter, Hüfte, Knie, Knöchel",
+            "Nase, Brust, Nabel, Knie, Zehen",
+            "Ohr, Ellenbogen, Hüfte, Ferse",
+            "Kinn, Brustbein, Schambein, Knöchel"
+          ],
+          "answer": 0,
+          "explanation": "Ohne Sorgen Hüpfen Kinder Kreuz und quer: Ohr, Schulter, Hüfte, Knie, Knöchel. Nase, Brust und Nabel ergeben eine Ansicht von vorn, nicht von der Seite. Der Ellenbogen bewegt sich mit dem Arm und ist deshalb kein fester Orientierungspunkt."
+        },
+        {
+          "id": "m15-q1-2",
+          "prompt": "Welche Haltung hat eine übertriebene Krümmung nach innen im unteren Rücken, bei nach vorn gekipptem Becken?",
+          "options": [
+            "Flachrücken",
+            "Swayback",
+            "Lordose",
+            "Kyphose"
+          ],
+          "answer": 2,
+          "explanation": "Die Lordose, die Ente mit dem Po. Flachrücken und Swayback haben beide ein nach hinten gekipptes Becken, also das Gegenteil. Kyphose ist die Rundung des oberen Rückens."
+        },
+        {
+          "id": "m15-q1-3",
+          "prompt": "Was sagt die Forschung zu Haltung und Schmerz?",
+          "options": [
+            "Schlechte Haltung verursacht immer Schmerzen",
+            "Der Zusammenhang ist unklar und widersprüchlich",
+            "Haltung hat nichts mit dem Körper zu tun",
+            "Nur die Kyphose verursacht Schmerzen"
+          ],
+          "answer": 1,
+          "explanation": "Der Zusammenhang ist unklar und widersprüchlich, mit nur einigen schwachen Verbindungen. „Verursacht immer Schmerzen“ ist der verlockende Mythos. Haltung ist trotzdem eine nützliche Information, aber keine einzelne Haltung ist nachweislich die Ursache von Schmerzen."
+        },
+        {
+          "id": "m15-q1-4",
+          "prompt": "Im Gleichgewicht zu bleiben, während du nach einem Regalbrett greifst, ist ein Beispiel für…",
+          "options": [
+            "Statische Haltung",
+            "Dynamische Haltung",
+            "Kyphose",
+            "Flachrücken"
+          ],
+          "answer": 1,
+          "explanation": "Dynamische Haltung: im Gleichgewicht bleiben, während du dich bewegst. Statische Haltung ist das ruhige Halten. Kyphose und Flachrücken sind Haltungstypen, keine Arten des Gleichgewichts."
+        }
+      ]
+    },
+    {
+      "id": "m15-l2-walking",
+      "title": "Der Gehzyklus",
+      "sections": [
+        {
+          "id": "m15-l2-phases",
+          "heading": "Standphase und Schwungphase",
+          "paragraphs": [
+            "Gehen ist ein sich wiederholender Zyklus mit zwei Phasen für jedes Bein. In der **Standphase** hat ein Teil des Fußes Bodenkontakt. In der **Schwungphase** ist der Fuß in der Luft und bewegt sich nach vorn.",
+            "Beim normalen Gehen dauert die Standphase etwa 60 Prozent des Zyklus und die Schwungphase etwa 40 Prozent.",
+            "Etwa 20 Prozent des Zyklus stehen beide Füße auf dem Boden: 10 Prozent am Anfang der Standphase und 10 Prozent am Ende. Das sind die **Doppelstützphasen**."
+          ],
+          "picture": "Ein Balkendiagramm auf dem Gehweg gemalt: ein langer grüner Balken für die Standphase (60) und ein kürzerer blauer Balken für die Schwungphase (40), mit zwei kleinen Überlappungsflächen, wo beide Fußabdrücke am Boden sind.",
+          "memoryAid": {
+            "title": "Sechzig unten, vierzig oben",
+            "text": "Gehen: 60 Prozent Standphase (am Boden), 40 Prozent Schwungphase (in der Luft). Beide Füße stehen in jedem Zyklus zweimal gleichzeitig am Boden, je 10 Prozent."
+          },
+          "onTheCouch": "Du kannst eine Klientin in wenigen Sekunden quer durch den Raum gehen sehen. Betrachte jedes Bein einzeln: Verbringt es genauso viel Zeit am Boden wie das andere?",
+          "simpler": "Jedes Bein verbringt etwa 60 Prozent eines Schrittes am Boden (Standphase) und 40 Prozent in der Luft (Schwungphase). Beide Füße stehen für kurze Momente gemeinsam am Boden."
+        },
+        {
+          "id": "m15-l2-stance",
+          "heading": "Fünf Momente am Boden",
+          "paragraphs": [
+            "Physiopedia teilt die Standphase in fünf Abschnitte: **Initialkontakt** (Fersenaufsatz), **Belastungsantwort** (Fuß flach), **mittlere Standphase**, **terminale Standphase** (Ferse hebt sich) und **Vorschwung** (Zehenabdruck).",
+            "Die Schwungphase hat drei Abschnitte: **initiale Schwungphase**, **mittlere Schwungphase** und **späte Schwungphase**.",
+            "Beim Initialkontakt arbeiten die Fußheber exzentrisch: Sie werden unter Kontrolle länger, sodass der Fuß sanft absinkt und nicht aufklatscht.",
+            "Im Vorschwung stoßen die Wadenmuskeln (Plantarflexoren) ab, und die Beinbeuger beginnen, das Knie für den Schwung zu beugen."
+          ],
+          "picture": "Ein Fußabdruckstempel, der abgerollt wird: Die Ferse drückt zuerst auf, dann flacht der ganze Fuß ab, du stehst darüber, die Ferse hebt sich, und zuletzt schnellt die Zehe ab.",
+          "memoryAid": {
+            "title": "Geh es durch und sprich es",
+            "text": "Steh auf und mach drei langsame Schritte. Sprich jeden Teil, während dein Fuß ihn macht: Ferse trifft, Fuß flach, darüber stehen, Ferse hebt sich, Zehe löst sich. Die fünf Teile der Standphase in Reihenfolge, wenn der Fuß von der Ferse zur Zehe abrollt."
+          },
+          "onTheCouch": "Läufer und Geher belasten ihre Waden bei jedem Abstoßen und ihre Schienbeinmuskeln bei jedem Fersenaufsatz. Das sind häufige Stellen für Verspannungen bei Menschen, die viel gehen oder laufen.",
+          "simpler": "Am Boden läuft der Fuß so ab: Fersenaufsatz, Fuß flach, mittlere Standphase, Ferse hebt sich, Zehe löst sich. Die Schienbeinmuskeln senken den Fuß beim Fersenaufsatz sanft ab, und am Ende stößt die Wade ab."
+        },
+        {
+          "id": "m15-l2-pelvis",
+          "heading": "Das Becken waagerecht halten",
+          "paragraphs": [
+            "Wenn ein Fuß den Boden verlässt, stehst du kurz auf einem Bein. Der **mittlere Gesäßmuskel** auf dem Standbein verhindert, dass das Becken auf der anderen Seite absinkt.",
+            "Das ist das Kellnertablett aus Modul 13. Ist der mittlere Gesäßmuskel schwach, sinkt die gegenüberliegende Seite des Beckens bei jedem Schritt: ein **Trendelenburg-Gangbild**."
+          ],
+          "picture": "Der Kellner noch einmal, diesmal zügig gehend. Jedes Mal, wenn ein Fuß abhebt, hält die Hand auf der Standseite das Tablett mit den Getränken waagerecht.",
+          "memoryAid": {
+            "title": "Die Standseite hält das Tablett",
+            "text": "Der mittlere Gesäßmuskel auf dem Bein, auf dem du stehst, hält das Becken waagerecht. Das Absinken zeigt sich auf der anderen Seite."
+          },
+          "onTheCouch": "Wenn du beim Hereinkommen einer Klientin ein Absinken der Hüfte bemerkst, notiere, auf welchem Bein sie stand, als es absank. Das ist die Seite, die du in deinen Notizen oder bei einer Überweisung erwähnst.",
+          "simpler": "Wenn du beim Gehen auf einem Bein stehst, hält der mittlere Gesäßmuskel dieser Seite die Hüfte waagerecht. Ist er schwach, sinkt die andere Hüfte ab."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m15-q2-1",
+          "prompt": "Welchen ungefähren Anteil des Gehzyklus nimmt beim normalen Gehen die Standphase ein?",
+          "options": [
+            "40 Prozent",
+            "50 Prozent",
+            "60 Prozent",
+            "80 Prozent"
+          ],
+          "answer": 2,
+          "explanation": "Etwa 60 Prozent: sechzig unten, vierzig oben. 40 Prozent ist die Schwungphase, die verlockende Vertauschung. 50 und 80 Prozent sind keine normale Aufteilung."
+        },
+        {
+          "id": "m15-q2-2",
+          "prompt": "Was ist die richtige Reihenfolge der Standphase?",
+          "options": [
+            "Zehenabdruck, Ferse hebt sich, Fuß flach, Fersenaufsatz, mittlere Standphase",
+            "Fersenaufsatz, Fuß flach, mittlere Standphase, Ferse hebt sich, Zehe löst sich",
+            "Mittlere Standphase, Fersenaufsatz, Zehenabdruck, Fuß flach, Ferse hebt sich",
+            "Fuß flach, Fersenaufsatz, Ferse hebt sich, mittlere Standphase, Zehe löst sich"
+          ],
+          "answer": 1,
+          "explanation": "Die Ferse trifft, der Fuß wird flach, der Mittelteil steht, die Ferse hebt sich, die Zehe löst sich. Die Zehe zuerst ist dieselbe Liste rückwärts, und die anderen Antworten sind durcheinander."
+        },
+        {
+          "id": "m15-q2-3",
+          "prompt": "Was tun die Fußheber beim Fersenaufsatz?",
+          "options": [
+            "Sie stoßen den Körper nach vorn",
+            "Sie senken den Fuß sanft ab, indem sie exzentrisch arbeiten",
+            "Sie heben das Knie",
+            "Nichts, sie ruhen"
+          ],
+          "answer": 1,
+          "explanation": "Sie werden unter Kontrolle länger, damit der Fuß nicht aufklatscht. Nach vorn stoßen ist beim Zehenabdruck die Aufgabe der Wade. Das Heben des Knies übernehmen die Hüftbeuger, und die ruhen sicher nicht."
+        },
+        {
+          "id": "m15-q2-4",
+          "prompt": "Wie viel Prozent des Gehzyklus stehen beide Füße auf dem Boden?",
+          "options": [
+            "Etwa 20 Prozent",
+            "Etwa 60 Prozent",
+            "Keine",
+            "Etwa 40 Prozent"
+          ],
+          "answer": 0,
+          "explanation": "Etwa 20 Prozent, zwei Doppelstützmomente von je 10 Prozent. 60 Prozent ist die Standphase eines Beins, 40 Prozent die Schwungphase. „Keine“ gilt für das Laufen, das in der nächsten Lektion kommt."
+        }
+      ]
+    },
+    {
+      "id": "m15-l3-running",
+      "title": "Laufen und Muskelmuster",
+      "sections": [
+        {
+          "id": "m15-l3-flip",
+          "heading": "Beim Laufen kehrt sich das Verhältnis um",
+          "paragraphs": [
+            "Laufen hat keine Doppelstützphase. Stattdessen gibt es **Flugphasen**, in denen beide Füße den Boden nicht berühren.",
+            "Beim Laufen nimmt die Schwungphase etwa 62 Prozent des Zyklus ein und die Standphase nur etwa 38 Prozent. Beim Gehen war es umgekehrt, mit 60 Prozent Standphase.",
+            "Die Kräfte sind ebenfalls größer. Die **Bodenreaktionskraft** kann beim Laufen etwa 250 Prozent des Körpergewichts erreichen.",
+            "Laufen verlangt mehr Gleichgewicht, Kraft und Gelenkbeweglichkeit als Gehen. Mit zunehmendem Tempo neigt sich der Rumpf nach vorn, und der **Körperschwerpunkt** sinkt."
+          ],
+          "picture": "Ein Känguru, das an einer Person vorbeihüpft, die mit einem Kinderwagen spaziert. Das Känguru verbringt die meiste Zeit in der Luft, mit beiden Füßen in der Luft zwischen den Sprüngen. Der Spaziergänger hat immer einen Fuß am Boden.",
+          "memoryAid": {
+            "title": "Gehen hält einen Fuß am Boden, Laufen hebt ab",
+            "text": "Gehen: Jeder Fuß ist etwa 60 Prozent der Zeit am Boden, und es gibt Momente, in denen beide Füße am Boden sind. Laufen: Jeder Fuß ist nur etwa 40 Prozent der Zeit am Boden, und es gibt Momente, in denen beide Füße in der Luft sind (Flug)."
+          },
+          "onTheCouch": "Jeder Laufschritt landet mit bis zu zweieinhalbfachem Körpergewicht, deshalb leisten die Beinmuskeln bei jedem Schritt viel Arbeit. Frag Läuferinnen nach ihrer wöchentlichen Strecke und nach einer kürzlichen Steigerung.",
+          "simpler": "Beim Gehen ist immer ein Fuß am Boden. Beim Laufen gibt es Momente, in denen beide Füße in der Luft sind. Beim Laufen ist jeder Fuß kürzer am Boden und landet mit deutlich mehr Kraft."
+        },
+        {
+          "id": "m15-l3-crossed",
+          "heading": "Gekreuzte Muster: eine nützliche Idee, mit Vorsicht benutzt",
+          "paragraphs": [
+            "**Janda** beschrieb 1987 zwei verbreitete Muskelmuster, bekannt als oberes und unteres gekreuztes Syndrom.",
+            "**Oberes gekreuztes Syndrom**: verkürzter oberer Trapezmuskel, **Musculus levator scapulae** (Schulterblatt-Heber), Brustmuskeln und **Nackenmuskeln unter dem Hinterhaupt** (Musculi suboccipitales), dazu geschwächte tiefe Halsbeuger und unterer Trapezmuskel.",
+            "**Unteres gekreuztes Syndrom**: verkürzte Hüftbeuger und Lendenstrecker, dazu geschwächte tiefe Bauchmuskeln und Gesäßmuskeln. Dieses Muster geht mit einer **Vorwärtskippung des Beckens** einher.",
+            "Das sind keine medizinischen Diagnosen, und die Forschung stützt sie nicht vollständig. Verwende sie als Hilfe, um zu ordnen, was du spürst, nicht als Beweis dafür, was falsch ist."
+          ],
+          "picture": "Zeichne ein großes X über die Seitenansicht einer Person im Schulterbereich. Ein Strich des X verbindet die verkürzten Muskeln (Hinterseite des Nackens und Vorderseite der Brust). Der andere verbindet die geschwächten (Vorderseite des Halses und unterer Trapezmuskel). Zeichne ein zweites X auf Höhe der Hüfte auf die gleiche Weise.",
+          "memoryAid": {
+            "title": "Zeichne das X",
+            "text": "Stell dir jemanden von der Seite vor und zeichne ein X über ihn. Oberes X: Eine Linie verbindet die Hinterseite des Nackens mit der Brust, und beide Enden sind verspannt (oberer Trapez, Brustmuskeln). Die andere verbindet die Vorderseite des Halses mit der Mitte des Rückens, und beide Enden sind geschwächt (tiefe Halsbeuger, unterer Trapez). Unteres X, gleicher Trick um das Becken: Kreuz und Hüftbeuger verspannt, Bauch und Gesäß geschwächt."
+          },
+          "onTheCouch": "Eine Bürokraft mit verspannten Brustmuskeln und oberem Trapez passt zum oberen Muster. Massage kann die verspannte Seite lockern, aber die geschwächte Seite braucht Übung. Empfiehl deshalb eine Überweisung an eine Physiotherapeutin oder einen Trainer, statt selbst Übungen vorzuschreiben, sofern du dafür nicht qualifiziert bist.",
+          "simpler": "Oberes gekreuztes Muster: verspannte Brust und obere Schultern, geschwächter vorderer Hals und hintere Schultern. Unteres gekreuztes Muster: verspannte Hüftbeuger und unterer Rücken, geschwächte Bauch- und Gesäßmuskeln. Das sind nützliche Ideen, keine Diagnosen."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m15-q3-1",
+          "prompt": "Was hat das Laufen, das Gehen nicht hat?",
+          "options": [
+            "Doppelstützphase",
+            "Eine Flugphase, in der beide Füße den Boden nicht berühren",
+            "Eine Standphase",
+            "Eine Schwungphase"
+          ],
+          "answer": 1,
+          "explanation": "Eine Flugphase, das Känguru in der Luft. Die Doppelstützphase ist ein Merkmal des Gehens, das Laufen verliert. Gehen und Laufen haben beide Stand- und Schwungphase."
+        },
+        {
+          "id": "m15-q3-2",
+          "prompt": "Welche Phase ist beim Laufen länger?",
+          "options": [
+            "Standphase",
+            "Schwungphase",
+            "Sie sind gleich lang",
+            "Doppelstützphase"
+          ],
+          "answer": 1,
+          "explanation": "Die Schwungphase, etwa 62 Prozent. Beim Gehen ist die Standphase die längere Phase, das ist die verlockende Verwechslung. Laufen hat gar keine Doppelstützphase."
+        },
+        {
+          "id": "m15-q3-3",
+          "prompt": "Welche Muskeln gelten beim oberen gekreuzten Syndrom als verspannt?",
+          "options": [
+            "Tiefe Halsbeuger und unterer Trapezmuskel",
+            "Oberer Trapezmuskel und Brustmuskeln",
+            "Gesäßmuskeln und Bauchmuskeln",
+            "Beinbeuger und Waden"
+          ],
+          "answer": 1,
+          "explanation": "Oberer Trapezmuskel und Brustmuskeln (mit Schulterblatt-Heber und Nackenmuskeln). Tiefe Halsbeuger und unterer Trapezmuskel sind die geschwächte Diagonale desselben X. Gesäß und Bauch sind die geschwächte Seite des unteren Musters."
+        },
+        {
+          "id": "m15-q3-4",
+          "prompt": "Wie solltest du die Idee der gekreuzten Syndrome bei Klientinnen verwenden?",
+          "options": [
+            "Als Diagnose, die du der Klientin mitteilst",
+            "Als Hilfe, um zu ordnen, was du bemerkst, nicht als Beweis",
+            "Ganz ignorieren",
+            "Nur bei Läuferinnen"
+          ],
+          "answer": 1,
+          "explanation": "Als Hilfe, um zu ordnen, was du bemerkst. Es ist keine medizinische Diagnose, und die Belege sind unvollständig, also stelle es nicht als eine dar. Es kann trotzdem nützlich sein, deshalb wirft das völlige Ignorieren ein praktisches Werkzeug weg, und es ist nicht nur für Läuferinnen."
+        }
+      ]
+    }
+  ]
 }

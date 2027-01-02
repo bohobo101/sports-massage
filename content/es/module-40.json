@@ -1,3 +1,139 @@
-{
-  "lessons": []
-}
+{"lessons": [
+{"id": "m40-l1-room", "title": "Preparar la sala de tratamiento",
+"sections": [
+{"id": "m40-l1-space", "heading": "Espacio, intimidad y seguridad",
+"paragraphs": [
+"Tu cuaderno sugiere una sala de unos 8 a 16 metros cuadrados, con cerca de un metro libre a cada lado de la camilla para que puedas rodearla.",
+"**Acceso**: ¿puede entrar alguien en silla de ruedas o con una rodilla mala? ¿Hay un aseo cerca?",
+"**Intimidad**: una puerta que cierre, ventanas tapadas y un sitio para cambiarse. Pon un cartel de «sesión en curso».",
+"**Suelo**: limpio, seco, sin alfombras sueltas ni cables por medio. El aceite hace resbaladizo el suelo, así que limpia las gotas enseguida.",
+"**Lavado**: necesitas agua corriente templada, jabón y algo para secarte las manos muy cerca.",
+"**Almacenaje y residuos**: un armario para la ropa limpia, un cubo aparte con tapa para la ropa usada y una papelera con bolsa. Guarda bajo llave las fichas de los clientes."
+],
+"picture": "Una habitación pequeña de hotel. Todo tiene su sitio y nada estorba alrededor de la cama.",
+"memoryAid": {"title": "Un metro todo alrededor", "text": "Si puedes dar la vuelta con los brazos abiertos, tienes espacio suficiente."},
+"onTheCouch": "Túmbate en tu propia camilla y mira hacia arriba, luego siéntate y mira alrededor. Descubrirás la bombilla que deslumbra, la corriente de aire y el rincón con polvo.",
+"simpler": "Deja sitio para rodear la camilla. Mantén la sala privada, limpia y seca, con un lugar para lavarte las manos."},
+{"id": "m40-l1-senses", "heading": "Cálida, tenue, tranquila",
+"paragraphs": [
+"**Calor**: las personas que están quietas y con la piel al aire se enfrían rápido. El mínimo habitual en un lugar de trabajo es de 16 °C, y un cliente de masaje necesita más. Ten una manta preparada y pregunta.",
+"**Luz**: suave y sin darle en los ojos. Lo bastante intensa para que veas bien la piel.",
+"**Sonido**: música baja o silencio. Tu cuaderno sugiere unos 40 decibelios, el nivel de una biblioteca silenciosa. Normalmente necesitas una licencia para poner música grabada en un negocio.",
+"**Aire**: ventila la sala entre clientes.",
+"**Olor**: lo más seguro es lo neutro. Un aroma puede provocar dolor de cabeza o resultar demasiado fuerte para algunas personas.",
+"**Aspecto**: colores tranquilos y pocos trastos. Adáptate a tus clientes: un deportista puede preferir un aire de clínica antes que velas."
+],
+"picture": "Un cine justo antes de la película: cálido, tenue, tranquilo y sabes dónde está la salida.",
+"memoryAid": {"title": "Repaso de los cinco sentidos", "text": "Vista, oído, olfato, tacto y gusto (un vaso de agua preparado)."},
+"onTheCouch": "Pregunta «¿qué tal estás de temperatura?» cuando ya esté tapado y otra vez a mitad de sesión.",
+"simpler": "Haz que la sala esté cálida, con luz suave, tranquila y ventilada. Pregunta a la persona si está a gusto."}
+],
+"questions": [
+{"id": "m40-q1-1", "prompt": "¿Cuánto espacio sugiere el cuaderno alrededor de la camilla?", "options": ["Ninguno, pégala a la pared", "Alrededor de un metro a cada lado", "Unos diez metros", "Justo para un pie"], "explanation": "Necesitas rodearla y colocarte en postura de zancada. Contra una pared tendrías que estirarte por encima del cliente, lo que fuerza la espalda."},
+{"id": "m40-q1-2", "prompt": "¿Por qué la sala debe estar más cálida que una oficina normal?", "options": ["El aceite se congela a la temperatura de una oficina", "La ley fija 30 °C para el masaje", "Hace que el terapeuta trabaje más rápido", "El cliente está quieto y con la piel al aire"], "explanation": "Un cuerpo quieto con aceite sobre la piel desnuda pierde calor. El mínimo habitual de trabajo es solo un punto de partida, así que guíate por cómo se siente el cliente."},
+{"id": "m40-q1-3", "prompt": "Cae aceite al suelo en mitad de una sesión. ¿Qué haces?", "options": ["Limpiarlo enseguida", "Dejarlo hasta el final del día", "Taparlo con una alfombra suelta", "Decirle al cliente que pase por encima"], "explanation": "Un resbalón podría haceros daño a ti o al cliente. Una alfombra suelta sobre aceite lo empeora."},
+{"id": "m40-q1-4", "prompt": "¿Por qué un olor neutro es la opción más segura?", "options": ["Los aromas son ilegales en las clínicas", "El olor impide que el aceite haga efecto", "Los aromas fuertes molestan a algunas personas", "Los clientes no huelen cuando están tumbados"], "explanation": "A algunas personas el perfume les da dolor de cabeza o les sienta mal. Pregunta antes de usar cualquier aroma."}
+]},
+{"id": "m40-l2-couch", "title": "Elegir y cuidar tu camilla",
+"sections": [
+{"id": "m40-l2-choose", "heading": "¿Qué camilla?",
+"paragraphs": [
+"**Altura**: ponte de pie a su lado con el brazo colgando y el puño sin apretar. Los nudillos deberían rozar apenas la superficie. Bájala para trabajo profundo o un cliente grande. Súbela para trabajo ligero.",
+"La investigación sobre la postura de los masajistas coincide en que la altura de la mesa importa. Una camilla regulable con pedal o motor es la más amable con tu espalda.",
+"**Anchura**: unos 61 cm es lo estándar, según tu cuaderno. Más ancha va mejor a clientes corpulentos, pero tienes que estirarte más.",
+"**Carga**: comprueba el límite del fabricante. Tu cuaderno da unos 225 kg como valor típico. Recuerda que el peso que apoyas también cuenta.",
+"**Respaldo**: útil para clientes que no pueden tumbarse en horizontal. Una camilla plana pesa menos para transportarla.",
+"**Acolchado**: espuma firme que no se hunda hasta la tabla. Añade reposacaras, rodillos y apoyabrazos.",
+"**Garantía**: a menudo de unos dos años."
+],
+"picture": "Comprar botas de montaña. Primero que ajusten bien, el color al final.",
+"memoryAid": {"title": "Los nudillos besan la camilla", "text": "La prueba rápida de la altura."},
+"onTheCouch": "Antes de cada cliente, mira quién viene y ajusta la altura. Un cliente de pecho voluminoso queda más alto que uno delgado.",
+"simpler": "Los nudillos deben rozar apenas la superficie de la camilla. Comprueba cuánto peso aguanta. Lo mejor es una camilla regulable."},
+{"id": "m40-l2-care", "heading": "Lista de material y cuidado",
+"paragraphs": [
+"**Material**: camilla y fundas, papel para camilla, dos o más toallas grandes por cliente, una manta, almohadas y rodillos, el medio de masaje en frascos con dosificador, pañuelos, toallitas, gel de manos, una papelera, un carrito, un reloj, agua y vasos, formularios de consulta y un botiquín.",
+"**Cuidado de la camilla**: limpia el vinilo con un paño suave y agua jabonosa y luego usa un desinfectante que permita el fabricante. Nada de disolventes, porque agrietan el vinilo.",
+"**Seguridad**: revisa patas, cierres, cables y bisagras antes de cada sesión. Si algo está suelto, retira la camilla del uso."
+],
+"picture": "Un piloto que da una vuelta al avión antes de despegar. Lleva un minuto y se hace siempre.",
+"memoryAid": {"title": "Patas, pestillos, peso", "text": "Tres comprobaciones antes de que nadie se suba."},
+"onTheCouch": "Presiona la camilla hacia abajo con las dos manos en cada extremo antes del primer cliente del día.",
+"simpler": "Ten preparadas toallas limpias, almohadas y pañuelos. Limpia la camilla con agua jabonosa. Comprueba que esté firme antes de que alguien se tumbe."}
+],
+"questions": [
+{"id": "m40-q2-1", "prompt": "¿Cuál es la prueba rápida para la altura de la camilla?", "options": ["La superficie queda a la altura de tu pecho", "Los nudillos del puño sin apretar rozan apenas la superficie", "Puedes sentarte en ella con los pies apoyados en el suelo", "Tiene la altura de una encimera de cocina"], "explanation": "A la altura de los nudillos puedes apoyarte con los brazos rectos y la espalda larga. A la altura del pecho acabarías empujando con los hombros."},
+{"id": "m40-q2-2", "prompt": "¿Por qué evitar los disolventes en una camilla de vinilo?", "options": ["La dejan demasiado limpia", "Calientan la espuma", "Son lo único que quita el aceite", "Pueden dañar el tapizado"], "explanation": "Los disolventes resecan y agrietan el vinilo, y las grietas retienen gérmenes. El agua jabonosa quita bien el aceite."},
+{"id": "m40-q2-3", "prompt": "Hoy tienes un cliente muy corpulento. ¿Cómo debes cambiar la camilla?", "options": ["Bajarla", "Subirla", "Inclinarla hacia un lado", "Quitarle el acolchado"], "explanation": "Un cuerpo voluminoso eleva tu superficie de trabajo, así que una camilla más baja la devuelve a una altura en la que puedes usar tu peso."},
+{"id": "m40-q2-4", "prompt": "Una pata de la camilla se tambalea antes de una sesión. ¿Qué haces?", "options": ["Pedir al cliente que se quede quieto", "Poner un libro debajo", "No usarla hasta que esté reparada", "Usarla solo con clientes ligeros"], "explanation": "Un derrumbe podría herir gravemente a alguien, pese lo que pese. Avisa o repárala antes de volver a usarla."}
+]},
+{"id": "m40-l3-mediums", "title": "Aceites, cremas, polvos, geles y ceras",
+"sections": [
+{"id": "m40-l3-types", "heading": "Elige el deslizamiento adecuado",
+"paragraphs": [
+"Un **medio de masaje** permite que tus manos se deslicen sin arrastrar la piel ni tirar del vello.",
+"**Aceite**: deslizamiento largo, cunde mucho. Puede manchar y ponerse rancio.",
+"**Crema o loción**: se absorbe antes, así que repones más. Buena para manos, pies y cara.",
+"**Polvo**: agarre seco y presión más profunda, y va bien para pieles grasas. No lo sacudas nunca en el aire, porque respirar polvo irrita.",
+"**Gel**: a base de agua y ligero, se seca rápido. Menos bueno para piel seca.",
+"**Bálsamo o cera**: poco deslizamiento y mucho agarre, así que es bueno para trabajo profundo y de recuperación. Puede tirar del vello. Sácalo con una espátula limpia y comprueba si lleva aceites de frutos secos."
+],
+"picture": "Patines, zapatillas y botas de escalada. El aceite desliza, la crema queda en medio y la cera agarra.",
+"memoryAid": {"title": "Más deslizamiento, menos agarre", "text": "Los pases largos y relajantes piden deslizamiento. El trabajo profundo y lento pide agarre."},
+"onTheCouch": "Prueba el mismo pase de antebrazo con aceite y luego con cera. Notarás por qué a los terapeutas deportivos les gusta la cera.",
+"simpler": "El aceite resbala y va bien para pases largos. La cera es pegajosa y va bien para el trabajo profundo. La crema está en medio."},
+{"id": "m40-l3-oils", "heading": "Los aceites de tu cuaderno",
+"paragraphs": [
+"Estas descripciones vienen de tu cuaderno. Sirven para elegir y para el examen. No son promesas de que un aceite trate una afección.",
+"**Almendra dulce**: ligero, va bien para casi todas las pieles. **Evítalo si hay alergia a los frutos secos.**",
+"**Pepita de uva**: muy ligero, sin olor, apto para todas las pieles.",
+"**Hueso de albaricoque**: ligero, se absorbe despacio, elegido para pieles maduras o sensibles. El albaricoque pertenece a la misma familia de plantas que la almendra, así que pregunta antes de usarlo con alguien alérgico a la almendra.",
+"**Aguacate**: espeso y nutritivo, así que mézclalo con un aceite más ligero.",
+"**Onagra**: nutritivo y caro, así que úsalo como parte de una mezcla.",
+"**Jojoba**: en realidad es una cera líquida, apta para todas las pieles, cara.",
+"Los **aceites esenciales** son otra cosa. Son extractos de plantas potentes y necesitas formación en aromaterapia para usarlos."
+],
+"picture": "Una carta de colores de fino a espeso: pepita de uva, almendra, albaricoque, jojoba, aguacate.",
+"memoryAid": {"title": "La uva va con todos", "text": "Si quieres un solo aceite ligero que no sea de fruto seco, empieza por el de pepita de uva."},
+"onTheCouch": "Ten un aceite ligero sin frutos secos y una cera. Eso cubre a la mayoría de los clientes deportivos.",
+"simpler": "El aceite de pepita de uva es ligero y va bien a casi todo el mundo. La almendra es un fruto seco, así que no uses su aceite si alguien tiene alergia a los frutos secos."}
+],
+"questions": [
+{"id": "m40-q3-1", "prompt": "¿Qué medio da más agarre para un trabajo lento y profundo?", "options": ["Aceite", "Bálsamo o cera", "Gel", "Talco sacudido en el aire"], "explanation": "La cera desliza poco, así que tus manos sujetan el tejido. El aceite resbala, lo que es mejor para pases largos y fluidos."},
+{"id": "m40-q3-2", "prompt": "¿Qué aceite debes evitar si hay alergia a los frutos secos?", "options": ["Pepita de uva", "Oliva", "Girasol", "Almendra dulce"], "explanation": "El aceite de almendra puede conservar parte de las proteínas del fruto, más cuando está menos procesado. Revisa también ceras y mezclas, porque pueden contenerlo."},
+{"id": "m40-q3-3", "prompt": "¿Por qué no sacudir nunca polvo directamente sobre un cliente?", "options": ["El polvo puede irritar los pulmones y los ojos", "Se derrite y se vuelve aceite", "Mancha el techo", "Hace la presión demasiado ligera"], "explanation": "Pon un poco en tus manos, lejos de las caras. Las nubes de polvo son desagradables para los dos."},
+{"id": "m40-q3-4", "prompt": "Un cliente pide aceite esencial de lavanda y no tienes formación en aromaterapia. ¿Qué dices?", "options": ["Te lo pongo puro", "Te pongo mucho, que es natural", "No tengo formación en aceites esenciales, así que usaré un aceite neutro", "Calculo a ojo una cantidad segura"], "explanation": "Los aceites esenciales son potentes y pueden irritar la piel o no ser adecuados para algunas personas. Natural no significa seguro, y puede que tu seguro no te cubra."}
+]},
+{"id": "m40-l4-oil-safety", "title": "Pruebas de parche, alergias, almacenaje y toallas",
+"sections": [
+{"id": "m40-l4-patch", "heading": "Pruebas de parche y alergias",
+"paragraphs": [
+"Pregunta a cada cliente por sus alergias antes de abrir un frasco, incluidos frutos secos, tiritas, látex y perfume.",
+"**Prueba de parche**, tal como la enseña tu cuaderno: lava y seca el pliegue del codo, pon un poco del producto, déjalo 24 horas y busca enrojecimiento, picor o granitos. Si hay reacción, no lo uses.",
+"Las reacciones de la piel pueden tardar horas o días en aparecer, así que una prueba limpia reduce el riesgo pero no lo elimina. **No hagas nunca una prueba de parche a alguien con una alergia grave conocida** a un ingrediente. Simplemente no lo uses.",
+"Si la piel reacciona durante una sesión: para, retira el producto, lava con agua y refresca la zona con un paño húmedo. Dale al cliente el nombre del producto.",
+"**Llama al número de emergencias de tu zona o de tu país** si se hinchan los labios, la lengua o la garganta, si cuesta respirar o si se desploma. Si tiene un autoinyector de adrenalina, debe usarlo de inmediato."
+],
+"picture": "Probar una gota de pintura detrás de una puerta antes de pintar la habitación.",
+"memoryAid": {"title": "Codo, un día, ¿algo rojo?", "text": "Dónde, cuánto tiempo y qué buscas."},
+"onTheCouch": "Guarda en una carpeta la lista completa de ingredientes de cada producto. Si un cliente reacciona, podrás entregarla en segundos.",
+"simpler": "Prueba un poco en la cara interna del codo durante un día. Si se pone rojo o pica, no lo uses. Si alguien no puede respirar, llama al número de emergencias de tu zona o de tu país."},
+{"id": "m40-l4-store", "heading": "Guardar el aceite y lavar las toallas",
+"paragraphs": [
+"Conserva la **ficha de datos de seguridad** y la etiqueta de cada producto. Si trasvasas aceite, etiqueta el frasco nuevo con el nombre y la fecha.",
+"Guarda el aceite en un lugar fresco y oscuro, tapado, en vertical y fuera del alcance de los niños. Tu cuaderno dice que los aceites abiertos duran hasta cerca de un año. Si huele fuerte o a frutos secos viejos, tíralo.",
+"Un masaje de cuerpo entero usa unos 20 a 25 ml. Ponlo primero en tus manos, caliéntalo y luego toca al cliente. No devuelvas nunca las sobras al frasco, porque eso propaga gérmenes.",
+"**Las toallas con aceite pueden arder.** El aceite que queda en el algodón puede calentarse solo tras un secado en secadora a alta temperatura, incluso sin llama. El consejo de los bomberos: usa un lavado y un detergente que eliminen de verdad el aceite, deja que la secadora termine su **ciclo de enfriamiento**, sacude las toallas y no las apiles ni las metas en bolsas mientras estén calientes."
+],
+"picture": "Un montón de compost que echa vapor una mañana fría. El calor se acumula en el centro, donde nadie lo ve.",
+"memoryAid": {"title": "Lava bien, enfría, extiende", "text": "No las apiles nunca calientes."},
+"onTheCouch": "Saca las toallas solo cuando estén frías al tacto y, si puedes, dóblalas al día siguiente.",
+"simpler": "Guarda el aceite en fresco y oscuro, con etiqueta. No devuelvas nunca aceite usado al frasco. Deja enfriar del todo las toallas antes de apilarlas, porque las toallas calientes con aceite pueden provocar un incendio."}
+],
+"questions": [
+{"id": "m40-q4-1", "prompt": "¿Cuánto tiempo se deja la prueba de parche del cuaderno?", "options": ["5 minutos", "24 horas", "1 hora", "2 semanas"], "explanation": "Muchas reacciones de la piel son lentas, así que unos minutos no bastan. Ni siquiera un día sin reacción es una garantía completa."},
+{"id": "m40-q4-2", "prompt": "Un cliente ha tenido antes una reacción grave a los frutos secos. ¿Qué haces con tu aceite de almendra?", "options": ["Hacerle una prueba de parche", "Usar solo una pequeña cantidad", "Usarlo solo en la espalda", "No usarlo en absoluto y elegir un producto sin frutos secos"], "explanation": "Con una alergia grave conocida, incluso una prueba podría ser peligrosa. Elige otra cosa y comprueba que tus toallas y tu cera no tengan restos de frutos secos."},
+{"id": "m40-q4-3", "prompt": "¿Por qué puede arder un montón de toallas de masaje recién secadas?", "options": ["El aceite que queda en el algodón puede calentarse solo mientras el montón está caliente", "El algodón es explosivo por naturaleza", "El detergente arde", "Las chispas de electricidad estática al doblarlas"], "explanation": "El aceite que queda reacciona y desprende calor, que se queda atrapado en un montón caliente. Lavarlo bien y dejar enfriar las toallas lo evita."},
+{"id": "m40-q4-4", "prompt": "Has echado demasiado aceite. ¿Qué pasa con el que sobra?", "options": ["Se devuelve al frasco", "Se guarda para el siguiente cliente", "Se tira", "Se usa en las bisagras de la camilla"], "explanation": "El aceite que ha estado cerca de un cliente puede llevar gérmenes. Devolverlo estropearía todo el frasco."}
+]}
+]}

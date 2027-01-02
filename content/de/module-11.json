@@ -1,3 +1,364 @@
 {
-  "lessons": []
+  "lessons": [
+    {
+      "id": "m11-l1-vertebrae",
+      "title": "Die Bausteine: die Wirbel",
+      "sections": [
+        {
+          "id": "m11-l1-regions",
+          "heading": "Fünf Abschnitte, eine Wirbelsäule",
+          "paragraphs": [
+            "Die Abschnitte der Wirbelsäule hast du schon in Modul 2 kennengelernt. Kurz zur Wiederholung: Ein erwachsener Mensch hat 7 **Halswirbel** (zervikal), 12 **Brustwirbel** (thorakal) und 5 **Lendenwirbel** (lumbal). Darunter besteht das **Kreuzbein** (Sakrum) aus 5 zusammengewachsenen Wirbeln, und das **Steißbein** (Kokzyx) besteht aus 4 zusammengewachsenen Wirbeln.",
+            "Ein Baby hat zu Beginn 33 getrennte Wirbel. Die Wirbel des Kreuzbeins und des Steißbeins verwachsen später, beginnend nach dem 20. Lebensjahr und abgeschlossen im mittleren Lebensalter."
+          ],
+          "picture": "Das Anziehen von oben nach unten. Der Kragen um den Hals (zervikal), das T-Shirt über den Rippen (thorakal), der Gürtel um den unteren Rücken (lumbal), der Sitz (Kreuzbein) und ein eingerollter Schwanz darunter (Steißbein).",
+          "memoryAid": {
+            "title": "Kragen, T-Shirt, unterer Rücken, Sitz, eingerollter Schwanz",
+            "text": "B3x’ eigene Körperteil-Verknüpfung für die Abschnitte, von oben nach unten. Und für die Zahlen: Cowboys trinken lieber Sekt und Kaffee: 7, 12, 5, 5, 4."
+          },
+          "onTheCouch": "Wenn eine Klientin auf die Stelle zeigt, die wehtut, benenne den Abschnitt in deinen Notizen: Ein Problem am „Kragen“ ist zervikal, ein Problem auf Gürtelhöhe ist lumbal. So bleiben deine Notizen für alle, die sie später lesen, klar.",
+          "simpler": "Die Wirbelsäule hat 7 Halswirbel, 12 Brustwirbel und 5 Lendenwirbel. Darunter liegen das Kreuzbein (5 zu einem Knochen verwachsene Wirbel) und das Steißbein (4 verwachsene Wirbel)."
+        },
+        {
+          "id": "m11-l1-parts",
+          "heading": "Aufbau eines Wirbels",
+          "paragraphs": [
+            "Ein typischer Wirbel hat vorne einen kräftigen Wirbelkörper, der das Gewicht trägt, und hinten einen Wirbelbogen. Wirbelkörper und Wirbelbogen umschließen ein Loch, das **Wirbelloch** (Foramen vertebrale). Stapelt man die Wirbel, bilden diese Löcher zusammen den **Wirbelkanal**, in dem das Rückenmark verläuft.",
+            "Vom Wirbelbogen stehen sieben Fortsätze ab: ein **Dornfortsatz** (Processus spinosus), der nach hinten zeigt, zwei **Querfortsätze** (Processus transversi), die seitlich abstehen, und vier **Gelenkfortsätze** (zwei nach oben, zwei nach unten), die Gelenke mit den Wirbeln darüber und darunter bilden.",
+            "Die Erhebungen, die du in der Mitte des Rückens spürst, sind die Dornfortsätze."
+          ],
+          "picture": "Ein Wirbel von oben gesehen sieht aus wie ein kleiner Vogel. Der Körper ist der runde Bauch vorne, die Querfortsätze sind die ausgestreckten Flügel, und der Dornfortsatz ist der Schwanz, der nach hinten zeigt. Das Loch in der Mitte ist der Durchgang für das Rückenmark.",
+          "memoryAid": {
+            "title": "Bauch, Flügel und Schwanz",
+            "text": "Der Körper ist der Bauch (trägt das Gewicht). Die Querfortsätze sind die Flügel (seitlich). Der Dornfortsatz ist der Schwanz (die Erhebung, die du spürst)."
+          },
+          "onTheCouch": "Fahre sanft mit den Fingern die Mitte des Rückens einer Klientin entlang, und du zählst Dornfortsätze, die Vogelschwänze. Die langen Rückenmuskeln liegen in den Rinnen links und rechts davon.",
+          "simpler": "Jeder Wirbel hat vorne einen festen Körper und hinten einen Bogen mit einem Loch für das Rückenmark. Knochige Fortsätze ragen heraus: einer nach hinten (der Dornfortsatz, den du spüren kannst) und einer auf jeder Seite (die Querfortsätze)."
+        },
+        {
+          "id": "m11-l1-special",
+          "heading": "Die besonderen Wirbel",
+          "paragraphs": [
+            "C1 ist der **Atlas**. Er hat weder Körper noch Dornfortsatz: Er ist ein Ring, der den Schädel trägt.",
+            "C2 ist der **Axis**. Er hat einen Zapfen, den **Dens** (Zahnfortsatz), der nach oben in den Atlas ragt, sodass sich Atlas und Kopf um ihn drehen können.",
+            "C7 hat einen viel längeren Dornfortsatz als die Wirbel darüber, deshalb ist er an der Basis des Halses leicht zu ertasten.",
+            "Brustwirbel haben lange Dornfortsätze, die nach unten geneigt sind, und Gelenkflächen, an denen die Rippen ansetzen. Lendenwirbel haben große, dicke Körper und kurze, stumpfe Dornfortsätze."
+          ],
+          "picture": "Atlas, der Riese aus der griechischen Sage, der die Weltkugel auf den Schultern trägt: Das ist C1, der deinen Kopf hält. Darunter ist C2 ein Kreisel, der Zapfen, um den sich alles dreht.",
+          "memoryAid": {
+            "title": "Atlas hält, Axis dreht",
+            "text": "Atlas (C1) hält den Kopf wie die Weltkugel. Axis (C2) ist die Achse, um die sich der Kopf dreht. C7 ist die Erhebung am unteren Ende des Nackens, die du immer findest."
+          },
+          "onTheCouch": "Bitte eine Klientin, das Kinn zur Brust zu senken, und taste die größte Erhebung an der Basis des Nackens: Das ist C7, dein Orientierungspunkt, um dich nach unten in die Brustwirbelsäule vorzuzählen.",
+          "simpler": "C1 (der Atlas) ist ein Ring, der den Schädel hält. C2 (der Axis) hat einen Zapfen, um den sich der Kopf dreht. C7 hat eine lange Erhebung, die du an der Nackenbasis spüren kannst. Die Lendenwirbel sind die größten und dicksten."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m11-q1-1",
+          "prompt": "Wie viele Lendenwirbel hat ein erwachsener Mensch in der Regel?",
+          "options": [
+            "5",
+            "7",
+            "12",
+            "4"
+          ],
+          "answer": 0,
+          "explanation": "Fünf, die 5 in Cowboys trinken lieber Sekt und Kaffee. Die 7 ist die Halswirbelzahl, die 12 die Brustwirbelzahl und die 4 das verwachsene Steißbein."
+        },
+        {
+          "id": "m11-q1-2",
+          "prompt": "Welche Erhebungen spürst du in der Mitte des Rückens?",
+          "options": [
+            "Querfortsätze",
+            "Dornfortsätze",
+            "Wirbelkörper",
+            "Bandscheiben"
+          ],
+          "answer": 1,
+          "explanation": "Die Dornfortsätze, die Vogelschwänze, die nach hinten zeigen. Die Querfortsätze sind die Flügel, seitlich und von Muskeln bedeckt. Die Körper und Bandscheiben liegen vorne in der Wirbelsäule, weit weg von deinen Fingern."
+        },
+        {
+          "id": "m11-q1-3",
+          "prompt": "Welcher Wirbel hat keinen Körper und trägt den Schädel?",
+          "options": [
+            "C2, der Axis",
+            "C7",
+            "C1, der Atlas",
+            "L5"
+          ],
+          "answer": 2,
+          "explanation": "C1, der Atlas, wie der Riese mit der Weltkugel. Der Axis (C2) ist die verlockende Antwort, aber er ist der Zapfen, um den sich der Kopf dreht, nicht der Ring, der ihn trägt. C7 und L5 sind gewöhnliche Wirbel mit Körper."
+        },
+        {
+          "id": "m11-q1-4",
+          "prompt": "Welcher Dornfortsatz ist an der Nackenbasis am leichtesten zu ertasten?",
+          "options": [
+            "C1",
+            "C7",
+            "T12",
+            "L1"
+          ],
+          "answer": 1,
+          "explanation": "C7, weil sein Dornfortsatz viel länger ist als die darüber. C1 hat gar keinen Dornfortsatz. T12 und L1 liegen viel weiter unten am Rücken."
+        },
+        {
+          "id": "m11-q1-5",
+          "prompt": "Was verläuft durch den Wirbelkanal, der von den aufeinandergestapelten Wirbellöchern gebildet wird?",
+          "options": [
+            "Die Aorta",
+            "Das Rückenmark",
+            "Der Rückenstrecker",
+            "Die Luftröhre"
+          ],
+          "answer": 1,
+          "explanation": "Das Rückenmark, aus Modul 6. Aorta und Luftröhre verlaufen vor der Wirbelsäule, nicht durch sie hindurch, und der Rückenstrecker liegt in den Rinnen neben den Dornfortsätzen."
+        }
+      ]
+    },
+    {
+      "id": "m11-l2-curves-discs",
+      "title": "Krümmungen, Bandscheiben und Bänder",
+      "sections": [
+        {
+          "id": "m11-l2-curves",
+          "heading": "Vier Krümmungen: zwei angeboren, zwei erworben",
+          "paragraphs": [
+            "Von der Seite betrachtet hat eine erwachsene Wirbelsäule vier Krümmungen: zervikal, thorakal, lumbal und **sakrokokzygeal**.",
+            "Die thorakale und die sakrokokzygeale Krümmung sind **primäre Krümmungen**. Sie stammen noch von der einen C-förmigen Krümmung, die ein Baby im Mutterleib hat.",
+            "Die zervikale und die lumbale Krümmung sind **sekundäre Krümmungen**. Sie entwickeln sich nach der Geburt: die Halskrümmung, wenn das Baby lernt, den Kopf zu heben, und die Lendenkrümmung, wenn das Kind lernt zu stehen und zu laufen."
+          ],
+          "picture": "Ein Baby, eingerollt im Mutterleib wie eine Garnele: ein großes C. Dann hebt das Baby den Kopf, um dich anzusehen (Biegung im Nacken), und später steht es auf und wackelt los (Biegung im unteren Rücken). Diese beiden neuen Biegungen sind die sekundären Krümmungen.",
+          "memoryAid": {
+            "title": "Kopf hoch, aufstehen",
+            "text": "Die primären Krümmungen sind die Garnelenkrümmung, mit der du geboren wurdest: thorakal und sakral. Die sekundären Krümmungen entstehen durch Kopf hoch (zervikal) und aufstehen (lumbal)."
+          },
+          "onTheCouch": "Schau eine stehende Klientin von der Seite an, bevor du beginnst. Hals und unterer Rücken sollten nach innen gekrümmt sein, der obere Rücken nach außen. Eine Krümmung, die stärker oder flacher wirkt als üblich, gehört zu deiner Einschätzung.",
+          "simpler": "Die Wirbelsäule hat vier Krümmungen. Die Krümmung des oberen Rückens und die des Kreuzbeins sind von Geburt an da. Die Halskrümmung bildet sich, wenn ein Baby den Kopf hält, und die Lendenkrümmung, wenn es stehen und laufen lernt."
+        },
+        {
+          "id": "m11-l2-abnormal",
+          "heading": "Wenn Krümmungen zu stark werden",
+          "paragraphs": [
+            "**Kyphose** ist eine zu starke Rundung nach hinten in der Brustwirbelsäule, der gebeugte obere Rücken. Sie kann entstehen, wenn Wirbel durch Osteoporose einbrechen.",
+            "**Lordose** ist eine zu starke Krümmung nach vorn in der Lendenwirbelsäule, das Hohlkreuz. Sie hängt am häufigsten mit Übergewicht oder dem letzten Drittel der Schwangerschaft zusammen.",
+            "**Skoliose** ist eine seitliche Krümmung, oft mit einer Verdrehung. Sie ist die häufigste Wirbelsäulenfehlstellung bei Mädchen."
+          ],
+          "picture": "Drei Figuren. Jemand sitzt gebeugt über einer Tastatur (Kyphose). Ein eitler Lord lehnt sich mit vorgestecktem Bauch nach hinten (Lordose). Und eine Schlange schlängelt sich seitlich in einem S über den Rücken (Skoliose).",
+          "memoryAid": {
+            "title": "Lendenlord, Keyboard, S",
+            "text": "Gleiches Eselsbrücken-Prinzip wie in Modul 2. LORdose ist das Hohlkreuz im unteren Rücken, wie der Lord, der sich zurücklehnt. Kyphose ist der Buckel im oberen Rücken, wenn du über der Keyboard-Tastatur hängst. Skoliose biegt sich seitlich wie der Buchstabe S."
+          },
+          "onTheCouch": "Du stellst nichts diagnostisch fest: Du bemerkst es und verweist weiter. Aber wenn du die Begriffe kennst, verstehst du den Arztbrief einer Klientin. Eine Klientin mit Skoliose spürt vielleicht, dass eine Seite des Rückens mehr arbeitet als die andere.",
+          "simpler": "Kyphose ist ein gebeugter oberer Rücken. Lordose ist ein tiefes Hohlkreuz im unteren Rücken. Skoliose ist eine seitliche, S-förmige Krümmung."
+        },
+        {
+          "id": "m11-l2-discs",
+          "heading": "Bandscheiben und Bänder",
+          "paragraphs": [
+            "Zwischen den Wirbelkörpern liegen die **Bandscheiben** (Disci intervertebrales). Jede hat einen festen äußeren Ring, den **Anulus fibrosus**, und einen weichen, gelartigen Kern, der voller Wasser ist, den **Nucleus pulposus**. Die Bandscheiben machen etwa 25 Prozent deiner Körpergröße zwischen Becken und Schädel aus.",
+            "Wenn der Anulus nachgibt, kann der Nucleus nach außen durchtreten: ein **Bandscheibenvorfall**. Am häufigsten passiert das zwischen L4 und L5 sowie zwischen L5 und S1. Dann kann er auf einen Nerv drücken und einen Ischias verursachen (Schmerzen im Bein).",
+            "Bänder halten die Wirbelsäule zusammen. Das **vordere Längsband** (Ligamentum longitudinale anterius) verläuft an der Vorderseite der Wirbelkörper und bremst das Zurückbeugen. Das **hintere Längsband** verläuft an der Rückseite der Wirbelkörper im Wirbelkanal und bremst das Vorbeugen. Das **Ligamentum flavum** verbindet die Wirbelbögen hinter dem Rückenmark und ist elastisch."
+          ],
+          "picture": "Ein Berliner, der zwischen zwei Bauklötzen zusammengedrückt wird. Der Teig ist der Anulus fibrosus, und die Marmelade in der Mitte ist der Nucleus pulposus. Drückt man an einer Stelle zu fest, spritzt die Marmelade durch eine schwache Stelle im Teig: ein Bandscheibenvorfall.",
+          "memoryAid": {
+            "title": "Berliner mit Gurten vorn und hinten",
+            "text": "Der Anulus ist der Teig, der Nucleus ist die Marmelade. Das vordere Längsband liegt vorn, es hält dich davon ab, dich nach hinten zu beugen. Das hintere Längsband liegt hinten, es hält dich davon ab, dich nach vorn zu beugen."
+          },
+          "onTheCouch": "Rückenschmerzen, die mit Schmerzen, Kribbeln oder Taubheit bis ins Bein ziehen, können bedeuten, dass ein Nerv gedrückt wird, vielleicht von einer Bandscheibe. Das ist ein Zeichen, die Klientin an eine Ärztin oder einen Arzt zu verweisen, nicht es auf der Massageliege zu diagnostizieren oder zu behandeln.",
+          "simpler": "Bandscheiben liegen zwischen den Wirbeln. Jede ist wie ein Berliner: ein fester Außenring mit weicher Füllung. Wenn die Füllung nach außen drückt, kann sie einen Nerv reizen. Bänder vorne und hinten an der Wirbelsäule halten alles zusammen."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m11-q2-1",
+          "prompt": "Welche zwei Krümmungen sind primäre Krümmungen?",
+          "options": [
+            "Zervikal und lumbal",
+            "Thorakal und sakrokokzygeal",
+            "Zervikal und thorakal",
+            "Lumbal und sakrokokzygeal"
+          ],
+          "answer": 1,
+          "explanation": "Thorakal und sakrokokzygeal, die Garnelenkrümmung, mit der du geboren wurdest. Zervikal und lumbal sind die verlockende Paarung, aber sie sind die sekundären Krümmungen, die durch Kopf hoch und aufstehen entstehen. Die gemischten Paare enthalten jeweils eine sekundäre Krümmung."
+        },
+        {
+          "id": "m11-q2-2",
+          "prompt": "Wann entwickelt sich die Lendenkrümmung?",
+          "options": [
+            "Im Mutterleib",
+            "Wenn ein Baby den Kopf hält",
+            "Wenn ein Kind steht und läuft",
+            "Nach dem 20. Lebensjahr"
+          ],
+          "answer": 2,
+          "explanation": "Wenn ein Kind steht und läuft: aufstehen. Den Kopf zu heben bildet die Halskrümmung, der Mutterleib erzeugt die primären Krümmungen, und nach dem 20. Lebensjahr verwachsen Kreuzbein und Steißbein."
+        },
+        {
+          "id": "m11-q2-3",
+          "prompt": "Eine Klientin hat ein tiefes Hohlkreuz im unteren Rücken. Wie nennt man eine zu starke Lendenkrümmung?",
+          "options": [
+            "Kyphose",
+            "Skoliose",
+            "Lordose",
+            "Ischias"
+          ],
+          "answer": 2,
+          "explanation": "Lordose, der Lord, der sich zurücklehnt. Kyphose ist der Buckel der Brustwirbelsäule, Skoliose die seitliche Schlange, und Ischias ist Beinschmerz durch einen gedrückten Nerv, keine Krümmung."
+        },
+        {
+          "id": "m11-q2-4",
+          "prompt": "Wie heißt der weiche, gelartige Kern einer Bandscheibe?",
+          "options": [
+            "Anulus fibrosus",
+            "Nucleus pulposus",
+            "Ligamentum flavum",
+            "Wirbelloch"
+          ],
+          "answer": 1,
+          "explanation": "Der Nucleus pulposus, die Marmelade. Der Anulus fibrosus ist der Teig darum herum, das Ligamentum flavum ist ein elastisches Band hinter dem Rückenmark, und das Wirbelloch ist der Durchgang, durch den das Rückenmark verläuft."
+        },
+        {
+          "id": "m11-q2-5",
+          "prompt": "Welches Band bremst das Zurückbeugen?",
+          "options": [
+            "Hinteres Längsband",
+            "Vorderes Längsband",
+            "Ligamentum flavum",
+            "Ligamentum supraspinale"
+          ],
+          "answer": 1,
+          "explanation": "Das vordere Längsband: Es liegt vorn und bremst das Zurückbeugen, also davon weg. Das hintere Längsband tut das Gegenteil und bremst das Vorbeugen. Das Ligamentum flavum und das Ligamentum supraspinale liegen ebenfalls hinten, sodass Zurückbeugen sie nicht dehnt."
+        }
+      ]
+    },
+    {
+      "id": "m11-l3-back-muscles",
+      "title": "Die Muskeln, die dich aufrecht halten",
+      "sections": [
+        {
+          "id": "m11-l3-erector",
+          "heading": "Rückenstrecker: die großen drei",
+          "paragraphs": [
+            "Die **Rückenstrecker** (Musculi erector spinae) bilden den größten Teil der Rückenmuskulatur und sind die wichtigsten Strecker der Wirbelsäule: Sie richten dich auf. Sie kontrollieren außerdem das Vorbeugen, das Seitwärtsbeugen und die Drehung und helfen, die Lendenkrümmung zu halten.",
+            "Auf jeder Seite gibt es drei Stränge. Von außen nach innen: der **Musculus iliocostalis** (seitlich), der **Musculus longissimus** (in der Mitte) und der **Musculus spinalis** (am nächsten an der Wirbelsäule, medial).",
+            "Jeder Strang hat regionale Anteile, die nach dem Bereich benannt sind, in dem sie arbeiten, etwa den Darmbein-Rippen-Muskel der Lendenregion oder den Dornenmuskel der Brustregion."
+          ],
+          "picture": "Drei Spaghetti-Stränge, die nebeneinander an jeder Seite des Rückens nach oben laufen, von außen nach innen. Der äußere heißt I, der mittlere L, und der, der der Wirbelsäule am nächsten ist, heißt S.",
+          "memoryAid": {
+            "title": "Ich liebe Spaghetti",
+            "text": "Iliocostalis, Longissimus, Spinalis: von außen nach innen. Drei lange Stränge, die den Rücken hinauflaufen. Und sie machen dich aufrecht, deshalb heißen sie Strecker."
+          },
+          "movements": {
+            "everyday": "Sich nach dem Schuhe-Binden gerade aufrichten und den Oberkörper ruhig halten, während du etwas trägst.",
+            "yoga": "Die Brust in Kobra und Heuschrecke heben und verhindern, dass sich der Rumpf im Stuhl nach vorn faltet."
+          },
+          "onTheCouch": "Die dicken Stränge, die du seitlich neben den Dornfortsätzen der Lendenwirbel fühlst, sind die Rückenstrecker. Nach langen Läufen oder schwerem Heben haben sie hart gearbeitet, um den Oberkörper aufrecht zu halten, deshalb fühlen sie sich bei vielen Klientinnen verspannt an.",
+          "simpler": "Die Rückenstrecker sind die großen Rückenmuskeln, die die Wirbelsäule aufrichten. Auf jeder Seite gibt es drei Stränge: der Musculus iliocostalis außen, der Musculus longissimus in der Mitte und der Musculus spinalis nah an der Wirbelsäule."
+        },
+        {
+          "id": "m11-l3-deep",
+          "heading": "Die tiefe Truppe und die Seitenbeuger",
+          "paragraphs": [
+            "Unter den Rückenstreckern liegen die **Querdornmuskeln** (Musculi transversospinales). Sie verlaufen von den Querfortsätzen zu den Dornfortsätzen. Dazu gehören der **Halbdornmuskel** (Musculus semispinalis) und der **Vielgeteilte Muskel** (Musculus multifidus). Der Multifidus im unteren Rücken hilft, die Wirbelsäule zu strecken und seitlich zu beugen.",
+            "Noch tiefer liegen winzige segmentale Muskeln, die **Zwischendornmuskeln** (Musculi interspinales) und die **Zwischenquermuskeln** (Musculi intertransversarii). Sie verbinden jeden Wirbel mit dem nächsten und sind wichtig, um die Wirbelsäule zu stabilisieren.",
+            "Im Nacken strecken, beugen zur Seite und drehen die **Musculi splenii** den Kopf.",
+            "Der **quadratische Lendenmuskel** (Musculus quadratus lumborum) gehört zur hinteren Bauchwand. Er beugt die Wirbelsäule zur Seite und hilft, den Körper zu stabilisieren und die Haltung zu halten."
+          ],
+          "picture": "Ein Gerüst. Die Rückenstrecker sind die langen Stangen, die über die ganze Höhe laufen. Die Querdornmuskeln sind die schrägen Streben, die von der Seite zur Mitte führen. Die winzigen segmentalen Muskeln sind die kurzen Klammern zwischen jeder Etage, die jedes Gelenk festhalten.",
+          "memoryAid": {
+            "title": "Von der Quere zum Dorn, von der Seite zur Mitte",
+            "text": "Die Querdornmuskeln benennen ihre Aufgabe selbst: vom Querfortsatz zum Dornfortsatz. Der quadratische Lendenmuskel ist ein Viereck (quadratus) im Lendenbereich, das dich seitlich kippt."
+          },
+          "movements": {
+            "everyday": "Sich zur Seite beugen, um einen Koffer vom Boden aufzuheben, und dann wieder gerade aufrichten.",
+            "yoga": "Der quadratische Lendenmuskel arbeitet an der oberen Seite, wenn du dich aus einer seitlichen Stehbeuge wieder aufrichtest. Auf derselben Seite wird er länger, wenn du dich hinüberbeugst."
+          },
+          "onTheCouch": "Der quadratische Lendenmuskel liegt tief im unteren Rücken zwischen den Rippen und dem Becken. Eine Klientin, die sich oft zu einer Seite neigt, etwa weil sie eine schwere Tasche auf einer Hüfte trägt, hat ihn stark beansprucht.",
+          "simpler": "Unter den großen Rückenmuskeln liegen kleinere, die zwischen den knöchernen Punkten der Wirbel verlaufen und die Wirbelsäule stabil halten. Der quadratische Lendenmuskel im unteren Rücken beugt dich zur Seite."
+        },
+        {
+          "id": "m11-l3-front",
+          "heading": "Das Team auf der Vorderseite",
+          "paragraphs": [
+            "Die Wirbelsäule wird auch von vorn gehalten. Der **gerade Bauchmuskel** (Musculus rectus abdominis) beugt die Wirbelsäule, etwa wenn du dich aufsetzt. Die **äußeren und inneren schrägen Bauchmuskeln** drehen die Taille und beugen den Rumpf zur Seite. Der **querverlaufende Bauchmuskel** (Musculus transversus abdominis) presst den Bauch zusammen.",
+            "Ihre Fasern verlaufen in verschiedene Richtungen. Dadurch kann sich der Rumpf auf viele Arten bewegen und drehen, und die Organe im Inneren werden geschützt."
+          ],
+          "picture": "Ein Zelt mit Halteseilen auf allen Seiten. Die Rückenmuskeln ziehen von hinten, die Bauchmuskeln ziehen von vorn, und die schrägen Muskeln ziehen diagonal. Weil jedes Seil zieht, bleibt der Mast, also die Wirbelsäule, aufrecht.",
+          "memoryAid": {
+            "title": "Rücken richtet auf, Bauch beugt",
+            "text": "Die Rückenstrecker strecken (richten auf). Der gerade Bauchmuskel beugt (setzt dich auf). Die schrägen Bauchmuskeln drehen und beugen zur Seite. Der quadratische Lendenmuskel beugt von hinten zur Seite."
+          },
+          "movements": {
+            "everyday": "Sich im Bett aufsetzen, sich umdrehen, um den Rücksitz zu erreichen, und sich anspannen, bevor du etwas hebst.",
+            "yoga": "Den Rumpf im Plank gerade halten und ihn im Sitzenden Drehsitz drehen."
+          },
+          "onTheCouch": "Wenn eine Klientin einen schmerzenden unteren Rücken hat, denk an die Halteseile: Die Bauchmuskeln gehören zum selben System. Die schrägen Bauchmuskeln kennst du aus Modul 5, und als Atemhelfer aus Modul 9.",
+          "simpler": "Die Bauchmuskeln stützen die Wirbelsäule von vorn. Der gerade Bauchmuskel beugt dich nach vorn, die schrägen Muskeln drehen dich und beugen dich zur Seite, und der querverlaufende Bauchmuskel presst den Bauch zusammen."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m11-q3-1",
+          "prompt": "Was ist die Hauptbewegung der Rückenstrecker?",
+          "options": [
+            "Die Wirbelsäule beugen",
+            "Die Wirbelsäule strecken",
+            "Nur den Kopf drehen",
+            "Den Bauch zusammenpressen"
+          ],
+          "answer": 1,
+          "explanation": "Die Wirbelsäule strecken: Sie richten dich auf. Beugen ist Aufgabe des geraden Bauchmuskels, also das Gegenteil. Den Kopf zu drehen übernehmen die Musculi splenii im Nacken, und den Bauch zusammenzupressen der querverlaufende Bauchmuskel."
+        },
+        {
+          "id": "m11-q3-2",
+          "prompt": "Welcher Strang der Rückenstrecker liegt der Wirbelsäule am nächsten?",
+          "options": [
+            "Musculus iliocostalis",
+            "Musculus longissimus",
+            "Musculus spinalis",
+            "Vielgeteilter Muskel"
+          ],
+          "answer": 2,
+          "explanation": "Der Dornenmuskel, das S am Ende von Ich liebe Spaghetti, der innerste Strang. Der Musculus iliocostalis ist der äußere Strang und der Musculus longissimus der mittlere. Der Vielgeteilte Muskel gehört zur tieferen Querdornmuskulatur, nicht zu den Rückenstreckern."
+        },
+        {
+          "id": "m11-q3-3",
+          "prompt": "Wo verlaufen die Querdornmuskeln?",
+          "options": [
+            "Von den Rippen zum Becken",
+            "Von den Querfortsätzen zu den Dornfortsätzen",
+            "Vom Schädel zum Schulterblatt",
+            "Von einer Bandscheibe zur nächsten"
+          ],
+          "answer": 1,
+          "explanation": "Von den Querfortsätzen zu den Dornfortsätzen: Der Name verrät es. Rippen zum Becken passt eher zum Quadratischen Lendenmuskel, Schädel zum Schulterblatt ist ein Nacken- und Schultermuskel, und Muskeln setzen an Knochen an, nicht an Bandscheiben."
+        },
+        {
+          "id": "m11-q3-4",
+          "prompt": "Welcher Muskel im unteren Rücken beugt die Wirbelsäule hauptsächlich zur Seite?",
+          "options": [
+            "Gerader Bauchmuskel",
+            "Quadratischer Lendenmuskel",
+            "Musculus spinalis",
+            "Querverlaufender Bauchmuskel"
+          ],
+          "answer": 1,
+          "explanation": "Der quadratische Lendenmuskel, das Viereck, das dich seitlich kippt. Der gerade Bauchmuskel beugt die Wirbelsäule nach vorn, der Dornenmuskel streckt sie meist, und der querverlaufende Bauchmuskel presst den Bauch zusammen."
+        },
+        {
+          "id": "m11-q3-5",
+          "prompt": "Was ist die Hauptaufgabe der winzigen segmentalen Muskeln zwischen den einzelnen Wirbeln?",
+          "options": [
+            "Große, kraftvolle Bewegungen",
+            "Atmen",
+            "Die Wirbelsäule stabilisieren",
+            "Das Hüftgelenk beugen"
+          ],
+          "answer": 2,
+          "explanation": "Die Wirbelsäule stabilisieren: die kurzen Klammern im Gerüst. Große, kraftvolle Bewegungen kommen von den großen Muskeln wie den Rückenstreckern, Atmen übernehmen das Zwerchfell und die Zwischenrippenmuskeln, und das Hüftgelenk beugen die Hüftbeuger."
+        }
+      ]
+    }
+  ]
 }

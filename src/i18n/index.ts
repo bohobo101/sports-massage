@@ -2,10 +2,16 @@ import { useLang } from '../kit-shared/components/Language';
 import { tr } from '../kit-shared/lib/lang';
 import { DICTS } from './text';
 
+/** Fills {name} placeholders, e.g. t('{n} waiting', { n: 2 }). */
+function fill(text: string, vars?: Record<string, string | number>): string {
+  if (!vars) return text;
+  return text.replace(/\{(\w+)\}/g, (m, key: string) => (key in vars ? String(vars[key]) : m));
+}
+
 /** Returns t("English text") in the learner's language (kit `lang` bundle, PLAYBOOK section 4.8). */
 export function useT() {
   const lang = useLang();
-  return (en: string) => tr(lang, en, DICTS);
+  return (en: string, vars?: Record<string, string | number>) => fill(tr(lang, en, DICTS), vars);
 }
 export { LanguageChoice, LanguageAsk } from '../kit-shared/components/Language';
 export { ASK_HEADINGS } from './text';

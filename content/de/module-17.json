@@ -1,3 +1,550 @@
 {
-  "lessons": []
+  "lessons": [
+    {
+      "id": "m17-l1-strains",
+      "title": "Muskelzerrungen und Muskelrisse",
+      "sections": [
+        {
+          "id": "m17-l1-strain-or-sprain",
+          "heading": "Zerrung oder Verstauchung?",
+          "paragraphs": [
+            "Die beiden Wörter klingen fast gleich, und Menschen verwechseln sie ständig. Eine **Zerrung** (Strain) ist ein überdehnter oder eingerissener Muskel (eine „Muskelzerrung“). Eine **Verstauchung** (Sprain) ist ein eingerissenes oder verdrehtes **Band** (Ligament), das Gewebe, das ein Gelenk zusammenhält.",
+            "Der NHS sagt, Zerrungen kommen am häufigsten an Füßen, Beinen und am Rücken vor. Verstauchungen am häufigsten an Handgelenken, Knöcheln, Daumen und Knien.",
+            "Beides kann Schmerzen, Druckempfindlichkeit, Schwäche, Schwellung oder Blutergüsse verursachen, dazu Mühe, die Stelle zu benutzen, sowie Muskelkrämpfe oder Verspannungen. Weil sich die Beschwerden so stark überschneiden, sind der Ort des Schmerzes und der Hergang die besten Hinweise."
+          ],
+          "picture": "Ein Tau beim Tauziehen (Zerrung: Die Muskeln ziehen) neben einem verdrehten Türscharnier (Verstauchung: Das Gelenk wird verrenkt).",
+          "memoryAid": {
+            "title": "Z wie Ziehen, V wie Verdrehen",
+            "text": "Zerrung: Z wie Ziehen. Der Muskel wurde zu weit gezogen. Verstauchung: V wie Verdrehen. Das Gelenk wurde herumgerissen und das Band ist gerissen. Man zerrt einen Muskel, man verstaucht ein Gelenk."
+          },
+          "onTheCouch": "Frag bei der Erstbesprechung: „Was hast du gemacht, als es passiert ist?“ Ein plötzlicher Sprint weist auf eine Muskelzerrung hin. Ein umgeknickter Knöchel oder ein verdrehtes Knie weist auf eine Bandverstauchung hin.",
+          "simpler": "Eine Zerrung ist ein gezogener oder eingerissener Muskel. Eine Verstauchung ist ein verdrehtes oder eingerissenes Band an einem Gelenk. Die Beschwerden ähneln sich, deshalb frag, wo es wehtut und wie es passiert ist."
+        },
+        {
+          "id": "m17-l1-grades",
+          "heading": "Schweregrade der Zerrung und die berühmte Beinbeugerzerrung",
+          "paragraphs": [
+            "Zerrungen werden meist in Grad 1 bis 3 eingeteilt. Grad 1: nur wenige Fasern sind geschädigt, und die Kraft ist kaum betroffen. Grad 2: ein teilweiser Riss. Grad 3: ein vollständiger Riss, manchmal mit einem Muskelwulst oberhalb einer Kerbe an der Rissstelle.",
+            "Neuere Systeme wie die **British Athletics Muscle Injury Classification** nutzen MRT-Aufnahmen, um genauer einzuteilen. Die einfache Skala 1 bis 3 kennen die meisten Klientinnen trotzdem noch.",
+            "Die Beinbeuger sind ein klassisches Beispiel. Bei Sprinterinnen und Sprintern ist der lange Kopf des **Biceps femoris** am häufigsten betroffen. Zerrungen passieren oft, wenn ein Muskel beim Länger-Werden überlastet wird (eine **exzentrische Kontraktion**, aus Modul 4)."
+          ],
+          "picture": "Ein Seil mit drei Schadensstufen. Grad 1: ein paar Fäden ausgefranst. Grad 2: die halbe Seilstärke gerissen. Grad 3: glatt in zwei Teile gerissen, die Enden verknäult.",
+          "memoryAid": {
+            "title": "Ausgefranst, halb, gerissen",
+            "text": "Grad 1: ein paar Fäden ausgefranst. Grad 2: halb eingerissen. Grad 3: ganz durchgerissen. Je größer die Zahl, desto größer der Riss."
+          },
+          "onTheCouch": "Ein plötzlicher, stechender Schmerz an der Rückseite des Oberschenkels beim Sprint ist eine klassische Beinbeugerzerrung. Wenn du eine Lücke oder einen zusammengeschobenen Wulst spürst oder die Klientin nicht normal gehen kann, kann das ein Grad 3 sein: nicht behandeln, sondern verweisen.",
+          "simpler": "Grad 1 ist eine Schädigung weniger Fasern, Grad 2 ein teilweiser Riss, Grad 3 ein vollständiger Riss. Der lange Kopf des Biceps femoris ist der Beinbeuger, der Sprinterinnen und Sprinter am häufigsten zerrt."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m17-q1-1",
+          "prompt": "Welches Gewebe ist bei einer Zerrung verletzt?",
+          "options": [
+            "Band",
+            "Muskel",
+            "Knochen",
+            "Knorpel"
+          ],
+          "answer": 1,
+          "explanation": "Der Muskel: Zerrung, Z wie Ziehen, der gezogene Muskel. Das Band ist die verlockende Antwort, aber das ist eine Verstauchung. Knochenverletzungen sind Brüche, und Knorpel ist mit „Zerrung“ nicht gemeint."
+        },
+        {
+          "id": "m17-q1-2",
+          "prompt": "Was ist eine Zerrung Grad 3?",
+          "options": [
+            "Ein paar geschädigte Fasern",
+            "Ein teilweiser Riss",
+            "Ein vollständiger Riss",
+            "Muskelkater am Tag nach dem Training"
+          ],
+          "answer": 2,
+          "explanation": "Ein vollständiger Riss: ganz durchgerissen. Ein paar Fasern ist Grad 1, ein teilweiser Riss ist Grad 2. Muskelkater am Folgetag ist DOMS, das kommt in Lektion 17.4."
+        },
+        {
+          "id": "m17-q1-3",
+          "prompt": "Welcher Beinbeuger ist bei Sprinterinnen und Sprintern am häufigsten gezerrt?",
+          "options": [
+            "Semitendinosus",
+            "Semimembranosus",
+            "Langer Kopf des Biceps femoris",
+            "Großer Gesäßmuskel"
+          ],
+          "answer": 2,
+          "explanation": "Der lange Kopf des Biceps femoris. Semitendinosus und Semimembranosus sind die beiden anderen Beinbeuger, also verlockend, aber beim Sprint seltener betroffen. Der große Gesäßmuskel ist überhaupt kein Beinbeuger."
+        },
+        {
+          "id": "m17-q1-4",
+          "prompt": "Eine Klientin spürt beim Sprint plötzlich Schmerzen an der Rückseite des Oberschenkels, und du kannst eine Lücke im Muskel ertasten. Was tust du?",
+          "options": [
+            "Tiefe Massage, um den Riss zu lösen",
+            "Kräftig dehnen",
+            "Nicht behandeln, sondern verweisen, weil es ein vollständiger Riss sein kann",
+            "Sagen, es ist nur DOMS"
+          ],
+          "answer": 2,
+          "explanation": "Eine Lücke spricht für einen Riss Grad 3, der eine ärztliche Untersuchung braucht. Tiefe Massage und kräftiges Dehnen können einen frischen Riss verschlimmern. DOMS kommt langsam nach dem Training, nicht als plötzlicher, stechender Schmerz."
+        }
+      ]
+    },
+    {
+      "id": "m17-l2-sprains",
+      "title": "Bandverstauchungen und der umgeknickte Knöchel",
+      "sections": [
+        {
+          "id": "m17-l2-grades",
+          "heading": "Schweregrade der Verstauchung",
+          "paragraphs": [
+            "Verstauchungen werden ebenfalls in Grad 1 bis 3 eingeteilt, und die entscheidende Frage ist, ob das Gelenk stabil bleibt.",
+            "Grad 1: Das Band ist gedehnt, mit nur winzigen Rissen, und das Gelenk ist stabil. Grad 2: ein teilweiser Riss, mit mehr Schwellung und Druckempfindlichkeit und geringer oder leichter Instabilität. Grad 3: ein vollständiger Riss, und das Gelenk ist meist instabil.",
+            "Die Quellen beschreiben die Grade leicht unterschiedlich, deshalb behandle sie als grobe Orientierung. Eine Ärztin oder ein Physiotherapeut bestätigt den Grad, manchmal mit einer Bildgebung."
+          ],
+          "picture": "Ein Gartentor, gehalten von einem Riemen. Grad 1: Der Riemen ist etwas gedehnt, aber das Tor schließt noch. Grad 2: Der Riemen ist halb gerissen, und das Tor hängt ein wenig durch. Grad 3: Der Riemen ist gerissen, und das Tor schwingt lose.",
+          "memoryAid": {
+            "title": "Schließt das Tor noch?",
+            "text": "Bei Verstauchungen geht es nur ums Tor. 1: schließt gut. 2: hängt etwas durch. 3: schwingt lose. Stabil, etwas wackelig, instabil."
+          },
+          "onTheCouch": "Wenn eine Klientin sagt, ein Gelenk „gibt nach“ oder fühlt sich seit einer Verletzung locker an, hält das Band es vielleicht nicht mehr. Dann braucht es eine Beurteilung durch eine Physiotherapeutin oder einen Arzt, bevor du daran arbeitest.",
+          "simpler": "Verstauchung Grad 1: Band gedehnt, Gelenk stabil. Grad 2: teilweise gerissen, etwas instabil. Grad 3: vollständig gerissen, Gelenk instabil."
+        },
+        {
+          "id": "m17-l2-ankle",
+          "heading": "Der umgeknickte Knöchel",
+          "paragraphs": [
+            "Die häufigste Verstauchung, der du begegnen wirst, ist die **laterale Knöchelverstauchung**: Umknicken auf der Außenseite des Knöchels.",
+            "Sie passiert, wenn der Fuß kräftig invertiert wird (die Sohle nach innen gedreht) und dabei **plantarflektiert** ist (nach unten gestreckt), etwa beim Landen auf dem Fuß einer anderen Person.",
+            "Das **vordere Talofibularband** (**ATFL**, LFTA) ist das am häufigsten verletzte Band des Knöchels und das schwächste der seitlichen Bänder. Es reißt meist zuerst, dann das **Kalkaneofibularband** (CFL) und danach das **hintere Talofibularband**."
+          ],
+          "picture": "Ein Fußballspieler landet mit gestrecktem Fuß, der auf die Außenkante kippt. Ein kleines ATFL-Seil vorn am Sprungbein schnalzt zuerst und ruft: „Immer ich!“",
+          "memoryAid": {
+            "title": "LFTA: Leider Fast Täglich Angerissen",
+            "text": "Bei einem umgeknickten Knöchel reißt das LFTA fast immer zuerst, und es ist das Knöchelband, das am häufigsten verletzt wird. Ist das Umknicken schlimmer, wandert der Schaden nach hinten: vorderes Talofibularband, dann Kalkaneofibularband, dann hinteres Talofibularband."
+          },
+          "onTheCouch": "Bei einem umgeknickten Knöchel fühle vorsichtig direkt vor und unter dem Außenknöchel (dem knöchernen Höcker außen), wo die Klientin druckempfindlich ist. Ist es frisch, heiß und geschwollen, folge PEACE aus Modul 16. Der NHS sagt, man soll sich Hilfe holen, wenn die Klientin gar nicht auftreten kann.",
+          "simpler": "Ein Knöchel knickt um, wenn der gestreckte Fuß nach innen kippt. Das LFTA vorn am äußeren Knöchel ist am häufigsten und zuerst verletzt."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m17-q2-1",
+          "prompt": "Was unterscheidet eine Verstauchung Grad 3 hauptsächlich von Grad 1?",
+          "options": [
+            "Die Farbe des Blutergusses",
+            "Das Band ist vollständig gerissen und das Gelenk ist instabil",
+            "Ein Muskel ist beteiligt",
+            "Sie passiert nur am Handgelenk"
+          ],
+          "answer": 1,
+          "explanation": "Grad 3: Das Tor schwingt lose, weil der Riemen gerissen ist. Die Farbe des Blutergusses bestimmt den Grad nicht. Eine Muskelverletzung wäre eine Zerrung, und Verstauchungen vom Grad 3 können viele Gelenke betreffen, nicht nur das Handgelenk."
+        },
+        {
+          "id": "m17-q2-2",
+          "prompt": "Welche Fußstellung verursacht meist eine laterale Knöchelverstauchung?",
+          "options": [
+            "Eversion und Dorsalextension",
+            "Inversion und Plantarflexion",
+            "Eversion und Plantarflexion",
+            "Inversion und Dorsalextension"
+          ],
+          "answer": 1,
+          "explanation": "Inversion (Sohle nach innen) mit Plantarflexion (Zehen nach unten): Landen auf einem gestreckten Fuß, der auf die Außenkante kippt. Die Antworten mit Eversion drehen die Sohle nach außen, also in die andere Richtung, und die Dorsalextension zieht die Zehen hoch statt nach unten."
+        },
+        {
+          "id": "m17-q2-3",
+          "prompt": "Welches Knöchelband wird am häufigsten verletzt?",
+          "options": [
+            "Kalkaneofibularband",
+            "Hinteres Talofibularband",
+            "Vorderes Talofibularband",
+            "Deltaband"
+          ],
+          "answer": 2,
+          "explanation": "Das LFTA: Leider Fast Täglich Angerissen. Das Kalkaneofibularband ist verlockend, weil es oft als Nächstes reißt, und das hintere Talofibularband kommt zuletzt. Das Deltaband liegt an der Innenseite des Knöchels."
+        },
+        {
+          "id": "m17-q2-4",
+          "prompt": "Eine Klientin hat sich vor 2 Stunden den Knöchel umgeknickt und kann nicht auftreten. Was passt am besten?",
+          "options": [
+            "Tiefe Arbeit am LFTA",
+            "Ihr raten, es untersuchen zu lassen, wie es der NHS empfiehlt",
+            "Sagen, sie soll es auslaufen lassen",
+            "Den Knöchel in Inversion dehnen"
+          ],
+          "answer": 1,
+          "explanation": "Nicht auftreten zu können ist ein Grund, den Rat des NHS zu folgen und Hilfe zu holen. Tiefe Arbeit und Dehnen in Inversion würden eine frische Verletzung belasten, und Auslaufenlassen ignoriert ein Warnzeichen."
+        }
+      ]
+    },
+    {
+      "id": "m17-l3-tendinopathy",
+      "title": "Sehnenerkrankungen",
+      "sections": [
+        {
+          "id": "m17-l3-name",
+          "heading": "Warum wir Tendinopathie sagen und nicht Tendinitis",
+          "paragraphs": [
+            "**Tendinopathie** bedeutet eine schmerzhafte, schlecht funktionierende Sehne. Du hörst oft „**Tendinitis**“, aber die Endung „-itis“ bedeutet Entzündung.",
+            "Wenn Forschende Sehnenprobleme durch Überlastung unter dem Mikroskop untersuchten, fanden sie selten die klassischen Entzündungszellen. Meist fanden sie Gewebe, das zerfallen war und nicht mehr heilte. Deshalb hat sich „Tendinopathie“ als Oberbegriff durchgesetzt.",
+            "Häufige Stellen sind die **Achillessehne**, die **Patellasehne** (unter der Kniescheibe), die **Rotatorenmanschette** und die Streckersehnen des Unterarms an der Außenseite des Ellenbogens (**Tennisellenbogen**)."
+          ],
+          "picture": "Eine Ärztin blickt durch ein Mikroskop auf eine schmerzende Achillessehne und sucht nach einem Feuer (Entzündung), findet aber stattdessen ein ausgefranstes, unordentliches Seil.",
+          "memoryAid": {
+            "title": "Kein Feuer, nur Ausfransen",
+            "text": "„-itis“ heißt Feuer. Sehnen durch Überlastung zeigen meist Ausfransen, kein Feuer. Nenn es also Tendinopathie: eine Sehne, der es schlecht geht, nicht eine, die brennt."
+          },
+          "onTheCouch": "Ein Läufer mit schmerzender Achillessehne, eine Springerin mit Schmerzen knapp unter der Kniescheibe oder ein Maler mit Schmerzen an der Außenseite des Ellenbogens sind typische Tendinopathie-Geschichten. Frag, ob sich Training oder Belastung kürzlich verändert haben.",
+          "simpler": "Sehnenprobleme durch Überlastung sind meist nicht entzündet, deshalb ist „Tendinopathie“ das bessere Wort. Häufige Stellen sind die Achillessehne, die Patellasehne, die Rotatorenmanschette und die Außenseite des Ellenbogens."
+        },
+        {
+          "id": "m17-l3-continuum",
+          "heading": "Das Kontinuum: Belastung ist der Regler",
+          "paragraphs": [
+            "Jill Cook und Craig Purdam beschrieben Sehnenprobleme als Kontinuum mit drei Stadien: **reaktive Tendinopathie**, **Sehnenschädigung** (Tendon Disrepair) und **degenerative Tendinopathie**.",
+            "Die Belastung (wie stark und wie oft die Sehne beansprucht wird) ist das Wichtigste, was eine Sehne entlang des Kontinuums bewegt. Zu viel Belastung zu schnell schiebt sie nach vorn. Weniger Belastung, besonders am Anfang, kann sie wieder zurückbewegen.",
+            "Später ergänzten die Autoren, dass eine Sehne an verschiedenen Stellen gleichzeitig in unterschiedlichen Stadien sein kann („reaktiv auf degenerativ“). Die Forschung prüft noch, wie nützlich das Modell in der Praxis ist, deshalb betrachte es als hilfreiche Landkarte, nicht als Regel."
+          ],
+          "picture": "Eine Seilbrücke. Zu viele Menschen gleichzeitig, und die Seile beginnen zu ächzen (reaktiv). Wird weiter überlastet, fransen sie aus (Sehnenschädigung). Bleibt das zu lange so, faulen Stellen weg (degenerativ). Wenn am Anfang weniger Menschen darüber gehen, können sich die Seile erholen.",
+          "memoryAid": {
+            "title": "Reagieren, ausfransen, zerfallen",
+            "text": "Reaktiv, Sehnenschädigung, degenerativ: reagieren, ausfransen, zerfallen. Die Belastung ist der Regler, der die Sehne weiterbewegt, und wenn du ihn früh herunterdrehst, kann sie zurückgehen."
+          },
+          "onTheCouch": "Massage ersetzt das Belastungsmanagement nicht. Ermutige Klientinnen, beim Trainingsplan ihrer Physiotherapeutin zu bleiben, und rate zu einer Physiotherapie, wenn eine Sehne nach dem Training immer wieder aufflammt.",
+          "simpler": "Sehnenprobleme laufen über drei Stadien: reaktiv, Sehnenschädigung und degenerativ. Die Belastung ist das Wichtigste, das eine Sehne vorwärts oder zurück bewegt."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m17-q3-1",
+          "prompt": "Warum wird „Tendinopathie“ gegenüber „Tendinitis“ bevorzugt, wenn es um Sehnenprobleme durch Überlastung geht?",
+          "options": [
+            "Es ist kürzer",
+            "Klassische Entzündungszellen werden in diesen Sehnen selten gefunden",
+            "Tendinitis bezeichnet nur die Achillessehne",
+            "Beide bedeuten genau dasselbe"
+          ],
+          "answer": 1,
+          "explanation": "Kein Feuer, nur Ausfransen: Unter dem Mikroskop zeigen überlastete Sehnen selten die klassische Entzündung. Das Wort ist nicht kürzer, „Tendinitis“ ist nicht auf die Achillessehne beschränkt, und der Punkt ist, dass beide Wörter nicht dasselbe bedeuten."
+        },
+        {
+          "id": "m17-q3-2",
+          "prompt": "Was sind die drei Stadien des Sehnenkontinuums, in dieser Reihenfolge?",
+          "options": [
+            "Degenerativ, reaktiv, Sehnenschädigung",
+            "Reaktiv, Sehnenschädigung, degenerativ",
+            "Blutung, Entzündung, Umbau",
+            "Sehnenschädigung, reaktiv, degenerativ"
+          ],
+          "answer": 1,
+          "explanation": "Reagieren, ausfransen, zerfallen: reaktiv, Sehnenschädigung, degenerativ. Zwei Antworten bringen die Reihenfolge durcheinander. Blutung, Entzündung und Umbau sind Heilungsphasen aus Modul 16, deshalb ist diese Antwort eine verlockende Verwechslung."
+        },
+        {
+          "id": "m17-q3-3",
+          "prompt": "Was bewegt laut dem Kontinuummodell eine Sehne hauptsächlich durch die Stadien?",
+          "options": [
+            "Massage",
+            "Belastung",
+            "Das Alter allein",
+            "Ernährung"
+          ],
+          "answer": 1,
+          "explanation": "Die Belastung ist der Regler. Massage kann Symptome lindern, wird im Modell aber nicht als Antrieb genannt. Alter und Ernährung können eine Rolle spielen, das Modell stellt aber die Belastung in den Mittelpunkt."
+        },
+        {
+          "id": "m17-q3-4",
+          "prompt": "Schmerzen knapp unter der Kniescheibe bei einer Volleyballspielerin betreffen am wahrscheinlichsten welche Sehne?",
+          "options": [
+            "Achillessehne",
+            "Patellasehne",
+            "Supraspinatus-Sehne",
+            "Sehne des Biceps femoris"
+          ],
+          "answer": 1,
+          "explanation": "Die Patellasehne verläuft knapp unter der Kniescheibe, und Springen belastet sie stark. Die Achillessehne sitzt an der Rückseite des Knöchels, der Supraspinatus liegt in der Schulter, und der Biceps femoris sitzt an der Rückseite des Knies."
+        }
+      ]
+    },
+    {
+      "id": "m17-l4-doms",
+      "title": "Muskelkater nach dem Training (DOMS)",
+      "sections": [
+        {
+          "id": "m17-l4-what",
+          "heading": "Was DOMS ist",
+          "paragraphs": [
+            "**DOMS** steht für **delayed onset muscle soreness** (verzögert einsetzender Muskelkater): der steife, schmerzende Muskel, den du ein oder zwei Tage nach ungewohntem oder hartem Training spürst.",
+            "Er baut sich meist am ersten Tag auf, erreicht den Höhepunkt zwischen 24 und 72 Stunden und klingt innerhalb von etwa einer Woche ab.",
+            "**Exzentrische** Arbeit (Muskeln werden unter Last länger, etwa beim Gehen oder Laufen bergab oder beim Absenken eines schweren Gewichts) verursacht am meisten DOMS. **Isometrische** Arbeit verursacht weniger, **konzentrische** Arbeit kaum oder gar keinen."
+          ],
+          "picture": "Jemand läuft am Sonntag fröhlich einen großen Hügel hinunter, und am Dienstag geht er rückwärts die Treppe hinunter, stöhnt und hält sich am Geländer fest.",
+          "memoryAid": {
+            "title": "DOMS: Delayed und Downhill",
+            "text": "Zwei D. Delayed: Der Schmerz ist am schlimmsten nach 1 bis 3 Tagen, nicht während des Trainings. Downhill: Bergablaufen und andere exzentrische Arbeit (Muskeln werden unter Last länger) verursachen am meisten."
+          },
+          "onTheCouch": "Frag nach dem letzten Training. Schmerzende, druckempfindliche Muskeln ein oder zwei Tage nach einer neuen oder härteren Einheit, die von Tag zu Tag besser werden, klingen nach DOMS. Ein plötzlicher, stechender Schmerz während des Trainings klingt dagegen eher nach einer Zerrung.",
+          "simpler": "DOMS ist der Schmerz, den du ein oder zwei Tage nach hartem oder neuem Training spürst. Er erreicht den Höhepunkt nach 1 bis 3 Tagen und vergeht innerhalb einer Woche. Exzentrische Arbeit wie Bergablaufen verursacht am meisten."
+        },
+        {
+          "id": "m17-l4-cause",
+          "heading": "Keine Milchsäure, und wo Massage passt",
+          "paragraphs": [
+            "Ein beliebter Mythos sagt, DOMS entstehe durch **Milchsäure** (Laktat). Aber **Laktat** sinkt wieder auf normale Werte, lange bevor der Muskelkater seinen Höhepunkt erreicht, kann also nicht die Ursache sein.",
+            "Die führende Erklärung sind winzige Schäden an den Muskelfasern, gefolgt von einer Entzündungsreaktion. Der genaue Mechanismus ist noch nicht vollständig verstanden.",
+            "Eine Übersicht von Guo und Kolleginnen und Kollegen aus dem Jahr 2017 fasste Studien mit 504 Menschen zusammen. Massage nach hartem Training war mit weniger Muskelkater nach 24, 48 und 72 Stunden und mit besserer Muskelkraft verbunden. Die Autorinnen und Autoren sagen, Massage „könnte wirksam sein“. Das ist also ein vielversprechendes Ergebnis und keine Garantie."
+          ],
+          "picture": "Eine Milchsäure-Figur mit einem Alibi: „Ich habe die Party Stunden vor dem Ärger verlassen!“ Die echten Schuldigen sind viele winzige Risse in den Muskelfasern.",
+          "memoryAid": {
+            "title": "Laktat hat ein Alibi",
+            "text": "Laktat ist lange vor dem Höhepunkt von DOMS wieder normal. Es hat den Tatort früh verlassen, kann also nicht der Täter sein. Such stattdessen nach winzigen Rissen."
+          },
+          "onTheCouch": "Massage nach Wettkämpfen und zur Erholung gehört zu den häufigsten Aufgaben in der Sportmassage. Massage bei DOMS wird durch einige Belege gestützt, aber halte den Druck auf schmerzenden Muskeln angenehm, und sei ehrlich, dass sie hilft, aber nicht heilt.",
+          "simpler": "DOMS kommt nicht von Milchsäure, die lange vor dem Höhepunkt des Muskelkaters abgebaut ist. Winzige Muskelschäden sind die wahrscheinliche Ursache. Die Forschung legt nahe, dass Massage DOMS verringern kann."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m17-q4-1",
+          "prompt": "Wann erreicht DOMS meist seinen Höhepunkt?",
+          "options": [
+            "Während des Trainings",
+            "Innerhalb einer Stunde",
+            "Zwischen 24 und 72 Stunden",
+            "Nach 2 Wochen"
+          ],
+          "answer": 2,
+          "explanation": "Zwischen 24 und 72 Stunden: Es ist Delayed, verzögert. Schmerz während des Trainings oder innerhalb einer Stunde deutet auf etwas anderes hin, etwa eine Zerrung. Nach 2 Wochen sollte DOMS längst vorbei sein."
+        },
+        {
+          "id": "m17-q4-2",
+          "prompt": "Welche Art von Training verursacht am meisten DOMS?",
+          "options": [
+            "Konzentrisch",
+            "Exzentrisch",
+            "Isometrisch",
+            "Nur Dehnen"
+          ],
+          "answer": 1,
+          "explanation": "Exzentrisch: Denk an die beiden D, Delayed und Downhill. Isometrisch verursacht weniger, konzentrisch sehr wenig. Sanftes Dehnen allein gilt nicht als anerkannte große Ursache."
+        },
+        {
+          "id": "m17-q4-3",
+          "prompt": "Warum kann Milchsäure nicht die Ursache von DOMS sein?",
+          "options": [
+            "Sie entsteht nur im Herzen",
+            "Laktatwerte sinken wieder auf normal, lange bevor der Muskelkater seinen Höhepunkt erreicht",
+            "Der Körper bildet nie Laktat",
+            "Sie sammelt sich nur in den Knochen"
+          ],
+          "answer": 1,
+          "explanation": "Laktat hat ein Alibi: Es ist lange vor dem Höhepunkt von DOMS wieder normal. Arbeitende Muskeln bilden durchaus Laktat, die anderen Antworten sind also einfach falsch."
+        },
+        {
+          "id": "m17-q4-4",
+          "prompt": "Was fand die Übersicht von Guo und Kolleginnen und Kollegen aus dem Jahr 2017 zu Massage und DOMS?",
+          "options": [
+            "Massage machte den Muskelkater schlimmer",
+            "Massage war mit weniger Muskelkater nach 24 bis 72 Stunden verbunden",
+            "Massage hatte keine Wirkung",
+            "Massage heilte DOMS sofort"
+          ],
+          "answer": 1,
+          "explanation": "Weniger Muskelkater nach 24, 48 und 72 Stunden, dazu bessere Kraft. Sie fand nicht, dass Massage alles schlimmer macht oder nichts bewirkt, und „sofort geheilt“ übertreibt ein Ergebnis, das „könnte wirksam sein“ lautet."
+        }
+      ]
+    },
+    {
+      "id": "m17-l5-shin-heel",
+      "title": "Schienbein- und Fersenschmerzen",
+      "sections": [
+        {
+          "id": "m17-l5-shin",
+          "heading": "Schienbeinkantensyndrom oder Ermüdungsbruch?",
+          "paragraphs": [
+            "**Schienbeinkantensyndrom** (Shin Splints) sind Schmerzen und Druckempfindlichkeit entlang des Schienbeins, meist durch Training verursacht. Der medizinische Name ist **mediales tibiales Stresssyndrom (MTSS)**, weil der Schmerz an der inneren (medialen) Kante des unteren Schienbeins sitzt.",
+            "Es tritt eher auf, wenn jemand nach einer Pause wieder mit dem Training beginnt, auf harten Untergründen läuft oder springt oder eine schlechte Lauftechnik hat. Es ist nicht ernst und bessert sich meist innerhalb weniger Wochen.",
+            "Ein **Ermüdungsbruch** (Stressfraktur) ist ein winziger Riss im Knochen durch wiederholte Belastung. Das Schienbein und die Mittelfußknochen sind häufige Stellen. Physiopedia beschreibt das MTSS als frühes Stadium auf demselben Weg zu einem Ermüdungsbruch des Schienbeins.",
+            "Der Hinweis ist, wie weit der Schmerz verteilt ist. Schienbeinkantensyndrom tut entlang eines langen Streifens Knochen weh, über 5 cm. Ein Ermüdungsbruch tut an einer kleinen Stelle weh, und Druck auf genau diese Stelle schmerzt. Der Schmerz wird beim Laufen oder Springen schlimmer und bessert sich in Ruhe. Ermüdungsbrüche sind auf dem Röntgenbild nicht immer zu sehen."
+          ],
+          "picture": "Schienbeinkantensyndrom: ein langer, schmerzender Streifen, mit einer Farbrolle die Innenseite des Schienbeins entlang gemalt. Ermüdungsbruch: ein einziger wütend roter Punkt, mit einem Filzstift gemalt.",
+          "memoryAid": {
+            "title": "Streifen oder Punkt?",
+            "text": "Schienbeinkantensyndrom ist ein Streifen, ein Ermüdungsbruch ein Punkt. Kann die Klientin eine Fingerspitze auf den Schmerz legen, denk an den Knochen und verweise."
+          },
+          "onTheCouch": "Eine Läuferin sagt, ihr Schienbein tut weh. Bitte sie, es dir zu zeigen. Fährt sie mit der Hand über einen langen Abschnitt der Schienbeininnenseite, passt das zu Schienbeinkantensyndrom. Zeigt sie auf eine einzige druckempfindliche Stelle am Knochen, halte an und schick sie zu ihrer Hausärztin oder ihrem Hausarzt.",
+          "simpler": "Schienbeinkantensyndrom: Schmerz entlang eines langen Stücks der Schienbeininnenseite, durch zu viel Laufen. Ermüdungsbruch: ein winziger Riss, der Schmerz sitzt an einer Stelle und tut beim Drücken weh. Punktschmerz heißt verweisen."
+        },
+        {
+          "id": "m17-l5-heel",
+          "heading": "Schmerzen an der Fußsohle und der Ferse",
+          "paragraphs": [
+            "Die **Plantarfaszie** ist das straffe Band unter dem Fuß, das den Fersenknochen mit den Zehen verbindet. Wird sie überbeansprucht, entsteht eine **Plantarfasziitis**: Schmerz an der Unterseite des Fußes, rund um die Ferse und das Fußgewölbe.",
+            "Der Schmerz ist meist am schlimmsten bei den ersten Schritten nach dem Schlafen oder Ruhen und lässt nach, wenn man sich bewegt. Die Sohle zu dehnen tut ebenfalls weh, etwa beim Anheben der Zehen oder beim Treppensteigen.",
+            "Es tritt eher bei Menschen zwischen etwa 40 und 60 auf, bei denen, die gerade erst auf harten Untergründen zu trainieren begonnen haben, und bei denen mit verkürzten Waden. Viel Stehen, schlecht gepolsterte Schuhe und Übergewicht erhöhen das Risiko.",
+            "Der NHS rät, zur Hausärztin oder zum Hausarzt zu gehen, wenn es sich nach 2 Wochen Selbstpflege nicht gebessert hat, wenn es stark ist oder immer wiederkommt, wenn der Fuß kribbelt oder taub wird oder wenn jemand mit Diabetes Fußschmerzen hat."
+          ],
+          "picture": "Eine Bogensehne, gespannt unter dem Fuß von der Ferse bis zu den Zehen. Morgens ist sie steif und schnalzt schmerzhaft, dann lockert sie sich, sobald man geht.",
+          "memoryAid": {
+            "title": "Die ersten Schritte tun am meisten weh",
+            "text": "Fersenschmerz an der Fußsohle ist ein Morgenmuffel: am schlimmsten bei den ersten Schritten aus dem Bett, besser, sobald es in Gang kommt."
+          },
+          "onTheCouch": "Verkürzte Waden sind ein Risikofaktor, deshalb schau dir bei Fersenschmerzen die Waden der Klientin an. Kribbelt oder fühlt sich der Fuß taub an oder hat die Klientin Diabetes, schick sie zur Hausärztin oder zum Hausarzt.",
+          "simpler": "Die Plantarfaszie verläuft unter dem Fuß von der Ferse zu den Zehen. Wenn sie überlastet ist, tut die Ferse morgens bei den ersten Schritten am meisten weh. Kribbeln, Taubheit oder Diabetes heißt: zur Hausärztin oder zum Hausarzt."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m17-q5-1",
+          "prompt": "Eine Läuferin zeigt auf eine einzige kleine Stelle an ihrem Schienbein, die beim Drücken weh tut. Woran denkst du zuerst?",
+          "options": [
+            "Ein Ermüdungsbruch, also verweisen",
+            "Schienbeinkantensyndrom, also die Stelle kräftig massieren",
+            "Plantarfasziitis",
+            "DOMS vom letzten Lauf"
+          ],
+          "answer": 0,
+          "explanation": "Streifen oder Punkt: Eine druckempfindliche Stelle am Knochen spricht für einen Ermüdungsbruch. Schienbeinkantensyndrom tut entlang eines langen Streifens weh, über 5 cm. Plantarfasziitis sitzt unter der Ferse, und DOMS ist Muskelkater, kein Knochenschmerz."
+        },
+        {
+          "id": "m17-q5-2",
+          "prompt": "Wie heißt der medizinische Name für Schienbeinkantensyndrom?",
+          "options": [
+            "Plantarfasziitis",
+            "Mediales tibiales Stresssyndrom",
+            "Laterale Knöchelverstauchung",
+            "Achillessehnen-Tendinopathie"
+          ],
+          "answer": 1,
+          "explanation": "Der Schmerz sitzt an der inneren (medialen) Kante des Schienbeins, durch Belastung. Eine laterale Knöchelverstauchung ist eine Bandverletzung, und die beiden anderen betreffen Ferse und Sohle bzw. die Achillessehne."
+        },
+        {
+          "id": "m17-q5-3",
+          "prompt": "Wann ist der Fersenschmerz an der Fußsohle meist am schlimmsten?",
+          "options": [
+            "Nur beim Schwimmen",
+            "Nur nachts im Bett",
+            "Bei den ersten Schritten nach dem Schlafen oder Ruhen",
+            "Spät in einem langen Lauf, und morgens ist er vorbei"
+          ],
+          "answer": 2,
+          "explanation": "Die ersten Schritte tun am meisten weh, und es lässt nach, wenn man sich bewegt. Schwimmen wird als sanfte Option genannt, nicht als Auslöser, und nächtlicher Schmerz im Bett ist nicht das typische Muster."
+        },
+        {
+          "id": "m17-q5-4",
+          "prompt": "Eine Klientin mit Fersenschmerz sagt, ihr Fuß kribbelt seit Kurzem. Was tust du?",
+          "options": [
+            "Tiefer massieren, um das Gewebe zu lösen",
+            "Ihr sagen, das ist bei Plantarfasziitis normal",
+            "Sie bitten, auf harten Böden barfuß zu gehen",
+            "Ihr raten, zur Hausärztin oder zum Hausarzt zu gehen"
+          ],
+          "answer": 3,
+          "explanation": "Der NHS nennt Kribbeln oder Gefühlsverlust im Fuß als Grund, zur Hausärztin oder zum Hausarzt zu gehen. Tiefere Massage beantwortet die Frage nicht, Kribbeln ist kein normales Zeichen, und barfuß auf harten Böden zu gehen gehört zu den Dingen, die man vermeiden sollte."
+        }
+      ]
+    },
+    {
+      "id": "m17-l6-red-flags",
+      "title": "Achillessehnenriss, Frozen Shoulder und Gehirnerschütterung",
+      "sections": [
+        {
+          "id": "m17-l6-achilles",
+          "heading": "Achillessehnenriss",
+          "paragraphs": [
+            "Ein **Achillessehnenriss** ist ein vollständiger Riss der Sehne an der Rückseite des Knöchels. Er passiert oft bei einem plötzlichen Stoß der Wade, etwa beim Sprint.",
+            "Betroffene sagen oft, es habe sich angefühlt, als hätte sie jemand an der Rückseite der Ferse oder der Wade getreten, und sie drehen sich um und sehen niemanden. Es kann ein Schnalzen oder Knacken geben. Danach fällt das Gehen schwer, und auf Zehenspitzen stehen geht nicht mehr.",
+            "Das braucht noch am selben Tag Hilfe: Notaufnahme oder eine Notfallpraxis. Krankenhäuser legen das Bein meist in einen Stiefel oder Gips, mit nach unten zeigenden Zehen."
+          ],
+          "picture": "Ein Fußballspieler dreht sich um, um dem zu sagen, was ihn getreten hat, und hinter ihm ist der Platz leer.",
+          "memoryAid": {
+            "title": "Von einem Geist getreten",
+            "text": "Wenn eine Klientin sagt „Mich hat jemand getreten“ und niemand da war, denk an einen Achillessehnenriss. Kann sie nicht auf Zehenspitzen stehen: ab in die Notaufnahme."
+          },
+          "onTheCouch": "Wenn eine Klientin humpelnd hereinkommt und sagt, sie habe an der Rückseite des Knöchels einen Tritt gespürt und könne sich nicht auf die Zehenspitzen stellen, massiere nicht. Schick sie sofort in die Notaufnahme.",
+          "simpler": "Eine gerissene Achillessehne fühlt sich an wie ein Tritt in die Rückseite des Beins, manchmal mit einem Knacken. Die Klientin kann nicht auf Zehenspitzen stehen. Schick sie am selben Tag in die Notaufnahme."
+        },
+        {
+          "id": "m17-l6-frozen",
+          "heading": "Frozen Shoulder",
+          "paragraphs": [
+            "**Frozen Shoulder** (adhäsive Kapsulitis, Schultersteife) macht die Schulter monatelang, manchmal jahrelang, schmerzhaft und steif. Die Kapsel um das Schultergelenk (Modul 12) verdickt und verengt sich.",
+            "Sie durchläuft meist Stadien. Zuerst überwiegt der Schmerz (die Einfrierphase), dann überwiegt die Steifheit (eingefroren), dann kehrt die Beweglichkeit langsam zurück (Auftauphase). Die meisten bessern sich innerhalb von 6 bis 18 Monaten, die Auftauphase kann aber bis zu 2 Jahre dauern.",
+            "Sie tritt am häufigsten zwischen 40 und 70 auf, bei Frauen etwas häufiger, und wird mit Diabetes in Verbindung gebracht. Der Schmerz ist oft nachts schlimmer. Sowohl die Bewegungen, die die Klientin selbst macht, als auch die, die du für sie machst, sind eingeschränkt."
+          ],
+          "picture": "Eine Schulter, die durch alle Wetterlagen geht: Einfrieren (au, es wird kalt), eingefroren (hartes Eis, nichts bewegt sich), Auftauen (tropft langsam wieder zum Leben).",
+          "memoryAid": {
+            "title": "Einfrieren, eingefroren, auftauen",
+            "text": "Erst tut es weh, dann ist es steif, dann wird es langsam besser. Wie ein Winterteich."
+          },
+          "onTheCouch": "Eine Frau Anfang fünfzig mit Diabetes sagt, ihre Schulter ist seit Monaten steif und schmerzhaft und hält sie nachts wach. Wenn sie noch nicht bei ihrer Hausärztin oder ihrem Hausarzt war, rate ihr dazu. Arbeite sanft innerhalb der Bewegung, die sie hat, und erzwinge die steife Bewegung nicht.",
+          "simpler": "Frozen Shoulder ist eine schmerzhafte, steife Schulter, die Monate dauert. Sie tut zuerst weh, wird dann steif und löst sich langsam. Sie tritt am häufigsten zwischen 40 und 70 auf, bei Frauen und Menschen mit Diabetes häufiger."
+        },
+        {
+          "id": "m17-l6-concussion",
+          "heading": "Gehirnerschütterung",
+          "paragraphs": [
+            "Eine **Gehirnerschütterung** (Concussion) ist eine Hirnverletzung durch einen Schlag auf den Kopf oder den Körper. Die britische Leitlinie für den Breitensport fasst es so zusammen: „Im Zweifel raus vom Platz“ („If in doubt, sit them out“).",
+            "Wer möglicherweise eine Gehirnerschütterung hat, muss sofort aus dem Spiel genommen werden. Niemand sollte innerhalb von 24 Stunden nach einem Verdacht auf Gehirnerschütterung wieder Sport treiben, und man sollte innerhalb von 24 Stunden den ärztlichen Bereitschaftsdienst oder die Hausarztpraxis anrufen. Eine schrittweise Rückkehr zu Arbeit, Schule und Sport wird empfohlen.",
+            "Wähle den örtlichen Notruf, wenn die Person bewusstlos war und nicht aufwacht, nicht wach bleiben kann, einen Krampfanfall hat, Schwierigkeiten beim Gehen, Gleichgewicht, Verstehen oder Sprechen hat oder wenn sich ihr Verhalten verändert hat. Der NHS sagt, nach einer Kopfverletzung mindestens 3 Wochen keinen Kontaktsport zu treiben."
+          ],
+          "picture": "Ein Schiedsrichter hält ein großes Schild hoch: „Im Zweifel raus vom Platz“, während der Spieler mit einem Eis auf der Bank sitzt.",
+          "memoryAid": {
+            "title": "Im Zweifel raus vom Platz",
+            "text": "Das ist der echte Leitsatz. Heute raus, 24 Stunden kein Sport, und 3 Wochen kein Kontaktsport."
+          },
+          "onTheCouch": "Bei einer Veranstaltung am Spielfeldrand will ein Spieler, der einen Schlag an den Kopf bekommen hat, eine schnelle Massage, um wieder mitzuspielen. Behandle ihn nicht, damit er zurückkann. Sorg dafür, dass er aus dem Spiel genommen wird und die medizinische Betreuung des Teams Bescheid weiß.",
+          "simpler": "Eine Gehirnerschütterung ist eine Hirnverletzung durch einen Schlag. Im Zweifel raus vom Platz: sofort aus dem Spiel, 24 Stunden kein Sport, den ärztlichen Bereitschaftsdienst anrufen, und den örtlichen Notruf bei Warnzeichen wie Krampfanfall oder Nicht-Aufwachen."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m17-q6-1",
+          "prompt": "Eine Klientin sagt, es habe sich angefühlt, als hätte sie jemand an der Rückseite des Knöchels getreten, aber niemand war da. Sie kann nicht auf Zehenspitzen stehen. Was tust du?",
+          "options": [
+            "Sie noch am selben Tag in die Notaufnahme schicken",
+            "Tiefe Friktion an der Sehne anwenden",
+            "Sie in einer Woche wieder einbestellen",
+            "Ihr sagen, das ist nur DOMS"
+          ],
+          "answer": 0,
+          "explanation": "Von einem Geist getreten und nicht auf Zehenspitzen stehen können deutet auf einen Achillessehnenriss hin, der noch am selben Tag in die Notaufnahme muss. Friktion oder eine Woche warten würde die Behandlung verzögern, und DOMS verursacht keinen plötzlichen, tritt-ähnlichen Schmerz."
+        },
+        {
+          "id": "m17-q6-2",
+          "prompt": "Bei Frozen Shoulder: Welches Stadium ist hauptsächlich Steifheit statt Schmerz?",
+          "options": [
+            "Reaktiv",
+            "Eingefroren",
+            "Einfrieren",
+            "Auftauen"
+          ],
+          "answer": 1,
+          "explanation": "Einfrieren ist hauptsächlich schmerzhaft, eingefroren ist hauptsächlich steif, und Auftauen ist, wenn die Beweglichkeit zurückkehrt. Reaktiv ist ein Stadium des Sehnenkontinuums aus Lektion 17.3, nicht bei Frozen Shoulder."
+        },
+        {
+          "id": "m17-q6-3",
+          "prompt": "Was bedeutet „Im Zweifel raus vom Platz“ im britischen Breitensport?",
+          "options": [
+            "Nur Spielerinnen und Spieler, die bewusstlos waren, müssen aufhören",
+            "Eine kurze Massage kann eine Gehirnerschütterung beheben",
+            "Wer möglicherweise eine Gehirnerschütterung hat, kommt sofort vom Platz und kehrt innerhalb von 24 Stunden nicht zurück",
+            "Spielerinnen und Spieler können nach 10 Minuten Pause weitermachen"
+          ],
+          "answer": 2,
+          "explanation": "Sofort herunternehmen und 24 Stunden kein Sport. Eine kurze Pause reicht nicht, man muss nicht bewusstlos gewesen sein, um eine Gehirnerschütterung zu haben, und Massage behandelt keine Hirnverletzung."
+        },
+        {
+          "id": "m17-q6-4",
+          "prompt": "Welche Klientin passt am meisten zu Frozen Shoulder?",
+          "options": [
+            "Eine 20-jährige Sprinterin mit einem Knacken an der Rückseite des Knöchels",
+            "Eine Läuferin mit einem druckempfindlichen Punkt am Schienbein",
+            "Ein Rugbyspieler, der bewusstlos war",
+            "Eine 55-jährige Frau mit Diabetes und einer seit Monaten steifen, schmerzhaften Schulter"
+          ],
+          "answer": 3,
+          "explanation": "Frozen Shoulder ist am häufigsten zwischen 40 und 70, bei Frauen häufiger und mit Diabetes verbunden. Die anderen Fälle sind ein Achillessehnenriss, ein möglicher Ermüdungsbruch und eine Gehirnerschütterung."
+        }
+      ]
+    }
+  ]
 }

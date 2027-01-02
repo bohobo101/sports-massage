@@ -1,3 +1,209 @@
 {
-  "lessons": []
+  "lessons": [
+    {
+      "id": "m8-l1-drains",
+      "title": "Die Abflüsse des Körpers",
+      "sections": [
+        {
+          "id": "m8-l1-what",
+          "heading": "Lymphe: die übrig gebliebene Flüssigkeit",
+          "paragraphs": [
+            "Erinnerst du dich an die Kapillaren aus Modul 7? Aus ihnen tritt Flüssigkeit in die Räume zwischen deinen Zellen aus. Jeden Tag treten etwa 20 Liter Plasma aus. Die Blutgefäße saugen rund 17 Liter wieder auf. Die übrigen 3 Liter brauchen einen anderen Weg zurück.",
+            "Das ist die Aufgabe des **lymphatischen Systems**: Es leitet Flüssigkeit aus dem Gewebe ab und führt sie dem Blutkreislauf wieder zu. Sobald diese Flüssigkeit in ein Lymphgefäß gelangt ist, heißt sie **Lymphe**.",
+            "Das lymphatische System hat zwei weitere Aufgaben. Es ist eng mit dem Immunsystem verbunden, und besondere Lymphgefäße im Darm, die **Chylusgefäße** (Lakteale), transportieren Nahrungsfette ins Blut."
+          ],
+          "picture": "Du wischst nach einem übergelaufenen Bad. Der Abfluss (die Blutgefäße) nimmt das meiste Wasser auf, aber 3 Liter bleiben auf dem Boden. Das lymphatische System ist die Reserve-Putzkolonne mit Wischmopp und Eimern.",
+          "memoryAid": {
+            "title": "20, 17, 3",
+            "text": "20 Liter treten aus, 17 kehren direkt zurück, 3 nehmen den Lymphweg. Lymphe ist einfach Gewebeflüssigkeit, die ihren Weg in ein Lymphgefäß gefunden hat."
+          },
+          "onTheCouch": "Klientinnen fragen oft nach „Lymphdrainage“. Jetzt kannst du erklären, was das System wirklich ableitet: die übrig gebliebene Flüssigkeit aus dem Gewebe.",
+          "simpler": "Jeden Tag tritt Flüssigkeit aus dem Blut ins Gewebe. Das Meiste fließt direkt zurück ins Blut. Das lymphatische System sammelt den Rest, etwa 3 Liter am Tag, und führt ihn zurück. Die Flüssigkeit in den Lymphgefäßen heißt Lymphe."
+        },
+        {
+          "id": "m8-l1-no-pump",
+          "heading": "Kein Herz, wer schiebt?",
+          "paragraphs": [
+            "Hier liegt der große Unterschied zum Blut: Lymphe wird nicht vom Herzen gepumpt. Sie wird durch die Bewegungen des Körpers vorangeschoben, einschließlich der Kontraktionen der Skelettmuskulatur und der Atmung.",
+            "Lymphgefäße beginnen als winzige, blind endende **Lymphkapillaren**. Ihre Wände sind nur eine Zelle dick und haben Klappen, die Flüssigkeit hineinlassen und sich dann schließen, damit sie nicht wieder hinausfließt. Die größeren Lymphgefäße haben Einbahnklappen, die die Lymphe zum Herzen hin in Bewegung halten."
+          ],
+          "picture": "Eine Hüpfburg ohne Gebläse. Die Luft bewegt sich nur, wenn die Kinder springen. Lymphe ist genauso: keine Pumpe, also bewegt sie sich, wenn du dich bewegst.",
+          "memoryAid": {
+            "title": "Keine Pumpe, also hüpf",
+            "text": "Lymphe hat keine Pumpe, also musst du hüpfen. Muskeln bewegen sie, die Atmung bewegt sie, und Klappen sorgen dafür, dass sie in eine Richtung läuft."
+          },
+          "onTheCouch": "Das ist dieselbe Idee von Drücken und Verschließen wie bei den Venen in Modul 7. Zusammenziehende Muskeln schieben sowohl Blut als auch Lymphe zum Herzen zurück.",
+          "simpler": "Das Herz pumpt keine Lymphe. Bewegung des Körpers tut es: Muskeln, die sich zusammenziehen, und Atmung drücken sie voran. Einbahnklappen verhindern, dass sie zurückfließt."
+        },
+        {
+          "id": "m8-l1-ducts",
+          "heading": "Wo alles zusammenläuft",
+          "paragraphs": [
+            "Die gesamte Lymphe mündet in zwei große Gänge, die in große Venen am Hals münden, nahe der Stelle, an der sich die **Jugularvene** und die **Vena subclavia** treffen.",
+            "Der **rechte Lymphgang** leitet nur das obere rechte Körperviertel ab. Der **Ductus thoracicus** (Brustgang) leitet alles andere ab und mündet in die linke Vena subclavia."
+          ],
+          "picture": "Zwei Abflüsse auf einem Parkplatz. Ein kleiner in der oberen rechten Ecke fängt nur eine Ecke des Parkplatzes auf. Ein riesiger nimmt den Rest. Beide münden in denselben Fluss (das Blut) nahe am Hals.",
+          "memoryAid": {
+            "title": "Rechts nimmt ein Viertel, der Brustgang den Rest",
+            "text": "Der rechte Lymphgang leitet das obere rechte Viertel des Körpers ab: den rechten Arm, die rechte Seite von Kopf und Brust. Der Brustgang leitet alles andere ab."
+          },
+          "onTheCouch": "Stell dir die Strecke vor, wenn du als Nächstes das Bein einer Klientin nach oben arbeitest: Lymphe aus dem Fuß wandert den ganzen Weg durch den Körper hinauf zum Brustgang und fließt an der Basis des Halses ins Blut.",
+          "simpler": "Die Lymphe mündet in zwei Gänge, die in Venen am Hals münden. Der rechte Lymphgang leitet das obere rechte Körperviertel ab. Der Brustgang leitet alles andere ab."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m8-q1-1",
+          "prompt": "Was ist Lymphe?",
+          "options": [
+            "Blut ohne rote Blutkörperchen",
+            "Gewebeflüssigkeit, sobald sie in ein Lymphgefäß gelangt ist",
+            "Eine Art weißer Blutkörperchen",
+            "Flüssigkeit, die von den Lymphknoten produziert wird"
+          ],
+          "answer": 1,
+          "explanation": "Gewebeflüssigkeit, sobald sie in ein Lymphgefäß gelangt ist. „Blut ohne rote Blutkörperchen“ klingt nah dran, aber Lymphe beginnt als Flüssigkeit zwischen den Zellen, nicht als Blut. Sie ist keine Zelle, und die Knoten filtern die Lymphe, statt sie herzustellen."
+        },
+        {
+          "id": "m8-q1-2",
+          "prompt": "Was bewegt die Lymphe durch die Gefäße?",
+          "options": [
+            "Das Herz",
+            "Die Lymphknoten",
+            "Körperbewegungen wie Muskelkontraktion und Atmung",
+            "Nur die Schwerkraft"
+          ],
+          "answer": 2,
+          "explanation": "Körperbewegungen: keine Pumpe, also hüpf. Das Herz pumpt Blut, nicht Lymphe. Knoten sind Filter, keine Pumpen, und die Schwerkraft würde die Lymphe aus den Beinen in die falsche Richtung ziehen."
+        },
+        {
+          "id": "m8-q1-3",
+          "prompt": "Wie viel Flüssigkeit gibt das lymphatische System ungefähr jeden Tag ans Blut zurück?",
+          "options": [
+            "Etwa 3 Liter",
+            "Etwa 17 Liter",
+            "Etwa 20 Liter",
+            "Etwa einen halben Liter"
+          ],
+          "answer": 0,
+          "explanation": "Etwa 3 Liter. Zwanzig Liter treten insgesamt aus, und 17 saugen die Blutgefäße direkt wieder auf. Ein halber Liter ist viel zu wenig."
+        },
+        {
+          "id": "m8-q1-4",
+          "prompt": "Welchen Bereich leitet der rechte Lymphgang ab?",
+          "options": [
+            "Die ganze rechte Körperseite",
+            "Beide Beine",
+            "Nur das obere rechte Körperviertel",
+            "Den Darm"
+          ],
+          "answer": 2,
+          "explanation": "Nur das obere rechte Körperviertel. Die Falle „ganze rechte Seite“ erwischt viele, aber das rechte Bein fließt zum Brustgang, zusammen mit beiden Beinen und dem Darm."
+        }
+      ]
+    },
+    {
+      "id": "m8-l2-nodes-swelling",
+      "title": "Knoten, Filter und Schwellungen",
+      "sections": [
+        {
+          "id": "m8-l2-nodes",
+          "heading": "Lymphknoten: die Filter",
+          "paragraphs": [
+            "Auf dem Weg zurück ins Blut durchläuft die Lymphe **Lymphknoten**, die manchmal „Filter der Lymphe“ genannt werden. Sie sind Teil der Infektionsabwehr des Körpers.",
+            "Lymphknoten findet man häufig in der Leiste, in den Achselhöhlen, am Hals, in der Brust und im Bauch.",
+            "Die **Milz** ist eine größere Verwandte und wird manchmal „Filter des Blutes“ genannt. Sie entfernt Mikroben und alte rote Blutkörperchen aus dem Blut."
+          ],
+          "picture": "Sicherheitskontrollen am Flughafen entlang der Lymph-Autobahn. Jede Tasche mit Lymphe wird durchleuchtet. Verdächtige Gegenstände (Keime) werden zur Seite gezogen, bevor sie das Blut erreichen.",
+          "memoryAid": {
+            "title": "Hals, Achseln, Leiste",
+            "text": "Knoten findest du am Hals, in den Achselhöhlen und in der Leiste. Die Knoten filtern die Lymphe, die Milz filtert das Blut."
+          },
+          "onTheCouch": "Wenn eine Klientin sagt, ihre „Drüsen sind geschwollen“, meint sie diese Knoten. Jetzt weißt du, wo sie sitzen: am Hals, in den Achselhöhlen und in der Leiste.",
+          "simpler": "Lymphknoten filtern Lymphe und helfen bei der Infektionsabwehr. Viele sitzen am Hals, in den Achselhöhlen und in der Leiste. Die Milz erledigt eine ähnliche Aufgabe für das Blut."
+        },
+        {
+          "id": "m8-l2-glands",
+          "heading": "Geschwollene Drüsen",
+          "paragraphs": [
+            "Wenn Menschen von „geschwollenen Drüsen“ sprechen, meinen sie meist geschwollene Lymphknoten. Sie schwellen in der Nähe einer Infektion an, etwa bei einer Erkältung, einer Mandelentzündung oder einer Ohr- oder Halsinfektion, um sie zu bekämpfen. Meist gehen sie innerhalb von 1 bis 2 Wochen von allein zurück.",
+            "Der NHS sagt, man sollte zur Hausärztin oder zum Hausarzt gehen, wenn sie größer werden oder nach 1 Woche nicht zurückgegangen sind, sich hart anfühlen oder sich bei Druck nicht verschieben lassen, mit Nachtschweiß oder sehr hohem Fieber einhergehen, ohne andere Krankheitszeichen auftreten oder knapp oberhalb oder unterhalb des Schlüsselbeins liegen."
+          ],
+          "picture": "Die Sicherheitskontrolle ist so voll mit verdächtigen Taschen, dass die Schlange zur Tür hinausreicht. Das ist eine geschwollene Drüse: ein Knoten, der Überstunden macht.",
+          "memoryAid": {
+            "title": "Hart, wachsend oder festsitzend? Abklären lassen",
+            "text": "Weich und mit einer Erkältung abklingend ist normal. Hart, wachsend oder festsitzend heißt: zur Hausärztin oder zum Hausarzt."
+          },
+          "onTheCouch": "Knoten zu beurteilen ist nicht deine Aufgabe. Wenn eine Klientin einen Knoten erwähnt, der zu den Warnzeichen des NHS passt, fass ihn nicht an und rate ihr freundlich, zur Hausärztin oder zum Hausarzt zu gehen, ohne sie zu erschrecken.",
+          "simpler": "Geschwollene Drüsen sind meist Lymphknoten, die eine Infektion bekämpfen, und sie gehen innerhalb von 1 bis 2 Wochen zurück. Geh zur Hausärztin oder zum Hausarzt, wenn sie weiter wachsen, länger als eine Woche bleiben, sich hart oder fest anfühlen oder mit Nachtschweiß oder hohem Fieber einhergehen."
+        },
+        {
+          "id": "m8-l2-lymphoedema",
+          "heading": "Lymphödem",
+          "paragraphs": [
+            "Ein **Lymphödem** ist eine langfristige Erkrankung, die eine Schwellung im Gewebe verursacht, oft in einer ganzen Gliedmaße oder einem Teil davon.",
+            "Ein sekundäres Lymphödem entsteht, wenn das lymphatische System geschädigt ist oder die Lymphe nicht richtig ableiten kann. Ursachen sind unter anderem eine Krebsbehandlung, eine Infektion, eine Verletzung, eine Entzündung der Gliedmaße oder fehlende Bewegung der Gliedmaße.",
+            "Es gibt keine Heilung, aber der NHS sagt, die Beschwerden lassen sich meist durch Kompressionskleidung, gute Hautpflege, regelmäßige Bewegung und spezielle Massagetechniken kontrollieren, oft von einem spezialisierten Lymphödem-Dienst."
+          ],
+          "picture": "Ein verstopfter Abfluss auf dem Parkplatz. Weil das Wasser nirgendwohin kann, staut es sich, und die ganze Ecke läuft voll. Beim Lymphödem ist die Gliedmaße diese überflutete Ecke.",
+          "memoryAid": {
+            "title": "Ödem heißt Schwellung",
+            "text": "Ödem heißt Schwellung. Ein Lymphödem ist eine Schwellung, weil die Lymphabflüsse nicht mehr nachkommen."
+          },
+          "onTheCouch": "Eine Klientin, die während einer Krebsbehandlung Lymphknoten entfernt wurden oder ein Lymphödem hat, braucht einen spezialisierten Ansatz. Frag im Beratungsgespräch danach und stimme dich mit deiner Lehrerin ab, bevor du diesen Bereich behandelst.",
+          "simpler": "Ein Lymphödem ist eine langfristige Schwellung, wenn das lymphatische System nicht richtig abfließen kann, zum Beispiel nach einer Krebsbehandlung. Es braucht Fachbetreuung, einschließlich spezieller Massage."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m8-q2-1",
+          "prompt": "Was tun Lymphknoten?",
+          "options": [
+            "Sie pumpen Lymphe zum Herzen",
+            "Sie filtern Lymphe und helfen bei der Infektionsabwehr",
+            "Sie bilden rote Blutkörperchen",
+            "Sie nehmen Fett aus dem Darm auf"
+          ],
+          "answer": 1,
+          "explanation": "Sie filtern Lymphe und helfen bei der Infektionsabwehr: die Sicherheitskontrollen am Flughafen. Nichts pumpt Lymphe, und die Fettaufnahme ist Aufgabe der Chylusgefäße. Die Bildung roter Blutkörperchen gehört nicht zu den Aufgaben der Lymphknoten."
+        },
+        {
+          "id": "m8-q2-2",
+          "prompt": "Welches Organ wird manchmal „Filter des Blutes“ genannt?",
+          "options": [
+            "Die Milz",
+            "Ein Lymphknoten",
+            "Der Ductus thoracicus",
+            "Das Herz"
+          ],
+          "answer": 0,
+          "explanation": "Die Milz. Lymphknoten sind die Filter der Lymphe, und das ist die verlockende Fast-Antwort. Der Brustgang ist ein Abfluss, kein Filter, und das Herz ist eine Pumpe."
+        },
+        {
+          "id": "m8-q2-3",
+          "prompt": "Eine Klientin hat einen harten Knoten am Hals, der sich nicht verschieben lässt und seit drei Wochen da ist. Was tust du?",
+          "options": [
+            "Ihn massieren, damit er abfließt",
+            "Ihn ignorieren, Drüsen schwellen bei Erkältungen an",
+            "Die Stelle meiden und ihr raten, zur Hausärztin oder zum Hausarzt zu gehen",
+            "Wärme auf die Stelle auflegen"
+          ],
+          "answer": 2,
+          "explanation": "Die Stelle meiden und einen Arztbesuch empfehlen. Der NHS sagt, harte, festsitzende Knoten oder solche, die nach einer Woche nicht zurückgegangen sind, sollten untersucht werden. Massieren, Wärme oder Ignorieren umgehen die nötige Abklärung."
+        },
+        {
+          "id": "m8-q2-4",
+          "prompt": "Welcher dieser Faktoren kann ein sekundäres Lymphödem auslösen?",
+          "options": [
+            "Zu viel Wasser trinken",
+            "Krebsbehandlung",
+            "Eine Sportmassage",
+            "Fettes Essen"
+          ],
+          "answer": 1,
+          "explanation": "Die Krebsbehandlung gehört zu den Ursachen, die der NHS nennt, neben Infektion, Verletzung, Entzündung und fehlender Bewegung. Wasser, Massage und fettes Essen stehen nicht auf dieser Liste."
+        }
+      ]
+    }
+  ]
 }

@@ -1,3 +1,520 @@
 {
-  "lessons": []
+  "lessons": [
+    {
+      "id": "m5-l1-neck-shoulders-arms",
+      "title": "Nacken, Schultern und Arme",
+      "sections": [
+        {
+          "id": "m5-l1-map",
+          "heading": "Dein Körper ist eine Stadt",
+          "paragraphs": [
+            "Willkommen in der Muskelkarte. Stell dir den Körper als Stadt vor. Jeder Bereich (Nacken, Schultern, Arme, Rumpf, Hüften, Beine) ist ein Viertel, und die großen Muskeln sind seine Hauptstraßen. Lerne die Straßen Viertel für Viertel, und du findest dich bei jedem Problem zurecht.",
+            "Die gute Nachricht: Die meisten Muskelnamen sind eine Beschreibung, kein Passwort. Sie sagen dir die Form, die Größe, wo der Muskel liegt oder wie viele Ursprünge er hat. Knack den Code, und der Name erledigt die halbe Merkarbeit für dich.",
+            "Wir gehen von Kopf bis Fuß vor. Diese Lektion behandelt Nacken, Schultern und Arme."
+          ],
+          "picture": "Du bist Taxifahrerin mit der Ortskunde für den menschlichen Körper. Dein Fahrgast steigt ein und sagt: „Bizeps, bitte.“ Du gerätst nicht in Panik, denn du weißt, dass er im Armviertel liegt, auf der Vorderseite, so wie eine Berliner Taxifahrerin die Friedrichstraße im Schlaf findet.",
+          "memoryAid": {
+            "title": "Namen sind Hinweise",
+            "text": "Bi heißt zwei, tri heißt drei, quadri heißt vier. Maximus ist der größte, medius ist der mittlere. Rectus ist gerade, oblique ist schräg. Lies den Namen, finde den Muskel."
+          },
+          "onTheCouch": "Deine Notizen und deine Lehrerin werden diese Namen den ganzen Tag benutzen. „Verspannter linker oberer Trapezmuskel“ sagt einer anderen Therapeutin genau, wohin sie gehen soll. „Knoten in der Schulter“ würde das nie tun.",
+          "simpler": "Muskelnamen beschreiben meist den Muskel: seine Form, Größe, Lage oder die Anzahl seiner Ursprünge. Wir lernen die wichtigsten Muskeln Bereich für Bereich, angefangen beim Nacken."
+        },
+        {
+          "id": "m5-l1-scm",
+          "heading": "Kopfnicker (Sternocleidomastoideus, SCM): der neugierige Nachbar",
+          "paragraphs": [
+            "Lass dich vom Namen nicht erschrecken. Zerleg ihn in drei Teile: Sterno (das Brustbein, dein **Sternum**), cleido (das Schlüsselbein, deine **Klavikula**) und **mastoid** (der knöcherne Höcker direkt hinter und unter deinem Ohr, der **Warzenfortsatz**). Der Name ist die Route: Er beginnt am Brustbein und am Schlüsselbein und läuft hoch zum Warzenfortsatz. Alle nennen ihn den **SCM**.",
+            "Du hast einen auf jeder Seite. Ein SCM allein dreht den Kopf zur gegenüberliegenden Seite und neigt ihn. Beide zusammen beugen den Kopf nach vorn.",
+            "Erinnerst du dich an **kontralateral** aus Modul 1? Der SCM ist dein erster kontralateraler Muskel. Der linke dreht dein Gesicht nach rechts."
+          ],
+          "picture": "Dein neugieriger Nachbar hört über dem Zaun rechts ein Geräusch. Er dreht ruckartig den Kopf, um nachzusehen, und links an seinem Hals springt ein dickes Kabel hervor. Dieses Kabel ist der linke SCM, der die Drehung macht.",
+          "memoryAid": {
+            "title": "Gegenläufiges Kabel",
+            "text": "Sterno, cleido, mastoid: Brustbein, Schlüsselbein, hinter dem Ohr. Der SCM ist gegenläufig: Der linke schaut nach rechts."
+          },
+          "movements": {
+            "everyday": "Über die Schulter schauen, bevor du die Spur wechselst, oder den Kopf vom Kissen heben.",
+            "yoga": "Den Kopf im Dreieck oder im sitzenden Drehsitz drehen. Arbeit leistet der SCM auf der Seite, die der Drehung gegenüberliegt."
+          },
+          "onTheCouch": "So findest du ihn: Bitte deine Klientin, den Kopf von dir wegzudrehen, dann hebt sich der SCM auf deiner Seite wie ein Seil ab. Direkt darunter verläuft die Halsgefäßscheide, die die großen Arterien zum Kopf führt. Drück also nie tief in die Vorderseite des Halses.",
+          "simpler": "Der SCM ist ein Bandmuskel an jeder Seite des Halses. Er verläuft vom Brustbein und Schlüsselbein hoch zum Höcker hinter dem Ohr. Eine Seite dreht den Kopf zur gegenüberliegenden Seite. Beide zusammen beugen den Kopf nach vorn."
+        },
+        {
+          "id": "m5-l1-trapezius",
+          "heading": "Trapezmuskel: der Drachen auf deinem Rücken",
+          "paragraphs": [
+            "Der **Trapezmuskel** (Trapezius) ist ein großer, flacher Muskel, der den Nacken und den oberen Rücken bedeckt. Er beginnt am Schädel und an der Wirbelsäule und setzt am Schulterblatt und am Schlüsselbein an.",
+            "Er hat drei Hauptaufgaben für die Schulterblätter: sie anheben (das Schulterzucken), sie zusammenziehen und sie absenken. Außerdem neigt er den Kopf nach hinten.",
+            "Erinnerst du dich an das Schulterzucken aus Modul 1? Eine Bewegung in der Frontalebene, und der Trapezmuskel ist der Muskel, der sie ausführt."
+          ],
+          "picture": "Setz den linken und den rechten Trapezmuskel zusammen, und sie bilden auf deinem Rücken einen riesigen rautenförmigen Drachen. Die Spitze ist am Hinterkopf befestigt, die Flügel reichen bis zu den Schultern, und der Schwanz zeigt die Mitte deines Rückens hinunter.",
+          "memoryAid": {
+            "title": "Hoch, drücken, runter",
+            "text": "Der obere Trapez zieht hoch, der mittlere drückt zusammen, der untere zieht nach unten. Der Drachen hebt, klemmt und senkt."
+          },
+          "movements": {
+            "everyday": "Schulterzucken, Einkaufstaschen tragen und nach einem hohen Regal greifen.",
+            "yoga": "Die Schulterblätter in der Kobra-Pose zusammenziehen und sie nach oben drehen, wenn die Arme im Krieger 1 über den Kopf gehen."
+          },
+          "onTheCouch": "So findest du ihn: Leg deine Hände auf die Schulteroberkanten deiner Klientin und bitte sie, mit den Schultern zu zucken. Der obere Trapezmuskel wird unter deinen Fingern fest.",
+          "simpler": "Der Trapezmuskel ist ein großer, flacher Muskel am Nacken und oberen Rücken. Er hebt die Schulterblätter an (Schulterzucken), zieht sie zusammen und senkt sie ab. Außerdem neigt er den Kopf nach hinten."
+        },
+        {
+          "id": "m5-l1-deltoid",
+          "heading": "Deltamuskel: das Schulterpolster der 80er",
+          "paragraphs": [
+            "Der **Deltamuskel** (Deltoideus) ist der dicke Muskel, der die runde Form deiner Schulter macht. Er ist nach dem griechischen Buchstaben Delta (Δ) benannt, weil er wie ein Dreieck geformt ist.",
+            "Er ist der Hauptmuskel, um den Arm seitlich zu heben (**Abduktion**). Er hat einen vorderen, mittleren und hinteren Teil: Der vordere Teil hebt den Arm nach vorn (**Flexion**), der mittlere hebt ihn seitlich, und der hintere zieht ihn nach hinten (**Extension**)."
+          ],
+          "picture": "Ein dreieckiges Schulterpolster aus einem Power-Anzug der 1980er, direkt auf deine Schulter genäht. Nimm eine Power-Pose ein, Arme seitlich ausgestreckt: Das sind deine Deltamuskeln beim Heben.",
+          "memoryAid": {
+            "title": "Delta, Dreieck",
+            "text": "Delta ist ein Dreieck, also ist der Deltamuskel dein dreieckiges Schulterpolster. Vorn hebt nach vorn, Mitte hebt nach außen, hinten zieht nach hinten."
+          },
+          "movements": {
+            "everyday": "Einen Mantel anziehen, ein Kind hochheben oder nach einem Schrank greifen.",
+            "yoga": "Die Arme im Krieger 2 seitlich ausgestreckt halten. Der mittlere Teil muss dauernd arbeiten, um sie oben zu halten."
+          },
+          "onTheCouch": "So findest du ihn: Bitte deine Klientin, den Arm gegen einen leichten Widerstand deiner Hand seitlich zu heben. Du spürst, wie sich die Mitte des Deltamuskels anspannt.",
+          "simpler": "Der Deltamuskel ist der runde Muskel über der Schulter, dreieckig geformt. Er hebt den Arm seitlich. Sein vorderer Teil hebt den Arm nach vorn, sein hinterer zieht ihn nach hinten."
+        },
+        {
+          "id": "m5-l1-pecs-lats",
+          "heading": "Brustmuskel und breiter Rückenmuskel: umarmen und ziehen",
+          "paragraphs": [
+            "Der **große Brustmuskel** (Pectoralis major) ist der dicke, fächerförmige Muskel über der oberen Brust. Er zieht den Arm quer über die Körpervorderseite (**Adduktion**), dreht ihn nach innen und hilft, ihn nach vorn zu heben. Denk an eine dicke Umarmung.",
+            "Der **breite Rückenmuskel** (Latissimus dorsi) ist der breite, dreieckige Muskel am unteren Rücken. Er zieht den angehobenen Arm nach unten und nach hinten (Extension), führt ihn an den Körper heran und dreht ihn nach innen. Er ist ein Muskel für Klettern, Rudern und Schwimmen.",
+            "Der Brustmuskel arbeitet vorn, der breite Rückenmuskel hinten. Beide ziehen den Arm zum Körper hin."
+          ],
+          "picture": "Brustmuskel: Du begrüßt deine Oma am Flughafen mit einer riesigen Bärenumarmung. Breiter Rückenmuskel: Du ziehst dich an einer Kletterwand hoch und ziehst jede Hand nach unten zur Hüfte.",
+          "memoryAid": {
+            "title": "Brust umarmt, Rücken zieht",
+            "text": "Der Brustmuskel umarmt vorn. Der breite Rückenmuskel zieht hinten."
+          },
+          "movements": {
+            "everyday": "Brustmuskel: eine schwere Tür aufdrücken oder jemanden umarmen. Breiter Rückenmuskel: sich hochziehen oder einen Rasenmäher mit Seilzug anwerfen.",
+            "yoga": "Der Brustmuskel arbeitet, wenn du vom Plank zum tiefen Plank absinkst. Der breite Rückenmuskel wird länger, wenn die Arme im herabschauenden Hund über den Kopf gehen."
+          },
+          "onTheCouch": "Schwimmer, Ruderer und Kletterer verlangen viel von ihrem breiten Rückenmuskel. Wenn dir eine Klientin ihren Sport nennt, kannst du dir schon vorstellen, welche Straßen auf der Muskelkarte am stärksten befahren sind.",
+          "simpler": "Der Brustmuskel liegt auf der Brust. Er zieht den Arm quer über die Vorderseite des Körpers, wie bei einer Umarmung. Der breite Rückenmuskel liegt am unteren Rücken. Er zieht den Arm nach unten und hinten, wie beim Klettern oder Rudern."
+        },
+        {
+          "id": "m5-l1-biceps-triceps",
+          "heading": "Bizeps und Trizeps: die Kneipenpartner",
+          "paragraphs": [
+            "Der **Bizeps** (Biceps brachii) liegt auf der Vorderseite des Oberarms. Bi heißt zwei, weil er an zwei Punkten beginnt. Er beugt den Ellenbogen, und er dreht die Handfläche nach oben (**Supination**, die Suppenhaltung aus Modul 1).",
+            "Der **Trizeps** (Triceps brachii) liegt auf der Rückseite des Oberarms. Tri heißt drei: Er hat drei Köpfe, den langen, den seitlichen und den medialen. Er streckt den Ellenbogen. Der lange Kopf hilft außerdem, den Arm im Schultergelenk nach hinten zu bewegen.",
+            "Sie sind Partner auf gegenüberliegenden Seiten: Wenn der eine den Ellenbogen beugt, streckt ihn der andere."
+          ],
+          "picture": "In der Kneipe hebt dein Bizeps das Bier zum Mund (Ellenbogen beugt sich, Handfläche nach oben). Dein Trizeps schiebt das leere Glas zurück über die Theke für Nachschub (Ellenbogen streckt sich).",
+          "memoryAid": {
+            "title": "Heranholen, wegschieben",
+            "text": "Der Bizeps holt heran, der Trizeps schiebt weg. Zwei Köpfe vorn, drei hinten."
+          },
+          "movements": {
+            "everyday": "Bizeps: eine Einkaufstasche heben oder einen Schraubenzieher mit der Handfläche nach oben drehen. Trizeps: sich aus einem Sessel hochdrücken.",
+            "yoga": "Der Trizeps hält die Ellenbogen im Plank gerade und kontrolliert das Beugen beim Absinken zum tiefen Plank. Der Bizeps hilft, wenn du dich mit den Händen tiefer in die Vorbeuge ziehst."
+          },
+          "onTheCouch": "So findest du sie: Bitte deine Klientin, den Ellenbogen gegen deine Hand zu beugen, dann springt der Bizeps hervor. Bitte sie, deine Hand wegzuschieben, indem sie den Arm streckt, dann übernimmt der Trizeps.",
+          "simpler": "Der Bizeps liegt auf der Vorderseite des Oberarms. Er beugt den Ellenbogen und dreht die Handfläche nach oben. Der Trizeps liegt auf der Rückseite des Oberarms. Er streckt den Ellenbogen. Sie arbeiten als gegenüberliegende Partner."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m5-q1-1",
+          "prompt": "Der linke Kopfnicker (SCM) zieht sich allein zusammen. In welche Richtung dreht sich das Gesicht?",
+          "options": [
+            "Nach links",
+            "Nach rechts",
+            "Gerade nach unten",
+            "Gerade nach oben"
+          ],
+          "answer": 1,
+          "explanation": "Nach rechts. Ein SCM dreht den Kopf zur gegenüberliegenden Seite: das gegenläufige Kabel. Gerade nach unten braucht beide SCM zusammen, und den Kopf nach oben und hinten zu neigen ist Aufgabe des Trapezmuskels."
+        },
+        {
+          "id": "m5-q1-2",
+          "prompt": "Welcher Muskel hebt beim Schulterzucken die Schulterblätter an?",
+          "options": [
+            "Deltamuskel",
+            "Breiter Rückenmuskel",
+            "Trapezmuskel",
+            "Großer Brustmuskel"
+          ],
+          "answer": 2,
+          "explanation": "Der Trapezmuskel: Der Drachen hebt. Der Deltamuskel bewegt den Arm, nicht das Schulterblatt. Der breite Rückenmuskel zieht den Arm nach unten und hinten, und der Brustmuskel zieht ihn quer über die Vorderseite, also macht keiner von beiden ein Schulterzucken."
+        },
+        {
+          "id": "m5-q1-3",
+          "prompt": "Welcher Muskel ist nach einem dreieckigen griechischen Buchstaben benannt?",
+          "options": [
+            "Deltamuskel",
+            "Trapezmuskel",
+            "Trizeps",
+            "Bizeps"
+          ],
+          "answer": 0,
+          "explanation": "Der Deltamuskel, nach dem Delta (Δ). Der Trizeps klingt wegen der drei verlockend, aber tri heißt drei Köpfe, nicht drei Seiten. Der Bizeps hat zwei Ursprünge, und der Trapezmuskel ist der Drachen."
+        },
+        {
+          "id": "m5-q1-4",
+          "prompt": "Welcher Muskel beugt den Ellenbogen und dreht die Handfläche nach oben?",
+          "options": [
+            "Trizeps",
+            "Deltamuskel",
+            "Breiter Rückenmuskel",
+            "Bizeps"
+          ],
+          "answer": 3,
+          "explanation": "Der Bizeps, der das Bier hebt. Der Trizeps macht das Gegenteil und streckt den Ellenbogen. Deltamuskel und breiter Rückenmuskel bewegen den Arm im Schultergelenk, nicht im Ellenbogen."
+        },
+        {
+          "id": "m5-q1-5",
+          "prompt": "Eine Klientin klettert leidenschaftlich gern. Welcher Rückenmuskel, der ‚Zieh‘-Muskel, wird bei ihr vermutlich stark arbeiten?",
+          "options": [
+            "Großer Brustmuskel",
+            "Breiter Rückenmuskel",
+            "Kopfnicker (SCM)",
+            "Deltamuskel"
+          ],
+          "answer": 1,
+          "explanation": "Der breite Rückenmuskel: Er zieht. Er zieht den angehobenen Arm nach unten und hinten, genau das braucht das Klettern. Der Brustmuskel ist der Umarmungsmuskel vorn, der SCM dreht den Kopf, und der Deltamuskel hebt vor allem den Arm."
+        }
+      ]
+    },
+    {
+      "id": "m5-l2-trunk",
+      "title": "Der Rumpf: dein eingebautes Korsett",
+      "sections": [
+        {
+          "id": "m5-l2-rectus",
+          "heading": "Gerader Bauchmuskel: das Sixpack",
+          "paragraphs": [
+            "**Rectus** heißt gerade, und abdominis heißt, dass er im Bauch liegt. Also: der gerade Bauchmuskel. Er verläuft gerade über die Vorderseite des Bauches, vom Schambein bis hoch zum Brustbein und zu den Rippen.",
+            "Er ist durch Bänder aus zähem Gewebe, die **Zwischensehnen** heißen, in Blöcke geteilt. Wenn die Blöcke wachsen, entsteht das berühmte Sixpack.",
+            "Seine Aufgabe ist es, den Rumpf nach vorn zu krümmen, wie beim Sit-up. Das ist die Flexion der Wirbelsäule."
+          ],
+          "picture": "Ein Schokoriegel, der mitten über den Bauch geklebt ist, mit allen Stücken. Jeder Sit-up knickt den Riegel zu einer Kurve.",
+          "memoryAid": {
+            "title": "Rectus ist gerade",
+            "text": "Rectus ist gerade, wie ein Lineal, genau in der Mitte entlang. Krümm dich, setz dich auf, Sixpack."
+          },
+          "movements": {
+            "everyday": "Im Bett aufsetzen oder sich in der Badewanne nach vorn beugen, um die Zehen zu erreichen.",
+            "yoga": "Arbeitet in der Bootspose und im Plank, um den Rumpf zu stabilisieren. Er wird in der Kobra-Pose länger."
+          },
+          "onTheCouch": "Du siehst „Musculus rectus abdominis“ in Trainingsplänen und Physio-Berichten. Jetzt weißt du, dass es einfach der gerade Bauchmuskel ist, der das Sit-up macht.",
+          "simpler": "Der gerade Bauchmuskel ist ein langer, gerader Muskel an der Bauchvorderseite. Bänder aus Gewebe teilen ihn in Blöcke, die das Sixpack ausmachen. Er krümmt den Rumpf nach vorn, wie beim Sit-up."
+        },
+        {
+          "id": "m5-l2-obliques",
+          "heading": "Äußere und innere schräge Bauchmuskeln: Hände in den Taschen",
+          "paragraphs": [
+            "Oblique heißt schräg. Die **schrägen Bauchmuskeln** (Obliques) liegen an den Seiten des Bauches, und ihre Fasern verlaufen diagonal.",
+            "Der **äußere schräge Bauchmuskel** liegt oben. Seine Fasern verlaufen nach unten und nach innen, in dieselbe Richtung wie deine Finger, wenn du die Hände in die vorderen Hosentaschen schiebst. Der **innere schräge Bauchmuskel** liegt darunter, seine Fasern verlaufen rechtwinklig zu den äußeren, nach oben und nach innen.",
+            "Zusammen drehen sie den Rumpf und beugen ihn zur Seite."
+          ],
+          "picture": "Ein cooler Typ lehnt an der Wand, die Hände in den vorderen Taschen, die Finger nach unten und innen. Diese Finger zeichnen den Verlauf der äußeren schrägen Bauchmuskeln nach.",
+          "memoryAid": {
+            "title": "Hände in den Taschen",
+            "text": "Äußere schräge Bauchmuskeln: Hände in den Taschen, Finger nach unten und innen. Die inneren kreuzen sie im rechten Winkel. Schräge Bauchmuskeln drehen und beugen seitlich."
+          },
+          "movements": {
+            "everyday": "Sich drehen, um den Sicherheitsgurt zu greifen, oder sich zur Seite beugen, um eine Tasche am Boden aufzuheben.",
+            "yoga": "Den Rumpf im sitzenden Drehsitz drehen und den Körper im seitlichen Plank halten."
+          },
+          "onTheCouch": "Wenn sich eine Klientin dreht oder seitlich beugt, um etwas zu erreichen, leisten die schrägen Bauchmuskeln die Arbeit. Wenn sie sagt, das Drehen tut weh, gehören die schrägen Bauchmuskeln zu den Straßen auf deiner Karte, die du bedenken solltest, zusammen mit den Rückenmuskeln.",
+          "simpler": "Die schrägen Bauchmuskeln liegen an den Seiten des Bauches, mit Fasern in einem Winkel. Die äußere Schicht verläuft nach unten und innen, wie Hände, die in die Taschen rutschen. Die innere Schicht kreuzt sie. Sie drehen den Rumpf und beugen ihn seitlich."
+        },
+        {
+          "id": "m5-l2-transversus",
+          "heading": "Quere Bauchmuskel: der Gürtel",
+          "paragraphs": [
+            "Der tiefste der Bauchmuskeln. Erinnerst du dich an die Transversalebene aus Modul 1, die quer schneidet? Der **quere Bauchmuskel** (Transversus abdominis) verläuft ebenfalls quer, er legt sich wie die Vorderseite eines Gürtels um den Bauch.",
+            "Seine Aufgabe ist es, den Bauch zusammenzudrücken. Er arbeitet stark, wann immer du kräftig ausatmest, etwa bei einem heftigen Husten."
+          ],
+          "picture": "Eine viktorianische Dame, die in ein Korsett geschnürt wird. Jeder Zug an den Schnüren ist der quere Bauchmuskel, der den Bauch einzieht.",
+          "memoryAid": {
+            "title": "Transversal geht quer",
+            "text": "Transversal geht quer, wie ein Gürtel. Tiefste Schicht, starkes Zusammendrücken."
+          },
+          "movements": {
+            "everyday": "Husten, herzhaft lachen oder einen Luftballon aufblasen.",
+            "yoga": "Den Bauch einziehen, wenn du kräftig ausatmest, in jeder Pose."
+          },
+          "onTheCouch": "Er liegt zu tief, um ihn direkt zu massieren, aber Trainerinnen und Klienten sprechen ständig davon, als Teil der „Körpermitte“. Jetzt weißt du, dass er der gürtelartige Muskel ist, der den Bauch zusammendrückt.",
+          "simpler": "Der quere Bauchmuskel ist der tiefste Bauchmuskel. Seine Fasern verlaufen quer um den Körper wie ein Gürtel. Er drückt den Bauch zusammen, zum Beispiel wenn du heftig hustest."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m5-q2-1",
+          "prompt": "Welcher Muskel krümmt den Rumpf beim Sit-up nach vorn?",
+          "options": [
+            "Äußerer schräger Bauchmuskel",
+            "Quere Bauchmuskel",
+            "Gerader Bauchmuskel",
+            "Breiter Rückenmuskel"
+          ],
+          "answer": 2,
+          "explanation": "Der gerade Bauchmuskel, das gerade Sixpack. Die schrägen Bauchmuskeln drehen und beugen vor allem seitlich, der quere Bauchmuskel drückt wie ein Gürtel zusammen, und der breite Rückenmuskel liegt am Rücken und bewegt den Arm."
+        },
+        {
+          "id": "m5-q2-2",
+          "prompt": "In welche Richtung verlaufen die Fasern des äußeren schrägen Bauchmuskels?",
+          "options": [
+            "Nach unten und innen, wie Hände, die in die vorderen Taschen rutschen",
+            "Gerade auf und ab",
+            "Gerade quer, wie ein Gürtel",
+            "Nach oben und außen, zu den Achselhöhlen"
+          ],
+          "answer": 0,
+          "explanation": "Nach unten und innen: Hände in den Taschen. Gerade auf und ab ist der gerade Bauchmuskel, und gerade quer wie ein Gürtel ist der quere Bauchmuskel. Nach oben und außen ist für keinen Bauchmuskel hier die richtige Richtung."
+        },
+        {
+          "id": "m5-q2-3",
+          "prompt": "Welcher Bauchmuskel ist der tiefste und drückt den Bauch wie ein Gürtel zusammen?",
+          "options": [
+            "Gerader Bauchmuskel",
+            "Innerer schräger Bauchmuskel",
+            "Äußerer schräger Bauchmuskel",
+            "Quere Bauchmuskel"
+          ],
+          "answer": 3,
+          "explanation": "Der quere Bauchmuskel: Transversal geht quer, wie ein Gürtel. Der gerade Bauchmuskel liegt vorn an der Oberfläche. Die schrägen Bauchmuskeln liegen geschichtet an den Seiten, mit diagonalen Fasern."
+        }
+      ]
+    },
+    {
+      "id": "m5-l3-hips-thighs",
+      "title": "Hüften und Oberschenkel",
+      "sections": [
+        {
+          "id": "m5-l3-iliopsoas",
+          "heading": "Iliopsoas: der Knieheber",
+          "paragraphs": [
+            "Der **Iliopsoas** besteht aus zwei Muskeln, die sich eine Sehne teilen: dem **großen Lendenmuskel** (Psoas major) und dem **Darmbeinmuskel** (Iliacus). Der Psoas beginnt an der unteren Wirbelsäule, der Iliacus an der Innenseite des Beckens, und beide setzen am oberen Ende des **Oberschenkelknochens** an, an einem Höcker namens **kleiner Rollhügel** (Trochanter minor).",
+            "Er ist der wichtigste Hüftbeuger: Er hebt den Oberschenkel nach vorn und zieht das Knie hoch."
+          ],
+          "picture": "Ein Spielzeugsoldat, der an einem Palast vorbeimarschiert, die Knie hoch, eins, zwei, eins, zwei. Jeder Kniehub ist der Iliopsoas. Und unser Lemur aus Modul 1 sitzt immer noch auf deinen Oberschenkelknochen und wird holprig durchgeschüttelt.",
+          "memoryAid": {
+            "title": "Knie hoch",
+            "text": "Der Iliopsoas ist der Marschmuskel: Er hebt das Knie. Marsch, Soldat, marsch."
+          },
+          "movements": {
+            "everyday": "Treppen steigen, marschieren und das Bein ins Auto heben.",
+            "yoga": "Die Beine in der Bootspose hochhalten. Am hinteren Bein des Kriegers 1 oder im tiefen Ausfallschritt wird er länger."
+          },
+          "onTheCouch": "Er liegt tief im Bauch und im Becken, also ist es kein Muskel, in den du einfach drückst. Deine Lehrerin zeigt dir, ob und wie du nahe daran arbeiten kannst. Im Moment merk dir: Wenn eine Klientin „Hüftbeuger“ sagt, meint sie meist den Iliopsoas.",
+          "simpler": "Der Iliopsoas ist der wichtigste Hüftbeuger. Er besteht aus zwei Muskeln, dem großen Lendenmuskel und dem Darmbeinmuskel, die sich verbinden und am oberen Oberschenkelknochen ansetzen. Er hebt das Knie nach oben und vorn."
+        },
+        {
+          "id": "m5-l3-glutes",
+          "heading": "Großer und mittlerer Gesäßmuskel: der Hintern und die Wasserwaage",
+          "paragraphs": [
+            "Maximus heißt größter. Der **große Gesäßmuskel** (Gluteus maximus) ist der größte der Gesäßmuskeln, und er bewegt den Oberschenkel nach hinten (Hüftextension), wie der Ausholschwung, bevor du einen Ball trittst.",
+            "Medius heißt mittlerer. Der **mittlere Gesäßmuskel** (Gluteus medius) liegt tiefer, an der Seite der Hüfte. Er ist der Hauptmuskel, der das Bein seitlich nach außen bewegt (Hüftabduktion).",
+            "Der mittlere Gesäßmuskel hat eine zweite, sehr wichtige Aufgabe: Wenn du auf einem Bein stehst, verhindert er, dass das Becken auf der anderen Seite absinkt. Jeder Schritt ist ein Moment auf einem Bein, deshalb arbeitet er immer, wenn du gehst oder läufst."
+          ],
+          "picture": "Großer Gesäßmuskel: der große Motor in der Gesäßtasche, der dein Bein nach hinten schwingt, um einen Ball zu treten. Mittlerer Gesäßmuskel: ein Kellner, der auf einem Bein steht und ein Tablett mit Getränken auf der Hüfte trägt. Schaltet der mittlere Gesäßmuskel ab, kippt das Tablett, und die Getränke laufen überall hin.",
+          "memoryAid": {
+            "title": "Maximus und Medius",
+            "text": "Maximus ist der größte, der große Kicker. Medius ist der mittlere, die Wasserwaage, die deine Hüften waagerecht hält."
+          },
+          "movements": {
+            "everyday": "Maximus: vom Stuhl aufstehen und Treppen steigen. Medius: jeder Schritt, den du machst, und auf einem Bein stehen, um eine Socke anzuziehen.",
+            "yoga": "Maximus hebt die Hüften in der Brücke und arbeitet im Stuhl. Medius hält das Becken auf dem Standbein im Baum waagerecht."
+          },
+          "onTheCouch": "Ein einfacher Test, den du bei Physiotherapeutinnen siehst: Bitte die Klientin, auf einem Bein zu stehen. Bleibt das Becken waagerecht, macht der mittlere Gesäßmuskel seine Arbeit. Sinkt die andere Seite ab, notiere es und sag es deiner Lehrerin.",
+          "simpler": "Der große Gesäßmuskel ist der größte Gesäßmuskel und bewegt den Oberschenkel nach hinten. Der mittlere Gesäßmuskel liegt an der Seite der Hüfte. Er bewegt das Bein seitlich nach außen und hält das Becken waagerecht, wenn du auf einem Bein stehst."
+        },
+        {
+          "id": "m5-l3-quads",
+          "heading": "Quadrizeps: das Vierer-Team",
+          "paragraphs": [
+            "Quad heißt vier. Der **Quadrizeps** ist ein Team aus vier Muskeln an der Vorderseite des Oberschenkels: **gerader Schenkelmuskel** (Rectus femoris), **äußerer breiter Schenkelmuskel** (Vastus lateralis), **innerer breiter Schenkelmuskel** (Vastus medialis) und **mittlerer breiter Schenkelmuskel** (Vastus intermedius).",
+            "Ihre gemeinsame Aufgabe ist es, das Knie zu strecken (Extension). Der gerade Schenkelmuskel hilft außerdem, das Knie im Hüftgelenk anzuheben.",
+            "Der Vastus lateralis liegt außen, der Vastus medialis innen, der Rectus femoris oben in der Mitte, und der Vastus intermedius versteckt sich unter dem Rectus femoris."
+          ],
+          "picture": "Vier Kumpels in einem Tauziehen-Team, die alle am selben Seil ziehen, um dein Knie zu strecken und einen Fußball zu schießen. Drei stehen vorn, und einer (intermedius) versteckt sich darunter und zieht trotzdem weiter.",
+          "memoryAid": {
+            "title": "Positionen im Team",
+            "text": "Lateralis außen, medialis innen, rectus gerade in der Mitte oben, intermedius in der Mitte darunter. Vier Kumpels, ein Schuss."
+          },
+          "movements": {
+            "everyday": "Aufstehen, die Treppe hinuntergehen und einen Ball treten.",
+            "yoga": "Die Knie gebeugt im Stuhl halten und das vordere Knie im Krieger 1 und Krieger 2 kontrollieren."
+          },
+          "onTheCouch": "So findest du sie: Bitte deine Klientin, in Rückenlage den Oberschenkel anzuspannen, als würde sie die Kniekehle in die Liege drücken. Du spürst, wie das ganze Quadrizeps-Team fest wird.",
+          "simpler": "Der Quadrizeps besteht aus vier Muskeln an der Vorderseite des Oberschenkels. Zusammen strecken sie das Knie. Der gerade Schenkelmuskel liegt oben in der Mitte. Der äußere breite liegt außen, der innere breite innen und der mittlere breite darunter."
+        },
+        {
+          "id": "m5-l3-hamstrings",
+          "heading": "Beinbeuger (Hamstrings): die Gegenspieler des Quadrizeps",
+          "paragraphs": [
+            "Drei Muskeln an der Rückseite des Oberschenkels: der **Bizeps femoris** außen (lateral) sowie der **Semitendinosus** und der **Semimembranosus** innen (medial).",
+            "Sie beugen das Knie (Flexion) und bewegen den Oberschenkel nach hinten (Hüftextension). Der kurze Kopf des Bizeps femoris überquert nur das Knie, nicht die Hüfte.",
+            "Sie sind die Gegenspieler des Quadrizeps auf der gegenüberliegenden Seite: Der Quadrizeps streckt das Knie, die **Beinbeuger** beugen es. Zerrungen der Beinbeuger sind in Sportarten mit viel Sprinten, Anfahren und Abbremsen häufig, etwa beim Fußball und beim Basketball."
+          ],
+          "picture": "Zwei Doppelhaushälften auf der Innenseite der Straße (die beiden Semis) und ein freistehendes Haus auf der Außenseite (Bizeps femoris). Alle drei haben Gummiseile, die an deinem Knie befestigt sind und deine Ferse Richtung Hintern ziehen.",
+          "memoryAid": {
+            "title": "Zwei Semis innen",
+            "text": "Zwei Semis innen, Bizeps femoris außen. Quadrizeps streckt, Beinbeuger beugt."
+          },
+          "movements": {
+            "everyday": "Sich nach vorn beugen, um etwas aufzuheben, sowie Gehen und Laufen.",
+            "yoga": "Werden in der Vorbeuge und im herabschauenden Hund länger. Arbeiten, um die Hüften in der Brücke zu heben."
+          },
+          "onTheCouch": "Frag einen Fußballer nach seinen Beinbeugern, denn Zerrungen sind in seinem Sport häufig. Bei einer Klientin in Bauchlage bitte sie, das Knie sanft gegen deine Hand zu beugen, dann spürst du die Beinbeuger fester werden.",
+          "simpler": "Die Beinbeuger sind drei Muskeln an der Rückseite des Oberschenkels. Zwei (Semitendinosus und Semimembranosus) liegen innen und einer (Bizeps femoris) außen. Sie beugen das Knie und bewegen den Oberschenkel nach hinten."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m5-q3-1",
+          "prompt": "Welcher Muskel hebt den Oberschenkel an der Hüfte nach vorn?",
+          "options": [
+            "Großer Gesäßmuskel",
+            "Iliopsoas",
+            "Beinbeuger",
+            "Mittlerer Gesäßmuskel"
+          ],
+          "answer": 1,
+          "explanation": "Der Iliopsoas, der marschierende Soldat. Der große Gesäßmuskel und die Beinbeuger machen das Gegenteil und bewegen den Oberschenkel nach hinten. Der mittlere Gesäßmuskel bewegt das Bein seitlich nach außen."
+        },
+        {
+          "id": "m5-q3-2",
+          "prompt": "Eine Klientin steht auf dem rechten Bein, und ihre linke Hüfte sinkt ab. Welcher Muskel macht seine Arbeit nicht?",
+          "options": [
+            "Rechter mittlerer Gesäßmuskel",
+            "Linker großer Gesäßmuskel",
+            "Rechter gerader Schenkelmuskel",
+            "Linker Iliopsoas"
+          ],
+          "answer": 0,
+          "explanation": "Der rechte mittlere Gesäßmuskel, der Kellner auf dem Standbein. Er hält das Becken von der Standseite aus waagerecht, also schau beim Absinken der linken Seite auf den rechten mittleren Gesäßmuskel. Der große Gesäßmuskel bewegt den Oberschenkel nach hinten, der gerade Schenkelmuskel streckt das Knie, und der Iliopsoas hebt das Knie."
+        },
+        {
+          "id": "m5-q3-3",
+          "prompt": "Welcher Quadrizeps-Muskel versteckt sich unter dem geraden Schenkelmuskel?",
+          "options": [
+            "Äußerer breiter Schenkelmuskel",
+            "Innerer breiter Schenkelmuskel",
+            "Bizeps femoris",
+            "Mittlerer breiter Schenkelmuskel"
+          ],
+          "answer": 3,
+          "explanation": "Der Vastus intermedius, das Teammitglied, das sich darunter versteckt. Der Lateralis liegt außen und der Medialis innen. Der Bizeps femoris gehört gar nicht zum Quadrizeps-Team: Er ist ein Beinbeuger an der Rückseite des Oberschenkels."
+        },
+        {
+          "id": "m5-q3-4",
+          "prompt": "Welche Muskelgruppe an der Rückseite des Oberschenkels beugt das Knie?",
+          "options": [
+            "Quadrizeps",
+            "Zwillingswadenmuskel",
+            "Beinbeuger",
+            "Iliopsoas"
+          ],
+          "answer": 2,
+          "explanation": "Die Beinbeuger. Der Quadrizeps ist ihr Gegenspieler an der Vorderseite und streckt das Knie. Der Zwillingswadenmuskel hilft ebenfalls beim Beugen des Knies, liegt aber an der Wade, nicht am Oberschenkel. Der Iliopsoas hebt den Oberschenkel an der Hüfte."
+        },
+        {
+          "id": "m5-q3-5",
+          "prompt": "Welcher Beinbeuger liegt außen (lateral) am Oberschenkel?",
+          "options": [
+            "Semitendinosus",
+            "Bizeps femoris",
+            "Semimembranosus",
+            "Gerader Schenkelmuskel"
+          ],
+          "answer": 1,
+          "explanation": "Der Bizeps femoris, das freistehende Haus auf der Außenseite. Die beiden Semis liegen innen. Der gerade Schenkelmuskel ist ein Quadrizeps-Muskel an der Vorderseite des Oberschenkels."
+        }
+      ]
+    },
+    {
+      "id": "m5-l4-lower-leg",
+      "title": "Der Unterschenkel",
+      "sections": [
+        {
+          "id": "m5-l4-tibialis",
+          "heading": "Vorderer Schienbeinmuskel: der Zehenheber",
+          "paragraphs": [
+            "Der **vordere Schienbeinmuskel** (Tibialis anterior) liegt an der Vorderseite des Unterschenkels, an der Außenseite des **Schienbeins** (Tibia). Anterior heißt vorn, der Name sagt dir also, wo er liegt.",
+            "Er ist der wichtigste Muskel, der den Fuß zum Schienbein hebt (**Dorsalextension**). Außerdem dreht er die Fußsohle nach innen (**Inversion**)."
+          ],
+          "picture": "Du stehst in einer quälend langsamen Schlange und tippst ungeduldig mit dem Fuß: Zehen hoch, Zehen runter, Zehen hoch. Jedes „Zehen hoch“ ist der vordere Schienbeinmuskel.",
+          "memoryAid": {
+            "title": "Zehen-Trommler",
+            "text": "Der vordere Schienbeinmuskel sitzt an der Vorderseite des Schienbeins und zieht den Fußrücken hoch, wie wenn du in der Schlange mit den Zehen trommelst."
+          },
+          "movements": {
+            "everyday": "Die Zehen heben, um eine Bordsteinkante zu überwinden, und den Fuß nach jedem Fersenaufsatz sanft absenken.",
+            "yoga": "Die Zehen zu den Schienbeinen ziehen in der Stab-Pose, und kleine Korrekturen am Knöchel im Baum."
+          },
+          "onTheCouch": "So findest du ihn: Bitte die Klientin in Rückenlage, die Zehen gegen deine Hand zur Nase hin hochzuziehen. Der vordere Schienbeinmuskel wird an der Außenseite des Schienbeins fest.",
+          "simpler": "Der vordere Schienbeinmuskel liegt an der Vorderseite des Unterschenkels, neben dem Schienbein. Er hebt den Fuß zum Schienbein hin und dreht die Sohle nach innen."
+        },
+        {
+          "id": "m5-l4-calf",
+          "heading": "Zwillingswadenmuskel und Schollenmuskel: das Wadenteam",
+          "paragraphs": [
+            "Der Name Gastrocnemius stammt von griechischen Wörtern für „Bauch des Beins“. Er ist der kräftige Muskel, der die Form der Wade macht. Er hat zwei Köpfe, einen inneren und einen äußeren, die am Oberschenkelknochen beginnen. Weil er über dem Knie beginnt, überquert er das Knie und hilft, es zu beugen.",
+            "Der **Schollenmuskel** (Soleus) ist breit und flach und liegt tief unter dem **Zwillingswadenmuskel**. Er beginnt unterhalb des Knies, am Schienbein und am Wadenbein.",
+            "Beide verbinden sich mit der **Achillessehne** (auch **Fersensehne** genannt), die am Fersenbein ansetzt. Zusammen strecken sie den Fuß nach unten (**Plantarflexion**), etwa beim Springen oder wenn du auf den Zehenspitzen stehst."
+          ],
+          "picture": "Der Zwillingswadenmuskel ist eine dicke Hähnchenkeule, die an der Rückseite deines Beins zu sehen ist. Der Schollenmuskel ist der flache Teller, auf dem sie liegt. Beide münden in ein Seil, die Achillessehne, die deine Ferse hochzieht, damit du das oberste Regal erreichst.",
+          "memoryAid": {
+            "title": "Bauch zu sehen, Schollenmuskel darunter",
+            "text": "Gastrocnemius heißt Bauch des Beins: die Wölbung, die man sieht. Soleus ist nach der Seezunge (lateinisch solea) benannt, einem flachen Fisch, und liegt flach darunter. Beide ziehen an der Achillessehne, um die Zehen zu strecken."
+          },
+          "movements": {
+            "everyday": "Auf den Zehenspitzen stehen, sich beim Gehen abstoßen und springen.",
+            "yoga": "Werden im herabschauenden Hund länger, wenn die Fersen zum Boden streben. Arbeiten, wenn du dich auf die Fußballen hebst."
+          },
+          "onTheCouch": "So findest du sie: Bitte die Klientin in Bauchlage, den Fußballen gegen deine Hand zu drücken, als würde sie auf ein Autopedal treten. Die Wade spannt sich an, und du kannst sie bis in die Achillessehne verfolgen.",
+          "simpler": "Die Wade hat zwei Hauptmuskeln. Der Zwillingswadenmuskel liegt an der Oberfläche und überquert das Knie. Der Schollenmuskel ist flach und liegt darunter. Beide setzen über die Achillessehne an der Ferse an und strecken den Fuß nach unten."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m5-q4-1",
+          "prompt": "Welcher Muskel hebt den Fuß zum Schienbein hin?",
+          "options": [
+            "Schollenmuskel",
+            "Zwillingswadenmuskel",
+            "Vorderer Schienbeinmuskel",
+            "Bizeps femoris"
+          ],
+          "answer": 2,
+          "explanation": "Der vordere Schienbeinmuskel, der Zehen-Trommler an der Vorderseite des Schienbeins. Schollenmuskel und Zwillingswadenmuskel machen das Gegenteil und strecken den Fuß nach unten. Der Bizeps femoris ist ein Beinbeuger im Oberschenkel."
+        },
+        {
+          "id": "m5-q4-2",
+          "prompt": "Welcher Wadenmuskel überquert sowohl das Knie als auch das Sprunggelenk?",
+          "options": [
+            "Zwillingswadenmuskel",
+            "Schollenmuskel",
+            "Vorderer Schienbeinmuskel",
+            "Sowohl Schollenmuskel als auch vorderer Schienbeinmuskel"
+          ],
+          "answer": 0,
+          "explanation": "Der Zwillingswadenmuskel, weil seine beiden Köpfe am Oberschenkelknochen über dem Knie beginnen. Der Schollenmuskel beginnt unterhalb des Knies am Schienbein und Wadenbein, er arbeitet also nur im Sprunggelenk. Der vordere Schienbeinmuskel liegt an der Vorderseite des Schienbeins, nicht in der Wade."
+        },
+        {
+          "id": "m5-q4-3",
+          "prompt": "Der Zwillingswadenmuskel und der Schollenmuskel verbinden sich mit welcher Sehne?",
+          "options": [
+            "Patellarsehne",
+            "Achillessehne (Fersensehne)",
+            "Beinbeugersehne",
+            "Bizepssehne"
+          ],
+          "answer": 1,
+          "explanation": "Die Achillessehne, auch Fersensehne genannt, die am Fersenbein (Calcaneus) ansetzt. Die Patellarsehne liegt an der Vorderseite des Knies, die Beinbeugersehnen liegen hinter dem Knie, und die Bizepssehne sitzt am Ellenbogen."
+        }
+      ]
+    }
+  ]
 }

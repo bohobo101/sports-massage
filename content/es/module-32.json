@@ -1,3 +1,489 @@
 {
-  "lessons": []
+  "lessons": [
+    {
+      "id": "m32-l1-side-posture",
+      "title": "La postura de perfil: espalda hueca, plana y sway back",
+      "sections": [
+        {
+          "id": "m32-l1-what",
+          "heading": "Qué es un tipo de postura y qué no es",
+          "paragraphs": [
+            "Pon a tu cliente de perfil y la columna debería dibujar curvas suaves: hacia dentro en el cuello, hacia fuera en la parte alta de la espalda y hacia dentro en la zona lumbar. Un **tipo de postura** es el nombre de una forma habitual en que esas curvas se apartan de lo usual cuando alguien está de pie y relajado.",
+            "Los cuatro tipos de perfil son **lordótico** (tu curso lo llama espalda hueca), **cifótico**, **espalda plana** y **sway back**. Describen el hábito y el equilibrio muscular. Son distintos de los problemas estructurales, en los que son los propios huesos los que tienen otra forma.",
+            "Una curva no es un defecto en sí misma. Una curva lumbar de 40 a 60 grados es lo típico, y la mayoría de las personas con una curva más marcada no tiene síntomas ni necesita tratamiento."
+          ],
+          "picture": "Cuatro personas esperando en una parada de autobús, vistas de lado: una saca el trasero, otra se encorva sobre el móvil, otra está planchada y lisa, y otra se apoya con las caderas en una barra invisible.",
+          "memoryAid": {
+            "title": "Primero nombra la forma",
+            "text": "Mira la curva, luego la pelvis y después pregunta cómo se siente tu cliente. La forma sola nunca es el diagnóstico."
+          },
+          "onTheCouch": "Observa a tu cliente de lado, de pie y relajado, y anota lo que ves con palabras sencillas. Trata la postura como una pista más junto a su historia y su movimiento.",
+          "simpler": "Las personas se colocan de pie con formas distintas. Cuatro formas habituales de perfil tienen nombre. Una forma puede sugerir qué músculos están cortos o largos, pero no demuestra qué causa el dolor."
+        },
+        {
+          "id": "m32-l1-three",
+          "heading": "Cómo distinguir hueca, plana y sway back",
+          "paragraphs": [
+            "**Espalda hueca (lordótica):** la curva lumbar es más profunda y la pelvis se inclina hacia delante, como un cuenco que derrama agua por delante. Los flexores de la cadera y la zona lumbar tienden a estar cortos. Los abdominales, el glúteo mayor y los isquiotibiales tienden a estar alargados.",
+            "**Espalda plana:** la curva lumbar está aplanada, y también la parte baja de la zona alta de la espalda. La pelvis está nivelada o se inclina hacia delante menos de lo habitual. Los isquiotibiales y el glúteo mayor tienden a estar cortos, y los flexores de la cadera, alargados.",
+            "**Sway back:** toda la pelvis se desliza hacia delante mientras la parte superior del cuerpo se va hacia atrás. La parte redondeada de la zona alta de la espalda es más larga y baja hasta lo alto de la zona lumbar.",
+            "Una advertencia sobre las palabras. Algunas webs de salud usan «swayback» como otro nombre de una curva lumbar profunda. En la valoración postural, el sway back es un tipo propio. Si alguien te lo menciona, pregunta a cuál se refiere."
+          ],
+          "picture": "Un cuenco de agua como pelvis. La espalda hueca lo derrama por delante, la espalda plana lo mantiene nivelado y el sway back lleva todo el cuenco hacia delante.",
+          "memoryAid": {
+            "title": "Inclina, aplana, desliza",
+            "text": "La espalda hueca inclina, la espalda plana aplana y el sway back desliza."
+          },
+          "onTheCouch": "Usa la idea de la plomada: imagina un cordel que cuelga pasando por la oreja, el hombro, la cadera, la rodilla y el tobillo. En el sway back, las caderas quedan por delante del cordel y el pecho por detrás.",
+          "simpler": "Espalda hueca significa una curva profunda con la pelvis inclinada hacia delante. Espalda plana significa casi sin curva. Sway back significa que las caderas se han deslizado hacia delante y el pecho se ha ido hacia atrás."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m32-q1-1",
+          "prompt": "De perfil, la pelvis de tu cliente se inclina hacia delante y la curva lumbar es profunda. ¿Qué tipo es?",
+          "options": [
+            "Espalda plana",
+            "Espalda hueca (lordótica)",
+            "Sway back",
+            "Escoliosis"
+          ],
+          "explanation": "Una curva lumbar más profunda con la pelvis inclinada hacia delante es el tipo lordótico, o de espalda hueca. La espalda plana pierde la curva, el sway back desliza la pelvis hacia delante y la escoliosis es una curva lateral."
+        },
+        {
+          "id": "m32-q1-2",
+          "prompt": "¿Qué diferencia al sway back de la espalda hueca?",
+          "options": [
+            "La columna se dobla hacia un lado",
+            "La zona lumbar está totalmente recta y la pelvis se inclina hacia arriba",
+            "Los hombros están a distinta altura",
+            "Toda la pelvis se desliza hacia delante y la parte superior del cuerpo se va hacia atrás"
+          ],
+          "explanation": "En el sway back la pelvis se desplaza hacia delante en bloque. En la espalda hueca, en cambio, se inclina. Una curva lateral o unos hombros desiguales harían pensar en escoliosis."
+        },
+        {
+          "id": "m32-q1-3",
+          "prompt": "¿Qué músculos tienden a estar cortos en una postura de espalda hueca?",
+          "options": [
+            "Los flexores de la cadera",
+            "Los isquiotibiales",
+            "Los abdominales",
+            "El glúteo mayor"
+          ],
+          "explanation": "Con la pelvis inclinada hacia delante, los flexores de la cadera quedan en una posición acortada. Los isquiotibiales, los abdominales y el glúteo mayor tienden a estar alargados."
+        },
+        {
+          "id": "m32-q1-4",
+          "prompt": "Tu cliente tiene una curva lumbar profunda y ningún dolor. ¿Qué es lo mejor que puedes decirle?",
+          "options": [
+            "Que pronto se le dañará la espalda",
+            "Que debe dejar todo el ejercicio",
+            "Que muchas personas tienen una curva más marcada sin síntomas y sin necesitar tratamiento",
+            "Que puedes enderezar la curva en una sesión"
+          ],
+          "explanation": "La mayoría de las personas con una curva más marcada no tiene síntomas ni necesita tratamiento. Asustar a un cliente por su forma es poco amable y las pruebas no lo respaldan."
+        }
+      ]
+    },
+    {
+      "id": "m32-l2-upper-back",
+      "title": "Redonda, torcida y cruzada: cifosis, escoliosis y cruzado superior",
+      "sections": [
+        {
+          "id": "m32-l2-kyphosis",
+          "heading": "Cifosis: la espalda alta redondeada",
+          "paragraphs": [
+            "La parte alta de la espalda de todo el mundo está un poco redondeada. Una curva natural es de unos 20 a 45 grados. **Cifosis** es el nombre habitual de una curva mayor que esa, que da un aspecto encorvado o redondeado.",
+            "La **cifosis postural** es el tipo más común y a menudo aparece en la adolescencia. La curva es suave y muchas veces se puede enderezar cuando se pide a la persona que se ponga bien recta. La **cifosis de Scheuermann** es distinta: la parte delantera de las vértebras crece más despacio que la trasera, así que los huesos toman forma de cuña. La cifosis también puede aparecer tras una lesión, por artritis o por osteoporosis.",
+            "Una curva grave puede causar un fuerte dolor de espalda y dificultad para respirar. Quien crea que tiene cifosis debe ir al médico de cabecera."
+          ],
+          "picture": "Una pila de tostadas cuadradas forma una torre recta. Corta cada rebanada en cuña y la torre se dobla. Eso es Scheuermann.",
+          "memoryAid": {
+            "title": "¿Puede ponerse recto?",
+            "text": "El redondeo postural suele cambiar al ponerse recto. El estructural no."
+          },
+          "onTheCouch": "Pide a tu cliente que se ponga lo más recto que pueda con comodidad. Si la curva no cambia, si es nueva, o si tu cliente es mayor o tiene osteoporosis, mantén una presión ligera y sugiere una visita al médico. Ofrece más almohadas para que pueda estar en una postura cómoda.",
+          "simpler": "La cifosis significa que la parte alta de la espalda está más redondeada de lo normal. La mayoría de las veces es un hábito y se corrige poniéndose recto. A veces los huesos han cambiado de forma, y eso necesita un médico."
+        },
+        {
+          "id": "m32-l2-scoliosis",
+          "heading": "Escoliosis: la curva que se tuerce hacia un lado",
+          "paragraphs": [
+            "La **escoliosis** es cuando la columna se tuerce y se curva hacia un lado. Puede ocurrir a cualquier edad, pero lo más frecuente es que empiece entre los 10 y los 15 años.",
+            "Busca hombros desiguales, un hombro o una cadera que sobresalen, costillas que sobresalen en un lado, una inclinación hacia un lado o ropa que nunca cae recta. Los adultos con escoliosis tienen más probabilidades que los niños de tener dolor de espalda asociado.",
+            "Normalmente no es señal de nada grave, y las curvas leves quizá no necesiten tratamiento. El ejercicio general es bueno y no debe evitarse salvo que un médico lo haya aconsejado. No está claro que los ejercicios de espalda mejoren la curva en sí, así que tampoco prometas que el masaje lo hará."
+          ],
+          "picture": "Un abrigo en una percha torcida. Un hombro siempre queda más bajo y el bajo nunca está nivelado.",
+          "memoryAid": {
+            "title": "La S se va de lado",
+            "text": "La escoliosis va hacia un lado y además gira."
+          },
+          "onTheCouch": "Si notas signos que nadie ha revisado antes, sugiere con calma ir al médico. Si tu cliente ya lo sabe, pregunta qué le resulta cómodo, apoya los huecos con almohadas y trata los músculos doloridos, no la curva.",
+          "simpler": "La escoliosis es una columna que se curva y se tuerce hacia un lado. A menudo es leve. El masaje puede aliviar los músculos doloridos, pero no endereza la columna."
+        },
+        {
+          "id": "m32-l2-upper",
+          "heading": "Cruzado superior: la forma del escritorio",
+          "paragraphs": [
+            "El **síndrome cruzado superior** describe tres cosas juntas: la cabeza se adelanta, los hombros se redondean y aumenta la curva de la parte alta de la espalda. La cruz sale de trazar una línea por los músculos que tienden a estar cortos y otra por los que tienden a estar largos.",
+            "En esta forma, los pectorales, los suboccipitales, el esternocleidomastoideo y los escalenos tienden a estar cortos. Los romboides, el serrato anterior y el trapecio medio e inferior tienden a estar largos.",
+            "Ahora la parte sincera. Una revisión sobre el ejercicio correctivo halló que la postura mejoraba claramente, pero el dolor y la función no mejoraban de forma fiable. Así que usa el patrón para planificar tu trabajo y juzga el éxito por cómo se siente y se mueve tu cliente."
+          ],
+          "picture": "Una tortuga leyendo el móvil: la cabeza fuera, los hombros redondos, el caparazón curvado.",
+          "memoryAid": {
+            "title": "Corto delante, largo detrás",
+            "text": "La parte delantera del pecho está corta y tensa. Los músculos entre los omóplatos están largos y cansados."
+          },
+          "onTheCouch": "Trabaja el pecho y la nuca además del punto dolorido entre los omóplatos. Combínalo con un movimiento que tu cliente disfrute y vuelve a probar el movimiento que le importa.",
+          "simpler": "El cruzado superior es la forma del escritorio: cabeza adelantada, hombros redondos, espalda alta curvada. El pecho suele estar corto y la espalda alta suele estar estirada."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m32-q2-1",
+          "prompt": "¿Qué signo sugiere una cifosis postural en lugar de una estructural?",
+          "options": [
+            "La curva nunca cambia",
+            "La curva disminuye cuando la persona se pone recta",
+            "Las vértebras tienen forma de cuña",
+            "La columna se tuerce hacia un lado"
+          ],
+          "explanation": "La cifosis postural es suave y a menudo se corrige poniéndose recto. Las vértebras en cuña son de la cifosis de Scheuermann, y una torsión lateral es escoliosis."
+        },
+        {
+          "id": "m32-q2-2",
+          "prompt": "¿Qué hallazgo encaja con la escoliosis?",
+          "options": [
+            "Los dos hombros redondeados por igual",
+            "Una zona lumbar plana",
+            "Los dos pies girados hacia fuera",
+            "Las costillas o un hombro que sobresalen en un lado"
+          ],
+          "explanation": "La escoliosis es una curva lateral con torsión, así que un lado se ve distinto del otro. Un redondeo igual de los dos hombros se parece más al cruzado superior o a la cifosis."
+        },
+        {
+          "id": "m32-q2-3",
+          "prompt": "¿Qué músculos tienden a estar cortos en el patrón cruzado superior?",
+          "options": [
+            "Los pectorales y los suboccipitales",
+            "Los romboides y el trapecio inferior",
+            "Los isquiotibiales y los glúteos",
+            "El serrato anterior y el trapecio medio"
+          ],
+          "explanation": "La parte delantera del pecho y la base del cráneo tienden a acortarse. Los romboides, el serrato anterior y el trapecio medio e inferior tienden a estar alargados."
+        },
+        {
+          "id": "m32-q2-4",
+          "prompt": "¿Qué dicen las pruebas sobre el ejercicio correctivo para el cruzado superior?",
+          "options": [
+            "Cura el dolor de cuello siempre",
+            "Empeora la postura",
+            "La postura mejora, pero el dolor y la función no mejoran de forma fiable",
+            "Nunca se ha estudiado"
+          ],
+          "explanation": "La revisión halló cambios claros en la postura, pero beneficios irregulares en el dolor y la función. Por eso vuelves a probar lo que le importa a tu cliente."
+        }
+      ]
+    },
+    {
+      "id": "m32-l3-facets",
+      "title": "Articulaciones interapofisarias, vértebras deslizadas y dolor de espalda común",
+      "sections": [
+        {
+          "id": "m32-l3-facet",
+          "heading": "Dolor de las articulaciones interapofisarias",
+          "paragraphs": [
+            "Las **articulaciones interapofisarias** son las pequeñas articulaciones de la parte de atrás de la columna. La estabilizan y guían la flexión y el giro. Sus extremos están cubiertos de cartílago. Cuando este se desgasta, la articulación puede volverse dolorosa y rígida. Esto se llama **artropatía de las carillas articulares**.",
+            "La pista es la dirección. El dolor empeora con la **extensión** (inclinarse hacia atrás) y la **rotación** (girar). Se sitúa cerca de la columna, puede ser sordo o agudo y duele al presionar. También puede sentirse a cierta distancia, lo que se llama dolor referido.",
+            "Es más probable a partir de los 45 años y con trabajo físico, lesiones de espalda previas o desgaste de los discos. En casos raros puede presionar los nervios o la médula espinal y causar debilidad en brazos o piernas, o problemas de vejiga e intestino. Eso es una emergencia."
+          ],
+          "picture": "Tejas que se solapan. Inclínate hacia atrás y se aprietan unas contra otras. Si las tejas están gastadas, rechinan.",
+          "memoryAid": {
+            "title": "Atrás y giro",
+            "text": "Las carillas protestan cuando te inclinas hacia atrás y giras."
+          },
+          "onTheCouch": "Si inclinarse hacia atrás y girar es la dirección que duele, evita posturas que fuercen la zona lumbar en arco. Una almohada bajo el vientre en decúbito prono puede ayudar.",
+          "simpler": "Las articulaciones interapofisarias son pequeñas articulaciones de la parte de atrás de la columna. Cuando están gastadas, lo que más duele es inclinarse hacia atrás y girar."
+        },
+        {
+          "id": "m32-l3-slip",
+          "heading": "Espondilolistesis: una vértebra que se desliza hacia delante",
+          "paragraphs": [
+            "En la **espondilolistesis** (se dice es-pon-di-lo-lis-TE-sis), una vértebra se desliza hacia delante. Es más frecuente en la zona lumbar. No es lo mismo que una hernia discal.",
+            "El dolor suele empeorar al estar de pie o caminar y se alivia al sentarse o al inclinarse hacia delante. Puede extenderse a las nalgas o los muslos, los isquiotibiales pueden estar tensos y puede haber entumecimiento u hormigueo en una pierna. Algunas personas no tienen síntomas.",
+            "En jóvenes puede empezar con una **espondilólisis**, una fractura por estrés en un fino puente de hueso llamado pars. Los deportes que arquean la espalda repetidamente, como la gimnasia y la halterofilia, la hacen más probable."
+          ],
+          "picture": "Un cajón de una cómoda que se ha salido un poco y no queda al ras.",
+          "memoryAid": {
+            "title": "Listesis significa deslizamiento",
+            "text": "Lisis es la grieta. Listesis es el deslizamiento."
+          },
+          "onTheCouch": "Un gimnasta adolescente con dolor de espalda en un lado al arquearse necesita ver a un médico, no un masaje profundo. En alguien ya diagnosticado, evita forzar la espalda en extensión y sigue el consejo de su fisioterapeuta.",
+          "simpler": "Un hueso de la columna se ha deslizado un poco hacia delante. Estar de pie y arquearse suele doler. Sentarse o inclinarse hacia delante suele ayudar. Necesita una revisión adecuada antes del masaje."
+        },
+        {
+          "id": "m32-l3-everyday",
+          "heading": "Dolor de espalda común, y cuándo no lo es",
+          "paragraphs": [
+            "El dolor de espalda es muy frecuente y suele mejorar en unas semanas. A menudo no hay una única causa clara. El tratamiento del NHS puede incluir ejercicio y **terapia manual**, en la que una persona formada masajea y mueve los músculos y las articulaciones.",
+            "Sugiere acudir al médico de cabecera cuando el dolor no ha mejorado tras unas semanas, es peor por la noche o tras el descanso, viene de entre los omóplatos, se acompaña de un cambio de forma o de una pérdida de peso sin explicación, o empeora al toser o estornudar.",
+            "Envía a la persona a pedir ayuda urgente el mismo día si tiene fiebre o se encuentra mal además del dolor. Llama al número de emergencias de tu zona o de tu país, o ve a urgencias, si hay debilidad, hormigueo o entumecimiento en las dos piernas, pérdida de sensibilidad alrededor de los genitales o el ano, cambios nuevos en la vejiga o el intestino, dolor en el pecho o dolor tras un accidente grave."
+          ],
+          "picture": "Un semáforo. Verde es una molestia común que va a menos. Ámbar es médico de cabecera. Rojo es las dos piernas, entumecimiento en la zona de la silla de montar, vejiga o intestino.",
+          "memoryAid": {
+            "title": "Ambas, abajo, vejiga",
+            "text": "Las dos piernas, entumecimiento abajo y cambios de vejiga o intestino: para y deriva."
+          },
+          "onTheCouch": "Haz las preguntas de señales de alarma siempre, incluso con un cliente que conoces. Si alguna respuesta es sí, no des masaje. Explica por qué y ayúdale a conseguir atención.",
+          "simpler": "La mayoría del dolor de espalda mejora. Si las dos piernas están débiles o dormidas, o ha cambiado la vejiga, el intestino o la zona de la silla de montar, es una emergencia."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m32-q3-1",
+          "prompt": "¿Qué movimientos suelen empeorar el dolor de las articulaciones interapofisarias?",
+          "options": [
+            "Inclinarse hacia delante en una silla",
+            "Inclinarse hacia atrás y girar",
+            "Quedarse quieto en posición tumbada",
+            "Mover los tobillos"
+          ],
+          "explanation": "La extensión y la rotación aprietan las carillas entre sí. Inclinarse hacia delante suele quitarles carga."
+        },
+        {
+          "id": "m32-q3-2",
+          "prompt": "¿Qué ha ocurrido en la espondilolistesis?",
+          "options": [
+            "Un disco se ha salido entre dos huesos",
+            "La columna se ha torcido hacia un lado",
+            "Se ha roto un músculo de la cadera",
+            "Una vértebra se ha deslizado hacia delante"
+          ],
+          "explanation": "La espondilolistesis es un deslizamiento de una vértebra hacia delante. Un problema de disco y la escoliosis son afecciones distintas."
+        },
+        {
+          "id": "m32-q3-3",
+          "prompt": "¿Qué suele aliviar el dolor de la espondilolistesis?",
+          "options": [
+            "Sentarse o inclinarse hacia delante",
+            "Estar de pie mucho rato",
+            "Arquearse hacia atrás",
+            "Caminar deprisa cuesta arriba"
+          ],
+          "explanation": "El dolor suele empeorar de pie o al caminar y se alivia al sentarse o al inclinarse hacia delante."
+        },
+        {
+          "id": "m32-q3-4",
+          "prompt": "Tu cliente con dolor de espalda dice que nota las dos piernas débiles y que le cuesta orinar. ¿Qué haces?",
+          "options": [
+            "Dar un masaje lumbar firme",
+            "Darle cita para la semana que viene",
+            "Parar y conseguirle ayuda de emergencia",
+            "Estirar los isquiotibiales"
+          ],
+          "explanation": "La debilidad en las dos piernas con cambios en la vejiga puede indicar presión sobre los nervios de la base de la columna. Es un caso para llamar al número de emergencias de tu zona o de tu país, o ir a urgencias."
+        }
+      ]
+    },
+    {
+      "id": "m32-l4-sij-piriformis",
+      "title": "Dolor de nalga: la articulación sacroilíaca y el piriforme",
+      "sections": [
+        {
+          "id": "m32-l4-sij",
+          "heading": "La articulación sacroilíaca",
+          "paragraphs": [
+            "Las dos **articulaciones sacroilíacas** unen la columna con la pelvis, donde el sacro se encuentra con el ilion. Son de las articulaciones más grandes del cuerpo. Cuando una o las dos se inflaman, se llama **sacroileítis**.",
+            "El dolor se siente en la parte baja de la espalda y la nalga y puede extenderse a la cadera o el muslo. Suele empeorar tras mucho rato en una silla o de pie, o al girar las caderas. Una rigidez matutina de más de una hora es una pista importante.",
+            "La artritis es la causa principal, incluida la **espondilitis anquilosante**, de la que puede ser un signo temprano. También puede ocurrir en el embarazo, cuando las hormonas permiten que las articulaciones se aflojen."
+          ],
+          "picture": "Dos piedras clave, una a cada lado, encajadas donde el arco de la pelvis se encuentra con la columna.",
+          "memoryAid": {
+            "title": "Una hora por la mañana",
+            "text": "Rigidez de unos minutos es normal. Rigidez de más de una hora es motivo para ir al médico."
+          },
+          "onTheCouch": "Pregunta cuánto dura la rigidez por la mañana. Un cliente joven con rigidez matutina larga y dolor de nalga debe ir al médico. Trabaja con suavidad alrededor de los glúteos y nunca intentes hacer crujir la articulación.",
+          "simpler": "Las articulaciones sacroilíacas unen la columna y la pelvis. Cuando duelen, lo notas muy abajo y en la nalga. Una rigidez matutina larga necesita un médico."
+        },
+        {
+          "id": "m32-l4-piri",
+          "heading": "Síndrome del piriforme",
+          "paragraphs": [
+            "El **piriforme** es un músculo plano y estrecho, profundo en la nalga. El nervio ciático suele pasar justo por debajo. En el **síndrome del piriforme**, el músculo presiona el nervio y causa dolor sordo, quemazón, hormigueo o entumecimiento en la nalga y por la parte de atrás de la pierna.",
+            "Se parece mucho a la ciática que viene de la espalda, pero el apretón está en la nalga. No es muy frecuente. Se cree que causa solo entre el 0,3 y el 6 % del dolor lumbar. Estar mucho rato en una silla, subir escaleras, caminar y correr pueden provocarlo.",
+            "No hay una sola prueba que lo demuestre. Los médicos llegan a él descartando otras causas. En la **prueba FAIR**, la persona está en posición tumbada sobre el lado sano, con la cadera y la rodilla de arriba dobladas a 90 grados. La cadera se lleva cruzando el cuerpo y se gira hacia dentro. El dolor donde el nervio se cruza con el piriforme es un resultado positivo."
+          ],
+          "picture": "Una manguera que pasa por debajo de un felpudo. Si alguien se pone sobre el felpudo, al agua le cuesta seguir.",
+          "memoryAid": {
+            "title": "FAIR aprieta",
+            "text": "Flexión, ADucción, rotación interna (en inglés, FAIR): esta posición pone el piriforme en estiramiento."
+          },
+          "onTheCouch": "El tratamiento puede incluir reposo, estiramientos y fortalecimiento, y masaje como complemento. Trabaja primero los glúteos despacio. Si tu presión envía hormigueo por la pierna, sal de ese punto. Un entumecimiento o una debilidad que se extienden necesitan un médico.",
+          "simpler": "Un pequeño músculo profundo de la nalga puede presionar el gran nervio de la pierna. Se parece a la ciática. Es bastante raro, así que primero descarta problemas de espalda."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m32-q4-1",
+          "prompt": "¿Qué pista en el dolor sacroilíaco debería hacerte sugerir una visita al médico?",
+          "options": [
+            "Sentirse mejor tras un paseo corto",
+            "Rigidez matutina de más de una hora",
+            "Molestia leve tras trabajar en el jardín",
+            "Rigidez de dos minutos al despertar"
+          ],
+          "explanation": "Una rigidez de más de una hora apunta a una causa inflamatoria como la espondilitis anquilosante, y eso necesita valoración médica."
+        },
+        {
+          "id": "m32-q4-2",
+          "prompt": "¿Dónde se comprime el nervio ciático en el síndrome del piriforme?",
+          "options": [
+            "En el cuello, por un disco",
+            "Detrás de la rodilla",
+            "En el tobillo",
+            "En la nalga, por el piriforme"
+          ],
+          "explanation": "El nervio suele pasar por debajo del piriforme, en la profundidad de la nalga, y ahí es donde se presiona."
+        },
+        {
+          "id": "m32-q4-3",
+          "prompt": "¿A qué corresponden las letras de la prueba FAIR, que vienen del inglés?",
+          "options": [
+            "Flexión, aducción, rotación interna",
+            "Delante, a través, dentro, detrás",
+            "Flexión, abducción, rotación externa",
+            "Pie, tobillo, empeine, rotación"
+          ],
+          "explanation": "La cadera se flexiona, se lleva cruzando el cuerpo y se gira hacia dentro. Eso alarga el piriforme sobre el nervio."
+        },
+        {
+          "id": "m32-q4-4",
+          "prompt": "Tu presión en la nalga envía hormigueo por la pierna de tu cliente. ¿Qué debes hacer?",
+          "options": [
+            "Presionar más fuerte hasta que pare",
+            "Decirle que significa que está funcionando",
+            "Salir de ese punto y trabajar con más suavidad",
+            "Mantenerla dos minutos"
+          ],
+          "explanation": "El hormigueo significa que estás irritando un nervio. Los síntomas nerviosos son motivo para aflojar, no para insistir."
+        }
+      ]
+    },
+    {
+      "id": "m32-l5-hip-groin",
+      "title": "Distensión de ingle, hernia, cadera en resorte y bursitis de cadera",
+      "sections": [
+        {
+          "id": "m32-l5-groin",
+          "heading": "Distensiones de ingle y cadera",
+          "paragraphs": [
+            "Una **distensión de cadera** es un músculo de alrededor de la cadera demasiado estirado o roto. A menudo intervienen los aductores de la cara interna del muslo, los flexores de la cadera por delante y los abdominales bajos. La rotura suele estar cerca del punto donde el músculo se une a su tendón.",
+            "Puede ocurrir de golpe, por un estirón, una caída o un golpe, o poco a poco por el uso repetido. Una vez distendido, el músculo se lesiona de nuevo con más facilidad.",
+            "Los primeros dos o tres días usa **PRICE** (siglas en inglés): protección, reposo, hielo, compresión y elevación. Evita el calor, el alcohol y el masaje en esos primeros días. Después empieza a moverte en cuanto se pueda sin que el dolor frene el movimiento."
+          ],
+          "picture": "Una cuerda nueva que se ha deshilachado donde se une al gancho. El punto débil es la unión.",
+          "memoryAid": {
+            "title": "PRICE antes que el masaje",
+            "text": "Protege, reposa, pon hielo, comprime y eleva. El masaje viene después."
+          },
+          "onTheCouch": "No des masaje a una distensión de ingle reciente. Más adelante, explica siempre, pide consentimiento, cubre bien con las toallas y ofrece un acompañante o la opción de automasaje, porque es una zona íntima.",
+          "simpler": "Una distensión de ingle es un tirón en un músculo de la cara interna del muslo o de la cadera. Reposo y hielo unos días. El masaje espera a que pase la primera fase de hinchazón."
+        },
+        {
+          "id": "m32-l5-hernias",
+          "heading": "¿Hernia o «hernia deportiva»?",
+          "paragraphs": [
+            "Una **hernia** verdadera es cuando parte de un órgano, como el intestino, se sale por un punto débil de la pared muscular. Una **hernia inguinal** aparece en la ingle y una **hernia femoral** en lo alto del muslo, cerca de la ingle. Puede haber un bulto que crece al toser y se reduce al tumbarse, con una sensación de peso y de tirón.",
+            "Quien crea que tiene una hernia debe ir al médico de cabecera. Si hay dolor con la barriga hinchada, vómitos, estreñimiento o fiebre, necesita ayuda urgente.",
+            "Una **hernia deportiva** no es una hernia verdadera. Es una distensión o rotura del tejido blando de la parte baja del abdomen o de la ingle, por giros o cambios bruscos de dirección. No hay bulto. Se alivia con el reposo, vuelve con el deporte y duele al hacer un abdominal contra resistencia. Tu curso también la llama hernia del futbolista o ingle de Gilmore."
+          ],
+          "picture": "Una cámara de bicicleta que asoma por una raja del neumático es una hernia verdadera. Un neumático deshilachado sin bulto es una hernia deportiva.",
+          "memoryAid": {
+            "title": "Bulto o sin bulto",
+            "text": "Bulto significa hernia verdadera y médico. Sin bulto, pero con dolor de ingle al girar, puede ser una hernia deportiva, y también hay que valorarla."
+          },
+          "onTheCouch": "Nunca presiones ni intentes empujar hacia dentro un bulto en la ingle. No toques la zona y deriva.",
+          "simpler": "Una hernia verdadera es algo de dentro que asoma por un punto débil. Forma un bulto. Una hernia deportiva es una rotura sin bulto. Las dos necesitan una revisión adecuada."
+        },
+        {
+          "id": "m32-l5-snap",
+          "heading": "Cadera en resorte",
+          "paragraphs": [
+            "La **cadera en resorte** es un chasquido que se nota al caminar, al levantarse de una silla o al balancear la pierna. Ocurre cuando un tendón o un músculo se desliza sobre un saliente del hueso.",
+            "Por fuera, la cintilla iliotibial salta sobre el **trocánter mayor**. Es el lugar más frecuente. Por delante, puede ser el tendón del recto femoral o del iliopsoas. Por detrás, con menos frecuencia, un tendón de los isquiotibiales se engancha en el hueso de sentarse. Los bailarines son especialmente propensos.",
+            "Suele ser indolora e inofensiva, pero puede llevar a una bursitis. Un enganche, un bloqueo o un dolor profundo en la ingle pueden indicar una rotura del **rodete**, el reborde de cartílago de la cavidad, y eso necesita una revisión médica."
+          ],
+          "picture": "Una cuerda de guitarra que se estira sobre un nudillo: ¡ping!",
+          "memoryAid": {
+            "title": "Fuera, delante, detrás",
+            "text": "La cintilla por fuera, el flexor de la cadera por delante y el isquiotibial por detrás."
+          },
+          "onTheCouch": "Pide a tu cliente que te enseñe el chasquido y palpa dónde ocurre con la mano plana. Trabaja los músculos que tiran de ese tendón, no el saliente óseo.",
+          "simpler": "Un tendón salta sobre un saliente del hueso y hace clic. Si no duele, suele ser inofensivo. Si la cadera se bloquea o duele muy adentro, deriva."
+        },
+        {
+          "id": "m32-l5-bursa",
+          "heading": "Bursitis de cadera",
+          "paragraphs": [
+            "Una **bolsa sinovial** es un pequeño saco de líquido que permite que los tejidos se deslicen sobre el hueso. En la **bursitis trocantérea** duele la que está sobre la punta ósea de la cadera. En la **bursitis del iliopsoas** el dolor está en la ingle.",
+            "La de fuera duele en la punta de la cadera y por la cara externa del muslo. Empeora por la noche, al tumbarse sobre ese lado, al levantarse de una silla y con caminatas largas, escaleras o sentadillas. Es más frecuente en mujeres y a partir de la mediana edad.",
+            "Los primeros pasos son descansar de lo que la molesta, hielo y tiempo. Hay que ir al médico si no ha mejorado tras una o dos semanas, si la articulación no se puede mover o si hay fiebre o escalofríos y sensación de calor."
+          ],
+          "picture": "Un globito de agua entre un estante y una puerta corredera. Aplástalo todo el día y se hincha.",
+          "memoryAid": {
+            "title": "Dolor de noche y de lado",
+            "text": "¿Duele de noche en ese lado? Piensa en la bolsa sinovial."
+          },
+          "onTheCouch": "No presiones sobre la bolsa dolorida. Coloca a tu cliente sobre el otro lado con una almohada entre las rodillas y trabaja los músculos de alrededor.",
+          "simpler": "Una bolsa sinovial es un cojín de líquido. En la cadera puede doler, sobre todo por la noche al tumbarte sobre ella. Deja en paz el cojín dolorido y trabaja alrededor."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m32-q5-1",
+          "prompt": "¿Qué hay que evitar en los primeros dos o tres días tras una distensión de ingle?",
+          "options": [
+            "Hielo envuelto en una toalla",
+            "El masaje y el calor",
+            "El reposo",
+            "Un vendaje de apoyo"
+          ],
+          "explanation": "El calor, el alcohol y el masaje pueden aumentar la hinchazón los primeros días. El hielo, el reposo y la compresión forman parte de PRICE."
+        },
+        {
+          "id": "m32-q5-2",
+          "prompt": "Tu cliente tiene un bulto en la ingle que crece al toser y se reduce al tumbarse. ¿Qué debes hacer?",
+          "options": [
+            "Empujarlo hacia dentro",
+            "Usar fricción profunda sobre él",
+            "Estirar con fuerza los aductores",
+            "No tocarlo y pedirle que vaya al médico"
+          ],
+          "explanation": "Es la historia habitual de una hernia. Nunca la presiones. Un médico debe valorarla, y si hay vómitos, barriga hinchada o fiebre es urgente."
+        },
+        {
+          "id": "m32-q5-3",
+          "prompt": "¿Qué estructura causa el tipo más frecuente de cadera en resorte?",
+          "options": [
+            "La cintilla iliotibial al pasar sobre el trocánter mayor",
+            "El tendón rotuliano bajo la rótula",
+            "El tendón de Aquiles en el talón",
+            "El tendón del bíceps en el hombro"
+          ],
+          "explanation": "La causa más frecuente es la cintilla iliotibial deslizándose sobre el trocánter mayor, en la parte de fuera de la cadera."
+        },
+        {
+          "id": "m32-q5-4",
+          "prompt": "¿Qué historia encaja mejor con la bursitis trocantérea?",
+          "options": [
+            "Hormigueo en el pulgar y los dos primeros dedos",
+            "Dolor bajo el talón con los primeros pasos del día",
+            "Dolor en la parte de fuera de la cadera, peor por la noche al tumbarse sobre ese lado",
+            "Un bulto en la ingle al toser"
+          ],
+          "explanation": "El dolor en la punta de la cadera, peor por la noche y al tumbarse sobre ella, encaja con una bolsa de la cara externa irritada."
+        }
+      ]
+    }
+  ]
 }

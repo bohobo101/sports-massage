@@ -1,3 +1,581 @@
 {
-  "lessons": []
+  "lessons": [
+    {
+      "id": "m43-l1-during",
+      "title": "Ce qui peut arriver pendant un massage",
+      "sections": [
+        {
+          "id": "m43-l1-normal",
+          "heading": "Normal, et un peu gênant",
+          "paragraphs": [
+            "Une **contre-réaction** est une réaction indésirable pendant ou après le soin. La plupart sont légères. Si vous en parlez à l’avance, personne n’est gêné.",
+            "**S’endormir** : laissez faire. Réveillez doucement la personne à la fin, et laissez-lui le temps, car elle peut être confuse un moment.",
+            "**Bruits du ventre ou gaz** : normal quand les gens se détendent. Ne dites rien.",
+            "**Besoin d’aller aux toilettes** : laissez-la y aller, puis reprenez avec quelques longs glissés.",
+            "**Nez qui coule** : fréquent face contre la table. Gardez des mouchoirs à portée de main.",
+            "**Transpiration** : un peu est normal, proposez une serviette. Beaucoup, ou inhabituel pour la personne, peut être de la fièvre. Arrêtez et demandez comment elle se sent.",
+            "**Larmes** : certaines personnes ont envie de pleurer. Faites une pause, restez silencieux, proposez un mouchoir et demandez si elle souhaite continuer. Vous n’êtes pas son psychologue.",
+            "**Une érection** peut être un réflexe. Recouvrez, passez à une autre zone, et continuez calmement. Si un comportement sexuel apparaît, mettez fin à la séance."
+          ],
+          "picture": "Un long trajet en train. Les gens ronflent, reniflent et ont besoin des toilettes, et un bon contrôleur n’y prête pas attention.",
+          "memoryAid": {
+            "title": "Remarquer, rester normal, poursuivre",
+            "text": "Votre réaction donne le ton à la sienne."
+          },
+          "onTheCouch": "Entraînez-vous à dire « c’est tout à fait normal » d’une voix neutre et amicale.",
+          "simpler": "Les gens peuvent s’endormir, avoir des gaz ou avoir besoin des toilettes. C’est normal. Restez calme et continuez."
+        },
+        {
+          "id": "m43-l1-stop-now",
+          "heading": "Signes qui imposent d’arrêter",
+          "paragraphs": [
+            "**Réaction cutanée** : arrêtez, essuyez le produit, refroidissez la peau avec un linge humide, et dites-lui ce qu’il contenait.",
+            "**Gonflement du visage ou de la langue, ou difficulté à respirer** : appelez immédiatement le numéro d’urgence de votre pays.",
+            "**Malaise ou vertige** : allongez la personne à plat, jambes surélevées (sur le côté si elle est enceinte), ouvrez une fenêtre, et laissez-lui le temps. Si elle ne reprend pas connaissance dans la minute, appelez le numéro d’urgence de votre pays.",
+            "**Douleur vive, fourmillements ou engourdissement** : arrêtez, éloignez-vous, et renseignez-vous davantage avant de continuer.",
+            "**Une contre-indication qui vous a échappé** : arrêtez, expliquez calmement, et orientez vers la bonne aide.",
+            "Notez ce qui s’est passé, quand, et ce que vous avez fait."
+          ],
+          "picture": "Le sifflet d’un arbitre. Un coup, et le jeu s’arrête, quel que soit le score.",
+          "memoryAid": {
+            "title": "Peau, gonflement, malaise, douleur vive",
+            "text": "Quatre signes qui arrêtent la séance."
+          },
+          "onTheCouch": "Vérifiez au début de chaque nouvelle zone : « Comment trouvez-vous la pression ? » donne une réponse plus sincère que « Ça va ? »",
+          "simpler": "Arrêtez si la peau réagit, si la personne se sent mal, ou s’il y a une douleur vive. Si elle a du mal à respirer, appelez le numéro d’urgence de votre pays."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m43-q1-1",
+          "prompt": "Un client s’endort pendant le massage. Que faites-vous ?",
+          "options": [
+            "Le secouer tout de suite",
+            "Le laisser dormir et le réveiller doucement à la fin",
+            "Utiliser la percussion pour le réveiller",
+            "Quitter le bâtiment"
+          ],
+          "explanation": "S’endormir montre qu’il se sent en sécurité. Il peut être confus au réveil, donc laissez-lui un moment."
+        },
+        {
+          "id": "m43-q1-2",
+          "prompt": "Une peau rouge et qui démange apparaît là où vous avez mis l’huile. Première étape ?",
+          "options": [
+            "Ajouter plus d’huile pour apaiser",
+            "Frotter plus vite",
+            "Attendre la fin de la séance",
+            "Arrêter et essuyer l’huile"
+          ],
+          "explanation": "Supprimer la cause vient en premier, puis refroidir la zone. Surveillez le visage et la respiration, au cas où cela deviendrait grave."
+        },
+        {
+          "id": "m43-q1-3",
+          "prompt": "Quelle question a le plus de chances d’obtenir une réponse sincère sur la pression ?",
+          "options": [
+            "Comment trouvez-vous la pression ?",
+            "La pression est bien, n’est-ce pas ?",
+            "Vous ne voulez pas moins fort, si ?",
+            "Ça va ?"
+          ],
+          "explanation": "C’est une question ouverte qui ne suggère pas la réponse attendue. Les autres formulations poussent les gens à dire oui par politesse."
+        },
+        {
+          "id": "m43-q1-4",
+          "prompt": "Un client commence à pleurer doucement. Que faire de mieux ?",
+          "options": [
+            "Lui demander de vous parler de son enfance",
+            "Continuer plus fort pour libérer ses émotions",
+            "Faire une pause, proposer un mouchoir et demander s’il souhaite continuer",
+            "Lui dire de se ressaisir"
+          ],
+          "explanation": "Laissez-lui de l’espace et un choix. Chercher les raisons relève du travail d’un psychologue, et vous pouvez suggérer une aide s’il la souhaite."
+        }
+      ]
+    },
+    {
+      "id": "m43-l2-after",
+      "title": "Après le soin, et la « crise de guérison »",
+      "sections": [
+        {
+          "id": "m43-l2-closing",
+          "heading": "Bien terminer",
+          "paragraphs": [
+            "Terminez par des gestes lents et légers, et reposez vos mains un instant. Dites doucement que vous avez fini.",
+            "Demandez-lui de rouler sur le côté et de se redresser lentement. Proposez de l’eau. Quittez la pièce pendant qu’il s’habille.",
+            "Lavez-vous les mains.",
+            "Parlez ensuite : ce que vous avez constaté, ce qu’il a ressenti, et quoi faire à la maison. Dites ce que vous avez **remarqué** : « votre mollet gauche était plus ferme que le droit ». Signalez calmement toute bosse ou marque, et conseillez de consulter un médecin si nécessaire.",
+            "Convenez de la prochaine étape, et réservez-la s’il le souhaite."
+          ],
+          "picture": "L’atterrissage d’un avion. Les cinq dernières minutes façonnent le souvenir du vol.",
+          "memoryAid": {
+            "title": "Lentement, s’asseoir, boire, parler, planifier",
+            "text": "Cinq étapes pour finir."
+          },
+          "onTheCouch": "Réservez cinq minutes sur l’heure pour cela. Cela fait partie du soin, et ce n’est pas un supplément.",
+          "simpler": "Terminez doucement. Aidez la personne à se redresser lentement. Donnez de l’eau. Dites ce que vous avez remarqué et prévoyez la visite suivante."
+        },
+        {
+          "id": "m43-l2-crisis",
+          "heading": "« Crise de guérison » : ce qui se passe vraiment",
+          "paragraphs": [
+            "Votre cahier appelle les effets secondaires une **crise de guérison** et dit que c’est bon signe. Connaissez ce terme pour l’examen. Ne l’utilisez pas avec les clients, car il peut masquer un vrai problème.",
+            "**Fréquent et léger** : fatigue, soif, étourdissements, émotivité, et courbatures. Une peau rose pendant un moment est normale aussi. Votre cahier indique que cela doit s’estomper en 24 heures environ. Les courbatures après un travail profond peuvent durer un peu plus longtemps.",
+            "**Anormal** : douleur qui s’aggrave, gros bleus ou bleus inexpliqués, engourdissement ou faiblesse, mollet gonflé, mal de tête violent, fièvre, douleur dans la poitrine ou essoufflement. Ces signes demandent une aide médicale. Ce ne sont pas des « toxines qui sortent ».",
+            "Les études montrent que les dommages dus au massage sont rares mais réels, donc prenez au sérieux un client qui dit que quelque chose ne va pas. Pas de massage supplémentaire tant que ce n’a pas été vérifié."
+          ],
+          "picture": "Une paire de chaussures neuves. Un peu de raideur est normal. Un talon qui saigne ne veut pas dire que les chaussures « se font ».",
+          "memoryAid": {
+            "title": "Léger et qui s’estompe, c’est bon. Fort ou qui s’aggrave, appelez",
+            "text": "Le test pour chaque effet secondaire."
+          },
+          "onTheCouch": "Dites : « Vous pourriez avoir un peu mal ou être fatigué demain. Si quelque chose s’aggrave ou vous inquiète, appelez-moi, ou votre ligne locale de conseil médical ».",
+          "simpler": "Se sentir fatigué ou un peu courbaturé est fréquent et cela passe. Une douleur qui s’aggrave n’est pas bon signe. Faites-la vérifier."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m43-q2-1",
+          "prompt": "Quel effet secondaire demande un avis médical ?",
+          "options": [
+            "Se sentir somnolent le soir même",
+            "Un mollet gonflé et douloureux le lendemain",
+            "Des épaules légèrement courbatues le matin suivant",
+            "Avoir soif"
+          ],
+          "explanation": "Un mollet gonflé et douloureux peut être un caillot. Les autres sont légers et disparaissent d’eux-mêmes."
+        },
+        {
+          "id": "m43-q2-2",
+          "prompt": "Un client vous appelle pour dire que sa douleur a beaucoup augmenté deux jours plus tard. Que répondez-vous ?",
+          "options": [
+            "Super, c’est une crise de guérison",
+            "Venez, je vais travailler plus profond",
+            "Buvez plus d’eau et ne vous en occupez pas",
+            "Faites-le vérifier, s’il vous plaît, et je ne le traiterai pas avant"
+          ],
+          "explanation": "Une douleur qui s’aggrave est un avertissement, pas la preuve d’une guérison. La qualifier de bon signe pourrait retarder des soins nécessaires."
+        },
+        {
+          "id": "m43-q2-3",
+          "prompt": "Que signifie « crise de guérison » dans le cahier ?",
+          "options": [
+            "Des effets secondaires comme la fatigue et les courbatures, qui devraient vite s’estomper",
+            "Une urgence médicale",
+            "Une allergie à l’huile",
+            "Un client qui manque un rendez-vous"
+          ],
+          "explanation": "C’est l’ancien nom de réactions ordinaires et brèves. On peut vous le demander à l’examen, mais des mots simples sont plus clairs pour les clients."
+        },
+        {
+          "id": "m43-q2-4",
+          "prompt": "Pourquoi un client doit-il se redresser lentement ?",
+          "options": [
+            "L’huile doit prendre",
+            "Cela rallonge le massage",
+            "Il peut se sentir étourdi",
+            "Sa serviette peut être froide"
+          ],
+          "explanation": "Après être resté immobile, se lever brusquement peut provoquer un vertige et une chute."
+        }
+      ]
+    },
+    {
+      "id": "m43-l3-homecare",
+      "title": "Conseils après la séance et soins à domicile",
+      "sections": [
+        {
+          "id": "m43-l3-today",
+          "heading": "Conseils pour aujourd’hui",
+          "paragraphs": [
+            "La liste de conseils après séance de votre cahier : repos, eau, repas légers, pas d’exercice intense pour le reste de la journée, et éviter l’alcool, la caféine et le tabac.",
+            "Les raisons tiennent surtout au confort. Une personne qui se sent somnolente ne doit pas soulever de charges lourdes ni conduire tant qu’elle n’est pas alerte. Un verre d’eau aide si elle a soif. Il n’y a **pas de toxine à évacuer**, ne le dites donc pas.",
+            "Le NHS conseille de boire **6 à 8 tasses ou verres de liquide** par jour, et précise que le thé et le café comptent aussi.",
+            "Pour les sportifs : demandez quand ils s’entraînent ou concourent ensuite. Un travail profond la veille d’une course est une mauvaise idée."
+          ],
+          "picture": "Sortir d’un bain chaud. On bouge lentement, et on ne part pas tout de suite en sprint.",
+          "memoryAid": {
+            "title": "Repos, eau, attendre",
+            "text": "Se reposer aujourd’hui, boire si on a soif, attendre pour s’entraîner dur."
+          },
+          "onTheCouch": "Remettez une petite fiche imprimée. Les gens oublient la plupart de ce qu’ils entendent sur la table.",
+          "simpler": "Prenez les choses calmement aujourd’hui. Buvez quand vous avez soif. Reportez les exercices intenses à demain."
+        },
+        {
+          "id": "m43-l3-home",
+          "heading": "Les soins à domicile que les gens font vraiment",
+          "paragraphs": [
+            "Les **conseils après séance** concernent aujourd’hui. Les **soins à domicile** concernent les semaines entre les visites.",
+            "Donnez une ou deux choses, pas dix. Rendez chacune **précise**. « Buvez davantage » ne marche pas. « Un verre d’eau à chaque repas cette semaine » marche.",
+            "Reliez cela à la journée du client : « levez-vous et faites rouler vos épaules chaque fois que la bouilloire bout ».",
+            "Idées : un étirement, une marche, un changement de hauteur de bureau, un bain chaud avant de dormir, un exercice de respiration, un sommeil plus régulier. Pour l’alimentation, les médicaments ou le moral, orientez vers la bonne personne."
+          ],
+          "picture": "Un seul post-it sur le frigo, et non un manuel au fond d’un tiroir.",
+          "memoryAid": {
+            "title": "Une chose, une fois, une semaine",
+            "text": "Quoi, quand, combien de temps."
+          },
+          "onTheCouch": "Terminez par « lequel de ces exercices pourriez-vous imaginer faire ? » Ils choisissent, et sont donc plus susceptibles de le faire.",
+          "simpler": "Donnez un petit travail clair à faire à la maison, à une heure fixe. Trop de tâches, et aucune n’est faite."
+        },
+        {
+          "id": "m43-l3-stretching",
+          "heading": "Étirements sûrs à enseigner",
+          "paragraphs": [
+            "**Échauffez-vous d’abord**, par une marche ou après un exercice. **Entrez dans l’étirement lentement** en expirant. **Arrêtez à une légère tension**, jamais à la douleur. **Tenez immobile** : la routine du NHS tient 15 à 20 secondes, et votre cahier indique 15 à 30. **Ne faites pas de rebonds.** Faites les deux côtés.",
+            "**Étirement actif** : le client fait le travail. **Étirement passif** : quelqu’un d’autre ou un objet le fait, donc il doit dire si cela fait mal.",
+            "Les étirements améliorent la souplesse. Ne promettez pas qu’ils préviennent les blessures.",
+            "Montrez, observez-les faire, et corrigez. N’enseignez pas d’étirements pour une blessure récente. Les personnes enceintes et les personnes ayant une maladie doivent demander à un kinésithérapeute ou à un professionnel de santé lesquels leur conviennent."
+          ],
+          "picture": "Ouvrir doucement un tiroir. Lent et régulier gagne. Si vous tirez brusquement, il se bloque.",
+          "memoryAid": {
+            "title": "Chaud, lent, léger, immobile",
+            "text": "Quatre mots à dire en enseignant."
+          },
+          "onTheCouch": "Étirez-vous avec eux. Votre propre corps est le meilleur schéma.",
+          "simpler": "Échauffez-vous d’abord. Étirez lentement jusqu’à sentir une légère tension. Tenez immobile 15 à 20 secondes. Ne faites pas de rebonds."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m43-q3-1",
+          "prompt": "Quel conseil de soins à domicile a le plus de chances d’être suivi ?",
+          "options": [
+            "Buvez davantage",
+            "Un verre d’eau à chaque repas cette semaine",
+            "Soyez en meilleure santé",
+            "Changez toute votre alimentation"
+          ],
+          "explanation": "Il dit quoi, quand et pendant combien de temps. Les conseils vagues sont faciles à approuver et faciles à oublier."
+        },
+        {
+          "id": "m43-q3-2",
+          "prompt": "Combien de temps la routine d’après-exercice du NHS tient-elle chaque étirement ?",
+          "options": [
+            "1 à 2 secondes",
+            "5 minutes",
+            "Jusqu’à la douleur",
+            "15 à 20 secondes"
+          ],
+          "explanation": "Quinze à vingt secondes, immobile. La douleur signifie qu’on est allé trop loin."
+        },
+        {
+          "id": "m43-q3-3",
+          "prompt": "Un client demande pourquoi il devrait boire de l’eau après un massage. Quelle est la réponse honnête ?",
+          "options": [
+            "Buvez si vous avez soif, c’est juste pour le confort",
+            "Pour évacuer les toxines que j’ai libérées",
+            "Pour éliminer l’acide lactique de vos muscles",
+            "Sans eau, le massage ne fonctionnera pas"
+          ],
+          "explanation": "La soif est fréquente, et boire est raisonnable tous les jours. Les histoires de toxines et d’acide lactique ne sont pas étayées."
+        },
+        {
+          "id": "m43-q3-4",
+          "prompt": "Qu’est-ce que l’étirement passif ?",
+          "options": [
+            "Faire des rebonds en fin d’étirement",
+            "S’étirer en dormant",
+            "Quelqu’un ou quelque chose d’autre amène le corps dans l’étirement",
+            "Contracter un muscle sans bouger"
+          ],
+          "explanation": "Le client reste détendu pendant que vous, ou une sangle, faites le travail, donc il doit signaler toute douleur. Dans l’étirement actif, il le fait lui-même."
+        }
+      ]
+    },
+    {
+      "id": "m43-l4-records",
+      "title": "Rédiger et conserver les dossiers",
+      "sections": [
+        {
+          "id": "m43-l4-write",
+          "heading": "Ce qu’il faut écrire",
+          "paragraphs": [
+            "Un bon dossier permet à un autre thérapeute de comprendre ce qui s’est passé sans avoir à vous le demander.",
+            "**Consultation** : coordonnées, santé, objectifs, consentement signé. **Évaluation** : ce que la personne a dit et ce que vous avez constaté. Utilisez **SOAP** si cela vous aide : Subjectif, Objectif, Évaluation, Plan. **Soin** : date, zones, techniques, support, pression, réaction et toute réaction indésirable. **Conseils** donnés. **Plan** pour la prochaine fois. **Lettres** et courriels.",
+            "Un **schéma corporel** est rapide : annotez la silhouette avec des symboles, et ajoutez une légende.",
+            "Rédigez le jour même. Votre cahier indique dans les 24 heures.",
+            "Restez aux faits : « sensible 6 sur 10 à l’omoplate gauche » et non « se plaint beaucoup ». Le client a le droit de le lire."
+          ],
+          "picture": "Un message destiné à un inconnu qui prendra votre relais ce soir.",
+          "memoryAid": {
+            "title": "Ce qui n’est pas écrit n’a pas eu lieu",
+            "text": "C’est ce qu’une plainte ou un tribunal supposera."
+          },
+          "onTheCouch": "Rédigez le dernier massage que vous avez donné en cinq lignes, une par rubrique.",
+          "simpler": "Notez ce que la personne a dit, ce que vous avez trouvé, ce que vous avez fait et ce que vous avez conseillé. Faites-le le jour même. Restez bienveillant et factuel."
+        },
+        {
+          "id": "m43-l4-correct",
+          "heading": "Corriger les erreurs et conserver",
+          "paragraphs": [
+            "**Sur papier** : encre noire, lisible, signé ou paraphé, et daté. En cas d’erreur, **barrez d’un seul trait** pour qu’elle reste lisible, puis datez et signez la correction. Pas de correcteur liquide. Ne modifiez jamais un dossier plus tard pour vous valoriser.",
+            "**Sur ordinateur** : mot de passe, sauvegardes, et un système qui garde la trace des modifications.",
+            "**Conservation** : armoire fermée à clé ou appareil protégé. Pas dans la voiture, ni sur un ordinateur familial partagé.",
+            "**Partage** : seulement avec le consentement, seulement ce qui est nécessaire, et par un moyen sûr.",
+            "**Durée** : votre cahier indique **huit ans** pour les adultes, et jusqu’à **leurs 25 ans** pour les enfants. Cela correspond aux recommandations de type NHS, qui indiquent le 26e anniversaire si l’enfant avait 17 ans à la fin du soin. Vérifiez ce que votre assurance demande.",
+            "**Ensuite** : détruisez le papier, et supprimez les fichiers correctement."
+          ],
+          "picture": "Le journal de bord d’un navire. Écrit à l’encre, jamais arraché, et enfermé à clé.",
+          "memoryAid": {
+            "title": "Huit pour les adultes, 25 pour les enfants",
+            "text": "Des années pour l’un, un anniversaire pour l’autre."
+          },
+          "onTheCouch": "Fixez une date annuelle pour détruire les dossiers arrivés à échéance.",
+          "simpler": "Barrez les erreurs d’un seul trait et signez. Gardez les dossiers sous clé. Conservez-les huit ans pour les adultes, et jusqu’à 25 ans pour les enfants."
+        },
+        {
+          "id": "m43-l4-asked",
+          "heading": "Quand un client demande à les voir",
+          "paragraphs": [
+            "Les clients peuvent demander une copie de ce que vous conservez à leur sujet. Ils n’ont pas à dire pourquoi, et c’est en général **gratuit**.",
+            "Vous devez répondre dès que possible, et dans un délai d’**un mois** au maximum. Si la demande est complexe, vous pouvez prendre deux mois de plus, mais vous devez en donner la raison dans le premier mois.",
+            "Donnez une **copie** et gardez l’original. Vérifiez qui demande avant d’envoyer quoi que ce soit."
+          ],
+          "picture": "Une bibliothèque qui prête des photocopies, et jamais le seul exemplaire.",
+          "memoryAid": {
+            "title": "Un mois, une copie, pas de frais",
+            "text": "Les trois faits à connaître."
+          },
+          "onTheCouch": "Relisez vos trois derniers dossiers comme si vous étiez le client. Y a-t-il quelque chose qui vous gênerait ?",
+          "simpler": "Les gens peuvent voir leurs dossiers. Donnez-leur une copie, en général gratuitement, dans un délai d’un mois."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m43-q4-1",
+          "prompt": "Vous avez écrit la mauvaise jambe sur un dossier papier. Comment corriger ?",
+          "options": [
+            "La recouvrir de correcteur liquide",
+            "Un trait sur l’erreur, écrire la correction, dater et signer",
+            "Arracher la page",
+            "Ne rien faire, car vous vous en souviendrez"
+          ],
+          "explanation": "La première mention doit rester lisible, pour que personne ne puisse dire que vous avez caché quelque chose. Le correcteur ou une page manquante paraît suspect."
+        },
+        {
+          "id": "m43-q4-2",
+          "prompt": "Combien de temps votre cahier indique-t-il de conserver le dossier d’un adulte ?",
+          "options": [
+            "1 an",
+            "3 mois",
+            "Pour toujours",
+            "8 ans"
+          ],
+          "explanation": "Huit ans est aussi le chiffre des recommandations de type NHS. Garder les données indéfiniment va à l’encontre de la protection des données, qui impose de ne pas les garder plus longtemps que nécessaire."
+        },
+        {
+          "id": "m43-q4-3",
+          "prompt": "Un client demande une copie de son dossier. Que dit la règle ?",
+          "options": [
+            "Donner une copie dans un délai d’un mois, en général gratuitement",
+            "Refuser, car elles sont à vous",
+            "Facturer ce que vous voulez",
+            "Remettre les originaux"
+          ],
+          "explanation": "Les gens ont le droit d’accéder à leurs propres données. Vous gardez les originaux, car vous pourriez en avoir besoin plus tard."
+        },
+        {
+          "id": "m43-q4-4",
+          "prompt": "Quelle note a sa place dans le dossier d’un client ?",
+          "options": [
+            "Le client est un peu râleur",
+            "Il doit inventer",
+            "Sensible 6 sur 10 à l’omoplate gauche, ramené à 3 après le soin",
+            "Bavardage agréable sur les vacances, rien d’autre"
+          ],
+          "explanation": "Elle est factuelle, et elle mesure le changement. Les jugements sur le caractère d’une personne sont peu professionnels, et elle pourrait les lire."
+        }
+      ]
+    },
+    {
+      "id": "m43-l5-reflect",
+      "title": "Pratique réflexive : apprendre de chaque client",
+      "sections": [
+        {
+          "id": "m43-l5-why-when",
+          "heading": "Ce que c’est et quand le faire",
+          "paragraphs": [
+            "La **pratique réflexive** consiste à réfléchir à ce que vous avez fait pour mieux faire la fois suivante. Vous décidez ce que vous gardez et ce que vous changez.",
+            "**Schön** en a décrit deux types. **La réflexion dans l’action** se produit pendant le travail : « elle se crispe, alors je relâche ». **La réflexion sur l’action** se produit après coup : « pourquoi s’est-elle crispée, et que vais-je essayer la semaine prochaine ? »",
+            "Faites-le peu après l’événement, pendant que vous vous en souvenez. Regardez aussi ce qui a bien marché, et pas seulement les erreurs."
+          ],
+          "picture": "Un footballeur qui ajuste son jeu pendant le match, puis revoit le replay le lundi.",
+          "memoryAid": {
+            "title": "DANS le moment, SUR le chemin du retour",
+            "text": "Dans l’action, sur l’action."
+          },
+          "onTheCouch": "Après chaque client en pratique, notez trois lignes : ce qui a bien marché, ce qui n’a pas marché, et la suite.",
+          "simpler": "Réfléchissez pendant le travail et après. Demandez-vous ce qui a bien marché et ce qu’il faut changer."
+        },
+        {
+          "id": "m43-l5-models",
+          "heading": "Quatre modèles à connaître",
+          "paragraphs": [
+            "**Kolb** (1984) : un cercle. **Faire** quelque chose, y **réfléchir**, en **tirer une leçon**, l’**appliquer**, et recommencer.",
+            "**Gibbs** (1988) : six étapes. **Description, Sentiments, Évaluation, Analyse, Conclusion, Plan d’action.** Bon pour les travaux écrits.",
+            "**Quoi ? Et alors ? Et maintenant ?** Trois questions, associées à Borton, **Driscoll** et **Rolfe**. Que s’est-il passé ? Pourquoi est-ce important ? Que vais-je faire ?",
+            "**Dewey** est venu plus tôt, et voyait la réflexion comme une pensée attentive et active sur l’expérience.",
+            "**Exemple avec trois questions.** Quoi : le client a dit que la pression faisait mal. Et alors : je n’avais pas convenu d’une échelle, donc il a supporté. Et maintenant : je conviendrai d’une échelle de 1 à 10 avant de commencer."
+          ],
+          "picture": "Un rond-point (Kolb), un escalier en six marches (Gibbs), et trois pierres de gué (Quoi, Et alors, Et maintenant).",
+          "memoryAid": {
+            "title": "Description, Sentiments, Évaluation, Analyse, Conclusion, Action",
+            "text": "Les six étapes de Gibbs, dans l’ordre."
+          },
+          "onTheCouch": "Utilisez les trois questions pour vos notes quotidiennes, et Gibbs pour les études de cas.",
+          "simpler": "Il existe plusieurs façons de réfléchir. La plus simple : trois questions. Que s’est-il passé, pourquoi c’est important, et que ferez-vous ensuite ?"
+        },
+        {
+          "id": "m43-l5-tools",
+          "heading": "Les moyens de le faire",
+          "paragraphs": [
+            "**Journal** : quelques lignes par jour, sans nom de client. **Registre des soins** : une ligne de réflexion sur chaque dossier.",
+            "**Vidéo** : filmez dix minutes de votre technique, avec le consentement écrit du client, et cherchez un point à améliorer. Supprimez-la ensuite.",
+            "**Échange entre pairs** : massez-vous mutuellement et donnez un retour honnête. **Mentor** : quelqu’un plus avancé qui observera votre travail.",
+            "**Retour des clients** : posez une vraie question, comme « qu’aurais-je pu mieux faire ? »"
+          ],
+          "picture": "Des miroirs à différents angles dans un vestiaire. Chacun montre une partie que vous ne pouviez pas voir.",
+          "memoryAid": {
+            "title": "Écrire, filmer, échanger, demander",
+            "text": "Quatre miroirs."
+          },
+          "onTheCouch": "Choisissez l’un des quatre pour votre prochaine séance d’entraînement. Un seul suffit.",
+          "simpler": "Tenez un journal, filmez-vous, échangez des massages avec un ami, ou demandez à vos clients. Puis changez une chose."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m43-q5-1",
+          "prompt": "Vous remarquez qu’un client se crispe et vous allégez la pression. De quel type de réflexion s’agit-il ?",
+          "options": [
+            "Réflexion sur l’action",
+            "Réflexion dans l’action",
+            "Une analyse SWOT",
+            "Un plan d’action"
+          ],
+          "explanation": "Vous réfléchissez et changez pendant que vous travaillez. Revenir en arrière le soir même serait une réflexion sur l’action."
+        },
+        {
+          "id": "m43-q5-2",
+          "prompt": "Qu’est-ce qui vient en premier dans le cycle de Gibbs ?",
+          "options": [
+            "Plan d’action",
+            "Analyse",
+            "Sentiments",
+            "Description"
+          ],
+          "explanation": "On dit ce qui s’est passé avant d’explorer ce que cela a fait ressentir. Le plan d’action vient en dernier."
+        },
+        {
+          "id": "m43-q5-3",
+          "prompt": "Quel modèle utilise « Quoi ? Et alors ? Et maintenant ? »",
+          "options": [
+            "Driscoll",
+            "Kolb",
+            "Gibbs",
+            "Mezger"
+          ],
+          "explanation": "Driscoll s’est appuyé sur les questions de Borton, et Rolfe a utilisé les mêmes trois. Kolb a un cercle en quatre temps, Gibbs six étapes, et Mezger a nommé des gestes de massage."
+        },
+        {
+          "id": "m43-q5-4",
+          "prompt": "Vous voulez vous filmer au travail. De quoi avez-vous besoin en premier ?",
+          "options": [
+            "Une caméra professionnelle",
+            "Rien, si c’est sur votre propre téléphone",
+            "Le consentement du client, en sachant à quoi sert la vidéo",
+            "Que le client dorme"
+          ],
+          "explanation": "Une vidéo de quelqu’un sur votre table est très privée. Il doit savoir pourquoi vous la voulez, comment vous la conserverez et quand vous la supprimerez."
+        }
+      ]
+    },
+    {
+      "id": "m43-l6-grow",
+      "title": "Objectifs, DPC et votre carrière",
+      "sections": [
+        {
+          "id": "m43-l6-goals",
+          "heading": "Fixer des objectifs",
+          "paragraphs": [
+            "Ayez un objectif **à court terme** (ce mois-ci), un objectif **à moyen terme** (cette année) et un objectif **à long terme** (trois à cinq ans).",
+            "Rendez chacun **SMART** : Spécifique, Mesurable, Atteignable, Réaliste, Temporellement défini. « Progresser sur les jambes » devient « réaliser dix massages de jambe d’entraînement d’ici le 31 mars et obtenir un retour écrit sur cinq d’entre eux ».",
+            "Utilisez **SWOT** (AFOM en français) pour voir où vous en êtes. **Forces** et **Faiblesses** vous concernent. **Opportunités** et **Menaces** viennent de l’extérieur.",
+            "Par exemple : force, bon à l’écoute. Faiblesse, drapage lent. Opportunité, un club de course à proximité. Menace, trois autres thérapeutes en ville."
+          ],
+          "picture": "Un GPS. Il doit savoir où vous êtes (SWOT) et où vous allez (SMART).",
+          "memoryAid": {
+            "title": "Forces et faiblesses à l’intérieur, opportunités et menaces à l’extérieur",
+            "text": "Vous regardez dans le miroir, puis par la fenêtre."
+          },
+          "onTheCouch": "Remplissez ce soir un SWOT en quatre cases à votre sujet. Deux points par case suffisent.",
+          "simpler": "Fixez de petits objectifs clairs, avec une date. Notez ce que vous faites bien, ce que vous faites moins bien, et ce qui se passe autour de vous."
+        },
+        {
+          "id": "m43-l6-cpd",
+          "heading": "DPC : ne jamais cesser d’apprendre",
+          "paragraphs": [
+            "Le **DPC** (**développement professionnel continu**), ou CPD en anglais (continuing professional development), désigne les apprentissages que vous faites après avoir obtenu votre diplôme. Les organismes professionnels le demandent en général au renouvellement, et parfois les assureurs aussi.",
+            "Cela peut être une formation, de la lecture, l’observation d’un collègue, les premiers secours ou une nouvelle technique. Les compétences de gestion comptent aussi, comme la comptabilité et le marketing.",
+            "Tenez un **plan de DPC** (ce que j’apprendrai, pourquoi, et pour quand) et un **registre de DPC** (date, heures, ce que j’ai appris, comment cela a changé mon travail, attestation).",
+            "Prenez soin de votre **développement personnel** aussi : confiance en soi, gestion du temps et repos.",
+            "Une étude sur des thérapeutes expérimentés a placé « rechercher un apprentissage utile » à côté de bonnes relations avec les clients, d’un bon sens des affaires et d’un solide réseau."
+          ],
+          "picture": "Aiguiser un couteau de cuisine. Un peu, mais souvent : il reste sûr et utile.",
+          "memoryAid": {
+            "title": "Planifier, faire, consigner, utiliser",
+            "text": "Un DPC qui n’est pas utilisé n’est qu’une attestation."
+          },
+          "onTheCouch": "Consignez cette leçon : la date d’aujourd’hui, 15 minutes, et une chose que vous ferez différemment.",
+          "simpler": "Continuez d’apprendre après l’obtention de votre diplôme. Planifiez-le, notez-le, et utilisez-le avec vos clients."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m43-q6-1",
+          "prompt": "Quel objectif est SMART ?",
+          "options": [
+            "Progresser en massage",
+            "Réaliser dix massages de jambe d’entraînement d’ici le 31 mars et obtenir un retour sur cinq",
+            "Devenir le meilleur thérapeute du monde",
+            "Faire plus de jambes bientôt"
+          ],
+          "explanation": "Il a un chiffre, une date et un moyen de le vérifier. Les autres sonnent bien, mais on ne saurait jamais quand ils sont atteints."
+        },
+        {
+          "id": "m43-q6-2",
+          "prompt": "Dans un SWOT, l’ouverture d’une nouvelle salle de sport à côté, c’est quoi ?",
+          "options": [
+            "Une force",
+            "Une faiblesse",
+            "Un objectif",
+            "Une opportunité"
+          ],
+          "explanation": "Elle vient de l’extérieur et pourrait vous amener des clients, c’est donc une opportunité. Forces et faiblesses concernent votre personne ou votre activité."
+        },
+        {
+          "id": "m43-q6-3",
+          "prompt": "Que signifie CPD (DPC en français) ?",
+          "options": [
+            "Développement professionnel continu",
+            "Données personnelles du client",
+            "Médecin physique certifié",
+            "Consentement, confidentialité, dignité"
+          ],
+          "explanation": "C’est l’apprentissage que vous continuez après l’obtention du diplôme. Les données des clients sont importantes aussi, mais cela relève de la protection des données."
+        },
+        {
+          "id": "m43-q6-4",
+          "prompt": "Qu’est-ce qui fait d’un registre de DPC plus qu’une liste de formations ?",
+          "options": [
+            "Ajouter davantage d’attestations",
+            "L’écrire à l’encre noire",
+            "Noter ce que vous avez appris et comment cela a changé votre travail",
+            "Le montrer à chaque client"
+          ],
+          "explanation": "La valeur réside dans le changement. Les organismes professionnels peuvent demander de voir que vous avez appris quelque chose, en plus de la preuve de votre présence."
+        }
+      ]
+    }
+  ]
 }

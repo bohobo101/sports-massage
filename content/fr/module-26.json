@@ -1,3 +1,332 @@
 {
-  "lessons": []
+  "lessons": [
+    {
+      "id": "m26-l1-patellofemoral",
+      "title": "Douleur fémoropatellaire : douleur à l’avant du genou",
+      "sections": [
+        {
+          "id": "m26-l1-what",
+          "heading": "La rotule et sa gorge",
+          "paragraphs": [
+            "La **patella**, ou rotule, glisse de haut en bas dans une gorge située à l’avant du fémur, à mesure que le genou se plie et se redresse.",
+            "La **douleur fémoropatellaire** est une douleur sourde à l’avant du genou. Elle survient souvent dans les escaliers, en s’accroupissant, en courant, ou en restant longtemps assis genoux pliés. La surcharge ou une augmentation brutale de l’activité en est une cause courante, et parfois la rotule ne suit pas bien sa gorge."
+          ],
+          "picture": "Un train sur ses rails. Faites rouler trop de trains trop vite, ou laissez-en un légèrement décalé, et les rails finissent par faire mal.",
+          "memoryAid": {
+            "title": "Escaliers, squats, sièges de cinéma",
+            "text": "Monter les marches, s’accroupir et rester assis longtemps genoux pliés sont les déclencheurs classiques."
+          },
+          "onTheCouch": "Interrogez sur les escaliers, les longues positions assises, et tout changement récent dans l’entraînement, les chaussures ou le sol de course.",
+          "simpler": "La douleur fémoropatellaire est une gêne à l’avant du genou, autour de la rotule. Les escaliers, les squats et les longues positions assises la déclenchent souvent, et faire trop, trop vite en est une cause courante."
+        },
+        {
+          "id": "m26-l1-care",
+          "heading": "Charge et force",
+          "paragraphs": [
+            "Réduire les activités douloureuses et renforcer les muscles sont le plan habituel. Une revue Cochrane a montré que l’exercice peut réduire la douleur et améliorer la fonction, et que travailler les hanches en plus des genoux peut aider davantage que les genoux seuls. Les preuves sont de faible qualité, donc aucun exercice unique ne se détache.",
+            "Demandez un avis urgent si le genou est très douloureux ou très gonflé, a changé de forme, se bloque ou se dérobe, ne supporte pas le poids du corps, ou est chaud et rouge avec de la fièvre. Conseillez un médecin traitant s’il ne s’améliore pas en quelques semaines."
+          ],
+          "picture": "Le genou d’une marionnette tenu par deux fils, un venant de la cuisse et un de la hanche. Les deux doivent bien tirer.",
+          "memoryAid": {
+            "title": "Hanche et cuisse, partagent la charge",
+            "text": "Renforcez les hanches autant que l’avant de la cuisse."
+          },
+          "onTheCouch": "Observez la hanche en plus du genou. Les muscles de la hanche et de la cuisse contribuent tous deux à contrôler la position de la rotule.",
+          "simpler": "Réduisez ce qui fait mal, puis renforcez les hanches et les cuisses. Demandez un avis urgent si le genou se bloque, se dérobe, ne supporte pas le poids du corps ou est très gonflé."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m26-q1-1",
+          "prompt": "Qu’est-ce que la patella ?",
+          "options": [
+            "La rotule",
+            "Le tibia",
+            "Un muscle de la cuisse",
+            "L’articulation de la cheville"
+          ],
+          "explanation": "La patella est la rotule. Le tibia est l’os de la jambe, le muscle de la cuisse est un muscle, et l’articulation de la cheville est plus bas."
+        },
+        {
+          "id": "m26-q1-2",
+          "prompt": "Quel mouvement quotidien déclenche souvent la douleur fémoropatellaire ?",
+          "options": [
+            "Monter ou descendre les escaliers",
+            "Soulever une tasse",
+            "Cligner des yeux",
+            "Lire"
+          ],
+          "explanation": "Les escaliers chargent la rotule. Soulever une tasse, cligner des yeux et lire sollicitent peu le genou."
+        },
+        {
+          "id": "m26-q1-3",
+          "prompt": "Quel signe indique qu’il faut orienter le client vers un médecin ?",
+          "options": [
+            "Une gêne à l’avant du genou dans les escaliers",
+            "Un genou qui se bloque ou se dérobe",
+            "Une légère raideur après la position assise",
+            "Une gêne en s’accroupissant"
+          ],
+          "explanation": "Le blocage et la dérobade demandent un examen médical. Les autres font partie du tableau habituel de cette affection."
+        },
+        {
+          "id": "m26-q1-4",
+          "prompt": "Quel programme d’exercices a le plus de preuves d’efficacité dans la douleur fémoropatellaire ?",
+          "options": [
+            "Hanches et genoux ensemble",
+            "Genoux seulement",
+            "Étirements du cou",
+            "Repos complet"
+          ],
+          "explanation": "Une revue Cochrane a trouvé que les exercices des hanches et des genoux ensemble peuvent réduire davantage la douleur que les exercices des genoux seuls. Les preuves sont de faible qualité, mais le repos complet et les étirements du cou ne sont pas soutenus ici."
+        }
+      ]
+    },
+    {
+      "id": "m26-l2-itb",
+      "title": "Bandelette ilio-tibiale : l’extérieur du genou",
+      "sections": [
+        {
+          "id": "m26-l2-what",
+          "heading": "Ce qu’est la bandelette",
+          "paragraphs": [
+            "La **bandelette ilio-tibiale (BIT)** est une épaisse bande de fascia qui descend le long de l’extérieur de la cuisse, de la hanche jusque juste sous le genou. Le tenseur du fascia lata et le grand fessier s’y rattachent tous deux.",
+            "La douleur de la BIT se ressent à l’extérieur du genou, souvent chez les coureurs et les cyclistes. On l’attribuait autrefois au frottement de la bande sur l’os. Une étude sur des cadavres et des imageries suggère plutôt que la bande comprime une couche de graisse sensible, vers 30 degrés de flexion du genou."
+          ],
+          "picture": "Une ceinture de sécurité posée sur un coussin moelleux. La ceinture ne glisse pas beaucoup, mais à chaque serrage, le coussin est écrasé.",
+          "memoryAid": {
+            "title": "Bande à l’extérieur, écrasée et non frottée",
+            "text": "La bande descend à l’extérieur, et la pression sur le tissu situé dessous est l’idée principale."
+          },
+          "onTheCouch": "Interrogez sur l’entraînement, surtout la course et le vélo, et sur l’endroit précis de la douleur. Comparez les deux côtés, et vérifiez la hanche en plus du genou.",
+          "simpler": "La bandelette ilio-tibiale est une forte bande qui descend à l’extérieur de la cuisse. La douleur à l’extérieur du genou peut venir de la bande qui comprime un tissu sensible à chaque flexion du genou."
+        },
+        {
+          "id": "m26-l2-care",
+          "heading": "Prendre en charge la douleur de la BIT",
+          "paragraphs": [
+            "Réduire l’activité qui la déclenche est un bon début. Dans une revue, la force des abducteurs de la hanche était plus faible chez les coureuses ayant une douleur de la BIT, donc le renforcement de la hanche est souvent inclus. Cela montre un lien, non une cause prouvée.",
+            "Vous n’étirerez guère la bande elle-même. Dans une étude, elle s’allongeait de moins d’un demi pour cent quand le muscle qui s’y rattache se contractait. Travaillez plutôt les muscles autour de la hanche. Demandez un avis urgent si le genou se bloque, se dérobe ou est très gonflé."
+          ],
+          "picture": "Essayer d’étirer une ceinture en cuir à la main. Vous n’irez pas loin, mais vous pouvez déplacer la boucle.",
+          "memoryAid": {
+            "title": "Laissez la bande, travaillez les muscles",
+            "text": "La bande s’étire à peine. Les muscles de la hanche sont la partie que vous pouvez changer."
+          },
+          "onTheCouch": "Demandez au client de vous montrer son trajet ou son mouvement habituel, puis proposez-lui un seul changement à essayer avant la prochaine séance.",
+          "simpler": "Réduisez la course ou le vélo qui la déclenchent, et renforcez la hanche. La bande elle-même s’étire à peine, donc travaillez les muscles qui tirent dessus. Un genou qui se bloque ou très gonflé demande un avis urgent."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m26-q2-1",
+          "prompt": "Où se trouve la bandelette ilio-tibiale ?",
+          "options": [
+            "Le long de l’intérieur de la cuisse",
+            "Le long de l’extérieur de la cuisse",
+            "En travers de l’arrière du genou",
+            "Sous le pied"
+          ],
+          "explanation": "La bande descend le long de l’extérieur de la cuisse. L’intérieur, l’arrière du genou et la plante ne sont pas son trajet."
+        },
+        {
+          "id": "m26-q2-2",
+          "prompt": "Quel muscle se rattache à la bandelette ilio-tibiale ?",
+          "options": [
+            "Le tenseur du fascia lata",
+            "Le soléaire",
+            "Le tibial postérieur",
+            "Le platysma"
+          ],
+          "explanation": "Le tenseur du fascia lata se rattache à la bande, avec le grand fessier. Le soléaire, le tibial postérieur et le platysma ne font pas partie de ce système."
+        },
+        {
+          "id": "m26-q2-3",
+          "prompt": "Pourquoi étirer la bande elle-même aide-t-il peu ?",
+          "options": [
+            "Elle s’allonge à peine",
+            "Elle est faite d’os",
+            "Elle fait partie du mollet",
+            "Elle est toujours déchirée"
+          ],
+          "explanation": "Dans une étude, elle s’allongeait de moins d’un demi pour cent. C’est un fascia résistant, pas un os, et une déchirure n’est pas le problème habituel."
+        },
+        {
+          "id": "m26-q2-4",
+          "prompt": "Que suggère l’étude anatomique sur la cause de la douleur de la BIT ?",
+          "options": [
+            "La bande comprimant une couche de graisse sensible",
+            "Une rotule cassée",
+            "Un nerf coincé dans le pied",
+            "Un étirement excessif du mollet"
+          ],
+          "explanation": "La bande semble comprimer une graisse sensible vers 30 degrés de flexion du genou. L’ancienne idée était le frottement sur l’os, que l’étude a remise en question."
+        }
+      ]
+    },
+    {
+      "id": "m26-l3-plantar",
+      "title": "Fascia plantaire : la douleur sous le talon",
+      "sections": [
+        {
+          "id": "m26-l3-what",
+          "heading": "La feuille résistante de la plante",
+          "paragraphs": [
+            "Le **fascia plantaire** est une bande de tissu solide qui longe la plante du pied, du talon jusqu’à l’avant du pied. Il soutient la voûte et absorbe les contraintes de la marche et de la course.",
+            "La **fasciite plantaire** est une douleur sous le talon et la voûte. Elle est souvent pire aux premiers pas après le sommeil ou le repos, s’apaise quand le client se met en mouvement, et revient après une longue station debout, une marche ou une course."
+          ],
+          "picture": "Une corde d’arc le long de la plante. La tension soutient la voûte, et une traction excessive la rend douloureuse au talon.",
+          "memoryAid": {
+            "title": "Les premiers pas font mal",
+            "text": "La douleur du matin sous le talon est un signe plantaire classique."
+          },
+          "onTheCouch": "Interrogez sur les premiers pas du matin, les heures passées debout sur des sols durs, et toute nouvelle activité. Repérez le point sensible, en général juste devant l’os du talon.",
+          "simpler": "Le fascia plantaire est une forte bande sous le pied qui soutient la voûte. Quand il est douloureux, le talon fait le plus mal aux premiers pas après le repos."
+        },
+        {
+          "id": "m26-l3-care",
+          "heading": "Soins et orientation",
+          "paragraphs": [
+            "Des chaussures amorties avec un bon soutien de voûte, moins de station debout, et des étirements réguliers du mollet et de la plante sont le début habituel. Dans un petit essai, des montées lentes sur la pointe des pieds avec une serviette sous les orteils ont donné de meilleurs résultats que les étirements à trois mois, même si les deux groupes étaient semblables au bout d’un an.",
+            "Conseillez un médecin traitant si la douleur est sévère, s’aggrave, ou ne s’améliore pas après deux semaines d’auto-soins. Les picotements ou la perte de sensibilité du pied demandent aussi un médecin, et c’est aussi le cas de toute douleur du pied chez un client diabétique."
+          ],
+          "picture": "Un élastique trop de fois étiré. Laissez-le se reposer, et reconstruisez-le lentement plutôt que de le faire claquer.",
+          "memoryAid": {
+            "title": "Mollet, plante, chaussures",
+            "text": "Vérifiez le mollet, traitez la plante avec douceur, et regardez les chaussures."
+          },
+          "onTheCouch": "Demandez quelles chaussures le client porte le plus. Les tongs, les talons hauts et les pieds nus sur des sols durs peuvent tous aggraver la douleur.",
+          "simpler": "De bonnes chaussures, moins de station debout, et des étirements du mollet et de la plante sont le début habituel. Consultez un médecin si l’état ne s’améliore pas après deux semaines, si le pied picote ou s’engourdit, ou si le client est diabétique."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m26-q3-1",
+          "prompt": "Où court le fascia plantaire ?",
+          "options": [
+            "Le long de la plante, du talon aux orteils",
+            "Le long de l’arrière de la cuisse",
+            "En travers du haut du genou",
+            "À l’intérieur de l’oreille"
+          ],
+          "explanation": "Le fascia plantaire court le long de la plante. L’arrière de la cuisse, le genou et l’oreille ne sont pas son trajet."
+        },
+        {
+          "id": "m26-q3-2",
+          "prompt": "Quand la douleur du fascia plantaire est-elle souvent la pire ?",
+          "options": [
+            "Aux premiers pas du matin",
+            "Assis les pieds surélevés",
+            "En nageant",
+            "Pendant le sommeil"
+          ],
+          "explanation": "Les premiers pas du matin sont un moment classique pour la douleur du fascia plantaire. Être assis les pieds surélevés et nager allègent la charge, et le sommeil ne sollicite pas la plante."
+        },
+        {
+          "id": "m26-q3-3",
+          "prompt": "Lequel de ces signes signifie que le client doit consulter un médecin ?",
+          "options": [
+            "Douleur aux premiers pas du matin",
+            "Picotements ou perte de sensibilité du pied",
+            "Légère sensibilité au talon",
+            "Gêne après une longue marche"
+          ],
+          "explanation": "Les picotements ou la perte de sensibilité demandent un médecin. Les trois autres font partie du tableau habituel de la fasciite plantaire."
+        },
+        {
+          "id": "m26-q3-4",
+          "prompt": "Un client diabétique a une légère douleur au talon. Que lui conseillez-vous ?",
+          "options": [
+            "L’ignorer, car elle est légère",
+            "Consulter un médecin traitant",
+            "Marcher pieds nus pour endurcir le pied",
+            "Attendre six mois"
+          ],
+          "explanation": "Les problèmes de pied peuvent être plus graves chez les diabétiques, donc même une douleur légère doit être vérifiée. Attendre ou marcher pieds nus pourrait aggraver le problème."
+        }
+      ]
+    },
+    {
+      "id": "m26-l4-ankle-foot",
+      "title": "Cheville et pied : entorses et points à vérifier",
+      "sections": [
+        {
+          "id": "m26-l4-what",
+          "heading": "La cheville comme une charnière",
+          "paragraphs": [
+            "La cheville est une articulation en charnière, qui ne permet donc que de relever et d’abaisser le pied. Incliner le pied vers l’intérieur et l’extérieur se fait dans les articulations situées juste en dessous. Des ligaments de chaque côté maintiennent la cheville stable.",
+            "Environ neuf entorses de cheville sur dix surviennent quand le pied se retourne vers l’intérieur et étire les ligaments externes, surtout les ligaments **talofibulaire antérieur** et **calcanéofibulaire**. Le module 17 traite en détail de la cheville retournée, et cette leçon ajoute comment la vérifier."
+          ],
+          "picture": "Une charnière de porte avec une goupille desserrée d’un côté. Poussez-la dans le mauvais sens, et le côté desserré cède.",
+          "memoryAid": {
+            "title": "Retournement vers l’intérieur, déchirure à l’extérieur",
+            "text": "Le pied se retourne vers l’intérieur, et les ligaments externes encaissent la contrainte."
+          },
+          "onTheCouch": "Demandez comment c’est arrivé, si le client a entendu un craquement ou un claquement, et s’il a pu marcher ensuite. Les entorses antérieures comptent aussi, car elles augmentent le risque d’une nouvelle entorse.",
+          "simpler": "La cheville est une charnière qui fait monter et descendre le pied. La plupart des entorses surviennent quand le pied se retourne vers l’intérieur et étire les ligaments externes."
+        },
+        {
+          "id": "m26-l4-check",
+          "heading": "Un contrôle simple, et l’orientation",
+          "paragraphs": [
+            "Comparez les deux chevilles pour le gonflement, les ecchymoses et la douleur à la palpation, et observez la marche du client. Dans une entorse, la douleur à la palpation se trouve souvent directement sur les ligaments lésés. Une douleur à la palpation de l’os est une raison de vérifier une fracture.",
+            "Envoyez le client aux urgences, ou appelez le numéro d’urgence de votre pays, en cas de craquement au moment de la blessure, de déformation, d’engourdissement ou de fourmillements, ou de peau bleue, grise ou froide. Appelez votre ligne locale de conseil médical s’il ne peut pas poser le pied. Évitez le massage pendant les deux premiers jours, car il peut aggraver le gonflement."
+          ],
+          "picture": "Une liste de contrôle sur un bloc-notes, avec chaque case cochée, des orteils jusqu’au tibia.",
+          "memoryAid": {
+            "title": "Des orteils vers le haut, des deux côtés",
+            "text": "Vérifiez d’abord le pied, puis remontez la jambe, et comparez toujours les deux côtés."
+          },
+          "onTheCouch": "Demandez au client de faire quelques pas, et notez toute boiterie ou douleur en prenant appui.",
+          "simpler": "Comparez les deux chevilles et observez la marche du client. Un craquement, une déformation, un engourdissement ou une peau froide signifient les urgences. Ne massez pas une entorse récente pendant les deux premiers jours."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m26-q4-1",
+          "prompt": "Quel type d’articulation est la cheville ?",
+          "options": [
+            "Une articulation en charnière",
+            "Une articulation sphéroïde",
+            "Une articulation trochoïde (pivot)",
+            "Une articulation fixe"
+          ],
+          "explanation": "La cheville est une charnière qui fait monter et descendre le pied. Le mouvement de bascule peut sembler en faire davantage, mais il se produit dans les articulations situées sous la cheville."
+        },
+        {
+          "id": "m26-q4-2",
+          "prompt": "Un client ne peut pas prendre appui sur la cheville et présente une déformation visible. Que faites-vous ?",
+          "options": [
+            "Masser doucement",
+            "L’orienter pour un avis médical urgent",
+            "La faire passer en marchant",
+            "La bander serré et attendre"
+          ],
+          "explanation": "L’impossibilité de prendre appui et la déformation font penser à une fracture possible, donc orientez en urgence. Les autres options font courir un risque."
+        },
+        {
+          "id": "m26-q4-3",
+          "prompt": "Quels ligaments sont le plus souvent étirés dans une cheville retournée ?",
+          "options": [
+            "Les ligaments externes",
+            "Seulement les ligaments internes",
+            "Les ligaments du crâne",
+            "Seulement les ligaments du genou"
+          ],
+          "explanation": "Les ligaments externes sont en général étirés quand le pied se retourne vers l’intérieur. Les autres ligaments ne sont pas le siège habituel de la cheville retournée."
+        },
+        {
+          "id": "m26-q4-4",
+          "prompt": "Un client s’est foulé la cheville hier. Faut-il la masser aujourd’hui ?",
+          "options": [
+            "Oui, aussi profondément que possible",
+            "Non, le massage peut aggraver le gonflement pendant les deux premiers jours",
+            "Oui, mais seulement avec des pierres chaudes",
+            "Seulement s’il ne peut pas se tenir debout dessus"
+          ],
+          "explanation": "Le NHS déconseille le massage et la chaleur pendant les deux premiers jours. Si le client ne peut pas se tenir debout, il a besoin d’un avis médical, non d’un massage."
+        }
+      ]
+    }
+  ]
 }

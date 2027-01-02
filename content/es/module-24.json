@@ -1,3 +1,148 @@
 {
-  "lessons": []
+  "lessons": [
+    {
+      "id": "m24-l1-disc",
+      "title": "Hernia discal: el «disco desplazado»",
+      "sections": [
+        {
+          "id": "m24-l1-what",
+          "heading": "Qué es un disco y qué falla",
+          "paragraphs": [
+            "Entre la mayoría de las vértebras hay un disco: un anillo externo resistente, llamado **anillo fibroso**, que rodea un centro blando, llamado **núcleo pulposo**. En el Módulo 11 están las piezas básicas si necesitas un repaso.",
+            "En una **hernia discal**, el anillo externo se rompe o se debilita y el centro blando sale hacia fuera. Si presiona una raíz nerviosa, el nervio envía dolor, hormigueo o entumecimiento a lo largo de su recorrido hasta la pierna o el brazo."
+          ],
+          "picture": "Un dónut relleno de mermelada apretado demasiado por un lado. La mermelada encuentra el punto débil y rebosa, y puede presionar el nervio cercano.",
+          "memoryAid": {"title": "El anillo aguanta, la gelatina se sale", "text": "El anillo fibroso es el anillo. El núcleo es la gelatina. Un anillo roto deja que la gelatina presione un nervio."},
+          "onTheCouch": "El dolor puede ir acumulándose con el tiempo o empezar de golpe tras una lesión. Pregunta cuál fue, hacia dónde viaja el dolor y si hay hormigueo, entumecimiento o debilidad.",
+          "simpler": "Un disco es un cojín entre dos huesos de la columna. Su anillo externo resistente puede romperse, y el centro blando puede salirse y presionar un nervio. Eso puede causar dolor, hormigueo o entumecimiento en una pierna o un brazo."
+        },
+        {
+          "id": "m24-l1-signs",
+          "heading": "Signos que apuntan a una hernia",
+          "paragraphs": [
+            "El dolor lumbar suele ser el primer síntoma. Si el disco presiona un nervio, tu cliente también puede tener dolor agudo por detrás de una pierna, hormigueo, entumecimiento o debilidad. Toser, estornudar o moverse puede empeorar el dolor ciático.",
+            "Muchas personas con una hernia discal no tienen ningún síntoma, y la mayoría de las que la tienen mejoran poco a poco sin cirugía. La actividad suave ayuda a la recuperación."
+          ],
+          "picture": "Un mapa de la pierna con una ruta trazada que baja desde la zona lumbar hasta el pie, como un trayecto de autobús con varias paradas.",
+          "memoryAid": {"title": "Baja, hormiguea, debilita", "text": "Un dolor que baja por una pierna, hormigueo o entumecimiento y debilidad sugieren que hay un nervio implicado."},
+          "onTheCouch": "Llama al número de emergencias de tu zona o de tu país, o ve a urgencias, ante entumecimiento alrededor de las nalgas o los genitales, pérdida de sensibilidad en las piernas o pérdida del control de la vejiga o el intestino. Sugiere ver al médico de cabecera si el dolor no mejora tras unas semanas.",
+          "simpler": "Una hernia discal puede causar dolor de espalda, y a veces dolor, hormigueo o debilidad en una pierna. Muchas personas nunca saben que la tienen. El entumecimiento alrededor de las nalgas, o perder el control de la vejiga o el intestino, es una urgencia."
+        }
+      ],
+      "questions": [
+        {"id": "m24-q1-1", "prompt": "¿Cómo se llama el centro blando de un disco?", "options": ["Anillo fibroso", "Núcleo pulposo", "Canal vertebral", "Membrana sinovial"], "explanation": "El núcleo pulposo es el centro blando. El anillo fibroso es el anillo externo resistente, y la membrana sinovial pertenece a las articulaciones, no a los discos."},
+        {"id": "m24-q1-2", "prompt": "¿Qué conjunto de síntomas sugiere que un disco está irritando un nervio?", "options": ["Un dolor en ambos hombros", "Dolor agudo por detrás de una pierna, con hormigueo en el pie", "Un moratón en el muslo", "Picor en la piel de la espalda"], "explanation": "Un dolor que baja por una pierna con hormigueo sugiere que hay un nervio implicado. Un dolor de hombros, un moratón o un picor no siguen el recorrido de un nervio desde la zona lumbar."},
+        {"id": "m24-q1-3", "prompt": "Tu cliente con dolor de espalda tiene debilidad y entumecimiento nuevos en una pierna. ¿Qué es lo correcto?", "options": ["Tratarlo como un caso normal de masaje", "Derivar para valoración médica", "Estirar la pierna con fuerza", "Ignorarlo si el dolor es poco"], "explanation": "La debilidad con entumecimiento sugiere que un nervio está afectado, así que deriva. Aquí un dolor leve no tranquiliza. Si se ven afectadas las dos piernas, la vejiga o el intestino, es una urgencia."},
+        {"id": "m24-q1-4", "prompt": "¿Qué afirmación sobre las hernias discales es cierta?", "options": ["Siempre causan dolor", "Siempre necesitan cirugía", "Muchas personas tienen una sin ningún síntoma", "El reposo absoluto en cama es el mejor tratamiento"], "explanation": "Muchas personas nunca saben que la tienen. Normalmente no hace falta cirugía, y la actividad suave ayuda a recuperarse antes que un reposo largo."}
+      ]
+    },
+    {
+      "id": "m24-l2-whiplash",
+      "title": "Latigazo cervical: grados 0 a IV",
+      "sections": [
+        {
+          "id": "m24-l2-what",
+          "heading": "Qué es el latigazo cervical",
+          "paragraphs": [
+            "El **latigazo cervical** es una lesión del cuello causada por un movimiento repentino de la cabeza. Los accidentes de tráfico son la causa más común, pero también pueden provocarlo resbalones, caídas y lesiones deportivas.",
+            "Los síntomas habituales son dolor de cuello, rigidez, dolores de cabeza y dolor o espasmo muscular en los hombros y los brazos. Pueden tardar varias horas en empezar. La mayoría de la gente mejora en dos o tres meses, aunque algunas personas tienen síntomas más tiempo."
+          ],
+          "picture": "Un muñeco cabezón en una carretera con baches. La cabeza no lleva cinturón, así que va dando bandazos hasta que se para.",
+          "memoryAid": {"title": "Latigazo ahora, dolor luego", "text": "La cabeza se mueve de repente y el dolor puede tardar horas en llegar."},
+          "onTheCouch": "Pregunta cómo ocurrió la lesión y cuándo empezaron los síntomas. El movimiento diario ayuda a recuperarse, y el NHS desaconseja el collarín y el reposo prolongado.",
+          "simpler": "El latigazo cervical es una lesión del cuello por un movimiento repentino de la cabeza, a menudo en un accidente de coche. El dolor y la rigidez pueden tardar horas en empezar. La mayoría mejora en dos o tres meses."
+        },
+        {
+          "id": "m24-l2-grades",
+          "heading": "Los grados",
+          "paragraphs": [
+            "El latigazo cervical suele graduarse de 0 a IV. En el **grado 0** no hay molestias ni signos. En el **grado I** hay dolor o rigidez de cuello sin signos físicos. El **grado II** añade signos físicos como menos movimiento y puntos sensibles.",
+            "El **grado III** añade signos neurológicos como debilidad, reflejos reducidos o entumecimiento. El **grado IV** es una fractura o una luxación. Los grados III y IV necesitan derivación médica, y también cualquier grado del que no estés seguro."
+          ],
+          "picture": "Una escalera de cinco peldaños. Cada peldaño añade un signo peor, y el de arriba necesita una ambulancia, no una camilla de masaje.",
+          "memoryAid": {"title": "De cero a cuatro, los nervios en el tres", "text": "En cero, nada. En uno, solo dolor. En dos, signos físicos. En tres, signos de los nervios. En cuatro, rotura."},
+          "onTheCouch": "Debilidad, hormigueo, dificultad para caminar o una sensación de descarga eléctrica tras una lesión de cuello necesitan consejo médico urgente. No trates. Graduar requiere formación, y un estudio de 2021 vio que los clínicos a menudo no coincidían.",
+          "simpler": "El latigazo cervical se gradúa de 0 a IV. El grado I es solo dolor. El grado II añade signos físicos. El grado III añade signos de los nervios y el grado IV es una fractura o una luxación. Los grados III y IV necesitan un médico."
+        }
+      ],
+      "questions": [
+        {"id": "m24-q2-1", "prompt": "¿Qué causa el latigazo cervical?", "options": ["Estar mucho tiempo sentado sin moverse", "Un movimiento repentino de la cabeza", "Dormir sin almohada", "Estiramientos lentos de cuello"], "explanation": "El latigazo cervical viene de un movimiento repentino de la cabeza, como en un accidente de coche. Estar quieto o una mala noche pueden dejar el cuello rígido, pero eso no es un latigazo."},
+        {"id": "m24-q2-2", "prompt": "¿Qué grado añade signos neurológicos como debilidad o entumecimiento?", "options": ["Grado 0", "Grado I", "Grado II", "Grado III"], "explanation": "En el grado III aparecen los signos neurológicos. El grado I es solo dolor y el grado II añade signos físicos como menos movimiento."},
+        {"id": "m24-q2-3", "prompt": "¿Qué grado es una fractura o una luxación?", "options": ["Grado II", "Grado III", "Grado IV", "Grado I"], "explanation": "El grado IV es una fractura o una luxación. El grado III es fácil de confundir, pero significa signos de los nervios. Ambos necesitan atención médica."},
+        {"id": "m24-q2-4", "prompt": "Tu cliente ha tenido un accidente de coche esta mañana y se encuentra bien. ¿Qué le dices?", "options": ["Que no puede tener latigazo cervical", "Que los síntomas pueden tardar varias horas en empezar", "Que lleve collarín por si acaso", "Que guarde cama una semana"], "explanation": "Los síntomas del latigazo pueden tardar horas en aparecer, así que encontrarse bien ahora no lo descarta. El NHS desaconseja los collarines y el reposo prolongado del cuello."}
+      ]
+    },
+    {
+      "id": "m24-l3-lower-cross",
+      "title": "El patrón cruzado inferior y la pelvis",
+      "sections": [
+        {
+          "id": "m24-l3-pattern",
+          "heading": "El patrón, no un solo músculo",
+          "paragraphs": [
+            "El **patrón cruzado inferior** es una teoría del médico Vladimir Janda. Dice que los flexores de cadera y los extensores lumbares tienden a estar tensos, mientras que los abdominales profundos y los glúteos tienden a estar débiles.",
+            "Es un patrón que buscar, no un diagnóstico. No hay pruebas consensuadas que lo confirmen, y muchas personas con esta postura no tienen dolor, así que valóralo junto a los síntomas y el movimiento de tu cliente."
+          ],
+          "picture": "Una gran letra X dibujada sobre alguien de perfil. Una línea une las dos zonas tensas y la otra une las dos débiles.",
+          "memoryAid": {"title": "La X marca la pelvis", "text": "Línea tensa: de los flexores de cadera a la zona lumbar. Línea débil: del vientre a las nalgas. Se cruzan en la pelvis."},
+          "onTheCouch": "Si ves una pelvis inclinada hacia delante y una curva lumbar marcada, anótalo. Luego observa cómo se mueve tu cliente antes de decidir que importa.",
+          "simpler": "El patrón cruzado inferior es un conjunto habitual de músculos tensos y débiles alrededor de las caderas y la zona lumbar. La parte delantera de la cadera y la zona lumbar tienden a estar tensas, y el vientre profundo y las nalgas, débiles."
+        },
+        {
+          "id": "m24-l3-pelvis",
+          "heading": "Qué tiene que ver la pelvis con la espalda",
+          "paragraphs": [
+            "La pelvis une la columna con las piernas. En la teoría de Janda, los músculos tensos y débiles inclinan hacia abajo la parte delantera de la pelvis, lo que se llama **anteversión pélvica**. La zona lumbar se curva entonces más hacia dentro, lo que se llama un aumento de la **lordosis lumbar**.",
+            "No se ha demostrado que esto cause dolor. Trátalo como una posible parte del conjunto, y cuida de no decir a tus clientes que su postura está mal o dañada."
+          ],
+          "picture": "Un cuenco de sopa sujeto a la altura de las caderas. Inclina hacia abajo la parte delantera del cuenco, la sopa se derrama sobre los pies y la zona lumbar se arquea.",
+          "memoryAid": {"title": "El cuenco se inclina, la espalda se hunde", "text": "La parte delantera de la pelvis se inclina hacia abajo y la curva lumbar se acentúa."},
+          "onTheCouch": "Pide a tu cliente que se ponga de perfil, para ver juntas la pelvis y la zona lumbar. Describe lo que ves con palabras sencillas y amables.",
+          "simpler": "La pelvis es como un cuenco. Si la parte de delante se inclina hacia abajo, la zona lumbar se curva más. Mucha gente está así sin dolor, así que es algo que observar, no un defecto."
+        }
+      ],
+      "questions": [
+        {"id": "m24-q3-1", "prompt": "En el patrón cruzado inferior, ¿qué músculos tienden a estar tensos?", "options": ["Abdominales profundos y glúteos", "Flexores de cadera y extensores lumbares", "Solo los gemelos", "Solo los flexores del cuello"], "explanation": "Los flexores de cadera y los extensores lumbares tienden a estar tensos. Los abdominales profundos y los glúteos tienden a estar débiles, que es lo contrario."},
+        {"id": "m24-q3-2", "prompt": "En la teoría de Janda, ¿qué le pasa a la zona lumbar cuando la parte delantera de la pelvis se inclina hacia abajo?", "options": ["La curva hacia dentro se acentúa", "La curva desaparece", "Las vértebras se acortan", "No cambia nada"], "explanation": "La zona lumbar se curva más hacia dentro, lo que se llama aumento de la lordosis lumbar. Una espalda más plana acompaña a la pelvis inclinada en el otro sentido."},
+        {"id": "m24-q3-3", "prompt": "¿Es el patrón cruzado inferior un diagnóstico?", "options": ["Sí, siempre", "No, es un patrón que buscar junto a los síntomas", "Sí, pero solo en deportistas", "No, porque siempre es indoloro"], "explanation": "Es un patrón que buscar, no un diagnóstico. Muchas personas lo muestran sin dolor, así que para valorarlo hacen falta también los síntomas y el movimiento."},
+        {"id": "m24-q3-4", "prompt": "Tu cliente tiene la pelvis inclinada, pero no le duele y se mueve bien. ¿Cuál es la mejor respuesta?", "options": ["Decirle que su postura le está dañando la espalda", "Anotarlo y no tratarlo como un defecto", "Derivar con urgencia", "Diagnosticar síndrome cruzado inferior"], "explanation": "Mucha gente está así sin dolor, así que anótalo y sigue. Llamarlo daño es falso y podría preocuparle, y el patrón no es un diagnóstico."}
+      ]
+    },
+    {
+      "id": "m24-l4-sciatica",
+      "title": "Irritación ciática y señales para derivar",
+      "sections": [
+        {
+          "id": "m24-l4-what",
+          "heading": "Irritación ciática",
+          "paragraphs": [
+            "La **ciática** es un dolor que sigue el nervio ciático, normalmente desde la nalga por detrás de una pierna, y a menudo hasta el pie. Puede acompañarse de hormigueo, entumecimiento y debilidad. El dolor de espalda solo probablemente no es ciática.",
+            "Una hernia discal es la causa más común, pero hay otras, en la columna y fuera de ella. El nervio ciático es el nervio más grande del cuerpo. Sus raíces salen de la columna desde L4 hasta S3, y está formado por los nervios tibial y peroneo."
+          ],
+          "picture": "Una larga manguera de jardín con un pliegue en algún punto. El agua se acumula y la presión se nota lejos del pliegue.",
+          "memoryAid": {"title": "De L4 a S3, más allá de la rodilla", "text": "Las raíces van de L4 a S3, y el nervio sigue bajando por la pierna."},
+          "onTheCouch": "Anota el recorrido del dolor, de la nalga al pie, y si cambia al sentarse, agacharse o estar de pie.",
+          "simpler": "La ciática es un dolor que sigue el nervio ciático, desde la nalga por detrás de una pierna. La causa más común es una hernia discal, pero hay otras."
+        },
+        {
+          "id": "m24-l4-referral",
+          "heading": "Señales para derivar que no debes pasar por alto",
+          "paragraphs": [
+            "Envía a tu cliente a urgencias, o llama al número de emergencias de tu zona o de tu país, ante ciática en ambos lados, debilidad o entumecimiento graves o que empeoran en las dos piernas, entumecimiento alrededor de los genitales o las nalgas, o problemas nuevos para controlar la vejiga o el intestino. Pueden ser signos de una compresión grave de los nervios.",
+            "Sugiere ver al médico de cabecera si el dolor empeora, impide las actividades normales o no ha mejorado tras unas semanas. En los demás casos, el consejo habitual es seguir moviéndose, porque la ciática suele calmarse en unas semanas o unos meses."
+          ],
+          "picture": "Un semáforo con una señal de aviso muy clara. Rojo significa parar y derivar al momento.",
+          "memoryAid": {"title": "Vejiga, trasero, dos piernas", "text": "Cambios de vejiga o intestino, entumecimiento en el trasero o problemas en las dos piernas: al hospital ya."},
+          "onTheCouch": "Pide a tu cliente que te cuente, en privado y con palabras sencillas, cualquier cambio en la vejiga o el intestino. No trates hasta haberlo comprobado.",
+          "simpler": "Algunos signos necesitan hospital de inmediato: problemas nuevos de vejiga o intestino, entumecimiento en las nalgas o los genitales, o síntomas en las dos piernas. En la ciática corriente, sigue moviéndote y acude al médico de cabecera si no mejora tras unas semanas."
+        }
+      ],
+      "questions": [
+        {"id": "m24-q4-1", "prompt": "¿Qué nervio se asocia más con la ciática?", "options": ["Nervio radial", "Nervio ciático", "Nervio cubital", "Nervio mediano"], "explanation": "El nervio ciático baja por la parte de atrás de la pierna. Los nervios radial, cubital y mediano son del brazo."},
+        {"id": "m24-q4-2", "prompt": "Tu cliente tiene problemas nuevos de vejiga y entumecimiento alrededor de las nalgas. ¿Qué debes hacer?", "options": ["Masajear la zona lumbar", "Enviarle a urgencias o llamar al número de emergencias", "Dar cita de seguimiento dentro de un mes", "Pedirle que estire"], "explanation": "Son signos de urgencia de compresión nerviosa que necesitan atención hospitalaria ya. Llama al número de emergencias de tu zona o de tu país. Masajear, estirar o esperar podría costarle una pérdida duradera de función nerviosa."},
+        {"id": "m24-q4-3", "prompt": "¿Por qué un dolor a lo largo del nervio ciático no demuestra dónde empezó el problema?", "options": ["Los nervios no pueden transmitir dolor", "La causa puede estar más arriba en el nervio, a menudo en la columna", "El dolor siempre está en el pie", "La ciática es un problema de la piel"], "explanation": "El dolor se siente a lo largo del nervio, pero la causa suele ser un disco de la zona lumbar. Los nervios sí transmiten dolor, y el pie es solo uno de los sitios donde puede sentirse."},
+        {"id": "m24-q4-4", "prompt": "¿Qué aconseja el NHS para una ciática corriente sin signos de urgencia?", "options": ["Estar tumbado largos ratos", "Seguir con las actividades normales en la medida de lo posible", "Evitar todo ejercicio", "Ir directamente a urgencias"], "explanation": "El movimiento ayuda a recuperarse, aunque duela un poco. El reposo largo lo retrasa, y las urgencias son para signos como cambios de vejiga o síntomas en las dos piernas."}
+      ]
+    }
+  ]
 }

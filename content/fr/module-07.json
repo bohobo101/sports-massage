@@ -1,3 +1,300 @@
 {
-  "lessons": []
+  "lessons": [
+    {
+      "id": "m7-l1-heart",
+      "title": "Le cœur : deux pompes en une",
+      "sections": [
+        {
+          "id": "m7-l1-where",
+          "heading": "Une pompe de la taille d’un poing entre les poumons",
+          "paragraphs": [
+            "Votre cœur se trouve dans la poitrine, entre les poumons, dans un espace appelé le **médiastin**. Il a à peu près la taille d’un poing.",
+            "Il compte quatre cavités. Les deux du haut sont les **oreillettes** (l’une est une **oreillette**). Elles reçoivent le sang qui arrive. Les deux du bas sont les **ventricules**, les pompes principales, qui expulsent le sang.",
+            "Il y a une oreillette droite et un ventricule droit du côté droit, et une oreillette gauche et un ventricule gauche du côté gauche. Rappelez-vous du module 1 : il s’agit de la droite et de la gauche du client, et non les vôtres."
+          ],
+          "picture": "Une maison jumelée à deux étages. Au premier étage, de chaque côté, se trouve une petite salle d’attente (l’oreillette), où arrivent les invités. Au rez-de-chaussée se trouve une salle de sport puissante (le ventricule), qui renvoie les invités par la porte d’entrée.",
+          "memoryAid": {
+            "title": "Les oreillettes reçoivent, les ventricules envoient",
+            "text": "Les oreillettes sont là où le sang arrive. Les ventricules l’expulsent. Salle d’attente en haut, salle de sport en bas."
+          },
+          "onTheCouch": "Imaginez un poing posé sur la poitrine de votre client, entre les poumons. C’est le moteur qui alimente chaque muscle sur lequel vous travaillez.",
+          "simpler": "Le cœur a à peu près la taille d’un poing et se trouve entre les poumons. Il compte quatre cavités : deux oreillettes en haut, qui reçoivent le sang, et deux ventricules en bas, qui le pompent."
+        },
+        {
+          "id": "m7-l1-circuits",
+          "heading": "Deux circuits : les poumons et le corps",
+          "paragraphs": [
+            "Le cœur est en réalité deux pompes côte à côte. Le côté droit fait tourner la **circulation pulmonaire** : le ventricule droit envoie aux poumons du sang pauvre en oxygène, où il se charge en oxygène et se décharge du dioxyde de carbone. Ce sang revient dans l’oreillette gauche.",
+            "Le côté gauche fait tourner la **circulation systémique** : le ventricule gauche pousse le sang riche en oxygène dans l’**aorte**, jusqu’à tout le corps. Le sang revient, pauvre en oxygène, dans l’oreillette droite. Puis le cycle recommence.",
+            "La paroi du ventricule gauche est beaucoup plus épaisse et plus résistante que celle du droit, car il doit pousser le sang tout autour du corps, et pas seulement jusqu’aux poumons tout proches."
+          ],
+          "picture": "Deux lignes de bus partant du même dépôt. La ligne droite est un petit trajet jusqu’au lavage-poumons et retour. La ligne gauche est le car longue distance qui dessert chaque ville du corps, il lui faut donc un moteur bien plus puissant.",
+          "memoryAid": {
+            "title": "La droite vers les poumons, la gauche vers le reste",
+            "text": "Côté droit, les poumons. Côté gauche, tout le reste. Le ventricule gauche soulève la charge la plus lourde, il a donc les plus gros muscles."
+          },
+          "onTheCouch": "L’oxygène que les muscles de votre client utilisent pendant un entraînement intense a été livré par ce ventricule gauche. Chaque muscle massé se trouve au bout de la ligne longue distance.",
+          "simpler": "Le côté droit du cœur pompe le sang vers les poumons, pour s’y charger en oxygène. Le côté gauche envoie ce sang riche en oxygène vers le reste du corps. Le ventricule gauche a la paroi la plus épaisse, car son travail est le plus dur."
+        },
+        {
+          "id": "m7-l1-valves",
+          "heading": "Les valves : les portes à sens unique",
+          "paragraphs": [
+            "Quatre valves empêchent le sang de circuler dans le mauvais sens.",
+            "La **valve tricuspide** se trouve entre l’oreillette droite et le ventricule droit, et elle a trois volets. La **valve pulmonaire** empêche le sang de retomber dans le ventricule droit. La **valve mitrale** (aussi appelée **bicuspide**) se trouve entre l’oreillette gauche et le ventricule gauche, et elle a deux volets. La **valve aortique** empêche le sang de retomber dans le ventricule gauche."
+          ],
+          "picture": "Des portes battantes pour chat qui ne s’ouvrent que dans un sens. Le chat (votre sang) peut passer, mais une fois passé, il ne peut pas revenir en douce.",
+          "memoryAid": {
+            "title": "Tu Peux M’Aider",
+            "text": "Tricuspide, Pulmonaire, Mitrale, Aortique : l’ordre dans lequel le sang les traverse. Pour ne pas vous tromper de côté : le sang atteint la tricuspide (trois volets, côté droit) avant la bicuspide, aussi appelée mitrale (deux volets, côté gauche)."
+          },
+          "onTheCouch": "Des clients mentionnent parfois un « problème de valve cardiaque » sur leur fiche de consultation. Maintenant que vous savez ce qu’est une valve, vous pouvez poser des questions pertinentes et vérifier auprès de leur médecin avant tout traitement.",
+          "simpler": "Les valves sont des portes à sens unique qui empêchent le sang de refluer. Il y en a quatre : tricuspide, pulmonaire, mitrale (bicuspide) et aortique."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m7-q1-1",
+          "prompt": "Quelles cavités du cœur sont les pompes principales ?",
+          "options": [
+            "Les oreillettes",
+            "Les ventricules",
+            "Les valves",
+            "L’aorte"
+          ],
+          "explanation": "Les ventricules : la salle de sport du rez-de-chaussée qui expulse le sang. Les oreillettes sont les salles d’attente où le sang arrive. Les valves sont des portes, pas des cavités, et l’aorte est la grosse artère qui quitte le cœur."
+        },
+        {
+          "id": "m7-q1-2",
+          "prompt": "Où le ventricule droit envoie-t-il le sang ?",
+          "options": [
+            "Vers tout le corps",
+            "Vers le cerveau uniquement",
+            "Vers les poumons",
+            "Vers le ventricule gauche"
+          ],
+          "explanation": "Vers les poumons : à droite vers les poumons, à gauche vers tout le reste. Envoyer le sang vers tout le corps, cerveau compris, est le travail du ventricule gauche, et le sang ne passe jamais directement d’un ventricule à l’autre."
+        },
+        {
+          "id": "m7-q1-3",
+          "prompt": "Pourquoi le ventricule gauche a-t-il la paroi la plus épaisse ?",
+          "options": [
+            "Il contient le plus de sang",
+            "Il pompe le sang dans tout le corps",
+            "Il pompe le sang vers les poumons",
+            "Il contient les valves du cœur"
+          ],
+          "explanation": "Il pompe le sang dans tout le corps, c’est le car longue distance. Pomper vers les poumons est le travail plus court et plus facile du côté droit. Une paroi épaisse correspond à la force, pas à une plus grande quantité de sang, et les valves se trouvent entre les cavités, pas dans la paroi."
+        },
+        {
+          "id": "m7-q1-4",
+          "prompt": "À quoi servent les valves du cœur ?",
+          "options": [
+            "Ajouter de l’oxygène au sang",
+            "Faire battre le cœur",
+            "Faire circuler le sang dans un seul sens",
+            "Ralentir le cœur"
+          ],
+          "explanation": "Faire circuler le sang dans un seul sens, comme des portes battantes. L’oxygène est ajouté dans les poumons, et non par les valves, et le battement ainsi que sa vitesse viennent du muscle cardiaque et de son innervation."
+        }
+      ]
+    },
+    {
+      "id": "m7-l2-vessels",
+      "title": "La tuyauterie : artères, veines et capillaires",
+      "sections": [
+        {
+          "id": "m7-l2-arteries-veins",
+          "heading": "Les artères qui s’éloignent, les veines qui reviennent",
+          "paragraphs": [
+            "Une **artère** transporte le sang loin du cœur. Une **veine** transporte le sang vers le cœur. Voilà toute la définition : elle concerne le sens, et non l’oxygène.",
+            "Les artères ont des parois plus épaisses que les veines, car le sang qu’elles contiennent est sous une pression plus forte. Beaucoup de grosses veines ont des valves qui maintiennent le sang en direction du cœur.",
+            "La question piège dans laquelle tout le monde tombe : les artères pulmonaires transportent le sang pauvre en oxygène (vers les poumons), et les veines pulmonaires transportent le sang riche en oxygène (vers le cœur). La règle du sens l’emporte toujours."
+          ],
+          "picture": "Les artères sont des routes nationales qui partent Au loin depuis le centre-ville, construites solides pour un trafic rapide. Les veines sont les routes plus calmes qui ramènent Vers la ville, avec des portillons à sens unique (les valves) pour que personne ne puisse faire marche arrière.",
+          "memoryAid": {
+            "title": "Artère : Aller ; Veine : reVenir",
+            "text": "Les artères s’éloignent du cœur. Les veines reviennent, grâce à leurs valves. Le sens, et non l’oxygène, détermine le nom."
+          },
+          "onTheCouch": "Vous sentirez un pouls dans une artère (au poignet, par exemple), car les artères s’étirent et reviennent à chaque battement du cœur.",
+          "simpler": "Les artères transportent le sang loin du cœur et ont des parois épaisses. Les veines ramènent le sang vers le cœur, et beaucoup ont des valves. Les vaisseaux pulmonaires font exception pour l’oxygène, mais la règle du sens reste vraie."
+        },
+        {
+          "id": "m7-l2-capillaries",
+          "heading": "Les capillaires : les livreurs",
+          "paragraphs": [
+            "Entre les plus petites artères et les plus petites veines se trouvent les **capillaires**. Ce sont des canaux microscopiques qui apportent le sang aux tissus, ce qu’on appelle la **perfusion**.",
+            "La paroi d’un petit capillaire peut n’avoir qu’une seule cellule d’épaisseur. C’est cette paroi très fine qui laisse sortir l’oxygène et les nutriments vers les tissus, et revenir les déchets."
+          ],
+          "picture": "Les routes nationales et les routes du retour sont reliées par un labyrinthe de ruelles étroites. Des livreurs à vélo (les capillaires) se faufilent dans ces ruelles et glissent de l’oxygène dans chaque boîte aux lettres.",
+          "memoryAid": {
+            "title": "Les capillaires portent jusqu’aux cellules",
+            "text": "Les artères sortent, les capillaires échangent, les veines reviennent. L’échange se fait à travers une paroi épaisse d’une seule cellule."
+          },
+          "onTheCouch": "Chaque muscle sur lequel vous travaillez est traversé de capillaires. C’est ainsi que le muscle reçoit son oxygène, et que ses déchets sont évacués.",
+          "simpler": "Les capillaires sont de minuscules vaisseaux qui relient les artères aux veines. Leurs parois sont très fines, ce qui laisse passer l’oxygène et les nutriments vers les tissus, et les déchets revenir."
+        },
+        {
+          "id": "m7-l2-pressure",
+          "heading": "La tension artérielle : deux chiffres",
+          "paragraphs": [
+            "Une mesure de tension artérielle comporte deux chiffres, par exemple 120/80. Le chiffre du haut est la **systolique** : la pression la plus forte, au moment où le cœur pompe. Le chiffre du bas est la **diastolique** : la pression la plus basse, quand le cœur se relâche entre deux battements.",
+            "OpenStax donne 120/80 comme tension normale chez l’adulte. Le NHS considère 140/90 ou plus, mesuré par un professionnel de santé, comme une hypertension artérielle."
+          ],
+          "picture": "Un tuyau d’arrosage. Quand le robinet est ouvert à fond (le cœur se contracte), la pression atteint son maximum : c’est la systolique. Quand le robinet se relâche entre deux jets, la pression baisse sans jamais tomber à zéro : c’est la diastolique.",
+          "memoryAid": {
+            "title": "La systolique serre, la diastolique dort",
+            "text": "La systolique, c’est le Serrement, en haut. La diastolique, c’est le Dodo, en dessous."
+          },
+          "onTheCouch": "L’hypertension artérielle apparaît sur les fiches de consultation. Savoir ce que signifient les chiffres vous aide à lire le formulaire, et votre formation vous dira quand demander à un client de consulter d’abord son médecin traitant.",
+          "simpler": "La tension artérielle comporte deux chiffres. Le chiffre du haut (systolique) est la pression quand le cœur pompe. Le chiffre du bas (diastolique) est la pression quand il se repose entre deux battements."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m7-q2-1",
+          "prompt": "Qu’est-ce qui fait qu’un vaisseau sanguin est une artère ?",
+          "options": [
+            "Il transporte du sang riche en oxygène",
+            "Il transporte le sang loin du cœur",
+            "Il est proche de la peau",
+            "Il possède des valves"
+          ],
+          "explanation": "Il transporte le sang loin du cœur : Artère : Aller. « Riche en oxygène » est le piège classique, car les artères pulmonaires transportent un sang pauvre en oxygène. Les valves caractérisent beaucoup de veines, et la profondeur ne définit pas une artère."
+        },
+        {
+          "id": "m7-q2-2",
+          "prompt": "Quels vaisseaux ramènent le sang riche en oxygène des poumons vers le cœur ?",
+          "options": [
+            "Les artères pulmonaires",
+            "Les veines pulmonaires",
+            "L’aorte",
+            "Les capillaires des jambes"
+          ],
+          "explanation": "Les veines pulmonaires. Elles reviennent vers le cœur, ce sont donc des veines, même si leur sang est riche en oxygène. Les artères pulmonaires vont dans l’autre sens, l’aorte quitte le cœur pour le corps, et les capillaires des jambes sont loin des poumons."
+        },
+        {
+          "id": "m7-q2-3",
+          "prompt": "Pourquoi les capillaires sont-ils efficaces pour échanger l’oxygène et les déchets avec les tissus ?",
+          "options": [
+            "Leurs parois sont très fines",
+            "Elles ont des parois musculaires épaisses",
+            "Elles ont des valves",
+            "Elles transportent le sang à la pression la plus élevée"
+          ],
+          "explanation": "Leurs parois sont très fines, parfois d’une seule cellule. Les parois musculaires épaisses appartiennent aux artères, les valves à beaucoup de veines, et la pression la plus élevée se trouve dans les artères proches du cœur."
+        },
+        {
+          "id": "m7-q2-4",
+          "prompt": "Dans une mesure de 120/80, que mesure le 80 ?",
+          "options": [
+            "La pression quand le cœur pompe",
+            "La fréquence cardiaque",
+            "La pression quand le cœur se relâche entre deux battements",
+            "Le taux d’oxygène"
+          ],
+          "explanation": "La pression quand le cœur se relâche entre deux battements : la diastolique dort en dessous. Le chiffre du haut est le serrement. La fréquence cardiaque et le taux d’oxygène sont deux autres mesures, différentes."
+        }
+      ]
+    },
+    {
+      "id": "m7-l3-getting-home",
+      "title": "Faire revenir le sang",
+      "sections": [
+        {
+          "id": "m7-l3-muscle-pump",
+          "heading": "La pompe musculaire squelettique",
+          "paragraphs": [
+            "À tout moment, environ 64 % de votre sang se trouve dans les veines du corps. Le faire remonter depuis vos pieds demande beaucoup d’efforts, et le cœur reçoit de l’aide.",
+            "Quand les muscles des jambes se contractent, ils compriment les veines qui les traversent. Les valves situées au-dessus de la compression s’ouvrent, si bien que le sang monte vers le cœur. Les valves situées en dessous se ferment, si bien qu’il ne peut pas redescendre vers les pieds. C’est la **pompe musculaire squelettique**.",
+            "La respiration aide aussi. C’est la **pompe respiratoire** : quand vous inspirez, la pression dans la poitrine baisse et attire le sang des veines vers la cage thoracique."
+          ],
+          "picture": "Un tube de dentifrice avec des portes à sens unique à l’intérieur. Chaque fois que votre muscle du mollet presse le tube, le dentifrice est poussé vers le haut à travers les portes, et les portes claquent derrière lui pour que rien ne retombe.",
+          "memoryAid": {
+            "title": "Presser et sceller",
+            "text": "Le muscle presse, la valve au-dessus s’ouvre, la valve au-dessous se scelle. Presser et sceller, jusqu’au retour."
+          },
+          "onTheCouch": "Demandez à un client de faire quelques montées sur la pointe des pieds et observez le travail du mollet. Imaginez chaque compression qui pousse le sang dans les veines de la jambe, les valves se fermant derrière.",
+          "simpler": "La plupart du sang se trouve dans les veines. Quand les muscles se contractent, ils compriment les veines et poussent le sang vers le cœur. Les valves l’empêchent de redescendre. L’inspiration aide aussi à ramener le sang vers la poitrine."
+        },
+        {
+          "id": "m7-l3-varicose",
+          "heading": "Quand les valves lâchent",
+          "paragraphs": [
+            "Les **varices** apparaissent quand les valves d’une veine ne fonctionnent pas correctement. Le sang s’accumule et exerce une pression sur la veine, qui gonfle et se tord. Elles sont les plus fréquentes aux jambes."
+          ],
+          "picture": "L’une des portes à sens unique du tube de dentifrice est bloquée en position ouverte. Le dentifrice s’accumule derrière elle et le tube commence à gonfler et à se plier.",
+          "memoryAid": {
+            "title": "Porte cassée, veine gonflée",
+            "text": "La valve lâche, le sang s’accumule, la veine gonfle et se tord."
+          },
+          "onTheCouch": "Notez les varices sur la fiche du client, et suivez les consignes de votre formation pour travailler autour d’elles. Votre formateur vous expliquera comment adapter votre pression.",
+          "simpler": "Les varices sont des veines gonflées et tordues, en général aux jambes. Elles apparaissent quand les valves à sens unique ne fonctionnent plus, et le sang s’accumule dans la veine."
+        },
+        {
+          "id": "m7-l3-dvt",
+          "heading": "La TVP : le signal d’alarme du mollet",
+          "paragraphs": [
+            "Une **thrombose veineuse profonde** (**TVP**) est un caillot sanguin dans une veine, en général de la jambe. Le NHS précise qu’elle peut être dangereuse et qu’elle nécessite une aide médicale rapide.",
+            "Signes, en général dans une seule jambe : douleur pulsatile du mollet ou de la cuisse, gonflement, peau rouge, bleue ou assombrie autour de la zone douloureuse, et veines gonflées.",
+            "Le vrai danger est qu’un caillot migre vers les poumons (une **embolie pulmonaire**). Les symptômes d’une TVP associés à un essoufflement ou à une douleur thoracique imposent d’appeler le numéro d’urgence de votre pays ou de se rendre aux urgences.",
+            "Le risque augmente avec des facteurs comme l’âge de plus de 60 ans, le tabagisme, une TVP antérieure, une chirurgie récente ou un séjour à l’hôpital, les trajets longs de plus de 4 heures, la grossesse et certains médicaments hormonaux."
+          ],
+          "picture": "Un embouteillage dans le tunnel profond sous le mollet. Si une voiture se détache et file jusqu’au carrefour des poumons, tout le système s’arrête. C’est pourquoi le tunnel porte un signal d’alarme.",
+          "memoryAid": {
+            "title": "Une jambe chaude et gonflée ? Pas sur ma table",
+            "text": "Une jambe, qui pulse, gonflée, décolorée : pensez à une TVP. Plus essoufflement ou douleur thoracique : appelez le numéro d’urgence de votre pays."
+          },
+          "onTheCouch": "Un client de retour d’un long vol avec un mollet douloureux et gonflé doit consulter un médecin, pas venir sur votre table. Ne « massez » jamais un caillot suspecté. S’il a aussi du mal à respirer ou une douleur thoracique, appelez le numéro d’urgence de votre pays.",
+          "simpler": "Une TVP est un caillot sanguin dans une veine profonde, en général de la jambe. Les signes sont douleur, gonflement et changement de couleur dans une seule jambe. Elle demande une aide médicale urgente, et si la personne a du mal à respirer ou une douleur thoracique, appelez le numéro d’urgence de votre pays."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m7-q3-1",
+          "prompt": "Dans la pompe musculaire squelettique, qu’est-ce qui empêche le sang de redescendre vers les pieds ?",
+          "options": [
+            "Les artères",
+            "Les valves des veines",
+            "Les capillaires",
+            "La valve mitrale du cœur"
+          ],
+          "explanation": "Les valves des veines : presser et sceller. Les artères transportent le sang loin du cœur, les capillaires sont le lieu d’échange, et la valve mitrale se trouve à l’intérieur du cœur, loin du mollet."
+        },
+        {
+          "id": "m7-q3-2",
+          "prompt": "À peu près quelle part de votre sang se trouve dans les veines du corps à un moment donné ?",
+          "options": [
+            "Environ 10 %",
+            "Environ 25 %",
+            "Environ 64 %",
+            "Environ 95 %"
+          ],
+          "explanation": "Environ 64 %, ce qui explique l’importance de le faire revenir. Les chiffres plus petits sous-estiment la part de sang dans les veines, et 95 % ne laisserait presque rien dans le cœur, les artères et les capillaires."
+        },
+        {
+          "id": "m7-q3-3",
+          "prompt": "Qu’est-ce qui provoque les varices ?",
+          "options": [
+            "Des valves de la veine qui ne fonctionnent pas correctement",
+            "Un exercice trop intense",
+            "Une artère bouchée",
+            "Le massage"
+          ],
+          "explanation": "Des valves qui ne fonctionnent pas correctement, si bien que le sang s’accumule et que la veine gonfle et se tord. Une artère bouchée est un problème différent, et ni l’exercice ni le massage ne sont la cause décrite par le NHS."
+        },
+        {
+          "id": "m7-q3-4",
+          "prompt": "Un client a un mollet gonflé et douloureux, qui pulse, après un long vol, et il se sent maintenant essoufflé. Que faites-vous ?",
+          "options": [
+            "Vous massez le mollet pour réduire le gonflement",
+            "Vous étirez doucement le mollet",
+            "Vous appelez le numéro d’urgence de votre pays",
+            "Vous lui demandez de se reposer et de revenir demain"
+          ],
+          "explanation": "Vous appelez le numéro d’urgence de votre pays. Le NHS précise que les symptômes d’une TVP associés à un essoufflement ou à une douleur thoracique peuvent signifier qu’un caillot a atteint les poumons. Masser, étirer ou attendre retardent tous les soins d’urgence."
+        }
+      ]
+    }
+  ]
 }

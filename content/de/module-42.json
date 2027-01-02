@@ -1,3 +1,618 @@
 {
-  "lessons": []
+  "lessons": [
+    {
+      "id": "m42-l1-consult",
+      "title": "Das erste Gespräch",
+      "sections": [
+        {
+          "id": "m42-l1-before",
+          "heading": "Den Rahmen schaffen",
+          "paragraphs": [
+            "Sei fertig, **bevor** die Klientin kommt: Liege vorbereitet, Formulare bereit, Handy stumm, Schmuck ab und einmal langsam durchatmen.",
+            "Sprich mit ihr, **bevor** sie sich auszieht. Angezogen erzählen Menschen mehr, und vielleicht findest du einen Grund, nicht zu behandeln.",
+            "Setzt euch beide, schräg zueinander und ohne Schreibtisch dazwischen. Wenn du über jemandem stehst, wirkt das wie ein Verhör.",
+            "Sag, warum du fragst: „Diese Fragen helfen mir, dich sicher zu behandeln und die Stunde zu planen.“",
+            "Beginne mit leichten Fragen, dann Gesundheit, dann Lebensstil. Halte es so kurz, dass die volle Behandlungszeit bleibt."
+          ],
+          "picture": "Zwei Menschen auf einer Parkbank, leicht einander zugewandt.",
+          "memoryAid": {
+            "title": "Angezogen, Stühle schräg",
+            "text": "Zwei Regeln, die fast alle entspannen."
+          },
+          "onTheCouch": "Stell zwei Stühle auf zehn vor zwei wie auf einem Zifferblatt und übe die Erstbesprechung mit einer Freundin.",
+          "simpler": "Bereite dich früh vor. Setzt euch zusammen und sprecht, bevor die Person sich auszieht. Erkläre, warum du fragst."
+        },
+        {
+          "id": "m42-l1-ask-listen",
+          "heading": "Gut fragen, dann zuhören",
+          "paragraphs": [
+            "Auf eine **geschlossene Frage** kommt Ja oder Nein: „Nimmst du Medikamente?“ Gut für Sicherheitschecks.",
+            "Auf eine **offene Frage** kommt eine Geschichte: „Wie beeinflusst deine Schulter deinen Alltag?“ Gut, um zu verstehen.",
+            "**Aktives Zuhören** heißt: ganz bei der Sache sein und dann zurückgeben, was du gehört hast: „Am schlimmsten ist es also, wenn du nach oben greifst, und es begann im Mai. Stimmt das?“",
+            "Lass Pausen zu. Oft kommt das Wichtige nach einem Moment der Stille.",
+            "Achte auf die **Körpersprache**: verschränkte Arme, ein angespannter Kiefer oder einsilbige Antworten können Sorge bedeuten. Halte dein Gesicht und deine Schultern entspannt.",
+            "**Nervöse Klientinnen** hatten vielleicht noch nie eine Massage, schämen sich für ihren Körper oder haben Schlechtes erlebt. Sag ihnen genau, was passiert, und dass sie jederzeit stoppen können."
+          ],
+          "picture": "Fischen. Geschlossene Fragen sind ein Speer für einen Fisch. Offene Fragen sind ein Netz.",
+          "memoryAid": {
+            "title": "Fragen, warten, spiegeln",
+            "text": "Frage, Stille, Zusammenfassung."
+          },
+          "onTheCouch": "Notiere ein kleines persönliches Detail, etwa einen Wettkampf oder Urlaub, und frag beim nächsten Mal danach.",
+          "simpler": "Ja-Nein-Fragen sind gut für die Sicherheit. Offene Fragen helfen, mehr zu erzählen. Hör zu und wiederhole dann."
+        },
+        {
+          "id": "m42-l1-cover",
+          "heading": "Was du jedes Mal abdeckst",
+          "paragraphs": [
+            "**Grund** des Besuchs und Erwartungen. **Kontaktdaten**, Geburtsdatum, Hausarztpraxis. **Gesundheit**: Erkrankungen, Medikamente, Operationen, Allergien, Schwangerschaft. **Verletzung und Schmerz**: wo, seit wann, was bessert oder verschlimmert. **Leben**: Arbeit, Sport, Schlaf, Stress. **Vorlieben**: Druck, Bereiche, die du meiden sollst, benötigte Hilfe.",
+            "Dann erklärst du: was du vorschlägst, was es kann und was nicht, mögliche Nachwirkungen, den Preis, wie du Daten aufbewahrst und wie sie dir sagt, dass der Druck nicht passt.",
+            "Beobachte schon beim Hereinkommen: wie sie geht, sitzt und den Mantel auszieht.",
+            "Frag bei **jedem** späteren Termin: „Hat sich seit dem letzten Mal etwas geändert?“"
+          ],
+          "picture": "Die Checkliste eines Piloten. Auch nach tausend Flügen liest er sie laut vor.",
+          "memoryAid": {
+            "title": "Warum, wer, Gesundheit, Schmerz, Leben, Wünsche",
+            "text": "Sechs Überschriften, die auf eine Seite passen."
+          },
+          "onTheCouch": "Schreib die sechs Überschriften auf eine Karte und nutze sie, bis du sie nicht mehr brauchst.",
+          "simpler": "Frag, warum sie kommt, nach ihrer Gesundheit, ihren Schmerzen und ihrem Leben. Sag, was du tun wirst. Frag bei jedem Besuch neu."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m42-q1-1",
+          "prompt": "Wann sollte die Erstbesprechung stattfinden?",
+          "options": [
+            "Wenn sie schon auf dem Bauch liegt",
+            "Bevor sich die Klientin auszieht",
+            "Nach der Massage",
+            "Nur wenn sie krank aussieht"
+          ],
+          "answer": 1,
+          "explanation": "Angezogen fühlt man sich weniger ausgeliefert, und du entdeckst vielleicht, dass eine Massage heute nicht sicher ist."
+        },
+        {
+          "id": "m42-q1-2",
+          "prompt": "Welche Frage ist offen?",
+          "options": [
+            "Ist es dein linkes Knie?",
+            "Nimmst du Tabletten?",
+            "Hast du letzte Nacht geschlafen?",
+            "Wie wirkt sich der Schmerz auf dein Training aus?"
+          ],
+          "answer": 3,
+          "explanation": "Man kann sie nicht mit Ja oder Nein beantworten, also erklärt die Klientin. Die anderen sind geschlossene Fragen, die für schnelle Checks trotzdem nützlich sind."
+        },
+        {
+          "id": "m42-q1-3",
+          "prompt": "Was gehört zum aktiven Zuhören?",
+          "options": [
+            "Das Gehörte zurückgeben, um es zu prüfen",
+            "Deine Antwort planen, während sie spricht",
+            "Ihre Sätze zu Ende führen",
+            "Schreiben, ohne aufzublicken"
+          ],
+          "answer": 0,
+          "explanation": "Eine kurze Zusammenfassung zeigt, dass du zugehört hast, und deckt Fehler auf. Wer schon die Antwort plant, verpasst einen Teil."
+        },
+        {
+          "id": "m42-q1-4",
+          "prompt": "Eine Stammklientin kommt zum zehnten Mal. Was musst du trotzdem fragen?",
+          "options": [
+            "Die ganze Vorgeschichte von vorn",
+            "Nichts, du kennst sie ja",
+            "Ob sich an ihrer Gesundheit etwas geändert hat",
+            "Nur, wie sie bezahlt"
+          ],
+          "answer": 2,
+          "explanation": "Neue Medikamente, Verletzungen oder Krankheiten können deinen Plan ändern. Stammkundinnen denken oft nicht daran, sie zu erwähnen."
+        }
+      ]
+    },
+    {
+      "id": "m42-l2-personal",
+      "title": "Persönliche Fragen, Einwilligung und Vertraulichkeit",
+      "sections": [
+        {
+          "id": "m42-l2-inclusive",
+          "heading": "Fragen, ohne zu vermuten",
+          "paragraphs": [
+            "Frag nur, was du brauchst, und sei in der Lage zu sagen, warum.",
+            "Frag, rate nicht. Alter, Geschlecht, Gesundheit oder Beziehungen sieht man niemandem an.",
+            "Nutz offene Formulierungen. „Wie soll ich dein Geschlecht erfassen?“ ist besser als zwei Kästchen. Frag nach dem Namen und den Pronomen, die die Person verwendet.",
+            "Stell allen dieselben Gesundheitsfragen. Wenn Periode oder Schwangerschaft deinen Plan beeinflussen, stell die Frage allen Klientinnen und Klienten.",
+            "Manche Fragen tun mehr weh, als du denkst. „Hast du Kinder?“ kann schmerzlich sein. Sag, warum du fragst, und biete „möchte ich nicht sagen“ an.",
+            "Ein Formular spart Zeit, aber besprich die Antworten. Menschen kreuzen versehentlich „nein“ an."
+          ],
+          "picture": "Ein leeres Etikett statt eines vorgedruckten. Die Klientin schreibt darauf, nicht du.",
+          "memoryAid": {
+            "title": "Nötig? Fragen. Unnötig? Streichen",
+            "text": "Ein schneller Test für jede Zeile deines Formulars."
+          },
+          "onTheCouch": "Geh dein Formular durch und schreib zu jeder Frage den Grund. Streich jede ohne Grund.",
+          "simpler": "Vermute nichts über Menschen. Stell allen höflich dieselben Fragen und sag, warum."
+        },
+        {
+          "id": "m42-l2-consent",
+          "heading": "Einwilligung und wer sie geben kann",
+          "paragraphs": [
+            "Die Einwilligung muss **freiwillig** und **informiert** sein und von einer **einwilligungsfähigen** Person kommen. Das kennst du aus Lektion 21.1.",
+            "**Informiert** heißt: Sie weiß, was du wo tun wirst, den wahrscheinlichen Nutzen, die Risiken wie Muskelkater oder eine Hautreaktion und die anderen Möglichkeiten.",
+            "Hol möglichst eine Unterschrift ein. Mindestens brauchst du eine klare mündliche Einwilligung, und du notierst sie.",
+            "**Unter 16**: Dein Arbeitsbuch verlangt die Einwilligung eines Elternteils oder Vormunds. Eine solche Person sollte auch dabei sein.",
+            "**Erwachsene**: Geh davon aus, dass sie selbst entscheiden können. Eine Begleitperson oder Freundin **kann nicht** für eine andere erwachsene Person einwilligen, nur weil sie dabei ist. Dafür braucht es eine rechtliche Vollmacht, etwa eine Vorsorgevollmacht für Gesundheitsfragen (lasting power of attorney).",
+            "Die Einwilligung kann jederzeit zurückgenommen werden. Frag erneut, bevor du in der Nähe von Brust, Gesäß, Oberschenkelinnenseite oder Bauch arbeitest."
+          ],
+          "picture": "Eine Ampel, die die Klientin in der Hand hält. Sie kann sie jederzeit auf Rot stellen.",
+          "memoryAid": {
+            "title": "Wählen, wissen, können",
+            "text": "Freiwillig, informiert, einwilligungsfähig in einfachen Worten."
+          },
+          "onTheCouch": "Sag: „Als Nächstes möchte ich an den Muskeln seitlich an deiner Hüfte arbeiten. Ist das in Ordnung?“ und warte auf die Antwort.",
+          "simpler": "Sag der Person, was du tun wirst und was passieren kann. Sie entscheidet. Sie kann ihre Meinung jederzeit ändern."
+        },
+        {
+          "id": "m42-l2-private",
+          "heading": "Vertraulichkeit",
+          "paragraphs": [
+            "Was Klientinnen dir erzählen, bleibt bei dir. Sprich nicht mit Freunden darüber, poste nichts und bestätige keiner Partnerin oder keinem Partner, dass sie da waren.",
+            "Wenn du personenbezogene Daten erhebst, musst du sagen, wer du bist und wie du sie nutzt, auch ob du sie weitergibst. Bewahre sie sicher, richtig und aktuell auf.",
+            "Willst du etwas an eine andere Therapeutin oder die Hausarztpraxis weitergeben, frag zuerst und gib nur das Nötige weiter.",
+            "**Die Ausnahme**: wenn du glaubst, dass jemand in ernster Gefahr ist. Versuch, es der Klientin zuerst zu sagen, sofern das sicher ist, und wende dich dann an die zuständige Stelle. Lektion 30.2 behandelt das."
+          ],
+          "picture": "Ein Banktresor mit einem Notfallhebel hinter Glas.",
+          "memoryAid": {
+            "title": "Schweigen, außer jemand ist in Gefahr",
+            "text": "Die ganze Regel in sechs Wörtern."
+          },
+          "onTheCouch": "Setz einen zweizeiligen Datenschutzhinweis oben auf dein Formular und lies ihn neuen Klientinnen vor.",
+          "simpler": "Halte privat, was Menschen dir erzählen. Frag, bevor du es weitergibst. Die einzige Ausnahme ist, wenn jemand in Gefahr ist."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m42-q2-1",
+          "prompt": "Der Mann einer Klientin ruft an und fragt, ob sie heute da war. Was sagst du?",
+          "options": [
+            "Ja, sie ist um drei gegangen",
+            "Es tut mir leid, ich kann nicht darüber sprechen, wer bei mir Klientin ist und wer nicht",
+            "Nein, sie hat abgesagt",
+            "Ich schaue in meinen Kalender und sage es dir"
+          ],
+          "answer": 1,
+          "explanation": "Schon die Bestätigung eines Termins gibt private Informationen preis, und du weißt nicht, warum er fragt."
+        },
+        {
+          "id": "m42-q2-2",
+          "prompt": "Welche Formulierung ist am inklusivsten?",
+          "options": [
+            "Bist du ein Mann oder eine Frau?",
+            "Ich trage weiblich ein, ja?",
+            "Du siehst etwa 50 aus, stimmt das?",
+            "Wie soll ich dein Geschlecht erfassen?"
+          ],
+          "answer": 3,
+          "explanation": "Eine offene Frage lässt jeden auf eigene Weise antworten. Die anderen raten oder bieten nur zwei Möglichkeiten."
+        },
+        {
+          "id": "m42-q2-3",
+          "prompt": "Eine erwachsene Klientin wirkt unsicher, und ihre Freundin sagt: „Mach einfach, es wird ihr gefallen.“ Was tust du?",
+          "options": [
+            "Direkt mit der Klientin sprechen und nur weitermachen, wenn sie zustimmt",
+            "Der Freundin glauben",
+            "Sanft anfangen und sehen",
+            "Die Freundin unterschreiben lassen"
+          ],
+          "answer": 0,
+          "explanation": "Die Einwilligung gehört der Klientin. Eine Freundin kann sie nicht für eine andere erwachsene Person geben, und unter Druck ist sie nicht freiwillig."
+        },
+        {
+          "id": "m42-q2-4",
+          "prompt": "Eine Klientin hat anfangs zugestimmt und sagt jetzt: „Bitte lass meine Beine aus.“ Was passiert?",
+          "options": [
+            "Du machst weiter, weil sie unterschrieben hat",
+            "Du machst das Bein fertig, an dem du bist",
+            "Du hörst sofort auf, an den Beinen zu arbeiten",
+            "Du lässt sie erst ein neues Formular unterschreiben"
+          ],
+          "answer": 2,
+          "explanation": "Die Einwilligung kann jederzeit mit oder ohne Grund zurückgenommen werden. Eine Unterschrift bindet niemanden."
+        }
+      ]
+    },
+    {
+      "id": "m42-l3-plan",
+      "title": "Eine Behandlung planen und anpassen",
+      "sections": [
+        {
+          "id": "m42-l3-plan-write",
+          "heading": "Einen Plan schreiben",
+          "paragraphs": [
+            "Ein Plan hat vier Teile: **Bereich**, **Dauer**, **Häufigkeit** und **Stil**. Dazu kommen das Ziel und der Zeitpunkt der Überprüfung.",
+            "Zwei Beispiele im Stil deines Arbeitsbuchs. **Gesund bleiben**: Ganzkörper, 60 Minuten, alle drei Wochen. **Schmerzende Schultern**: Rücken und Schultern, tiefere Arbeit, vier Wochen lang wöchentlich, dann überprüfen.",
+            "Erstell ihn **gemeinsam** mit der Klientin. Der beste Plan ist einer, den sie sich leisten und zeitlich einrichten kann.",
+            "Verkauf nie mehr Termine, als nötig sind. Hat sich nach ein paar Besuchen nichts gebessert, ändere den Plan oder verweise weiter.",
+            "Übliche Zeiten: 30 Minuten für einen Bereich, 60 für den ganzen Körper, 90 für eine ruhige Ganzkörperbehandlung oder Detailarbeit."
+          ],
+          "picture": "Eine Rezeptkarte: was, wie lange, wie oft und wie es schmecken soll.",
+          "memoryAid": {
+            "title": "Wo, wie lange, wie oft, wie",
+            "text": "Vier Felder zum Ausfüllen."
+          },
+          "onTheCouch": "Erfinde heute Abend drei Klientinnen, etwa eine Pflegekraft, eine Läuferin und eine Großmutter, und schreib für jede einen Plan.",
+          "simpler": "Schreib auf, wo du arbeitest, wie lange, wie oft und auf welche Art. Stimm es mit der Person ab."
+        },
+        {
+          "id": "m42-l3-adapt",
+          "heading": "An die Person anpassen",
+          "paragraphs": [
+            "Pass die Behandlung an den Körper, die Erkrankung, die Zeit und die Wünsche an, die vor dir liegen.",
+            "**Lagerung**: Kann sie nicht auf dem Bauch liegen? Nutz die Seitenlage, halb aufgerichtetes Liegen oder das Sitzen auf einem Stuhl.",
+            "**Wenig Zeit**: Mach einen Bereich gut, nicht den ganzen Körper schlecht.",
+            "**Klientinnen mit Behinderung**: Frag, was hilft. Sprich mit ihnen, nicht mit der Begleitperson.",
+            "**Sensorische Bedürfnisse**: keine Musik, weniger Licht, gleichmäßiger Druck statt leichter Striche.",
+            "**Ältere Klientinnen**: Die Haut ist dünner, die Knochen sind vielleicht schwächer, und oft nehmen sie mehrere Medikamente. Nutz einen warmen Raum, mehr Gleitfähigkeit, leichteren Druck, keine kräftige Klopfung und kürzere Behandlungen. Seltene schwere Verletzungen durch Massage wurden vor allem bei kräftiger Arbeit oder bei Menschen mit höherem Risiko berichtet, etwa bei älteren.",
+            "**Aufstehen**: Erst eine Minute auf der Liegenkante sitzen. Der Blutdruck kann beim Aufstehen abfallen, und das führt zu Stürzen."
+          ],
+          "picture": "Eine Schneiderin mit Stecknadeln. Das Schnittmuster ist Standard, die Passform persönlich.",
+          "memoryAid": {
+            "title": "Lage, Druck, Dauer, Vorlieben",
+            "text": "Vier Dinge, die du anpassen kannst."
+          },
+          "onTheCouch": "Übe die Seitenlage an einer Freundin, mit einem Kissen unter dem Kopf, zwischen den Knien und vor der Brust.",
+          "simpler": "Pass Lagerung, Druck und Zeit an die Person an. Ältere brauchen sanftere Hände und Zeit zum Aufsetzen."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m42-q3-1",
+          "prompt": "Was sollte ein Behandlungsplan enthalten?",
+          "options": [
+            "Nur den Preis",
+            "Bereich, Dauer, Häufigkeit, Stil und einen Termin zur Überprüfung",
+            "Ein Heilversprechen",
+            "Die Namen anderer Klientinnen mit demselben Problem"
+          ],
+          "answer": 1,
+          "explanation": "Diese Teile machen den Plan klar, und die Überprüfung verhindert, dass du etwas wiederholst, das nicht wirkt."
+        },
+        {
+          "id": "m42-q3-2",
+          "prompt": "Eine Klientin mit starken Rückenschmerzen kann nicht auf dem Bauch liegen. Was tust du?",
+          "options": [
+            "Sie bitten, es auszuhalten",
+            "Endgültig absagen",
+            "Sie auf den Boden legen",
+            "Die Seitenlage oder eine Position im Sitzen anbieten"
+          ],
+          "answer": 3,
+          "explanation": "Die Lagerung lässt sich besonders leicht ändern. Schmerzen während der Massage würden den Zweck zunichtemachen."
+        },
+        {
+          "id": "m42-q3-3",
+          "prompt": "Warum sollte eine ältere Klientin vor dem Aufstehen eine Minute auf der Liegenkante sitzen?",
+          "options": [
+            "Der Blutdruck kann beim Aufstehen abfallen und Schwindel auslösen",
+            "Damit das Öl trocknet",
+            "Damit du Zeit für Notizen hast",
+            "Ihre Muskeln sind zu warm zum Benutzen"
+          ],
+          "answer": 0,
+          "explanation": "Schwindel beim Aufstehen führt zu Stürzen. Eine Minute Pause und dein Arm in der Nähe verhindern die meisten."
+        },
+        {
+          "id": "m42-q3-4",
+          "prompt": "Vier wöchentliche Behandlungen haben nichts verändert. Was ist am besten?",
+          "options": [
+            "Noch zehn gleiche buchen",
+            "Doppelt so fest drücken",
+            "Überprüfen, dann den Plan ändern oder weiterverweisen",
+            "Der Klientin sagen, sie bilde es sich ein"
+          ],
+          "answer": 2,
+          "explanation": "Keine Veränderung ist eine nützliche Information. Vielleicht ist die Ursache eine andere, also schau neu hin oder frag jemanden, der helfen kann."
+        }
+      ]
+    },
+    {
+      "id": "m42-l4-prepare",
+      "title": "Die Klientin vorbereiten: Handtücher und Lagerungshilfen",
+      "sections": [
+        {
+          "id": "m42-l4-undress",
+          "heading": "Ausziehen und Würde",
+          "paragraphs": [
+            "Sag der Klientin genau, was sie ausziehen soll, und dass sie anbehalten darf, was sie möchte. Die Unterwäsche bleibt immer an.",
+            "Zeig ihr, wohin Kleidung und Wertsachen kommen, wie herum sie liegen soll (Gesicht nach oben ist **Rückenlage**, Gesicht nach unten **Bauchlage**) und welches Handtuch sie nimmt. Dann **verlass den Raum**. Klopf und warte, bevor du wieder hineingehst.",
+            "Bitte sie, störenden Schmuck abzulegen. Kontaktlinsen und Hörgeräte kommen an einen sicheren Ort, aber wer ein Hörgerät braucht, behält es, bis du alles erklärt hast.",
+            "Hilf ihr nur auf die Liege, wenn sie es möchte.",
+            "Wasch dir die Hände so, dass sie es sehen kann."
+          ],
+          "picture": "Eine Umkleide im Hotel: klare Schilder, ein Haken, ein Schloss und ein Klopfen.",
+          "memoryAid": {
+            "title": "Sagen, zeigen, gehen, klopfen",
+            "text": "In dieser Reihenfolge, jedes Mal."
+          },
+          "onTheCouch": "Übe deine 20-Sekunden-Ansage laut, bis sie natürlich klingt.",
+          "simpler": "Sag, was ausgezogen wird und wie man sich hinlegt. Verlass den Raum. Klopf, bevor du zurückkommst."
+        },
+        {
+          "id": "m42-l4-drape",
+          "heading": "Abdecken und Lagerungsrollen",
+          "paragraphs": [
+            "**Abdecken** (Draping) heißt: alles bedecken außer dem Bereich, an dem du arbeitest. Es hält warm, wahrt die Intimsphäre und zeigt, wo du berührst.",
+            "**Vorbereitung**: Ein großes Handtuch längs über den Körper und eines quer darüber ergeben eine T-Form. Schlag nur den Teil zurück, den du brauchst, und steck die Kante mit dem Handrücken fest ein.",
+            "**Umdrehen**: Halte das Handtuch wie einen Sichtschutz hoch, schau weg und bitte sie, sich zu dir hin oder von dir weg zu rollen.",
+            "**Lagerungsrollen**: Bauchlage: eine unter die Knöchel und eine Gesichtsauflage nutzen. Rückenlage: eine unter die Knie und ein kleines Kissen unter den Kopf. Seitenlage: zwischen die Knie.",
+            "**Erste Berührung**: Leg die Hände auf das Handtuch oder drück wie Katzenpfoten sanft den Rücken hinunter, damit deine Berührung nicht überrascht."
+          ],
+          "picture": "Ein Stück Schokolade auswickeln und die Folie über den Rest zurückfalten.",
+          "memoryAid": {
+            "title": "Aufschlagen, behandeln, zudecken",
+            "text": "Deck nie den nächsten Teil auf, bevor der letzte zugedeckt ist."
+          },
+          "onTheCouch": "Stopp die Zeit: Deck ein Bein bei einer Freundin auf, behandle es und deck es wieder zu, ohne Lücke und ohne Zugluft.",
+          "simpler": "Bedecke den ganzen Körper außer dem Teil, an dem du arbeitest. Leg Kissen unter Knöchel oder Knie."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m42-q4-1",
+          "prompt": "Wohin kommt die Lagerungsrolle in Bauchlage?",
+          "options": [
+            "Unter die Knie",
+            "Unter die Knöchel",
+            "Nur unter den Bauch",
+            "Unter die Hände"
+          ],
+          "answer": 1,
+          "explanation": "Sie entlastet die Knöchel und lässt die Waden entspannen. Unter die Knie kommt sie in Rückenlage."
+        },
+        {
+          "id": "m42-q4-2",
+          "prompt": "Was bedeutet „supine“?",
+          "options": [
+            "Auf dem Bauch, Gesicht nach unten",
+            "Auf der Seite",
+            "Im Sitzen",
+            "Auf dem Rücken, Gesicht nach oben"
+          ],
+          "answer": 3,
+          "explanation": "Supine heißt Rückenlage, Gesicht nach oben. Prone heißt Bauchlage, Gesicht nach unten."
+        },
+        {
+          "id": "m42-q4-3",
+          "prompt": "Was tust du, während sich die Klientin auszieht?",
+          "options": [
+            "Den Raum verlassen und klopfen, bevor du zurückkommst",
+            "Dich umdrehen und bleiben",
+            "Ihr beim Ausziehen helfen",
+            "Zuschauen, um die Haltung zu prüfen"
+          ],
+          "answer": 0,
+          "explanation": "Privatsphäre schafft Vertrauen. Braucht jemand Hilfe beim Ausziehen, frag, wer helfen soll."
+        },
+        {
+          "id": "m42-q4-4",
+          "prompt": "Was ist der Hauptzweck des Abdeckens?",
+          "options": [
+            "Das Öl von der Liege fernhalten",
+            "Die Hände der Therapeutin verbergen",
+            "Die Klientin bedeckt, warm und geborgen halten",
+            "Zeit beim Waschen sparen"
+          ],
+          "answer": 2,
+          "explanation": "Nur der behandelte Bereich ist unbedeckt. Das wahrt die Würde und macht auch klar, wo du arbeiten wirst."
+        }
+      ]
+    },
+    {
+      "id": "m42-l5-strokes-more",
+      "title": "Griffe im Detail: Streichen und Kneten",
+      "sections": [
+        {
+          "id": "m42-l5-glides",
+          "heading": "Arten zu gleiten",
+          "paragraphs": [
+            "In Lektion 19.1 hast du die fünf Familien kennengelernt. Hier sind die Varianten aus deinem Arbeitsbuch.",
+            "**Oberflächliche Effleurage**: langsam und leicht, zum Entspannen und Öl verteilen. **Tiefe Effleurage**: fester, mit mehr Körpergewicht. **Umgekehrte Effleurage**: leicht, vom Herzen weg. **Streichen**: federleicht, zum Abschluss.",
+            "**Handballen**: eine Hand auf der anderen, Druck durch den Ballen.",
+            "**Unterarm**: der weiche Teil zwischen Handgelenk und Ellenbogen. Wunderbar für Rücken und Oberschenkel.",
+            "**Ellenbogen**: kräftig und präzise. Geh langsam und frag oft nach. Nie auf der Wirbelsäule oder an Gefahrenstellen.",
+            "**Fingerausstreichen (Meißel)**: drei Finger in etwa 45 Grad, die andere Hand stützt sie.",
+            "**Nocke und Spindel**: eine Hand flach mit abgespreiztem Daumen, die andere als Faust um diesen Daumen. Die Faust drückt, der Daumen lenkt.",
+            "An Armen und Beinen drückst du **zum Herzen hin** und gleitest leicht zurück."
+          ],
+          "picture": "Ein Hobel, ein Nudelholz und ein Meißel in der Tischlerkiste. Dasselbe Holz, ein anderes Ergebnis.",
+          "memoryAid": {
+            "title": "Erst breit, dann schmal",
+            "text": "Handfläche, dann Unterarm, dann Finger oder Ellenbogen."
+          },
+          "onTheCouch": "Probier alle fünf an einem Oberschenkel aus und bitte deine Freundin, jede von 1 bis 10 für den Komfort zu bewerten.",
+          "simpler": "Du kannst mit Handfläche, Unterarm, Ellenbogen oder Fingern gleiten. Beginne breit und leicht, werde dann schmaler und tiefer."
+        },
+        {
+          "id": "m42-l5-kneads",
+          "heading": "Arten zu kneten",
+          "paragraphs": [
+            "**Knetung mit der Handfläche**: mit der flachen Hand drücken und kreisen. **Daumenknetung**: kleine Kreise für kleine Bereiche.",
+            "**Aufheben**: den Muskel vom Knochen abheben, sanft drücken, loslassen.",
+            "**Wringen**: Die Hände bewegen sich gegenläufig, wie beim Auswringen eines Handtuchs. Gut für Oberschenkel und Waden.",
+            "**Hautrollen**: eine Hautfalte zwischen Fingern und Daumen anheben und weiterrollen. Es kann brennen, sei also sanft.",
+            "**Knöchelreibung**: Kreise mit weichen Knöcheln, gut für Fußsohle oder Gesäß.",
+            "Langsames Kneten entspannt. Schnelles Kneten wirkt belebend. Wärm zuerst mit Effleurage auf.",
+            "Dein Arbeitsbuch sagt, Petrissage baue Fett ab und entferne Milchsäure. Lektion 37.5 erklärt, warum du das nicht versprechen solltest."
+          ],
+          "picture": "Der Tag eines Bäckers: Teig drücken, aufheben, wringen, ausrollen.",
+          "memoryAid": {
+            "title": "Drücken, heben, wringen, rollen",
+            "text": "Vier Knetgriffe in sinnvoller Reihenfolge."
+          },
+          "onTheCouch": "Nicht kneifen. Sagt die Klientin „das zwickt“, nimm mehr Handfläche und weniger Fingerspitzen.",
+          "simpler": "Kneten heißt drücken, heben, wringen oder rollen. Langsam entspannt, schneller macht wach."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m42-q5-1",
+          "prompt": "Welcher Teil drückt bei Nocke und Spindel?",
+          "options": [
+            "Die Spitze des Ellenbogens",
+            "Die Faust, die den anderen Daumen umschließt",
+            "Die Fingerspitzen beider Hände",
+            "Der ganze Unterarm"
+          ],
+          "answer": 1,
+          "explanation": "Der Daumen der flachen Hand ist die Spindel, die lenkt, und die Faust darum ist die Nocke, die drückt. Das schont deine Daumen."
+        },
+        {
+          "id": "m42-q5-2",
+          "prompt": "In welcher Reihenfolge setzt du den Druck meist ein?",
+          "options": [
+            "Erst Ellenbogen, zuletzt Handfläche",
+            "Erst tief, um Zeit zu sparen",
+            "Beliebig, dem Gewebe ist es egal",
+            "Erst breit und leicht, dann schmal und tief"
+          ],
+          "answer": 3,
+          "explanation": "Breite Striche wärmen das Gewebe und lassen die Klientin ankommen. Mit dem Ellenbogen zu beginnen, lässt die meisten verkrampfen."
+        },
+        {
+          "id": "m42-q5-3",
+          "prompt": "Welche Bewegung ist Wringen?",
+          "options": [
+            "Zwei Hände bewegen den Muskel gegenläufig",
+            "Klopfen mit den Handkanten",
+            "Eine gerollte Hautfalte",
+            "Ein langer Strich zum Herzen"
+          ],
+          "answer": 0,
+          "explanation": "Denk an das Auswringen eines nassen Handtuchs. Eine Hautfalte zu rollen ist Hautrollen, Klopfen ist Klopfung."
+        },
+        {
+          "id": "m42-q5-4",
+          "prompt": "In welche Richtung gehen an einem Bein deine festen Striche?",
+          "options": [
+            "Zum Fuß",
+            "Nur quer",
+            "Zum Herzen hin",
+            "In jede Richtung mit gleichem Druck"
+          ],
+          "answer": 2,
+          "explanation": "Feste Striche folgen dem Rückfluss des Blutes in den Venen, der Rückweg ist leicht. Querstriche werden auch verwendet, aber für bestimmte Stellen."
+        }
+      ]
+    },
+    {
+      "id": "m42-l6-strokes-tap",
+      "title": "Friktion, Klopfung, Vibration, Kompression und Fluss",
+      "sections": [
+        {
+          "id": "m42-l6-focus",
+          "heading": "Friktion, Kompression und Vibration",
+          "paragraphs": [
+            "**Friktion**: Die Haut bewegt sich **mit** deinem Finger über das Gewebe darunter. **Kreisförmige Friktion** nutzt kleine Kreise. **Transversale Friktion** geht quer zu den Fasern. Erst aufwärmen, langsam steigern und nie bei einer frischen Verletzung.",
+            "**Kompression**: senkrecht nach unten drücken, halten und loslassen. Dein Arbeitsbuch nennt 10 bis 15 Sekunden, etwa dreimal. Nutz Handfläche, Faust, Daumen oder Ellenbogen. Eine leichte Drehung ist möglich.",
+            "**Vibration**: ein feines Zittern durch Fingerspitzen oder die flache Hand. **Statisch** bleibt sie an einer Stelle. **Laufend** wandert sie weiter. Sie kann einen Muskel entspannen oder wecken und geht auch durch ein Handtuch.",
+            "**Passive Bewegung**: Du bewegst das Gelenk, während die Klientin locker bleibt. **Aktive Bewegung**: Die Klientin bewegt es selbst."
+          ],
+          "picture": "Ein Daumen auf der Klingel (Kompression), ein Radiergummi, der einen Strich wegreibt (Friktion), und ein lautlos vibrierendes Handy (Vibration).",
+          "memoryAid": {
+            "title": "Reiben, drücken, summen",
+            "text": "Friktion, Kompression, Vibration."
+          },
+          "onTheCouch": "Für Friktion nimm sehr wenig Öl. Gleitet dein Finger über die Haut, ist es keine Friktion.",
+          "simpler": "Friktion reibt tief an einer Stelle. Kompression drückt und hält. Vibration schüttelt sanft."
+        },
+        {
+          "id": "m42-l6-tap",
+          "heading": "Klopfung: die Trommler",
+          "paragraphs": [
+            "Jede Klopfung ist schnell, leicht und federnd, mit lockeren Handgelenken.",
+            "**Cupping**: mit hohlen Händen, klingt wie ein trabendes Pferd. Das ist nicht dasselbe wie Schröpfen mit Glas- oder Kunststoffglocken, das eine Zusatzausbildung braucht.",
+            "**Hackung**: mit den Kleinfingerkanten, Finger locker. **Klopfen mit den Fäusten** (Pounding) und **Schlagen** (Beating): lockere Fäuste. **Fingerklopfen** (leichte Klopfung): nur Fingerspitzen, für das Gesicht oder empfindliche Menschen.",
+            "Gut vor dem Sport oder um jemanden am Ende zu wecken.",
+            "**Nie** auf Wirbelsäule, Schienbeinen, Nieren oder Bauch, bei dünnen oder gebrechlichen Menschen, über Krampfadern oder auf einer Verletzung. Dein Arbeitsbuch erlaubt leichtes Cupping auf dem Bauch, aber lass das besser weg, solange du lernst."
+          ],
+          "picture": "Ein Schlagzeug: Bongos, Stöcke, Fäuste und Fingerspitzen.",
+          "memoryAid": {
+            "title": "Abfedern, nicht landen",
+            "text": "Die Hand verlässt den Körper, sobald sie ihn berührt."
+          },
+          "onTheCouch": "Üb auf einem Kissen. Es sollte gleichmäßig und leicht klingen. Plumpst es, lockere die Handgelenke.",
+          "simpler": "Klopfung ist schnelles, leichtes Klopfen auf fleischige Stellen. Meide Knochen, Nieren und Bauch."
+        },
+        {
+          "id": "m42-l6-flow",
+          "heading": "Rhythmus, Kontakt und Druck",
+          "paragraphs": [
+            "**Kontakt**: Lass eine Hand auf der Klientin, während du herumgehst. Musst du den Kontakt unterbrechen, dann in einer natürlichen Pause.",
+            "**Verbindende Striche**: ein leichtes Gleiten, das eine Bewegung mit der nächsten verknüpft.",
+            "**Rhythmus**: gleichmäßig und ruhig. Wiege dich aus Knöcheln, Knien und Hüften.",
+            "**Richtung**: entlang der Fasern, quer dazu oder in Kreisen.",
+            "**Druck**: leicht beginnen, steigern, leicht enden. Rücken und Oberschenkel vertragen mehr. Hals, Bauch, Arme und Brust weniger. Druck kommt vom Hineinlehnen, nicht vom Quetschen oder Schnellerwerden.",
+            "**Frag auf einer Skala von 1 bis 10**, wobei 1 kaum spürbar und 10 zu viel ist. Vereinbart vor Beginn eine Zahl. Gute feste Arbeit fühlt sich oft wie 5 bis 7 an, und die Klientin sollte noch ruhig atmen."
+          ],
+          "picture": "Ein langsamer Tanz. Ihr bleibt in Berührung, haltet den Takt und tretet niemandem auf die Zehen.",
+          "memoryAid": {
+            "title": "Leicht, steigern, leicht",
+            "text": "Jede Abfolge ist ein Hügel, keine Klippe."
+          },
+          "onTheCouch": "Achte auf angehaltenen Atem, eingerollte Zehen oder zusammengebissene Zähne. Das ist eine 9, egal was sie sagt.",
+          "simpler": "Lass eine Hand auf der Person. Arbeite fließend. Beginne leicht, geh tiefer, ende leicht. Frag von 1 bis 10, wie stark es sich anfühlt."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m42-q6-1",
+          "prompt": "Was unterscheidet Friktion von Effleurage?",
+          "options": [
+            "Sie braucht immer mehr Öl",
+            "Haut und Finger bewegen sich gemeinsam über das tiefere Gewebe",
+            "Sie bedeckt den ganzen Rücken in einem Strich",
+            "Sie wird mit hohlen Händen ausgeführt"
+          ],
+          "answer": 1,
+          "explanation": "Bei Friktion gibt es kein Gleiten über die Haut, deshalb brauchst du sehr wenig Öl. Effleurage gleitet über die Oberfläche."
+        },
+        {
+          "id": "m42-q6-2",
+          "prompt": "Wo solltest du NICHT klopfen?",
+          "options": [
+            "Auf den Oberschenkeln",
+            "Auf dem Gesäß",
+            "Auf den Waden eines gesunden Läufers",
+            "Über den Nieren"
+          ],
+          "answer": 3,
+          "explanation": "Der untere Teil jeder Niere hat keine Rippe davor. Fleischige Bereiche wie Oberschenkel und Gesäß sind die üblichen Stellen."
+        },
+        {
+          "id": "m42-q6-3",
+          "prompt": "Wie erhöhst du den Druck?",
+          "options": [
+            "Langsam dein Körpergewicht hineinlehnen",
+            "Fester quetschen",
+            "Schneller werden",
+            "Nur mit den Daumen drücken"
+          ],
+          "answer": 0,
+          "explanation": "Hineinlehnen ist gleichmäßig und schont deine Hände. Quetschen kneift, und Tempo wirkt nur gehetzt."
+        },
+        {
+          "id": "m42-q6-4",
+          "prompt": "Du fragst nach einer Zahl, und die Klientin sagt „9, aber passt schon“, während sie die Luft anhält. Was tust du?",
+          "options": [
+            "Weitermachen, weil sie zugestimmt hat",
+            "Bis 10 steigern",
+            "Nachlassen",
+            "Nicht mehr mit ihr reden"
+          ],
+          "answer": 2,
+          "explanation": "Angehaltener Atem zeigt, dass sie sich schützt. Muskeln spannen sich gegen Schmerz an, leichter zu arbeiten bringt also meist mehr."
+        }
+      ]
+    }
+  ]
 }

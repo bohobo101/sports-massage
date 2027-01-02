@@ -1,3 +1,289 @@
 {
-  "lessons": []
+  "lessons": [
+    {
+      "id": "m16-l1-inflammation",
+      "title": "Entzündung",
+      "sections": [
+        {
+          "id": "m16-l1-signs",
+          "heading": "Die Zeichen, die du sehen und fühlen kannst",
+          "paragraphs": [
+            "Die **Entzündung** (Inflammation) ist die Reaktion des Körpers auf eine Schädigung. Sie braucht keine Infektion: Ein eingerissener Muskel oder ein verstauchter Knöchel löst sie ebenfalls aus.",
+            "Die vier klassischen Zeichen sind Wärme, Rötung, Schmerz und Schwellung. Der Funktionsverlust wird manchmal als fünftes Zeichen hinzugezählt.",
+            "Entzündung ist nützlich. Sie entfernt Schutt, grenzt das Gebiet ab und bringt die **Gerinnungsfaktoren** herbei, die die Reparatur in Gang setzen."
+          ],
+          "picture": "Du stößt dir den Zeh am Bett. Innerhalb von Minuten ist er heiß, rot, pocht, ist aufgebläht, und du kannst ihn nicht richtig beugen.",
+          "memoryAid": {
+            "title": "Der Zehentest",
+            "text": "Heiß, rot, tut weh, geschwollen und funktioniert nicht richtig: Wärme, Rötung, Schmerz, Schwellung und Funktionsverlust. Wenn du das alles abhaken kannst, hast du eine Entzündung vor dir."
+          },
+          "onTheCouch": "Ist ein Bereich heiß, rot und geschwollen, ist er aktiv entzündet. Massiere nicht direkt darauf. Frag, was wann passiert ist, und arbeite an einer anderen Stelle oder verweise, wenn du unsicher bist.",
+          "simpler": "Entzündung ist die Reaktion des Körpers auf eine Verletzung. Die Zeichen sind Wärme, Rötung, Schmerz, Schwellung und manchmal Funktionsverlust. Sie gehört zur Heilung, ist nicht nur ein Problem."
+        },
+        {
+          "id": "m16-l1-why",
+          "heading": "Warum jedes Zeichen entsteht",
+          "paragraphs": [
+            "Geschädigte Zellen setzen Botenstoffe frei. **Histamin** weitet die örtlichen Blutgefäße (**Vasodilatation**), sodass mehr Blut hineinfließt. Dieses zusätzliche Blut verursacht Wärme und Rötung.",
+            "Histamin macht die Kapillaren außerdem durchlässig. Blutplasma tritt ins Gewebe aus und wird zur Schwellung (**Ödem**).",
+            "**Prostaglandine** weiten ebenfalls Gefäße und sind eine Hauptursache des Schmerzes. Schmerzmittel wie Ibuprofen und Aspirin wirken, indem sie die Bildung von Prostaglandinen verringern."
+          ],
+          "picture": "Eine Autobahn, auf der plötzlich zusätzliche Spuren geöffnet werden (Vasodilatation). Mehr Verkehr strömt herein, die Straße wird heiß und rot von den Bremslichtern, und der durchlässige Seitenstreifen lässt Autos auf den Grünstreifen quellen (Schwellung).",
+          "memoryAid": {
+            "title": "Histamin öffnet die Schleusen",
+            "text": "Histamin: breitere Rohre (Wärme und Rötung) und undichte Rohre (Schwellung). Prostaglandine: die Schmerzboten, die Ibuprofen leiser stellt."
+          },
+          "onTheCouch": "Klientinnen nehmen vor einer Sitzung manchmal entzündungshemmende Schmerzmittel. Schmerz ist eine deiner Orientierungen für den Druck, also frag bei der Erstbesprechung nach Schmerzmitteln und sei vorsichtiger, wenn sie welche genommen haben.",
+          "simpler": "Histamin macht die Blutgefäße weiter (Wärme und Rötung) und durchlässig (Schwellung). Prostaglandine verursachen einen großen Teil des Schmerzes. Ibuprofen wirkt, indem es Prostaglandine verringert."
+        },
+        {
+          "id": "m16-l1-cells",
+          "heading": "Die Aufräumcrew und wann sie zu lange arbeitet",
+          "paragraphs": [
+            "Die **Neutrophilen** (eine Art weiße Blutkörperchen) kommen früh. Danach werden die **Makrophagen** gerufen, um den Schutt wegzuräumen.",
+            "Die **akute Entzündung** ist eine kurzfristige Reaktion auf eine Verletzung.",
+            "Wird die Ursache nicht beseitigt, kann die Entzündung **chronisch** werden. Die **chronische Entzündung** hängt mit Gewebezerstörung und **Fibrose** (zusätzliches narbenähnliches Gewebe) zusammen. Ursachen sind anhaltende Reizstoffe und **Autoimmunerkrankungen** wie die rheumatoide Arthritis."
+          ],
+          "picture": "Nach einer Party kommen die ersten Freunde und packen schnell das Chaos an (Neutrophile). Dann rücken die Profireiniger mit Staubsauger und Müllsäcken an, um die Arbeit zu beenden (Makrophagen).",
+          "memoryAid": {
+            "title": "Neutrophile zuerst, Makrophagen wischen auf",
+            "text": "Neutrophile kommen zuerst, dann Makrophagen (das Wort heißt „großer Fresser“) für das große Aufräumen."
+          },
+          "onTheCouch": "Eine Klientin mit rheumatoider Arthritis kann Schübe haben. Während eines Schubs sind die betroffenen Gelenke entzündet. Arbeite also nicht an ihnen und folge dem Rat ihrer Ärztin oder ihres Arztes.",
+          "simpler": "Zuerst kommen die Neutrophilen, dann räumen die Makrophagen auf. Die akute Entzündung ist kurzfristig. Eine chronische Entzündung dauert zu lange und kann Gewebe schädigen."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m16-q1-1",
+          "prompt": "Welches ist KEIN klassisches Zeichen der Entzündung?",
+          "options": [
+            "Wärme",
+            "Rötung",
+            "Schwellung",
+            "Juckreiz"
+          ],
+          "answer": 3,
+          "explanation": "Juckreiz steht nicht auf der Liste. Der Zehentest lautet: Wärme, Rötung, Schmerz und Schwellung, wobei der Funktionsverlust manchmal als fünftes Zeichen hinzukommt."
+        },
+        {
+          "id": "m16-q1-2",
+          "prompt": "Was verursacht die Schwellung bei einer Entzündung?",
+          "options": [
+            "Fett, das sich ansammelt",
+            "Undichte Kapillaren, die Plasma ins Gewebe lassen",
+            "Muskelkrampf",
+            "Knochenwachstum"
+          ],
+          "answer": 1,
+          "explanation": "Undichte Kapillaren: Histamin macht sie durchlässig, sodass Plasma ins Gewebe austritt. Fett, Krampf und Knochenwachstum verursachen nicht die rasche Aufschwellung einer Verletzung."
+        },
+        {
+          "id": "m16-q1-3",
+          "prompt": "Welche Botenstoffe sind eine Hauptursache des Entzündungsschmerzes und werden durch Ibuprofen verringert?",
+          "options": [
+            "Prostaglandine",
+            "Histamin",
+            "Kollagen",
+            "Neutrophile"
+          ],
+          "answer": 0,
+          "explanation": "Die Prostaglandine, die Schmerzboten. Histamin ist die verlockende Antwort, weil es ebenfalls Gefäße weitet, aber Ibuprofen wirkt auf die Prostaglandine. Kollagen ist ein Strukturprotein, und Neutrophile sind Zellen."
+        },
+        {
+          "id": "m16-q1-4",
+          "prompt": "Welche Zellen kommen früh, und welche rücken an, um den Schutt wegzuräumen?",
+          "options": [
+            "Zuerst Makrophagen, dann Neutrophile",
+            "Zuerst Neutrophile, dann Makrophagen",
+            "Zuerst rote Blutkörperchen, dann Blutplättchen",
+            "Zuerst Fibroblasten, dann Neutrophile"
+          ],
+          "answer": 1,
+          "explanation": "Zuerst Neutrophile, dann Makrophagen. Makrophagen zuerst ist dasselbe Paar in der falschen Reihenfolge. Rote Blutkörperchen und Blutplättchen sind nicht die Aufräumcrew, und Fibroblasten sind die Baumeister der nächsten Lektion."
+        }
+      ]
+    },
+    {
+      "id": "m16-l2-healing",
+      "title": "Wie Weichgewebe heilt",
+      "sections": [
+        {
+          "id": "m16-l2-phases",
+          "heading": "Vier sich überlappende Phasen",
+          "paragraphs": [
+            "Blutung: dauert etwa 6 bis 8 Stunden nach der Verletzung (bei einer Quetschverletzung bis zu 24 Stunden).",
+            "Entzündung: beginnt innerhalb von 6 bis 8 Stunden, erreicht ihren Höhepunkt nach 1 bis 3 Tagen und klingt über einige Wochen ab.",
+            "**Proliferation** (Zellvermehrung): beginnt 24 bis 48 Stunden nach der Verletzung und dauert bis zu 2 bis 3 Wochen. Neue Blutgefäße wachsen ein, und neues Gewebe wird gebildet.",
+            "**Umbau** (Remodelling): beginnt etwa am Höhepunkt der Proliferation und dauert lange an. Dabei wird das neue Gewebe langsam zu einer Narbe organisiert. Die Phasen überlappen sich, statt sauber von einer zur nächsten zu wechseln."
+          ],
+          "picture": "Ein geplatztes Wasserrohr im Haus. Zuerst das Leck (Blutung). Dann rücken der Notdienst und die Reinigungskräfte an (Entzündung). Danach bauen die Handwerker neue Wände (Proliferation). Schließlich schleifen, streichen und räumen die Maler monatelang auf (Umbau).",
+          "memoryAid": {
+            "title": "Leck, Crew, Bauarbeiter, Maler",
+            "text": "Blutung (das Leck), Entzündung (der Notdienst), Proliferation (die Bauarbeiter), Umbau (die Maler, die am längsten brauchen)."
+          },
+          "onTheCouch": "Frag immer, wann die Verletzung passiert ist. Vor Tagen heißt, du bist in der Entzündung oder in der frühen Aufbauphase. Vor Wochen oder Monaten heißt Umbau, wenn das Gewebe für mehr Belastung bereit ist.",
+          "simpler": "Weichgewebe heilt in vier sich überlappenden Stufen: Blutung (Stunden), Entzündung (Tage), Aufbau von neuem Gewebe (bis zu einigen Wochen) und Umbau zu einer Narbe (lange Zeit)."
+        },
+        {
+          "id": "m16-l2-collagen",
+          "heading": "Kollagen: zuerst vorübergehend, später stärker",
+          "paragraphs": [
+            "Die **Fibroblasten** sind die Baumeisterzellen. In der Proliferation bilden sie zuerst **Kollagen Typ III**, einen schnellen, schwächeren Typ.",
+            "Wenn das Gewebe reift, bilden sie weniger Typ III und mehr des stärkeren **Kollagens Typ I**.",
+            "Selbst nach dem Umbau erreicht Narbengewebe selten die volle Stärke des ursprünglichen Gewebes."
+          ],
+          "picture": "Bauarbeiter stellen ein Gerüst und provisorische Sperrholzplatten auf (Typ III), um die Lücke schnell zu schließen. Später wird das durch richtige Ziegel ersetzt (Typ I). Die Wand ist fest, aber nie ganz so gut wie das Original.",
+          "memoryAid": {
+            "title": "Drei ist vorläufig, eins ist das Richtige",
+            "text": "Kollagen Typ III kommt zuerst als schnelle Flickstelle. Typ I ist der starke, der ihn später ersetzt."
+          },
+          "onTheCouch": "Deshalb können alte Verletzungen unter deinen Händen anders sein: Eine Narbe ist nie ganz wie das ursprüngliche Gewebe. Frag nach alten Verletzungen, wenn du eine Veränderung der Gewebestruktur spürst.",
+          "simpler": "Die Baumeisterzellen, Fibroblasten genannt, legen zuerst schwaches Kollagen Typ III, dann ersetzen sie es durch stärkeres Typ I. Narbengewebe wird selten so stark wie das ursprüngliche Gewebe."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m16-q2-1",
+          "prompt": "Was ist die richtige Reihenfolge der Heilungsphasen?",
+          "options": [
+            "Entzündung, Blutung, Umbau, Proliferation",
+            "Blutung, Entzündung, Proliferation, Umbau",
+            "Proliferation, Blutung, Entzündung, Umbau",
+            "Blutung, Umbau, Entzündung, Proliferation"
+          ],
+          "answer": 1,
+          "explanation": "Leck, Crew, Bauarbeiter, Maler: Blutung, Entzündung, Proliferation, Umbau. Die anderen Antworten bringen die Reihenfolge durcheinander. Denk auch daran, dass die Phasen sich überlappen."
+        },
+        {
+          "id": "m16-q2-2",
+          "prompt": "Wann erreicht die Entzündung nach einer Verletzung meist ihren Höhepunkt?",
+          "options": [
+            "Innerhalb von 1 Stunde",
+            "Nach 1 bis 3 Tagen",
+            "Nach 3 Wochen",
+            "Nach 6 Monaten"
+          ],
+          "answer": 1,
+          "explanation": "Nach 1 bis 3 Tagen. In der ersten Stunde ist die Blutung das Hauptereignis. Nach 3 Wochen läuft die Proliferation aus, und nach 6 Monaten ist man tief im Umbau."
+        },
+        {
+          "id": "m16-q2-3",
+          "prompt": "Welches Kollagen wird zuerst als schnelle Flickstelle gelegt?",
+          "options": [
+            "Typ I",
+            "Typ III",
+            "Typ II",
+            "Elastin"
+          ],
+          "answer": 1,
+          "explanation": "Typ III: drei ist vorläufig. Typ I ist das stärkere, das es später ersetzt. Typ II gehört nicht zu dieser Heilungsgeschichte, und Elastin ist ein ganz anderes Protein."
+        },
+        {
+          "id": "m16-q2-4",
+          "prompt": "Wie stark ist eine vollständig umgebaute Narbe im Vergleich zum ursprünglichen Gewebe?",
+          "options": [
+            "Immer stärker",
+            "Genau gleich stark",
+            "Selten so stark",
+            "Sie hat keine Festigkeit"
+          ],
+          "answer": 2,
+          "explanation": "Selten so stark: Die Ziegelwand ist fest, aber nie ganz das Original. „Stärker“ und „gleich stark“ sind hoffnungsvolle Mythen, und eine Narbe hat durchaus Festigkeit."
+        }
+      ]
+    },
+    {
+      "id": "m16-l3-peace-love",
+      "title": "Die Heilung unterstützen: PEACE und LOVE",
+      "sections": [
+        {
+          "id": "m16-l3-peace",
+          "heading": "Direkt nach der Verletzung: PEACE",
+          "paragraphs": [
+            "Blaise Dubois und Jean-François Esculier haben **PEACE** und **LOVE** für Weichgewebeverletzungen im British Journal of Sports Medicine veröffentlicht. Viele haben trotzdem das ältere **RICE** (Rest, Ice, Compression, Elevation, auf Deutsch Ruhe, Eis, Kompression, Hochlagern) gelernt.",
+            "P steht für **Protect** (Schützen): die Bewegung etwa 1 bis 3 Tage einschränken und den Schmerz als Führung nehmen.",
+            "E steht für **Elevate** (Hochlagern): die Gliedmaße über das Herz heben. Die Belege dafür sind schwach, das Risiko ist aber gering.",
+            "A steht für **Avoid anti-inflammatories** (entzündungshemmende Mittel meiden). Entzündung gehört zur Heilung, und die Autoren sagen, dass es keine hochwertigen Belege für Eis bei Weichgewebeverletzungen gibt. Sag einer Klientin nie, sie soll verordnete Medikamente absetzen.",
+            "PEACE ist ein neuerer Ansatz. Der NHS rät weiterhin zu Eis, bis zu 20 Minuten alle 2 bis 3 Stunden, deshalb solltest du beide kennen. Er rät außerdem, in den ersten Tagen auf Massage zu verzichten.",
+            "C steht für **Compress** (Komprimieren) mit Tape oder Binden, um die Schwellung zu begrenzen. E steht für **Educate** (Aufklären): Aktive Erholung ist passiver Behandlung überlegen, und realistische Erwartungen zählen."
+          ],
+          "picture": "Ein Peace-Zeichen, über einen frisch verstauchten Knöchel gehalten, der auf einem Kissen liegt, mit einem Verband umwickelt und einem kleinen Schild: „Die Crew arbeiten lassen“.",
+          "memoryAid": {
+            "title": "PEACE zuerst, während die Crew arbeitet",
+            "text": "Protect, Elevate, Avoid anti-inflammatories, Compress, Educate. Halte den Frieden, während die Entzündung ihre Aufgabe erledigt."
+          },
+          "onTheCouch": "PEACE sagt, eine frische Verletzung zu schützen und Behandlungen zu meiden, die die Entzündung abschalten. Das heißt: keine tiefe Arbeit an einer frischen Verletzung. Kläre die Klientin auf, und verweise, wenn die Verletzung ernst aussieht.",
+          "simpler": "Bei einer frischen Verletzung gilt PEACE: schützen, hochlagern, entzündungshemmende Mittel meiden, komprimieren und wissen, was zu erwarten ist. Das ist ein neuerer Ansatz als RICE. Der NHS rät weiterhin zu Eis, deshalb solltest du beide kennen."
+        },
+        {
+          "id": "m16-l3-love",
+          "heading": "Nach den ersten Tagen: LOVE",
+          "paragraphs": [
+            "L steht für **Load** (Belasten): die Bewegung und Übung früh wieder aufnehmen, soweit die Beschwerden es zulassen.",
+            "O steht für **Optimism** (Optimismus): Positive Erwartungen helfen, während Angst und gedrückte Stimmung die Erholung verlangsamen können.",
+            "V steht für **Vascularisation** (Durchblutung): ein schmerzfreies aerobes Training einige Tage nach der Verletzung, um den Blutfluss zu erhöhen.",
+            "E steht für **Exercise** (Übung): Beweglichkeit, Kraft und Gleichgewicht wieder aufbauen."
+          ],
+          "picture": "Eine herzförmige Laufbahn. Die Klientin joggt sanft darum herum (Belastung und Durchblutung), lächelt dabei (Optimismus) und macht in der Mitte Gleichgewichtsübungen (Übung).",
+          "memoryAid": {
+            "title": "Verlieb dich wieder in Bewegung",
+            "text": "Load, Optimism, Vascularisation, Exercise. Nach dem Frieden kommt die Liebe: wieder in Bewegung kommen."
+          },
+          "onTheCouch": "Hier passt Massage am besten, in den späteren Heilungsphasen, zusammen mit einem aktiven Plan. Sei die optimistische Stimme im Raum und ermutige Klientinnen, die Übungen weiterzumachen, die ihre Physiotherapeutin ihnen gegeben hat.",
+          "simpler": "Nach den ersten Tagen gilt LOVE: die Verletzung schrittweise belasten, positiv bleiben, das Blut mit sanftem Ausdauertraining in Bewegung bringen und Übungen machen, um Kraft und Gleichgewicht aufzubauen."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m16-q3-1",
+          "prompt": "Wofür steht das A in PEACE?",
+          "options": [
+            "Eis auflegen",
+            "Entzündungshemmende Mittel meiden",
+            "Immer ausruhen",
+            "Beurteilen"
+          ],
+          "answer": 1,
+          "explanation": "Entzündungshemmende Mittel meiden, weil Entzündung zur Heilung gehört. „Eis auflegen“ ist die verlockende Antwort aus RICE. Der NHS rät weiterhin zu Eis, aber es ist kein Teil von PEACE. „Immer ausruhen“ widerspricht der frühen Belastung."
+        },
+        {
+          "id": "m16-q3-2",
+          "prompt": "Wofür steht das V in LOVE?",
+          "options": [
+            "Vaskularisation",
+            "Geschwindigkeit",
+            "Vibration",
+            "Visualisierung"
+          ],
+          "answer": 0,
+          "explanation": "Vaskularisation: schmerzfreies Ausdauertraining, um den Blutfluss in den Bereich zu bringen. Die anderen klingen plausibel, stehen aber nicht im Akronym."
+        },
+        {
+          "id": "m16-q3-3",
+          "prompt": "Eine Klientin hat sich gestern den Knöchel verstaucht, und er ist heiß und geschwollen. Was passt am besten?",
+          "options": [
+            "Tiefe Friktionsmassage am Band",
+            "PEACE: schützen, hochlagern, komprimieren, aufklären, und tiefe Arbeit an dem Bereich meiden",
+            "Eine Stunde Eis, dann laufen",
+            "Ignorieren"
+          ],
+          "answer": 1,
+          "explanation": "PEACE, und keine tiefe Arbeit an einer frischen Verletzung. Tiefe Friktion an einem akut entzündeten Band widerspricht dem Schützen. Eine Stunde ist weit länger als die 20 Minuten, die der NHS für Eis empfiehlt, Laufen ist zu früh, und Ignorieren verschenkt die Chance aufzuklären."
+        },
+        {
+          "id": "m16-q3-4",
+          "prompt": "Warum erscheint der Optimismus bei LOVE?",
+          "options": [
+            "Es ist nur ein schönes Wort",
+            "Angst und gedrückte Stimmung können die Erholung verlangsamen, positive Erwartungen helfen",
+            "Er verringert die Schwellung direkt",
+            "Er ersetzt die Übung"
+          ],
+          "answer": 1,
+          "explanation": "Die Autoren weisen darauf hin, dass Angst, Katastrophisieren und gedrückte Stimmung die Erholung verlangsamen können. Es ist kein Füllwort, es wirkt nicht direkt auf die Schwellung und ersetzt die Übung nicht, sondern arbeitet mit ihr zusammen."
+        }
+      ]
+    }
+  ]
 }

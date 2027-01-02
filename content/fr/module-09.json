@@ -1,3 +1,206 @@
 {
-  "lessons": []
+  "lessons": [
+    {
+      "id": "m9-l1-airways",
+      "title": "Voies respiratoires et poumons",
+      "sections": [
+        {
+          "id": "m9-l1-route",
+          "heading": "Le chemin de l’air : du nez aux alvéoles",
+          "paragraphs": [
+            "La principale voie d’entrée et de sortie de l’air est le nez. De là, il passe par le **pharynx** (la gorge), puis le **larynx** (l’organe de la voix), puis la **trachée** (le conduit respiratoire).",
+            "La trachée est formée de 16 à 20 anneaux de cartilage en forme de C empilés, qui la maintiennent ouverte. En bas, elle se divise en **bronches** droite et gauche, une pour chaque poumon. Celles-ci se ramifient encore et encore en **bronchioles** plus petites, qui se terminent par de minuscules sacs d’air appelés **alvéoles**.",
+            "Les conduits qui se contentent de transporter l’air forment la **zone de conduction**. Les parties où les gaz sont réellement échangés forment la **zone respiratoire**."
+          ],
+          "picture": "Un arbre à l’envers qui pousse dans votre poitrine. La trachée est le tronc, les bronches sont les deux grosses branches, les bronchioles sont les brindilles, et les alvéoles sont des grappes de raisin pendues au bout de chaque brindille.",
+          "memoryAid": {
+            "title": "Nos Papys Lâchent Très Bruyamment Beaucoup d’Air",
+            "text": "Nez, Pharynx, Larynx, Trachée, Bronches, Bronchioles, Alvéoles : le chemin que prend l’air, de l’extérieur jusqu’aux grappes de raisin. Bien trouvé, puisqu’un pet est de l’air qui prend le mauvais chemin."
+          },
+          "onTheCouch": "Quand vous travaillez près de l’avant du cou d’un client, rappelez-vous ce qui s’y trouve : la trachée, ainsi que la gaine carotidienne du module 5. Une raison de plus pour ne jamais appuyer profondément dans cette zone.",
+          "simpler": "L’air entre par le nez, descend dans la gorge et le larynx, puis pénètre dans la trachée, puis dans deux bronches, de tubes de plus en plus petits, et enfin de minuscules sacs d’air appelés alvéoles."
+        },
+        {
+          "id": "m9-l1-exchange",
+          "heading": "Échange gazeux : le grand troc",
+          "paragraphs": [
+            "Dans les alvéoles, l’oxygène passe dans le sang et le **dioxyde de carbone** en sort. Chaque gaz passe de l’endroit où il est plus concentré (une **pression partielle** plus élevée) vers l’endroit où il l’est moins.",
+            "Les parois des alvéoles et des capillaires qui les entourent sont très fines, ce qui facilite l’échange.",
+            "Cet échange dans les poumons s’appelle la **respiration externe**. L’échange entre le sang et les tissus du corps, comme vos muscles, s’appelle la **respiration interne**."
+          ],
+          "picture": "Un magasin de troc avec un comptoir très fin. L’oxygène passe du côté des alvéoles parce que celles-ci en sont remplies. Le dioxyde de carbone repasse dans l’autre sens parce que le sang en est plein. Tout le monde passe de l’endroit encombré vers l’endroit où il y a de la place.",
+          "memoryAid": {
+            "title": "De l’encombré vers l’espace libre",
+            "text": "Les gaz passent de l’encombré vers l’espace libre (de la pression haute vers la pression basse). Respiration externe dans les poumons, respiration interne dans les tissus."
+          },
+          "onTheCouch": "L’oxygène qu’utilise un muscle en action est entré dans le sang par les alvéoles, puis il a quitté le sang par les capillaires de ce muscle. Externe, puis interne : poumons, puis jambes.",
+          "simpler": "Dans les sacs d’air, l’oxygène passe dans le sang et le dioxyde de carbone en sort. Les gaz vont de l’endroit où il y en a le plus vers celui où il y en a le moins. Les parois sont très fines, l’échange est donc facile."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m9-q1-1",
+          "prompt": "Qu’est-ce qui maintient la trachée ouverte ?",
+          "options": [
+            "Des anneaux de cartilage en forme de C",
+            "Le diaphragme",
+            "Un os",
+            "Les alvéoles"
+          ],
+          "explanation": "Des anneaux de cartilage en forme de C, 16 à 20 d’entre eux. Le diaphragme est un muscle respiratoire situé sous les poumons, la trachée n’a pas d’os, et les alvéoles se trouvent à l’extrémité de l’arbre des voies respiratoires."
+        },
+        {
+          "id": "m9-q1-2",
+          "prompt": "Où se produit l’échange gazeux avec l’air ?",
+          "options": [
+            "La trachée",
+            "Les bronches",
+            "Les alvéoles",
+            "Le larynx"
+          ],
+          "explanation": "Les alvéoles, les grappes de raisin au bout des brindilles. La trachée, les bronches et le larynx font partie de la zone de conduction : ils transportent l’air mais n’échangent pas de gaz."
+        },
+        {
+          "id": "m9-q1-3",
+          "prompt": "Pourquoi l’oxygène passe-t-il des alvéoles vers le sang ?",
+          "options": [
+            "Le cœur l’attire",
+            "Il y a plus d’oxygène dans les alvéoles que dans le sang",
+            "Le diaphragme le pousse",
+            "Le dioxyde de carbone l’entraîne"
+          ],
+          "explanation": "Il y a plus d’oxygène dans les alvéoles : de l’encombré vers l’espace libre. Le cœur déplace le sang, pas le gaz à travers une membrane. Le diaphragme fait entrer l’air dans les poumons, et chaque gaz se déplace selon sa propre différence, donc le dioxyde de carbone n’entraîne pas l’oxygène."
+        },
+        {
+          "id": "m9-q1-4",
+          "prompt": "Qu’est-ce que la respiration interne ?",
+          "options": [
+            "Inspirer",
+            "Échange gazeux dans les poumons",
+            "Échange gazeux entre le sang et les tissus du corps",
+            "Expirer"
+          ],
+          "explanation": "L’échange gazeux entre le sang et les tissus, comme les muscles. L’échange gazeux dans les poumons est la respiration externe, la confusion tentante. Inspirer et expirer déplacent l’air ; ce ne sont pas des respirations au sens de cette leçon."
+        }
+      ]
+    },
+    {
+      "id": "m9-l2-breathing-muscles",
+      "title": "Les muscles de la respiration",
+      "sections": [
+        {
+          "id": "m9-l2-quiet",
+          "heading": "Respiration calme : le diaphragme travaille",
+          "paragraphs": [
+            "La respiration obéit à une seule règle : quand un espace s’agrandit, la pression à l’intérieur baisse, et l’air entre depuis l’endroit où la pression est plus élevée. C’est la **loi de Boyle**.",
+            "Pour inspirer calmement, le **diaphragme** (un dôme musculaire sous les poumons) se contracte et descend. Les **intercostaux externes**, les muscles entre les côtes, soulèvent les côtes vers le haut et vers l’extérieur. La cage thoracique s’agrandit, la pression baisse, et l’air entre.",
+            "Expirer calmement est passif : aucune énergie n’est nécessaire. Les muscles se relâchent, les poumons reviennent sur eux-mêmes par le **recul élastique**, et l’air sort.",
+            "Un adulte au repos respire environ 12 à 18 fois par minute, et déplace environ 500 millilitres d’air à chaque respiration calme."
+          ],
+          "picture": "Un soufflet près de la cheminée. Écartez les poignées et le soufflet s’agrandit, donc l’air s’engouffre. Relâchez, et le soufflet se referme tout seul, en rejetant l’air.",
+          "memoryAid": {
+            "title": "Bas et dehors, l’air entre",
+            "text": "Le diaphragme descend, les côtes montent et s’écartent, l’air entre. On relâche, tout revient, l’air sort."
+          },
+          "movements": {
+            "everyday": "Chaque respiration au repos, y compris pendant le sommeil.",
+            "yoga": "La respiration abdominale lente en Posture du cadavre, où le ventre se soulève quand le diaphragme descend."
+          },
+          "onTheCouch": "Observez le dos d’un client qui se soulève et s’abaisse quand il est allongé à plat ventre. Compter les respirations pendant une minute est un moyen rapide de voir s’il respire au repos, dans la plage habituelle de 12 à 18.",
+          "simpler": "Pour inspirer, le diaphragme descend et les muscles des côtes soulèvent les côtes. La poitrine s’agrandit et l’air entre. Expirer au repos ne demande aucun effort : les poumons reviennent d’eux-mêmes."
+        },
+        {
+          "id": "m9-l2-forced",
+          "heading": "Respiration forcée : appel aux renforts",
+          "paragraphs": [
+            "Quand vous avez besoin de plus d’air, par exemple pendant un effort intense, les **muscles accessoires** entrent en jeu.",
+            "Inspiration forcée : les muscles du cou, dont les **scalènes**, soulèvent la paroi thoracique. Expiration forcée : les **intercostaux internes** compriment la cage thoracique, et les muscles abdominaux, dont les obliques, poussent les organes abdominaux contre le diaphragme."
+          ],
+          "picture": "Un équipage d’aviron. Pendant une pagaie tranquille, un seul rameur (le diaphragme) fait tout le travail. En course, le barreur crie et tout le monde attrape une rame : les scalènes tirent fort depuis le cou, les abdos et les intercostaux internes tirent fort au moment de rejeter l’air.",
+          "memoryAid": {
+            "title": "Les externes élargissent, les internes ramènent",
+            "text": "Inspiration forcée : les scalènes soulèvent les côtes du haut. Expiration forcée : abdos et intercostaux internes compriment. Pour les muscles des côtes : les Externes Élargissent la poitrine (inspiration), les Internes la Ramènent (expiration forcée)."
+          },
+          "movements": {
+            "everyday": "Reprendre son souffle après avoir couru pour attraper le bus, ou souffler sur des bougies.",
+            "yoga": "Une expiration forte et active, comme dans la respiration du crâne lumineux (Kapalabhati), fait travailler les muscles abdominaux."
+          },
+          "onTheCouch": "Rappelez-vous les obliques du module 5 ? Ils ne servent pas qu’à tourner le tronc. Après une course difficile, les muscles du cou et de l’abdomen de votre client ont peut-être aussi travaillé comme muscles respiratoires. Interrogez-le sur sa respiration quand vous l’interrogez sur son entraînement.",
+          "simpler": "Pendant une respiration difficile, des muscles supplémentaires aident. Les muscles du cou, comme les scalènes, soulèvent la poitrine pour inspirer. Les muscles internes des côtes et les muscles abdominaux se contractent pour expirer."
+        },
+        {
+          "id": "m9-l2-control",
+          "heading": "Qui décide du moment où vous respirez ?",
+          "paragraphs": [
+            "Le rythme respiratoire est contrôlé par le **centre respiratoire** du **bulbe rachidien**, à la base du cerveau, avec l’aide d’un groupe situé dans la **protubérance annulaire** (le pont).",
+            "Le principal signal qu’il surveille est la quantité de dioxyde de carbone dans le sang, et non celle d’oxygène. Quand le dioxyde de carbone augmente, vous respirez davantage."
+          ],
+          "picture": "Un détecteur de fumée dans le tronc cérébral. Il ne vérifie pas la quantité d’air frais dans la pièce. Il renifle la fumée (le dioxyde de carbone). Plus il y a de fumée, plus il vous oblige à respirer fort.",
+          "memoryAid": {
+            "title": "Le CO2 est le patron",
+            "text": "Le dioxyde de carbone commande la respiration, pas l’oxygène. Plus de CO2, plus de respirations. Le bulbe est le directeur."
+          },
+          "onTheCouch": "C’est une question piège classique. Si un client vous demande pourquoi il respire si fort à l’entraînement, vous pouvez lui expliquer que le cerveau surveille surtout le dioxyde de carbone, et non l’oxygène.",
+          "simpler": "Une partie du tronc cérébral appelée bulbe rachidien commande la respiration. Il réagit surtout au dioxyde de carbone dans le sang. Plus de dioxyde de carbone signifie une respiration plus rapide et plus profonde."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m9-q2-1",
+          "prompt": "Que fait le diaphragme quand vous inspirez ?",
+          "options": [
+            "Il se relâche et monte",
+            "Il se contracte et descend",
+            "Il comprime les côtes",
+            "Il reste immobile"
+          ],
+          "explanation": "Il se contracte et descend, ce qui agrandit la poitrine : vers le bas et vers l’extérieur, l’air entre. Se relâcher et monter se produit quand on expire. Comprimer les côtes est le rôle des intercostaux internes lors d’une expiration forcée."
+        },
+        {
+          "id": "m9-q2-2",
+          "prompt": "L’expiration calme au repos est…",
+          "options": [
+            "Passive, grâce au recul élastique",
+            "Commandée par les muscles abdominaux",
+            "Commandée par les scalènes",
+            "Commandée par les intercostaux externes"
+          ],
+          "explanation": "Passive : le soufflet se referme tout seul. Les muscles abdominaux n’interviennent que lors d’une expiration forcée, les scalènes aident à l’inspiration forcée, et les intercostaux externes soulèvent les côtes pour inspirer."
+        },
+        {
+          "id": "m9-q2-3",
+          "prompt": "Quels muscles aident à l’inspiration forcée ?",
+          "options": [
+            "Les intercostaux internes",
+            "Les obliques abdominaux",
+            "Les scalènes",
+            "Le gastrocnémien"
+          ],
+          "explanation": "Les scalènes du cou soulèvent la paroi thoracique. Les intercostaux internes et les obliques aident à l’expiration forcée, le rôle inverse. Le gastrocnémien est un muscle du mollet sans rôle respiratoire."
+        },
+        {
+          "id": "m9-q2-4",
+          "prompt": "Quel signal commande principalement le rythme respiratoire ?",
+          "options": [
+            "Le taux d’oxygène dans le sang",
+            "Le taux de dioxyde de carbone dans le sang",
+            "La fréquence cardiaque",
+            "La température des muscles"
+          ],
+          "explanation": "Le dioxyde de carbone : le CO2 est le patron. L’oxygène est la réponse tentante, mais OpenStax indique que le principal moteur est le dioxyde de carbone. La fréquence cardiaque et la température des muscles ne sont pas surveillées par le centre respiratoire."
+        },
+        {
+          "id": "m9-q2-5",
+          "prompt": "Quel est le rythme respiratoire normal au repos chez l’adulte ?",
+          "options": [
+            "4 à 6 respirations par minute",
+            "12 à 18 respirations par minute",
+            "30 à 40 respirations par minute",
+            "60 à 100 respirations par minute"
+          ],
+          "explanation": "12 à 18 respirations par minute. OpenStax donne 12 à 18 pour un adulte au repos. Les autres plages sont toutes en dehors : beaucoup trop lentes ou beaucoup trop rapides."
+        }
+      ]
+    }
+  ]
 }

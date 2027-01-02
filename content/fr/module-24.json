@@ -1,3 +1,332 @@
 {
-  "lessons": []
+  "lessons": [
+    {
+      "id": "m24-l1-disc",
+      "title": "Hernie discale : le disque qui sort",
+      "sections": [
+        {
+          "id": "m24-l1-what",
+          "heading": "Ce qu’est un disque, et ce qui peut mal tourner",
+          "paragraphs": [
+            "Entre la plupart des vertèbres se trouve un disque : un anneau externe résistant, appelé l’**anneau fibreux**, autour d’un centre mou, appelé le **noyau pulpeux**. Le module 11 rappelle les éléments de base si besoin.",
+            "Dans une **hernie discale**, l’anneau externe se déchire ou s’affaiblit, et le centre mou sort. S’il comprime une racine nerveuse, le nerf envoie une douleur, des fourmillements ou un engourdissement le long de son trajet, jusque dans la jambe ou le bras."
+          ],
+          "picture": "Un beignet à la confiture dont on a serré trop fort un côté. La confiture trouve le point faible et s’échappe, et elle peut comprimer le nerf voisin.",
+          "memoryAid": {
+            "title": "L’anneau tient, la confiture fuit",
+            "text": "L’anneau fibreux est la pâte du beignet. Le noyau pulpeux est la confiture. Un anneau déchiré laisse la confiture comprimer un nerf."
+          },
+          "onTheCouch": "La douleur peut s’installer avec le temps ou commencer brutalement après une blessure. Demandez laquelle, où la douleur se propage, et s’il y a des fourmillements, un engourdissement ou une faiblesse.",
+          "simpler": "Un disque est un coussin entre deux os de la colonne. Son anneau externe résistant peut se déchirer, et le centre mou peut sortir et comprimer un nerf. Cela peut provoquer une douleur, des fourmillements ou un engourdissement dans une jambe ou un bras."
+        },
+        {
+          "id": "m24-l1-signs",
+          "heading": "Signes qui orientent vers une hernie",
+          "paragraphs": [
+            "La douleur du bas du dos est souvent le premier symptôme. Si le disque comprime un nerf, le client peut aussi avoir une douleur vive à l’arrière d’une jambe, des fourmillements, un engourdissement ou une faiblesse. Tousser, éternuer ou bouger peut aggraver la douleur sciatique.",
+            "Beaucoup de personnes ayant une hernie discale n’ont aucun symptôme, et la plupart guérissent lentement sans chirurgie. Une activité douce favorise la récupération."
+          ],
+          "picture": "Une carte de la jambe avec un trajet tracé de haut en bas, du bas du dos jusqu’au pied, comme un trajet de bus avec plusieurs arrêts.",
+          "memoryAid": {
+            "title": "Elle fuse, elle picote, elle affaiblit",
+            "text": "Une douleur qui fuse dans une jambe, des fourmillements ou un engourdissement, et une faiblesse suggèrent qu’un nerf est concerné."
+          },
+          "onTheCouch": "Appelez le numéro d’urgence de votre pays ou allez aux urgences en cas d’engourdissement autour des fesses ou des organes génitaux, de perte de sensibilité dans les jambes, ou de perte du contrôle de la vessie ou des intestins. Conseillez le médecin traitant si la douleur ne s’améliore pas après quelques semaines.",
+          "simpler": "Une hernie discale peut causer une douleur au dos, et parfois une douleur, des fourmillements ou une faiblesse dans une jambe. Beaucoup de gens ne savent jamais qu’ils en ont une. Un engourdissement autour des fesses, ou une perte du contrôle de la vessie ou des intestins, est une urgence."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m24-q1-1",
+          "prompt": "Comment s’appelle le centre mou d’un disque ?",
+          "options": [
+            "L’anneau fibreux",
+            "Le noyau pulpeux",
+            "Le canal vertébral",
+            "La membrane synoviale"
+          ],
+          "explanation": "Le noyau pulpeux est le centre mou. L’anneau fibreux est l’anneau externe résistant, et la membrane synoviale appartient aux articulations, non aux disques."
+        },
+        {
+          "id": "m24-q1-2",
+          "prompt": "Quel ensemble de symptômes suggère qu’un disque irrite un nerf ?",
+          "options": [
+            "Une douleur diffuse dans les deux épaules",
+            "Une douleur vive à l’arrière d’une jambe, avec des fourmillements dans le pied",
+            "Un bleu sur la cuisse",
+            "Une démangeaison du dos"
+          ],
+          "explanation": "Une douleur qui descend dans une jambe avec des fourmillements suggère qu’un nerf est concerné. Une douleur d’épaule, un bleu ou une démangeaison ne suivent pas le trajet d’un nerf depuis le bas du dos."
+        },
+        {
+          "id": "m24-q1-3",
+          "prompt": "Un client qui a mal au dos présente une faiblesse et un engourdissement nouveaux dans une jambe. Quelle est la bonne conduite ?",
+          "options": [
+            "Le traiter comme un massage ordinaire",
+            "L’orienter vers une évaluation médicale",
+            "Étirer fortement la jambe",
+            "L’ignorer si la douleur est basse"
+          ],
+          "explanation": "Une faiblesse avec un engourdissement suggère qu’un nerf est touché, donc orientez. Une douleur basse ne rassure pas ici. Si les deux jambes, la vessie ou les intestins sont touchés, c’est une urgence."
+        },
+        {
+          "id": "m24-q1-4",
+          "prompt": "Quelle affirmation sur les hernies discales est vraie ?",
+          "options": [
+            "Elles causent toujours une douleur",
+            "Elles nécessitent toujours une opération",
+            "Beaucoup de personnes en ont une sans aucun symptôme",
+            "Le repos complet au lit est le meilleur traitement"
+          ],
+          "explanation": "Beaucoup de gens ne savent jamais qu’ils en ont une. La chirurgie n’est en général pas nécessaire, et une activité douce aide à récupérer plus vite qu’un long repos."
+        }
+      ]
+    },
+    {
+      "id": "m24-l2-whiplash",
+      "title": "Coup du lapin : grades 0 à IV",
+      "sections": [
+        {
+          "id": "m24-l2-what",
+          "heading": "Ce qu’est le coup du lapin",
+          "paragraphs": [
+            "Le **coup du lapin** (whiplash) est une lésion de la nuque causée par un mouvement brutal de la tête. Les accidents de la route en sont la cause la plus fréquente, mais les glissades, les chutes et les blessures sportives peuvent aussi le provoquer.",
+            "Les symptômes fréquents sont une douleur de la nuque, une raideur, des maux de tête, et une douleur ou une contracture musculaire dans les épaules et les bras. Ils peuvent mettre plusieurs heures à apparaître. La plupart des personnes guérissent en deux ou trois mois, même si certaines gardent des symptômes plus longtemps."
+          ],
+          "picture": "Une petite figurine à tête branlante sur une route cahoteuse. La tête n’a pas de ceinture, donc elle vole dans tous les sens jusqu’à l’arrêt.",
+          "memoryAid": {
+            "title": "Le choc maintenant, la douleur plus tard",
+            "text": "La tête bouge brutalement, et la douleur peut mettre plusieurs heures à arriver."
+          },
+          "onTheCouch": "Demandez comment la blessure est survenue et quand les symptômes ont commencé. Les mouvements du quotidien aident la récupération, et le NHS déconseille le collier cervical et le long repos.",
+          "simpler": "Le coup du lapin est une lésion de la nuque causée par un mouvement brutal de la tête, souvent lors d’un accident de voiture. La douleur et la raideur peuvent mettre plusieurs heures à apparaître. La plupart des gens guérissent en deux ou trois mois."
+        },
+        {
+          "id": "m24-l2-grades",
+          "heading": "Les grades",
+          "paragraphs": [
+            "Le coup du lapin est souvent classé de 0 à IV. Le **grade 0** ne présente ni plainte ni signe. Le **grade I** présente une douleur ou une raideur de la nuque sans signe physique. Le **grade II** ajoute des signes physiques, comme une mobilité réduite et des points sensibles.",
+            "Le **grade III** ajoute des signes neurologiques, comme une faiblesse, des réflexes diminués ou un engourdissement. Le **grade IV** correspond à une fracture ou à une luxation. Les grades III et IV nécessitent une orientation médicale, et c’est aussi le cas de tout grade dont vous doutez."
+          ],
+          "picture": "Une échelle à cinq barreaux. Chaque barreau gravi ajoute un signe plus grave, et le barreau du haut demande une ambulance, non une table de massage.",
+          "memoryAid": {
+            "title": "De zéro à quatre, les nerfs au trois",
+            "text": "Rien au zéro. Douleur seule au un. Signes physiques au deux. Signes nerveux au trois. Cassé au quatre."
+          },
+          "onTheCouch": "Une faiblesse, des fourmillements, des difficultés à marcher ou une sensation de décharge électrique après une blessure de la nuque demandent un avis médical urgent. Ne traitez pas. Classer une blessure demande une formation, et une étude de 2021 a montré que les cliniciens sont souvent en désaccord.",
+          "simpler": "Le coup du lapin se classe de 0 à IV. Le grade I est une douleur seule. Le grade II ajoute des signes physiques. Le grade III ajoute des signes nerveux, et le grade IV est une fracture ou une luxation. Les grades III et IV demandent un médecin."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m24-q2-1",
+          "prompt": "Qu’est-ce qui cause le coup du lapin ?",
+          "options": [
+            "Rester assis immobile pendant longtemps",
+            "Un mouvement brutal de la tête",
+            "Dormir sans oreiller",
+            "Des étirements lents de la nuque"
+          ],
+          "explanation": "Le coup du lapin vient d’un mouvement brutal de la tête, comme dans un accident de voiture. Rester immobile ou une mauvaise nuit peut causer une nuque raide, mais ce n’est pas un coup du lapin."
+        },
+        {
+          "id": "m24-q2-2",
+          "prompt": "Quel grade ajoute des signes neurologiques comme la faiblesse ou l’engourdissement ?",
+          "options": [
+            "Grade 0",
+            "Grade I",
+            "Grade II",
+            "Grade III"
+          ],
+          "explanation": "Le grade III est celui où apparaissent les signes neurologiques. Le grade I n’est qu’une douleur, et le grade II ajoute des signes physiques comme une mobilité réduite."
+        },
+        {
+          "id": "m24-q2-3",
+          "prompt": "Quel grade correspond à une fracture ou une luxation ?",
+          "options": [
+            "Grade II",
+            "Grade III",
+            "Grade IV",
+            "Grade I"
+          ],
+          "explanation": "Le grade IV est une fracture ou une luxation. Le grade III se confond facilement avec lui, mais celui-là signifie des signes nerveux. Les deux demandent des soins médicaux."
+        },
+        {
+          "id": "m24-q2-4",
+          "prompt": "Un client a eu un accident de voiture ce matin et se sent bien. Que lui dites-vous ?",
+          "options": [
+            "Il ne peut pas avoir de coup du lapin",
+            "Les symptômes peuvent mettre plusieurs heures à apparaître",
+            "Il doit porter un collier par précaution",
+            "Il doit rester au lit une semaine"
+          ],
+          "explanation": "Les symptômes du coup du lapin peuvent mettre des heures à apparaître, donc se sentir bien maintenant ne l’exclut pas. Le NHS déconseille les colliers et le long repos de la nuque."
+        }
+      ]
+    },
+    {
+      "id": "m24-l3-lower-cross",
+      "title": "Schéma croisé inférieur et bassin",
+      "sections": [
+        {
+          "id": "m24-l3-pattern",
+          "heading": "Un schéma, pas un seul muscle",
+          "paragraphs": [
+            "Le **schéma croisé inférieur** est une théorie du médecin Vladimir Janda. Elle dit que les fléchisseurs de hanche et les extenseurs du bas du dos ont tendance à être raides, tandis que les abdominaux profonds et les muscles fessiers ont tendance à être faibles.",
+            "C’est un schéma à rechercher, non un diagnostic. Aucun test consensuel ne le confirme, et beaucoup de personnes qui présentent cette posture n’ont pas de douleur. Jugez-le donc en complément des symptômes et des mouvements du client."
+          ],
+          "picture": "Une grande lettre X dessinée sur quelqu’un de profil. Une ligne relie les deux zones raides, et l’autre relie les deux zones faibles.",
+          "memoryAid": {
+            "title": "Le X marque le bassin",
+            "text": "Ligne raide : fléchisseurs de hanche jusqu’au bas du dos. Ligne faible : ventre jusqu’aux fesses. Elles se croisent au bassin."
+          },
+          "onTheCouch": "Si vous voyez un bassin basculé vers l’avant et une courbe profonde du bas du dos, notez-le. Regardez ensuite comment le client bouge avant de décider que cela a de l’importance.",
+          "simpler": "Le schéma croisé inférieur est un ensemble courant de muscles raides et faibles autour des hanches et du bas du dos. Le devant de la hanche et le bas du dos ont tendance à être raides, et le ventre profond et les fessiers ont tendance à être faibles."
+        },
+        {
+          "id": "m24-l3-pelvis",
+          "heading": "Le rôle du bassin dans le dos",
+          "paragraphs": [
+            "Le bassin relie la colonne aux jambes. Selon la théorie de Janda, les muscles raides et faibles font basculer l’avant du bassin vers le bas, ce qu’on appelle une **bascule antérieure du bassin**. Le bas du dos se creuse alors davantage, ce qu’on appelle une **lordose lombaire** accrue.",
+            "Cela n’a pas été montré comme cause de douleur. Considérez-le comme une partie possible du tableau, et veillez à ne pas dire aux clients que leur posture est mauvaise ou abîmée."
+          ],
+          "picture": "Un bol de soupe tenu au niveau des hanches. Si l’avant du bol s’incline vers le bas, la soupe se renverse sur vos orteils, et votre bas du dos se cambre.",
+          "memoryAid": {
+            "title": "Le bol penche, le dos s’enfonce",
+            "text": "L’avant du bassin bascule vers le bas, et la courbe du bas du dos s’accentue."
+          },
+          "onTheCouch": "Demandez au client de se tenir de profil, pour voir le bassin et le bas du dos ensemble. Décrivez ce que vous voyez, en termes simples et bienveillants.",
+          "simpler": "Le bassin ressemble à un bol. Si l’avant penche vers le bas, le bas du dos se creuse davantage. Beaucoup de gens se tiennent ainsi sans douleur : c’est un point à remarquer, pas un défaut."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m24-q3-1",
+          "prompt": "Dans le schéma croisé inférieur, quels muscles ont tendance à être raides ?",
+          "options": [
+            "Les abdominaux profonds et les fessiers",
+            "Les fléchisseurs de hanche et les extenseurs du bas du dos",
+            "Seulement les muscles du mollet",
+            "Seulement les fléchisseurs du cou"
+          ],
+          "explanation": "Les fléchisseurs de hanche et les extenseurs du bas du dos ont tendance à être raides. Les abdominaux profonds et les fessiers ont tendance à être faibles, c’est l’inverse."
+        },
+        {
+          "id": "m24-q3-2",
+          "prompt": "Selon la théorie de Janda, que se passe-t-il pour le bas du dos quand l’avant du bassin bascule vers le bas ?",
+          "options": [
+            "La courbe rentrante s’accentue",
+            "La courbe disparaît",
+            "Les vertèbres raccourcissent",
+            "Rien ne change"
+          ],
+          "explanation": "Le bas du dos se creuse davantage, ce qu’on appelle une lordose lombaire accrue. Un dos plus plat accompagne un bassin basculé dans l’autre sens."
+        },
+        {
+          "id": "m24-q3-3",
+          "prompt": "Le schéma croisé inférieur est-il un diagnostic ?",
+          "options": [
+            "Oui, toujours",
+            "Non, c’est un schéma à rechercher avec les symptômes",
+            "Oui, mais seulement chez les sportifs",
+            "Non, parce qu’il est toujours indolore"
+          ],
+          "explanation": "C’est un schéma à rechercher, non un diagnostic. Beaucoup de gens le présentent sans douleur, donc le jugement doit aussi tenir compte des symptômes et des mouvements."
+        },
+        {
+          "id": "m24-q3-4",
+          "prompt": "Un client a le bassin basculé, mais aucune douleur et bouge bien. Quelle est la meilleure réponse ?",
+          "options": [
+            "Lui dire que sa posture abîme son dos",
+            "La noter, et ne pas la traiter comme un défaut",
+            "L’orienter en urgence",
+            "Diagnostiquer un syndrome croisé inférieur"
+          ],
+          "explanation": "Beaucoup de gens se tiennent ainsi sans douleur : notez-le et passez à la suite. Dire que c’est un dommage est faux et pourrait l’inquiéter, et le schéma n’est pas un diagnostic."
+        }
+      ]
+    },
+    {
+      "id": "m24-l4-sciatica",
+      "title": "Irritation sciatique et signes d’orientation",
+      "sections": [
+        {
+          "id": "m24-l4-what",
+          "heading": "Irritation sciatique",
+          "paragraphs": [
+            "La **sciatique** est une douleur qui suit le nerf sciatique, en général de la fesse jusqu’à l’arrière d’une jambe, et souvent jusqu’au pied. Des fourmillements, un engourdissement et une faiblesse peuvent l’accompagner. Une douleur du bas du dos seule n’est probablement pas une sciatique.",
+            "Une hernie discale est la cause la plus fréquente, mais il y en a d’autres, dans la colonne et en dehors. Le nerf sciatique est le plus gros nerf du corps. Ses racines quittent la colonne de L4 à S3, et il est formé des nerfs tibial et fibulaire."
+          ],
+          "picture": "Un long tuyau d’arrosage avec un coude quelque part sur sa longueur. L’eau reflue, et la pression se fait sentir loin du coude.",
+          "memoryAid": {
+            "title": "De L4 à S3, puis jusque sous le genou",
+            "text": "Les racines vont de L4 à S3, et le nerf continue sa descente dans la jambe."
+          },
+          "onTheCouch": "Notez le trajet de la douleur, de la fesse jusqu’au pied, et si elle change en position assise, en se penchant ou en se tenant debout.",
+          "simpler": "La sciatique est une douleur qui suit le nerf sciatique, de la fesse jusqu’à l’arrière d’une jambe. Une hernie discale est la cause la plus fréquente, mais il y en a d’autres."
+        },
+        {
+          "id": "m24-l4-referral",
+          "heading": "Signes d’orientation à ne pas manquer",
+          "paragraphs": [
+            "Envoyez le client aux urgences, ou appelez le numéro d’urgence de votre pays, en cas de sciatique des deux côtés, de faiblesse ou d’engourdissement sévère ou qui s’aggrave dans les deux jambes, d’engourdissement autour des organes génitaux ou des fesses, ou de nouveaux problèmes de contrôle de la vessie ou des intestins. Cela peut être le signe d’une compression nerveuse grave.",
+            "Conseillez le médecin traitant si la douleur s’aggrave, empêche les activités habituelles, ou ne s’améliore pas après quelques semaines. Sinon, le conseil habituel est de continuer à bouger, car la sciatique se calme en général en quelques semaines à quelques mois."
+          ],
+          "picture": "Un feu tricolore avec un signal d’alerte très clair. Le rouge signifie arrêter et orienter immédiatement.",
+          "memoryAid": {
+            "title": "Vessie, fesses, les deux jambes",
+            "text": "Changements de la vessie ou des intestins, engourdissement autour des fesses, ou problèmes dans les deux jambes : hôpital maintenant."
+          },
+          "onTheCouch": "Demandez au client de vous parler de tout changement de la vessie ou des intestins, en privé et avec des mots simples. Ne traitez pas avant d’avoir vérifié.",
+          "simpler": "Certains signes demandent l’hôpital tout de suite : nouveaux problèmes de vessie ou d’intestins, engourdissement autour des fesses ou des organes génitaux, ou symptômes dans les deux jambes. Pour une sciatique ordinaire, continuez à bouger, et consultez le médecin traitant si elle ne s’améliore pas après quelques semaines."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m24-q4-1",
+          "prompt": "Quel nerf est le plus associé à la sciatique ?",
+          "options": [
+            "Le nerf radial",
+            "Le nerf sciatique",
+            "Le nerf ulnaire",
+            "Le nerf médian"
+          ],
+          "explanation": "Le nerf sciatique descend à l’arrière de la jambe. Les nerfs radial, ulnaire et médian desservent le bras."
+        },
+        {
+          "id": "m24-q4-2",
+          "prompt": "Un client présente de nouveaux problèmes de vessie et un engourdissement autour des fesses. Que faites-vous ?",
+          "options": [
+            "Masser le bas du dos",
+            "L’envoyer aux urgences ou appeler le numéro d’urgence de votre pays",
+            "Prévoir un suivi dans un mois",
+            "Lui demander de s’étirer"
+          ],
+          "explanation": "Ce sont des signes d’urgence d’une compression nerveuse qui demandent des soins hospitaliers immédiats. Masser, s’étirer ou attendre pourrait lui coûter une fonction nerveuse durable."
+        },
+        {
+          "id": "m24-q4-3",
+          "prompt": "Pourquoi une douleur le long du nerf sciatique ne prouve-t-elle pas l’endroit où le problème a commencé ?",
+          "options": [
+            "Les nerfs ne peuvent pas transporter la douleur",
+            "La cause peut se situer plus haut le long du nerf, souvent dans la colonne",
+            "La douleur est toujours dans le pied",
+            "La sciatique est un problème de peau"
+          ],
+          "explanation": "La douleur est ressentie le long du nerf, mais la cause est souvent un disque du bas du dos. Les nerfs transportent bien la douleur, et le pied n’est qu’un endroit où elle peut être ressentie."
+        },
+        {
+          "id": "m24-q4-4",
+          "prompt": "Que conseille le NHS pour une sciatique ordinaire sans signe d’urgence ?",
+          "options": [
+            "De longues périodes allongé",
+            "Continuer les activités habituelles autant que possible",
+            "Éviter tout exercice",
+            "Aller directement aux urgences"
+          ],
+          "explanation": "Le mouvement aide la récupération, même s’il fait un peu mal. Un long repos ralentit les choses, et les urgences sont réservées aux signes d’alerte, comme les changements de la vessie ou les symptômes dans les deux jambes."
+        }
+      ]
+    }
+  ]
 }

@@ -1,3 +1,119 @@
 {
-  "lessons": []
+  "lessons": [
+    {
+      "id": "m18-l1-consultation",
+      "title": "La consulta y las notas SOAP",
+      "sections": [
+        {
+          "id": "m18-l1-story",
+          "heading": "Deja que la persona cuente su historia",
+          "paragraphs": [
+            "La valoración empieza antes de que tus manos toquen a nadie. El relato que hace la persona de su problema se llama la parte **subjetiva**, porque viene de ella.",
+            "Preguntas útiles: ¿dónde es, cuándo empezó, cómo pasó, qué lo mejora o lo empeora y ha cambiado? Pregunta también por su deporte, su entrenamiento, su trabajo y su salud.",
+            "Anota lo que dice tu cliente de forma objetiva, sin juzgar. Si no ha hecho sus ejercicios, escríbelo tal cual en lugar de «cliente vago»."
+          ],
+          "picture": "Una detective con su libreta sentada frente a un cliente, preguntando «¿Dónde estabas cuando empezó el dolor?» y apuntando cada pista.",
+          "memoryAid": {"title": "Preguntas de detective: dónde, cuándo, cómo", "text": "¿Dónde duele, cuándo empezó, cómo pasó? Y luego: ¿qué lo mejora, qué lo empeora? Un buen detective pregunta antes de registrar."},
+          "onTheCouch": "Alguien que corre dice que el dolor del gemelo empezó la semana pasada tras añadir sesiones de cuestas, y que se alivia al entrar en calor. Esas pistas ya apuntan a un problema de carga de entrenamiento antes de que toques el gemelo.",
+          "simpler": "Empieza preguntando a tu cliente por su problema: dónde, cuándo, cómo pasó y qué lo mejora o empeora. Anota lo que diga sin juzgar."
+        },
+        {
+          "id": "m18-l1-soap",
+          "heading": "Notas SOAP",
+          "paragraphs": [
+            "Muchos terapeutas redactan cada sesión con **SOAP**: Subjetivo, Objetivo, Apreciación (la valoración) y Plan.",
+            "Subjetivo es el relato de la persona. Objetivo es lo que observas, mides y pruebas, con el detalle suficiente para que otro terapeuta pueda seguirlo. La valoración es tu juicio profesional y el razonamiento que hay detrás. El plan es lo que viene después: tratamiento, ejercicios en casa, con qué frecuencia y cualquier derivación.",
+            "Notas vagas como «el cliente mejora» o «continuar tratamiento» son errores habituales. Di qué mejoró y cómo lo sabes."
+          ],
+          "picture": "Una pastilla de jabón (en inglés, «soap») con cuatro letras grabadas, S, O, A, P, que frota una libreta desordenada hasta dejarla limpia.",
+          "memoryAid": {"title": "SOAP mantiene limpias tus notas", "text": "Subjetivo (lo que dice), Objetivo (lo que encuentras), Apreciación (lo que piensas), Plan (lo que harás). Dice, encuentras, piensas, haces."},
+          "onTheCouch": "S: «Isquiotibial derecho tenso desde el partido del sábado». O: «Elevación de la pierna recta derecha 60 grados, izquierda 75». A: «Probable tensión tras el partido, sin signos de rotura». P: «Masaje hoy, revisión en una semana, derivar si dolor agudo».",
+          "simpler": "Notas SOAP: Subjetivo (lo que dice la persona), Objetivo (lo que encuentras), Apreciación (lo que piensas) y Plan (lo que viene después)."
+        }
+      ],
+      "questions": [
+        {"id": "m18-q1-1", "prompt": "En las notas SOAP, ¿qué significa la S?", "options": ["Síntomas", "Subjetivo", "Sport (deporte)", "Stretch (estiramiento)"], "explanation": "Subjetivo: lo que dice la persona. «Síntomas» tienta porque sí describe síntomas, pero la S es el nombre de todo su relato. El deporte y el estiramiento no forman parte de SOAP."},
+        {"id": "m18-q1-2", "prompt": "¿Qué va en el apartado Objetivo?", "options": ["«Me duele cuando corro»", "Elevación de la pierna recta derecha 60 grados, izquierda 75", "«Probable tensión de isquiotibiales»", "Revisión en una semana"], "explanation": "Una medición que has hecho es Objetivo. «Me duele cuando corro» es lo que dice la persona (Subjetivo), «probable tensión de isquiotibiales» es tu juicio (Apreciación) y «revisión en una semana» es el Plan."},
+        {"id": "m18-q1-3", "prompt": "¿Cuál es la mejor nota?", "options": ["El cliente mejora", "Continuar tratamiento", "Dolor al correr de 6 sobre 10 a 3 sobre 10 desde la semana pasada", "El cliente no se molestó en hacer los ejercicios, vago"], "explanation": "Dice qué mejoró y cuánto. «El cliente mejora» y «continuar tratamiento» son las notas vagas que hay que evitar, y «vago» es un juicio, no un hecho."},
+        {"id": "m18-q1-4", "prompt": "¿Qué pregunta encaja mejor con las preguntas de detective al principio de una consulta?", "options": ["«¿Cómo pasó?»", "«¿Empiezo con tejido profundo?»", "«¿Quieres aceite o loción?»", "Solo «¿Es tu primer masaje deportivo?»"], "explanation": "Dónde, cuándo, cómo: «¿Cómo pasó?» es una pista clave. Elegir la técnica viene después de reunir pistas, aceite o loción es una pregunta de comodidad, y preguntar solo por masajes anteriores se pierde la historia de la lesión."}
+      ]
+    },
+    {
+      "id": "m18-l2-testing",
+      "title": "Pruebas de movimiento: activo, pasivo y resistido",
+      "sections": [
+        {
+          "id": "m18-l2-three-tests",
+          "heading": "Tres formas de mover una articulación",
+          "paragraphs": [
+            "James Cyriax, un médico británico a menudo llamado el padre de la **medicina ortopédica**, desarrolló un sistema llamado **pruebas de tensión selectiva de los tejidos**.",
+            "**Movimiento activo**: la persona mueve la articulación por sí misma. **Movimiento pasivo**: la mueves tú mientras se relaja. **Movimiento resistido**: la persona empuja contra tu mano mientras la articulación se queda quieta (una **contracción isométrica**).",
+            "La idea es que cada prueba carga tejidos distintos. Tejido contráctil significa músculo y sus inserciones tendinosas. Tejido inerte significa estructuras que no se contraen, como los ligamentos, la cápsula articular y las bolsas sinoviales."
+          ],
+          "picture": "Un teatro de marionetas. Activo: la marioneta baila sola. Pasivo: tú mueves los hilos mientras ella se queda floja. Resistido: la marioneta empuja contra tu mano, pero no se mueve.",
+          "memoryAid": {"title": "Mueve tu cliente, mueves tú, no se mueve nadie", "text": "Activo: lo mueve tu cliente. Pasivo: lo mueves tú mientras se relaja. Resistido: empuja, sujetas y nadie se mueve. Solo el músculo puede empujar, así que la prueba resistida evalúa el músculo."},
+          "onTheCouch": "Antes de masajear un hombro dolorido, haz las tres pruebas con suavidad y compara con el otro lado. Te ayudan a decidir en qué tejido centrarte y si necesitas derivar.",
+          "simpler": "Activo: se mueve tu cliente. Pasivo: le mueves tú mientras se relaja. Resistido: empuja contra ti y nada se mueve. Cada prueba carga tejidos distintos."
+        },
+        {
+          "id": "m18-l2-patterns",
+          "heading": "Cómo leer los patrones",
+          "paragraphs": [
+            "El dolor en la prueba resistida apunta al **tejido contráctil** (músculo o tendón), porque solo el tejido que se contrae trabaja con fuerza mientras la articulación está quieta.",
+            "El dolor en el movimiento activo y pasivo en la misma dirección apunta al **tejido inerte**, como un ligamento o la cápsula, porque se estira o se comprime de las dos maneras.",
+            "El dolor en el movimiento activo en una dirección y en el pasivo en la dirección contraria apunta al tejido contráctil: el músculo duele cuando trabaja y otra vez cuando lo estiras.",
+            "Aviso importante: los estudios no han demostrado que este sistema sea válido, y aún se debate con qué fiabilidad coinciden distintos terapeutas. Úsalo como guía junto con el relato de tu cliente, no como respuesta definitiva."
+          ],
+          "picture": "Un isquiotibial que se queja dos veces: una cuando tu cliente dobla la rodilla contra tu mano (trabajando) y otra cuando levantas la pierna estirada (estirando, la dirección contraria).",
+          "memoryAid": {"title": "Mismo lado, ligamento. Lado contrario, músculo", "text": "Activo y pasivo duelen en la misma dirección: sospecha del ligamento o la cápsula. Activo hacia un lado y pasivo hacia el otro: sospecha del músculo. Duele el resistido: músculo otra vez."},
+          "onTheCouch": "Si doblar la rodilla contra resistencia duele en el isquiotibial y la elevación pasiva de la pierna recta también, el patrón apunta al músculo isquiotibial. Si el patrón no encaja, o la persona tiene mucho dolor, deriva.",
+          "simpler": "El dolor resistido sugiere músculo o tendón. El dolor activo y pasivo en la misma dirección sugiere ligamento o cápsula. Estos patrones son una guía, no una prueba."
+        }
+      ],
+      "questions": [
+        {"id": "m18-q2-1", "prompt": "En una prueba resistida, ¿qué ocurre?", "options": ["La persona se relaja y tú mueves la articulación", "La persona empuja contra tu mano mientras la articulación se queda quieta", "La persona mueve la articulación sola", "Estiras la articulación hasta donde llegue"], "explanation": "Empújame: la persona empuja y nada se mueve (isométrico). Si se relaja mientras mueves la articulación, es pasivo. Si la mueve sola, es activo, y estirar hasta el final del recorrido no es una prueba resistida."},
+        {"id": "m18-q2-2", "prompt": "¿Cuál es tejido inerte en el sistema de Cyriax?", "options": ["El músculo bíceps", "Un ligamento", "El tendón de Aquiles", "Un músculo isquiotibial"], "explanation": "Un ligamento no puede contraerse, así que es inerte. Los músculos son contráctiles, y sus tendones también, por eso el Aquiles es la respuesta incorrecta tentadora."},
+        {"id": "m18-q2-3", "prompt": "El movimiento activo y el pasivo duelen en la misma dirección. ¿Qué sugiere?", "options": ["Músculo", "Tejido inerte, como ligamento o cápsula", "Nada en absoluto", "Agujetas"], "explanation": "Mismo lado, ligamento. El músculo se sugiere cuando duele el activo hacia un lado y el pasivo hacia el contrario, o duele la prueba resistida. Un patrón doloroso sí significa algo, y las agujetas son un dolor general tras el ejercicio."},
+        {"id": "m18-q2-4", "prompt": "¿Qué grado de certeza tiene el sistema de patrones de Cyriax?", "options": ["Está demostrado y siempre acierta", "Es una guía útil, pero no se ha demostrado su validez", "Está prohibido", "Solo funciona en la rodilla"], "explanation": "Una guía, no una prueba: los estudios no han demostrado que sea válido y su fiabilidad se debate. No siempre acierta, no está prohibido y se usa en muchas articulaciones, incluido el hombro."}
+      ]
+    },
+    {
+      "id": "m18-l3-red-flags",
+      "title": "Señales de alarma: cuándo parar y derivar",
+      "sections": [
+        {
+          "id": "m18-l3-what",
+          "heading": "Qué son las señales de alarma",
+          "paragraphs": [
+            "Las **señales de alarma** son signos y síntomas que pueden indicar que algo grave, como cáncer, una infección, una fractura o la compresión de un nervio, está detrás del dolor.",
+            "Algunos ejemplos son antecedentes de cáncer, pérdida de peso sin explicación, fiebre o escalofríos y dolor que no mejora. Tener más de 50 años suma preocupación cuando se combina con otras.",
+            "Las señales de alarma ayudan a cribar, no son un diagnóstico. Algunas importan por sí solas: haber tenido cáncer fue la señal aislada más fuerte de cáncer en la columna en una revisión del BMJ. Otras significan menos por sí solas: en un estudio, el dolor nocturno no se asoció con ningún diagnóstico concreto. Varias juntas deberían aumentar tu sospecha."
+          ],
+          "picture": "Alguien de línea en un partido de fútbol levanta un banderín rojo. Si el banderín es pequeño, el árbitro mira con más atención. Si es grande, suena el silbato y se para el juego, aunque sea el único levantado.",
+          "memoryAid": {"title": "Las banderas grandes paran el juego", "text": "Algunas señales paran el juego solas: entumecimiento en silla de montar, cambios nuevos de vejiga o intestino, sospecha de TVP. Dolor de espalda con cáncer previo: médico de cabecera antes de tratar. Otras señales: pregunta más y deriva si tienes dudas."},
+          "onTheCouch": "Una persona de más de 50 años con dolor de espalda que menciona que ha perdido peso sin proponérselo y que tuvo cáncer necesita ver a su médico de cabecera antes de que la trates. No estás diagnosticando: estás detectando y derivando.",
+          "simpler": "Las señales de alarma avisan de algo grave, como antecedentes de cáncer, pérdida de peso sin explicación o fiebre. Algunas significan parar y derivar incluso solas. Con otras, pregunta más y deriva si tienes dudas."
+        },
+        {
+          "id": "m18-l3-emergencies",
+          "heading": "Dos que nunca debes pasar por alto",
+          "paragraphs": [
+            "**Síndrome de la cola de caballo**: el haz de nervios del extremo inferior de la médula espinal queda aplastado. Entre las señales de aviso están el entumecimiento u hormigueo alrededor de los genitales, las nalgas o la cara interna de los muslos (**entumecimiento en silla de montar**), cambios en el control de la vejiga o el intestino, y debilidad o entumecimiento en ambas piernas. Es una urgencia: envía a la persona a urgencias de inmediato, porque el retraso puede causar daño permanente.",
+            "**Trombosis venosa profunda** (**TVP**): un coágulo de sangre en una vena profunda, normalmente de la pierna. Entre los signos están un dolor pulsátil, hinchazón y piel caliente en una pierna, normalmente el gemelo o el muslo. El NHS dice que hay que pedir cita urgente con el médico de cabecera o llamar a la línea local de consejo sanitario, y llamar al número de emergencias de tu zona o de tu país si además hay falta de aire o dolor en el pecho, porque el coágulo puede haber llegado a los pulmones.",
+            "Nunca masajees una pierna en la que sospeches una TVP."
+          ],
+          "picture": "Una cola de caballo (eso significa «cauda equina» en latín) enrollada en una silla de montar. Y un solo gemelo hinchado, rojo y caliente que brilla como una luz de aviso.",
+          "memoryAid": {"title": "Silla, vejiga, piernas: urgencias ya. Gemelo caliente: manos fuera", "text": "Entumecimiento en silla de montar, cambios de vejiga o intestino, o piernas débiles: a urgencias ya. Un gemelo caliente, hinchado y dolorido: no lo toques, que lo revisen con urgencia."},
+          "onTheCouch": "Si alguien con dolor de espalda menciona entumecimiento alrededor de las nalgas o problemas para orinar, para y dile que vaya hoy a urgencias. Si un gemelo está caliente, hinchado y dolorido, no lo masajees: envíale a pedir consejo médico urgente.",
+          "simpler": "El síndrome de la cola de caballo (zona de la silla de montar dormida, cambios de vejiga o intestino, piernas débiles) necesita urgencias ya. Una TVP (una pierna caliente, hinchada y dolorida) necesita ayuda urgente, y nunca la masajees."
+        }
+      ],
+      "questions": [
+        {"id": "m18-q3-1", "prompt": "¿Cuál es la mejor forma de entender las señales de alarma?", "options": ["Cada una demuestra una enfermedad grave", "Ayudan a cribar: algunas paran el tratamiento solas, otras piden preguntar más", "No importan para los masajistas", "Solo tienen que conocerlas los médicos"], "explanation": "Las banderas grandes paran el juego: entumecimiento en silla de montar, cambios nuevos de vejiga o intestino o sospecha de TVP bastan solas. Con las otras, pregunta más y deriva si tienes dudas. Una señal no demuestra una enfermedad, y los masajistas suelen ser los primeros en notarlo, así que te importan."},
+        {"id": "m18-q3-2", "prompt": "Alguien con dolor de espalda menciona entumecimiento alrededor de las nalgas y problemas para orinar. ¿Qué debes hacer?", "options": ["Masajear suavemente la zona lumbar", "Darle cita para la semana que viene", "Decirle que vaya a urgencias de inmediato", "Sugerirle un baño caliente"], "explanation": "El entumecimiento en silla de montar y los cambios de vejiga son señales de síndrome de la cola de caballo, una urgencia. Un masaje suave, esperar una semana o un baño caliente pierden un tiempo precioso."},
+        {"id": "m18-q3-3", "prompt": "¿Qué conjunto de signos encaja con una TVP?", "options": ["Dolor en ambos gemelos tras una carrera larga", "Dolor pulsátil, hinchazón y piel caliente en un gemelo", "Isquiotibiales rígidos el día después de esprintar", "Un moratón en la espinilla tras una patada"], "explanation": "Un gemelo caliente, hinchado y dolorido. El dolor en ambos gemelos tras correr es más probablemente un dolor normal del ejercicio, los isquiotibiales rígidos al día siguiente suenan a agujetas y un moratón tras una patada tiene una causa evidente."},
+        {"id": "m18-q3-4", "prompt": "Alguien con sospecha de TVP además empieza a tener falta de aire y dolor en el pecho. ¿Qué aconseja el NHS?", "options": ["Pedir cita con el médico de cabecera para la semana que viene", "Llamar al número de emergencias", "Masajear el gemelo para mover el coágulo", "Descansar y ver cómo evoluciona"], "explanation": "Llama al número de emergencias de tu zona o de tu país: el coágulo puede haber llegado a los pulmones. Un médico la semana que viene es demasiado tarde, masajear podría empeorarlo y esperar es peligroso."}
+      ]
+    }
+  ]
 }

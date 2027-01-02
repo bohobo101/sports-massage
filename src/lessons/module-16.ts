@@ -55,7 +55,7 @@ export const MODULE_16_LESSONS: Lesson[] = [
           'If the cause isn’t sorted out, inflammation can become chronic. **Chronic inflammation** is linked with tissue destruction and **fibrosis** (extra scar-like tissue). Causes include persisting irritants and **autoimmune** conditions such as rheumatoid arthritis.',
         ],
         picture: 'After a party, the first friends to arrive grab the mess quickly (neutrophils). Then the professional cleaners turn up with hoovers and bin bags to finish the job (macrophages).',
-        memoryAid: { title: 'Neutrophils first, macrophages mop up', text: 'N comes before M in the alphabet and in the clean-up: neutrophils first, then macrophages (“macro” means big) for the big tidy.' },
+        memoryAid: { title: 'Neutrophils first, macrophages mop up', text: 'Neutrophils arrive first and macrophages (“macro” means big) come in for the big tidy: N before M in the clean-up order.' },
         onTheCouch: 'A client with rheumatoid arthritis may have flare-ups. During a flare, affected joints are inflamed, so avoid working on them and follow their doctor’s advice.',
         simpler: 'Neutrophils arrive first, then macrophages clear up. Acute inflammation is short-term. Chronic inflammation goes on too long and can damage tissue.',
       },

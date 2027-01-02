@@ -1,3 +1,4 @@
+import { useT } from '../i18n';
 import LessonsLoading from './LessonsLoading';
 import { useLessonData, type LessonData } from '../lessons';
 import { useEffect, useRef, useState, type ReactNode } from 'react';
@@ -24,6 +25,7 @@ export default function PrintChooser() {
 }
 
 function PrintChooserView({ LESSONS, MODULES }: LessonData) {
+  const t = useT();
   const [picked, setPicked] = useState<Set<string>>(() => new Set());
   const [message, setMessage] = useState('');
   const [batch, setBatch] = useState<Lesson[] | null>(null);
@@ -56,11 +58,11 @@ function PrintChooserView({ LESSONS, MODULES }: LessonData) {
 
   return (
     <section className="kit-card" aria-labelledby="print-h">
-      <h2 id="print-h">Print or save lessons</h2>
-      <p>Tick the modules or lessons you want, then press Print selected lessons. In the print window, choose Save as PDF to keep a file. Answers to the checks are not printed.</p>
+      <h2 id="print-h">{t('Print or save lessons')}</h2>
+      <p>{t('Tick the modules or lessons you want, then press Print selected lessons. In the print window, choose Save as PDF to keep a file. Answers to the checks are not printed.')}</p>
       <div className="print-tools">
-        <button type="button" className="print-btn" onClick={selectAll}>Select all</button>
-        <button type="button" className="print-btn" onClick={clearAll}>Clear all</button>
+        <button type="button" className="print-btn" onClick={selectAll}>{t('Select all')}</button>
+        <button type="button" className="print-btn" onClick={clearAll}>{t('Clear all')}</button>
       </div>
       {modules.map(({ m, lessons }) => {
         const ids = lessons.map((l) => l.id);
@@ -82,7 +84,7 @@ function PrintChooserView({ LESSONS, MODULES }: LessonData) {
           </fieldset>
         );
       })}
-      <p><button type="button" className="print-btn print-btn-main" onClick={print}>Print selected lessons</button></p>
+      <p><button type="button" className="print-btn print-btn-main" onClick={print}>{t('Print selected lessons')}</button></p>
       <p role="status" className="kit-hint">{message}</p>
       {batch && createPortal(
         <div className="print-batch">

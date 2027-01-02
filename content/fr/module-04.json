@@ -1,3 +1,373 @@
 {
-  "lessons": []
+  "lessons": [
+    {
+      "id": "m4-l1-types-structure",
+      "title": "Trois types de muscles et la structure d’un muscle",
+      "sections": [
+        {
+          "id": "m4-l1-three-types",
+          "heading": "Trois sortes de muscles",
+          "paragraphs": [
+            "Votre corps compte trois sortes de tissu musculaire.",
+            "Le **muscle squelettique** tire sur les os pour vous faire bouger. Il est **strié** (rayé au microscope), et il ne se contracte que lorsqu’un nerf le lui ordonne, ce qui explique que vous puissiez le commander à volonté.",
+            "Le **muscle cardiaque** ne se trouve que dans le cœur. Il est lui aussi strié, et ses cellules sont reliées entre elles, si bien que le cœur entier se contracte d’un seul bloc.",
+            "Le **muscle lisse** tapisse les parois des vaisseaux sanguins, de l’intestin et d’autres organes. Il n’a pas de stries, et il fonctionne sans que vous y pensiez."
+          ],
+          "picture": "Trois ouvriers en tenues différentes : un déménageur en chemise rayée qui soulève des cartons (squelettique), un batteur en chemise rayée qui donne le rythme (cardiaque), et un plombier en bleu de travail uni qui presse des tuyaux (lisse).",
+          "memoryAid": {
+            "title": "Os, battement, boyaux",
+            "text": "Le squelettique bouge les os. Le cardiaque donne le rythme. Le lisse serre les boyaux et les vaisseaux. Seul le squelettique répond quand vous l’appelez."
+          },
+          "onTheCouch": "Le massage sportif agit sur le muscle squelettique. Quand un client dit que son muscle est tendu, vous sentez du muscle squelettique et ses enveloppes, et non du muscle lisse ou cardiaque.",
+          "simpler": "Le muscle squelettique déplace les os et se commande volontairement. Le muscle cardiaque, c’est le cœur. Le muscle lisse est dans les organes et les vaisseaux, et fonctionne seul."
+        },
+        {
+          "id": "m4-l1-hierarchy",
+          "heading": "De l’ensemble du muscle à la plus petite unité",
+          "paragraphs": [
+            "Un muscle squelettique est construit comme un ensemble de faisceaux emboîtés.",
+            "Le **muscle** entier est constitué de faisceaux appelés **fascicules**. Chaque fascicule est un paquet de **fibres** musculaires (chaque fibre est une longue cellule musculaire).",
+            "À l’intérieur de chaque fibre courent de longs filaments appelés **myofibrilles**. Chaque myofibrille est une chaîne de minuscules unités répétées, les **sarcomères**.",
+            "Le sarcomère est l’unité qui se contracte réellement. Tout ce qui est plus gros n’est qu’un ensemble de nombreux sarcomères travaillant ensemble."
+          ],
+          "picture": "Une rangée de saucisses dans un paquet. Ouvrez le paquet (muscle) et vous trouvez des chapelets de saucisses (fascicules). Chaque saucisse (fibre) est bourrée de longs filaments (myofibrilles), et chaque filament est fait de petites perles alignées (sarcomères).",
+          "memoryAid": {
+            "title": "Défaire un cordage",
+            "text": "Imaginez un gros cordage de bateau et tirez dessus pour le défaire. Le cordage entier est le muscle. Il se divise en faisceaux (fascicules). Chaque faisceau se divise en brins (fibres, une cellule musculaire chacun). Chaque brin est rempli de fils (myofibrilles). Chaque fil est une chaîne de petits maillons (sarcomères). Cordage, faisceau, brin, fil, maillon : du plus gros au plus petit."
+          },
+          "onTheCouch": "Les fibres sont bien trop petites pour être senties une à une. Ce que suivent vos mains, c’est le sens des fascicules, alors glissez dans le sens où le muscle court.",
+          "simpler": "Le muscle est fait de fascicules, les fascicules de fibres, les fibres de myofibrilles, et les myofibrilles de sarcomères. Le sarcomère est ce qui se contracte."
+        },
+        {
+          "id": "m4-l1-wrappings",
+          "heading": "Trois couches d’enveloppe",
+          "paragraphs": [
+            "Chaque niveau du faisceau a sa propre enveloppe de tissu conjonctif.",
+            "L’**endomysium** entoure chaque fibre musculaire. Le **périmysium** entoure chaque fascicule. L’**épimysium** entoure le muscle entier.",
+            "À l’extrémité du muscle, le collagène des trois couches se tisse dans le tendon, et le tendon se fond avec le périoste de l’os. C’est ainsi qu’une contraction tire l’os.",
+            "Ces enveloppes sont continues avec le réseau plus large du fascia du corps, que vous découvrirez en détail au module 10."
+          ],
+          "picture": "Des poupées russes faites de film alimentaire. Chaque saucisse (fibre) est emballée, chaque paquet (faisceau) est ensaché, et l’ensemble est mis dans une boîte.",
+          "memoryAid": {
+            "title": "Endo dedans, péri autour, épi dessus",
+            "text": "Endo veut dire à l’intérieur (un endoscope va à l’intérieur de vous). Péri veut dire autour (un périmètre fait le tour). Épi veut dire dessus (l’épiderme est la couche supérieure de la peau)."
+          },
+          "onTheCouch": "Une grande partie de ce que vos mains ressentent comme une raideur, ce sont ces enveloppes et le fascia qui les entoure, et pas seulement les fibres qui se contractent à l’intérieur.",
+          "simpler": "L’endomysium enveloppe une fibre, le périmysium un faisceau, l’épimysium le muscle entier. Les trois rejoignent le tendon, qui rejoint l’os."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m4-q1-1",
+          "prompt": "Quel type de muscle est strié et se commande volontairement ?",
+          "options": [
+            "Lisse",
+            "Cardiaque",
+            "Squelettique",
+            "Les trois"
+          ],
+          "explanation": "Le muscle squelettique est strié et se contracte quand vous le choisissez. Le cardiaque est lui aussi strié, ce qui peut tenter, mais il bat sans que vous décidiez. Le muscle lisse n’a pas de stries."
+        },
+        {
+          "id": "m4-q1-2",
+          "prompt": "Du plus petit au plus grand, quel est le bon ordre ?",
+          "options": [
+            "Sarcomère, myofibrille, fibre, fascicule, muscle",
+            "Fibre, sarcomère, fascicule, myofibrille, muscle",
+            "Myofibrille, sarcomère, fascicule, fibre, muscle",
+            "Fascicule, fibre, myofibrille, sarcomère, muscle"
+          ],
+          "explanation": "Défaites le cordage et lisez à l’envers : maillon (sarcomère), fil (myofibrille), brin (fibre), faisceau (fascicule), cordage (muscle). Les autres réponses brouillent l’ordre, souvent en plaçant le fascicule (un faisceau de fibres) en dessous de la fibre."
+        },
+        {
+          "id": "m4-q1-3",
+          "prompt": "Quelle couche enveloppe un muscle entier ?",
+          "options": [
+            "Endomysium",
+            "Périmysium",
+            "Épimysium",
+            "Périoste"
+          ],
+          "explanation": "Épi veut dire dessus : l’épimysium est l’enveloppe extérieure du muscle entier. L’endomysium est à l’intérieur, autour d’une seule fibre. Le périmysium entoure un fascicule. Le périoste enveloppe l’os, pas le muscle."
+        },
+        {
+          "id": "m4-q1-4",
+          "prompt": "Quelle est l’unité qui se contracte réellement ?",
+          "options": [
+            "Le fascicule",
+            "Le sarcomère",
+            "Le tendon",
+            "L’épimysium"
+          ],
+          "explanation": "Le sarcomère est l’unité qui se contracte. Un fascicule est un faisceau de nombreuses fibres, un tendon relie le muscle à l’os, et l’épimysium est une enveloppe."
+        }
+      ]
+    },
+    {
+      "id": "m4-l2-attachments-roles",
+      "title": "Origine, insertion et rôles en équipe",
+      "sections": [
+        {
+          "id": "m4-l2-origin-insertion",
+          "heading": "Quelle extrémité bouge",
+          "paragraphs": [
+            "Un muscle s’attache à l’os par ses deux extrémités, en général de part et d’autre d’une articulation.",
+            "L’**origine** est l’extrémité fixée à l’os qui reste immobile. L’**insertion** est l’extrémité attachée à l’os qui bouge.",
+            "Quand le muscle se contracte, il rapproche l’insertion de l’origine. Les muscles peuvent tirer sur leurs attaches, mais ils ne peuvent pas pousser.",
+            "Le biceps en est l’exemple classique. Il plie le coude en ramenant l’avant-bras vers l’épaule."
+          ],
+          "picture": "Un chien tenu en laisse attachée à un réverbère. Le réverbère (origine) reste en place. Le chien (insertion) se fait ramener.",
+          "memoryAid": {
+            "title": "L’origine reste, l’insertion se déplace",
+            "text": "L’origine est l’endroit où le muscle commence et reste en place. L’insertion est l’extrémité qu’on ramène."
+          },
+          "onTheCouch": "Connaître les deux points d’attache vous indique le trajet d’un muscle, ce qui vous permet de le suivre avec les mains et de savoir quel mouvement l’étirera.",
+          "simpler": "L’origine est l’extrémité fixe. L’insertion est l’extrémité mobile. Un muscle rapproche l’insertion de l’origine. Les muscles ne font que tirer."
+        },
+        {
+          "id": "m4-l2-roles",
+          "heading": "Chaque mouvement est un travail d’équipe",
+          "paragraphs": [
+            "L’**agoniste** (ou moteur principal) est le muscle principal qui effectue un mouvement. Pour soulever une tasse, c’est le biceps.",
+            "L’**antagoniste** a l’action opposée. Le triceps redresse le coude, donc dans un curl de biceps il est l’antagoniste : il se relâche pour laisser le mouvement se faire et aide à le contrôler.",
+            "Un **synergiste** aide l’agoniste. Le brachial aide le biceps à plier le coude.",
+            "Un **fixateur** est un synergiste qui maintient immobile l’os à l’origine de l’agoniste, pour que celui-ci ait un appui solide sur lequel tirer."
+          ],
+          "picture": "Une grue sur un camion. Le bras de la grue soulève (agoniste), un treuil auxiliaire ajoute de la puissance (synergiste), un câble du côté opposé se déroule lentement (antagoniste), et les pieds qui se déplient sur la route empêchent le camion de basculer (fixateur).",
+          "memoryAid": {
+            "title": "Sentez-le dans votre propre bras",
+            "text": "Levez une tasse jusqu’à votre bouche et sentez ce qui se passe. Le biceps gonfle et fait le levage : agoniste. Le brachial, dessous, aide : synergiste. Le triceps, à l’arrière, se relâche et laisse faire : antagoniste. Les muscles autour de votre omoplate la maintiennent immobile pour que le biceps ait un appui ferme sur lequel tirer : fixateurs."
+          },
+          "onTheCouch": "Quand un mouvement est douloureux, pensez à toute l’équipe. L’agoniste est le suspect évident, mais les synergistes et l’antagoniste méritent aussi d’être vérifiés.",
+          "simpler": "L’agoniste fait le travail principal. L’antagoniste fait l’opposé et relâche. Le synergiste aide. Le fixateur maintient la base stable."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m4-q2-1",
+          "prompt": "Pendant un curl de biceps, quel rôle joue le triceps ?",
+          "options": [
+            "Agoniste",
+            "Antagoniste",
+            "Synergiste",
+            "Fixateur"
+          ],
+          "explanation": "Le triceps a l’action opposée (il redresse le coude), il est donc l’antagoniste et relâche pour laisser le curl se faire. Le biceps est l’agoniste, le brachial est un synergiste, et un fixateur stabilise la base."
+        },
+        {
+          "id": "m4-q2-2",
+          "prompt": "Quelle attache bouge généralement quand un muscle se contracte ?",
+          "options": [
+            "L’origine",
+            "L’insertion",
+            "Les deux de la même façon",
+            "Aucune"
+          ],
+          "explanation": "L’insertion se déplace et l’origine reste en place. « Les deux de la même façon » est tentant, car un muscle tire sur ses deux extrémités, mais l’un des os est maintenu immobile : c’est l’extrémité d’insertion qui bouge."
+        },
+        {
+          "id": "m4-q2-3",
+          "prompt": "Un muscle qui maintient immobile l’os à l’origine de l’agoniste s’appelle comment ?",
+          "options": [
+            "Antagoniste",
+            "Fixateur",
+            "Insertion",
+            "Moteur principal"
+          ],
+          "explanation": "Un fixateur cale la base, comme les pieds de la grue sur le camion. L’antagoniste s’oppose au mouvement, l’insertion est une attache et non un rôle, et le moteur principal est l’agoniste lui-même."
+        }
+      ]
+    },
+    {
+      "id": "m4-l3-sliding-filaments",
+      "title": "Comment un muscle se contracte, et ce qu’est un nœud musculaire",
+      "sections": [
+        {
+          "id": "m4-l3-cast",
+          "heading": "La distribution à l’intérieur d’un sarcomère",
+          "paragraphs": [
+            "Chaque sarcomère s’étend d’une paroi d’extrémité, un **disque Z**, à la suivante.",
+            "Des filaments fins d’**actine** sont accrochés aux disques Z et pointent vers le centre. Des filaments épais de **myosine** se trouvent au milieu et pointent vers les disques Z.",
+            "La myosine est couverte de petites têtes qui peuvent agripper l’actine.",
+            "À proximité, un réseau appelé le **réticulum sarcoplasmique** stocke du calcium, prêt à le libérer quand le muscle reçoit l’ordre de se contracter."
+          ],
+          "picture": "Une barque à rames. Les têtes de myosine sont les rames, et l’actine est l’eau contre laquelle elles tirent.",
+          "memoryAid": {
+            "title": "Actine fine, myosine épaisse",
+            "text": "Actine : fine comme du papier d’étain. Myosine : Massive et épaisse, avec les têtes qui tirent."
+          },
+          "onTheCouch": "Vous ne sentirez jamais un sarcomère, mais ce schéma explique la section suivante, et il est à la base de l’idée principale sur les nœuds musculaires, à la fin de cette leçon.",
+          "simpler": "Un sarcomère a des filaments fins d’actine fixés à ses parois d’extrémité (disques Z) et des filaments épais de myosine au milieu. Du calcium est stocké à proximité."
+        },
+        {
+          "id": "m4-l3-sequence",
+          "heading": "Agripper, tirer, lâcher, recommencer",
+          "paragraphs": [
+            "Un nerf libère une substance chimique appelée **acétylcholine** là où il rejoint le muscle. Cela déclenche un signal qui libère le calcium du réticulum sarcoplasmique.",
+            "Le calcium se fixe sur une protéine appelée **troponine**, qui déplace vers l’extérieur un bloqueur appelé **tropomyosine**, libérant l’actine. Les têtes de myosine peuvent alors s’accrocher, en formant un **pont transversal**.",
+            "Pendant le **coup de puissance**, chaque tête pivote et tire l’actine vers le centre. Puis une nouvelle molécule d’**ATP** (le carburant de la cellule) permet à la tête de lâcher prise et de se réarmer, prête à agripper à nouveau.",
+            "Les filaments ne raccourcissent pas : ils glissent les uns sur les autres, rapprochant les disques Z. C’est le modèle des **filaments glissants**. Quand le nerf cesse d’agir, le calcium est réaspiré et le muscle se relâche.",
+            "Sans ATP, les têtes ne peuvent pas lâcher prise. C’est pourquoi les muscles se raidissent après la mort (rigidité cadavérique)."
+          ],
+          "picture": "Le calcium est la clé de la remise à bateaux. Il ouvre la porte (tropomyosine), les rameurs plongent leurs rames et tirent, et chaque coup de rame a besoin d’une nouvelle gorgée de boisson énergétique (ATP) pour sortir la rame de l’eau.",
+          "memoryAid": {
+            "title": "Le calcium ouvre, l’ATP libère",
+            "text": "Le calcium est la clé qui ouvre l’actine. L’ATP est ce qui sort la rame de l’eau. Sans ATP, rames coincées : rigidité cadavérique."
+          },
+          "onTheCouch": "Rappelez-vous qu’un muscle a besoin d’ATP pour relâcher, et pas seulement pour tirer. Ce seul fait est à la base de l’idée de crise énergétique sur les nœuds, que nous verrons ensuite.",
+          "simpler": "Un signal nerveux libère du calcium. Le calcium découvre l’actine. La myosine agrippe, tire et lâche grâce à l’ATP. Les filaments glissent et le muscle se raccourcit."
+        },
+        {
+          "id": "m4-l3-knots",
+          "heading": "Qu’est-ce qu’un nœud musculaire ?",
+          "paragraphs": [
+            "Un « nœud » désigne en général ce que les thérapeutes appellent un **point gâchette** : un endroit très sensible au sein d’une **bande tendue** de muscle. Appuyer dessus fait mal, et cela peut renvoyer la douleur ailleurs, ce qu’on appelle la **douleur référée**.",
+            "Vous pouvez sentir un petit nodule. Les causes comprennent la surcharge, une blessure, le stress, le manque d’exercice et une mauvaise posture.",
+            "Une idée principale est une crise énergétique : une portion de sarcomères reste contractée, comprime ses propres petits vaisseaux sanguins et manque de carburant, si bien qu’elle ne peut pas relâcher. Cela reste débattu, alors méfiez-vous de quiconque affirme en être certain.",
+            "Le massage est l’un des traitements utilisés. La pression soutenue sur le point, souvent appelée **compression ischémique**, a été étudiée avec des maintiens d’environ 30 à 90 secondes. Les preuves sur la durée idéale sont mitigées : une petite étude a favorisé 90 secondes plutôt que 30, tandis qu’une autre n’a trouvé aucune différence entre 30 et 60 secondes."
+          ],
+          "picture": "Un petit groupe de rameurs à court d’énergie, les rames coincées dans l’eau, pendant que le reste de l’équipage continue à ramer.",
+          "memoryAid": {
+            "title": "Rames coincées, pression régulière",
+            "text": "Un nœud peut être une portion de rames coincées, à court de carburant. Une pression régulière, et non des coups de poing, est la façon classique de lui demander de lâcher prise."
+          },
+          "onTheCouch": "Demandez au client d’évaluer la pression et restez à un niveau où il peut se détendre. Si une pression sur un point envoie la douleur ailleurs, notez où : ce schéma de douleur référée est une information utile.",
+          "simpler": "Un nœud musculaire est en général un point gâchette : un point sensible dans une bande tendue, qui peut renvoyer la douleur ailleurs. Une théorie évoque un manque local d’énergie. Une pression régulière est un traitement courant."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m4-q3-1",
+          "prompt": "Que fait le calcium pour démarrer une contraction ?",
+          "options": [
+            "Il détache la myosine de l’actine",
+            "Il se fixe sur la troponine, pour que la tropomyosine quitte l’actine",
+            "Il est le carburant du coup de puissance",
+            "Il raccourcit les filaments d’actine"
+          ],
+          "explanation": "Le calcium est la clé : il se fixe sur la troponine, qui déplace la tropomyosine hors de l’actine pour que la myosine puisse agripper. Détacher la myosine est le travail de l’ATP, l’ATP est aussi le carburant, et les filaments ne raccourcissent pas, ils glissent."
+        },
+        {
+          "id": "m4-q3-2",
+          "prompt": "Pourquoi les muscles se raidissent-ils en rigidité cadavérique ?",
+          "options": [
+            "Trop de calcium est réaspiré",
+            "Il n’y a plus d’ATP, donc les têtes de myosine ne peuvent pas lâcher",
+            "Les filaments rétrécissent",
+            "Les nerfs continuent à envoyer des signaux"
+          ],
+          "explanation": "Sans ATP, les têtes de myosine restent accrochées à l’actine. Réaspirer le calcium provoque le relâchement, et non la raideur. Les filaments ne rétrécissent pas, et les nerfs ont cessé d’envoyer des signaux après la mort."
+        },
+        {
+          "id": "m4-q3-3",
+          "prompt": "Dans le modèle des filaments glissants, que deviennent les filaments eux-mêmes ?",
+          "options": [
+            "Ils raccourcissent",
+            "Ils glissent les uns sur les autres",
+            "Ils se dissolvent",
+            "Ils s’allongent"
+          ],
+          "explanation": "Les filaments gardent leur longueur et glissent les uns sur les autres, rapprochant les disques Z. On est tenté de croire qu’ils raccourcissent parce que le muscle raccourcit, mais c’est le chevauchement qui change."
+        },
+        {
+          "id": "m4-q3-4",
+          "prompt": "Appuyer sur un point gâchette de l’épaule envoie la douleur vers la nuque. Comment appelle-t-on cela ?",
+          "options": [
+            "Douleur projetée",
+            "Rigidité cadavérique",
+            "Pont transversal",
+            "Fatigue musculaire"
+          ],
+          "explanation": "La douleur ressentie loin du point pressé est une douleur référée, un signe classique de point gâchette. La rigidité cadavérique est la raideur après la mort, un pont transversal est la myosine qui agrippe l’actine, et la fatigue est un épuisement, pas une douleur qui se déplace."
+        }
+      ]
+    },
+    {
+      "id": "m4-l4-fibres-contractions",
+      "title": "Types de fibres et types de contractions",
+      "sections": [
+        {
+          "id": "m4-l4-fibre-types",
+          "heading": "La tortue, le polyvalent et le lièvre",
+          "paragraphs": [
+            "Les fibres musculaires squelettiques existent en trois types principaux, classés selon leur vitesse de contraction et leur mode de production d’énergie.",
+            "Les fibres **lentes oxydatives** se contractent lentement et utilisent l’oxygène. Elles ont beaucoup de mitochondries, beaucoup de vaisseaux sanguins et beaucoup de **myoglobine** (une réserve d’oxygène), ce qui les rend rouge foncé. Elles résistent à la fatigue, elles conviennent donc à la posture et au maintien stable des articulations.",
+            "Les fibres **rapides oxydatives** se contractent vite mais utilisent surtout l’oxygène. Elles sont plus pâles, plus fortes que les fibres lentes, et se fatiguent moins que les fibres rapides glycolytiques. Elles conviennent aux efforts assez rapides qui demandent un peu d’endurance. La marche quotidienne sollicite surtout les fibres lentes oxydatives.",
+            "Les fibres **rapides glycolytiques** se contractent vite et brûlent du carburant sans oxygène. Elles sont grosses, pâles, puissantes et se fatiguent vite, elles conviennent donc aux efforts brefs et intenses.",
+            "La plupart des muscles contiennent les trois types, dans des proportions variables selon leur fonction principale."
+          ],
+          "picture": "Une course entre une tortue (lente oxydative), un joggeur régulier (rapide oxydative) et un lièvre qui sprinte, puis s’effondre au bout d’une minute (rapide glycolytique).",
+          "memoryAid": {
+            "title": "Le rouge tient longtemps, le blanc s’épuise",
+            "text": "Les fibres lentes oxydatives sont rouges et tiennent la distance. Les fibres rapides glycolytiques sont blanches et s’épuisent vite. Les rapides oxydatives sont entre les deux."
+          },
+          "onTheCouch": "Chaque muscle est un mélange, et vous ne pouvez pas deviner le mélange de fibres d’un client en le regardant. Ce que vous pouvez dire, c’est que le travail postural s’appuie sur les fibres lentes et infatigables.",
+          "simpler": "Les fibres lentes oxydatives sont rouges, lentes et infatigables (posture). Les rapides oxydatives sont intermédiaires (efforts rapides avec un peu d’endurance). Les rapides glycolytiques sont blanches, puissantes et se fatiguent vite (efforts brefs)."
+        },
+        {
+          "id": "m4-l4-contraction-types",
+          "heading": "Soulever, descendre et tenir",
+          "paragraphs": [
+            "Une contraction **concentrique** raccourcit le muscle pendant qu’il travaille, comme le biceps qui soulève une charge.",
+            "Une contraction **excentrique** allonge le muscle pendant qu’il travaille, en descendant lentement et sous contrôle la charge, comme le biceps qui repose la même charge.",
+            "Les contractions concentriques et excentriques réunies sont souvent appelées contractions **isotoniques**, mais au sens strict, l’isotonie désigne une tension constante, que les muscles produisent rarement. Un curl, où la tension change à mesure que le muscle se raccourcit, se décrit plus exactement comme **auxotonique**.",
+            "Une contraction **isométrique** produit une tension sans mouvement de l’articulation, comme pousser contre une charge trop lourde pour bouger. Iso veut dire égal : la longueur du muscle et l’angle de l’articulation restent les mêmes."
+          ],
+          "picture": "Un seul haltère, trois moments : le soulever (concentrique), le descendre lentement (excentrique), et forcer contre un haltère collé à la table (isométrique).",
+          "memoryAid": {
+            "title": "Concentrique rapproche, excentrique écarte, isométrique reste",
+            "text": "Concentrique : les extrémités du muscle se rapprochent. Excentrique : elles s’écartent pendant qu’il travaille. Isométrique : même longueur, rien ne bouge."
+          },
+          "onTheCouch": "Demandez quelle partie du mouvement fait mal. Une douleur à la descente (descendre les escaliers, s’asseoir lentement) vous oriente vers le travail excentrique, ce qui vous aide à préparer vos questions. Cela ne constitue pas un diagnostic.",
+          "simpler": "Concentrique : le muscle se raccourcit (soulever). Excentrique : il s’allonge sous contrôle (descendre). Isométrique : il travaille mais rien ne bouge (tenir)."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m4-q4-1",
+          "prompt": "Quel type de fibre est le meilleur pour tenir votre posture toute la journée ?",
+          "options": [
+            "Rapide glycolytique",
+            "Lente oxydative",
+            "Rapide oxydative",
+            "Muscle lisse"
+          ],
+          "explanation": "Les fibres lentes oxydatives sont rouges, résistent à la fatigue et conviennent à la posture. Les rapides glycolytiques se fatiguent vite, les rapides oxydatives conviennent aux efforts rapides avec un peu d’endurance, et le muscle lisse n’est pas un type de fibre squelettique."
+        },
+        {
+          "id": "m4-q4-2",
+          "prompt": "Pourquoi les fibres lentes oxydatives sont-elles rouge foncé ?",
+          "options": [
+            "Elles stockent beaucoup de myoglobine",
+            "Elles sont pleines de glycogène",
+            "Elles n’ont pas de réseau sanguin",
+            "Elles sont du muscle cardiaque"
+          ],
+          "explanation": "La myoglobine, la réserve d’oxygène, leur donne cette couleur rouge. Les grandes réserves de glycogène appartiennent aux fibres rapides glycolytiques, pâles, ces fibres ont un riche réseau sanguin, et elles sont squelettiques, pas cardiaques."
+        },
+        {
+          "id": "m4-q4-3",
+          "prompt": "Descendre lentement une lourde caisse jusqu’au sol fait appel à quelle contraction ?",
+          "options": [
+            "Concentrique",
+            "Excentrique",
+            "Isométrique",
+            "Aucune : les muscles se relâchent"
+          ],
+          "explanation": "Excentrique : les muscles s’allongent en travaillant pour contrôler la caisse. La concentrique la soulèverait, l’isométrique la tiendrait immobile, et des muscles complètement relâchés la laisseraient tomber."
+        },
+        {
+          "id": "m4-q4-4",
+          "prompt": "Pousser contre un mur qui ne bouge pas est quelle contraction ?",
+          "options": [
+            "Concentrique",
+            "Excentrique",
+            "Isométrique",
+            "Circumduction"
+          ],
+          "explanation": "Isométrique : une tension sans mouvement de l’articulation. Les contractions concentrique et excentrique modifient toutes deux la longueur du muscle pour déplacer une charge, et la circumduction est un mouvement d’articulation, pas un type de contraction."
+        }
+      ]
+    }
+  ]
 }

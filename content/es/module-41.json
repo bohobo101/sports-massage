@@ -1,3 +1,201 @@
+{"lessons": [
 {
-  "lessons": []
+"id": "m41-l1-skin-types",
+"title": "Tipos y color de piel",
+"sections": [
+{"id": "m41-l1-types", "heading": "Tipos de piel y qué usar", "paragraphs": [
+"Son etiquetas cotidianas, no diagnósticos. Muchas personas tienen una mezcla.",
+"**Normal**: lisa y elástica, ni seca ni brillante. Le va bien casi cualquier producto.",
+"**Seca**: áspera, con escamas, puede agrietarse o sentirse tirante. Casi todas las personas mayores de 60 la tienen en algún grado. Usa un aceite o una crema más ricos.",
+"**Grasa**: brillante, con poros grandes y granos. Las **glándulas sebáceas** están fabricando más aceite. Usa un aceite ligero, gel o polvos, y no toques los granos doloridos.",
+"**Mixta**: grasa en el centro de la cara (la **zona T**) y más seca en el resto.",
+"**Sensible**: escuece, se enrojece o pica con facilidad. Usa productos sencillos y sin perfume, y haz una prueba en una zona pequeña.",
+"**Madura**: más fina, más seca y menos elástica, con menos ácido hialurónico, que retiene agua, según tu cuaderno de trabajo. Se magulla y se rasga con más facilidad, así que usa más deslizamiento y menos arrastre."
+], "picture": "Fruta en un cuenco: una uva rolliza, un orejón seco, una manzana brillante y un melocotón que se marca al apretarlo.", "memoryAid": {"title": "Nutre lo seco, respeta lo brillante", "text": "Productos ricos para la piel seca, ligeros para la grasa."}, "onTheCouch": "Palpa el antebrazo antes de elegir. Si la mano se arrastra, añade deslizamiento.", "simpler": "La piel seca necesita un aceite más rico. La grasa necesita menos. La piel mayor es fina, así que ve con suavidad."},
+{"id": "m41-l1-colour", "heading": "El color de la piel y cómo cambian las señales", "paragraphs": [
+"El color de la piel viene de la **melanina** (de marrón a negro), del rojo de la sangre y del **caroteno**, amarillo. Las personas tienen más o menos el mismo número de células que fabrican color. Lo que cambia es cuánta melanina producen esas células.",
+"En el **albinismo** el cuerpo fabrica poca melanina o ninguna. El pelo y la piel suelen ser muy pálidos, la piel se quema con facilidad y a menudo la vista está afectada.",
+"Esto importa para la seguridad. El enrojecimiento es una señal de inflamación, pero en piel morena o negra puede verse morado, gris o marrón más oscuro, o no verse. Así que busca calor, hinchazón, brillo y dolor, y compara los dos lados."
+], "picture": "Un bolígrafo rojo sobre papel blanco y luego sobre papel marrón. Es la misma tinta, pero no se ve igual.", "memoryAid": {"title": "No mires solo, palpa", "text": "El calor, la hinchazón y el dolor aparecen en cualquier color de piel."}, "onTheCouch": "Usa el dorso de la mano para comparar la temperatura de las dos pantorrillas en cada cliente.", "simpler": "El color de la piel depende de la melanina. El enrojecimiento puede costar verlo en piel oscura, así que busca también calor e hinchazón."}
+],
+"questions": [
+{"id": "m41-q1-1", "prompt": "¿Qué producto va mejor para una piel muy seca y fina?", "options": ["Polvos", "Un aceite o crema más ricos con mucho deslizamiento", "Un gel de secado rápido", "Ningún producto, para agarrar más"], "explanation": "La piel seca y fina se rasga si la arrastras. Los polvos y el gel pueden dejarla más seca."},
+{"id": "m41-q1-2", "prompt": "¿Por qué puede pasarse por alto una inflamación en piel oscura?", "options": ["La piel oscura no se inflama", "La piel oscura está siempre más caliente", "Nunca hay hinchazón", "El enrojecimiento puede ser difícil de ver"], "explanation": "Toda piel puede inflamarse. Solo cuesta más ver el cambio de color, así que comprueba el calor, la hinchazón y el dolor."},
+{"id": "m41-q1-3", "prompt": "¿Qué hace principalmente que la piel de una persona sea más oscura que la de otra?", "options": ["Cuánta melanina fabrican sus células", "Cuántas capas de piel tiene", "El grosor de su grasa", "Cuántas glándulas sudoríparas tiene"], "explanation": "El número de células que fabrican color es más o menos igual en todo el mundo. Lo que cambia es su producción."},
+{"id": "m41-q1-4", "prompt": "¿Dónde está la zona T?", "options": ["Los dos hombros y la columna", "Los dedos y el empeine del pie", "La frente, la nariz y el mentón", "La palma y el pulgar"], "explanation": "La frente forma la barra de la T, y la nariz y el mentón, el palo. En la piel mixta suele ser más grasa."}
+]
+},
+{
+"id": "m41-l2-lesions",
+"title": "Nombrar lo que ves: marcas de la piel",
+"sections": [
+{"id": "m41-l2-words", "heading": "La palabra justa para cada marca", "paragraphs": [
+"Una **lesión** es cualquier zona concreta de piel alterada. La mayoría son inofensivas. La palabra justa te ayuda a escribir una nota clara.",
+"**Planas**: una **mácula** es un cambio de color pequeño y plano, como una peca. Un **parche** es uno grande.",
+"**Elevadas y macizas**: una **pápula** mide hasta 1 cm. Un **nódulo** es más grande y profundo. Una **placa** es elevada, ancha y de superficie plana.",
+"**Elevadas con algo dentro**: una **vesícula** es una ampolla pequeña, y una **bula** es una ampolla de más de 1 cm. Una **pústula** contiene pus.",
+"**Una roncha** es un bulto hinchado que pica y que va y viene, como en la urticaria o en una picadura de ortiga.",
+"**Rotas**: una **fisura** es una grieta. Una **úlcera** es una pérdida de piel más profunda que cicatriza dejando marca."
+], "picture": "Un paisaje visto desde un avión: campos llanos, colinas, montañas, estanques, grietas y cráteres.", "memoryAid": {"title": "Pápula, pústula", "text": "La PÚStula tiene PUS. La pápula no: es solo un bulto macizo."}, "onTheCouch": "En tu esquema corporal anota lugar, tamaño, palabra y cambios: «omóplato izquierdo, mácula marrón de 4 mm, la persona dice que no ha cambiado».", "simpler": "Las marcas planas son máculas. Los bultos pequeños son pápulas. Las ampollas son vesículas o bulas. Los granos con pus son pústulas. Las llagas profundas son úlceras."},
+{"id": "m41-l2-moles", "heading": "Lunares: quizá seas quien primero lo vea", "paragraphs": [
+"Ves espaldas que sus dueños nunca ven. Es una oportunidad real de ayudar.",
+"La mayoría de los lunares son inofensivos: redondos u ovalados y de borde liso. Las señales de alarma son un cambio de **tamaño, forma o color**, bordes irregulares, mezcla de colores, picor, sangrado o costras.",
+"No des masaje encima de un lunar que te preocupe. No nombres ninguna enfermedad ni asustes a la persona. Di: «He visto aquí un lunar con el borde irregular. ¿Lo habías visto antes? Conviene que lo vea tu médico de cabecera».",
+"Anota lo que dijiste."
+], "picture": "Un vecino se da cuenta de que tu puerta de atrás está abierta. Te lo dice con amabilidad y vas a comprobarlo.", "memoryAid": {"title": "¿Ha cambiado? Que lo miren", "text": "Tamaño, forma, color. Cualquier cambio necesita médico."}, "onTheCouch": "Ofrécete a hacer una foto con el teléfono de tu cliente, para que pueda enseñársela al médico y comparar más adelante.", "simpler": "Tú puedes ver la espalda de tu cliente y la persona no. Si un lunar parece raro o ha cambiado, dile con calma que vaya al médico."}
+],
+"questions": [
+{"id": "m41-q2-1", "prompt": "¿Qué es una mácula?", "options": ["Una ampolla de más de 1 cm", "Un cambio de color pequeño y plano", "Una grieta en la piel", "Un bulto lleno de pus"], "explanation": "Las máculas no se notan al tacto, como una peca. Una ampolla grande es una bula, una grieta es una fisura y un grano con pus es una pústula."},
+{"id": "m41-q2-2", "prompt": "¿Cuál es la diferencia entre una vesícula y una bula?", "options": ["La bula es maciza", "La vesícula contiene pus", "La vesícula solo aparece en los pies", "El tamaño: la bula es una ampolla de más de 1 cm"], "explanation": "Las dos son ampollas llenas de líquido. Hasta 1 cm es una vesícula, y si es mayor, una bula."},
+{"id": "m41-q2-3", "prompt": "Ves un lunar con el borde irregular y dos colores. ¿Qué dices?", "options": ["He visto aquí un lunar que conviene que vea tu médico", "Eso parece cáncer", "Nada, para no preocupar", "Voy a frotarlo a ver si cambia"], "explanation": "Di lo que ves y adónde acudir. Hablar de cáncer es un diagnóstico, y callar podría hacerle perder tiempo."},
+{"id": "m41-q2-4", "prompt": "A los pocos minutos de ponerle el aceite, a tu cliente le sale un bulto hinchado que pica. ¿Qué palabra encaja?", "options": ["Fisura", "Úlcera", "Roncha", "Placa"], "explanation": "Las ronchas son elevadas, pican y salen rápido, como en una reacción alérgica. Para, limpia el aceite y vigila si se le hincha la cara o le cuesta respirar."}
+]
+},
+{
+"id": "m41-l3-skin-conditions",
+"title": "Afecciones de la piel: ¿puedo dar masaje?",
+"sections": [
+{"id": "m41-l3-catching", "heading": "Las que se contagian", "paragraphs": [
+"Deja todo el masaje hasta que hayan desaparecido, o evita la zona si es pequeña y está cubierta. Si no lo tienes claro, cambia la cita.",
+"**Impétigo**: llagas que revientan y dejan costras de color marrón dorado, como copos de maíz pegados. Muy contagioso. Sin masaje.",
+"**Sarna**: picor intenso, peor por la noche, con líneas y puntos diminutos, a menudo entre los dedos. Los ácaros se transmiten por contacto estrecho de piel. Sin masaje hasta que se trate.",
+"**Herpes zóster**: un sarpullido doloroso con ampollas en **un lado** del cuerpo. Sin masaje mientras esté activo.",
+"**Celulitis**: piel dolorida, caliente e hinchada, a menudo con malestar general. Atención médica urgente. Sin masaje.",
+"**Tiña** y **pie de atleta**: por hongos. Evita la zona, lávate las manos y cambia la ropa de la camilla. En la farmacia pueden ayudar.",
+"**Herpes labial**: contagioso hasta que cura. No toques la cara.",
+"**Verrugas** (también las plantares): evita el punto."
+], "picture": "Carteles de «recién pintado». Unos significan «no entres en la sala» y otros «no toques esta pared».", "memoryAid": {"title": "Costra, picor, un lado, calor", "text": "Impétigo, sarna, herpes zóster, celulitis: las cuatro que anulan la sesión."}, "onTheCouch": "Si encuentras una a mitad de sesión, para, lávate las manos, explícalo con calma y quita la ropa de la camilla.", "simpler": "Algunos problemas de piel se contagian. No des masaje a alguien con impétigo, sarna, herpes zóster o la piel caliente e hinchada."},
+{"id": "m41-l3-not-catching", "heading": "Las que no se contagian", "paragraphs": [
+"Quienes las tienen suelen sentir vergüenza. Tu cara tranquila importa.",
+"**Psoriasis**: placas secas y escamosas con escamas plateadas. No se contagia.",
+"**Eccema**: piel seca, que pica y se agrieta. No se contagia. La **dermatitis de contacto** es un tipo que se desencadena cuando algo toca la piel, así que revisa tus productos.",
+"**Rosácea**: enrojecimiento y venitas rotas en la cara. El calor, la fricción y los productos pueden escocer.",
+"**Acné**: granos y piel grasa en la cara, el pecho y la espalda. No toques los granos doloridos.",
+"Los **milia** son bultitos blancos, normalmente inofensivos. Las **verrugas seborreicas** son marcas de aspecto ceroso, como pegadas, que aparecen con la edad. Si una es nueva o está cambiando, sugiere ir al médico.",
+"Si la piel está **entera y no molesta**, puedes dar masaje con un producto sencillo que a la persona ya le siente bien. Si está **rota, supura o duele**, evita esa zona."
+], "picture": "Una acera agrietada. Pisa donde está firme y rodea los agujeros.", "memoryAid": {"title": "Piel entera, adelante. Piel rota, no", "text": "La prueba de una línea para las afecciones que no se contagian."}, "onTheCouch": "Di: «¿Te parece bien que trabaje sobre esto, o lo dejo?». Así la persona decide.", "simpler": "La psoriasis y el eccema no se contagian. Puedes dar masaje si la piel no duele ni está rota. Pregunta primero."}
+],
+"questions": [
+{"id": "m41-q3-1", "prompt": "Costras de color marrón dorado alrededor de la boca, «como copos de maíz». ¿Qué haces?", "options": ["Das masaje en todo menos en los pies", "No das masaje y sugieres ir a la farmacia o al médico", "Lo cubres con aceite", "Arrancas las costras"], "explanation": "Esa descripción encaja con el impétigo, que se contagia con mucha facilidad. Da otra cita para cuando haya desaparecido."},
+{"id": "m41-q3-2", "prompt": "¿Cuál de estas NO te puede contagiar un cliente?", "options": ["Sarna", "Tiña", "Impétigo", "Psoriasis"], "explanation": "En la psoriasis la piel fabrica células nuevas demasiado rápido. Las otras tres las causan ácaros, hongos y bacterias, y se transmiten por contacto."},
+{"id": "m41-q3-3", "prompt": "Un sarpullido doloroso con ampollas recorre un lado de las costillas de tu cliente. ¿Qué indica?", "options": ["Herpes zóster, así que no des masaje y sugiere que pida consejo cuanto antes", "Eccema, así que usa una crema rica", "Un tirón muscular, así que usa fricción", "Quemadura solar, así que trabaja suave"], "explanation": "La pista es que está en un solo lado. El NHS dice que hay que pedir consejo cuanto antes en la farmacia o en su línea local de consejo sanitario o a su médico."},
+{"id": "m41-q3-4", "prompt": "Tu cliente tiene placas de eccema secas pero no rotas. ¿Qué es sensato?", "options": ["Negarle el masaje de por vida", "Usar un aceite muy perfumado", "Preguntar qué productos le van bien y trabajar con suavidad si está a gusto", "Frotar fuerte las placas"], "explanation": "El eccema no se contagia y la piel entera se puede tocar. El perfume y el frotado pueden desencadenarlo."}
+]
+},
+{
+"id": "m41-l4-types",
+"title": "Local, total, precaución: el juego completo",
+"sections": [
+{"id": "m41-l4-four", "heading": "Ordenar las palabras", "paragraphs": [
+"La lección 21.2 te dio tres grupos. Tu cuaderno de trabajo añade algunas palabras más.",
+"**Precaución**: adelante, pero cambia algo, como la postura, la presión o el producto.",
+"**Contraindicación local**: evita esa zona y trata el resto. Ejemplos: un moratón, una herida, una verruga, un esguince reciente.",
+"**Contraindicación sistémica o total**: está afectado todo el cuerpo. Hoy no hay masaje. Ejemplos: fiebre, gripe, diarrea, varicela, sarampión, paperas.",
+"**Contraindicación absoluta**: el peligro es mucho mayor que cualquier beneficio. Ejemplo: sospecha de un coágulo.",
+"**Absoluta crónica**: es como tu cuaderno llama a una enfermedad de larga duración en la que el masaje podría empeorar las cosas, como la insuficiencia renal, salvo que su equipo médico esté de acuerdo.",
+"**El consentimiento también cuenta.** Una persona borracha, drogada o que no puede entender lo que le ofreces no puede aceptarlo. Con los adultos, supón que pueden decidir salvo que haya motivos para pensar lo contrario."
+], "picture": "Señales de tráfico: reduce la velocidad, carretera cortada más adelante, ciudad cerrada, puente caído.", "memoryAid": {"title": "Cambia, salta, cancela, deriva", "text": "Precaución, local, total, absoluta."}, "onTheCouch": "Pon una letra pequeña junto a cada punto de tu formulario: P, L, T o A. Así tu plan se escribe solo.", "simpler": "A veces adaptas. A veces te saltas un punto. A veces cancelas. Si es peligroso, que vaya al médico."},
+{"id": "m41-l4-places", "heading": "Puntos peligrosos en cualquier cuerpo", "paragraphs": [
+"Algunos sitios tienen nervios, vasos u órganos cerca de la superficie. Ve con suavidad o no los toques, incluso en una persona sana.",
+"**Parte delantera y lateral del cuello**: arterias y nervios grandes. **Axila.** **Parte delantera del codo.** **Cara interna del codo** (el nervio del «hueso de la risa»). **Ingle**, en lo alto de la cara interna del muslo. **Parte de atrás de la rodilla.** **Zona de los riñones.** **Abdomen**: la aorta pasa por delante de la columna. **Hueco de la base del cuello, por delante.**",
+"Si notas pulso bajo los dedos, muévete. Si la persona siente hormigueo o un calambrazo, muévete."
+], "picture": "Cables y tuberías detrás de una pared. No taladras por donde pasan.", "memoryAid": {"title": "Si late o da calambre, retírate", "text": "Pulso u hormigueo significa que no es el sitio."}, "onTheCouch": "Busca el hueco blando detrás de tu propia rodilla. Ahora imagina ahí tu codo, y nunca lo pondrás en un cliente.", "simpler": "No aprietes fuerte en la garganta, la axila, el pliegue del codo, la ingle, detrás de la rodilla ni sobre los riñones. Si notas pulso, muévete."},
+{"id": "m41-l4-medicines", "heading": "Medicamentos que cambian tu presión", "paragraphs": [
+"Pregunta siempre «¿qué tomas?». Nunca le digas a nadie que deje un medicamento.",
+"**Anticoagulantes** (warfarina, rivaroxabán, heparina): salen moratones y se sangra con facilidad. Presión suave, sin trabajo profundo.",
+"**Analgésicos y antiinflamatorios**: puede que la persona no note que estás apretando demasiado.",
+"**Corticoides tomados durante mucho tiempo**: la piel y otros tejidos pueden volverse frágiles. Ve más suave.",
+"**Relajantes musculares**: las respuestas del cuerpo se atenúan."
+], "picture": "Un detector de humo tapado con un calcetín. La alarma de dolor de tu cliente suena más bajo, así que tienes que vigilar más de cerca.", "memoryAid": {"title": "Sangre fina, dolor dormido, tejido débil", "text": "Sangre más fluida, dolor adormecido, tejido debilitado. Las tres piden más suavidad."}, "onTheCouch": "Pregunta cuándo tomó el último analgésico. Si fue hace una hora, su «está bien así» quizá no sea fiable.", "simpler": "Algunos medicamentos hacen que salgan moratones. Otros ocultan el dolor. Pregunta y aprieta menos."}
+],
+"questions": [
+{"id": "m41-q4-1", "prompt": "Tu cliente tiene un moratón reciente en el muslo y se encuentra bien. ¿Qué es esto?", "options": ["Una contraindicación absoluta", "Una contraindicación local", "Nada importante, así que aprieta encima", "Un motivo para llamar al número de emergencias"], "explanation": "Deja el moratón en paz y trata el resto. Sería distinto si le salen muchos moratones sin saber por qué, y eso necesita médico."},
+{"id": "m41-q4-2", "prompt": "¿Qué haces con un cliente que tiene 38,5 °C de temperatura?", "options": ["Dar masaje con menos aceite", "Dar masaje solo en las piernas", "Calentar la sala y seguir", "Dar otra cita para cuando esté bien"], "explanation": "Una temperatura de 38 °C o más suele significar infección. Afecta a todo el cuerpo, así que no se resuelve saltándose una zona."},
+{"id": "m41-q4-3", "prompt": "¿Por qué usar menos presión con alguien que toma warfarina?", "options": ["Le salen moratones y sangra con más facilidad", "Su piel siempre es grasa", "Sus músculos son más fuertes", "Anula el medicamento"], "explanation": "Los anticoagulantes frenan la coagulación, así que la presión profunda podría causar un moratón serio. El masaje no anula el medicamento."},
+{"id": "m41-q4-4", "prompt": "Notas un pulso latiendo bajo tu pulgar detrás de la rodilla. ¿Qué haces?", "options": ["Apretar más para liberarlo", "Mantener 90 segundos", "Quitarte de ese punto", "Frotar en cruz"], "explanation": "Un pulso significa que hay una arteria. El hueco de detrás de la rodilla también tiene nervios, así que es uno de los puntos peligrosos."}
+]
+},
+{
+"id": "m41-l5-heart",
+"title": "Corazón, sangre y circulación",
+"sections": [
+{"id": "m41-l5-circulation", "heading": "La lista de la circulación", "paragraphs": [
+"**Hipertensión**: a menudo no da síntomas. Si está **tratada y estable**, el masaje suave suele ser una precaución. Si está **muy alta o sin controlar**, no hay masaje hasta que lo autorice un médico. Tu cuaderno la incluye como contraindicación total, así que sigue eso en el examen.",
+"**Insuficiencia cardíaca, angina de pecho, infarto reciente**: primero, el visto bueno médico. Alguien con insuficiencia cardíaca puede no ser capaz de tumbarse plano. La hinchazón de las piernas debida al corazón no se debe empujar hacia arriba.",
+"**TVP, un coágulo en una vena**: nunca des masaje. Atención médica el mismo día.",
+"**Varices**: nada de presión sobre la vena ni justo por debajo. Los pases suaves en otras zonas suelen estar bien.",
+"**Síndrome de Raynaud**: los dedos de manos y pies cambian de color con el frío. Mantenlos calientes y sé suave. Si lo causa otra enfermedad, pide consejo médico.",
+"**Hemofilia** o anticoagulantes: riesgo de sangrado. Visto bueno médico y nada profundo."
+], "picture": "Una instalación de fontanería. No darías martillazos a una tubería atascada, abombada o con fugas.", "memoryAid": {"title": "Tapada, abultada, sangrante", "text": "Coágulo, variz, hemofilia. Las manos lejos de la tubería."}, "onTheCouch": "Pregunta: «¿Sabes cuál fue tu última medida de tensión y si está controlada?». Es más útil que «¿tienes la tensión?».", "simpler": "No des masaje sobre un coágulo. No aprietes las varices. Pide consejo médico si hay problemas de corazón."},
+{"id": "m41-l5-emergency", "heading": "Cuándo llamar a emergencias", "paragraphs": [
+"**Ictus**: piensa en **FAST** («rápido» en inglés). **F** de *face*, cara caída; **A** de *arm*, brazo débil; **S** de *speech*, habla confusa; **T** de *time*, es hora de llamar. Llama al número de emergencias de tu zona o de tu país aunque se le pase.",
+"**Infarto de miocardio**: dolor en el pecho que no cede, que puede extenderse al brazo, el cuello, la mandíbula o la espalda, con sudor, náuseas o falta de aire.",
+"**Coágulo en el pulmón**: falta de aire o dolor en el pecho de golpe, quizá con una pierna hinchada.",
+"Para, llama al número de emergencias de tu zona o de tu país, quédate con la persona y abre la puerta para que entre el equipo. No dejes que conduzca.",
+"Meses después de un ictus, el masaje puede ser posible con el visto bueno de su equipo médico. La sensibilidad puede estar alterada en un lado, así que quizá no note si aprietas demasiado."
+], "picture": "Un simulacro de incendio. Lo practicas para que las manos sepan qué hacer.", "memoryAid": {"title": "FAST", "text": "Cara (face), brazos (arms), habla (speech), tiempo (time)."}, "onTheCouch": "Escribe FAST y la dirección de tu sala en una tarjeta, y tenla en el carrito.", "simpler": "Cara caída, brazo débil o habla confusa: llama al número de emergencias de tu zona o de tu país. Lo mismo con un dolor de pecho que no cede."}
+],
+"questions": [
+{"id": "m41-q5-1", "prompt": "Durante una sesión, a tu cliente se le debilita el brazo izquierdo y se le traba el habla. Se le pasa en cinco minutos. ¿Qué haces?", "options": ["Terminar el masaje con suavidad", "Llamar al número de emergencias", "Pedirle que vaya al médico la semana que viene", "Darle una bebida dulce y otra cita"], "explanation": "Las señales de ictus que desaparecen siguen necesitando ayuda urgente. El NHS dice que hay que llamar aunque hayan cesado."},
+{"id": "m41-q5-2", "prompt": "¿Cómo se trabaja con varices?", "options": ["Frotando la vena con firmeza para vaciarla", "Usando percusión a lo largo de ella", "Negándote a tocar ninguna parte de la persona", "Sin presionar la vena ni la zona justo por debajo"], "explanation": "La pared de la vena está dilatada y las válvulas fallan. Es una contraindicación local, así que el resto del cuerpo normalmente se puede tratar."},
+{"id": "m41-q5-3", "prompt": "Tu cliente tiene la tensión alta y ha dejado de tomar sus pastillas. ¿Qué es lo más seguro?", "options": ["No dar masaje hasta que un médico lo autorice", "Masaje profundo para bajarla", "Una sesión normal, porque se encuentra bien", "Trabajar solo la parte superior del cuerpo"], "explanation": "La hipertensión a menudo no da síntomas, así que encontrarse bien dice poco. Sin control significa primero consejo médico."},
+{"id": "m41-q5-4", "prompt": "¿Qué señal encaja con una TVP?", "options": ["Dolor en las dos pantorrillas tras correr", "Un moratón de una patada que se va borrando", "Una pantorrilla hinchada, caliente y dolorida", "Un calambre que cede al estirar"], "explanation": "La hinchazón en un solo lado con calor y dolor es el patrón que hay que temer. Necesita ayuda el mismo día y nada de masaje."}
+]
+},
+{
+"id": "m41-l6-nerves-joints",
+"title": "Nervios, huesos y articulaciones",
+"sections": [
+{"id": "m41-l6-nerve", "heading": "Afecciones de los nervios y del cerebro", "paragraphs": [
+"**Sensibilidad dormida o alterada**: no presiones donde la persona no siente. Si nadie conoce la causa, deriva primero.",
+"**Diabetes**: el exceso de azúcar a lo largo del tiempo puede dañar los nervios, a menudo en los pies. Busca cortes que la persona no haya notado, evita las zonas de inyección y pregunta qué hace si le baja el azúcar.",
+"**Esclerosis múltiple**: entumecimiento, espasmos, cansancio y brotes. Evita el masaje en un brote. En épocas estables, trabajo suave con el visto bueno de su equipo.",
+"**Enfermedad de Parkinson**: músculos rígidos, temblor y movimientos lentos. Visto bueno médico, trabajo suave y ayuda extra para subir y bajar de la camilla.",
+"**Epilepsia**: pregunta qué le desencadena una crisis y qué hacer si ocurre. Si tiene una: evita que se caiga, no sujetes a la persona a la fuerza y cronometra. Llama al número de emergencias de tu zona o de tu país si dura más de lo habitual en su caso, o más de 5 minutos si no lo sabes."
+], "picture": "Una línea de teléfono con ruido. El aviso de que estás apretando demasiado puede no llegar.", "memoryAid": {"title": "¿No lo siente? No lo aprietes", "text": "Una sola regla para todas las afecciones con entumecimiento."}, "onTheCouch": "Comprueba la sensibilidad con un toque suave en los dos pies antes de empezar y anota cualquier diferencia.", "simpler": "Si una persona no siente una zona, no aprietes ahí. Pregunta a quien tiene epilepsia o diabetes qué le ayuda."},
+{"id": "m41-l6-bone-joint", "heading": "Huesos y articulaciones", "paragraphs": [
+"**Osteoporosis**: huesos débiles que se rompen con facilidad, a menudo sin aviso. Primero consejo médico, presión suave, sin percusión, sin estiramientos fuertes, y ayuda para darse la vuelta.",
+"**Fractura reciente**: deja la zona hasta que haya curado y tenga el alta. Puedes tratar otras partes.",
+"**Esguince o distensión reciente**: evita la zona los primeros días.",
+"**Artrosis**: se puede trabajar alrededor de la articulación cuando está tranquila. Déjala en paz cuando esté caliente e hinchada.",
+"**Artritis reumatoide**: una enfermedad inmunitaria que hincha las articulaciones, a brotes. Nada de masaje sobre una articulación en brote. Sé muy suave cerca del cuello y pide consejo médico.",
+"**Gota**: una articulación caliente y muy dolorida, de repente, a menudo el dedo gordo del pie. No la toques.",
+"**Miositis osificante**: hueso que se forma dentro de un músculo tras un golpe fuerte. Un bulto duro y doloroso después de un golpe en el muslo significa nada de masaje y una revisión.",
+"**Una articulación caliente e hinchada con fiebre** podría ser una infección dentro de la articulación. Atención médica urgente."
+], "picture": "Una taza de porcelana, un tazón rajado y un hervidor que acaba de hervir. Cada uno se maneja de forma distinta.", "memoryAid": {"title": "Articulación caliente, manos fuera", "text": "Sirve igual para la gota, un brote y una infección."}, "onTheCouch": "Baja la camilla y da a las personas mayores tiempo y una mano para girarse. Hace más daño una caída que un pase de tu palma.", "simpler": "Los huesos débiles piden manos suaves. Nunca des masaje a una articulación caliente e hinchada. Deja en paz las fracturas y los esguinces recientes."}
+],
+"questions": [
+{"id": "m41-q6-1", "prompt": "Un cliente con diabetes no siente tu toque en la planta del pie. ¿Qué haces?", "options": ["Apretar más hasta que lo note", "Evitar presionar ahí y sugerir que lo cuente a su equipo de diabetes", "Usar toallas calientes para despertarlo", "No hacer caso y seguir"], "explanation": "Sin sensibilidad, no puede avisarte de demasiada presión o calor. La pérdida de sensibilidad en los pies también hay que revisarla."},
+{"id": "m41-q6-2", "prompt": "¿Qué técnica debes dejar fuera con osteoporosis?", "options": ["Effleurage suave", "Presas lentas y mantenidas", "Deslizamiento suave en las manos", "Percusión fuerte"], "explanation": "Los huesos débiles pueden romperse con mucha fuerza. Lo habitual son pases suaves y lentos con el visto bueno médico."},
+{"id": "m41-q6-3", "prompt": "Una articulación está caliente, hinchada y muy dolorida, y la persona tiene escalofríos. ¿Qué es lo correcto?", "options": ["Ayuda médica urgente y nada de masaje", "Hielo y fricción profunda", "Estirar la articulación", "Dar cita dentro de un mes"], "explanation": "Una articulación caliente con fiebre podría estar infectada, y eso necesita tratamiento rápido. Ni siquiera la gota, menos peligrosa, se debe tocar."},
+{"id": "m41-q6-4", "prompt": "Un cliente con epilepsia tiene una crisis en la camilla. ¿Qué NO debes hacer?", "options": ["Cronometrar cuánto dura", "Evitar que se caiga", "Sujetar a la persona a la fuerza", "Apartar los objetos duros"], "explanation": "Sujetar a alguien puede lesionarlo. Mantén a la persona a salvo, cronometra y llama al número de emergencias de tu zona o de tu país si supera su duración habitual o los cinco minutos."}
+]
+},
+{
+"id": "m41-l7-others",
+"title": "Cáncer, infecciones, embarazo y la carta al médico",
+"sections": [
+{"id": "m41-l7-conditions", "heading": "Cáncer, VIH y los bichos de cada día", "paragraphs": [
+"**Cáncer**: no hay pruebas de que el masaje lo extienda. Aun así, no es una sesión normal. La persona debe preguntar antes a su oncólogo o a su enfermera. Sin presión profunda. No toques tumores, piel rota o magullada ni ninguna zona que reciba radioterapia. La hinchazón llamada **linfedema** necesita un especialista. Es sensato formarse más.",
+"**VIH**: no se transmite por el tacto. Una persona con un tratamiento eficaz y carga indetectable no puede transmitirlo. Basta con la higiene normal. Cubre cualquier corte de tus manos, como harías con todo el mundo.",
+"**Hepatitis, varicela, sarampión, paperas, gripe, resfriados**: nada de masaje hasta que la persona esté mejor y ya no contagie.",
+"**Bulto desconocido**: no lo toques y sugiere ir al médico.",
+"**Alergias**: averigua qué las desencadena y déjalo fuera.",
+"**Embarazo**: solo terapeutas con formación. Mira la lección 37.4."
+], "picture": "Un anfitrión atento. No se rechaza a nadie en la puerta sin motivo, y cada persona recibe lo que le conviene.", "memoryAid": {"title": "Consulta al equipo, ve suave, evita el sitio", "text": "Tres pasos para un cliente con cáncer."}, "onTheCouch": "Trata a todo el mundo como si pudiera tener una infección. Así nunca tendrás que actuar distinto con una sola persona.", "simpler": "No puedes contagiarte de VIH por tocar a alguien. Las personas con cáncer pueden recibir un masaje suave si su equipo médico dice que sí."},
+{"id": "m41-l7-letter", "heading": "Escribir al médico de cabecera", "paragraphs": [
+"Cuando necesites consejo médico, primero pide a tu cliente que esté de acuerdo. Después, o pregunta la persona a su médico o escribes tú.",
+"**Una buena carta incluye**: tu nombre, titulación y datos de contacto; la fecha; el nombre del médico; el nombre y la fecha de nacimiento de tu cliente; por qué vino; qué encontraste; qué piensas hacer; los posibles riesgos y cómo los reducirías; y una pregunta clara. Fírmala y guarda una copia.",
+"Puede que un médico no quiera firmarte un «permiso». Pregunta en su lugar: «¿Hay algún motivo médico para no seguir adelante, o algo que deba cambiar?».",
+"Tu cuaderno menciona un **formulario de exención de responsabilidad** firmado en lugar del consejo médico. Ten cuidado. Una firma no convierte en seguro un tratamiento inseguro, y tu seguro puede no aceptarla.",
+"Si encuentras algo durante una sesión: para, explícalo sin alarmar, indica dónde pedir ayuda y anótalo."
+], "picture": "Una buena etiqueta de paquete: de quién viene, para quién es, qué hay dentro y qué hacer con ello.", "memoryAid": {"title": "Quién, qué, plan, pregunta", "text": "Quiénes somos, qué encontré, qué planeo, qué necesito de usted."}, "onTheCouch": "Haz ahora una plantilla con huecos para rellenar. Así una carta se hace en cinco minutos.", "simpler": "Primero pregunta a tu cliente. Luego escribe al médico y di qué viste, qué piensas hacer y qué quieres saber. Guarda una copia."}
+],
+"questions": [
+{"id": "m41-q7-1", "prompt": "Un cliente te cuenta que tiene VIH y está en tratamiento. ¿Qué cambia?", "options": ["Tienes que ponerte dos pares de guantes", "Nada más allá de tu buena higiene habitual", "Tienes que negarte a atenderle", "Tienes que avisar al siguiente cliente"], "explanation": "El VIH no se transmite por el tacto. Negarte podría ser discriminación, y contárselo a otra persona rompería la confidencialidad."},
+{"id": "m41-q7-2", "prompt": "¿Qué le dices a un cliente que tiene cáncer y quiere un masaje?", "options": ["El masaje lo extenderá", "El trabajo profundo ayudará a deshacerlo", "Ningún terapeuta podrá tratarte jamás", "Consulta primero a tu equipo de oncología, y yo lo haré suave"], "explanation": "Ninguna investigación ha demostrado que el masaje extienda el cáncer. Hay que evitar la presión profunda y las zonas en tratamiento, y su equipo conoce los detalles."},
+{"id": "m41-q7-3", "prompt": "¿Cuál es la mejor pregunta para hacerle a un médico de cabecera?", "options": ["¿Hay algún motivo médico para no seguir adelante, o algo que deba cambiar?", "Firme, por favor, para asumir la culpa", "¿Puedo hacer lo que quiera?", "¿Qué le pasa a mi cliente?"], "explanation": "Es clara y rápida de contestar. Un médico puede no aceptar la responsabilidad de tu tratamiento, y la carta no es para pedir un diagnóstico completo."},
+{"id": "m41-q7-4", "prompt": "Un cliente se ofrece a firmar un formulario para que le des masaje con sospecha de un coágulo. ¿Qué haces?", "options": ["Aceptar, porque ha firmado", "Hacer una sesión más corta", "Negarte y enviarle a pedir ayuda médica urgente", "Pedirle que firme dos veces"], "explanation": "Al coágulo le da igual la firma. Sigues teniendo un deber de cuidado, y puede que tu seguro no te cubra."}
+]
 }
+]}

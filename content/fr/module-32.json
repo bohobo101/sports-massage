@@ -1,3 +1,489 @@
 {
-  "lessons": []
+  "lessons": [
+    {
+      "id": "m32-l1-side-posture",
+      "title": "Posture de profil : dos creusé, dos plat et sway back",
+      "sections": [
+        {
+          "id": "m32-l1-what",
+          "heading": "Ce qu’est un type de posture, et ce qu’il n’est pas",
+          "paragraphs": [
+            "Placez le client de profil par rapport à vous : la colonne doit dessiner des courbes douces, rentrantes au cou, sortantes au haut du dos, rentrantes au bas du dos. Un **type de posture** est un nom donné à une façon courante dont ces courbes s’écartent de la forme habituelle lorsque la personne se tient détendue.",
+            "Les quatre types vus de profil sont le **dos lordotique** (votre cours l’appelle dos creusé), le **dos cyphotique**, le **dos plat** et le **sway back**. Ils décrivent une habitude et un équilibre musculaire. Ils se distinguent des problèmes de structure, où les os eux-mêmes ont une forme différente.",
+            "Une courbure n’est pas en soi un défaut. Une courbure lombaire de 40 à 60 degrés est courante, et la plupart des personnes qui ont une courbure plus marquée n’ont aucun symptôme et n’ont pas besoin de traitement."
+          ],
+          "picture": "Quatre personnes à un arrêt de bus, vues de profil : l’une sort les fesses en arrière, l’autre est voûtée sur son téléphone, une troisième est parfaitement plate, et la dernière s’appuie sur une barre invisible avec les hanches.",
+          "memoryAid": {
+            "title": "Nommer la forme d’abord",
+            "text": "Regardez la courbure, puis le bassin, puis demandez comment le client se sent. La forme seule n’est jamais le diagnostic."
+          },
+          "onTheCouch": "Observez le client de profil, debout et détendu, et notez ce que vous voyez, en termes simples. Considérez la posture comme un indice parmi d’autres, avec son récit et son mouvement.",
+          "simpler": "Les gens se tiennent de différentes façons. Quatre formes courantes vues de profil ont un nom. Une forme peut laisser penser quels muscles sont raccourcis ou allongés, mais elle ne prouve pas la cause de la douleur."
+        },
+        {
+          "id": "m32-l1-three",
+          "heading": "Distinguer dos creusé, dos plat et sway back",
+          "paragraphs": [
+            "**Dos creusé (lordotique)** : la courbe lombaire est plus profonde et le bassin bascule vers l’avant, comme un bol qui verse son eau par le devant. Les fléchisseurs de hanche et le bas du dos ont tendance à être raccourcis. Les abdominaux, le grand fessier et les ischio-jambiers ont tendance à être allongés.",
+            "**Dos plat** : la courbe lombaire est aplatie, et la partie basse du haut du dos l’est aussi. Le bassin est horizontal, ou bascule vers l’avant moins que d’habitude. Les ischio-jambiers et le grand fessier ont tendance à être raccourcis, et les fléchisseurs de hanche allongés.",
+            "**Sway back** : tout le bassin glisse vers l’avant pendant que le haut du corps recule derrière lui. La partie arrondie du haut du dos est plus longue et descend jusque dans le haut du bas du dos.",
+            "Une mise en garde sur les mots. Certains sites de santé emploient « sway back » comme autre nom d’une courbure lombaire profonde. Dans l’évaluation posturale, le sway back est un type à part entière. Si quelqu’un vous le dit, demandez-lui ce qu’il entend."
+          ],
+          "picture": "Un bol d’eau pour le bassin. Le dos creusé renverse l’eau par le devant, le dos plat la garde à niveau, et le sway back porte tout le bol vers l’avant.",
+          "memoryAid": {
+            "title": "Bascule, aplati, glisse",
+            "text": "Le dos creusé bascule, le dos plat s’aplatit, le sway back glisse."
+          },
+          "onTheCouch": "Utilisez l’idée du fil à plomb : imaginez un fil qui passe au niveau de l’oreille, l’épaule, la hanche, le genou et la cheville. Dans le sway back, les hanches sont devant le fil et la poitrine derrière.",
+          "simpler": "Le dos creusé a une courbe profonde avec le bassin basculé vers l’avant. Le dos plat n’a presque pas de courbe. Le sway back a les hanches glissées vers l’avant et la poitrine reculée."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m32-q1-1",
+          "prompt": "De profil, le bassin du client bascule vers l’avant et la courbe lombaire est profonde. De quel type s’agit-il ?",
+          "options": [
+            "Dos plat",
+            "Dos creusé (lordotique)",
+            "Sway back",
+            "Scoliose"
+          ],
+          "explanation": "Une courbe lombaire plus profonde avec le bassin basculé vers l’avant est le type lordotique, ou dos creusé. Le dos plat perd la courbe, le sway back fait glisser le bassin vers l’avant, et la scoliose est une courbe latérale."
+        },
+        {
+          "id": "m32-q1-2",
+          "prompt": "Qu’est-ce qui distingue le sway back du dos creusé ?",
+          "options": [
+            "La colonne se courbe d’un côté",
+            "Le bas du dos est complètement droit et le bassin bascule vers le haut",
+            "Les épaules sont à des hauteurs différentes",
+            "Tout le bassin glisse vers l’avant et le haut du corps recule"
+          ],
+          "explanation": "Dans le sway back, le bassin se déplace vers l’avant d’un seul bloc. Dans le dos creusé, il bascule. Une courbure latérale ou des épaules inégales évoqueraient une scoliose."
+        },
+        {
+          "id": "m32-q1-3",
+          "prompt": "Quels muscles ont tendance à être raccourcis dans la posture de dos creusé ?",
+          "options": [
+            "Les fléchisseurs de hanche",
+            "Les ischio-jambiers",
+            "Les abdominaux",
+            "Le grand fessier"
+          ],
+          "explanation": "Le bassin étant basculé vers l’avant, les fléchisseurs de hanche sont en position raccourcie. Les ischio-jambiers, les abdominaux et le grand fessier ont tendance à être allongés."
+        },
+        {
+          "id": "m32-q1-4",
+          "prompt": "Un client a une courbure lombaire profonde et aucune douleur. Que lui dire au mieux ?",
+          "options": [
+            "Son dos sera bientôt abîmé",
+            "Il doit arrêter tout exercice",
+            "Beaucoup de personnes ont une courbure plus profonde sans symptômes, et n’ont pas besoin de traitement",
+            "Vous pouvez redresser la courbure en une séance"
+          ],
+          "explanation": "La plupart des personnes qui ont une courbure plus profonde n’ont aucun symptôme et n’ont pas besoin de traitement. Effrayer un client au sujet de sa silhouette est blessant et non étayé par les preuves."
+        }
+      ]
+    },
+    {
+      "id": "m32-l2-upper-back",
+      "title": "Arrondi, torsion et croix haute : cyphose, scoliose et syndrome croisé supérieur",
+      "sections": [
+        {
+          "id": "m32-l2-kyphosis",
+          "heading": "Cyphose : le haut du dos arrondi",
+          "paragraphs": [
+            "Le haut du dos de tout le monde est légèrement arrondi. Une courbe naturelle mesure environ 20 à 45 degrés. La **cyphose** est le nom courant d’une courbe plus grande que cela, qui donne un aspect voûté ou arrondi.",
+            "La **cyphose posturale** est la plus fréquente, et elle apparaît souvent à l’adolescence. La courbe est régulière, et elle peut souvent être redressée lorsqu’on demande à la personne de se tenir droite. La **cyphose de Scheuermann** est différente : la partie avant des vertèbres croît plus lentement que l’arrière, si bien que les os prennent une forme de coin. La cyphose peut aussi suivre une blessure, une arthrite ou une ostéoporose.",
+            "Une courbure sévère peut provoquer une forte douleur dans le dos et une gêne respiratoire. Toute personne qui pense avoir une cyphose doit consulter son médecin généraliste."
+          ],
+          "picture": "Une pile de tranches de pain carrées fait une tour droite. Coupez chaque tranche en coin, et la tour se courbe. C’est le cas de Scheuermann.",
+          "memoryAid": {
+            "title": "Peut-elle se tenir droite ?",
+            "text": "L’arrondi postural change généralement lorsque la personne se tient droite. L’arrondi de structure, non."
+          },
+          "onTheCouch": "Demandez au client de se tenir aussi droit qu’il le peut confortablement. Si la courbe reste fixe, si elle est récente, ou si le client est plus âgé ou a une ostéoporose, gardez une pression légère et suggérez une visite chez le médecin généraliste. Proposez des coussins supplémentaires pour qu’il soit installé confortablement.",
+          "simpler": "La cyphose signifie que le haut du dos est plus arrondi que d’habitude. Le plus souvent, c’est une habitude, et elle peut se corriger en se tenant droit. Parfois, la forme des os a changé, et cela nécessite un médecin généraliste."
+        },
+        {
+          "id": "m32-l2-scoliosis",
+          "heading": "Scoliose : la courbure qui se tord sur le côté",
+          "paragraphs": [
+            "La **scoliose** est une colonne qui se tord et se courbe latéralement. Elle peut survenir à tout âge, mais elle commence le plus souvent entre 10 et 15 ans.",
+            "Repérez des épaules inégales, une épaule ou une hanche qui dépasse, des côtes saillantes d’un seul côté, une inclinaison d’un côté, ou des vêtements qui ne tombent jamais droit. Chez les adultes atteints de scoliose, les douleurs de dos sont plus fréquentes que chez les enfants.",
+            "Elle n’est généralement pas le signe de quelque chose de grave, et les courbures légères n’ont parfois pas besoin de traitement. L’exercice physique général est bénéfique et ne doit pas être évité, sauf si un médecin l’a déconseillé. Il n’est pas prouvé que les exercices du dos améliorent la courbure elle-même : ne promettez donc pas que le massage le fera."
+          ],
+          "picture": "Un manteau sur un cintre de travers. Une épaule est toujours plus basse, et l’ourlet ne tombe jamais à plat.",
+          "memoryAid": {
+            "title": "S comme sur le côté",
+            "text": "La scoliose va de côté, et elle se tord aussi."
+          },
+          "onTheCouch": "Si vous remarquez des signes que personne n’a jamais vérifiés, suggérez calmement un médecin généraliste. Si le client le sait déjà, demandez ce qui est confortable, soutenez les creux avec des coussins, et travaillez les muscles douloureux, pas la courbure.",
+          "simpler": "La scoliose est une colonne qui se courbe et se tord sur le côté. Elle est souvent légère. Le massage peut soulager les muscles douloureux, mais il ne redresse pas la colonne."
+        },
+        {
+          "id": "m32-l2-upper",
+          "heading": "Syndrome croisé supérieur : la silhouette du bureau",
+          "paragraphs": [
+            "Le **syndrome croisé supérieur** décrit trois éléments à la fois : la tête part vers l’avant, les épaules s’arrondissent, et la courbe du haut du dos augmente. La croix vient du tracé d’une ligne à travers les muscles qui ont tendance à être raccourcis, et d’une autre à travers ceux qui ont tendance à être allongés.",
+            "Dans cette silhouette, les pectoraux, les muscles sous-occipitaux, le sterno-cléido-mastoïdien et les scalènes ont tendance à être raccourcis. Les rhomboïdes, le dentelé antérieur, et les trapèzes moyen et inférieur ont tendance à être allongés.",
+            "Voici la partie honnête. Une revue d’exercices correctifs a montré que la posture s’améliorait nettement, mais que la douleur et la fonction ne s’amélioraient pas de façon fiable. Utilisez donc ce schéma pour planifier votre travail, et jugez le résultat à ce que ressent le client et à la façon dont il bouge."
+          ],
+          "picture": "Une tortue qui lit un téléphone : tête avancée, épaules rondes, carapace voûtée.",
+          "memoryAid": {
+            "title": "Devant court, derrière long",
+            "text": "Le devant de la poitrine est court et tendu. Les muscles entre les omoplates sont longs et fatigués."
+          },
+          "onTheCouch": "Travaillez la poitrine et l’arrière du cou, ainsi que la zone douloureuse entre les omoplates. Associez-le à un mouvement que le client apprécie, et revérifiez le mouvement qui compte pour lui.",
+          "simpler": "Le syndrome croisé supérieur est la silhouette du bureau : tête vers l’avant, épaules rondes, haut du dos voûté. La poitrine est souvent raccourcie et le haut du dos souvent étiré."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m32-q2-1",
+          "prompt": "Quel signe suggère une cyphose posturale plutôt qu’une cyphose de structure ?",
+          "options": [
+            "La courbe ne change jamais",
+            "La courbe diminue lorsque la personne se tient droite",
+            "Les vertèbres ont une forme de coin",
+            "La colonne se tord sur le côté"
+          ],
+          "explanation": "La cyphose posturale est régulière et peut souvent être corrigée en se tenant droit. Les vertèbres en forme de coin relèvent de la cyphose de Scheuermann, et une torsion latérale est une scoliose."
+        },
+        {
+          "id": "m32-q2-2",
+          "prompt": "Quelle constatation correspond à une scoliose ?",
+          "options": [
+            "Les deux épaules s’arrondissent également",
+            "Un bas du dos plat",
+            "Les deux pieds tournés vers l’extérieur",
+            "Des côtes ou une épaule qui dépasse d’un seul côté"
+          ],
+          "explanation": "La scoliose est une courbure latérale avec une torsion, si bien qu’un côté paraît différent de l’autre. Un arrondi égal des deux épaules ressemble davantage au syndrome croisé supérieur ou à une cyphose."
+        },
+        {
+          "id": "m32-q2-3",
+          "prompt": "Quels muscles ont tendance à être raccourcis dans le schéma croisé supérieur ?",
+          "options": [
+            "Pectoraux et sous-occipitaux",
+            "Rhomboïdes et trapèze inférieur",
+            "Ischio-jambiers et fessiers",
+            "Dentelé antérieur et trapèze moyen"
+          ],
+          "explanation": "Le devant de la poitrine et la base du crâne ont tendance à se raccourcir. Les rhomboïdes, le dentelé antérieur, et les trapèzes moyen et inférieur ont tendance à être allongés."
+        },
+        {
+          "id": "m32-q2-4",
+          "prompt": "Que disent les preuves sur les exercices correctifs pour le syndrome croisé supérieur ?",
+          "options": [
+            "Ils guérissent à coup sûr les douleurs de cou",
+            "Ils aggravent la posture",
+            "La posture s’améliore, mais la douleur et la fonction ne s’améliorent pas de façon fiable",
+            "Ils n’ont jamais été étudiés"
+          ],
+          "explanation": "La revue a trouvé des changements nets de posture, mais des effets irréguliers sur la douleur et la fonction. C’est pourquoi vous revérifiez ce qui compte pour le client."
+        }
+      ]
+    },
+    {
+      "id": "m32-l3-facets",
+      "title": "Articulations facettaires, vertèbres glissées et mal de dos courant",
+      "sections": [
+        {
+          "id": "m32-l3-facet",
+          "heading": "Douleur des articulations facettaires",
+          "paragraphs": [
+            "Les **articulations zygapophysaires** (facettaires) sont les petites articulations à l’arrière de la colonne. Elles la stabilisent et guident la flexion et la torsion. Leurs extrémités sont recouvertes de cartilage. Lorsqu’il s’use, l’articulation peut devenir douloureuse et raide. On parle d’**arthropathie facettaire**.",
+            "L’indice tient à la direction. La douleur augmente avec l’**extension** (se pencher en arrière) et la **rotation** (se tordre). Elle se situe près de la colonne, peut être sourde ou vive, et est sensible à la pression. Elle peut aussi être ressentie à distance, ce qu’on appelle la douleur référée.",
+            "Elle est plus probable après 45 ans, avec un travail physique, après un ancien traumatisme du dos, ou avec une usure des disques. Dans de rares cas, elle peut comprimer des nerfs ou la moelle épinière, provoquant une faiblesse des bras ou des jambes, ou des troubles de la vessie et de l’intestin. C’est une urgence."
+          ],
+          "picture": "Des tuiles qui se chevauchent sur un toit. Penchez-vous en arrière, et elles s’écrasent les unes contre les autres. Si elles sont usées, elles grincent.",
+          "memoryAid": {
+            "title": "Dos et torsion",
+            "text": "Les articulations facettaires se plaignent quand on se penche en arrière et qu’on se tord."
+          },
+          "onTheCouch": "Si se pencher en arrière et se tordre est la direction douloureuse, évitez les positions qui forcent le bas du dos à se cambrer. Un coussin sous le ventre, allongé sur le ventre, peut aider.",
+          "simpler": "Les articulations facettaires sont de petites articulations à l’arrière de la colonne. Quand elles sont usées, se pencher en arrière et se tordre fait le plus mal."
+        },
+        {
+          "id": "m32-l3-slip",
+          "heading": "Spondylolisthésis : une vertèbre qui glisse vers l’avant",
+          "paragraphs": [
+            "Dans le **spondylolisthésis** (prononcez spon-dy-lo-lis-TÉ-sis), une vertèbre glisse vers l’avant. C’est le plus fréquent au bas du dos. Ce n’est pas la même chose qu’une hernie discale.",
+            "La douleur est souvent pire debout ou en marchant, et elle s’apaise en étant assis ou en se penchant en avant. Elle peut s’étendre aux fesses ou aux cuisses, les ischio-jambiers peuvent être raides, et il peut y avoir un engourdissement ou des fourmillements le long d’une jambe. Certaines personnes n’ont aucun symptôme.",
+            "Chez les jeunes, il peut commencer par une **spondylolyse**, une fracture de fatigue dans un pont osseux fin appelé isthme. Les sports qui cambrent le dos à répétition, comme la gymnastique et l’haltérophilie, rendent cela plus probable."
+          ],
+          "picture": "Un tiroir de commode qui a glissé un peu et ne s’enfonce plus à fleur.",
+          "memoryAid": {
+            "title": "Glisser vers l’avant",
+            "text": "Lyse, c’est la fissure. Listhésis, c’est le glissement."
+          },
+          "onTheCouch": "Un jeune gymnaste qui a mal d’un seul côté du bas du dos en se cambrant doit voir un médecin, pas subir un massage profond. Pour une personne déjà diagnostiquée, évitez de forcer le dos en extension, et suivez les conseils de son kinésithérapeute.",
+          "simpler": "Un os de la colonne a glissé un peu vers l’avant. Se tenir debout et cambrer font souvent mal. S’asseoir ou se pencher en avant soulage souvent. Un bilan sérieux est nécessaire avant tout massage."
+        },
+        {
+          "id": "m32-l3-everyday",
+          "heading": "Mal de dos courant, et quand il ne l’est plus",
+          "paragraphs": [
+            "Le mal de dos est très fréquent et s’améliore en général en quelques semaines. Il n’a souvent aucune cause unique et claire. Le traitement du NHS peut comprendre l’exercice et la **thérapie manuelle**, où une personne formée masse et mobilise les muscles et les articulations.",
+            "Suggérez un médecin généraliste lorsque la douleur ne s’est pas améliorée après quelques semaines, qu’elle est pire la nuit ou après le repos, qu’elle se situe entre les omoplates, qu’elle s’accompagne d’un changement de forme ou d’une perte de poids inexpliquée, ou qu’elle est pire à la toux ou aux éternuements.",
+            "Orientez la personne vers une aide urgente le jour même si elle a de la fièvre ou se sent malade. Appelez le numéro d’urgence de votre pays ou rendez-vous aux urgences pour une faiblesse, des fourmillements ou un engourdissement des deux jambes, une perte de sensibilité autour des organes génitaux ou de l’anus, des troubles nouveaux de la vessie ou de l’intestin, une douleur thoracique, ou une douleur après un accident grave."
+          ],
+          "picture": "Un feu de signalisation. Le vert est une douleur ordinaire qui s’apaise. L’orange est un médecin généraliste. Le rouge concerne les deux jambes, l’anesthésie en selle, la vessie ou l’intestin.",
+          "memoryAid": {
+            "title": "Les deux, en dessous, la vessie",
+            "text": "Les deux jambes, un engourdissement en dessous, et des troubles de la vessie ou de l’intestin : on arrête et on oriente."
+          },
+          "onTheCouch": "Posez les questions sur les signes d’alerte à chaque fois, même avec un client que vous connaissez. Si l’une des réponses est oui, ne massez pas. Expliquez pourquoi, et aidez-le à obtenir des soins.",
+          "simpler": "La plupart des douleurs de dos s’améliorent. Si les deux jambes sont faibles ou engourdies, ou si la vessie, l’intestin ou la zone en selle (périnée) ont changé, c’est une urgence."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m32-q3-1",
+          "prompt": "Quels mouvements aggravent habituellement la douleur des articulations facettaires ?",
+          "options": [
+            "Se pencher en avant en étant assis",
+            "Se pencher en arrière et se tordre",
+            "Rester immobile allongé",
+            "Bouger les chevilles"
+          ],
+          "explanation": "L’extension et la rotation compriment les articulations facettaires. Se pencher en avant soulage généralement leur charge."
+        },
+        {
+          "id": "m32-q3-2",
+          "prompt": "Que s’est-il passé dans le spondylolisthésis ?",
+          "options": [
+            "Un disque a fait saillie entre deux os",
+            "La colonne s’est tordue sur le côté",
+            "Un muscle de la hanche s’est déchiré",
+            "Une vertèbre a glissé vers l’avant"
+          ],
+          "explanation": "Le spondylolisthésis est un glissement vers l’avant d’une vertèbre. Un problème de disque et une scoliose sont des affections différentes."
+        },
+        {
+          "id": "m32-q3-3",
+          "prompt": "Qu’est-ce qui soulage souvent la douleur du spondylolisthésis ?",
+          "options": [
+            "S’asseoir ou se pencher en avant",
+            "Rester debout longtemps",
+            "Cambrer le dos en arrière",
+            "Marcher vite en montée"
+          ],
+          "explanation": "La douleur est souvent pire debout ou en marchant, et soulagée en s’asseyant ou en se penchant en avant."
+        },
+        {
+          "id": "m32-q3-4",
+          "prompt": "Un client souffrant du dos dit que les deux jambes sont faibles et qu’il a du mal à uriner. Que faites-vous ?",
+          "options": [
+            "Un massage lombaire ferme",
+            "Lui donner rendez-vous la semaine prochaine",
+            "Arrêter, et le diriger vers une aide d’urgence",
+            "Étirer les ischio-jambiers"
+          ],
+          "explanation": "Une faiblesse des deux jambes avec des troubles de la vessie peut signifier une pression sur les nerfs à la base de la colonne. C’est une situation d’urgence, avec appel au numéro d’urgence de votre pays ou passage aux urgences."
+        }
+      ]
+    },
+    {
+      "id": "m32-l4-sij-piriformis",
+      "title": "Douleur des fesses : l’articulation sacro-iliaque et le piriforme",
+      "sections": [
+        {
+          "id": "m32-l4-sij",
+          "heading": "L’articulation sacro-iliaque",
+          "paragraphs": [
+            "Les deux **articulations sacro-iliaques** relient la colonne au bassin, là où le sacrum rencontre l’ilion. Ce sont parmi les plus grosses articulations du corps. Lorsqu’une ou les deux s’enflamment, on parle de **sacro-iliite**.",
+            "La douleur se ressent dans le bas du dos et la fesse, et peut s’étendre à la hanche ou à la cuisse. Elle est souvent pire après une longue position assise ou debout, ou lorsqu’on tourne les hanches. Une raideur matinale qui dure plus d’une heure est un indice important.",
+            "L’arthrite est la cause principale, y compris la **spondylarthrite ankylosante**, où cela peut être un signe précoce. Cela peut aussi survenir pendant la grossesse, quand les hormones assouplissent les articulations."
+          ],
+          "picture": "Deux clés de voûte, une de chaque côté, calées là où l’arc du bassin rencontre la colonne.",
+          "memoryAid": {
+            "title": "Une heure au réveil",
+            "text": "Raide quelques minutes, c’est ordinaire. Raide plus d’une heure, c’est une raison de voir un médecin généraliste."
+          },
+          "onTheCouch": "Demandez combien de temps dure la raideur du matin. Un client plus jeune qui a une longue raideur matinale et une douleur des fesses doit voir un médecin généraliste. Travaillez doucement autour des fessiers, et n’essayez jamais de faire craquer l’articulation.",
+          "simpler": "Les articulations sacro-iliaques relient la colonne et le bassin. Quand elles sont douloureuses, on le sent en bas du dos et dans la fesse. Une longue raideur du matin nécessite un médecin généraliste."
+        },
+        {
+          "id": "m32-l4-piri",
+          "heading": "Syndrome du piriforme",
+          "paragraphs": [
+            "Le **piriforme** est un muscle plat et étroit, situé profondément dans la fesse. Le nerf sciatique passe en général juste en dessous. Dans le **syndrome du piriforme**, le muscle comprime le nerf, provoquant des douleurs sourdes, des brûlures, des fourmillements ou un engourdissement dans la fesse et le long de l’arrière de la jambe.",
+            "Cela ressemble beaucoup à une sciatique d’origine lombaire, mais la compression se situe dans la fesse. C’est assez peu fréquent. On pense qu’il n’est responsable que de 0,3 à 6 pour cent des douleurs lombaires. Une position assise prolongée, la montée des escaliers, la marche et la course peuvent le déclencher.",
+            "Aucun test unique ne le prouve. Les médecins le diagnostiquent en écartant les autres causes. Dans le **test FAIR**, la personne est allongée sur le côté sain, la hanche et le genou du dessus pliés à 90 degrés. La hanche est amenée en travers du corps et tournée vers l’intérieur. Une douleur à l’endroit où le nerf croise le piriforme est un résultat positif."
+          ],
+          "picture": "Un tuyau d’arrosage qui passe sous un paillasson. Si quelqu’un se tient sur le paillasson, l’eau peine à passer plus loin.",
+          "memoryAid": {
+            "title": "Compression FAIR",
+            "text": "Le test FAIR : Flexion, Adduction, Rotation interne. Cette position étire le piriforme."
+          },
+          "onTheCouch": "Le traitement peut comprendre le repos, des étirements et du renforcement, et le massage en complément. Travaillez d’abord les fessiers lentement. Si votre pression envoie des fourmillements dans la jambe, éloignez-vous de ce point. Un engourdissement ou une faiblesse qui s’étend nécessite un médecin généraliste.",
+          "simpler": "Un petit muscle profond de la fesse peut comprimer le gros nerf de la jambe. Cela ressemble à une sciatique. C’est assez rare, alors vérifiez d’abord les problèmes de dos."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m32-q4-1",
+          "prompt": "Quel indice dans une douleur sacro-iliaque doit vous faire suggérer un médecin généraliste ?",
+          "options": [
+            "Se sentir mieux après une courte marche",
+            "Une raideur matinale qui dure plus d’une heure",
+            "Une légère gêne après le jardinage",
+            "Une raideur de deux minutes au réveil"
+          ],
+          "explanation": "Une raideur de plus d’une heure oriente vers une cause inflammatoire, comme la spondylarthrite ankylosante, qui nécessite un bilan médical."
+        },
+        {
+          "id": "m32-q4-2",
+          "prompt": "Où le nerf sciatique est-il comprimé dans le syndrome du piriforme ?",
+          "options": [
+            "Dans le cou, par un disque",
+            "Derrière le genou",
+            "À la cheville",
+            "Dans la fesse, par le piriforme"
+          ],
+          "explanation": "Le nerf passe en général sous le piriforme, profondément dans la fesse, et c’est là qu’il est comprimé."
+        },
+        {
+          "id": "m32-q4-3",
+          "prompt": "Que signifient les lettres du test FAIR ?",
+          "options": [
+            "Flexion, adduction, rotation interne",
+            "Avant, en travers, intérieur, arrière",
+            "Flexion, abduction, rotation externe",
+            "Pied, cheville, cambrure, rotation"
+          ],
+          "explanation": "La hanche est fléchie, amenée en travers du corps et tournée vers l’intérieur. Cela allonge le piriforme au-dessus du nerf."
+        },
+        {
+          "id": "m32-q4-4",
+          "prompt": "Votre pression sur la fesse envoie des fourmillements dans la jambe du client. Que faites-vous ?",
+          "options": [
+            "Appuyer plus fort jusqu’à ce que cela cesse",
+            "Lui dire que cela signifie que ça marche",
+            "Vous éloigner de ce point et travailler plus doucement",
+            "Maintenir deux minutes"
+          ],
+          "explanation": "Les fourmillements signifient que vous irritez un nerf. Les symptômes nerveux sont une raison de relâcher la pression, non de la poursuivre."
+        }
+      ]
+    },
+    {
+      "id": "m32-l5-hip-groin",
+      "title": "Élongation de l’aine, hernie, hanche à ressaut et bursite de hanche",
+      "sections": [
+        {
+          "id": "m32-l5-groin",
+          "heading": "Élongations de l’aine et de la hanche",
+          "paragraphs": [
+            "Une **élongation de hanche** est un muscle étiré à l’excès ou déchiré autour de la hanche. Les adducteurs de la face interne de la cuisse, les fléchisseurs de hanche à l’avant et les abdominaux inférieurs sont souvent concernés. La déchirure se situe souvent près de la jonction entre le muscle et son tendon.",
+            "Elle peut survenir brusquement, lors d’un étirement, d’une chute ou d’un choc, ou progressivement par l’usage répété. Une fois lésé, le muscle se blesse plus facilement à nouveau.",
+            "Pendant les deux à trois premiers jours, utilisez le **PRICE** : protection, repos, glace, compression et élévation. Évitez la chaleur, l’alcool et le massage pendant ces premiers jours. Puis reprenez le mouvement dès qu’il peut se faire sans douleur qui l’interrompt."
+          ],
+          "picture": "Une corde neuve qui s’effiloche à l’endroit où elle rejoint le crochet. Le point faible est la jonction.",
+          "memoryAid": {
+            "title": "PRICE avant de masser",
+            "text": "Protection, repos, glace, compression, élévation. Le massage vient plus tard."
+          },
+          "onTheCouch": "Ne massez pas une élongation récente de l’aine. Plus tard, expliquez toujours, obtenez le consentement, drapez correctement et proposez un accompagnant ou une option d’automassage, car c’est une zone intime.",
+          "simpler": "Une élongation de l’aine est un muscle de l’intérieur de la cuisse ou de la hanche tiré. Reposez-le et mettez de la glace pendant quelques jours. Le massage attend la fin de la phase de gonflement précoce."
+        },
+        {
+          "id": "m32-l5-hernias",
+          "heading": "Hernie ou « hernie du sportif » ?",
+          "paragraphs": [
+            "Une **hernie** véritable est une partie d’un organe, comme l’intestin, qui passe à travers un point faible de la paroi musculaire. La **hernie inguinale** apparaît dans l’aine, et la **hernie crurale** en haut de la cuisse, près de l’aine. Il peut y avoir une grosseur qui augmente à la toux et diminue couché, avec une sensation de lourdeur et de tiraillement.",
+            "Toute personne qui pense avoir une hernie doit consulter un médecin généraliste. S’il y a une douleur avec un ventre gonflé, des vomissements, une constipation ou de la fièvre, il faut une aide urgente.",
+            "La **hernie du sportif** n’est pas une vraie hernie. C’est une élongation ou une déchirure des tissus mous du bas-ventre ou de l’aine, due à une torsion ou à un changement de direction brusque. Il n’y a pas de bosse. Elle s’apaise au repos, revient avec le sport, et fait mal lors d’un redressement assis contre résistance. Votre cours l’appelle aussi « hernie du footballeur » ou « aine de Gilmore »."
+          ],
+          "picture": "Une chambre à air de vélo qui gonfle par une fente du pneu est une vraie hernie. Un pneu effiloché sans renflement est une hernie du sportif.",
+          "memoryAid": {
+            "title": "Bosse ou pas de bosse",
+            "text": "Une bosse, c’est une vraie hernie et un médecin généraliste. Pas de bosse mais une douleur de l’aine en torsion peut être une hernie du sportif, à évaluer aussi."
+          },
+          "onTheCouch": "N’appuyez jamais sur une grosseur de l’aine et n’essayez pas de la repousser. Évitez la zone et orientez.",
+          "simpler": "Une vraie hernie, c’est quelque chose d’interne qui ressort par un point faible, et cela fait une bosse. Une hernie du sportif est une déchirure sans bosse. Les deux nécessitent un bilan sérieux."
+        },
+        {
+          "id": "m32-l5-snap",
+          "heading": "Hanche à ressaut",
+          "paragraphs": [
+            "La **hanche à ressaut** est un claquement ou un ressaut ressenti en marchant, en se levant d’une chaise ou en balançant la jambe. Cela se produit lorsqu’un tendon ou un muscle glisse sur une saillie osseuse.",
+            "À l’extérieur, la bandelette ilio-tibiale passe sur le **grand trochanter**. C’est l’endroit le plus fréquent. À l’avant, cela peut être le tendon du droit fémoral ou de l’iliopsoas. À l’arrière, plus rarement, un tendon des ischio-jambiers accroche l’ischion. Les danseurs y sont particulièrement sujets.",
+            "C’est en général indolore et sans gravité, mais cela peut conduire à une bursite. Un accrochage, un blocage ou une douleur profonde dans l’aine peut signifier une déchirure du **labrum**, le bourrelet cartilagineux de la cavité, et cela nécessite un contrôle médical."
+          ],
+          "picture": "Une corde de guitare tirée par-dessus une articulation du doigt : pling.",
+          "memoryAid": {
+            "title": "Dehors, devant, derrière",
+            "text": "La bandelette à l’extérieur, le fléchisseur de hanche à l’avant, les ischio-jambiers à l’arrière."
+          },
+          "onTheCouch": "Demandez au client de vous montrer le claquement, et sentez à plat où il se produit. Travaillez les muscles qui alimentent ce tendon, et non le point osseux.",
+          "simpler": "Un tendon passe par-dessus une bosse osseuse et fait un clic. Si cela ne fait pas mal, c’est en général sans gravité. Si la hanche se bloque ou fait mal en profondeur, orientez."
+        },
+        {
+          "id": "m32-l5-bursa",
+          "heading": "Bursite de hanche",
+          "paragraphs": [
+            "Une **bourse séreuse** est une petite poche de liquide qui permet aux tissus de glisser sur l’os. Dans la **bursite trochantérienne**, c’est celle qui recouvre la saillie osseuse de la hanche qui est douloureuse. Dans la **bursite de l’iliopsoas**, la douleur se situe dans l’aine.",
+            "Le type externe fait mal à la pointe de la hanche et le long de la cuisse externe. Il est pire la nuit, en étant couché sur ce côté, en se levant d’une chaise, et lors des longues marches, des escaliers ou des squats. Il est plus fréquent chez les femmes, et à l’âge mûr ou plus tard.",
+            "Les premières mesures sont de cesser ce qui irrite, de mettre de la glace, et d’attendre. Consultez un médecin généraliste si cela ne s’est pas amélioré après une à deux semaines, si l’articulation ne peut pas être mobilisée, ou s’il y a de la fièvre ou une sensation de chaleur et de frissons."
+          ],
+          "picture": "Un petit ballon d’eau coincé entre une étagère et une porte coulissante. Le presser toute la journée le fait gonfler.",
+          "memoryAid": {
+            "title": "Douleur nocturne du côté",
+            "text": "Mal la nuit sur ce côté ? Pensez à la bourse."
+          },
+          "onTheCouch": "N’appuyez pas sur la bourse douloureuse. Installez le client sur l’autre côté avec un coussin entre les genoux, et travaillez les muscles autour.",
+          "simpler": "Une bourse est un coussin de liquide. À la hanche, elle peut devenir douloureuse, surtout la nuit quand on est couché dessus. Laissez tranquille le coussin douloureux et travaillez autour."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m32-q5-1",
+          "prompt": "Que faut-il éviter pendant les deux à trois premiers jours après une élongation de l’aine ?",
+          "options": [
+            "De la glace enveloppée dans une serviette",
+            "Le massage et la chaleur",
+            "Le repos",
+            "Un bandage de soutien"
+          ],
+          "explanation": "La chaleur, l’alcool et le massage peuvent aggraver le gonflement dans les premiers jours. La glace, le repos et la compression font partie du PRICE."
+        },
+        {
+          "id": "m32-q5-2",
+          "prompt": "Un client a une grosseur à l’aine qui augmente à la toux et diminue lorsqu’il est couché. Que faites-vous ?",
+          "options": [
+            "La repousser",
+            "Utiliser une friction profonde dessus",
+            "Étirer fortement les adducteurs",
+            "Éviter la zone et lui demander de voir un médecin généraliste"
+          ],
+          "explanation": "C’est le tableau habituel d’une hernie. N’appuyez jamais dessus. Un médecin généraliste doit l’évaluer, et des vomissements, un ventre gonflé ou de la fièvre associés sont urgents."
+        },
+        {
+          "id": "m32-q5-3",
+          "prompt": "Quelle structure cause le type de hanche à ressaut le plus fréquent ?",
+          "options": [
+            "La bandelette ilio-tibiale qui passe sur le grand trochanter",
+            "Le tendon patellaire sous la rotule",
+            "Le tendon d’Achille au talon",
+            "Le tendon du biceps à l’épaule"
+          ],
+          "explanation": "La bandelette ilio-tibiale qui glisse sur le grand trochanter, à l’extérieur de la hanche, est la cause la plus fréquente."
+        },
+        {
+          "id": "m32-q5-4",
+          "prompt": "Quel récit correspond le mieux à une bursite trochantérienne ?",
+          "options": [
+            "Des fourmillements dans le pouce et les deux premiers doigts",
+            "Une douleur sous le talon aux premiers pas de la journée",
+            "Une douleur de la pointe de la hanche, pire la nuit en étant couché sur ce côté",
+            "Une grosseur de l’aine à la toux"
+          ],
+          "explanation": "Une douleur à la pointe de la hanche, pire la nuit et en étant couché dessus, correspond à une bourse de la hanche externe irritée."
+        }
+      ]
+    }
+  ]
 }

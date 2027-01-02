@@ -1,3 +1,201 @@
 {
-  "lessons": []
+  "lessons": [
+    {
+      "id": "m8-l1-drains",
+      "title": "Les canalisations d’évacuation du corps",
+      "sections": [
+        {
+          "id": "m8-l1-what",
+          "heading": "La lymphe : le liquide restant",
+          "paragraphs": [
+            "Vous vous souvenez des capillaires du module 7 ? Du liquide s’en échappe vers les espaces entre vos cellules. Chaque jour, environ 20 litres de plasma s’échappent. Les vaisseaux sanguins en réabsorbent environ 17 litres. Les 3 litres restants ont besoin d’un autre chemin de retour.",
+            "C’est le rôle du **système lymphatique** : drainer le liquide des tissus et le renvoyer dans la circulation sanguine. Une fois que ce liquide est entré dans un vaisseau lymphatique, on l’appelle la **lymphe**.",
+            "Le système lymphatique a deux autres rôles. Il est étroitement lié au système immunitaire, et des vaisseaux lymphatiques particuliers de l’intestin, appelés **chylifères**, transportent les graisses alimentaires jusqu’au sang."
+          ],
+          "picture": "Vous épongez après un bain qui a débordé. La bonde (les vaisseaux sanguins) avale la plus grande partie de l’eau, mais 3 litres restent sur le sol. Le système lymphatique est l’équipe de secours, avec serpillières et seaux.",
+          "memoryAid": {
+            "title": "20, 17, 3",
+            "text": "20 litres s’échappent, 17 retournent directement, 3 prennent la voie lymphatique. La lymphe n’est que le liquide des tissus qui a trouvé son chemin dans un vaisseau lymphatique."
+          },
+          "onTheCouch": "Les clients demandent souvent des informations sur le « drainage lymphatique ». Vous pouvez maintenant expliquer ce que le système draine réellement : le liquide restant des tissus.",
+          "simpler": "Du liquide sort du sang vers les tissus chaque jour. La plus grande partie retourne directement dans le sang. Le système lymphatique récupère le reste, environ 3 litres par jour, et le renvoie. Le liquide à l’intérieur des vaisseaux lymphatiques s’appelle la lymphe."
+        },
+        {
+          "id": "m8-l1-no-pump",
+          "heading": "Pas de cœur, alors qui pousse ?",
+          "paragraphs": [
+            "Voici la grande différence avec le sang : la lymphe n’est pas pompée par le cœur. Elle est poussée par les mouvements du corps, notamment la contraction des muscles squelettiques et la respiration.",
+            "Les vaisseaux lymphatiques commencent par de minuscules **capillaires lymphatiques** en cul-de-sac. Leurs parois n’ont qu’une cellule d’épaisseur, avec de petits clapets qui laissent entrer le liquide puis se referment pour l’empêcher de ressortir. Les gros vaisseaux lymphatiques ont des valves à sens unique qui maintiennent la lymphe en direction du cœur."
+          ],
+          "picture": "Un château gonflable sans souffleur. L’air ne circule dedans que lorsque les enfants sautent. La lymphe fonctionne de la même façon : pas de pompe, donc elle avance quand vous bougez.",
+          "memoryAid": {
+            "title": "Pas de pompe, donc on saute",
+            "text": "La lymphe n’a pas de pompe, il faut donc bouger. Les muscles la font avancer, la respiration la fait avancer, et les valves la maintiennent dans un seul sens."
+          },
+          "onTheCouch": "C’est la même idée de presser et sceller que pour les veines du module 7. Les muscles qui se contractent poussent à la fois le sang et la lymphe vers le cœur.",
+          "simpler": "Le cœur ne pompe pas la lymphe. Ce sont les mouvements du corps qui le font : les muscles qui se contractent et la respiration la font avancer. Des valves à sens unique l’empêchent de reculer."
+        },
+        {
+          "id": "m8-l1-ducts",
+          "heading": "Où tout finit",
+          "paragraphs": [
+            "Toute la lymphe se draine dans deux grands conduits, qui se déversent dans de grosses veines du cou, près de l’endroit où se rejoignent les veines **jugulaire** et **sous-clavière**.",
+            "Le **canal lymphatique droit** draine uniquement la partie supérieure droite du corps. Le **canal thoracique** draine tout le reste, et se déverse dans la veine sous-clavière gauche."
+          ],
+          "picture": "Deux évacuations sur un parking. Une petite, dans le coin supérieur droit, ne recueille qu’un coin du parking. Une énorme reprend tout le reste. Les deux se déversent dans la même rivière (le sang), près du cou.",
+          "memoryAid": {
+            "title": "Le droit prend un quart, le thoracique prend le reste",
+            "text": "Le canal lymphatique droit draine le quart supérieur droit du corps : bras droit, côté droit de la tête et de la poitrine. Le canal thoracique draine tout le reste."
+          },
+          "onTheCouch": "Imaginez le trajet la prochaine fois que vous travaillez une jambe de client : la lymphe du pied remonte tout le long du corps jusqu’au canal thoracique, et rejoint le sang à la base du cou.",
+          "simpler": "La lymphe se draine dans deux conduits qui se vident dans des veines du cou. Le canal lymphatique droit draine la partie supérieure droite du corps. Le canal thoracique draine tout le reste."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m8-q1-1",
+          "prompt": "Qu’est-ce que la lymphe ?",
+          "options": [
+            "Du sang sans globules rouges",
+            "Du liquide tissulaire une fois entré dans un vaisseau lymphatique",
+            "Un type de globule blanc",
+            "Du liquide fabriqué par les ganglions lymphatiques"
+          ],
+          "explanation": "Du liquide tissulaire une fois entré dans un vaisseau lymphatique. « Du sang sans globules rouges » semble proche, mais la lymphe commence comme le liquide entre les cellules, et non comme du sang. Ce n’est pas une cellule, et les ganglions filtrent la lymphe au lieu de la fabriquer."
+        },
+        {
+          "id": "m8-q1-2",
+          "prompt": "Qu’est-ce qui fait avancer la lymphe dans les vaisseaux ?",
+          "options": [
+            "Le cœur",
+            "Les ganglions lymphatiques",
+            "Les mouvements du corps, comme la contraction musculaire et la respiration",
+            "La seule gravité"
+          ],
+          "explanation": "Les mouvements du corps : pas de pompe, donc il faut bouger. Le cœur pompe le sang, pas la lymphe. Les ganglions sont des filtres, pas des pompes, et la gravité tirerait la lymphe des jambes dans le mauvais sens."
+        },
+        {
+          "id": "m8-q1-3",
+          "prompt": "À peu près combien de liquide le système lymphatique renvoie-t-il chaque jour dans le sang ?",
+          "options": [
+            "Environ 3 litres",
+            "Environ 17 litres",
+            "Environ 20 litres",
+            "Environ un demi-litre"
+          ],
+          "explanation": "Environ 3 litres. Vingt litres est la quantité totale qui s’échappe, et 17 est la quantité que les vaisseaux sanguins réabsorbent directement. Un demi-litre est bien trop peu."
+        },
+        {
+          "id": "m8-q1-4",
+          "prompt": "Quelle zone le canal lymphatique droit draine-t-il ?",
+          "options": [
+            "Tout le côté droit du corps",
+            "Les deux jambes",
+            "La partie supérieure droite du corps uniquement",
+            "L’intestin"
+          ],
+          "explanation": "Uniquement la partie supérieure droite. Le piège du « tout le côté droit » fait tomber beaucoup de monde, mais la jambe droite se draine dans le canal thoracique, avec les deux jambes et l’intestin."
+        }
+      ]
+    },
+    {
+      "id": "m8-l2-nodes-swelling",
+      "title": "Ganglions, filtres et gonflements",
+      "sections": [
+        {
+          "id": "m8-l2-nodes",
+          "heading": "Les ganglions lymphatiques : les filtres",
+          "paragraphs": [
+            "Avant de retourner dans le sang, la lymphe traverse des **ganglions lymphatiques**, parfois appelés « filtres de la lymphe ». Ils participent à la défense de l’organisme contre les infections.",
+            "On trouve couramment des ganglions lymphatiques près de l’aine, des aisselles, du cou, de la poitrine et de l’abdomen.",
+            "La **rate** est un parent plus imposant, parfois appelé « filtre du sang ». Elle élimine les microbes et les globules rouges usés du sang."
+          ],
+          "picture": "Des contrôles de sécurité d’aéroport le long de l’autoroute lymphatique. Chaque sac de lymphe passe au scanner. Les objets suspects (les germes) sont mis de côté avant d’atteindre le sang.",
+          "memoryAid": {
+            "title": "Cou, aisselles et aine",
+            "text": "Vous trouverez des ganglions au cou, aux aisselles et à l’aine. Les ganglions filtrent la lymphe ; la rate filtre le sang."
+          },
+          "onTheCouch": "Quand un client dit que ses « glandes sont gonflées », il parle de ces ganglions. Vous savez maintenant où ils se trouvent : le cou, les aisselles et l’aine.",
+          "simpler": "Les ganglions lymphatiques filtrent la lymphe et aident à combattre les infections. Beaucoup se trouvent au cou, aux aisselles et à l’aine. La rate fait un travail semblable pour le sang."
+        },
+        {
+          "id": "m8-l2-glands",
+          "heading": "Les glandes gonflées",
+          "paragraphs": [
+            "Quand les gens parlent de « glandes gonflées », ils désignent en général des ganglions lymphatiques gonflés. Ceux-ci gonflent près d’une infection, comme un rhume, une angine ou une infection de l’oreille ou de la gorge, pour aider à la combattre. Ils dégonflent en général d’eux-mêmes en 1 à 2 semaines.",
+            "Le NHS recommande de consulter un médecin généraliste si les ganglions grossissent ou ne diminuent pas au bout d’une semaine, s’ils sont durs ou ne bougent pas quand on appuie dessus, s’ils s’accompagnent de sueurs nocturnes ou d’une forte fièvre, s’ils apparaissent sans aucun autre signe de maladie, ou s’ils se trouvent juste au-dessus ou au-dessous de la clavicule."
+          ],
+          "picture": "Le contrôle de sécurité est si encombré de bagages suspects que la file déborde jusqu’à la porte. C’est une glande gonflée : un ganglion qui travaille en heures supplémentaires.",
+          "memoryAid": {
+            "title": "Durs, grossissants ou fixes ? Faites-le vérifier",
+            "text": "Mou et qui se calme avec un rhume, c’est normal. Dur, qui grossit ou qui reste fixe : chez le médecin généraliste."
+          },
+          "onTheCouch": "Poser un diagnostic sur une grosseur ne vous revient pas. Si un client mentionne une grosseur qui correspond aux signes d’alerte du NHS, ne la touchez pas et conseillez-lui de consulter son médecin généraliste, avec bienveillance et sans l’alarmer.",
+          "simpler": "Les glandes gonflées sont en général des ganglions lymphatiques qui combattent une infection, et elles redescendent en 1 à 2 semaines. Consultez un médecin généraliste si elles continuent de grossir, durent plus d’une semaine, sont dures ou fixes, ou s’accompagnent de sueurs nocturnes ou de fièvre."
+        },
+        {
+          "id": "m8-l2-lymphoedema",
+          "heading": "Lymphœdème",
+          "paragraphs": [
+            "Le **lymphœdème** est une affection de longue durée qui provoque un gonflement des tissus du corps, souvent de tout ou partie d’un membre.",
+            "Le lymphœdème secondaire survient quand le système lymphatique est endommagé ou ne parvient plus à drainer correctement. Les causes comprennent les traitements du cancer, les infections, les blessures, l’inflammation d’un membre ou le manque de mouvement du membre.",
+            "Il n’existe pas de traitement curatif, mais le NHS indique que les symptômes peuvent en général être maîtrisés par des vêtements de compression, de bons soins de la peau, une activité régulière et des techniques de massage spécialisées, souvent proposées par un service spécialisé en lymphœdème."
+          ],
+          "picture": "Une évacuation bouchée sur le parking. Faute d’issue, l’eau stagne et tout le coin est inondé. Dans le lymphœdème, le membre est ce coin inondé.",
+          "memoryAid": {
+            "title": "Œdème veut dire gonflement",
+            "text": "Œdème (prononcez « é-dè-me ») signifie gonflement. Le lymphœdème est un gonflement parce que les canalisations de la lymphe ne suivent plus."
+          },
+          "onTheCouch": "Un client qui a subi l’ablation de ganglions pendant un traitement contre le cancer, ou qui souffre de lymphœdème, a besoin d’une approche spécialisée. Interrogez-le pendant la consultation, et vérifiez avec votre formateur avant de traiter cette zone.",
+          "simpler": "Le lymphœdème est un gonflement de longue durée qui survient lorsque le système lymphatique ne parvient plus à drainer correctement, par exemple après un traitement du cancer. Il demande des soins spécialisés, y compris un massage adapté."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m8-q2-1",
+          "prompt": "Que font les ganglions lymphatiques ?",
+          "options": [
+            "Ils pompent la lymphe vers le cœur",
+            "Ils filtrent la lymphe et aident à combattre les infections",
+            "Ils fabriquent les globules rouges",
+            "Ils absorbent les graisses de l’intestin"
+          ],
+          "explanation": "Ils filtrent la lymphe et aident à combattre les infections : ce sont les contrôles de sécurité de l’aéroport. Rien ne pompe la lymphe, et l’absorption des graisses est le rôle des chylifères. La fabrication des globules rouges n’est pas une fonction des ganglions lymphatiques."
+        },
+        {
+          "id": "m8-q2-2",
+          "prompt": "Quel organe est parfois appelé « filtre du sang » ?",
+          "options": [
+            "La rate",
+            "Un ganglion lymphatique",
+            "Le canal thoracique",
+            "Le cœur"
+          ],
+          "explanation": "La rate. Les ganglions lymphatiques sont les filtres de la lymphe, ce qui est la quasi-réponse tentante. Le canal thoracique est un conduit d’évacuation, pas un filtre, et le cœur est une pompe."
+        },
+        {
+          "id": "m8-q2-3",
+          "prompt": "Un client a une grosseur dure au cou, qui ne bouge pas, présente depuis trois semaines. Que faites-vous ?",
+          "options": [
+            "Vous la massez pour aider à la drainer",
+            "Vous l’ignorez, les glandes gonflent avec les rhumes",
+            "Vous évitez la zone et conseillez une visite chez le médecin généraliste",
+            "Vous appliquez de la chaleur"
+          ],
+          "explanation": "Vous évitez la zone et conseillez une visite chez le médecin généraliste. Le NHS indique que les grosseurs dures et fixes, ou celles qui ne diminuent pas en une semaine, doivent être examinées. Masser, chauffer ou ignorer la grosseur évite le contrôle nécessaire."
+        },
+        {
+          "id": "m8-q2-4",
+          "prompt": "Lequel de ces éléments peut provoquer un lymphœdème secondaire ?",
+          "options": [
+            "Boire trop d’eau",
+            "Un traitement du cancer",
+            "Un massage sportif",
+            "Manger des aliments gras"
+          ],
+          "explanation": "Le traitement du cancer fait partie des causes listées par le NHS, avec les infections, les blessures, l’inflammation et le manque de mouvement. L’eau, le massage et les aliments gras ne figurent pas sur cette liste."
+        }
+      ]
+    }
+  ]
 }

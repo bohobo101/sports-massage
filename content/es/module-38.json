@@ -1,3 +1,186 @@
-{
-  "lessons": []
-}
+{"lessons": [
+{"id": "m38-l1-what-is", "title": "Qué es el masaje y de dónde viene",
+"sections": [
+{"id": "m38-l1-meaning", "heading": "Qué es el masaje",
+"paragraphs": [
+"El **masaje** es trabajar los tejidos blandos del cuerpo con las manos, los antebrazos o los codos. Tejido blando significa piel, músculo, fascia, tendón y ligamento.",
+"La gente lo recibe para aliviar dolor y rigidez, para relajarse, o para prepararse para el deporte y recuperarse de él.",
+"Entre los tipos habituales están el masaje sueco, el de tejido profundo, el deportivo, el de aromaterapia y el tailandés."
+],
+"picture": "Amasar pan. La propia palabra puede venir de términos antiguos que significan tocar o amasar.",
+"memoryAid": {"title": "Presionar, deslizar, amasar, golpear", "text": "Cuatro cosas que las manos hacen al tejido blando."},
+"onTheCouch": "Cuando un cliente nuevo pregunte «¿qué vas a hacer?», puedes decir: «Voy a trabajar tus músculos con las manos, y puedes pararme en cualquier momento».",
+"simpler": "El masaje es frotar y amasar las partes blandas del cuerpo para que alguien se sienta mejor."},
+{"id": "m38-l1-history", "heading": "Una historia rápida",
+"paragraphs": [
+"El masaje aparece en registros muy antiguos de Egipto, China, India, Grecia y Roma. China tenía un departamento oficial de masaje en el año 581 d. C. El médico griego **Galeno** también escribió sobre él.",
+"En Suecia, **Pehr Henrik Ling** (1776 a 1839) enseñaba gimnasia médica. Muchos libros lo llaman el padre del masaje sueco, y puede que tu cuaderno también. Hoy los historiadores dicen que es un error.",
+"El holandés **Johann Georg Mezger** usó los nombres franceses en 1868: effleurage, petrissage, fricción, tapotement y vibración."
+],
+"picture": "Una carrera de relevos. Egipto, China, India, Grecia y Roma llevan cada uno el testigo antes de que llegue a los gimnasios y las clínicas de Europa.",
+"memoryAid": {"title": "Ling hacía gimnasia, Mezger les puso nombre", "text": "Ling: ejercicios. Mezger: los cinco nombres de los pases."},
+"onTheCouch": "Ahora sabes por qué un masaje sueco tiene pases con nombres en francés, algo que los clientes preguntan a menudo.",
+"simpler": "La gente usa el masaje desde hace miles de años. Un holandés llamado Mezger dio a los pases sus nombres en francés."}
+],
+"questions": [
+{"id": "m38-q1-1", "prompt": "¿Quién puso nombres franceses, como effleurage, a los pases básicos?", "options": ["Pehr Henrik Ling", "Johann Georg Mezger", "Galeno", "Hipócrates"], "explanation": "Mezger usó los términos franceses en 1868. Ling es la respuesta errónea habitual porque a menudo se le llama el padre del masaje sueco, pero su trabajo era sobre todo gimnasia."},
+{"id": "m38-q1-2", "prompt": "¿Qué se considera tejido blando?", "options": ["Huesos y dientes", "Solo la piel", "Solo el músculo", "Piel, músculo, fascia, tendón y ligamento"], "explanation": "El masaje actúa sobre varias capas, no solo sobre el músculo. El hueso es tejido duro."},
+{"id": "m38-q1-3", "prompt": "¿Qué país tenía un departamento oficial de masaje en el año 581 d. C.?", "options": ["China", "Suecia", "Inglaterra", "Países Bajos"], "explanation": "Formaba parte de la Oficina de Médicos Imperiales de China. Suecia y los Países Bajos entran en la historia más de mil años después."},
+{"id": "m38-q1-4", "prompt": "¿Qué enseñaba principalmente Ling?", "options": ["Aromaterapia", "Cirugía", "Gimnasia médica", "Acupuntura"], "explanation": "Ling fue pionero de la educación física y la gimnasia en Suecia. Sus métodos incluían algo de frotado y amasado, pero no eran lo que hoy llamamos masaje sueco."}
+]},
+{"id": "m38-l2-types", "title": "Masaje holístico, sueco y deportivo",
+"sections": [
+{"id": "m38-l2-compare", "heading": "Tres estilos uno al lado del otro",
+"paragraphs": [
+"El **masaje holístico** mira a la persona entera: cuerpo, ánimo, sueño y vida diaria. Tu cuaderno lo describe como más lento, con presión de ligera a media, con aceite y una consulta amplia.",
+"El **masaje sueco** es el conjunto clásico de cinco pases, de suaves a vigorosos. Tu cuaderno añade movimientos articulares activos y pasivos, y el talco como medio tradicional.",
+"El **masaje deportivo** tiene un objetivo físico claro. Usa los mismos pases, a menudo más profundos, con valoración, estiramientos y técnicas como la liberación de tejidos blandos.",
+"La mayoría de los tratamientos reales mezclan los tres."
+],
+"picture": "Tres listas de reproducción en un mismo móvil: lenta, clásica y de entrenamiento. El altavoz es el mismo, pero cambia el ambiente.",
+"memoryAid": {"title": "Entero, clásico, objetivo", "text": "El holístico trata a la persona entera. El sueco son los pases clásicos. El deportivo tiene un objetivo."},
+"onTheCouch": "Pregunta: «¿hoy se trata más de relajarte o de arreglar algo?». La respuesta te dice qué estilo manda.",
+"simpler": "El holístico es lento y calmante. El sueco usa los cinco pases clásicos. El masaje deportivo trabaja un problema o un objetivo."},
+{"id": "m38-l2-energy", "heading": "Creencias de las que quizá oigas hablar",
+"paragraphs": [
+"Algunas personas ven el masaje como un trabajo sobre la energía o el espíritu, con ideas como los chakras o los meridianos. Vienen de tradiciones antiguas y son importantes para mucha gente.",
+"No hay ninguna prueba científica que muestre esta energía. Así que trata la creencia con respeto y no la presentes a un cliente como un hecho médico."
+],
+"picture": "Una receta familiar con una historia detrás. Puedes disfrutar de la historia y aun así leer la etiqueta de ingredientes.",
+"memoryAid": {"title": "Respeta la creencia, di las pruebas", "text": "Las dos cosas pueden ocurrir en la misma conversación."},
+"onTheCouch": "Si un cliente te pide que «le limpies la energía», puedes decir: «No puedo prometer eso, pero puedo darte un tratamiento lento y calmante».",
+"simpler": "Algunas personas creen que el masaje mueve energía. Sé amable con ello, pero no digas que está demostrado."}
+],
+"questions": [
+{"id": "m38-q2-1", "prompt": "¿Qué estilo tiene la consulta más amplia sobre la vida y el bienestar del cliente?", "options": ["El sueco", "El holístico", "El deportivo", "Todos los estilos se saltan la consulta"], "explanation": "El masaje holístico mira a la persona entera, así que pregunta por el sueño, el ánimo y el estilo de vida. Aun así, todos los estilos necesitan una consulta, por seguridad."},
+{"id": "m38-q2-2", "prompt": "¿Qué distingue sobre todo al masaje deportivo?", "options": ["Nunca usa aceite", "Siempre duele", "Es solo para deportistas", "Trabaja hacia un objetivo físico claro"], "explanation": "Objetivos como relajar una pantorrilla tensa antes de una carrera guían la sesión. No tiene por qué doler y cualquiera puede recibirlo."},
+{"id": "m38-q2-3", "prompt": "Un cliente cree que el masaje desbloquea la energía. ¿Cuál es una buena respuesta?", "options": ["Respetar su opinión y describir lo que el masaje puede hacer razonablemente", "Tomarlo a risa", "Prometer desbloquearla por un suplemento", "Decir que está demostrado médicamente"], "explanation": "Puedes ser respetuoso y honesto a la vez. Prometerlo o decir que está demostrado engañaría, y burlarte de un cliente rompe la confianza."},
+{"id": "m38-q2-4", "prompt": "¿Qué lista contiene los cinco pases clásicos suecos?", "options": ["Effleurage, estiramientos, ventosaterapia, punción, hielo", "Amasado, vendaje, calor, fricción, ultrasonidos", "Effleurage, petrissage, fricción, tapotement, vibración", "Caricias, meridianos, chakras, reiki, aceite"], "explanation": "Son los cinco que nombró Mezger. Las otras listas mezclan herramientas y terapias distintas."}
+]},
+{"id": "m38-l3-scope", "title": "Lo que puedes decir y cómo trabajar con otros",
+"sections": [
+{"id": "m38-l3-scope-line", "heading": "La línea que no cruzas",
+"paragraphs": [
+"Puedes valorar el movimiento, tratar tejido blando y dar consejos generales. No **diagnosticas** enfermedades y nunca afirmas que las tratas, las sanas o las curas.",
+"Piensa en lo que encuentras como una **idea de trabajo**: «parece que podría ser una distensión de pantorrilla, así que me gustaría que la revise un fisio o un médico de cabecera».",
+"El cáncer es el caso más claro. No hay pruebas científicas de que el masaje pueda tratarlo, aunque un masaje suave puede ayudar a alguien a sentirse más tranquilo."
+],
+"picture": "Un detector de humo. Nota algo y hace ruido, pero no apaga el fuego.",
+"memoryAid": {"title": "Observa, describe, orienta", "text": "Esos son tus tres trabajos. Poner nombre a la enfermedad es cosa de otros."},
+"onTheCouch": "Cambia «tienes ciática» por «tus síntomas deben revisarlos un médico de cabecera o un fisio, y esto es lo que he notado».",
+"simpler": "Di lo que notas. No le digas a la gente qué enfermedad tiene y nunca digas que puedes curarla."},
+{"id": "m38-l3-others", "heading": "Trabajar junto a otras ayudas",
+"paragraphs": [
+"El masaje va al lado de otros cuidados. No los sustituye. Tu cuaderno agrupa las opciones en atención médica, terapias físicas como la fisioterapia, terapias habladas y otras terapias complementarias.",
+"A quién derivar: médico de cabecera o la línea local de consejo sanitario para los síntomas, fisioterapeuta para las lesiones, dietista para la alimentación, entrenador personal para la forma física, psicólogo o consejero para el malestar emocional.",
+"No le digas nunca a un cliente que deje un medicamento o que falte a una cita. No dejes que el masaje retrase una visita al médico.",
+"Pide permiso al cliente antes de contactar con nadie más sobre él."
+],
+"picture": "Un equipo de fútbol. Eres un buen centrocampista y pasas el balón.",
+"memoryAid": {"title": "Pasa, no sustituyas", "text": "Tu tratamiento es un jugador del equipo."},
+"onTheCouch": "Ten una lista corta de personas de la zona en quienes confíes, con sus teléfonos, para que una derivación lleve diez segundos.",
+"simpler": "El masaje funciona mejor junto a otras ayudas. Si no te toca a ti resolver el problema, envía a la persona a alguien que sí pueda."}
+],
+"questions": [
+{"id": "m38-q3-1", "prompt": "¿Qué frase se mantiene dentro de tu ámbito?", "options": ["Tienes un coágulo", "He notado que esta pantorrilla está hinchada, así que por favor haz que la revisen hoy", "Puedo curar esa hinchazón", "Deja de tomar tus pastillas"], "explanation": "La frase segura describe lo que viste y orienta hacia la ayuda. Las otras diagnostican, prometen una cura o interfieren con el tratamiento médico."},
+{"id": "m38-q3-2", "prompt": "Un cliente con cáncer pregunta si el masaje lo tratará. ¿Qué es cierto?", "options": ["Sí, si es lo bastante profundo", "El masaje siempre extiende el cáncer", "No se debe mencionar nunca el masaje", "No hay pruebas científicas de que trate el cáncer, pero un masaje suave puede ayudarle a relajarse"], "explanation": "Cancer Research UK dice que el masaje no trata el cáncer y que ningún estudio ha demostrado que lo extienda. Hay que evitar el masaje muy profundo y consultar a su equipo médico."},
+{"id": "m38-q3-3", "prompt": "Un cliente quiere ayuda con su dieta para un maratón. ¿Qué es lo mejor?", "options": ["Sugerir un dietista", "Escribirle un plan de comidas completo", "Decirle que deje de comer carbohidratos", "Decir que la comida no tiene nada que ver con el deporte"], "explanation": "La nutrición detallada queda fuera de una titulación de masaje. Derivar es una buena práctica, y normalmente vuelven a ti para el masaje."},
+{"id": "m38-q3-4", "prompt": "¿Qué debes tener antes de hablar con el médico de cabecera de un cliente sobre él?", "options": ["Una copia de su pasaporte", "Nada, porque todo es atención sanitaria", "El permiso del cliente", "Una referencia policial"], "explanation": "Los datos de salud son privados. Primero preguntas, compartes solo lo necesario y anotas que dio su consentimiento."}
+]},
+{"id": "m38-l4-profession", "title": "Organismos profesionales, normas y cómo te presentas",
+"sections": [
+{"id": "m38-l4-bodies", "heading": "Quién fija las normas",
+"paragraphs": [
+"El masaje no está regulado por ley en todo el Reino Unido como lo está la fisioterapia. Inscribirse en un registro o asociación es una elección, y muestra a los clientes que cumples un estándar.",
+"El **CNHC**, Complementary and Natural Healthcare Council (Consejo de Salud Complementaria y Natural), mantiene un registro voluntario de profesionales y tiene un código de conducta.",
+"Las **asociaciones** apoyan a sus miembros con seguros, formación y asesoramiento. Tu cuaderno nombra la **FHT** (Federation of Holistic Therapists), la **SMA** (Sports Massage Association) y el **GCMT**, el consejo de las terapias de tejidos blandos.",
+"Algunos ayuntamientos piden además una licencia. En Haringey, por ejemplo, el negocio necesita licencia y cada terapeuta debe registrarse. Consulta con tu propio ayuntamiento."
+],
+"picture": "Un carné de conducir y un servicio de asistencia en carretera. El registro dice que cumples un estándar y la asociación te ayuda cuando tienes una avería.",
+"memoryAid": {"title": "El registro acredita, la asociación ayuda", "text": "Uno es una lista que el público puede consultar, la otra es un club para ti."},
+"onTheCouch": "Pon los datos de tu registro y de tu seguro en tu web. Responden a la primera pregunta de un cliente nervioso.",
+"simpler": "Puedes inscribirte en un registro que muestra que tienes una formación adecuada. Las asociaciones de terapeutas dan consejo y seguro. Algunos ayuntamientos exigen una licencia."},
+{"id": "m38-l4-present", "heading": "Cómo te ves y cómo actúas",
+"paragraphs": [
+"Los clientes deciden si confían en ti antes de que los toques.",
+"**Manos y uñas**: cortas, limpias, sin esmalte ni uñas postizas. La guía de infecciones del NHS dice lo mismo, porque los productos para uñas retienen gérmenes.",
+"**Ropa**: uniforme o casaca limpios, zapatos planos y cerrados y el pelo recogido. Quítate el reloj y los anillos, salvo una alianza lisa.",
+"**Trato**: sé puntual, educado, sobrio, tranquilo y discreto. No salgas con clientes ni cotillees sobre ellos.",
+"Un estudio con masajistas con experiencia encontró cuatro cosas detrás del éxito: buena relación con los clientes, sentido para el negocio, formación continua y una red sólida."
+],
+"picture": "Subir a un avión. Te sientes más seguro cuando el piloto tiene un aspecto cuidado y tranquilo, antes de que el avión se haya movido.",
+"memoryAid": {"title": "Uñas, nada que cuelgue, identificación", "text": "Tres comprobaciones rápidas antes de que entre un cliente."},
+"onTheCouch": "Mírate diez segundos en el espejo antes de cada cliente: uñas, pelo, casaca, aliento.",
+"simpler": "Ve limpio y ordenado, lleva las uñas cortas, quítate las joyas y llega puntual. La gente confía más en ti."}
+],
+"questions": [
+{"id": "m38-q4-1", "prompt": "¿Qué demuestra estar en un registro voluntario como el CNHC?", "options": ["Que eres médico", "Que cumples un estándar fijado y aceptas seguir un código", "Que puedes recetar medicamentos", "Que la ley obliga a todos los terapeutas a inscribirse"], "explanation": "Inscribirse es una elección, que es lo que significa voluntario. Dice al público que has cumplido un estándar y te has adherido a un código de conducta."},
+{"id": "m38-q4-2", "prompt": "¿Por qué las uñas deben estar cortas y sin esmalte?", "options": ["El esmalte debilita tu agarre", "El aceite disuelve las uñas cortas", "Solo es cuestión de moda", "Los productos para uñas y las uñas largas pueden retener gérmenes, y las uñas largas arañan"], "explanation": "La guía de infecciones pide uñas limpias y cortas, sin uñas artificiales ni productos. Además protege la piel del cliente."},
+{"id": "m38-q4-3", "prompt": "¿Dónde averiguas si necesitas una licencia de masaje?", "options": ["En tu ayuntamiento", "En Correos", "En tu compañía de energía", "Con el médico de cabecera del cliente"], "explanation": "Las normas cambian de un sitio a otro. En algunos distritos de Londres tanto el negocio como el terapeuta necesitan aprobación, así que pregunta al ayuntamiento donde vayas a trabajar."},
+{"id": "m38-q4-4", "prompt": "En el estudio con terapeutas con experiencia, ¿cuál era una de las cuatro cosas detrás del éxito?", "options": ["La camilla más cara", "Trabajar a solas sin contacto con otros", "Buena relación con los clientes", "Usar la presión más profunda"], "explanation": "Las cuatro eran la relación con los clientes, el sentido para el negocio, la formación y las redes de contactos. Trabajar aislado sería lo contrario de crear una red."}
+]},
+{"id": "m38-l5-self-care", "title": "Cuidar tu propio cuerpo",
+"sections": [
+{"id": "m38-l5-stance", "heading": "Colócate bien, trabaja más años",
+"paragraphs": [
+"La mayoría de los masajistas refieren molestias por el trabajo en algún momento. Los puntos problemáticos habituales en el trabajo manual son la zona lumbar, los pulgares, el cuello y los hombros. Los buenos hábitos te protegen.",
+"**Postura de zancada**: un pie delante, otro detrás, mirando a lo largo del cliente. Úsala para los pases largos y balancea tu peso del pie de atrás al de delante.",
+"**Postura lateral**: pies separados, mirando de través al cliente. Úsala para los pases cortos como el amasado y la percusión.",
+"Mantén la espalda larga y deja que tu peso haga la presión. Mueve los pies en lugar de inclinarte. No te estires hasta el lado opuesto: rodea la camilla.",
+"Protege los dedos y los pulgares apoyando una mano sobre la otra y usa el antebrazo para el trabajo profundo."
+],
+"picture": "Empujar un coche averiado. No usarías los pulgares. Te apoyas y empujas con las piernas.",
+"memoryAid": {"title": "Los pies primero, los pulgares al final", "text": "Mueve los pies, usa tu peso, cuida los pulgares."},
+"onTheCouch": "Graba de lado dos minutos de tu próximo masaje de práctica. Busca una espalda redondeada y pulgares bloqueados.",
+"simpler": "Adelanta un pie para los pases largos. Ponte de lado para los cortos. Usa el peso del cuerpo y rodea la camilla. No fuerces los pulgares."},
+{"id": "m38-l5-energy", "heading": "Descansa, muévete, respira",
+"paragraphs": [
+"Deja tiempo entre clientes, más después de una sesión dura. La investigación en ergonomía relaciona las pausas y una vida activa con una carrera más larga.",
+"El NHS sugiere al menos 150 minutos de actividad moderada a la semana, y trabajo de fuerza dos días. El masaje no sustituye eso.",
+"Antes de cada cliente, dedica unos minutos a centrarte. Tu cuaderno sugiere unos diez. Prueba a inspirar suavemente contando hasta cinco como máximo y a espirar contando lo mismo, durante unos minutos.",
+"Tu estado de ánimo viaja por tus manos. Si estás enfermo, cancela.",
+"Recibe masajes con regularidad. Te ayuda, y aprendes de las manos de otras personas."
+],
+"picture": "La norma de la mascarilla de oxígeno en un avión. Ponte primero la tuya.",
+"memoryAid": {"title": "Pausa, pesas, pulmones", "text": "Tres pes para una carrera larga."},
+"onTheCouch": "Bloquea ahora en tu agenda diez minutos entre clientes, antes de que los clientes los llenen.",
+"simpler": "Haz descansos, mantente en forma, respira despacio antes de cada cliente y recibe masajes tú también."}
+],
+"questions": [
+{"id": "m38-q5-1", "prompt": "¿Qué postura conviene para los pases largos por la espalda?", "options": ["Pies juntos, doblándote por la cintura", "Un pie delante del otro, mirando a lo largo del cliente", "De rodillas en la camilla", "De puntillas"], "explanation": "La postura de zancada te permite balancearte hacia delante y usar el peso del cuerpo. Doblarte por la cintura carga la zona lumbar en cada pase."},
+{"id": "m38-q5-2", "prompt": "Tienes que trabajar el lado opuesto de la espalda del cliente. ¿Qué es lo mejor?", "options": ["Inclinarte por encima", "Estirar los brazos todo lo que den", "Saltarte ese lado", "Rodear la camilla hasta ese lado"], "explanation": "Estirarte hasta el otro lado te obliga a doblarte y girar, lo que fuerza la espalda. La investigación en ergonomía dice que lo evites."},
+{"id": "m38-q5-3", "prompt": "¿Cómo haces presión profunda sin dañarte las manos?", "options": ["Apoyando el peso del cuerpo a través de una mano reforzada o del antebrazo", "Empujando más fuerte con un pulgar", "Bloqueando los codos y clavando", "Apretando más rápido"], "explanation": "La presión debe venir de tu peso. Empujar una y otra vez con un solo pulgar es una forma habitual de lesionarse entre terapeutas."},
+{"id": "m38-q5-4", "prompt": "¿Qué sugiere la investigación en ergonomía tras una sesión físicamente dura?", "options": ["Seguir sin parar para no enfriarte", "Trabajar solo con la mano más débil", "Dejar una pausa más larga antes del siguiente cliente", "Subir la camilla todo lo posible"], "explanation": "Más tiempo de recuperación deja que cuerpo y mente se asienten. Seguir sin parar acumula fatiga, que se relaciona con las lesiones."}
+]},
+{"id": "m38-l6-lone-work", "title": "Trabajar a solas y mantenerte a salvo",
+"sections": [
+{"id": "m38-l6-risks", "heading": "Cuando no hay nadie más",
+"paragraphs": [
+"Eres una persona que **trabaja a solas** si trabajas sin nadie cerca. Las visitas a domicilio, una sala de tratamiento en casa y las consultas a última hora cuentan.",
+"Trabajar a solas es legal y frecuente. Los riesgos son los mismos que para cualquiera, pero no hay nadie que ayude si algo va mal.",
+"La guía del HSE (la autoridad británica de salud y seguridad) pide pensar en la violencia, en una enfermedad o un accidente y en el efecto sobre el bienestar mental."
+],
+"picture": "Recorrer a solas un sendero de montaña. Está bien, siempre que alguien conozca tu ruta y cuándo debes volver.",
+"memoryAid": {"title": "Quién, dónde, cuándo vuelves", "text": "Alguien debería saber siempre estas tres cosas."},
+"onTheCouch": "Envía a un amigo la dirección y la hora de fin antes de una visita a domicilio, y acordad qué hará si no le escribes después.",
+"simpler": "Trabajar a solas está bien si alguien sabe dónde estás y cuándo vas a terminar."},
+{"id": "m38-l6-plan", "heading": "Un plan sencillo para trabajar a solas",
+"paragraphs": [
+"Antes: apunta el nombre completo, el teléfono y la dirección del cliente. Habla por teléfono con los clientes nuevos. Escribe en tu anuncio que el masaje es profesional y no sexual, si crees que te hace falta.",
+"Durante: ten el móvil cargado y a mano, y conoce la salida. Siéntate más cerca de la puerta que el cliente.",
+"Después: avisa a tu contacto de confianza. Hay aplicaciones que lo hacen por ti.",
+"Puedes terminar cualquier sesión. Si alguien se comporta de forma sexual o amenazante, para, sal de la sala y, si corres peligro, llama al número de emergencias de tu zona o de tu país. Anótalo y denúncialo.",
+"Si la presencia de un acompañante haría que cualquiera de los dos se sintiera más seguro, ofrécelo."
+],
+"picture": "Un buceador con un compañero en el barco. El compañero cuenta los minutos.",
+"memoryAid": {"title": "Datos, salida, aviso", "text": "Antes, durante y después."},
+"onTheCouch": "Practica tu frase en voz alta: «Voy a terminar la sesión ahora. Por favor, vístete. Estaré fuera».",
+"simpler": "Consigue primero los datos del cliente, ten el móvil cerca, conoce la salida y avisa a alguien cuando termines. Puedes parar en cualquier momento."}
+],
+"questions": [
+{"id": "m38-q6-1", "prompt": "¿Cuál de estas situaciones significa que trabajas a solas?", "options": ["Trabajar junto a otro terapeuta en una clínica", "Atender a un cliente en su casa sin ningún compañero", "Dar clase en un aula llena", "Compartir un mostrador de recepción"], "explanation": "Quien trabaja a solas no tiene a nadie cerca para ayudar. Que esté el cliente no cuenta como apoyo."},
+{"id": "m38-q6-2", "prompt": "¿Cuál es el paso más útil antes de una visita a domicilio a un cliente nuevo?", "options": ["Apagar el móvil para no molestar", "Dejar las llaves del coche en casa", "Aceptar quedarte todo el tiempo que quiera", "Decirle a alguien la dirección y cuándo terminarás"], "explanation": "Si algo va mal, alguien lo notará y sabrá dónde estás. El móvil debe estar encendido y a mano."},
+{"id": "m38-q6-3", "prompt": "Un cliente hace un comentario sexual y no para. ¿Qué haces?", "options": ["Terminar la sesión y salir de la sala", "Seguir en silencio para no incomodar", "Trabajar más rápido para acabar", "Reírte y cambiar de tema cada vez"], "explanation": "Puedes terminar cualquier sesión en cualquier momento, por tu seguridad. Después anótalo y denúncialo, y llama al número de emergencias de tu zona o de tu país si corres peligro."},
+{"id": "m38-q6-4", "prompt": "¿Cuál es el principal peligro añadido de trabajar a solas?", "options": ["Trabajar a solas va contra la ley", "Los clientes siempre se quejan más", "No hay nadie que ayude si algo va mal", "Los aceites se vuelven más peligrosos"], "explanation": "Es legal y los peligros son los habituales. La diferencia es que la ayuda está más lejos, así que lo planificas."}
+]}
+]}

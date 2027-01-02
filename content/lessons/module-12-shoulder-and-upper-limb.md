@@ -106,7 +106,7 @@ The shoulder joint proper is the **glenohumeral joint**: the ball-shaped head of
 
 That freedom costs stability. The socket is shallow, deepened a little by a lip of fibrocartilage called the **glenoid labrum**. The main support comes from the muscles crossing the joint, not from bone or ligaments.
 
-Most shoulder dislocations happen downwards (inferiorly). Two **bursae**, the subacromial and subscapular bursae, help prevent friction.
+Most shoulder dislocations happen forwards (anteriorly). Two **bursae**, the subacromial and subscapular bursae, help prevent friction.
 
 **Picture this.** A golf ball sitting on a tee. It can roll in any direction, which is brilliant for movement, but it would fall off in a breeze. The labrum is a little rubber ring round the tee, and the rotator cuff is a hand cupped round the ball holding it on.
 
@@ -166,7 +166,7 @@ Bigger muscles do the heavy lifting: the **deltoid** is the main abductor of the
 4. In which direction do most shoulder dislocations happen?
 
    - A. Upwards
-   - B. Downwards (inferiorly) (right answer)
+   - B. Forwards (anteriorly) (right answer)
    - C. Backwards
    - D. They never dislocate
 

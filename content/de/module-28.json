@@ -1,3 +1,268 @@
 {
-  "lessons": []
+  "lessons": [
+    {
+      "id": "m28-l1-principles",
+      "title": "Korrekturübungen: die Grundsätze",
+      "sections": [
+        {
+          "id": "m28-l1-what",
+          "heading": "Wozu eine Korrekturübung dient",
+          "paragraphs": [
+            "Eine **Korrekturübung** ist eine einfache, geplante Bewegung, die die Klientin zwischen den Sitzungen macht, um die Behandlung zu unterstützen. Kräftigen hilft, ein Gelenk zu stützen, und Dehnen hilft, seinen Bewegungsumfang zu erhalten.",
+            "Sie ist kein Training. Sie fängt klein an, nutzt Bewegungen, die die Klientin bewältigen kann, und steigert sich langsam. Du wählst sie anhand dessen aus, was du bei der Untersuchung in den Modulen 18 und 23 gefunden hast."
+          ],
+          "picture": "Eine Pflanze wenig und oft gießen. Ein großer Eimer am Sonntag tut nicht dasselbe.",
+          "memoryAid": {
+            "title": "Klein, geplant, angenehm",
+            "text": "Fang klein an, plane jeden Schritt und halte es schmerzfrei."
+          },
+          "onTheCouch": "Bitte die Klientin, dir die Übung zu zeigen, bevor sie nach Hause geht. Prüfe die Ausführung und notiere, wie viele Wiederholungen und wie oft.",
+          "simpler": "Eine Korrekturübung ist eine kleine, geplante Bewegung, die die Klientin zwischen den Sitzungen macht. Sie hilft, Bewegung und Kraft zurückzugewinnen. Sie fängt klein an und wächst langsam."
+        },
+        {
+          "id": "m28-l1-rules",
+          "heading": "Drei Regeln vor jeder Verordnung",
+          "paragraphs": [
+            "Beginne mit dem **Sicherheitscheck**: Gib keine Übung, wenn ein Warnzeichen aus früheren Modulen vorliegt. Dann **aufwärmen**, mit fünf bis zehn Minuten leichter Bewegung wie Gehen. Dann **zeigen und zuschauen**: Die Klientin macht es mit dir, und du prüfst es beim nächsten Mal erneut.",
+            "Übungen sollen nicht wehtun. Halte die Liste kurz. In einer kleinen Studie mit Erwachsenen über 65 führten Personen mit zwei Übungen diese besser aus als Personen mit acht. Schreib die Sätze, die Wiederholungen, wie oft und wo die Klientin es spüren soll, auf."
+          ],
+          "picture": "Eine Einkaufsliste. Bei zwei Dingen merkst du dir beide. Bei acht kommst du ohne Milch nach Hause.",
+          "memoryAid": {
+            "title": "Sicher, warm, zeigen",
+            "text": "Prüfe, ob es sicher ist, wärme auf, zeige die Übung und schau zu."
+          },
+          "onTheCouch": "Sie soll dir die Übung vor dem Gehen erklären. Gelingt ihr das, schafft sie es auch zu Hause.",
+          "simpler": "Prüfe, ob es sicher ist, wärme auf und schau der Klientin zu. Gib nur wenige Übungen und schreib sie auf. Übungen sollen nicht wehtun."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m28-q1-1",
+          "prompt": "Wozu dient eine Korrekturübung?",
+          "options": ["Um das härteste Training aufzubauen", "Um die Behandlung zu unterstützen, indem Bewegung und Kraft wiederhergestellt werden", "Um die Behandlung ganz zu ersetzen", "Um zu testen, wie viel Schmerz die Klientin aushält"],
+          "answer": 1,
+          "explanation": "Sie unterstützt die Behandlung, indem sie Bewegung und Kraft wiederherstellt. Sie ist kein hartes Training, ersetzt die Behandlung nicht und ist kein Schmerztest."
+        },
+        {
+          "id": "m28-q1-2",
+          "prompt": "Was sollte vor den eigentlichen Übungen kommen?",
+          "options": ["Schwere Belastung", "Fünf bis zehn Minuten leichte Bewegung zum Aufwärmen", "Maximale Wiederholungen", "Langes statisches Halten, bis es wehtut"],
+          "answer": 1,
+          "explanation": "Wärme mit etwas Leichtem wie Gehen auf. Schwere Belastung und maximale Wiederholungen sind kein Ausgangspunkt, und Übungen sollen nicht wehtun."
+        },
+        {
+          "id": "m28-q1-3",
+          "prompt": "Wer führte in einer kleinen Studie mit Erwachsenen über 65 die Übungen am besten aus?",
+          "options": ["Personen mit zwei Übungen", "Personen mit acht Übungen", "Personen ohne Übungen", "Zwischen den Gruppen gab es keinen Unterschied"],
+          "answer": 0,
+          "explanation": "Personen mit zwei Übungen führten sie besser aus als die mit acht. Mehr mag gründlicher wirken, aber eine kurze Liste lässt sich leichter gut ausführen."
+        },
+        {
+          "id": "m28-q1-4",
+          "prompt": "Die Klientin sagt, die Übung tut weh. Was tust du?",
+          "options": ["Ihr sagen, sie soll sich durchbeißen", "Aufhören und sie leichter machen oder ändern", "Die Wiederholungen verdoppeln", "Es ignorieren, weil Schmerz zeigt, dass es wirkt"],
+          "answer": 1,
+          "explanation": "Diese Übungen sollen nicht wehtun, also hör auf und passe sie an. „Ohne Schmerz kein Gewinn“ ist eine verlockende Idee, gilt hier aber nicht."
+        }
+      ]
+    },
+    {
+      "id": "m28-l2-spine-hip",
+      "title": "Korrekturübungen für Wirbelsäule und Hüfte",
+      "sections": [
+        {
+          "id": "m28-l2-spine",
+          "heading": "Wirbelsäule: wähle etwas, das die Klientin auch macht",
+          "paragraphs": [
+            "**Bird Dog** und **Unterarmstütz** (Plank) sind zwei häufige Wahlen. Bird Dog, im Vierfüßlerstand mit ausgestrecktem Gegenarm und Gegenbein, trainiert die Rückenstrecker und die Gesäßmuskeln. Der Unterarmstütz trainiert auch die Bauchmuskeln. Modul 22 hat mehr zum Unterarmstütz.",
+            "Du hörst vielleicht, dass alle mit Rückenschmerzen spezielle Rumpfübungen brauchen. Eine Cochrane-Übersicht ergab, dass sie etwa so gut sind wie andere Arten von Übungen, also wähle, was die Klientin mag, sicher ausführen kann und beibehält. Hör auf, wenn der Schmerz ausstrahlt oder neue Beschwerden auftreten."
+          ],
+          "picture": "Ein Vorstehhund, der auf einen Vogel zeigt: eine Pfote nach vorn, das gegenüberliegende Hinterbein nach hinten gestreckt, vollkommen still.",
+          "memoryAid": {
+            "title": "Die beste Übung ist die, die gemacht wird",
+            "text": "Keine Übungsart ist bei lang anhaltenden Rückenschmerzen klar besser, also wähle eine, die gemacht wird."
+          },
+          "onTheCouch": "Beginne mit ein paar Sekunden im Bird Dog und achte auf Wackeln oder einen durchhängenden Rücken. Mach es leichter, indem nur das Bein bewegt wird.",
+          "simpler": "Bird Dog und Unterarmstütz trainieren beide Rücken und Rumpf. Keine Übungsart ist bei Rückenschmerzen klar die beste, also wähle eine, die die Klientin mag und weiter macht."
+        },
+        {
+          "id": "m28-l2-hip",
+          "heading": "Hüfte: die Seite kräftigen, die Vorderseite sanft dehnen",
+          "paragraphs": [
+            "Die **Hüftabduktion**, also das Bein zur Seite heben, trainiert den mittleren Gesäßmuskel und die anderen Muskeln an der Außenseite der Hüfte. Die Klientin kann sie in Seitenlage machen. Füge ein kleines Gewicht erst hinzu, wenn es leicht wird.",
+            "Fühlt sich die Hüftvorderseite verspannt an, füge eine kurze, sanfte Dehnung der Hüftbeuger hinzu. In einer Übersicht über Studien verringerten Dehnungen von 30 bis 90 Sekunden die Leistung nicht, sehr lange dagegen ganz leicht. Halte bei beiden Übungen das Becken ruhig."
+          ],
+          "picture": "Eine Zugbrücke, die sich langsam hebt und langsam senkt, während die Burg still steht.",
+          "memoryAid": {
+            "title": "Brücke heben, Burg stillhalten",
+            "text": "Das Bein bewegt sich, und das Becken bleibt an seinem Platz."
+          },
+          "onTheCouch": "Leg die Hand der Klientin auf ihren eigenen Hüftknochen, damit sie spürt, ob das Becken kippt. Wenn ja, mach die Hebung kleiner.",
+          "simpler": "Hebe das Bein zur Seite, um die Außenseite der Hüfte zu kräftigen. Dehne die Vorderseite der Hüfte sanft und kurz. Halte das Becken ruhig."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m28-q2-1",
+          "prompt": "Welche Übungsart ist bei lang anhaltenden Kreuzschmerzen klar die beste?",
+          "options": ["Übungen zur Rumpfstabilität", "Keine ist klar besser, also wähle, was zur Klientin passt", "Schweres Heben", "Bettruhe"],
+          "answer": 1,
+          "explanation": "Eine Cochrane-Übersicht ergab, dass Rumpfübungen ähnliche Ergebnisse bringen wie andere Übungen. Sie sind eine gute Wahl, aber nichts Besonderes, und Bettruhe wird nicht empfohlen."
+        },
+        {
+          "id": "m28-q2-2",
+          "prompt": "Auf welchen Muskel zielt die Kräftigung der Hüftseite meist?",
+          "options": ["Mittlerer Gesäßmuskel", "Platysma", "Musculus masseter", "Zwerchfell"],
+          "answer": 0,
+          "explanation": "Der mittlere Gesäßmuskel ist das übliche Ziel für die Hüftseite. Platysma, Musculus masseter und Zwerchfell sind keine Hüftmuskeln."
+        },
+        {
+          "id": "m28-q2-3",
+          "prompt": "Beim seitlichen Beinheben rollt das Becken der Klientin nach hinten. Was solltest du tun?",
+          "options": ["Ein Gewicht hinzufügen", "Die Hebung kleiner machen", "Sie bitten, sich durchzubeißen", "Das Tempo erhöhen"],
+          "answer": 1,
+          "explanation": "Eine kleinere Hebung lässt die Klientin das Becken ruhig halten, sodass die richtigen Muskeln arbeiten. Mehr Gewicht oder Tempo würde die Kontrolle erschweren."
+        },
+        {
+          "id": "m28-q2-4",
+          "prompt": "Welche Muskeln trainiert Bird Dog hauptsächlich?",
+          "options": ["Rückenstrecker und Gesäßmuskeln", "Bizeps und Trizeps", "Wadenmuskeln", "Halsbeuger"],
+          "answer": 0,
+          "explanation": "Bird Dog trainiert die Muskeln entlang des Rückens und das Gesäß. Der Arm streckt sich zwar aus, aber Bizeps und Trizeps sind nicht das Hauptziel."
+        }
+      ]
+    },
+    {
+      "id": "m28-l3-shoulder-knee",
+      "title": "Korrekturübungen für Schulter und Knie",
+      "sections": [
+        {
+          "id": "m28-l3-shoulder",
+          "heading": "Schulter: erst schwingen, dann kräftigen",
+          "paragraphs": [
+            "Das **Pendel** ist ein sanfter Einstieg. Die Klientin beugt sich mit einer Hand auf einem Tisch nach vorn, lässt den schmerzenden Arm hängen und schwingt ihn locker vor und zurück, von Seite zu Seite und im Kreis.",
+            "Danach folgen Dehnungen und Kräftigung für die Rotatorenmanschette und die Muskeln rund um das Schulterblatt, alles ohne Schmerz. Halte die Schulter in Bewegung, aber verringere wiederholte Über-Kopf-Arbeit, solange sie gereizt ist."
+          ],
+          "picture": "Eine Standuhr. Der Körper ist das Gehäuse, das still steht, und der Arm ist das Pendel, das ohne Anstrengung schwingt.",
+          "memoryAid": {
+            "title": "Schwingen, dehnen, kräftigen",
+            "text": "Zuerst sanftes Schwingen, dann Dehnungen, dann Kraft."
+          },
+          "onTheCouch": "Achte darauf, dass der Rücken der Klientin nicht rund ist, die Knie nicht durchgedrückt sind und der Arm frei hängt. Das Schwingen soll träge wirken.",
+          "simpler": "Beginne mit sanftem Pendelschwingen, der Arm hängt und pendelt. Füge dann schmerzfreie Dehnungen und Kräftigung hinzu. Sei vorerst vorsichtig mit Über-Kopf-Arbeit."
+        },
+        {
+          "id": "m28-l3-knee",
+          "heading": "Knie: halbe Kniebeugen und Hüften",
+          "paragraphs": [
+            "Eine **halbe Kniebeuge** trainiert den Musculus quadriceps, die Gesäßmuskeln und die ischiocrurale Muskulatur. Die Klientin senkt die Hüften um etwa 25 cm, als würde sie sich auf einen Stuhl setzen, mit dem Gewicht auf den Fersen, und steht dann auf. Eine Stuhllehne oder Wand hilft beim Gleichgewicht.",
+            "Füge die Hüftabduktion aus Lektion 28.2 hinzu, weil Übungen für Hüfte und Knie zusammen bei Kniescheibenschmerz vielleicht mehr helfen als Knieübungen allein. Kniebeugen können Kniescheibenschmerz auslösen, nutze also einen kleineren Umfang oder eine andere Übung, wenn es wehtut."
+          ],
+          "picture": "Sich auf eine kalte Toilettenbrille setzen. Langsam, kontrolliert und bereit, gleich wieder aufzustehen.",
+          "memoryAid": {
+            "title": "Über dem Stuhl schweben",
+            "text": "Geh hinunter, als wolltest du dich setzen, stopp deutlich vor der tiefen Kniebeuge und steh über die Fersen auf."
+          },
+          "onTheCouch": "Beobachte von vorn und von der Seite. Wenn es wehtut, probiere einen kleineren Umfang, bevor du die Übung aufgibst.",
+          "simpler": "Eine halbe Kniebeuge kräftigt Oberschenkel und Gesäß. Senke dich ein wenig, als würdest du dich auf einen Stuhl setzen, und steh wieder auf. Mach sie kleiner, wenn sie wehtut, und kräftige auch die Hüften."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m28-q3-1",
+          "prompt": "Was ist ein sanfter Einstieg in Schulterübungen?",
+          "options": ["Über-Kopf-Drücken mit Gewichten", "Pendelschwingen", "Klimmzüge", "Einen Ball kräftig werfen"],
+          "answer": 1,
+          "explanation": "Beim Pendelschwingen hängt der Arm und bewegt sich ohne viel Kraft. Die anderen belasten die Schulter stark oder arbeiten über Kopf, was sie reizen kann."
+        },
+        {
+          "id": "m28-q3-2",
+          "prompt": "Auf welche Muskelgruppe zielt die Kniekräftigung häufig?",
+          "options": ["Quadrizeps", "Platysma", "Nur der Trapezmuskel", "Musculus levator scapulae"],
+          "answer": 0,
+          "explanation": "Der Quadrizeps ist ein häufiges Ziel der Kniekräftigung. Platysma, Trapezmuskel und Musculus levator scapulae sind keine Kniemuskeln."
+        },
+        {
+          "id": "m28-q3-3",
+          "prompt": "Eine halbe Kniebeuge löst Kniescheibenschmerz aus. Was probierst du?",
+          "options": ["Eine tiefere Kniebeuge", "Einen kleineren Umfang oder eine andere Übung", "Mehr Wiederholungen", "Ein schwereres Gewicht"],
+          "answer": 1,
+          "explanation": "Kniebeugen können Kniescheibenschmerz auslösen, also verringere den Umfang oder wechsle die Übung. Tiefer, schwerer oder länger bringt mehr von dem, was den Schmerz verursacht."
+        },
+        {
+          "id": "m28-q3-4",
+          "prompt": "Warum fügt man bei Kniescheibenschmerz Hüftübungen hinzu?",
+          "options": ["Sie helfen vielleicht mehr als Knieübungen allein", "Sie ersetzen die Untersuchung", "Sie richten die Kniescheibe sofort gerade", "Das Knie hat keine Muskeln"],
+          "answer": 0,
+          "explanation": "Übungen für Hüfte und Knie zusammen können den Schmerz stärker verringern als Knieübungen allein. Die Evidenz ist von niedriger Qualität, und nichts verändert die Kniescheibe sofort."
+        }
+      ]
+    },
+    {
+      "id": "m28-l4-ankle-hand",
+      "title": "Korrekturübungen für Sprunggelenk, Ellenbogen, Handgelenk und Hand",
+      "sections": [
+        {
+          "id": "m28-l4-ankle",
+          "heading": "Sprunggelenk: Gleichgewicht und Wadenheben",
+          "paragraphs": [
+            "Gleichgewichtstraining ist nach einer Verstauchung wichtig, weil schlechtes Gleichgewicht oft zur nächsten führt. Beginne mit Stehen auf einem Bein neben einer Wand. Wenn das sicher ist, nimm die Stütze weg und probiere es später mit geschlossenen Augen. Bei Sportlerinnen und Sportlern senkte Gleichgewichtstraining das Risiko einer Verstauchung um fast die Hälfte.",
+            "**Wadenheben** kräftigt die Wade. Beginne auf beiden Füßen mit einer Hand an einem Stuhl und geh mit wachsender Kraft auf einen Fuß über."
+          ],
+          "picture": "Eine Seiltänzerin mit Balancierstange. Erst mit Stange, dann ohne sie.",
+          "memoryAid": {
+            "title": "Wand, ohne Wand, Augen zu",
+            "text": "Drei Stufen für das Gleichgewicht: mit Stütze, ohne Stütze, dann ohne hinzuschauen."
+          },
+          "onTheCouch": "Notiere, wie lange die Klientin auf jedem Bein balancieren kann, und vergleiche beide Seiten in jeder Sitzung.",
+          "simpler": "Übe das Stehen auf einem Bein, anfangs mit einer Wand in der Nähe. Füge Wadenheben auf beiden Füßen und dann auf einem hinzu. Gutes Gleichgewicht hilft, eine weitere Verstauchung zu verhindern."
+        },
+        {
+          "id": "m28-l4-arm",
+          "heading": "Ellenbogen, Handgelenk und Hand",
+          "paragraphs": [
+            "Beim Tennisellenbogen können Übungen zur Kräftigung der Unterarmmuskeln helfen, sobald die Klientin verringert hat, was es verschlimmert. Steigere langsam über Wochen.",
+            "Beim Karpaltunnelsyndrom gibt es wenig Evidenz, dass Handübungen die Beschwerden lindern. Eine Nachtschiene und weniger kräftiges Greifen kommen zuerst. Brich jede Handübung ab, die Taubheit, Kribbeln oder stechenden Schmerz auslöst."
+          ],
+          "picture": "Eine Tonleiter auf dem Klavier lernen. Langsam, leicht und regelmäßig ist besser als laut und einmal im Monat.",
+          "memoryAid": {
+            "title": "Erst weniger Reiz, dann mehr Kraft",
+            "text": "Reizung verringern, dann den Muskel aufbauen."
+          },
+          "onTheCouch": "Bitte die Klientin, dir zu zeigen, wie sie eine Tasche oder ein Handy greift. Ändere immer nur eine Gewohnheit auf einmal.",
+          "simpler": "Beim Tennisellenbogen die Belastung senken und dann den Unterarm kräftigen. Beim Karpaltunnel helfen Handübungen vielleicht ein wenig. Hör auf bei Taubheit, Kribbeln oder stechendem Schmerz."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m28-q4-1",
+          "prompt": "Was sollte die Klientin bei einem wackligen Sprunggelenk am Anfang des Gleichgewichtstrainings nutzen?",
+          "options": ["Nichts, bei vollem Tempo", "Eine Stütze wie eine Wand, die man mit wachsendem Gleichgewicht wegnimmt", "Ein schweres Gewicht", "Geschlossene Augen"],
+          "answer": 1,
+          "explanation": "Anfangs eine Stütze, die man nach und nach wegnimmt, ist der sichere Weg, das Gleichgewicht aufzubauen. Volles Tempo, schwere Gewichte und geschlossene Augen sind kein sicherer Start."
+        },
+        {
+          "id": "m28-q4-2",
+          "prompt": "Wie stark ist beim Karpaltunnelsyndrom die Evidenz für Handübungen?",
+          "options": ["Sehr stark", "Es gibt wenig", "Sie machen es immer schlimmer", "Sie ersetzen eine Nachtschiene"],
+          "answer": 1,
+          "explanation": "Der NHS sagt, es gibt wenig Evidenz. Man kann sie zusätzlich zu einer Nachtschiene versuchen, sie ersetzen sie aber nicht."
+        },
+        {
+          "id": "m28-q4-3",
+          "prompt": "Wann sollte die Klientin eine Hand- oder Handgelenkübung abbrechen?",
+          "options": ["Wenn sie eine angenehme Dehnung spürt", "Wenn Taubheit, Kribbeln oder stechender Schmerz auftritt", "Nie", "Wenn ihr langweilig ist"],
+          "answer": 1,
+          "explanation": "Taubheit, Kribbeln oder stechender Schmerz sind Gründe abzubrechen. Eine angenehme Dehnung und Langeweile sind keine Gründe."
+        },
+        {
+          "id": "m28-q4-4",
+          "prompt": "Was ergab die Forschung bei Sportlerinnen und Sportlern zum Gleichgewichtstraining?",
+          "options": ["Es senkte das Risiko für Verstauchungen des Sprunggelenks um fast die Hälfte", "Es verursachte mehr Verstauchungen", "Es hilft nur Schwimmenden", "Es machte keinen Unterschied"],
+          "answer": 0,
+          "explanation": "Eine Übersicht ergab, dass Gleichgewichtstraining das Risiko um 46 Prozent senkte. Es ist einfach, braucht keine Geräte und passt fast allen, die sicher stehen können."
+        }
+      ]
+    }
+  ]
 }

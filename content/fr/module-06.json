@@ -1,3 +1,406 @@
 {
-  "lessons": []
+  "lessons": [
+    {
+      "id": "m6-l1-wiring",
+      "title": "Le câblage : les cellules nerveuses",
+      "sections": [
+        {
+          "id": "m6-l1-cns-pns",
+          "heading": "Le siège social et les câbles",
+          "paragraphs": [
+            "Chaque muscle que vous avez appris au module 5 ne fait rien tant qu’un nerf ne lui en donne pas l’ordre. Faisons donc connaissance avec le chef. Le système nerveux a deux parties. Le **système nerveux central** (**SNC**) est formé du cerveau et de la moelle épinière. Le **système nerveux périphérique** (**SNP**) est tout le reste : tous les nerfs qui se ramifient vers la peau, les muscles et les organes.",
+            "Il a trois missions de base. La sensation : remarquer ce qui se passe, à l’intérieur comme à l’extérieur. L’intégration : donner du sens à ces informations. La réponse : agir en conséquence, par exemple en déplaçant un muscle.",
+            "Les réponses sont de deux sortes. Le **système nerveux somatique** gère les réponses volontaires, celles que vous choisissez, comme lever une tasse. Le **système nerveux autonome** gère les réponses involontaires, comme les battements de votre cœur. Nous parlerons du pilotage automatique dans la leçon 6.4."
+          ],
+          "picture": "Le siège social (le SNC) occupe une grande tour : le cerveau aux étages supérieurs, la moelle épinière comme cage d’ascenseur qui descend au milieu. De la cage d’ascenseur partent des câbles téléphoniques (le SNP) vers chaque boutique de la ville : la peau, les muscles, les organes.",
+          "memoryAid": {
+            "title": "Sentir, trier, envoyer",
+            "text": "Sensation, intégration, réponse : sentir, trier, envoyer. SNC, c’est Central : cerveau et moelle. SNP, c’est Périphérique : tout le reste."
+          },
+          "onTheCouch": "Votre client sent vos mains parce que le SNP transmet ce contact jusqu’au siège social. Chaque geste que vous faites est un message, et le système nerveux décide quoi en faire.",
+          "simpler": "Le cerveau et la moelle épinière forment le système nerveux central. Tous les autres nerfs forment le système nerveux périphérique. Le système nerveux remarque les choses, leur donne du sens, puis réagit."
+        },
+        {
+          "id": "m6-l1-neuron",
+          "heading": "Le neurone : un arbre à très longue queue",
+          "paragraphs": [
+            "Une cellule nerveuse s’appelle un **neurone**. Elle a trois parties principales. Les **dendrites** sont de courts bras ramifiés qui reçoivent les messages des autres neurones. Le **corps cellulaire** (appelé aussi soma) contient le noyau, le centre de commande de la cellule. L’**axone** est une longue fibre qui transporte le message du corps cellulaire vers la cellule suivante.",
+            "À l’extrémité de l’axone se trouvent les **terminaisons axonales**. Là où elles rejoignent la cellule suivante se trouve une jonction appelée **synapse**.",
+            "Les messages ne voyagent que dans un sens : entrée par les dendrites, passage par le corps cellulaire, puis descente le long de l’axone."
+          ],
+          "picture": "Un arbre déraciné et couché sur le côté. Les branches touffues sont les dendrites, qui attrapent les ragots. La base du tronc est le corps cellulaire. Puis le tronc s’étire en une queue démesurément longue (l’axone), qui se termine par de petites racines (les terminaisons) qui chuchotent les ragots à l’arbre suivant.",
+          "memoryAid": {
+            "title": "D, C, A : Des Chiens Assoiffés",
+            "text": "Un message traverse un neurone comme un chien qui court après une balle : entrée par les Dendrites, à travers le Corps cellulaire, puis vers l’Axone. Jamais à reculons."
+          },
+          "onTheCouch": "Quand votre client dit que votre pression est « bien ferme et agréable », ce message a traversé la dendrite, le corps cellulaire, puis l’axone, neurone après neurone, jusqu’au cerveau, en un clin d’œil.",
+          "simpler": "Un neurone est une cellule nerveuse. Les dendrites reçoivent les messages. Le corps cellulaire contient le noyau. L’axone transporte le message jusqu’à la cellule suivante, qu’il rejoint à une synapse."
+        },
+        {
+          "id": "m6-l1-myelin",
+          "heading": "La myéline : l’isolant",
+          "paragraphs": [
+            "De nombreux axones sont enveloppés d’une gaine graisseuse appelée **myéline**. Elle fonctionne comme la gaine plastique d’un fil électrique : elle isole l’axone et aide les signaux à le parcourir.",
+            "La myéline est fabriquée par des cellules auxiliaires appelées **cellules gliales**. Dans le SNP, une **cellule de Schwann** enveloppe une section d’un seul axone. Dans le SNC, un **oligodendrocyte** donne de la myéline à plusieurs sections d’axones à la fois.",
+            "La myéline présente de petits espaces réguliers, appelés **nœuds de Ranvier**, qui comptent pour la manière dont le signal se déplace."
+          ],
+          "picture": "Le câble de votre chargeur de téléphone, avec sa gaine plastique. Imaginez maintenant un minuscule cygne de Schwann qui s’enroule autour d’un morceau du câble, comme une écharpe de plumes. Dans le cerveau, une pieuvre (l’oligodendrocyte) enroule plusieurs câbles à la fois avec ses nombreux bras.",
+          "memoryAid": {
+            "title": "Cygnes dehors, pieuvre dedans",
+            "text": "Dehors, dans le SNP, chaque cygne de Schwann enroule son aile autour d’un câble. À l’intérieur du SNC, l’oligodendrocyte (la pieuvre) enroule ses bras autour de plusieurs câbles à la fois."
+          },
+          "onTheCouch": "Vous ne sentirez pas la myéline sous vos mains, mais elle travaille à chaque fois que vos mains se posent. Les câbles isolés aident à transporter la sensation de votre contact depuis la peau de votre client vers son cerveau.",
+          "simpler": "La myéline est une gaine graisseuse autour de nombreux axones. Comme le plastique d’un fil, elle les isole et aide les signaux à circuler. Les cellules de Schwann la fabriquent hors du cerveau et de la moelle épinière ; les oligodendrocytes la fabriquent à l’intérieur."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m6-q1-1",
+          "prompt": "Lequel de ces éléments fait partie du système nerveux central ?",
+          "options": [
+            "Le nerf sciatique",
+            "La moelle épinière",
+            "Un nerf du bout du doigt",
+            "Un nerf du mollet"
+          ],
+          "explanation": "La moelle épinière. Le SNC ne comprend que le cerveau et la moelle épinière : le siège social et la cage d’ascenseur. Le nerf sciatique et les nerfs du doigt et du mollet sont tous des câbles qui partent vers les boutiques, ils relèvent donc du SNP."
+        },
+        {
+          "id": "m6-q1-2",
+          "prompt": "Quelle partie du neurone reçoit les messages des autres neurones ?",
+          "options": [
+            "L’axone",
+            "La terminaison axonale",
+            "Les dendrites",
+            "La myéline"
+          ],
+          "explanation": "Les dendrites, les branches touffues qui attrapent les ragots. L’axone transporte le message, et les terminaisons axonales le transmettent à la fin. La myéline ne fait pas partie du trajet du message : c’est l’isolant enroulé autour de l’axone."
+        },
+        {
+          "id": "m6-q1-3",
+          "prompt": "Que fait la myéline ?",
+          "options": [
+            "Elle isole l’axone et aide les signaux à circuler",
+            "Elle stocke le noyau de la cellule",
+            "Elle reçoit les messages des autres cellules",
+            "Elle fait contracter un muscle"
+          ],
+          "explanation": "Elle isole l’axone et aide les signaux à circuler, comme la gaine d’un câble. Le noyau se trouve dans le corps cellulaire, recevoir les messages est le rôle des dendrites, et la myéline ne fait jamais bouger un muscle elle-même."
+        },
+        {
+          "id": "m6-q1-4",
+          "prompt": "Lever une tasse est une action volontaire. Quelle partie du système nerveux la commande ?",
+          "options": [
+            "Le système nerveux autonome",
+            "Le système nerveux somatique",
+            "Le système nerveux parasympathique",
+            "Le système nerveux sympathique"
+          ],
+          "explanation": "Le système nerveux somatique gère les réponses volontaires. L’autonome gère les réponses involontaires comme les battements du cœur, et les systèmes sympathique et parasympathique sont les deux moitiés de l’autonome : ils tentent, mais sont faux pour la même raison."
+        }
+      ]
+    },
+    {
+      "id": "m6-l2-spinal-nerves",
+      "title": "La moelle épinière et les nerfs spinaux",
+      "sections": [
+        {
+          "id": "m6-l2-31-pairs",
+          "heading": "31 paires de câbles",
+          "paragraphs": [
+            "Trente et une paires de **nerfs spinaux** quittent la moelle épinière, une de chaque paire à gauche et une à droite. Chacune porte le nom du niveau de la moelle d’où elle sort.",
+            "On compte 8 paires **cervicales** (C1 à C8), 12 **thoraciques** (T1 à T12), 5 **lombaires** (L1 à L5), 5 **sacrées** (S1 à S5) et 1 paire **coccygienne**.",
+            "Repérez le petit malin ? Vous avez appris 7 vertèbres cervicales au module 2, mais il y a 8 nerfs cervicaux. Les autres chiffres correspondent à votre colonne."
+          ],
+          "picture": "Nos vieux amis les Cartels sont de retour, et transportent de lourds sacs de Coke. Mais dans le cou, un câble supplémentaire a été introduit clandestinement à bord : 8 nerfs pour 7 os.",
+          "memoryAid": {
+            "title": "Un de plus dans le cou",
+            "text": "Comptez les espaces, pas les os. Le premier nerf cervical sort au-dessus de C1, entre le crâne et l’atlas. Chacun des suivants sort au-dessus de son propre os, si bien que les os s’épuisent à C7 et que le huitième nerf sort en dessous. Cou 8, puis 12, 5 et 5 correspondent à la colonne, et l’extrémité ne reçoit qu’une paire : 31 paires au total."
+          },
+          "onTheCouch": "Quand le courrier d’un kinésithérapeute mentionne « L5 » ou « C6 », il désigne un niveau de la moelle épinière. Connaître la numérotation vous permet de suivre ses notes et de lui parler dans son langage.",
+          "simpler": "Il existe 31 paires de nerfs spinaux : 8 dans le cou, 12 dans la région de la poitrine, 5 dans le bas du dos, 5 dans le sacrum et 1 au coccyx."
+        },
+        {
+          "id": "m6-l2-roots",
+          "heading": "Porte de derrière pour entrer, porte de devant pour sortir",
+          "paragraphs": [
+            "Chaque nerf spinal est un **nerf mixte** : il transporte des fibres sensitives (messages qui arrivent) et des fibres motrices (ordres qui partent).",
+            "Près de la moelle, chaque nerf se divise en deux racines. Les fibres sensitives entrent par l’arrière, appelé la **racine dorsale**. Les fibres motrices sortent par l’avant, appelé la **racine ventrale**.",
+            "Les messages qui se dirigent vers le SNC sont dits **afférents**. Les ordres qui se dirigent vers les muscles sont dits **efférents**."
+          ],
+          "picture": "Un pub très animé. Les ragots (informations sensitives) entrent par la porte de derrière, la porte dorsale, là où se trouvent les poubelles. Les ordres (commandes motrices) sortent en rangs par la porte de devant, la porte ventrale, sur la grand-rue.",
+          "memoryAid": {
+            "title": "SAME DAVE",
+            "text": "SAME : Sensitif Afférent, Moteur Efférent. DAVE : Dorsale Afférente, Ventrale Efférente."
+          },
+          "onTheCouch": "Un engourdissement ou des fourmillements relèvent d’un problème sensitif (afférent). Une faiblesse relève d’un problème moteur (efférent). Quand un client décrit ses symptômes, vous pouvez déjà deviner quel type de fibre se plaint.",
+          "simpler": "Les nerfs spinaux transportent à la fois des fibres sensitives et motrices. Les messages sensitifs entrent dans la moelle par la racine arrière (dorsale). Les ordres moteurs sortent par la racine avant (ventrale)."
+        },
+        {
+          "id": "m6-l2-sciatic",
+          "heading": "Le nerf sciatique : l’autoroute",
+          "paragraphs": [
+            "Les nerfs du cou, du bas du dos et du sacrum se rencontrent et se mêlent dans des réseaux appelés plexus. Le **plexus brachial** (C4 à T1) innerve le bras. Le **plexus sacré** (L4, L5 et S1 à S4) donne naissance à la vedette du spectacle : le **nerf sciatique**.",
+            "Le nerf sciatique est le plus gros nerf du corps humain. Il quitte le bassin, passe sous le **piriforme** (un muscle profond de la fesse), et descend à l’arrière de la cuisse. Juste au-dessus de l’arrière du genou, il se divise en deux branches : le nerf tibial et le nerf fibulaire commun.",
+            "La **sciatique** désigne les symptômes quand ce nerf est irrité ou comprimé. Le NHS décrit des douleurs, des fourmillements, un engourdissement ou une faiblesse, en général dans la fesse et à l’arrière d’une jambe, souvent jusqu’au pied."
+          ],
+          "picture": "Une autoroute à six voies qui quitte la ville par un tunnel sous la fesse (le pont du piriforme), file vers le sud le long de l’arrière de la cuisse, puis se divise au carrefour derrière le genou en deux routes nationales.",
+          "memoryAid": {
+            "title": "Sciatique, le plus gros câble",
+            "text": "Imaginez une grosse corde qui quitte le bas du dos, se glisse sous le piriforme dans la fesse, descend à l’arrière de la cuisse et se divise en deux juste au-dessus de l’arrière du genou."
+          },
+          "onTheCouch": "Certains signes demandent des soins d’urgence, pas un massage. Le NHS recommande de se rendre aux urgences ou d’appeler le numéro d’urgence de votre pays en cas de sciatique des deux côtés, d’engourdissement autour des organes génitaux ou des fesses, ou de nouveaux problèmes pour contrôler la vessie ou l’intestin. Arrêtez, ne traitez pas, et orientez le client vers de l’aide immédiatement.",
+          "simpler": "Le nerf sciatique est le plus gros nerf du corps. Il part du bas du dos, passe sous un muscle de la fesse et descend à l’arrière de la cuisse, puis se divise en deux près du genou. La sciatique est une douleur ou des fourmillements quand ce nerf est irrité."
+        },
+        {
+          "id": "m6-l2-dermatomes",
+          "heading": "Dermatomes : la carte de la peau",
+          "paragraphs": [
+            "Un **dermatome** est une zone de peau innervée par les fibres sensitives d’un seul nerf spinal. Rassemblez-les tous et vous obtenez une carte du corps en bandes.",
+            "Les thérapeutes utilisent cette carte pour se demander : cette plaque d’engourdissement correspond-elle à un seul nerf spinal ? Si oui, le problème se trouve peut-être à la racine de ce nerf, là où il quitte la colonne, et non dans le muscle que vous regardez."
+          ],
+          "picture": "Votre client porte un pull rayé et un collant. Chaque bande est branchée sur sa propre prise de la colonne. Si une bande devient floue, vous savez quelle prise examiner.",
+          "memoryAid": {
+            "title": "Derma veut dire peau",
+            "text": "Derma veut dire peau (pensez à dermatologue). Un dermatome est la zone de peau d’un seul nerf."
+          },
+          "onTheCouch": "Un client qui a un engourdissement en bande nette le long de la jambe n’a peut-être pas de « muscle tendu » du tout. Un schéma qui suit un seul dermatome peut signaler un problème de racine nerveuse, qu’il ne vous revient pas de diagnostiquer : orientez-le vers un médecin généraliste ou un kinésithérapeute.",
+          "simpler": "Un dermatome est la zone de peau que ressent un seul nerf spinal. Si l’engourdissement suit cette zone, le problème se situe peut-être à l’endroit où le nerf quitte la colonne."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m6-q2-1",
+          "prompt": "Combien y a-t-il de paires de nerfs spinaux cervicaux ?",
+          "options": [
+            "7",
+            "8",
+            "12",
+            "5"
+          ],
+          "explanation": "Huit. Les Cartels font passer un câble supplémentaire dans le cou. Sept est le nombre de vertèbres cervicales, ce qui explique la tentation. Douze est le nombre de thoraciques, et cinq correspond aux lombaires ou sacrées."
+        },
+        {
+          "id": "m6-q2-2",
+          "prompt": "Quelle racine transporte les messages sensitifs dans la moelle épinière ?",
+          "options": [
+            "La racine ventrale",
+            "La racine dorsale",
+            "La racine motrice",
+            "La racine sciatique"
+          ],
+          "explanation": "La racine dorsale : les ragots entrent par la porte de derrière (Dorsale Afférente, selon l’astuce DAVE). La racine ventrale est la porte de devant, par où sortent les ordres moteurs. Il n’existe pas de « racine motrice » ni de « racine sciatique » sous ces noms."
+        },
+        {
+          "id": "m6-q2-3",
+          "prompt": "Où passe le nerf sciatique dans la cuisse ?",
+          "options": [
+            "Sur le devant de la cuisse",
+            "Sur la face interne de la cuisse",
+            "À l’arrière de la cuisse",
+            "Sur le côté externe de la jambe"
+          ],
+          "explanation": "À l’arrière de la cuisse, après être passé sous le piriforme. Le devant de la cuisse est le territoire du quadriceps, et la jambe se trouve sous le genou, après que le nerf s’est déjà divisé en ses deux branches."
+        },
+        {
+          "id": "m6-q2-4",
+          "prompt": "Un client qui souffre du dos mentionne un nouvel engourdissement autour des fesses et des difficultés à contrôler sa vessie. Que faites-vous ?",
+          "options": [
+            "Vous massez doucement le bas du dos",
+            "Vous étirez les ischio-jambiers",
+            "Vous le reprogrammez la semaine prochaine",
+            "Vous arrêtez et l’orientez vers une aide médicale urgente"
+          ],
+          "explanation": "Vous arrêtez et l’orientez vers une aide urgente. Le NHS range ces signes parmi les raisons de se rendre aux urgences ou d’appeler le numéro d’urgence de votre pays. Un massage doux, des étirements ou un report retardent des soins pour un problème rachidien grave possible."
+        }
+      ]
+    },
+    {
+      "id": "m6-l3-sensation-pain",
+      "title": "Sensation et douleur",
+      "sections": [
+        {
+          "id": "m6-l3-receptors",
+          "heading": "Les espions du corps",
+          "paragraphs": [
+            "Les **récepteurs sensoriels** sont les espions qui rendent compte au siège social. Chaque type écoute quelque chose de différent.",
+            "Les **mécanorécepteurs** captent les stimuli physiques comme la pression et les vibrations. Les **thermorécepteurs** perçoivent le chaud et le froid. Les **chimiorécepteurs** détectent les substances chimiques, c’est ainsi que vous goûtez et sentez. Les **nocicepteurs** détectent les stimuli potentiellement dangereux, que nous ressentons comme de la douleur."
+          ],
+          "picture": "Une agence d’espionnage. L’agent Méca ressent chaque pression et chaque vibration. L’agent Thermo porte un thermomètre. L’agent Chimio renifle tout. L’agent Noci est le nerveux, il déclenche l’alarme dès que quelque chose pourrait blesser.",
+          "memoryAid": {
+            "title": "Noci dit non",
+            "text": "Les nocicepteurs disent « non ! » au danger. Méca sent la poussée mécanique. Thermo sent la température. Chimio goûte et sent."
+          },
+          "onTheCouch": "Vos mouvements de massage sont une fête pour les mécanorécepteurs. Une pression ferme, des effleurages doux et des techniques de vibration sont autant de messages différents pour l’agent Méca.",
+          "simpler": "Les récepteurs sont des capteurs. Les mécanorécepteurs sentent la pression et les vibrations. Les thermorécepteurs sentent la température. Les chimiorécepteurs détectent les substances chimiques. Les nocicepteurs détectent ce qui pourrait blesser, que nous ressentons comme de la douleur."
+        },
+        {
+          "id": "m6-l3-proprioception",
+          "heading": "La proprioception : le sixième sens",
+          "paragraphs": [
+            "Fermez les yeux et touchez votre nez. Comment votre main l’a-t-elle trouvé ? Grâce aux **propriocepteurs**.",
+            "Un proprio-récepteur est un récepteur situé près d’une partie mobile du corps, qui signale où se trouvent les tissus pendant qu’ils bougent. On les trouve dans les muscles, les tendons, les capsules articulaires et les ligaments.",
+            "Deux types importants vivent dans les muscles ou à côté d’eux : les **fuseaux neuromusculaires**, alignés sur les fibres musculaires, et les **organes tendineux de Golgi**, situés dans les tendons. Vous verrez leur rôle dans la leçon 6.4."
+          ],
+          "picture": "Votre corps a un GPS intégré. Même dans une pièce plongée dans le noir, il sait exactement où se trouve votre coude, car des milliers de minuscules propriocepteurs signalent leur position au siège.",
+          "memoryAid": {
+            "title": "Proprio veut dire le sien",
+            "text": "Proprio veut dire « le sien », comme dans propriété. La proprioception, c’est savoir où se trouve votre propre corps."
+          },
+          "onTheCouch": "Quand vous mobilisez le membre détendu d’un client pendant un étirement, les propriocepteurs des muscles, des tendons et de la capsule articulaire signalent chaque mouvement. Ils savent où se trouve cette jambe, même quand le client a les yeux fermés et le visage dans l’appui-tête.",
+          "simpler": "Les propriocepteurs sont des capteurs situés dans les muscles, les tendons, les ligaments et les capsules articulaires. Ils indiquent au cerveau où se trouvent les parties du corps et comment elles bougent, même les yeux fermés."
+        },
+        {
+          "id": "m6-l3-gate",
+          "heading": "La théorie du portillon : pourquoi frotter soulage",
+          "paragraphs": [
+            "Vous vous cognez le coude et, sans y penser, vous le frottez. Et ça soulage. Pourquoi ?",
+            "En 1965, Ronald Melzack et Patrick Wall ont proposé la **théorie du portillon** de la douleur. Les grosses fibres nerveuses transportent le toucher et la pression. Les petites fibres transportent la douleur et la température. Le toucher et la pression stimulent les grosses fibres, et cette activité aide à « fermer le portillon » aux signaux de douleur, si bien que moins de douleur passe."
+          ],
+          "picture": "Une boîte de nuit avec une seule porte. Une foule de signaux bruyants de toucher et de pression (les gros videurs) se rue vers la porte et remplit l’entrée. Les petits signaux de douleur, plaintifs, derrière eux, ne peuvent pas passer aussi facilement.",
+          "memoryAid": {
+            "title": "Frotter la bosse, fermer le portillon",
+            "text": "Les grosses fibres transportent le toucher, les petites transportent la douleur. Vous vous cognez le tibia, vous le frottez, et les grosses fibres du toucher referment le portillon sur la douleur."
+          },
+          "onTheCouch": "La théorie du portillon est une des raisons pour lesquelles le toucher peut soulager la douleur. Vos mains envoient, au sens propre, les gros videurs.",
+          "simpler": "Le toucher et la pression passent par de grosses fibres nerveuses ; la douleur passe par de petites. Quand vous frottez un endroit douloureux, les signaux du toucher aident à bloquer une partie des signaux de douleur. Cette idée s’appelle la théorie du portillon."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m6-q3-1",
+          "prompt": "Quel récepteur détecte les stimuli potentiellement dangereux ?",
+          "options": [
+            "Mécanorécepteur",
+            "Nocicepteur",
+            "Thermorécepteur",
+            "Proprio-récepteur"
+          ],
+          "explanation": "Le nocicepteur : Noci dit non. Les mécanorécepteurs sentent la pression et les vibrations, les thermorécepteurs sentent la température, et les propriocepteurs signalent la position du corps. Chacun peut se trouver près d’un danger, mais seuls les nocicepteurs le signalent comme douleur."
+        },
+        {
+          "id": "m6-q3-2",
+          "prompt": "Votre client ferme les yeux et sait pourtant que son genou est plié. Quel sens est-ce ?",
+          "options": [
+            "La proprioception",
+            "La nociception",
+            "La chimioréception",
+            "La thermoréception"
+          ],
+          "explanation": "La proprioception, le GPS du corps. La nociception concerne le danger, la chimioréception le goût et l’odorat, et la thermoréception la température. Aucune de ces réponses ne vous dit où se trouve le genou."
+        },
+        {
+          "id": "m6-q3-3",
+          "prompt": "Selon la théorie du portillon, pourquoi frotter un coude cogné soulage-t-il ?",
+          "options": [
+            "Cela réchauffe la peau et éteint les nocicepteurs",
+            "Cela évacue le sang loin de l’hématome",
+            "Les signaux de toucher sur les grosses fibres aident à fermer le portillon sur la douleur",
+            "Cela étire le muscle qui se détend"
+          ],
+          "explanation": "Le toucher sur les grosses fibres aide à fermer le portillon aux signaux de douleur des petites fibres. Réchauffer, évacuer le sang et étirer semblent plausibles, mais aucune de ces explications ne correspond à la théorie du portillon."
+        }
+      ]
+    },
+    {
+      "id": "m6-l4-reflexes-autopilot",
+      "title": "Réflexes et pilotage automatique",
+      "sections": [
+        {
+          "id": "m6-l4-reflex-arc",
+          "heading": "Les réflexes : le raccourci de la moelle épinière",
+          "paragraphs": [
+            "Vous touchez une poêle brûlante et votre main la lâche avant que vous ayez le temps de dire un gros mot. C’est un **réflexe** : une réponse automatique.",
+            "Des récepteurs de la peau perçoivent la chaleur et les premiers signes de lésion des tissus. Le signal remonte jusqu’à la moelle épinière, où il active directement un motoneurone. Ce neurone ordonne au biceps de se contracter, et votre bras s’écarte.",
+            "Ce trajet (récepteur, nerf sensitif, moelle épinière, nerf moteur, muscle) s’appelle un **arc réflexe**. La moelle épinière le gère sans attendre les ordres des étages supérieurs du cerveau."
+          ],
+          "picture": "Un agent de sécurité au rez-de-chaussée du siège social. Il voit de la fumée et déclenche lui-même l’alarme incendie. Il n’attend pas l’ascenseur jusqu’au bureau du patron, au dernier étage.",
+          "memoryAid": {
+            "title": "Le réflexe évite le patron",
+            "text": "Sentir, moelle, se retirer. L’arc réflexe n’attend pas le patron d’en haut : il prend le raccourci par la moelle épinière."
+          },
+          "onTheCouch": "Un client qui sursaute quand vous touchez un point sensible n’exagère pas : ce sont peut-être des réflexes de protection à l’œuvre. Allégez la pression et communiquez.",
+          "simpler": "Un réflexe est un mouvement automatique. Un signal va d’un capteur à la moelle épinière et ressort directement vers un muscle, sans que le cerveau décide d’abord. Retirer la main d’une poêle brûlante en est un exemple."
+        },
+        {
+          "id": "m6-l4-spindles-gto",
+          "heading": "Fuseaux et Golgi : les gardiens de l’étirement",
+          "paragraphs": [
+            "Les fuseaux neuromusculaires perçoivent l’intensité et la vitesse d’étirement d’un muscle. Si le muscle est étiré brusquement, ils déclenchent le **réflexe d’étirement** : le muscle se contracte, ce qui le protège d’un étirement excessif. Ils peuvent aussi inhiber le muscle opposé, l’antagoniste, pour qu’il n’ajoute pas à l’étirement. C’est ce qu’on appelle l’**inhibition réciproque**.",
+            "Le réflexe rotulien est l’exemple célèbre. Vous tapez le tendon patellaire sous la rotule, les quadriceps sont légèrement étirés, les fuseaux se déclenchent, et la jambe se détend d’un coup.",
+            "Les organes tendineux de Golgi sont situés dans le tendon, près de son point de jonction avec le muscle. Ils perçoivent la tension (la force) plutôt que l’étirement. Quand ils sont stimulés par un étirement prolongé, ils font relâcher le muscle étiré."
+          ],
+          "picture": "Deux gardes sur une corde élastique. Steve le Fuseau surveille la corde : si on l’étire vite, il la ramène brusquement. Gail le Golgi surveille l’ancrage : si la traction dure assez longtemps, elle dit « d’accord, lâchez », et la corde se détend.",
+          "memoryAid": {
+            "title": "Le fuseau serre, Golgi lâche",
+            "text": "Les fuseaux neuromusculaires repèrent l’étirement et la vitesse et disent « serre ». Les organes tendineux de Golgi mesurent la tension et disent « lâche »."
+          },
+          "onTheCouch": "Les fuseaux réagissent à la vitesse d’étirement d’un muscle : un étirement brusque et rebondissant peut donc faire contracter un muscle au lieu de le faire lâcher. Les étirements lents et maintenus laissent à Gail le Golgi le temps d’aider le muscle à se détendre.",
+          "simpler": "Les fuseaux neuromusculaires perçoivent l’étirement. Un étirement brusque fait contracter le muscle pour le protéger. Les organes tendineux de Golgi perçoivent la tension. Un étirement long et maintenu les fait relâcher le muscle."
+        },
+        {
+          "id": "m6-l4-autonomic",
+          "heading": "Pilotage automatique : combat ou fuite, repos et digestion",
+          "paragraphs": [
+            "Le système nerveux autonome gère des fonctions involontaires. Il a deux grandes divisions qui travaillent en sens opposés.",
+            "La division **sympathique** est liée à la réaction de combat ou de fuite. La fréquence cardiaque augmente, le flux sanguin vers les muscles squelettiques augmente, et le flux vers le système digestif diminue, si bien que la digestion s’arrête.",
+            "La division **parasympathique** est connue sous le nom de « repos et digestion ». Elle ralentit le rythme cardiaque et s’occupe de la digestion : l’estomac, le foie, le pancréas, la vésicule biliaire et l’intestin grêle."
+          ],
+          "picture": "Sympathique : un suricate en alerte maximale, le cœur battant, prêt à détaler. Parasympathique : un paresseux après le déjeuner du dimanche, battements lents, ventre qui gargouille doucement.",
+          "memoryAid": {
+            "title": "Le sympathique sprinte, le parasympathique pagaie",
+            "text": "Sympathique : combat ou fuite, sprint. Parasympathique : repos et digestion, pagaie. S comme stress, P comme paix."
+          },
+          "onTheCouch": "Un client a déjà eu le ventre qui gargouille au milieu d’un soin ? La digestion relève du repos et de la digestion, c’est donc un signe joyeux que ce côté du pilotage automatique est en service. Rien à excuser.",
+          "simpler": "Le système nerveux autonome gère ce que vous ne contrôlez pas. Le côté sympathique vous prépare à l’action : cœur plus rapide, sang vers les muscles, digestion suspendue. Le côté parasympathique apaise : cœur plus lent, digestion reprise."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m6-q4-1",
+          "prompt": "Dans le réflexe de la poêle brûlante, où le signal est-il traité ?",
+          "options": [
+            "Aux étages supérieurs du cerveau",
+            "Dans la moelle épinière",
+            "Dans le muscle lui-même",
+            "Dans la peau"
+          ],
+          "explanation": "Dans la moelle épinière, qui active directement le motoneurone : l’agent de sécurité du rez-de-chaussée. Attendre le cerveau serait plus lent. La peau perçoit la chaleur et le muscle fait le mouvement, mais aucun des deux ne décide."
+        },
+        {
+          "id": "m6-q4-2",
+          "prompt": "Quel récepteur fait contracter un muscle lorsqu’il est étiré brusquement ?",
+          "options": [
+            "Organe tendineux de Golgi",
+            "Nocicepteur",
+            "Fuseau neuromusculaire",
+            "Thermorécepteur"
+          ],
+          "explanation": "Le fuseau neuromusculaire, Steve le Fuseau, déclenche le réflexe d’étirement. L’organe tendineux de Golgi fait l’inverse et relâche le muscle sous une tension prolongée. Les nocicepteurs et les thermorécepteurs signalent le danger et la température, pas l’étirement."
+        },
+        {
+          "id": "m6-q4-3",
+          "prompt": "Quel récepteur perçoit la tension et aide un muscle à se détendre pendant un étirement long et maintenu ?",
+          "options": [
+            "Fuseau neuromusculaire",
+            "Organe tendineux de Golgi",
+            "Mécanorécepteur de la peau",
+            "Chimiorécepteur"
+          ],
+          "explanation": "L’organe tendineux de Golgi, Gail le Golgi à l’ancrage. Le fuseau perçoit l’étirement et fait contracter le muscle. Les mécanorécepteurs de la peau sentent la pression sur la peau, et les chimiorécepteurs détectent les substances chimiques."
+        },
+        {
+          "id": "m6-q4-4",
+          "prompt": "Lequel de ces phénomènes se produit pendant la réaction de combat ou de fuite ?",
+          "options": [
+            "La fréquence cardiaque ralentit",
+            "La digestion s’accélère",
+            "Le flux sanguin vers les muscles squelettiques augmente",
+            "Le flux sanguin vers le système digestif augmente"
+          ],
+          "explanation": "Le flux sanguin vers les muscles squelettiques augmente, prêt pour la fuite du suricate. Un cœur plus lent et une digestion plus active sont des fonctions de repos et digestion (parasympathique), et le flux vers l’intestin diminue, et non augmente, lors du combat ou de la fuite."
+        }
+      ]
+    }
+  ]
 }
