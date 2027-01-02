@@ -13,11 +13,11 @@ export default function MixUps() {
           <li key={g.sectionId} className="kit-card review-item watch-out">
             <h2 lang="en">{g.title}</h2>
             <GotchaBody g={g} />
-            <p><a href={`/lessons/${g.lessonId}`}>Go to the lesson<span className="kit-sr-only">: {g.title}</span></a></p>
+            <p><a href={`/lessons/${g.lessonId}`}>{t('Go to the lesson')}<span className="kit-sr-only">: {g.title}</span></a></p>
           </li>
         ))}
       </ul>
-      <p><a href="/lessons">Back to lessons</a></p>
+      <p><a href="/lessons">{t('Back to lessons')}</a></p>
     </>
   );
 }

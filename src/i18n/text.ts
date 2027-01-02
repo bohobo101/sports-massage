@@ -2,6 +2,7 @@
 // Anatomy lessons and module content are translated per module (content/<lang>/), not here.
 export const DICTS: Record<'fr' | 'es' | 'de', Record<string, string>> = {
   fr: {
+    "Go to the lesson": "Aller à la leçon",
     "Common mix-ups": "Confusions fréquentes",
     "All common mix-ups": "Toutes les confusions fréquentes",
     "Test yourself": "Testez-vous",
@@ -436,6 +437,7 @@ export const DICTS: Record<'fr' | 'es' | 'de', Record<string, string>> = {
     "passed": "réussi",
   },
   es: {
+    "Go to the lesson": "Ir a la lección",
     "Common mix-ups": "Confusiones frecuentes",
     "All common mix-ups": "Todas las confusiones frecuentes",
     "Test yourself": "Ponte a prueba",
@@ -870,6 +872,7 @@ export const DICTS: Record<'fr' | 'es' | 'de', Record<string, string>> = {
     "passed": "superada",
   },
   de: {
+    "Go to the lesson": "Zur Lektion",
     "Common mix-ups": "Häufige Verwechslungen",
     "All common mix-ups": "Alle häufigen Verwechslungen",
     "Test yourself": "Teste dich selbst",
