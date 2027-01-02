@@ -1,3 +1,538 @@
 {
-  "lessons": []
+  "lessons": [
+    {
+      "id": "m1-l1-anatomical-position",
+      "title": "La position anatomique",
+      "sections": [
+        {
+          "id": "m1-l1-what",
+          "heading": "La pose « ta-da »",
+          "paragraphs": [
+            "Avant d’apprendre la moindre partie du corps, nous devons tous nous accorder sur une même posture de départ. Elle s’appelle la **position anatomique**, et chaque description de ce cours part d’elle.",
+            "Voici comment vous tenir. Debout, le dos droit, regardez droit devant vous. Pieds à plat sur le sol, légèrement écartés, orteils dirigés vers l’avant.",
+            "Maintenant les bras. Laissez-les pendre le long du corps, puis tournez les paumes vers l’avant, de sorte que les pouces pointent à l’opposé du corps. Voilà. Vous êtes en position anatomique.",
+            "Pourquoi se soucier des paumes ? Votre avant-bras compte deux os, le **radius** et l’**ulna**. Paumes vers l’avant, ils sont côte à côte. Paumes vers l’arrière, ils se croisent. Côte à côte, c’est beaucoup plus facile à décrire, donc on choisit les paumes vers l’avant."
+          ],
+          "picture": "L’assistant du magicien sort de la boîte, intact. Bras le long du corps, paumes tournées vers le public : ta-da ! Figez-le. Ce ta-da figé, c’est la position anatomique.",
+          "memoryAid": {
+            "title": "Ta-da !",
+            "text": "Debout bien droit, pieds tournés vers l’avant, bras le long du corps, paumes vers l’avant, comme le ta-da du magicien. Pas de paumes en ta-da, pas de position anatomique."
+          },
+          "onTheCouch": "Votre client passera toute la séance allongé, loin de tout ta-da. Ce n’est pas grave. Quand vous écrivez « point sensible sur le devant de la cuisse gauche », vous voulez dire le devant comme si la personne se tenait debout en ta-da. N’importe quel thérapeute qui lira vos notes trouvera le même endroit.",
+          "simpler": "Tenez-vous droit, pieds à plat et légèrement écartés, bras le long du corps, paumes vers l’avant. C’est la posture de référence. Les thérapeutes décrivent toujours le corps depuis cette posture, même si la personne est allongée ou penchée."
+        },
+        {
+          "id": "m1-l1-why",
+          "heading": "Leur gauche, pas la vôtre",
+          "paragraphs": [
+            "La gauche et la droite appartiennent toujours au corps que vous décrivez, jamais à vous.",
+            "Ainsi, quand vous faites face à votre client, son bras gauche se trouve à votre droite. Tout nouveau thérapeute s’y trompe au moins une fois. Mieux vaut se tromper ici, où ça ne coûte rien.",
+            "Le devant et le derrière obéissent à la même règle. Le devant du corps reste le devant, même quand le client est allongé face contre la table, le ventre écrasé contre le table."
+          ],
+          "picture": "Serrez la main de votre client. Votre main droite rejoint la sienne en travers : sa main droite est à votre gauche. Face à face, la gauche et la droite changent de côté.",
+          "memoryAid": {
+            "title": "Face à face",
+            "text": "Face à face, les côtés changent de place."
+          },
+          "onTheCouch": "Un client vous dit « c’est mon épaule droite ». Vous lui faites face, donc elle est à votre gauche. Avant de toucher quoi que ce soit, montrez du doigt et demandez : « celle-ci ? » Deux secondes de vérification évitent une demi-heure passée sur la mauvaise épaule.",
+          "simpler": "Le corps a un devant et un derrière fixes, et une gauche et une droite fixes. La posture de référence évite que les mots changent quand quelqu’un se retourne. La gauche du client est votre droite quand vous vous tenez face à lui."
+        },
+        {
+          "id": "m1-l1-prone-supine",
+          "heading": "Face contre table, face vers le ciel : ventral et dorsal",
+          "paragraphs": [
+            "Deux mots que vous utiliserez chaque jour sur la table de massage.",
+            "**Décubitus ventral** signifie allongé sur le ventre, face vers le bas. **Décubitus dorsal** signifie allongé sur le dos, face vers le haut.",
+            "Ventral et dorsal indiquent seulement la manière dont le client est allongé. Ils ne modifient pas les mots de direction de la leçon suivante. Le devant du corps reste le devant, quel que soit le sens dans lequel il est posé."
+          ],
+          "picture": "Dorsal : votre client est couché sur le dos, en équilibre avec un bol de soupe posé sur le ventre. On ne transporte de la soupe que face vers le haut. Ventral : le même client, face contre la table, le nez dans le têtière, bave discrètement (ils le font tous, n’en parlez jamais).",
+          "memoryAid": {
+            "title": "Colonne et nez",
+            "text": "Dorsal : allongé sur la colonne, face en l’air, avec un bol de soupe sur le ventre. Ventral : face vers le bas, nez écrasé."
+          },
+          "onTheCouch": "« Pourriez-vous vous retourner sur le dos, s’il vous plaît ? » signifie faire passer le client de ventral à dorsal. Vous entendrez ces deux mots dans chaque salle de soins, et vous les écrirez dans vos notes, par exemple « mollets traités en ventral ».",
+          "simpler": "Ventral veut dire allongé sur le ventre. Dorsal veut dire allongé sur le dos. Le devant du corps s’appelle toujours le devant, quelle que soit la position du client."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m1-q1-1",
+          "prompt": "En position anatomique, vers où sont tournées les paumes ?",
+          "options": [
+            "Vers les cuisses",
+            "Vers l’arrière, pouces rentrés",
+            "Vers le haut, comme un plateau",
+            "Vers l’avant, pouces à l’opposé du corps"
+          ],
+          "explanation": "Vers l’avant, pouces à l’opposé du corps : le ta-da. Les paumes vers les cuisses, c’est la position la plus naturelle quand on se détend, et c’est justement la mauvaise réponse qui tente. Paumes vers l’arrière ou en plateau, ce n’est pas un ta-da.",
+          "variants": [
+            {
+              "prompt": "Debout en position anatomique, vers où pointent vos pouces ?",
+              "options": [
+                "Vers votre corps",
+                "À l’opposé de votre corps",
+                "Droit vers le plafond",
+                "Derrière vous"
+              ],
+              "explanation": "À l’opposé du corps. Paumes tournées vers l’avant, les pouces pointent vers l’extérieur, et c’est pourquoi les deux os de l’avant-bras sont côte à côte."
+            },
+            {
+              "prompt": "Quelle posture est la position anatomique ?",
+              "options": [
+                "Bras écartés, paumes vers le bas",
+                "Bras le long du corps, paumes vers l’avant",
+                "Bras croisés, paumes vers l’arrière",
+                "Bras au-dessus de la tête"
+              ],
+              "explanation": "Bras le long du corps, paumes vers l’avant : la pose ta-da."
+            }
+          ]
+        },
+        {
+          "id": "m1-q1-2",
+          "prompt": "Un client est allongé face contre la table. Quelle posture utilisez-vous encore pour décrire son corps ?",
+          "options": [
+            "La position anatomique",
+            "Sa posture de détente allongée",
+            "Une posture assise",
+            "Celle que la table permet"
+          ],
+          "explanation": "Toujours la position anatomique. Quelle que soit la position du client, allongé, assis ou tordu, on le décrit comme s’il se tenait debout en ta-da. Une seule posture pour tous évite les discussions sur le sens de « devant ». Les autres réponses changeraient d’un client à l’autre.",
+          "variants": [
+            {
+              "prompt": "Un client est allongé face vers le plafond. Quelle posture utilisez-vous encore pour décrire son corps ?",
+              "options": [
+                "Sa posture allongée",
+                "La position anatomique",
+                "Allongé sur le côté",
+                "Celle qu’il a choisie"
+              ],
+              "explanation": "La position anatomique. Décrire chaque corps depuis elle garde les mots identiques, quelle que soit la posture du client."
+            }
+          ]
+        },
+        {
+          "id": "m1-q1-3",
+          "prompt": "Vous vous tenez face à un client. Son bras gauche est de quel côté, de votre point de vue ?",
+          "options": [
+            "Votre gauche",
+            "Droit devant vous",
+            "Votre droite",
+            "Ça dépend de la position allongée"
+          ],
+          "explanation": "Votre droite. Face à face, les côtés changent de place. La gauche et la droite appartiennent toujours au corps du client, donc la réponse ne dépend ni de l’endroit où vous vous tenez ni de sa position.",
+          "variants": [
+            {
+              "prompt": "Vous faites face à un client. Son genou droit est de quel côté, de votre point de vue ?",
+              "options": [
+                "Votre droite",
+                "Votre gauche",
+                "Droit devant vous",
+                "Ça dépend de sa posture"
+              ],
+              "explanation": "Votre gauche. Face à face, les côtés changent de place, donc le genou droit du client est à votre gauche."
+            }
+          ]
+        },
+        {
+          "id": "m1-q1-4",
+          "prompt": "Un client est allongé face vers le plafond. Comment appelle-t-on cette position ?",
+          "options": [
+            "Ventral",
+            "Dorsal",
+            "Allongé sur le côté",
+            "La position anatomique"
+          ],
+          "explanation": "Dorsal : allongé sur la colonne, avec la soupe. Ventral est face vers le bas, à plat sur le nez. Allongé sur le côté veut dire couché sur un flanc. La position anatomique se prend debout, ce n’est donc pas une façon de s’allonger sur la table.",
+          "variants": [
+            {
+              "prompt": "Un client est allongé face vers le bas, le nez dans le têtière. Comment appelle-t-on cette position ?",
+              "options": [
+                "Dorsal",
+                "Ventral",
+                "La position anatomique",
+                "Latéral"
+              ],
+              "explanation": "Ventral : allongé sur le ventre. Dorsal est l’inverse, allongé face vers le haut."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "m1-l2-directional-terms",
+      "title": "Termes de direction",
+      "sections": [
+        {
+          "id": "m1-l2-pairs",
+          "heading": "Les couples opposés",
+          "paragraphs": [
+            "Les mots de direction vont par couples opposés, comme les chaussettes. Apprenez-en un, vous aurez son jumeau gratuitement.",
+            "Chaque mot indique où se trouve une chose par rapport à une autre. On les rencontre donc toujours dans une phrase comme « le genou est supérieur à la cheville ».",
+            "**Antérieur** signifie vers l’avant. **Postérieur** signifie vers l’arrière. Votre nez est antérieur. Vos omoplates sont postérieures.",
+            "**Supérieur** signifie vers la tête. **Inférieur** signifie vers les pieds. Votre menton est supérieur à votre nombril, et votre nombril est inférieur à votre menton.",
+            "Le **plan médian** est une ligne imaginaire qui traverse votre corps en son milieu, en passant par le nez et le nombril.",
+            "**Médial** signifie vers le plan médian. **Latéral** signifie à l’écart, vers l’extérieur. Votre nez est médial par rapport à vos oreilles, et vos oreilles sont latérales par rapport à votre nez."
+          ],
+          "picture": "Supérieur, c’est Superman, qui vole toujours vers la tête. Inférieur, c’est en bas, près des pieds. Postérieur, c’est votre derrière, à l’arrière. Médial, c’est un fouineur qui se place au milieu de tout. Latéral, c’est quelqu’un qui sort discrètement par la porte de côté en disant « à plus tard ».",
+          "memoryAid": {
+            "title": "Derrière au dos, Superman en haut",
+            "text": "Votre postérieur, c’est votre derrière, et il est à l’arrière. Superman est supérieur, il vole au-dessus de tous. Le fouineur reste médial, au milieu de tout. Le latéral fait signe « à plus tard » par la porte de côté."
+          },
+          "onTheCouch": "Vos notes pourraient dire « tension en bande sur la face latérale de la cuisse, sensible juste au-dessus du genou (supérieur) ». Un autre thérapeute trouvera ce point exact sans vous appeler. C’est pour cela que nous utilisons ces mots savants.",
+          "simpler": "Couples de contraires : devant et derrière (antérieur et postérieur), côté tête et côté pieds (supérieur et inférieur), et milieu et extérieur (médial et latéral). Médial veut dire plus près de la ligne médiane. Latéral veut dire plus loin de la ligne médiane."
+        },
+        {
+          "id": "m1-l2-limbs",
+          "heading": "Bras et jambes : proximal et distal",
+          "paragraphs": [
+            "**Proximal** et **distal** sont des mots pour les bras et les jambes.",
+            "Le truc, c’est de savoir d’où on mesure : le point où le membre se rattache au tronc. C’est l’épaule pour le bras et la hanche pour la jambe. Pas la ligne médiane. Beaucoup de gens se font piéger ici, alors prenez votre temps.",
+            "Proximal veut dire plus près du point de rattachement au tronc. Distal veut dire plus loin. Votre coude est proximal par rapport à votre poignet. Vos doigts sont distaux par rapport à votre coude. Votre genou est distal par rapport à votre hanche.",
+            "Chaque os d’un membre a lui aussi une extrémité proximale et une extrémité distale. Le **fémur**, l’os de la cuisse, a son extrémité proximale à la hanche et son extrémité distale au genou."
+          ],
+          "picture": "Fémur rime avec lémur. Un lémurien grimpe sur vos genoux et s’assoit, donc il est assis sur vos fémurs, vos deux os de la cuisse. Son petit visage est près de vos hanches, près du corps : proximal. Sa longue queue rayée pend vers vos genoux, loin : distal.",
+          "memoryAid": {
+            "title": "Proche copain, cousin éloigné",
+            "text": "Proximal, c’est votre proche copain, tout près du tronc. Distal, c’est le cousin éloigné, à l’autre bout."
+          },
+          "onTheCouch": "Un coureur pointe son tibia et dit que ça fait mal « plus bas ». Vous notez « sensible sur la face médiale du tibia, tiers distal ». Distal indique au suivant qu’il s’agit de l’extrémité la plus proche de la cheville, sans deviner ce que « plus bas » voulait dire.",
+          "simpler": "Proximal et distal concernent les bras et les jambes. Partez du point où le bras ou la jambe rejoint le corps. Ce qui est près de ce point est proximal. Ce qui en est loin est distal. Le poignet est distal par rapport au coude."
+        },
+        {
+          "id": "m1-l2-surface",
+          "heading": "Surface et profondeur, même côté et côté opposé",
+          "paragraphs": [
+            "**Superficiel** signifie plus près de la surface du corps. **Profond** signifie plus en dedans. Votre peau est superficielle par rapport à vos muscles, et vos os sont profonds par rapport à eux.",
+            "**Ipsilatéral** signifie du même côté du corps. **Controlatéral** signifie du côté opposé. Votre main droite et votre pied droit sont ipsilatéraux. Votre main droite et votre pied gauche sont controlatéraux."
+          ],
+          "picture": "Superficiel, c’est la personne à la fête qui ne parle que de vos cheveux. Profond, c’est l’ami qui vous coince dans la cuisine à 2 h du matin pour discuter du sens de la vie. « Ipsi » ressemble à « c’est pareil ». « Contra » évoque le contraire, l’ami qui choisit toujours l’autre côté.",
+          "memoryAid": {
+            "title": "Effleure, creuse, même, contraire",
+            "text": "Superficiel effleure la surface comme un galet sur un étang, profond creuse. Ipsilatéral, c’est le même côté, controlatéral, c’est le côté contraire."
+          },
+          "onTheCouch": "Vos notes indiqueront à quelle profondeur vous avez travaillé et de quel côté, par exemple « effleurages superficiels seulement sur le mollet droit ». Écrivez « ipsilatéral » ou « controlatéral » quand un client ressent quelque chose du même côté ou de l’autre côté de la zone que vous travaillez.",
+          "simpler": "Superficiel veut dire près de la peau. Profond veut dire plus en dedans. Ipsilatéral veut dire du même côté du corps. Controlatéral veut dire du côté opposé."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m1-q2-1",
+          "prompt": "Quel terme signifie « vers l’arrière » ?",
+          "options": [
+            "Antérieur",
+            "Supérieur",
+            "Postérieur",
+            "Médial"
+          ],
+          "explanation": "Postérieur, comme votre postérieur, votre derrière, qui est à l’arrière. Antérieur est son partenaire opposé, le devant. Supérieur veut dire vers la tête et médial vers la ligne médiane, donc aucun des deux ne concerne l’arrière.",
+          "variants": [
+            {
+              "prompt": "Quel terme signifie vers l’avant du corps ?",
+              "options": [
+                "Postérieur",
+                "Inférieur",
+                "Antérieur",
+                "Médial"
+              ],
+              "explanation": "Antérieur, le devant. Postérieur est son contraire, l’arrière."
+            }
+          ]
+        },
+        {
+          "id": "m1-q2-2",
+          "prompt": "Le coude est ___ par rapport au poignet.",
+          "options": [
+            "Proximal",
+            "Distal",
+            "Médial",
+            "Inférieur"
+          ],
+          "explanation": "Proximal. On mesure depuis le point où le bras rejoint le tronc, à l’épaule. Le coude est plus près de l’épaule que le poignet, c’est donc le proche copain. Distal est dans le mauvais sens. Inférieur est faux aussi, car en position anatomique le coude est au-dessus du poignet, et pour les membres on utilise de toute façon proximal et distal.",
+          "variants": [
+            {
+              "prompt": "Le poignet est ___ par rapport au coude.",
+              "options": [
+                "Proximal",
+                "Distal",
+                "Médial",
+                "Superficiel"
+              ],
+              "explanation": "Distal. Le bras rejoint le tronc à l’épaule, donc le poignet est plus loin de ce point que le coude."
+            }
+          ]
+        },
+        {
+          "id": "m1-q2-3",
+          "prompt": "Le nez est ___ par rapport aux oreilles.",
+          "options": [
+            "Latéral",
+            "Inférieur",
+            "Superficiel",
+            "Médial"
+          ],
+          "explanation": "Médial. Le nez se trouve sur la ligne médiane et les oreilles sont à l’extérieur, sur les côtés. Donc les oreilles sont latérales par rapport au nez, et le nez est médial par rapport aux oreilles. Vérifiez toujours dans quel sens se lit la phrase.",
+          "variants": [
+            {
+              "prompt": "Les oreilles sont ___ par rapport au nez.",
+              "options": [
+                "Médiales",
+                "Latérales",
+                "Supérieures",
+                "Profondes"
+              ],
+              "explanation": "Latérales. Le nez est sur la ligne médiane et les oreilles sont sur les côtés, plus loin de la ligne médiane."
+            }
+          ]
+        },
+        {
+          "id": "m1-q2-4",
+          "prompt": "La peau est ___ par rapport aux muscles qui se trouvent dessous.",
+          "options": [
+            "Profonde",
+            "Superficielle",
+            "Proximale",
+            "Controlatérale"
+          ],
+          "explanation": "Superficielle : la peau est en surface, la personne de la fête qui ne parle que de vos cheveux. Les muscles sont profonds par rapport à la peau. Proximal concerne les membres et controlatéral concerne les côtés, donc aucun des deux ne décrit la profondeur.",
+          "variants": [
+            {
+              "prompt": "Les muscles sont ___ par rapport à la peau.",
+              "options": [
+                "Superficiels",
+                "Profonds",
+                "Distaux",
+                "Médiaux"
+              ],
+              "explanation": "Profonds. Les muscles se trouvent sous la peau, plus loin de la surface."
+            }
+          ]
+        },
+        {
+          "id": "m1-q2-6",
+          "prompt": "Un client montre un point de sa cuisse juste au-dessus du genou. De quelle extrémité du fémur s’agit-il ?",
+          "options": [
+            "L’extrémité proximale",
+            "L’extrémité distale",
+            "L’extrémité postérieure",
+            "L’extrémité controlatérale"
+          ],
+          "explanation": "L’extrémité distale. La queue du lémurien pend vers le genou, loin de l’endroit où la jambe rejoint le tronc, à la hanche. L’extrémité proximale est en haut, à la hanche, près du visage du lémurien. Postérieur veut dire l’arrière et controlatéral veut dire l’autre côté, et aucun des deux ne désigne une extrémité d’os.",
+          "variants": [
+            {
+              "prompt": "Un client montre un point de la cuisse, près de la hanche. De quelle extrémité du fémur s’agit-il ?",
+              "options": [
+                "L’extrémité distale",
+                "L’extrémité proximale",
+                "L’extrémité latérale",
+                "L’extrémité superficielle"
+              ],
+              "explanation": "L’extrémité proximale. La hanche est l’endroit où la jambe rejoint le tronc, donc un point proche de la hanche se trouve à l’extrémité proximale."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "m1-l3-planes-and-movements",
+      "title": "Plans et mouvements",
+      "sections": [
+        {
+          "id": "m1-l3-planes",
+          "heading": "Les trois plans",
+          "paragraphs": [
+            "Un **plan** est une feuille plate imaginaire qui traverse le corps. Aucun découpage réel, promis.",
+            "Il existe trois plans, et chacun vous coupe d’une façon différente.",
+            "Le **plan sagittal** vous divise en un côté gauche et un côté droit. Le nom vient de « sagitta », le mot latin pour « flèche ». Imaginez une flèche qui traverse votre corps d’avant en arrière, et vous avez compris.",
+            "Le **plan frontal**, aussi appelé **plan coronal**, vous divise en une moitié avant et une moitié arrière.",
+            "Le **plan transversal** coupe horizontalement, en une moitié haute et une moitié basse. On l’appelle aussi parfois le **plan horizontal**."
+          ],
+          "picture": "Sagittal : un archer tire une flèche dans votre nez, qui ressort à l’arrière de la tête. Frontal : vous heurtez une porte vitrée face la première. Transversal : un magicien vous coupe en deux à la scie, haut d’un côté, bas de l’autre.",
+          "memoryAid": {
+            "title": "Archer, porte vitrée, scie",
+            "text": "Sagittal : la flèche de l’archer va d’avant en arrière et vous sépare en gauche et droite.\nFrontal : la porte vitrée vous sépare en avant et arrière.\nTransversal : la scie du magicien vous sépare en haut et en bas."
+          },
+          "onTheCouch": "Les kinésithérapeutes, les coachs et votre formateur parleront tous en plans. Quand un coach dit qu’un footballeur est « faible dans le plan frontal », vous saurez qu’il parle des mouvements de côté à côté, et non d’avant en arrière.",
+          "simpler": "Le plan sagittal coupe le corps en gauche et droite, comme une flèche au milieu. Le plan frontal le coupe en avant et arrière. Le plan transversal le coupe en travers, en moitiés haute et basse."
+        },
+        {
+          "id": "m1-l3-movements",
+          "heading": "Quels mouvements se font dans quel plan",
+          "paragraphs": [
+            "Voici l’astuce. Un mouvement appartient à un plan quand la partie du corps se déplace le long de cette feuille plate, en restant parallèle à elle.",
+            "Plan sagittal : la **flexion** et l’**extension**, les mouvements d’avant en arrière. Pensez à plier le coude, donner un coup de pied dans un ballon, hocher la tête pour dire oui ou toucher ses orteils.",
+            "La flexion plie en général une articulation, en réduisant l’angle entre les os. L’extension la redresse.",
+            "Plan frontal : l’**abduction** et l’**adduction**, les mouvements de côté à côté. Pensez à lever le bras sur le côté, faire un jumping jack ou vous pencher de côté pour ramasser un sac de courses.",
+            "L’abduction éloigne un membre du plan médian. L’adduction le ramène.",
+            "Plan transversal : la **rotation**, les mouvements de torsion. Pensez à secouer la tête pour dire non, ou vous tourner pour regarder derrière vous."
+          ],
+          "picture": "Sagittal : vous marchez dans un couloir très étroit. Tout ce que vous pouvez faire sans heurter les murs (marcher, donner un coup de pied, hocher la tête, saluer) est sagittal. Frontal : vous êtes plaqué contre la porte vitrée. Tout ce que vous pouvez faire en restant collé à la vitre (jumping jacks, flexions latérales) est frontal. Transversal : vous êtes dans un cerceau de hula. Tout ce qui vous fait tourner à l’intérieur du cerceau est transversal.",
+          "memoryAid": {
+            "title": "Oui, non, peut-être",
+            "text": "Hocher la tête pour dire oui : sagittal. Secouer pour dire non : transversal. Pencher l’oreille vers l’épaule pour un « peut-être » : frontal. Et aBduction : le Bras s’écarte ; aDDuction : on l’aDDitionne au corps."
+          },
+          "onTheCouch": "Quand vous évaluez une épaule, vous demanderez au client de lever le bras vers l’avant (flexion), sur le côté (abduction) et de le faire tourner, puis vous noterez celui qui fait mal ou qui s’arrête trop tôt.",
+          "simpler": "La flexion plie une articulation, et l’extension la redresse. L’abduction éloigne un membre du milieu du corps, et l’adduction le ramène vers le milieu. La rotation fait tourner une partie autour de son propre axe longitudinal."
+        },
+        {
+          "id": "m1-l3-frontal-traps",
+          "heading": "Les deux pièges du plan frontal",
+          "paragraphs": [
+            "Le plan frontal piège presque tout le monde, voici donc les deux pièges classiques.",
+            "Premier piège : le haussement d’épaules. Vos épaules montent et descendent tout droit, on croirait donc que c’est sagittal. Ce n’est pas le cas, car sagittal veut dire d’avant en arrière. Collez-vous à la porte vitrée et vous pouvez hausser les épaules sans les décoller de la vitre. Les omoplates glissent de haut en bas dans le plan frontal.",
+            "Second piège : la roue. Vous tournez sur vous-même, on croirait donc à une rotation dans le plan transversal. Ce n’est pas le cas. Tout votre corps se déploie sur le côté, plaqué contre la porte vitrée pendant toute la rotation, donc une roue est frontale.",
+            "Comparez avec une roulade avant. Elle se fait tête en bas dans le couloir étroit, donc elle est sagittale.",
+            "Le test : est-ce que je peux le faire en étant plaqué contre la porte vitrée ? Si oui, c’est frontal."
+          ],
+          "picture": "Une roue est une personne en forme de coupe-pizza qui roule le long de la porte vitrée. Une roulade avant est un hérisson qui dévale le couloir étroit.",
+          "memoryAid": {
+            "title": "Test de la porte vitrée",
+            "text": "Les haussements d’épaules et les roues restent collés à la vitre. Si ça peut se faire plaqué contre la porte vitrée, c’est frontal."
+          },
+          "onTheCouch": "Un client dit que ça fait mal quand il lève le bras sur le côté. Vous notez « douleur à l’abduction ». Quiconque lit vos notes connaît tout de suite le mouvement et le plan (frontal), sans un mot de plus.",
+          "simpler": "Dans le plan frontal, le corps bouge de côté à côté. Un haussement d’épaules et une roue sont tous deux des mouvements du plan frontal. Si vous pouvez faire le mouvement en étant plaqué contre un mur, il est dans le plan frontal."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m1-q3-1",
+          "prompt": "Quel plan divise le corps en moitiés gauche et droite ?",
+          "options": [
+            "Frontal",
+            "Coronal",
+            "Transversal",
+            "Sagittal"
+          ],
+          "explanation": "Sagittal : la flèche de Cupidon qui traverse le nez. Frontal et coronal sont deux noms du même plan, la porte vitrée, qui sépare l’avant de l’arrière. Transversal est la scie du magicien, qui sépare le haut du bas.",
+          "variants": [
+            {
+              "prompt": "Quel plan va d’avant en arrière et divise le corps en moitiés gauche et droite ?",
+              "options": [
+                "Frontal",
+                "Transversal",
+                "Sagittal",
+                "Oblique"
+              ],
+              "explanation": "Sagittal, la flèche qui traverse le nez. Frontal est la porte vitrée, qui divise le corps en avant et arrière."
+            }
+          ]
+        },
+        {
+          "id": "m1-q3-2",
+          "prompt": "Plier le coude est quel mouvement, et dans quel plan ?",
+          "options": [
+            "Abduction, frontal",
+            "Flexion, sagittal",
+            "Rotation, transversal",
+            "Adduction, sagittal"
+          ],
+          "explanation": "Flexion dans le plan sagittal. L’avant-bras se porte vers l’avant et vers le haut, dans le couloir étroit. L’abduction est frontale et la rotation transversale, donc aucune des deux ne correspond à une flexion. « Adduction, sagittal » est une erreur, car l’adduction appartient au plan frontal.",
+          "variants": [
+            {
+              "prompt": "Tendre le genou est quel mouvement, et dans quel plan ?",
+              "options": [
+                "Extension, sagittal",
+                "Abduction, frontal",
+                "Rotation, transversal",
+                "Flexion, sagittal"
+              ],
+              "explanation": "Extension dans le plan sagittal. La partie basse de la jambe part vers l’avant et vers l’extérieur, dans le couloir étroit. Plier le genou est une flexion."
+            }
+          ]
+        },
+        {
+          "id": "m1-q3-3",
+          "prompt": "Lever le bras sur le côté s’appelle comment ?",
+          "options": [
+            "Adduction",
+            "Extension",
+            "Abduction",
+            "Rotation"
+          ],
+          "explanation": "Abduction : le bras est éloigné de la ligne médiane, enlevé par des extraterrestres. L’adduction le ramène. L’extension est un mouvement sagittal et la rotation est une torsion, donc aucune des deux n’est un élan vers le côté.",
+          "variants": [
+            {
+              "prompt": "Ramener le bras vers le corps s’appelle comment ?",
+              "options": [
+                "Abduction",
+                "Adduction",
+                "Flexion",
+                "Rotation"
+              ],
+              "explanation": "Adduction, le contraire de l’abduction. Elle ramène le membre vers la ligne médiane."
+            }
+          ]
+        },
+        {
+          "id": "m1-q3-4",
+          "prompt": "Un client hausse les épaules vers les oreilles. Dans quel plan se fait ce mouvement ?",
+          "options": [
+            "Frontal",
+            "Sagittal",
+            "Transversal",
+            "Aucun plan, c’est juste de haut en bas"
+          ],
+          "explanation": "Frontal. Les épaules glissent de haut en bas le long de la porte vitrée sans la quitter. Le mouvement semble sagittal, mais les mouvements sagittaux vont d’avant en arrière. Il n’y a pas de torsion, donc ce n’est pas transversal, et chaque mouvement appartient à un plan.",
+          "variants": [
+            {
+              "prompt": "Un client monte les deux épaules vers les oreilles. Dans quel plan se fait ce mouvement ?",
+              "options": [
+                "Sagittal",
+                "Transversal",
+                "Frontal",
+                "Oblique"
+              ],
+              "explanation": "Frontal. Les épaules glissent de haut en bas le long de la porte vitrée sans la quitter."
+            }
+          ]
+        },
+        {
+          "id": "m1-q3-5",
+          "prompt": "Dans quel plan se fait une roue ?",
+          "options": [
+            "Sagittal",
+            "Transversal",
+            "Il change à mi-chemin",
+            "Frontal"
+          ],
+          "explanation": "Frontal. Le corps se déploie sur le côté, plaqué le long de la porte vitrée pendant tout le mouvement. Ça ressemble à une rotation, ce qui pousse vers le transversal, mais le transversal veut dire tourner à l’intérieur du cerceau de hula. Une roulade avant serait sagittale.",
+          "variants": [
+            {
+              "prompt": "Un client se penche sur le côté, en amenant une oreille vers l’épaule. Dans quel plan est ce mouvement ?",
+              "options": [
+                "Sagittal",
+                "Transversal",
+                "Frontal",
+                "Oblique"
+              ],
+              "explanation": "Frontal. Le corps se plie sur le côté, plaqué contre la porte vitrée."
+            }
+          ]
+        },
+        {
+          "id": "m1-q3-6",
+          "prompt": "Secouer la tête pour dire non se fait dans quel plan ?",
+          "options": [
+            "Sagittal",
+            "Transversal",
+            "Frontal",
+            "Les trois à la fois"
+          ],
+          "explanation": "Transversal : la tête tourne à l’intérieur du cerceau de hula. Hocher la tête pour dire oui est sagittal, et pencher l’oreille vers l’épaule (peut-être) est frontal.",
+          "variants": [
+            {
+              "prompt": "Hocher la tête pour dire oui se fait dans quel plan ?",
+              "options": [
+                "Frontal",
+                "Sagittal",
+                "Transversal",
+                "Oblique"
+              ],
+              "explanation": "Sagittal : la tête bascule d’avant en arrière, à travers la flèche."
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }

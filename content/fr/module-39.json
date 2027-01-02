@@ -1,3 +1,479 @@
 {
-  "lessons": []
+  "lessons": [
+    {
+      "id": "m39-l1-duties",
+      "title": "Qui est responsable de quoi",
+      "sections": [
+        {
+          "id": "m39-l1-duty",
+          "heading": "Devoir de diligence et loi principale",
+          "paragraphs": [
+            "Le **devoir de diligence** signifie que vous devez prendre un soin raisonnable pour ne pas nuire aux personnes que votre travail touche. Si vous manquez à ce devoir, vous pouvez faire face à une réclamation, une amende, ou perdre votre assurance ou votre adhésion.",
+            "La loi principale est la **Health and Safety at Work etc Act 1974**, la loi sur la santé et la sécurité au travail de 1974. Elle impose des devoirs aux employeurs, aux salariés et à certains indépendants.",
+            "Les **employeurs** doivent protéger le personnel et le public dans la mesure du **raisonnablement praticable**. Cela signifie peser le risque contre le coût, le temps et les efforts nécessaires pour le corriger.",
+            "Les **salariés** doivent veiller à leur propre sécurité et à celle des autres, et coopérer.",
+            "Si vous êtes **indépendant**, la loi s’applique lorsque votre travail pourrait mettre d’autres personnes en danger. Vous soignez des clients, donc planifiez comme si elle s’appliquait."
+          ],
+          "picture": "Un parapluie partagé. L’employeur l’achète, et le salarié doit le tenir correctement.",
+          "memoryAid": {
+            "title": "1974, la tâche de tous",
+            "text": "Les employeurs fournissent, les salariés coopèrent."
+          },
+          "onTheCouch": "Avant d’ouvrir, demandez-vous : « qui pourrait être blessé par mon travail, et qu’ai-je fait pour l’éviter ? » Notez la réponse.",
+          "simpler": "Vous devez veiller à ne blesser personne. Les patrons doivent protéger les gens, et les salariés doivent aider."
+        },
+        {
+          "id": "m39-l1-employer",
+          "heading": "Si vous embauchez quelqu’un",
+          "paragraphs": [
+            "Le jour où vous employez quelqu’un, d’autres règles s’appliquent.",
+            "**Assurance responsabilité civile employeur** d’au moins 5 millions de livres, sinon vous risquez une amende pouvant aller jusqu’à 2 500 livres par jour sans assurance.",
+            "L’**affiche de la loi sur la santé et la sécurité** au mur, ou la brochure remise à chaque salarié.",
+            "Une politique écrite de santé et de sécurité, et des évaluations des risques écrites, dès que vous avez **cinq salariés ou plus**.",
+            "Des locaux à une température raisonnable, en général d’au moins 16 °C pour un travail en intérieur. Les clients déshabillés ont besoin d’une température plus élevée.",
+            "Lois du cahier à connaître : **PUWER** pour les équipements sûrs, **COSHH** pour les substances, les règles sur les **EPI** pour les gants et les tabliers, les règles sur le **bruit au travail**, et le **Management of Health and Safety at Work Regulations 1999**, qui exige des évaluations des risques."
+          ],
+          "picture": "Passer d’un studio à une colocation. De nouvelles règles sont affichées sur le frigo.",
+          "memoryAid": {
+            "title": "Cinq salariés, on l’écrit",
+            "text": "En dessous de cinq, vous le faites quand même. À partir de cinq, vous devez le consigner."
+          },
+          "onTheCouch": "Même si vous travaillez seul, gardez une politique d’une page et une évaluation des risques d’une page. Les lieux les demandent souvent.",
+          "simpler": "Si vous employez des personnes, il vous faut une assurance, une affiche, et, avec cinq salariés ou plus, des documents écrits sur la sécurité."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m39-q1-1",
+          "prompt": "Que signifie « raisonnablement praticable » ?",
+          "options": [
+            "Ne faire que ce qui est gratuit",
+            "Peser le risque contre le coût, le temps et les efforts nécessaires pour le maîtriser",
+            "Supprimer totalement chaque risque",
+            "Faire tout ce que le client préfère"
+          ],
+          "explanation": "La loi n’attend pas un risque nul. Elle attend que vous fassiez ce qui est raisonnable au regard de la gravité du danger."
+        },
+        {
+          "id": "m39-q1-2",
+          "prompt": "Quel est le minimum de couverture de la responsabilité civile employeur ?",
+          "options": [
+            "50 000 livres",
+            "500 000 livres",
+            "1 million de livres",
+            "5 millions de livres"
+          ],
+          "explanation": "GOV.UK indique au moins 5 millions de livres auprès d’un assureur agréé. Ne pas être assuré peut coûter jusqu’à 2 500 livres par jour."
+        },
+        {
+          "id": "m39-q1-3",
+          "prompt": "À partir de combien de salariés devez-vous consigner par écrit les résultats de votre évaluation des risques ?",
+          "options": [
+            "5",
+            "1",
+            "10",
+            "50"
+          ],
+          "explanation": "L’obligation de consigner commence à cinq. Vous devez tout de même évaluer les risques avec moins de salariés, et une copie écrite est prudente à n’importe quelle taille."
+        },
+        {
+          "id": "m39-q1-4",
+          "prompt": "Quelle loi est la principale loi sur la santé et la sécurité en Grande-Bretagne ?",
+          "options": [
+            "Equality Act 2010",
+            "Care Act 2014",
+            "Health and Safety at Work etc Act 1974",
+            "Data Protection Act 2018"
+          ],
+          "explanation": "La loi de 1974 est la base sur laquelle reposent les autres règles de sécurité. Les autres traitent de la discrimination, des soins et des données personnelles."
+        }
+      ]
+    },
+    {
+      "id": "m39-l2-risk",
+      "title": "Comment faire une évaluation des risques",
+      "sections": [
+        {
+          "id": "m39-l2-hazard-risk",
+          "heading": "Danger ou risque ?",
+          "paragraphs": [
+            "Un **danger** est tout ce qui peut causer un dommage. Un **risque** est la probabilité de ce dommage, et sa gravité.",
+            "De l’huile sur le sol est un danger. Une personne qui glisse dessus et se casse la hanche, c’est le risque.",
+            "Les cinq étapes de la HSE : **identifier** les dangers, **évaluer** les risques, les **maîtriser**, **consigner** vos constats, et **réexaminer** les mesures.",
+            "Pensez aux personnes qui demandent davantage d’attention : enfants, personnes âgées, personnes enceintes et personnes handicapées."
+          ],
+          "picture": "Un requin dans la mer est un danger. Nager à côté de lui est un risque. Le regarder depuis la plage n’en est pas vraiment un.",
+          "memoryAid": {
+            "title": "Ici, Éviter Maintes Chutes Rassure",
+            "text": "Identifier, Évaluer, Maîtriser, Consigner, Réexaminer."
+          },
+          "onTheCouch": "Traversez votre salle comme le ferait un client : porte, sol, table, câbles, bougies, huiles. Cette traversée est la première étape.",
+          "simpler": "Un danger est quelque chose qui peut vous blesser. Le risque est la probabilité que cela arrive. Repérez-le, jugez-le, corrigez-le, notez-le, puis vérifiez à nouveau."
+        },
+        {
+          "id": "m39-l2-score",
+          "heading": "Noter et corriger",
+          "paragraphs": [
+            "Votre cahier note chaque risque sur 25. Donnez une **probabilité** de 1 à 5 et une **gravité** de 1 à 5, puis **multipliez-les**. Un score de 12 ou plus est élevé.",
+            "Exemple : un câble mal fixé près de la table. Probabilité 4, gravité 3, score 12. Fixez le câble au sol et déplacez la lampe, et la probabilité tombe à 1. Le nouveau score est 3.",
+            "Pour choisir une correction, utilisez **ERIC** dans l’ordre : **Éliminer** le danger, **Réduire** le risque, **Isoler** les personnes du danger, **Contrôler** ce qui reste avec des règles ou des gants.",
+            "Réexaminez après un accident, un presque-accident, ou lorsque vous changez de salle, de matériel ou de personnel."
+          ],
+          "picture": "Une échelle. Le barreau du haut est la suppression du danger. Le barreau du bas est la distribution de gants.",
+          "memoryAid": {
+            "title": "ERIC corrige, en commençant par le haut",
+            "text": "Éliminer, Réduire, Isoler, Contrôler."
+          },
+          "onTheCouch": "Notez trois dangers dans votre espace de travail ce soir, puis notez-les à nouveau après une correction.",
+          "simpler": "Probabilité multipliée par le préjudice donne un score. Essayez d’abord de supprimer le danger. Si vous ne le pouvez pas, rendez-le plus petit."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m39-q2-1",
+          "prompt": "De l’huile a coulé sur le sol. Lequel est le risque ?",
+          "options": [
+            "L’huile",
+            "Un client qui glisse et se blesse",
+            "Le sol",
+            "La bouteille"
+          ],
+          "explanation": "L’huile est le danger, car elle peut causer un dommage. Le risque est la probabilité et les conséquences qu’une personne glisse dessus."
+        },
+        {
+          "id": "m39-q2-2",
+          "prompt": "Probabilité 3, gravité 4. Quel est le score ?",
+          "options": [
+            "7",
+            "1",
+            "34",
+            "12"
+          ],
+          "explanation": "On multiplie, donc 3 fois 4 font 12. Les additionner pour obtenir 7 est l’erreur habituelle. Sur l’échelle du cahier, 12 est déjà élevé."
+        },
+        {
+          "id": "m39-q2-3",
+          "prompt": "Quelle correction est la plus forte selon ERIC ?",
+          "options": [
+            "Supprimer complètement le danger",
+            "Poser un panneau d’avertissement",
+            "Porter des gants",
+            "Dire aux gens de faire attention"
+          ],
+          "explanation": "Éliminer vient en premier, car il ne reste rien qui puisse mal tourner. Les panneaux, les gants et les rappels ne fonctionnent que si les gens font ce qu’il faut à chaque fois."
+        },
+        {
+          "id": "m39-q2-4",
+          "prompt": "Quand devez-vous réexaminer une évaluation des risques ?",
+          "options": [
+            "Jamais, une fois rédigée",
+            "Seulement si un client le demande",
+            "Après un accident ou un presque-accident, ou quand quelque chose change",
+            "Tous les dix ans"
+          ],
+          "explanation": "Un nouveau matériel, une nouvelle salle ou un presque-accident peuvent tous créer de nouveaux risques. Une ancienne évaluation peut ne plus correspondre à ce que vous faites."
+        }
+      ]
+    },
+    {
+      "id": "m39-l3-accidents",
+      "title": "Accidents, premiers secours, incendie et électricité",
+      "sections": [
+        {
+          "id": "m39-l3-first-aid",
+          "heading": "Premiers secours et déclaration",
+          "paragraphs": [
+            "Les employeurs doivent disposer de secours adaptés. Pour un petit lieu à faible risque, cela peut être une trousse de secours bien garnie et une **personne désignée** qui s’en occupe et appelle à l’aide.",
+            "Si vous travaillez seul, gardez une trousse, connaissez l’adresse à donner au numéro d’urgence de votre pays, et suivez une formation aux premiers secours. Beaucoup d’organismes professionnels l’exigent.",
+            "Consignez chaque accident dans un **registre des accidents** : qui, quoi, quand, où, et ce que vous avez fait.",
+            "Les accidents graves doivent être déclarés au titre du **RIDDOR**. Cela couvre les décès, les blessures spécifiées comme la plupart des fractures (pas celles des doigts, des pouces ou des orteils), et une personne extérieure emmenée à l’hôpital pour y être soignée à cause du travail.",
+            "La déclaration doit parvenir dans un délai de **10 jours**. Si un salarié ne peut pas faire son travail habituel pendant **plus de sept jours**, le délai est de **15 jours**."
+          ],
+          "picture": "Trois boîtes sur une étagère : une verte pour les pansements, un carnet pour les notes, et un téléphone rouge pour les cas graves.",
+          "memoryAid": {
+            "title": "Dix jours pour les blessures graves, quinze pour l’arrêt de travail",
+            "text": "10 jours pour un préjudice grave. 15 jours pour plus de sept jours d’arrêt."
+          },
+          "onTheCouch": "Affichez l’adresse complète et le code postal de votre salle près du téléphone. En cas de panique, on oublie.",
+          "simpler": "Gardez une trousse de secours. Notez chaque accident. Signalez les cas graves à la HSE dans les 10 jours."
+        },
+        {
+          "id": "m39-l3-fire",
+          "heading": "Incendie et électricité",
+          "paragraphs": [
+            "Si vous dirigez ou contrôlez les locaux, vous êtes la **personne responsable** en matière d’incendie. Vous devez réaliser une **évaluation des risques d’incendie**, la réexaminer, informer le personnel des risques, et maintenir en état les mesures de sécurité.",
+            "Dans une salle de soins : laissez les sorties dégagées, soyez très prudent avec les bougies, et n’entassez pas de serviettes huileuses et chaudes.",
+            "Pour l’électricité, la loi exige que le matériel soit maintenu en sécurité. Elle **n’exige pas** un autocollant de contrôle annuel. Vérifiez les prises et les câbles avant usage, et faites inspecter ou tester par une personne compétente lorsque le risque l’exige. C’est le **PAT**, le contrôle des appareils électriques portatifs. Une licence municipale ou un lieu peut imposer sa propre règle."
+          ],
+          "picture": "Une vérification avant de fermer : sorties, flammes, prises, serviettes. Quatre coups d’œil.",
+          "memoryAid": {
+            "title": "Sortie, flamme, câble",
+            "text": "Trois points à vérifier en fermant à clé."
+          },
+          "onTheCouch": "Passez les doigts le long du câble du radiateur de table, débranché, au début de chaque semaine. Une fissure signifie arrêter de l’utiliser.",
+          "simpler": "Gardez la sortie dégagée, surveillez les bougies, et vérifiez les câbles et les prises. La personne qui dirige les lieux doit faire un contrôle incendie."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m39-q3-1",
+          "prompt": "Un client tombe de la table, se casse la hanche et est emmené à l’hôpital. Dans quel délai la déclaration RIDDOR doit-elle parvenir ?",
+          "options": [
+            "Dans les 15 jours",
+            "Dans les 10 jours",
+            "Dans l’année",
+            "Il n’est pas nécessaire de déclarer"
+          ],
+          "explanation": "Une personne extérieure emmenée à l’hôpital à la suite d’un accident lié au travail doit être déclarée, et la déclaration doit parvenir dans les 10 jours. Le délai de 15 jours s’applique lorsqu’un salarié est absent plus de sept jours."
+        },
+        {
+          "id": "m39-q3-2",
+          "prompt": "Qu’est-ce qu’une personne désignée ?",
+          "options": [
+            "Un ambulancier sur place",
+            "Le plus proche parent du client",
+            "Un inspecteur d’assurance",
+            "Quelqu’un qui s’occupe de la trousse de secours et appelle à l’aide"
+          ],
+          "explanation": "Les petits lieux à faible risque n’ont parfois besoin que de ce rôle. La loi n’impose pas de formation aux premiers secours, même si c’est une bonne idée."
+        },
+        {
+          "id": "m39-q3-3",
+          "prompt": "Un autocollant PAT annuel est-il obligatoire par la loi ?",
+          "options": [
+            "Non, mais le matériel doit rester sûr",
+            "Oui, pour chaque appareil",
+            "Oui, mais seulement pour les lampes",
+            "Non, et personne n’a rien à vérifier"
+          ],
+          "explanation": "La loi exige un matériel sûr et laisse le calendrier à votre appréciation. L’idée reçue est qu’un test annuel est obligatoire. Un lieu ou une licence municipale peut tout de même l’exiger."
+        },
+        {
+          "id": "m39-q3-4",
+          "prompt": "Qui doit réaliser l’évaluation des risques d’incendie ?",
+          "options": [
+            "Les pompiers",
+            "Chaque client",
+            "La personne responsable qui contrôle les locaux",
+            "La personne qui vous a vendu la table"
+          ],
+          "explanation": "GOV.UK les appelle la personne responsable, comme l’employeur, le propriétaire ou le bailleur. Si vous louez une salle, demandez qui elle est et lisez son évaluation."
+        }
+      ]
+    },
+    {
+      "id": "m39-l4-cover",
+      "title": "Assurance, licences et traitement équitable",
+      "sections": [
+        {
+          "id": "m39-l4-paper",
+          "heading": "Les papiers qui vous permettent de travailler",
+          "paragraphs": [
+            "L’**assurance responsabilité civile professionnelle** (faute professionnelle) couvre une réclamation selon laquelle votre soin a blessé quelqu’un.",
+            "La **responsabilité civile publique** couvre une blessure ou un dommage qui ne vient pas du soin, par exemple un client qui trébuche sur votre sac.",
+            "La **responsabilité du fait des produits** couvre un dommage causé par quelque chose que vous vendez ou utilisez.",
+            "La **responsabilité civile employeur** n’est nécessaire que si vous employez des personnes.",
+            "Vérifiez que le massage sportif, et chaque technique supplémentaire, figure nommément dans votre police.",
+            "Puis vérifiez : une **licence municipale** si votre région en exige une, **TheMusicLicence** si vous diffusez de la musique enregistrée dans votre activité, et la **redevance annuelle de protection des données** si vous conservez des données clients par voie électronique. Elle est de 52 ou 78 livres pour la plupart des organisations."
+          ],
+          "picture": "Quatre parapluies pour quatre sortes de pluie : les soins, les chutes, les produits et le personnel.",
+          "memoryAid": {
+            "title": "Fais Peu de Paperasse Ennuyeuse",
+            "text": "Faute professionnelle, Public, Produits, Employeurs."
+          },
+          "onTheCouch": "Photographiez vos certificats et gardez-les sur votre téléphone. Les lieux et les événements les demandent à court préavis.",
+          "simpler": "L’assurance paie si quelqu’un est blessé. Vous aurez peut-être aussi besoin d’une licence municipale, d’une licence musicale et d’une redevance pour les données."
+        },
+        {
+          "id": "m39-l4-dbs",
+          "heading": "Vérifications DBS",
+          "paragraphs": [
+            "Une **vérification DBS** examine le casier judiciaire d’une personne. DBS signifie Disclosure and Barring Service, le service de divulgation et d’interdiction. Elle couvre l’Angleterre et le pays de Galles. L’Écosse et l’Irlande du Nord ont leurs propres systèmes.",
+            "Il existe plusieurs types de vérification, et le poste détermine celui qui est autorisé. Toute personne peut demander son propre contrôle **de base**, qui indique les condamnations non effacées.",
+            "Votre cahier indique qu’une entreprise doit conserver les dossiers DBS des salariés qui travaillent avec des enfants ou des adultes vulnérables."
+          ],
+          "picture": "Une lampe de poche avec plusieurs niveaux de luminosité. Le poste détermine la luminosité que vous pouvez choisir.",
+          "memoryAid": {
+            "title": "Une vérification qui protège",
+            "text": "DBS : un contrôle qui aide à protéger les personnes."
+          },
+          "onTheCouch": "Un club sportif, une école ou une maison de retraite peut demander votre vérification avant que vous ne soigniez quiconque sur place. Renseignez-vous sur le type demandé, à l’aide de l’outil de GOV.UK.",
+          "simpler": "Une vérification DBS indique si quelqu’un a un casier judiciaire. Certains postes en exigent une."
+        },
+        {
+          "id": "m39-l4-equality",
+          "heading": "Traiter chacun équitablement",
+          "paragraphs": [
+            "L’**Equality Act 2010** protège neuf caractéristiques : l’âge, le handicap, la réassignation de genre, le mariage et le partenariat civil, la grossesse et la maternité, la race, la religion ou les convictions, le sexe, et l’orientation sexuelle.",
+            "Vous ne devez pas refuser un client ni le traiter moins bien pour l’une de ces raisons. Vous devez aussi prévoir des **aménagements raisonnables** pour les personnes handicapées, comme une table plus basse ou un formulaire en gros caractères.",
+            "Vous pouvez tout de même refuser pour une raison de sécurité, comme une contre-indication, ou à cause d’un comportement. Dites pourquoi, et consignez-le.",
+            "Votre cahier note que la loi comporte quelques exceptions. Elles sont étroites, donc vérifiez auprès de votre organisme professionnel avant de vous en prévaloir, par exemple pour un service réservé à un seul sexe."
+          ],
+          "picture": "La porte d’un magasin. Tout le monde entre par là, et il y a une rampe.",
+          "memoryAid": {
+            "title": "Un état, non une identité",
+            "text": "Refuser pour un état de santé ou un comportement. Jamais pour ce que la personne est."
+          },
+          "onTheCouch": "Ajoutez une ligne à votre formulaire de réservation : « Dites-moi ce qui rendrait votre visite plus facile. »",
+          "simpler": "Traitez chacun équitablement, quelle que soit sa situation. Vous pouvez refuser pour des raisons de sécurité, mais pas à cause de ce que la personne est."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m39-q4-1",
+          "prompt": "Un client trébuche sur votre sac et casse ses lunettes. Quelle assurance s’applique ?",
+          "options": [
+            "Faute professionnelle",
+            "Responsabilité civile publique",
+            "Responsabilité civile employeur",
+            "Responsabilité du fait des produits"
+          ],
+          "explanation": "Le dommage ne vient pas du soin, c’est donc la responsabilité civile publique. La faute professionnelle couvrirait un dommage causé par le massage lui-même."
+        },
+        {
+          "id": "m39-q4-2",
+          "prompt": "Quelle raison de refuser un client est acceptable ?",
+          "options": [
+            "La personne a 70 ans",
+            "La personne utilise un fauteuil roulant",
+            "La personne est homosexuelle",
+            "La personne a de la fièvre"
+          ],
+          "explanation": "La fièvre est une raison de sécurité et s’applique à toute personne. Les autres sont protégées par l’Equality Act, et un refus pour ces motifs serait une discrimination."
+        },
+        {
+          "id": "m39-q4-3",
+          "prompt": "Vous diffusez la radio dans votre cabinet. Que devez-vous vérifier ?",
+          "options": [
+            "Si vous avez besoin de TheMusicLicence",
+            "Si le client aime le jazz",
+            "Rien, car la radio est toujours libre de diffusion",
+            "Si vous avez besoin d’une chaîne de télévision"
+          ],
+          "explanation": "GOV.UK indique qu’il faut en général une licence pour diffuser de la musique enregistrée dans votre activité, et mentionne explicitement la radio."
+        },
+        {
+          "id": "m39-q4-4",
+          "prompt": "Lequel est un aménagement raisonnable ?",
+          "options": [
+            "Facturer plus cher aux clients handicapés",
+            "Demander à un client handicapé d’aller ailleurs",
+            "Abaisser la table pour quelqu’un qui a du mal à y monter",
+            "Soigner une personne sur le sol sans lui demander"
+          ],
+          "explanation": "Le but est de supprimer l’obstacle. Demandez à la personne ce qui l’aiderait, car c’est elle qui le sait le mieux."
+        }
+      ]
+    },
+    {
+      "id": "m39-l5-germs",
+      "title": "Microbes, niveaux de nettoyage et étiquettes de danger",
+      "sections": [
+        {
+          "id": "m39-l5-bugs",
+          "heading": "Quatre sortes de microbes",
+          "paragraphs": [
+            "Un **agent pathogène** est un organisme minuscule qui peut causer une maladie. La plupart des microbes sont inoffensifs ou utiles.",
+            "**Bactéries** : des cellules isolées. L’impétigo en est un exemple.",
+            "**Virus** : beaucoup plus petits, et ils ont besoin de cellules vivantes pour se multiplier. Le rhume, les verrues et l’herpès labial en sont des exemples.",
+            "**Champignons** : le pied d’athlète et la dermatophytose (teigne). La teigne n’est pas un ver.",
+            "**Parasites** : ils vivent sur ou dans un autre organisme. Les acariens de la gale en sont un exemple.",
+            "Dans votre salle, ils se transmettent par les mains, les serviettes, les housses de repose-visage, les gouttelettes et les pots de crème ouverts. Brisez la chaîne en vous lavant les mains, en utilisant du linge propre pour chaque client, et en restant chez vous quand vous êtes malade. Après une diarrhée ou des vomissements, attendez au moins deux jours après le dernier épisode."
+          ],
+          "picture": "Quatre invités non conviés à une fête. Ils sont tous entrés par les mains de quelqu’un.",
+          "memoryAid": {
+            "title": "Bien Vérifier Chaque Plaie",
+            "text": "Bactéries, Virus, Champignons, Parasites."
+          },
+          "onTheCouch": "Utilisez une spatule ou une pompe pour les crèmes. Tremper les doigts dans le pot partage des microbes avec chaque client suivant.",
+          "simpler": "Les microbes peuvent être des bactéries, des virus, des champignons ou de minuscules organismes. Ils se transmettent par les mains et les serviettes. Lavez et changez tout entre deux personnes."
+        },
+        {
+          "id": "m39-l5-levels",
+          "heading": "Nettoyer, désinfecter, stériliser",
+          "paragraphs": [
+            "Le **nettoyage** enlève la saleté et la graisse avec de l’eau savonneuse. Faites-le en premier, car la saleté gêne l’action du désinfectant.",
+            "La **désinfection** tue la plupart des microbes sur les surfaces, comme la table.",
+            "Un **antiseptique** est conçu pour être sans danger sur la peau vivante.",
+            "La **stérilisation** tue tout, y compris les spores résistantes. Les instruments médicaux en ont besoin, souvent avec de la vapeur sous pression dans un **autoclave**. Votre cahier cite aussi les billes de verre chaudes et les armoires UV, que vous pouvez rencontrer dans les salons de beauté.",
+            "Le massage touche une peau intacte, donc un lavage et une désinfection soigneux suffisent en général. Laissez le désinfectant agir pendant le temps indiqué sur l’étiquette."
+          ],
+          "picture": "Ranger après une fête : essuyer ce qui a coulé, vaporiser la table, ou brûler la maison. Le dernier détruit tout, mais il est rarement nécessaire.",
+          "memoryAid": {
+            "title": "Nettoyer, puis tuer la plupart, puis tout tuer",
+            "text": "Nettoyer, désinfecter, stériliser, par force croissante."
+          },
+          "onTheCouch": "Essuyez la table et le support du visage après chaque client, et mettez des housses propres.",
+          "simpler": "Nettoyer enlève la saleté. Désinfecter tue la plupart des microbes. Stériliser les tue tous. Votre table a besoin des deux premiers."
+        },
+        {
+          "id": "m39-l5-symbols",
+          "heading": "Étiquettes de danger",
+          "paragraphs": [
+            "Les produits chimiques portent des **pictogrammes de danger** en losange rouge. Ceux que vous verrez le plus souvent :",
+            "**Flamme** : s’enflamme facilement, comme l’alcool à friction.",
+            "**Point d’exclamation** : peut irriter la peau ou les yeux, ou être nocif.",
+            "**Corrosion** : brûle la peau ou les yeux et attaque le métal, comme certains nettoyants puissants.",
+            "**Personne avec une étoile sur la poitrine** : risque grave pour la santé à long terme.",
+            "**Tête de mort** : toxique, même en petite quantité.",
+            "**Arbre mort et poisson** : nuit à la vie aquatique, donc ne le versez pas dans l’évier.",
+            "Les autres sont la bombe qui explose, la flamme au-dessus d’un cercle (qui alimente un incendie) et la bouteille de gaz."
+          ],
+          "picture": "Des panneaux de signalisation pour les flacons. On regarde avant de tourner.",
+          "memoryAid": {
+            "title": "Le losange signale le danger, le pictogramme dit lequel",
+            "text": "Lisez-le avant d’ouvrir."
+          },
+          "onTheCouch": "Tournez ce soir chaque flacon de votre placard de nettoyage, et nommez ses symboles.",
+          "simpler": "Les losanges rouges vous mettent en garde. Une flamme veut dire que cela brûle. Une tête de mort veut dire poison. Lisez avant d’utiliser."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m39-q5-1",
+          "prompt": "Quel microbe provoque le pied d’athlète ?",
+          "options": [
+            "Une bactérie",
+            "Un champignon",
+            "Un virus",
+            "Un acarien"
+          ],
+          "explanation": "Le pied d’athlète est une infection fongique, comme la teigne. Les acariens provoquent la gale."
+        },
+        {
+          "id": "m39-q5-2",
+          "prompt": "Quelle est la différence entre désinfecter et stériliser ?",
+          "options": [
+            "Ce sont la même chose",
+            "Stériliser enlève seulement la saleté",
+            "Désinfecter ne concerne que la peau",
+            "Désinfecter tue la plupart des microbes, et stériliser les tue tous"
+          ],
+          "explanation": "La stérilisation détruit aussi les spores résistantes, que la désinfection peut laisser subsister. Un produit conçu pour la peau est un antiseptique."
+        },
+        {
+          "id": "m39-q5-3",
+          "prompt": "Pourquoi nettoyer une table avant de la désinfecter ?",
+          "options": [
+            "La saleté et l’huile empêchent le désinfectant d’agir correctement",
+            "Le désinfectant ne fonctionne que sur le bois sec",
+            "Cela rend la pièce plus agréable à l’odorat",
+            "La loi interdit de faire les deux ensemble"
+          ],
+          "explanation": "Les microbes peuvent se cacher sous la graisse. Eau savonneuse d’abord, puis le désinfectant peut les atteindre."
+        },
+        {
+          "id": "m39-q5-4",
+          "prompt": "Un flacon porte un losange rouge avec une flamme. Qu’est-ce que cela vous indique ?",
+          "options": [
+            "Il doit être utilisé chaud",
+            "Il est toxique pour les poissons",
+            "Il s’enflamme facilement",
+            "Il est sans danger pour la peau"
+          ],
+          "explanation": "La flamme signifie inflammable, donc gardez-le loin des bougies et des radiateurs. Le symbole avec l’arbre mort et le poisson concerne la vie aquatique."
+        }
+      ]
+    }
+  ]
 }

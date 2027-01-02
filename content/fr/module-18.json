@@ -1,3 +1,257 @@
 {
-  "lessons": []
+  "lessons": [
+    {
+      "id": "m18-l1-consultation",
+      "title": "La consultation et les notes SOAP",
+      "sections": [
+        {
+          "id": "m18-l1-story",
+          "heading": "Laissez le client raconter l’histoire",
+          "paragraphs": [
+            "L’évaluation commence avant que vos mains ne touchent qui que ce soit. Le récit du problème par le client s’appelle la partie **subjective**, parce qu’elle vient de lui.",
+            "Questions utiles : où est-ce, depuis quand, comment c’est arrivé, qu’est-ce qui soulage ou aggrave, et est-ce que ça a changé ? Interrogez aussi sur son sport, son entraînement, son travail et sa santé.",
+            "Notez ce que dit le client de façon factuelle, sans jugement. S’il n’a pas fait ses exercices, écrivez-le simplement, plutôt que « client paresseux »."
+          ],
+          "picture": "Un détective avec un carnet assis en face d’un client, qui demande : « Où étiez-vous quand la douleur a commencé ? » et note chaque indice.",
+          "memoryAid": {
+            "title": "Questions du détective : où, quand, comment",
+            "text": "Où ça fait mal, depuis quand, comment c’est arrivé ? Puis : qu’est-ce qui soulage, qu’est-ce qui aggrave ? Un bon détective pose ses questions avant de fouiller."
+          },
+          "onTheCouch": "Un coureur dit que la douleur du mollet a commencé la semaine dernière, après l’ajout de séances en côte, et qu’elle s’apaise une fois échauffé. Ces indices vous orientent déjà vers un problème de charge d’entraînement avant même d’avoir touché le mollet.",
+          "simpler": "Commencez par demander au client son problème : où, quand, comment c’est arrivé, et ce qui soulage ou aggrave. Notez ce qu’il dit sans juger."
+        },
+        {
+          "id": "m18-l1-soap",
+          "heading": "Les notes SOAP",
+          "paragraphs": [
+            "Beaucoup de thérapeutes rédigent chaque séance avec la méthode **SOAP** : Subjectif (Subjective), Objectif (Objective), Analyse (Assessment), Plan.",
+            "Le subjectif est le récit du client. L’objectif est ce que vous observez, mesurez et testez, avec assez de détails pour qu’un autre thérapeute puisse suivre. L’analyse est votre jugement professionnel et le raisonnement qui le fonde. Le plan décrit la suite : traitement, exercices à domicile, fréquence et orientation éventuelle.",
+            "Les notes vagues comme « le client progresse » ou « poursuivre le traitement » sont des erreurs fréquentes. Dites ce qui s’est amélioré et comment vous le savez."
+          ],
+          "picture": "Un morceau de savon avec quatre lettres gravées, S, O, A, P, qui sert à frotter un carnet plein de taches pour le rendre propre.",
+          "memoryAid": {
+            "title": "SOAP garde vos notes propres",
+            "text": "Subjectif (ils disent), Objectif (vous constatez), Analyse (vous pensez), Plan (vous faites ensuite). Dire, constater, penser, faire."
+          },
+          "onTheCouch": "S : « Ischio-jambier droit raide depuis le match de samedi. » O : « Élévation de jambe tendue à droite 60 degrés, à gauche 75. » A : « Raideur probable après le match, aucun signe de déchirure. » P : « Massage aujourd’hui, bilan dans une semaine, orienter en cas de douleur vive. »",
+          "simpler": "Notes SOAP : Subjectif (ce que dit le client), Objectif (ce que vous constatez), Analyse (ce que vous pensez), Plan (ce qui se passe ensuite)."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m18-q1-1",
+          "prompt": "Dans les notes SOAP, que désigne le S ?",
+          "options": [
+            "Les symptômes",
+            "Le subjectif",
+            "Le sport",
+            "La séance"
+          ],
+          "explanation": "Subjectif : ce que dit le client. « Symptômes » est tentant, car le client décrit bien ses symptômes, mais le S désigne tout son récit. Sport et étirement ne font pas partie du SOAP."
+        },
+        {
+          "id": "m18-q1-2",
+          "prompt": "Lequel appartient à la partie Objectif ?",
+          "options": [
+            "« J’ai mal quand je cours »",
+            "Élévation de jambe tendue à droite 60 degrés, à gauche 75",
+            "« Raideur probable de l’ischio-jambier »",
+            "Bilan dans une semaine"
+          ],
+          "explanation": "Une mesure que vous avez constatée relève de l’Objectif. « J’ai mal quand je cours » est ce que dit le client (Subjectif), « raideur probable » est votre jugement (Analyse), et « bilan dans une semaine » est le Plan."
+        },
+        {
+          "id": "m18-q1-3",
+          "prompt": "Quelle est la meilleure note ?",
+          "options": [
+            "Client en progrès",
+            "Poursuivre le traitement",
+            "Douleur en descente passée de 6 sur 10 à 3 sur 10 depuis la semaine dernière",
+            "Client n’a pas fait ses exercices, paresseux"
+          ],
+          "explanation": "Elle dit ce qui s’est amélioré et de combien. « Client en progrès » et « poursuivre le traitement » sont les notes vagues à éviter, et « paresseux » est un jugement, pas un fait."
+        },
+        {
+          "id": "m18-q1-4",
+          "prompt": "Quelle question correspond le mieux aux questions du détective au début d’une consultation ?",
+          "options": [
+            "« Comment c’est arrivé ? »",
+            "« On commence par un massage profond ? »",
+            "« Vous voulez de l’huile ou de la lotion ? »",
+            "Seulement « Est-ce votre premier massage sportif ? »"
+          ],
+          "explanation": "Où, quand, comment : « Comment c’est arrivé ? » est un indice clé. Choisir une technique vient après avoir recueilli les indices, l’huile ou la lotion est une question de confort, et demander seulement les massages antérieurs passe à côté de l’histoire de la blessure."
+        }
+      ]
+    },
+    {
+      "id": "m18-l2-testing",
+      "title": "Tester le mouvement : actif, passif, résisté",
+      "sections": [
+        {
+          "id": "m18-l2-three-tests",
+          "heading": "Trois façons de mobiliser une articulation",
+          "paragraphs": [
+            "James Cyriax, médecin britannique souvent appelé le père de la **médecine orthopédique**, a mis au point un système appelé **test de tension tissulaire sélective**.",
+            "**Mouvement actif** : le client bouge lui-même l’articulation. **Mouvement passif** : vous la mobilisez pendant que le client se détend. **Mouvement résisté** : le client pousse contre votre main pendant que l’articulation reste immobile (une **contraction isométrique**).",
+            "L’idée est que chaque test sollicite des tissus différents. Le tissu contractile désigne le muscle et ses attaches tendineuses. Le tissu inerte désigne les structures qui ne se contractent pas, comme les ligaments, la capsule articulaire et les bourses."
+          ],
+          "picture": "Un théâtre de marionnettes. Actif : la marionnette danse toute seule. Passif : vous bougez les fils pendant qu’elle se laisse aller. Résisté : la marionnette pousse contre votre main, mais ne bouge pas.",
+          "memoryAid": {
+            "title": "Ils bougent, vous bougez, personne ne bouge",
+            "text": "Actif : ils le bougent. Passif : vous le bougez pendant qu’ils se détendent. Résisté : ils poussent, vous tenez, personne ne bouge. Seul le muscle peut pousser, donc le test résisté teste le muscle."
+          },
+          "onTheCouch": "Avant de masser une épaule douloureuse, essayez délicatement les trois tests et comparez avec l’autre côté. Ils vous aident à choisir le tissu sur lequel travailler, et à savoir si vous devez orienter.",
+          "simpler": "Actif : le client bouge. Passif : vous bougez le client pendant qu’il se détend. Résisté : il pousse contre vous et rien ne bouge. Chaque test sollicite des tissus différents."
+        },
+        {
+          "id": "m18-l2-patterns",
+          "heading": "Lire les schémas",
+          "paragraphs": [
+            "La douleur au test résisté désigne un **tissu contractile** (muscle ou tendon), parce que seul le tissu qui se contracte travaille fort pendant que l’articulation reste immobile.",
+            "La douleur au mouvement actif et au mouvement passif dans le même sens désigne un **tissu inerte**, comme un ligament ou la capsule, parce qu’il est étiré ou comprimé dans les deux cas.",
+            "La douleur au mouvement actif dans un sens et au mouvement passif dans le sens opposé désigne un tissu contractile : le muscle fait mal quand il travaille, et encore quand vous l’étirez.",
+            "Une mise en garde : les études n’ont pas prouvé la validité de ce système, et la concordance entre thérapeutes différents reste discutée. Utilisez-le comme guide, avec le récit du client, et non comme réponse définitive."
+          ],
+          "picture": "Un ischio-jambier qui gémit deux fois : une fois quand le client plie le genou contre votre main (il travaille), et une fois quand vous soulevez la jambe tendue (il s’étire, dans le sens opposé).",
+          "memoryAid": {
+            "title": "Même sens, ligament. Sens contraire, muscle",
+            "text": "Actif et passif font mal dans le même sens : pensez ligament ou capsule. Actif dans un sens, passif dans l’autre : pensez muscle. La douleur au test résisté : encore le muscle."
+          },
+          "onTheCouch": "Si la flexion du genou résistée fait mal à l’ischio-jambier, et que l’élévation passive de la jambe tendue fait mal aussi, le schéma désigne le muscle ischio-jambier. Si le schéma ne correspond pas, ou si le client souffre beaucoup, orientez.",
+          "simpler": "Une douleur au test résisté suggère un muscle ou un tendon. Une douleur à l’actif et au passif dans le même sens suggère un ligament ou une capsule. Ces schémas sont un guide, pas une preuve."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m18-q2-1",
+          "prompt": "Lors d’un test résisté, que se passe-t-il ?",
+          "options": [
+            "Le client se détend et vous bougez l’articulation",
+            "Le client pousse contre votre main pendant que l’articulation reste immobile",
+            "Le client bouge l’articulation tout seul",
+            "Vous étirez l’articulation jusqu’au bout de son amplitude"
+          ],
+          "explanation": "Le client pousse et rien ne bouge (isométrique). Si le client se détend pendant que vous bougez l’articulation, c’est passif. S’il la bouge seul, c’est actif, et étirer jusqu’au bout de l’amplitude n’est pas un test résisté."
+        },
+        {
+          "id": "m18-q2-2",
+          "prompt": "Dans le système de Cyriax, lequel est un tissu inerte ?",
+          "options": [
+            "Le muscle biceps",
+            "Un ligament",
+            "Le tendon d’Achille",
+            "Un muscle ischio-jambier"
+          ],
+          "explanation": "Un ligament ne peut pas se contracter, donc il est inerte. Les muscles sont contractiles, et leurs tendons aussi, ce qui fait du tendon d’Achille la mauvaise réponse tentante."
+        },
+        {
+          "id": "m18-q2-3",
+          "prompt": "Le mouvement actif et le mouvement passif font tous deux mal dans le même sens. Qu’est-ce que cela suggère ?",
+          "options": [
+            "Un muscle",
+            "Un tissu inerte comme un ligament ou la capsule",
+            "Rien du tout",
+            "Des DOMS"
+          ],
+          "explanation": "Même sens, ligament. Le muscle est suggéré par une douleur actif dans un sens et passif dans l’autre, ou par une douleur au test résisté. Un schéma douloureux n’est pas rien, et les DOMS sont une courbature générale après l’effort."
+        },
+        {
+          "id": "m18-q2-4",
+          "prompt": "Quel est le degré de fiabilité du système de schémas de Cyriax ?",
+          "options": [
+            "Il est prouvé et toujours juste",
+            "C’est un guide utile, mais sa validité n’a pas été prouvée",
+            "Il a été interdit",
+            "Il ne fonctionne que sur le genou"
+          ],
+          "explanation": "Un guide, pas une preuve : les études n’ont pas montré sa validité, et sa fiabilité est discutée. Il n’est pas toujours juste, il n’a pas été interdit, et il sert pour de nombreuses articulations, y compris l’épaule."
+        }
+      ]
+    },
+    {
+      "id": "m18-l3-red-flags",
+      "title": "Signaux d’alerte : quand s’arrêter et orienter",
+      "sections": [
+        {
+          "id": "m18-l3-what",
+          "heading": "Ce que sont les signaux d’alerte",
+          "paragraphs": [
+            "Les **signaux d’alerte** (red flags) sont des signes et symptômes qui peuvent indiquer quelque chose de grave, comme un cancer, une infection, une fracture ou une compression nerveuse, derrière la douleur.",
+            "Ils comprennent par exemple des antécédents de cancer, une perte de poids inexpliquée, de la fièvre ou des frissons, et une douleur qui ne s’améliore pas. Avoir plus de 50 ans renforce l’inquiétude lorsqu’il y a d’autres signaux.",
+            "Les signaux d’alerte sont des aides au dépistage, pas un diagnostic. Certains comptent à eux seuls : un cancer antérieur était le signal isolé le plus fort pour un cancer de la colonne dans une revue du BMJ. D’autres pèsent moins seuls : dans une étude, la douleur nocturne n’était liée à aucun diagnostic particulier. Plusieurs signaux ensemble doivent éveiller vos soupçons."
+          ],
+          "picture": "Un juge de touche de football qui lève un drapeau rouge. Pour un petit drapeau, l’arbitre regarde de plus près. Pour un gros drapeau, le coup de sifflet retentit et le match s’arrête, même si c’est le seul drapeau levé.",
+          "memoryAid": {
+            "title": "Les gros drapeaux arrêtent le match",
+            "text": "Certains signaux arrêtent le match à eux seuls : zone de la selle engourdie (fesses, organes génitaux), changements nouveaux de la vessie ou des intestins, suspicion de TVP. Douleur dorsale avec antécédent de cancer : médecin traitant avant tout traitement. Autres signaux : posez davantage de questions, et orientez en cas de doute."
+          },
+          "onTheCouch": "Un client de plus de 50 ans qui a mal au dos, signale une perte de poids sans raison et a eu un cancer par le passé, doit voir son médecin traitant avant que vous ne le traitiez. Vous ne posez pas de diagnostic : vous remarquez et vous orientez.",
+          "simpler": "Les signaux d’alerte sont des signes de quelque chose de grave, comme des antécédents de cancer, une perte de poids inexpliquée ou de la fièvre. Certains signifient arrêter et orienter même seuls. Pour les autres, posez davantage de questions, et orientez en cas de doute."
+        },
+        {
+          "id": "m18-l3-emergencies",
+          "heading": "Deux situations à ne jamais manquer",
+          "paragraphs": [
+            "**Syndrome de la queue de cheval** : le faisceau de nerfs au bas de la moelle épinière est comprimé. Les signes d’alerte incluent un engourdissement ou des fourmillements autour des organes génitaux, des fesses ou de la face interne des cuisses (**anesthésie en selle**), des changements de contrôle de la vessie ou des intestins, et une faiblesse ou un engourdissement des deux jambes. C’est une urgence : envoyez le client aux urgences tout de suite, car un retard peut causer des lésions permanentes.",
+            "**Thrombose veineuse profonde** (**TVP**) : un caillot de sang dans une veine profonde, en général dans la jambe. Les signes incluent une douleur pulsatile, un gonflement et une peau chaude dans une seule jambe, en général le mollet ou la cuisse. Le NHS conseille de prendre un rendez-vous urgent chez le médecin traitant ou d’Appelez votre ligne locale de conseil santé non urgent, et d’appeler le numéro d’urgence de votre pays en cas d’essoufflement ou de douleur thoracique, car le caillot peut avoir migré vers les poumons.",
+            "Ne massez jamais une jambe dont vous soupçonnez une TVP."
+          ],
+          "picture": "Une queue de cheval (cauda equina signifie « queue de cheval » en latin) enroulée autour d’une selle. Et un seul mollet gonflé, rouge et chaud, qui brille comme un voyant d’alerte.",
+          "memoryAid": {
+            "title": "Zone de la selle, vessie, jambes : urgences maintenant. Mollet chaud : on ne touche pas",
+            "text": "Selle engourdie, changements de la vessie ou des intestins, ou jambes faibles : aux urgences maintenant. Un seul mollet chaud, gonflé et douloureux : ne touchez pas, faites-le examiner d’urgence."
+          },
+          "onTheCouch": "Si un client qui a mal au dos mentionne un engourdissement autour des fesses ou des difficultés à uriner, arrêtez-vous et dites-lui d’aller aux urgences aujourd’hui. Si un mollet est chaud, gonflé et douloureux, ne le massez pas : envoyez-le consulter rapidement.",
+          "simpler": "Le syndrome de la queue de cheval (engourdissement de la zone de la selle, changements de la vessie ou des intestins, jambes faibles) demande les urgences maintenant. Une TVP (une jambe chaude, gonflée et douloureuse) demande une aide urgente, et ne se masse jamais."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m18-q3-1",
+          "prompt": "Quelle est la meilleure façon de considérer les signaux d’alerte ?",
+          "options": [
+            "Chacun prouve une maladie grave",
+            "Ce sont des aides au dépistage : certains arrêtent le traitement à eux seuls, d’autres signifient poser davantage de questions",
+            "Ils ne comptent pas pour les thérapeutes du massage",
+            "Seuls les médecins doivent les connaître"
+          ],
+          "explanation": "Les gros drapeaux arrêtent le match : une zone de la selle engourdie (fesses, organes génitaux), des changements de la vessie ou des intestins, ou une TVP suspectée suffisent seuls. Pour les autres, posez davantage de questions et orientez en cas de doute. Un signal ne prouve pas une maladie, et les thérapeutes du massage sont souvent les premiers à les remarquer."
+        },
+        {
+          "id": "m18-q3-2",
+          "prompt": "Un client qui a mal au dos signale un engourdissement autour des fesses et des difficultés à uriner. Que faites-vous ?",
+          "options": [
+            "Massez doucement le bas du dos",
+            "Prenez rendez-vous pour la semaine prochaine",
+            "Dites-lui d’aller aux urgences tout de suite",
+            "Conseillez un bain chaud"
+          ],
+          "explanation": "L’anesthésie en selle associée à des changements de la vessie sont des signes d’alerte du syndrome de la queue de cheval, une urgence. Un massage doux, une attente d’une semaine ou un bain chaud font perdre un temps précieux."
+        },
+        {
+          "id": "m18-q3-3",
+          "prompt": "Quel ensemble de signes correspond à une TVP ?",
+          "options": [
+            "Des courbatures dans les deux mollets après une longue course",
+            "Douleur pulsatile, gonflement et peau chaude dans un seul mollet",
+            "Ischio-jambiers raides le lendemain d’un sprint",
+            "Un bleu sur le tibia après un coup"
+          ],
+          "explanation": "Un seul mollet chaud, gonflé et douloureux. Des courbatures dans les deux mollets après une course sont plus probablement une douleur normale liée à l’effort, les ischio-jambiers raides le lendemain évoquent les DOMS, et un bleu après un coup a une cause évidente."
+        },
+        {
+          "id": "m18-q3-4",
+          "prompt": "Un client présentant une TVP suspectée devient aussi essoufflé, avec une douleur thoracique. Que conseille le NHS ?",
+          "options": [
+            "Prendre rendez-vous chez le médecin la semaine prochaine",
+            "Appelez le numéro d’urgence de votre pays",
+            "Masser le mollet pour faire bouger le caillot",
+            "Se reposer et voir comment ça évolue"
+          ],
+          "explanation": "Appelez le numéro d’urgence de votre pays : le caillot peut avoir atteint les poumons. Un rendez-vous la semaine prochaine est bien trop lent, masser pourrait aggraver les choses, et attendre est dangereux."
+        }
+      ]
+    }
+  ]
 }

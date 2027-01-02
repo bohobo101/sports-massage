@@ -1,3 +1,356 @@
 {
-  "lessons": []
+  "lessons": [
+    {
+      "id": "m33-l1-shoulder-injuries",
+      "title": "Rythme de l’épaule, luxation et articulation acromioclaviculaire",
+      "sections": [
+        {
+          "id": "m33-l1-rhythm",
+          "heading": "Rythme scapulo-huméral : le bras et l’omoplate, partenaires de danse",
+          "paragraphs": [
+            "Lorsque vous levez le bras, deux éléments bougent : l’os du bras dans sa cavité, et l’omoplate sur les côtes. La façon dont ils se partagent le travail s’appelle le **rythme scapulo-huméral**.",
+            "Les partenaires ne se partagent pas le travail de façon égale sur toute la course. Dans une étude, l’omoplate n’a fourni qu’environ 3 pour cent du mouvement pendant les 30 premiers degrés. Entre 90 et 120 degrés, elle en a fourni environ la moitié. Sur toute l’élévation, le bras bouge d’environ 2,3 degrés pour chaque degré de l’omoplate.",
+            "Votre cours donne une règle pratique : le bras démarre en premier, et à partir d’environ 70 à 80 degrés, le bras et l’omoplate bougent comme un seul ensemble. De nombreux manuels arrondissent le rapport à 2 pour 1. Apprenez-le pour l’examen, et gardez à l’esprit que les épaules réelles varient."
+          ],
+          "picture": "Deux danseurs. Le bras commence un solo, puis l’omoplate se joint à la danse, et à hauteur d’épaule ils partagent la piste.",
+          "memoryAid": {
+            "title": "Le bras d’abord, l’omoplate ensuite",
+            "text": "Deux parts de bras pour une part d’omoplate, à peu près."
+          },
+          "onTheCouch": "Placez-vous derrière le client et observez les deux omoplates pendant qu’il lève lentement les bras et les abaisse. Cherchez un côté qui se relève tôt, s’écarte en ailes ou saccade à la descente. Comparez la gauche et la droite avant de décider quoi que ce soit.",
+          "simpler": "Pour lever le bras, l’os du bras commence et l’omoplate se joint au mouvement. Si une omoplate bouge très différemment de l’autre, c’est un indice."
+        },
+        {
+          "id": "m33-l1-disl",
+          "heading": "Luxation de l’épaule",
+          "paragraphs": [
+            "Une **luxation** survient lorsque la tête de l’humérus sort complètement de la cavité. Une **subluxation** est une sortie partielle, qui se remet souvent en place toute seule. La plupart des épaules se luxent vers l’avant, en général après une chute ou un choc, le bras levé à l’écart du corps.",
+            "C’est très douloureux, l’épaule peut paraître déformée, et elle ne bouge plus normalement. Le labrum, les ligaments, les tendons et les nerfs peuvent aussi être lésés. Une première luxation rend une nouvelle luxation plus probable. Les luxations répétées s’appellent **instabilité chronique de l’épaule**.",
+            "Une épaule luxée nécessite les urgences. Personne ne doit essayer de la remettre en place hors de l’hôpital, car cela peut endommager les tissus, les nerfs et les vaisseaux sanguins."
+          ],
+          "picture": "Une balle de golf qui tombe de son tee.",
+          "memoryAid": {
+            "title": "Sortie, urgences",
+            "text": "Ne la bougez pas, ne la poussez pas, soutenez-la et partez."
+          },
+          "onTheCouch": "Soutenez le bras dans la position où il se trouve, et faites venir de l’aide. Plus tard, avec l’accord médical, évitez d’étirer le bras vers le haut et vers l’arrière derrière la tête, et travaillez autour de l’épaule pendant que le kinésithérapeute reconstruit la force.",
+          "simpler": "Si la tête de l’os sort de sa cavité, la personne a besoin d’un hôpital. N’essayez jamais de la remettre en place. Une fois guérie, l’épaule a besoin de force plus que d’étirements."
+        },
+        {
+          "id": "m33-l1-acj",
+          "heading": "L’articulation acromioclaviculaire",
+          "paragraphs": [
+            "L’**articulation acromioclaviculaire**, ou articulation AC, est l’endroit où la clavicule rencontre la pointe de l’épaule. La blessure habituelle est une chute directement sur l’épaule. Les médecins parlent de disjonction de l’épaule, qui est différente d’une luxation.",
+            "Le **grade 1** est une entorse des ligaments sans changement de position. Le **grade 2** déchire les ligaments acromioclaviculaires et étire en partie le jeu suivant, les ligaments coraco-claviculaires, avec une petite bosse. Le **grade 3** déchire complètement les deux groupes, et il y a une bosse plus grande sur le dessus de l’épaule. Les grades 4 à 6 sont plus rares et plus graves.",
+            "La plupart des personnes retrouvent une bonne fonction sans chirurgie, même si la bosse persiste."
+          ],
+          "picture": "Une équerre de tablette qui se desserre du mur. D’abord un peu lâche, puis à moitié décrochée, puis la tablette tombe et l’équerre reste plantée.",
+          "memoryAid": {
+            "title": "La bosse grandit avec le grade",
+            "text": "Aucune, petite, grande : 1, 2, 3."
+          },
+          "onTheCouch": "Orientez toute blessure récente pour une évaluation. Plus tard, détendez le trapèze supérieur, le deltoïde et les pectoraux, et évitez toute pression directe sur l’articulation elle-même.",
+          "simpler": "L’articulation acromioclaviculaire est la bosse au sommet de l’épaule. Une chute dessus peut étirer ou déchirer ses ligaments. Plus la bosse est grosse, en général, plus la blessure est importante."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m33-q1-1",
+          "prompt": "Que se passe-t-il dans les 30 premiers degrés de l’élévation du bras ?",
+          "options": [
+            "Presque tout le mouvement vient de l’omoplate",
+            "Presque tout le mouvement vient de l’os du bras dans sa cavité",
+            "Les deux bougent exactement de la même quantité",
+            "Seul le coude bouge"
+          ],
+          "explanation": "Dans l’étude citée, l’omoplate n’a fourni qu’environ 3 pour cent du mouvement pendant les 30 premiers degrés. Elle participe davantage à mesure que le bras monte."
+        },
+        {
+          "id": "m33-q1-2",
+          "prompt": "Un client tombe à l’entraînement. L’épaule paraît déformée et il ne peut pas la bouger. Que faites-vous ?",
+          "options": [
+            "Tirer sur le bras pour la remettre en place",
+            "Masser le deltoïde pour le détendre",
+            "Lui demander de balancer le bras",
+            "Soutenir le bras dans la position où il se trouve, et l’envoyer aux urgences"
+          ],
+          "explanation": "Il peut s’agir d’une luxation. Essayer de la remettre en place peut endommager les nerfs et les vaisseaux, elle nécessite donc des soins hospitaliers."
+        },
+        {
+          "id": "m33-q1-3",
+          "prompt": "Quelle description correspond à une blessure de l’articulation acromioclaviculaire de grade 3 ?",
+          "options": [
+            "Les deux groupes de ligaments sont déchirés et il y a une bosse plus grande",
+            "Les ligaments sont étirés et rien n’a bougé",
+            "La tête de l’os est sortie de la cavité de l’épaule",
+            "Le tendon du biceps est déchiré"
+          ],
+          "explanation": "Au grade 3, les ligaments acromioclaviculaires et coraco-claviculaires sont tous deux complètement déchirés, si bien que la clavicule reste nettement surélevée. Une tête d’os sortie de sa cavité est une luxation."
+        },
+        {
+          "id": "m33-q1-4",
+          "prompt": "Qu’est-ce qu’une subluxation ?",
+          "options": [
+            "Une fracture complète",
+            "Une déchirure du ventre du muscle",
+            "Une luxation partielle",
+            "Une bourse gonflée"
+          ],
+          "explanation": "Dans une subluxation, les surfaces articulaires ne se séparent qu’en partie, et elles se remettent souvent en place toutes seules."
+        }
+      ]
+    },
+    {
+      "id": "m33-l2-biceps",
+      "title": "Ruptures du tendon du biceps : le bras de Popeye",
+      "sections": [
+        {
+          "id": "m33-l2-tear",
+          "heading": "Ce qui se rompt, et ce qu’on voit",
+          "paragraphs": [
+            "Le biceps a deux tendons à l’épaule. Le **chef long** s’insère en haut de la cavité et traverse l’articulation. Le **chef court** s’insère sur le processus coracoïde. C’est le chef long qui se rompt en général.",
+            "Beaucoup de ruptures résultent d’une usure lente avec l’âge et d’un usage répété. D’autres surviennent brusquement, en soulevant une charge lourde ou en tombant sur un bras tendu.",
+            "On peut entendre un claquement, ressentir une douleur vive au bras, voir des bleus, des crampes et une faiblesse. Le muscle peut se rassembler plus près du coude. Cette bosse s’appelle la **déformation de Popeye**. Le chef court tient en général bon, si bien que la plupart des personnes peuvent encore utiliser le bras."
+          ],
+          "picture": "Un store à rouleau dont le cordon du haut a cassé. Le store tombe et se froisse en bas.",
+          "memoryAid": {
+            "title": "Chef long, long trajet",
+            "text": "Il traverse l’articulation, donc il s’use en premier."
+          },
+          "onTheCouch": "Une nouvelle bosse avec des bleus nécessite un contrôle médical, non un massage. Si elle est ancienne et a déjà été contrôlée, le travail doux du haut du bras et de l’épaule vise en général le confort et le mouvement.",
+          "simpler": "Le biceps a deux attaches en haut. L’une peut se rompre, et le muscle forme alors une bosse. On peut en général encore utiliser le bras, mais cela doit être contrôlé."
+        },
+        {
+          "id": "m33-l2-test",
+          "heading": "Test de Ludington",
+          "paragraphs": [
+            "Le **test de Ludington** compare les deux tendons du chef long. La personne joint les mains sur le dessus de la tête, de sorte que les bras soient soutenus. Vous posez vos doigts sur l’avant de chaque haut de bras, sur les tendons du chef long.",
+            "Elle contracte puis relâche doucement les deux biceps ensemble. Si vous sentez le tendon se tendre d’un côté mais pas de l’autre, le chef long du côté silencieux est peut-être rompu.",
+            "Il n’existe pas de bonnes recherches sur sa précision : considérez-le donc comme un indice. La bosse visible et le récit sont souvent plus clairs."
+          ],
+          "picture": "Tenir deux cordes de deux cerfs-volants. L’une tire, l’autre pend mollement.",
+          "memoryAid": {
+            "title": "Tête, mains, vibration",
+            "text": "Mains sur la tête, contraction, et sentez les deux tendons vibrer."
+          },
+          "onTheCouch": "Demandez d’abord, utilisez le bout des doigts légèrement, et ne testez jamais une blessure récente, contusionnée ou douloureuse. Orientez ce cas-là.",
+          "simpler": "Mains sur la tête, contractez les deux bras, et sentez les deux tendons. Si un côté ne se tend pas, le tendon peut être rompu."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m33-q2-1",
+          "prompt": "Quelle partie du biceps se rompt habituellement à l’épaule ?",
+          "options": [
+            "Le tendon du chef court",
+            "Le tendon du chef long",
+            "Le tendon inséré sur le processus coracoïde",
+            "Le ventre entier du muscle"
+          ],
+          "explanation": "Le chef long traverse l’articulation de l’épaule, il est donc plus exposé. Le chef court, inséré sur le processus coracoïde, se rompt rarement."
+        },
+        {
+          "id": "m33-q2-2",
+          "prompt": "Qu’est-ce que la déformation de Popeye ?",
+          "options": [
+            "Une poche gonflée sur la pointe du coude",
+            "Une bosse au sommet de l’épaule",
+            "Un bout de doigt plié",
+            "Une bosse du haut du bras où le biceps est descendu vers le coude"
+          ],
+          "explanation": "Lorsque le chef long se rompt, le muscle se rassemble plus bas dans le bras. Un coude gonflé à la pointe est une bursite olécrânienne, et une bosse au sommet de l’épaule est une lésion de l’articulation acromioclaviculaire."
+        },
+        {
+          "id": "m33-q2-3",
+          "prompt": "Qu’est-ce qui constitue un test de Ludington positif ?",
+          "options": [
+            "Le tendon ne se tend pas du côté atteint",
+            "Les doigts picotent",
+            "Le coude se bloque tendu",
+            "L’omoplate s’écarte en ailes"
+          ],
+          "explanation": "Vous sentez les deux tendons du chef long pendant la contraction. Si un côté reste silencieux, le tendon est peut-être rompu."
+        },
+        {
+          "id": "m33-q2-4",
+          "prompt": "Pourquoi la plupart des personnes peuvent-elles encore utiliser le bras après une rupture du chef long ?",
+          "options": [
+            "Le tendon repousse en une journée",
+            "Le biceps n’agit pas sur le coude",
+            "Le chef court reste attaché",
+            "Le triceps plie le coude à la place"
+          ],
+          "explanation": "La seconde attache, le chef court, reste en général intacte et maintient le biceps en fonction."
+        }
+      ]
+    },
+    {
+      "id": "m33-l3-elbow",
+      "title": "Épicondylite médiale et pointe du coude gonflée",
+      "sections": [
+        {
+          "id": "m33-l3-golf",
+          "heading": "Épicondylite médiale (coude du golfeur)",
+          "paragraphs": [
+            "Le **coude du golfeur** est une douleur du côté interne du coude. Les muscles qui fléchissent le poignet et tournent la paume vers le bas partagent une insertion tendineuse sur l’**épicondyle médial**, la bosse osseuse de l’intérieur. La répétition du même geste use cette insertion.",
+            "Le rond pronateur est le muscle le plus souvent concerné, avec les fléchisseurs du poignet. Il touche en général les personnes entre 40 et 60 ans, et la plupart de celles qui l’ont ne jouent pas au golf. Le lancer, le tennis, la musculation et les travaux ménagers peuvent tous le provoquer.",
+            "La douleur ou la brûlure s’installe lentement sur des semaines ou des mois, et peut descendre le long de l’avant-bras. Le **nerf ulnaire** passe juste derrière la bosse. Des fourmillements dans l’annulaire et l’auriculaire signifient que le nerf est peut-être irrité."
+          ],
+          "picture": "Essorer une serviette mouillée toute la journée, jusqu’à ce que l’intérieur du coude se plaigne.",
+          "memoryAid": {
+            "title": "Interne pour le golf, externe pour le tennis",
+            "text": "Le golf est médial, le tennis latéral. Médial veut dire plus proche du milieu du corps."
+          },
+          "onTheCouch": "Comparez avec le coude du tennisman en demandant de plier le poignet contre votre main. Si l’intérieur du coude fait mal, pensez au coude du golfeur. Travaillez les fléchisseurs de l’avant-bras, évitez la pression dans le sillon derrière la bosse, et arrêtez si l’auriculaire picote.",
+          "simpler": "Le coude du golfeur fait mal à l’intérieur du coude. Plier le poignet et serrer l’aggravent. Des fourmillements dans l’auriculaire signifient qu’un nerf est concerné."
+        },
+        {
+          "id": "m33-l3-olec",
+          "heading": "Bursite olécrânienne",
+          "paragraphs": [
+            "L’**olécrâne** est la pointe osseuse du coude. Une fine bourse le recouvre. Un coup, ou le fait de s’appuyer longtemps dessus, peut la remplir de liquide. C’est la **bursite olécrânienne**.",
+            "Le gonflement est souvent le premier signe, et il peut ressembler à un œuf mou sur la pointe du coude. La douleur suit lorsque la bourse se tend, surtout à la pression ou en pliant. La goutte et la polyarthrite rhumatoïde peuvent aussi la provoquer.",
+            "Si elle est rouge, chaude et douloureuse, elle peut être infectée. L’infection peut gagner le sang et rendre quelqu’un très malade, elle nécessite donc des soins médicaux le jour même."
+          ],
+          "picture": "Un étudiant qui s’appuie sur les coudes pendant tous les examens, jusqu’à ce qu’un œuf apparaisse.",
+          "memoryAid": {
+            "title": "Chaud, rouge, orienter",
+            "text": "Un gonflement froid peut être vu par un médecin généraliste. Un gonflement chaud et rouge est urgent."
+          },
+          "onTheCouch": "Ne massez ni ne pressez jamais le gonflement. Vérifiez la chaleur, la rougeur et la peau lésée. Protégez le coude sur la table, et suggérez d’arrêter de s’y appuyer.",
+          "simpler": "Le coussinet de la pointe du coude gonfle. N’appuyez pas dessus. S’il est chaud et rouge, demandez une aide médicale le jour même."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m33-q3-1",
+          "prompt": "Où se situe la douleur du coude du golfeur ?",
+          "options": [
+            "Le côté externe du coude",
+            "Le côté interne du coude",
+            "La pointe du coude",
+            "Le pli du poignet"
+          ],
+          "explanation": "Le coude du golfeur est médial, du côté interne. Le coude du tennisman est sur le côté externe, et un gonflement de la pointe évoque une bursite."
+        },
+        {
+          "id": "m33-q3-2",
+          "prompt": "Quel mouvement contre résistance provoque habituellement la douleur du coude du golfeur ?",
+          "options": [
+            "Relever le dos de la main",
+            "Tendre le genou",
+            "Hausser les épaules",
+            "Plier le poignet vers la paume"
+          ],
+          "explanation": "Les fléchisseurs du poignet s’insèrent sur l’épicondyle médial, donc la flexion du poignet contre résistance sollicite le tendon douloureux. Relever le dos de la main teste les extenseurs, comme dans le coude du tennisman."
+        },
+        {
+          "id": "m33-q3-3",
+          "prompt": "Un client souffrant du coude du golfeur signale des fourmillements dans l’annulaire et l’auriculaire. Quel nerf est probablement irrité ?",
+          "options": [
+            "Ulnaire",
+            "Médian",
+            "Radial",
+            "Sciatique"
+          ],
+          "explanation": "Le nerf ulnaire passe juste derrière l’épicondyle médial et dessert l’annulaire et l’auriculaire. Le nerf médian dessert le côté du pouce."
+        },
+        {
+          "id": "m33-q3-4",
+          "prompt": "La pointe du coude d’un client est gonflée, chaude et rouge. Que faites-vous ?",
+          "options": [
+            "La vider en pressant",
+            "Utiliser une friction profonde autour",
+            "Ne pas la masser, et conseiller une aide médicale le jour même",
+            "La serrer fort et continuer"
+          ],
+          "explanation": "La chaleur et la rougeur suggèrent une infection, qui peut se propager. Elle nécessite des soins médicaux rapides."
+        }
+      ]
+    },
+    {
+      "id": "m33-l4-forearm-fingers",
+      "title": "Pression dans l’avant-bras et blessures des doigts",
+      "sections": [
+        {
+          "id": "m33-l4-forearm",
+          "heading": "Syndrome des loges de l’avant-bras",
+          "paragraphs": [
+            "Les muscles sont regroupés dans des loges entourées d’un fascia résistant qui s’étire à peine. Si la pression monte à l’intérieur, la circulation sanguine baisse. C’est le **syndrome des loges**. Il est plus fréquent à la jambe, mais l’avant-bras peut aussi être touché.",
+            "La forme **chronique** survient à l’effort et disparaît au repos. Votre cours décrit un avant-bras « gonflé » chez les personnes qui serrent fort pendant de longues périodes, avec un tissu tendu et ferme, et parfois des doigts engourdis.",
+            "La forme **aiguë** suit une blessure, ou un bandage ou un plâtre trop serré. La douleur est bien plus forte qu’on ne l’attendrait, et pire encore lorsque le muscle est étiré. C’est une urgence : appelez le numéro d’urgence de votre pays ou rendez-vous aux urgences."
+          ],
+          "picture": "Un boudin qui gonfle à l’intérieur d’une peau qui ne se détend pas.",
+          "memoryAid": {
+            "title": "Douleur hors de proportion",
+            "text": "Si la douleur est bien plus grande que la blessure, demandez de l’aide maintenant."
+          },
+          "onTheCouch": "Ne massez jamais un membre très tendu et très douloureux. Pour la forme liée à l’effort, suggérez un médecin généraliste, et souvenez-vous de vos propres avant-bras : les thérapeutes serrent pour gagner leur vie.",
+          "simpler": "Un gonflement dans un espace serré coupe la circulation. Si cela survient brusquement avec une douleur terrible, appelez le numéro d’urgence de votre pays. Si cela n’arrive qu’à l’effort, consultez un médecin généraliste."
+        },
+        {
+          "id": "m33-l4-fingers",
+          "heading": "Blessures des doigts",
+          "paragraphs": [
+            "Un doigt atteint d’une **entorse** est douloureux, gonflé, ecchymosé, et difficile à bouger ou à serrer. Une douleur vive soudaine avec un craquement peut signifier un **doigt fracturé**. Ne cherchez pas à savoir lequel c’est en tirant dessus. Appelez votre ligne locale de conseil santé non urgent si une fracture est possible.",
+            "Dans le **doigt en maillet**, un coup sur le bout du doigt déchire le tendon qui le redresse. Le bout pend, et la personne peut le relever avec l’autre main, mais pas toute seule. Il nécessite une attelle, idéalement un traitement dans la semaine. Sans cela, le doigt peut rester raide ou déformé.",
+            "Pour une entorse simple, les premiers soins sont le repos, une poche de glace enveloppée pendant 20 minutes au plus, et le retrait des bagues. Après quelques jours, un mouvement doux aide à éviter la raideur."
+          ],
+          "picture": "Une marionnette dont le fil du haut a été coupé. Le bout du doigt hoche la tête et ne se relève pas.",
+          "memoryAid": {
+            "title": "Bagues retirées, bout levé ?",
+            "text": "Retirez les bagues tôt. Puis demandez : le bout peut-il se relever tout seul ?"
+          },
+          "onTheCouch": "Ne massez pas et ne tirez pas sur un doigt blessé récemment. Un bout de doigt qui pend, ou un doigt qui pointe dans le mauvais sens, va vers un professionnel de santé, même si cela paraît petit.",
+          "simpler": "Un doigt peut avoir une entorse, une fracture ou un tendon rompu. Un bout de doigt qui pend a besoin d’une attelle rapidement. En cas de doute, faites-le vérifier."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m33-q4-1",
+          "prompt": "Quel récit suggère un syndrome des loges aigu ?",
+          "options": [
+            "Une légère courbature le lendemain du jardinage",
+            "Une douleur forte après une blessure qui augmente quand le muscle est étiré",
+            "Un claquement du pouce sans douleur",
+            "Une peau sèche sur l’avant-bras"
+          ],
+          "explanation": "Une douleur bien plus forte que prévu, aggravée par l’étirement, après une blessure ou sous un bandage serré, est le signal d’alarme classique. C’est une urgence."
+        },
+        {
+          "id": "m33-q4-2",
+          "prompt": "Que se passe-t-il avec une douleur chronique de loge (à l’effort) lorsque la personne se repose ?",
+          "options": [
+            "Elle s’aggrave toujours",
+            "Elle se déplace dans le cou",
+            "Elle se transforme en bleu",
+            "Elle disparaît"
+          ],
+          "explanation": "La forme chronique survient à l’effort et s’apaise au repos. Elle mérite tout de même une consultation chez un médecin généraliste."
+        },
+        {
+          "id": "m33-q4-3",
+          "prompt": "Qu’est-ce que le doigt en maillet ?",
+          "options": [
+            "Une déchirure du tendon qui redresse le bout du doigt",
+            "Un kyste dans la paume",
+            "Une fracture du poignet",
+            "Un nerf comprimé au coude"
+          ],
+          "explanation": "Un coup sur le bout du doigt déchire le tendon extenseur près de son extrémité, si bien que le bout pend et ne se relève pas seul."
+        },
+        {
+          "id": "m33-q4-4",
+          "prompt": "Pourquoi est-il judicieux de retirer les bagues d’un doigt blessé rapidement ?",
+          "options": [
+            "Le métal ralentit la guérison",
+            "Les bagues provoquent une infection",
+            "Le gonflement pourrait les rendre trop serrées pour être retirées",
+            "Cela permet à l’os de se remettre en place"
+          ],
+          "explanation": "Les doigts gonflent, et une bague coincée peut devenir très serrée. Le NHS conseille de retirer les bijoux d’un doigt douloureux."
+        }
+      ]
+    }
+  ]
 }

@@ -1,3 +1,271 @@
 {
-  "lessons": []
+  "lessons": [
+    {
+      "id": "m3-l1-joint-types",
+      "title": "Trois types d’articulations",
+      "sections": [
+        {
+          "id": "m3-l1-what-joins",
+          "heading": "Ce qui retient les os entre eux",
+          "paragraphs": [
+            "Une articulation est tout endroit où deux os se rencontrent. Nous les classons selon ce qui remplit l’espace entre les os.",
+            "Dans une **articulation fibreuse**, les os sont reliés par un tissu fibreux résistant. Les sutures entre les os du crâne en sont l’exemple classique.",
+            "Dans une **articulation cartilagineuse**, les os sont unis par du cartilage. Exemples : la symphyse pubienne, à l’avant du bassin, et les disques entre vos vertèbres.",
+            "Dans une **articulation synoviale**, les os ne sont pas directement reliés. Ils se rencontrent à l’intérieur d’une capsule remplie de liquide. Ce sont les articulations les plus courantes du corps, et elles bougent librement : pensez au genou, à la hanche, à l’épaule, au coude."
+          ],
+          "picture": "Trois façons d’assembler deux planches de bois : les coudre avec du fil solide (fibreuse), coller un coussin en caoutchouc entre elles (cartilagineuse), ou les glisser dans un sachet scellé rempli d’huile pour qu’elles glissent (synoviale).",
+          "memoryAid": {
+            "title": "Fibreuse fixe, cartilage amortit, synoviale balance",
+            "text": "Les articulations fibreuses fixent les os serrés. Les articulations cartilagineuses amortissent et cèdent un peu. Les articulations synoviales balancent librement."
+          },
+          "onTheCouch": "Presque toutes les articulations que vous étirerez ou mobiliserez chez un client sont synoviales. Les articulations fibreuses et cartilagineuses existent, mais vous ne les mobiliserez pas dans une amplitude de mouvement.",
+          "simpler": "Les articulations fibreuses sont liées par un tissu résistant (crâne). Les cartilagineuses sont unies par du cartilage (disques vertébraux). Les synoviales sont dans une capsule remplie de liquide et bougent librement (genou, épaule)."
+        },
+        {
+          "id": "m3-l1-how-much",
+          "heading": "Combien chacune bouge",
+          "paragraphs": [
+            "Il existe une seconde façon de classer les articulations : selon leur amplitude de mouvement.",
+            "Une **synarthrose** ne bouge pas, ou presque, comme les sutures du crâne. Son rôle est de protéger.",
+            "Une **amphiarthrose** bouge un peu, comme les disques entre les vertèbres ou la symphyse pubienne.",
+            "Une **diarthrose** bouge librement. Toute articulation synoviale est une diarthrose."
+          ],
+          "picture": "Un couvercle de bocal scellé (immobile), le pied d’une table bancale (bouge un peu) et une porte battante (bouge librement).",
+          "memoryAid": {
+            "title": "Scellée, amphibie, danseuse",
+            "text": "SYNarthrose : scellée, SYN, comme « scellé ». AMPHIarthrose : comme un amphibien, un peu des deux, elle bouge un peu. DIarthrose : elle DAnse librement. S, A, D va du moins de mouvement au plus."
+          },
+          "onTheCouch": "Un seul disque vertébral ne permet qu’un petit mouvement, mais additionnez tous les disques de la colonne et elle se plie beaucoup. C’est pourquoi on traite la colonne comme une chaîne, et non comme une seule articulation.",
+          "simpler": "Certaines articulations ne bougent pas (crâne), certaines bougent un peu (disques vertébraux), et certaines bougent librement (articulations synoviales comme le genou)."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m3-q1-1",
+          "prompt": "Les sutures entre les os du crâne sont quel type d’articulation ?",
+          "options": [
+            "Synoviale",
+            "Cartilagineuse",
+            "Fibreuse",
+            "Sphéroïde"
+          ],
+          "explanation": "Les sutures sont des articulations fibreuses : un tissu fibreux résistant fixe les os du crâne. Les articulations synoviales bougent librement, ce que le crâne ne doit pas faire, les articulations cartilagineuses utilisent du cartilage, et l’articulation sphéroïde est un type d’articulation synoviale."
+        },
+        {
+          "id": "m3-q1-2",
+          "prompt": "Qu’est-ce qui caractérise une articulation synoviale ?",
+          "options": [
+            "Les os sont soudés",
+            "Les os se rencontrent dans une capsule remplie de liquide",
+            "Les os sont cousus par des fibres",
+            "Elle ne bouge jamais"
+          ],
+          "explanation": "Dans une articulation synoviale, les os ne sont pas directement reliés : ils se rencontrent dans une capsule de liquide, ce qui leur permet de bouger librement. Des os soudés ou cousus décrivent les articulations fibreuses, et « ne bouge jamais » est l’opposé du synovial."
+        },
+        {
+          "id": "m3-q1-3",
+          "prompt": "Un disque intervertébral permet un petit mouvement. Quel terme convient ?",
+          "options": [
+            "Synarthrose",
+            "Amphiarthrose",
+            "Diarthrose",
+            "Suture"
+          ],
+          "explanation": "Amphiarthrose : elle bouge un peu. La synarthrose est scellée (aucun mouvement), la diarthrose danse librement, et une suture est une articulation du crâne."
+        }
+      ]
+    },
+    {
+      "id": "m3-l2-cartilage-synovial",
+      "title": "Le cartilage et l’intérieur d’une articulation synoviale",
+      "sections": [
+        {
+          "id": "m3-l2-three-cartilages",
+          "heading": "Trois types de cartilage",
+          "paragraphs": [
+            "Le cartilage est un tissu conjonctif ferme et souple. Ses cellules s’appellent les **chondrocytes**.",
+            "Le **cartilage hyalin** est le plus courant. Il est lisse et brillant comme du verre, et il recouvre les extrémités des os dans les articulations mobiles. On le trouve aussi dans la cage thoracique et le nez.",
+            "Le **fibrocartilage** est rempli de gros faisceaux de collagène, il est donc résistant. Les ménisques du genou et les disques de la colonne sont en fibrocartilage.",
+            "Le **cartilage élastique** contient des fibres élastiques, il reprend donc sa forme. Le pavillon de votre oreille est en cartilage élastique.",
+            "Le cartilage n’a pas de réseau sanguin propre. Les nutriments doivent s’infiltrer à travers lui, ce qui explique sa cicatrisation très lente."
+          ],
+          "picture": "Une bille de verre au bout d’un os (hyalin), une rondelle en caoutchouc dure entre deux vertèbres (fibrocartilage), et une oreille souple que vous pouvez plier puis relâcher (élastique).",
+          "memoryAid": {
+            "title": "Le hyalin tient, le fibro résiste, l’élastique est dans les oreilles",
+            "text": "Le hyalin tient les extrémités lisses des os. Le fibrocartilage résiste aux forces dans les genoux et les disques. Pour l’élastique, essayez maintenant : pliez le haut de votre oreille vers l’avant et relâchez. Elle revient aussitôt, parce qu’elle est faite de cartilage élastique."
+          },
+          "onTheCouch": "Un client qui s’est déchiré un ménisque du genou peut apprendre que la guérison sera lente ou incomplète. Vous savez maintenant pourquoi : le fibrocartilage n’a pas de réseau sanguin propre.",
+          "simpler": "Le cartilage hyalin recouvre les extrémités des os. Le fibrocartilage est résistant (ménisques du genou, disques vertébraux). Le cartilage élastique se plie (oreille). Le cartilage guérit lentement car il n’a pas de réseau sanguin."
+        },
+        {
+          "id": "m3-l2-inside",
+          "heading": "À l’intérieur d’une articulation synoviale",
+          "paragraphs": [
+            "Chaque articulation synoviale a le même équipement de base.",
+            "Une **capsule articulaire** en tissu fibreux entoure l’articulation. Sa paroi interne, la **membrane synoviale**, fabrique le **liquide synovial**, qui lubrifie l’articulation et nourrit le cartilage.",
+            "Les extrémités des os sont recouvertes d’un **cartilage articulaire** lisse, de type hyalin.",
+            "Les **ligaments** sont des bandes solides qui relient os à os et empêchent l’articulation d’aller trop loin. Les **tendons** sont différents : ils relient le muscle à l’os.",
+            "De nombreuses articulations ont aussi une **bourse**, une petite poche remplie de liquide qui réduit les frottements là où un tendon, un muscle ou la peau glisse sur un os."
+          ],
+          "picture": "Une burette d’huile scellée (la capsule) avec deux billes polies (extrémités d’os recouvertes de cartilage) qui roulent l’une contre l’autre à l’intérieur, attachées par des sangles de bagage (ligaments).",
+          "memoryAid": {
+            "title": "Le ligament lie l’os à l’os, le tendon tire",
+            "text": "Ligament : LIe l’os à l’os (L, O, O). Tendon : TIre, le muscle tire sur l’os par son tendon. Bourse se dit comme bourse à monnaie : une petite bourse de liquide."
+          },
+          "onTheCouch": "Une entorse est un ligament étiré ou déchiré. Une élongation est un muscle étiré ou déchiré. Vous les traiterez différemment, donc savoir quel tissu relie quoi compte dès le premier jour.",
+          "simpler": "Une articulation synoviale a une capsule, du liquide pour la lubrifier, du cartilage lisse sur les extrémités des os, des ligaments qui relient os à os, et parfois une bourse pour réduire les frottements."
+        },
+        {
+          "id": "m3-l2-six-shapes",
+          "heading": "Six formes d’articulation synoviale",
+          "paragraphs": [
+            "Les articulations synoviales existent sous six formes, et la forme détermine leur mouvement.",
+            "**Trochléenne** ou **en charnière** : comme une porte, dans un seul sens. Coude, genou, cheville et articulations des doigts. **Pivot** : un os tourne autour d’un autre, comme C1 qui pivote sur C2 quand vous secouez la tête.",
+            "**Condylienne** : un ovale dans un ovale creux, comme aux articulations métacarpo-phalangiennes (base des doigts) et du poignet. **Selle** : deux surfaces courbes qui s’emboîtent comme un cavalier dans une selle, comme à la base du pouce.",
+            "**Plane** : des surfaces plates qui glissent, comme les petits os du poignet et de la cheville. **Sphéroïde** : la hanche et l’épaule, qui bougent dans toutes les directions.",
+            "L’épaule a une cavité peu profonde, elle est donc l’articulation la plus mobile. La hanche a une cavité profonde et des ligaments solides, elle échange donc un peu de mobilité contre de la stabilité."
+          ],
+          "picture": "Une charnière de porte, un fauteuil pivotant, un œuf dans une cuillère, une selle de cheval, deux assiettes qui glissent sur une table, et une balle dans un gobelet.",
+          "memoryAid": {
+            "title": "Nommées d’après leur forme",
+            "text": "Charnière comme une porte. Pivot comme un fauteuil pivotant. Condylienne comme un œuf dans une cuillère. Selle comme une selle de cheval. Plane comme des assiettes qui glissent. Sphéroïde comme une balle dans un gobelet."
+          },
+          "onTheCouch": "La cavité peu profonde de l’épaule offre de l’amplitude mais coûte en stabilité. C’est pourquoi les muscles qui l’entourent travaillent si dur, et pourquoi les clients avec une épaule douloureuse sont si fréquents.",
+          "simpler": "Six formes : charnière (coude), pivot (haut du cou), condylienne (phalanges), selle (pouce), plane (os du poignet), sphéroïde (hanche, épaule)."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m3-q2-1",
+          "prompt": "Les ménisques du genou sont faits de quel cartilage ?",
+          "options": [
+            "Hyalin",
+            "Élastique",
+            "Fibrocartilage",
+            "Os"
+          ],
+          "explanation": "Le fibrocartilage résiste aux forces, on le trouve donc dans les ménisques du genou et les disques vertébraux. Le hyalin recouvre les extrémités des os à l’intérieur de l’articulation, ce qui peut tenter, mais ce n’est pas le ménisque. L’élastique est dans l’oreille."
+        },
+        {
+          "id": "m3-q2-2",
+          "prompt": "Pourquoi le cartilage guérit-il lentement ?",
+          "options": [
+            "Il n’a pas de réseau sanguin propre",
+            "Il est fait d’os",
+            "Il a trop de nerfs",
+            "Il bouge en permanence"
+          ],
+          "explanation": "Le cartilage n’a pas de réseau sanguin propre, donc les nutriments doivent s’infiltrer lentement. Ce n’est pas de l’os, et les nerfs et le mouvement ne sont pas la raison de sa lente guérison."
+        },
+        {
+          "id": "m3-q2-3",
+          "prompt": "Qu’est-ce qui relie os à os ?",
+          "options": [
+            "Le tendon",
+            "Le ligament",
+            "La bourse",
+            "Le liquide synovial"
+          ],
+          "explanation": "Le Ligament Lie l’os à l’os. Le tendon est la mauvaise réponse qui tente : le muscle tire sur l’os par son intermédiaire, donc il relie le muscle à l’os. Une bourse réduit les frottements, et le liquide synovial lubrifie l’articulation."
+        },
+        {
+          "id": "m3-q2-4",
+          "prompt": "Quelle est l’articulation la plus mobile du corps ?",
+          "options": [
+            "La hanche",
+            "Le coude",
+            "L’épaule",
+            "Le genou"
+          ],
+          "explanation": "L’épaule est une sphéroïde à cavité peu profonde, elle bouge donc le plus. La hanche est aussi sphéroïde, mais sa cavité profonde échange la mobilité contre la stabilité. Le coude et le genou sont des charnières."
+        }
+      ]
+    },
+    {
+      "id": "m3-l3-movements",
+      "title": "Les six mouvements synoviaux",
+      "sections": [
+        {
+          "id": "m3-l3-six",
+          "heading": "Plier, étendre, éloigner, ramener, tourner, décrire un cercle",
+          "paragraphs": [
+            "La **flexion** plie une articulation et réduit l’angle. L’**extension** la redresse à nouveau. Les deux se font dans le plan sagittal (d’avant en arrière).",
+            "L’**abduction** éloigne un membre du plan médian. L’**adduction** le ramène vers ou à travers le plan médian. Les deux se font dans le plan frontal (sur le côté).",
+            "La **rotation** fait tourner un os autour de son propre axe longitudinal. La rotation médiale tourne l’avant vers le plan médian ; la rotation latérale le tourne vers l’extérieur. Cela se fait dans le plan transversal.",
+            "La **circumduction** déplace un membre en cercle, comme si vous dessiniez un cône avec le bras. Elle combine flexion, abduction, extension et adduction."
+          ],
+          "picture": "Levez-vous et faites la série : pliez le coude (flexion), redressez-le (extension), écartez le bras comme pour un jumping jack (abduction), ramenez-le (adduction), tournez votre bras tendu pour que la paume regarde en arrière (rotation), puis dessinez un grand cercle (circumduction).",
+          "memoryAid": {
+            "title": "Abduction éloigne, adduction ramène",
+            "text": "Abduire, c’est éloigner, donc l’abduction éloigne le membre du plan médian. L’adduction ramène."
+          },
+          "onTheCouch": "L’amplitude de mouvement se mesure avec ces mots. « Flexion de la hanche limitée à droite » indique à un autre thérapeute exactement quel mouvement vérifier.",
+          "simpler": "La flexion plie, l’extension redresse. L’abduction éloigne du milieu du corps, l’adduction y ramène. La rotation tourne. La circumduction dessine un cercle."
+        },
+        {
+          "id": "m3-l3-special",
+          "heading": "Les articulations qui sortent du schéma",
+          "paragraphs": [
+            "À la cheville, relever le dessus du pied vers le tibia est la **dorsiflexion**. Pointer les orteils vers le bas est la **flexion plantaire**.",
+            "À l’épaule, chaque mouvement du bras vers l’avant compte comme une flexion, même quand on le lève droit au-dessus de la tête.",
+            "Dans l’avant-bras, tourner la paume vers le haut (vers l’avant, en position anatomique) est la **supination**, et le radius et l’ulna sont alors côte à côte. La tourner vers le bas est la **pronation**, et le radius croise alors l’ulna.",
+            "L’**hyperextension** désigne une extension qui dépasse l’amplitude normale d’une articulation. Elle peut accompagner une blessure, surtout aux articulations en charnière comme le genou et le coude."
+          ],
+          "picture": "Tenir un bol de soupe dans la paume tournée vers le haut (supination). Retournez la main et la soupe se renverse partout : paume vers le bas, pronation.",
+          "memoryAid": {
+            "title": "Supiner pour porter la soupe",
+            "text": "SUPination : paume vers le haut, pour porter la SOUPe. Pronation : paume vers le bas, pour la verser."
+          },
+          "onTheCouch": "Demandez au client de pointer ses orteils puis de les ramener vers lui. Son mollet travaille en flexion plantaire et s’étire en dorsiflexion, ce qui vous indique comment placer le pied quand vous travaillez le mollet.",
+          "simpler": "Cheville : orteils vers le haut, c’est la dorsiflexion ; orteils vers le bas, c’est la flexion plantaire. Avant-bras : paume vers le haut, c’est la supination ; paume vers le bas, c’est la pronation. L’hyperextension dépasse l’extension normale."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m3-q3-1",
+          "prompt": "Lever le bras sur le côté, à hauteur d’épaule, est quel mouvement ?",
+          "options": [
+            "Flexion",
+            "Abduction",
+            "Adduction",
+            "Rotation"
+          ],
+          "explanation": "L’abduction éloigne le bras du plan médian, sur le côté, dans le plan frontal. La flexion le lèverait vers l’avant, l’adduction le ramènerait, et la rotation le tournerait sans le lever."
+        },
+        {
+          "id": "m3-q3-2",
+          "prompt": "Pointer les orteils vers le bas s’appelle comment ?",
+          "options": [
+            "Dorsiflexion",
+            "Flexion plantaire",
+            "Extension",
+            "Pronation"
+          ],
+          "explanation": "La flexion plantaire pointe les orteils vers le bas. La dorsiflexion est l’inverse (orteils vers le haut). L’extension est le terme général, mais à la cheville on dit flexion plantaire et dorsiflexion, et la pronation est un mouvement de l’avant-bras dans cette leçon."
+        },
+        {
+          "id": "m3-q3-3",
+          "prompt": "Tourner la paume vers le haut pour tenir un bol de soupe est quel mouvement ?",
+          "options": [
+            "Pronation",
+            "Supination",
+            "Circumduction",
+            "Abduction"
+          ],
+          "explanation": "La supination porte la soupe : paume vers le haut. La pronation la verse, la circumduction est un cercle, et l’abduction éloigne du plan médian."
+        },
+        {
+          "id": "m3-q3-4",
+          "prompt": "Dessiner un grand cercle avec le bras tendu est quel mouvement ?",
+          "options": [
+            "Rotation",
+            "Circumduction",
+            "Abduction",
+            "Hyperextension"
+          ],
+          "explanation": "La circumduction dessine un cercle en combinant flexion, abduction, extension et adduction. La rotation est tentante, mais elle tourne un os autour de son propre axe longitudinal au lieu de dessiner un cercle avec son extrémité."
+        }
+      ]
+    }
+  ]
 }
