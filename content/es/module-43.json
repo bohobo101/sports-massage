@@ -1,0 +1,174 @@
+{"lessons": [
+{
+"id": "m43-l1-during",
+"title": "Lo que puede pasar durante un masaje",
+"sections": [
+{"id": "m43-l1-normal", "heading": "Normal y un poco embarazoso", "paragraphs": [
+"Una **contrarreacción** es una reacción no deseada durante o después del tratamiento. La mayoría son pequeñas. Si las mencionas antes, nadie pasa vergüenza.",
+"**Quedarse dormido**: déjale. Despierta a la persona con suavidad al final y dale tiempo, porque puede estar desorientada un momento.",
+"**Ruidos de tripas o gases**: es normal cuando la gente se relaja. No digas nada.",
+"**Necesidad de ir al baño**: deja que vaya y retoma con unos cuantos deslizamientos largos.",
+"**Moqueo**: frecuente boca abajo. Ten pañuelos a mano.",
+"**Sudor**: un poco está bien, así que ofrece una toalla. Mucho, o raro en esa persona, podría ser fiebre. Para y pregunta cómo se encuentra.",
+"**Lágrimas**: a algunas personas les entran ganas de llorar. Haz una pausa, guarda silencio, ofrece un pañuelo y pregunta si quiere seguir. No eres su psicólogo.",
+"**Una erección** puede ser un reflejo. Tapa, pasa a otra zona y continúa con calma. Si hay cualquier conducta sexual, termina la sesión."
+], "picture": "Un largo viaje en tren. La gente ronca, se sorbe la nariz y necesita el baño, y un buen revisor no hace caso.", "memoryAid": {"title": "Nótalo, normalidad y adelante", "text": "Tu reacción marca la suya."}, "onTheCouch": "Practica decir «es completamente normal» con voz neutra y amable.", "simpler": "La gente puede dormirse, tener gases o necesitar el baño. Es normal. Mantén la calma y sigue."},
+{"id": "m43-l1-stop-now", "heading": "Señales para parar", "paragraphs": [
+"**Reacción en la piel**: para, limpia el producto, refresca la piel con un paño húmedo y dile qué llevaba.",
+"**Hinchazón de la cara o la lengua, o dificultad para respirar**: llama al número de emergencias de tu zona o de tu país de inmediato.",
+"**Desmayo o mareo**: túmbale con las piernas en alto (de lado si hay embarazo), abre una ventana y dale tiempo. Si no recupera el conocimiento en un minuto, llama al número de emergencias de tu zona o de tu país.",
+"**Dolor agudo, hormigueo o entumecimiento**: para, quítate de ahí y averigua más antes de continuar.",
+"**Una contraindicación que se te pasó**: para, explícalo con calma e indica dónde pedir la ayuda adecuada.",
+"Anota qué pasó, cuándo y qué hiciste."
+], "picture": "El silbato de un árbitro. Un pitido y el juego se detiene, vaya como vaya el marcador.", "memoryAid": {"title": "Sarpullido, semblante hinchado, soponcio, sensación punzante", "text": "Cuatro S que detienen la sesión."}, "onTheCouch": "Pregunta al empezar cada zona nueva: «¿Qué tal la presión?» consigue más verdad que «¿está bien así?».", "simpler": "Para si la piel reacciona, la persona se marea o hay dolor agudo. Si le cuesta respirar, llama al número de emergencias de tu zona o de tu país."}
+],
+"questions": [
+{"id": "m43-q1-1", "prompt": "Un cliente se queda dormido durante el masaje. ¿Qué haces?", "options": ["Sacudirle para que despierte enseguida", "Dejarle dormir y despertarle con suavidad al final", "Usar percusión para despertarle", "Marcharte del edificio"], "explanation": "Dormirse es señal de que se siente a salvo. Puede despertar aturdido, así que dale un momento."},
+{"id": "m43-q1-2", "prompt": "Aparece piel roja y con picor donde pusiste el aceite. ¿Primer paso?", "options": ["Añadir más aceite para calmarla", "Extenderlo más rápido", "Esperar a que acabe la sesión", "Parar y limpiar el aceite"], "explanation": "Lo primero es quitar la causa y después refrescar la zona. Vigila la cara y la respiración por si se agrava."},
+{"id": "m43-q1-3", "prompt": "¿Qué pregunta suele conseguir la respuesta más sincera sobre la presión?", "options": ["¿Qué tal la presión?", "La presión está bien, ¿no?", "No la quieres más suave, ¿verdad?", "¿Está bien así?"], "explanation": "Es abierta y no sugiere la respuesta que quieres. A las otras la gente suele decir que sí por educación."},
+{"id": "m43-q1-4", "prompt": "Un cliente empieza a llorar en silencio. ¿Qué es lo mejor?", "options": ["Pedirle que te hable de su infancia", "Seguir más fuerte para liberarlo", "Hacer una pausa, ofrecer un pañuelo y preguntar si quiere seguir", "Decirle que se anime"], "explanation": "Dale espacio y la posibilidad de elegir. Buscar las causas es trabajo de un psicólogo, y puedes sugerirle uno si quiere ayuda."}
+]
+},
+{
+"id": "m43-l2-after",
+"title": "Después del tratamiento y la «crisis curativa»",
+"sections": [
+{"id": "m43-l2-closing", "heading": "Terminar bien", "paragraphs": [
+"Termina con pases lentos y suaves y deja las manos quietas un momento. Di en voz baja que has terminado.",
+"Pídele que se gire de lado y se incorpore despacio. Ofrece agua. Sal de la sala mientras se viste.",
+"Lávate las manos.",
+"Luego habla: qué encontraste, cómo se sintió y qué hacer en casa. Di lo que **notaste**: «he notado la pantorrilla izquierda más firme que la derecha». Menciona con calma cualquier bulto o marca y sugiere ir al médico si hace falta.",
+"Acordad el siguiente paso y dale cita si quiere."
+], "picture": "Aterrizar un avión. Los últimos cinco minutos marcan cómo se recuerda el vuelo.", "memoryAid": {"title": "Suave, sentado, sorbo, síntesis, siguiente cita", "text": "Cinco S para terminar."}, "onTheCouch": "Deja cinco minutos de la hora para esto. Forma parte del tratamiento, no es un extra.", "simpler": "Termina con suavidad. Ayuda a incorporarse despacio. Da agua. Cuenta lo que has notado y planea la próxima visita."},
+{"id": "m43-l2-crisis", "heading": "La «crisis curativa»: qué pasa en realidad", "paragraphs": [
+"Tu cuaderno llama a los efectos posteriores **crisis curativa** y dice que son buena señal. Aprende el término para el examen. No lo uses con tus clientes, porque puede ocultar un problema real.",
+"**Frecuente y leve**: cansancio, sed, mareo leve, emociones a flor de piel, y músculos doloridos. La piel sonrosada un rato también es normal. Tu cuaderno dice que deberían pasarse en unas 24 horas. El dolor tras un trabajo profundo puede durar un poco más.",
+"**No es normal**: dolor que empeora, moratones grandes o sin explicación, entumecimiento o debilidad, una pantorrilla hinchada, dolor de cabeza intenso, fiebre, dolor en el pecho o falta de aire. Necesitan ayuda médica. No son «toxinas saliendo».",
+"Las revisiones de estudios concluyen que el daño por masaje es raro pero real, así que tómatelo en serio cuando alguien diga que algo va mal. No des más masaje hasta que se haya revisado."
+], "picture": "Unos zapatos nuevos. Un poco de rigidez es normal. Un talón sangrando no es «domarlos».", "memoryAid": {"title": "Leve y a menos, bien. Fuerte o a más, llama", "text": "La prueba para cualquier efecto posterior."}, "onTheCouch": "Di: «Quizá mañana notes algo de dolor o cansancio. Si algo empeora o te preocupa, llámame, o llama a tu línea local de consejo sanitario o a tu médico».", "simpler": "Sentir cansancio o un poco de dolor es frecuente y se pasa. El dolor que empeora no es buena señal. Que lo revisen."}
+],
+"questions": [
+{"id": "m43-q2-1", "prompt": "¿Qué efecto posterior necesita consejo médico?", "options": ["Sentir sueño esa tarde", "Una pantorrilla hinchada y dolorida al día siguiente", "Los hombros algo doloridos a la mañana siguiente", "Tener sed"], "explanation": "Una pantorrilla hinchada y dolorida podría ser un coágulo. Los otros son leves y se pasan solos."},
+{"id": "m43-q2-2", "prompt": "Un cliente llama para decir que su dolor es mucho peor dos días después. ¿Qué dices?", "options": ["Genial, es una crisis curativa", "Ven y trabajaré más profundo", "Bebe más agua y no hagas caso", "Que te lo revisen, por favor, y no te trataré hasta entonces"], "explanation": "Un dolor que crece es una advertencia, no una prueba de curación. Llamarlo buena señal podría retrasar una atención necesaria."},
+{"id": "m43-q2-3", "prompt": "¿Qué quiere decir el cuaderno con crisis curativa?", "options": ["Efectos posteriores, como cansancio y dolorimiento, que deberían pasar pronto", "Una emergencia médica", "Una alergia al aceite", "Un cliente que falta a una cita"], "explanation": "Es el nombre antiguo de las reacciones normales y pasajeras. Te lo pueden preguntar en un examen, pero las palabras sencillas son más claras para tus clientes."},
+{"id": "m43-q2-4", "prompt": "¿Por qué debe incorporarse despacio tu cliente?", "options": ["El aceite tiene que asentarse", "Así el masaje dura más", "Puede sentir un ligero mareo", "Puede que la toalla esté fría"], "explanation": "Después de estar quieto, levantarse rápido puede causar mareo y una caída."}
+]
+},
+{
+"id": "m43-l3-homecare",
+"title": "Cuidados posteriores y en casa",
+"sections": [
+{"id": "m43-l3-today", "heading": "Consejos para hoy", "paragraphs": [
+"La lista de cuidados posteriores de tu cuaderno: descansar, beber agua, comer ligero, no hacer ejercicio intenso el resto del día y evitar el alcohol, la cafeína y el tabaco.",
+"Las razones son sobre todo de bienestar. Quien tenga sueño no debe levantar mucho peso ni conducir hasta que esté despierto del todo. Beber ayuda si tiene sed. **No hay ninguna toxina que eliminar**, así que no lo digas.",
+"El NHS sugiere de 6 a 8 tazas o vasos de **líquido** al día, y dice que el té y el café también cuentan.",
+"Clientes deportistas: pregunta cuándo vuelven a entrenar o competir. Un trabajo profundo el día antes de una carrera es mala idea."
+], "picture": "Salir de un baño caliente. Te mueves despacio y no sales directo a esprintar.", "memoryAid": {"title": "Descansa, agua, espera", "text": "Descansa hoy, bebe si tienes sed y espera para entrenar fuerte."}, "onTheCouch": "Entrega una tarjetita impresa. La gente olvida casi todo lo que oye en una camilla.", "simpler": "Hoy tómatelo con calma. Bebe cuando tengas sed. Deja el ejercicio intenso para mañana."},
+{"id": "m43-l3-home", "heading": "Cuidados en casa que la gente hace de verdad", "paragraphs": [
+"Los **cuidados posteriores** son para hoy. Los **cuidados en casa** son para las semanas entre visitas.",
+"Da una o dos cosas, no diez. Que cada una sea **concreta**. «Bebe más» falla. «Toma un vaso con cada comida esta semana» funciona.",
+"Únelo al día de tu cliente: «ponte de pie y gira los hombros cada vez que hierva el agua».",
+"Ideas: un estiramiento, un paseo, cambiar la altura del escritorio, un baño caliente antes de dormir, un ejercicio de respiración, un sueño más regular. Para la dieta, los medicamentos o el ánimo bajo, indica la persona adecuada."
+], "picture": "Una nota adhesiva en la nevera, no un manual en un cajón.", "memoryAid": {"title": "Una cosa, un momento, una semana", "text": "Qué, cuándo y durante cuánto."}, "onTheCouch": "Termina con «¿cuál de estas te ves haciendo?». Elige la persona, así que es más probable que lo haga.", "simpler": "Da una tarea pequeña y clara para casa, a una hora fija. Demasiadas tareas significan que no se hace ninguna."},
+{"id": "m43-l3-stretching", "heading": "Estiramientos seguros para enseñar", "paragraphs": [
+"**Calienta primero**, con un paseo o después del ejercicio. **Entra despacio** mientras sueltas el aire. **Para en un tirón suave**, nunca en dolor. **Mantén sin moverte**: la rutina del NHS mantiene de 15 a 20 segundos, y tu cuaderno dice de 15 a 30. **No rebotes.** Haz los dos lados.",
+"**Estiramiento activo**: la persona hace el trabajo. **Estiramiento pasivo**: lo hace alguien o algo, así que debe avisar si duele.",
+"Estirar mejora la flexibilidad. No prometas que evita lesiones.",
+"Enséñalo, mira cómo lo hace y corrígelo. No enseñes estiramientos para una lesión reciente. Las embarazadas y las personas con una enfermedad deben preguntar a un fisioterapeuta o profesional de la salud cuáles les convienen."
+], "picture": "Abrir un cajón con cuidado. Lento y constante gana. Si das un tirón, se atasca.", "memoryAid": {"title": "Calor, despacio, suave, quieto", "text": "Cuatro palabras para decir mientras enseñas."}, "onTheCouch": "Estira con la persona. Tu propio cuerpo es el mejor dibujo.", "simpler": "Primero entra en calor. Estira despacio hasta notar un tirón suave. Mantenlo quieto de 15 a 20 segundos. No rebotes."}
+],
+"questions": [
+{"id": "m43-q3-1", "prompt": "¿Qué consejo para casa es más probable que se siga?", "options": ["Bebe más", "Toma un vaso de agua con cada comida esta semana", "Lleva una vida más sana", "Cambia toda tu dieta"], "explanation": "Dice qué, cuándo y durante cuánto. Con un consejo vago es fácil estar de acuerdo y fácil olvidarlo."},
+{"id": "m43-q3-2", "prompt": "¿Cuánto mantiene cada estiramiento la rutina del NHS para después del ejercicio?", "options": ["De 1 a 2 segundos", "5 minutos", "Hasta que duela", "De 15 a 20 segundos"], "explanation": "De quince a veinte segundos, sin moverse. Si hay dolor, se ha ido demasiado lejos."},
+{"id": "m43-q3-3", "prompt": "Un cliente pregunta por qué debe beber agua después de un masaje. ¿Cuál es la respuesta sincera?", "options": ["Bebe si tienes sed, es solo por comodidad", "Para eliminar las toxinas que he liberado", "Para lavar el ácido láctico de los músculos", "Sin ella el masaje no funciona"], "explanation": "Es frecuente tener sed, y beber es sensato cualquier día. Las historias de las toxinas y el ácido láctico no tienen respaldo."},
+{"id": "m43-q3-4", "prompt": "¿Qué es el estiramiento pasivo?", "options": ["Rebotar al final de un estiramiento", "Estirar mientras duermes", "Alguien o algo mueve el cuerpo hasta el estiramiento", "Tensar un músculo sin moverse"], "explanation": "La persona permanece relajada mientras tú o una cinta hacéis el trabajo, así que debe avisar si duele. En el estiramiento activo lo hace ella."}
+]
+},
+{
+"id": "m43-l4-records",
+"title": "Escribir y guardar registros",
+"sections": [
+{"id": "m43-l4-write", "heading": "Qué escribir", "paragraphs": [
+"Un buen registro permite a otro terapeuta entender qué pasó sin preguntarte.",
+"**Consulta**: datos, salud, objetivos, consentimiento firmado. **Valoración**: lo que dijo y lo que encontraste. Usa **SOAP** si te ayuda: Subjetivo, Objetivo, Apreciación, Plan. **Tratamiento**: fecha, zonas, técnicas, producto, presión, cómo respondió y cualquier reacción. **Consejos** dados. **Plan** para la próxima vez. **Cartas** y correos.",
+"Un **esquema corporal** es rápido: marca la silueta con símbolos e incluye una leyenda.",
+"Escríbelo el mismo día. Tu cuaderno dice en un plazo de 24 horas.",
+"Cíñete a los hechos: «sensible 6 sobre 10 en el omóplato izquierdo» y no «se queja mucho». La persona tiene derecho a leerlo."
+], "picture": "Un mensaje para una persona desconocida que se hará cargo de tu turno esta noche.", "memoryAid": {"title": "Si no está escrito, no ocurrió", "text": "Es lo que supondrá una reclamación o un tribunal."}, "onTheCouch": "Redacta el último masaje que diste en cinco líneas, una por cada apartado.", "simpler": "Escribe lo que dijo, lo que encontraste, lo que hiciste y lo que aconsejaste. Hazlo el mismo día. Con respeto y con hechos."},
+{"id": "m43-l4-correct", "heading": "Corregir errores y guardar", "paragraphs": [
+"**En papel**: tinta negra, legible, firmado o con iniciales, y fechado. Si te equivocas, **táchalo con una sola línea** para que se pueda seguir leyendo, y luego fecha y firma el cambio. Nada de corrector líquido. Nunca cambies un registro más tarde para quedar mejor.",
+"**En un ordenador**: contraseña, copias de seguridad y un sistema que muestre los cambios.",
+"**Almacenamiento**: armario con llave o dispositivo protegido. Ni en el coche ni en el portátil que comparte la familia.",
+"**Compartir**: solo con consentimiento, solo lo necesario y por una vía segura.",
+"**Cuánto tiempo**: tu cuaderno dice **ocho años** para adultos y hasta que cumplan **25 años** para menores. Coincide con las pautas al estilo del NHS, que dicen hasta los 26 años si tenían 17 cuando terminó el tratamiento. Comprueba lo que pide tu seguro.",
+"**Después**: tritura el papel y borra bien los archivos."
+], "picture": "El diario de a bordo de un barco. Escrito a tinta, sin arrancar nunca hojas y guardado bajo llave.", "memoryAid": {"title": "Ocho para adultos, 25 para niños", "text": "Unos se cuentan en años y otros por cumpleaños."}, "onTheCouch": "Fija una fecha cada año para destruir los registros que hayan cumplido su plazo.", "simpler": "Tacha los errores con una línea y firma. Guarda los registros bajo llave. Consérvalos ocho años para adultos, y hasta los 25 para menores."},
+{"id": "m43-l4-asked", "heading": "Cuando un cliente pide verlos", "paragraphs": [
+"Los clientes pueden pedir una copia de lo que guardas sobre ellos. No tienen que decir por qué, y normalmente es **gratis**.",
+"Debes responder lo antes posible, y en **un mes** como máximo. Si es una petición complicada puedes tardar hasta dos meses más, pero debes explicar por qué dentro del primer mes.",
+"Da una **copia** y quédate con el original. Comprueba quién lo pide antes de enviar nada."
+], "picture": "Una biblioteca que presta fotocopias y nunca el único libro.", "memoryAid": {"title": "Un mes, una copia, sin coste", "text": "Los tres datos que hay que saber."}, "onTheCouch": "Lee tus tres últimos registros como si fueras tu cliente. ¿Hay algo que te diera vergüenza?", "simpler": "La gente puede ver sus registros. Dale una copia, normalmente gratis, en el plazo de un mes."}
+],
+"questions": [
+{"id": "m43-q4-1", "prompt": "Anotaste la pierna equivocada en un registro en papel. ¿Cómo lo arreglas?", "options": ["Tapándolo con corrector líquido", "Tachándolo con una línea, escribiendo la corrección, fechando y firmando", "Arrancando la página", "Dejándolo así, porque te acordarás"], "explanation": "La primera anotación debe seguir legible, para que nadie pueda decir que ocultaste algo. El corrector o una página que falta resultan sospechosos."},
+{"id": "m43-q4-2", "prompt": "¿Cuánto tiempo dice el cuaderno que se guarden los registros de un adulto?", "options": ["1 año", "3 meses", "Para siempre", "8 años"], "explanation": "Ocho años es también la cifra de las pautas al estilo del NHS. Guardar datos para siempre va contra la protección de datos, que dice no más de lo necesario."},
+{"id": "m43-q4-3", "prompt": "Un cliente pide una copia de sus notas. ¿Qué se aplica?", "options": ["Darle una copia en un mes, normalmente gratis", "Negarte, porque son tuyas", "Cobrar lo que quieras", "Entregarle los originales"], "explanation": "La gente tiene derecho a sus propios datos. Te quedas con los originales porque puedes necesitarlos más adelante."},
+{"id": "m43-q4-4", "prompt": "¿Qué anotación corresponde al registro de un cliente?", "options": ["Es un poco quejica", "Seguramente se lo inventa", "Sensible 6 sobre 10 en el omóplato izquierdo, bajó a 3 tras el tratamiento", "Charla agradable sobre las vacaciones, nada más"], "explanation": "Se basa en hechos y mide el cambio. Opinar sobre el carácter de alguien no es profesional, y esa persona puede leerlo."}
+]
+},
+{
+"id": "m43-l5-reflect",
+"title": "Práctica reflexiva: aprender de cada cliente",
+"sections": [
+{"id": "m43-l5-why-when", "heading": "Qué es y cuándo hacerla", "paragraphs": [
+"La **práctica reflexiva** significa pensar en lo que hiciste para hacerlo mejor la próxima vez. Tú decides qué mantener y qué cambiar.",
+"**Schön** describió dos tipos. La **reflexión en la acción** ocurre mientras trabajas: «se está tensando, así que voy a aflojar». La **reflexión sobre la acción** ocurre después: «¿por qué se tensó y qué voy a probar la semana que viene?».",
+"Hazla poco después, mientras lo recuerdas. Mira también lo que salió bien, no solo los errores."
+], "picture": "Un futbolista que se ajusta durante el partido y el lunes ve la repetición.", "memoryAid": {"title": "EN el momento, SOBRE la almohada", "text": "En la acción, sobre la acción."}, "onTheCouch": "Después de cada cliente de prácticas, escribe tres líneas: qué salió bien, qué no y qué harás ahora.", "simpler": "Piensa mientras trabajas y después de trabajar. Pregúntate qué salió bien y qué cambiar."},
+{"id": "m43-l5-models", "heading": "Cuatro modelos que conocer", "paragraphs": [
+"**Kolb** (1984): un círculo. **Haz** algo, **revísalo**, **aprende** de ello, **aplícalo** y vuelta a empezar.",
+"**Gibbs** (1988): seis pasos. **Descripción, Sentimientos, Evaluación, Análisis, Conclusión, Plan de acción.** Va bien para los trabajos escritos del curso.",
+"**¿Qué? ¿Y qué? ¿Y ahora qué?** Tres preguntas, vinculadas a Borton, **Driscoll** y **Rolfe**. ¿Qué pasó? ¿Por qué importa? ¿Qué voy a hacer?",
+"**Dewey** fue anterior, y entendía la reflexión como un pensamiento cuidadoso y activo sobre la experiencia.",
+"**Ejemplo con las tres preguntas.** Qué: mi clienta dijo que la presión le dolió. Y qué: yo no había acordado una escala, así que ella aguantó. Y ahora qué: acordaré una escala del 1 al 10 antes de empezar."
+], "picture": "Una rotonda (Kolb), una escalera de seis peldaños (Gibbs) y tres piedras para cruzar (Qué, Y qué, Y ahora qué).", "memoryAid": {"title": "¿Dónde Se Esconden Aquellos Cinco Patos?", "text": "Descripción, Sentimientos, Evaluación, Análisis, Conclusión, Plan de acción."}, "onTheCouch": "Usa las tres preguntas para las notas diarias y Gibbs para los casos prácticos.", "simpler": "Hay distintas formas de reflexionar. La más fácil son tres preguntas: qué pasó, por qué importa y qué harás ahora."},
+{"id": "m43-l5-tools", "heading": "Formas de hacerlo", "paragraphs": [
+"**Diario**: unas líneas al día, sin nombres de clientes. **Registro de tratamientos**: una línea de reflexión en cada ficha.",
+"**Vídeo**: graba diez minutos de tu técnica, con el consentimiento por escrito de tu cliente, y busca una cosa que mejorar. Bórralo después.",
+"**Intercambio entre compañeros**: daos masaje y opinad con sinceridad. **Mentor**: alguien con más experiencia que te observe trabajar.",
+"**Opinión de clientes**: haz una pregunta de verdad, como «¿qué podría haber hecho mejor?»."
+], "picture": "Espejos en distintos ángulos en un probador. Cada uno muestra una parte que no podías ver.", "memoryAid": {"title": "Escribe, graba, intercambia, pregunta", "text": "Cuatro espejos."}, "onTheCouch": "Elige una de las cuatro para tu próxima práctica. Con una basta.", "simpler": "Lleva un diario, grábate, intercambia masajes con un compañero o pregunta a tus clientes. Luego cambia una cosa."}
+],
+"questions": [
+{"id": "m43-q5-1", "prompt": "Notas que tu cliente se tensa y aflojas la presión. ¿Qué tipo de reflexión es?", "options": ["Reflexión sobre la acción", "Reflexión en la acción", "Un análisis DAFO", "Un plan de acción"], "explanation": "Estás pensando y cambiando mientras trabajas. Repasarlo esa noche sería reflexión sobre la acción."},
+{"id": "m43-q5-2", "prompt": "¿Qué va primero en el ciclo de Gibbs?", "options": ["Plan de acción", "Análisis", "Sentimientos", "Descripción"], "explanation": "Cuentas lo que pasó antes de explorar cómo te sentiste. El plan de acción va al final."},
+{"id": "m43-q5-3", "prompt": "¿Qué modelo usa «¿Qué? ¿Y qué? ¿Y ahora qué?»?", "options": ["Driscoll", "Kolb", "Gibbs", "Mezger"], "explanation": "Driscoll partió de las preguntas de Borton, y Rolfe usó las mismas tres. Kolb tiene un círculo de cuatro partes, Gibbs seis pasos y Mezger puso nombre a las maniobras del masaje."},
+{"id": "m43-q5-4", "prompt": "Quieres grabarte mientras trabajas. ¿Qué necesitas primero?", "options": ["Una cámara profesional", "Nada, si es con tu propio teléfono", "El consentimiento de tu cliente, sabiendo para qué es la grabación", "Que la persona esté dormida"], "explanation": "La grabación de alguien en tu camilla es muy privada. Debe saber por qué la quieres, cómo la guardarás y cuándo la borrarás."}
+]
+},
+{
+"id": "m43-l6-grow",
+"title": "Objetivos, formación continua y tu carrera",
+"sections": [
+{"id": "m43-l6-goals", "heading": "Fijar objetivos", "paragraphs": [
+"Ten un objetivo **a corto plazo** (este mes), otro **a medio plazo** (este año) y otro **a largo plazo** (de tres a cinco años).",
+"Haz que cada uno sea **SMART**: específico (Specific), medible (Measurable), alcanzable (Achievable), relevante (Relevant) y con plazo (Time-bound). «Mejorar en piernas» se convierte en «hacer diez masajes de piernas de práctica antes del 31 de marzo y recibir opinión por escrito sobre cinco».",
+"Usa el análisis **DAFO** (en inglés, SWOT) para ver dónde estás. Las **fortalezas** y las **debilidades** son sobre ti. Las **oportunidades** y las **amenazas** vienen de fuera.",
+"Por ejemplo: fortaleza, sabes escuchar. Debilidad, tardas en colocar las toallas. Oportunidad, un club de corredores cerca. Amenaza, otros tres terapeutas en el pueblo."
+], "picture": "Un GPS. Necesita saber dónde estás (DAFO) y adónde vas (SMART).", "memoryAid": {"title": "D y F dentro, A y O fuera", "text": "Miras en el espejo y luego por la ventana."}, "onTheCouch": "Rellena esta noche un DAFO de cuatro casillas sobre ti. Bastan dos puntos en cada una.", "simpler": "Ponte objetivos pequeños y claros con fecha. Anota lo que se te da bien, lo que no y lo que pasa a tu alrededor."},
+{"id": "m43-l6-cpd", "heading": "Formación continua: nunca dejes de aprender", "paragraphs": [
+"**CPD** significa **desarrollo profesional continuo** (continuing professional development): lo que aprendes después de titularte. Las asociaciones profesionales suelen pedirlo al renovar, y puede que los seguros también.",
+"Puede ser un curso, lecturas, observar a un colega, primeros auxilios o una técnica nueva. También cuentan las habilidades de negocio, como la contabilidad y el marketing.",
+"Lleva un **plan de CPD** (qué voy a aprender, por qué y para cuándo) y un **registro de CPD** (fecha, horas, qué aprendí, cómo cambió mi trabajo, certificado).",
+"Cuida también tu **desarrollo personal**, como la confianza, la gestión del tiempo y el descanso.",
+"Un estudio con terapeutas con experiencia puso «buscar un aprendizaje valioso» junto a las buenas relaciones con los clientes, el sentido del negocio y una red de contactos fuerte."
+], "picture": "Afilar un cuchillo de cocina. Poco y a menudo lo mantiene seguro y útil.", "memoryAid": {"title": "Planéalo, hazlo, anótalo, úsalo", "text": "La formación que no se usa es solo un certificado."}, "onTheCouch": "Anota esta lección: la fecha de hoy, 15 minutos y una cosa que harás de otra manera.", "simpler": "Sigue aprendiendo después de titularte. Planéalo, anótalo y úsalo con tus clientes."}
+],
+"questions": [
+{"id": "m43-q6-1", "prompt": "¿Qué objetivo es SMART?", "options": ["Mejorar en masaje", "Hacer diez masajes de piernas de práctica antes del 31 de marzo y recibir opinión sobre cinco", "Ser el mejor terapeuta de la historia", "Hacer más piernas pronto"], "explanation": "Tiene un número, una fecha y una forma de comprobarlo. Los otros suenan bien, pero nunca sabrías cuándo los has cumplido."},
+{"id": "m43-q6-2", "prompt": "En un DAFO, ¿qué es un gimnasio nuevo que abre al lado?", "options": ["Una fortaleza", "Una debilidad", "Un objetivo", "Una oportunidad"], "explanation": "Viene de fuera y podría traer clientes, así que es una oportunidad. Las fortalezas y debilidades son sobre ti o tu negocio."},
+{"id": "m43-q6-3", "prompt": "¿Qué significan las siglas CPD?", "options": ["Continuing professional development (desarrollo profesional continuo)", "Client personal data (datos personales del cliente)", "Certified physical doctor (médico físico certificado)", "Consent, privacy, dignity (consentimiento, privacidad, dignidad)"], "explanation": "Es lo que sigues aprendiendo después de titularte. Los datos de los clientes también importan, pero eso es protección de datos."},
+{"id": "m43-q6-4", "prompt": "¿Qué hace que un registro de CPD sea más que una lista de cursos?", "options": ["Añadir más certificados", "Escribirlo con tinta negra", "Anotar qué aprendiste y cómo cambió tu trabajo", "Enseñárselo a cada cliente"], "explanation": "El valor está en el cambio. Las asociaciones profesionales pueden pedir ver que aprendiste algo, además de la prueba de que asististe."}
+]
+}
+]}

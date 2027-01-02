@@ -1,0 +1,605 @@
+{
+  "lessons": [
+    {
+      "id": "m43-l1-during",
+      "title": "Was während einer Massage passieren kann",
+      "sections": [
+        {
+          "id": "m43-l1-normal",
+          "heading": "Normal und ein bisschen peinlich",
+          "paragraphs": [
+            "Eine **Gegenreaktion** (Contra-Action) ist eine unerwünschte Reaktion während oder nach der Behandlung. Die meisten sind harmlos. Wenn du sie vorher erwähnst, ist niemandem etwas peinlich.",
+            "**Einschlafen**: Lass es zu. Weck sie am Ende sanft und gib ihr Zeit, denn sie ist vielleicht kurz verwirrt.",
+            "**Magenknurren oder Blähungen**: normal, wenn man entspannt. Sag nichts.",
+            "**Toilettengang**: Lass sie gehen und beginne dann wieder mit ein paar langen Strichen.",
+            "**Laufende Nase**: häufig in Bauchlage. Hab Taschentücher griffbereit.",
+            "**Schwitzen**: Ein wenig ist in Ordnung, biete ein Handtuch an. Viel oder für sie ungewöhnlich kann Fieber sein. Hör auf und frag, wie es ihr geht.",
+            "**Tränen**: Manchen ist zum Weinen. Halte inne, sei still, biete ein Taschentuch an und frag, ob sie weitermachen möchte. Du bist nicht ihre Beraterin.",
+            "**Eine Erektion** kann ein Reflex sein. Deck ab, wechsle zu einem anderen Bereich und mach ruhig weiter. Bei sexuellem Verhalten beende die Behandlung."
+          ],
+          "picture": "Eine lange Zugfahrt. Leute schnarchen, schniefen und müssen aufs Klo, und eine gute Zugbegleiterin nimmt keine Notiz davon.",
+          "memoryAid": {
+            "title": "Bemerken, normal bleiben, weitermachen",
+            "text": "Deine Reaktion bestimmt ihre."
+          },
+          "onTheCouch": "Üb, „das ist völlig normal“ mit ruhiger, freundlicher Stimme zu sagen.",
+          "simpler": "Man kann einschlafen, Blähungen haben oder zur Toilette müssen. Das ist normal. Bleib ruhig und mach weiter."
+        },
+        {
+          "id": "m43-l1-stop-now",
+          "heading": "Zeichen zum Aufhören",
+          "paragraphs": [
+            "**Hautreaktion**: aufhören, das Produkt abwischen, die Haut mit einem feuchten Tuch kühlen und sagen, was drin war.",
+            "**Schwellung von Gesicht oder Zunge oder Atemnot**: sofort den örtlichen Notruf wählen.",
+            "**Ohnmacht oder Schwindel**: flach hinlegen mit hochgelagerten Beinen (bei Schwangeren auf die Seite), ein Fenster öffnen und Zeit geben. Kommt die Person nicht innerhalb einer Minute zu sich, wähle den örtlichen Notruf.",
+            "**Stechender Schmerz, Kribbeln oder Taubheit**: aufhören, von der Stelle weggehen und mehr herausfinden, bevor du weitermachst.",
+            "**Eine übersehene Kontraindikation**: aufhören, ruhig erklären und auf die passende Hilfe verweisen.",
+            "Schreib auf, was passiert ist, wann und was du getan hast."
+          ],
+          "picture": "Der Pfiff einer Schiedsrichterin. Ein Pfiff, und das Spiel steht, egal wie es steht.",
+          "memoryAid": {
+            "title": "Haut, Schwellung, Schwindel, Stechen",
+            "text": "Vier Gründe, die Behandlung zu stoppen."
+          },
+          "onTheCouch": "Frag zu Beginn jedes neuen Bereichs nach: „Wie ist der Druck für dich?“ bringt mehr Ehrlichkeit als „Ist das okay?“",
+          "simpler": "Hör auf, wenn die Haut reagiert, die Person sich schwach fühlt oder ein stechender Schmerz auftritt. Bei Atemnot wähle den örtlichen Notruf."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m43-q1-1",
+          "prompt": "Eine Klientin schläft während der Massage ein. Was tust du?",
+          "options": [
+            "Sie sofort wachrütteln",
+            "Sie schlafen lassen und am Ende sanft wecken",
+            "Sie mit Klopfung wecken",
+            "Das Gebäude verlassen"
+          ],
+          "answer": 1,
+          "explanation": "Schlaf zeigt, dass sie sich sicher fühlt. Beim Aufwachen kann sie benommen sein, gib ihr also einen Moment."
+        },
+        {
+          "id": "m43-q1-2",
+          "prompt": "Wo du das Öl aufgetragen hast, erscheint rote, juckende Haut. Erster Schritt?",
+          "options": [
+            "Mehr Öl zur Beruhigung auftragen",
+            "Schneller einreiben",
+            "Bis zum Ende der Behandlung warten",
+            "Aufhören und das Öl abwischen"
+          ],
+          "answer": 3,
+          "explanation": "Zuerst wird die Ursache entfernt, dann kühlt man die Stelle. Achte auf Gesicht und Atmung, falls es ernst wird."
+        },
+        {
+          "id": "m43-q1-3",
+          "prompt": "Welche Frage bringt am ehesten eine ehrliche Antwort zum Druck?",
+          "options": [
+            "Wie ist der Druck für dich?",
+            "Der Druck ist gut, oder?",
+            "Du willst es nicht leichter, oder?",
+            "Ist das okay?"
+          ],
+          "answer": 0,
+          "explanation": "Sie ist offen und deutet nicht an, welche Antwort du möchtest. Auf die anderen sagt man aus Höflichkeit gern Ja."
+        },
+        {
+          "id": "m43-q1-4",
+          "prompt": "Eine Klientin beginnt leise zu weinen. Was ist am besten?",
+          "options": [
+            "Sie bitten, von ihrer Kindheit zu erzählen",
+            "Fester weitermachen, um es zu lösen",
+            "Innehalten, ein Taschentuch anbieten und fragen, ob sie weitermachen möchte",
+            "Ihr sagen, sie solle sich zusammenreißen"
+          ],
+          "answer": 2,
+          "explanation": "Gib ihr Raum und die Wahl. Nach Gründen zu graben ist Aufgabe einer Beraterin, und du kannst eine empfehlen, wenn sie Hilfe möchte."
+        }
+      ]
+    },
+    {
+      "id": "m43-l2-after",
+      "title": "Nach der Behandlung und die „Heilkrise“",
+      "sections": [
+        {
+          "id": "m43-l2-closing",
+          "heading": "Gut abschließen",
+          "paragraphs": [
+            "Ende mit langsamen, leichten Strichen und lass die Hände einen Moment ruhen. Sag leise, dass du fertig bist.",
+            "Bitte sie, sich auf die Seite zu rollen und langsam aufzusetzen. Biete Wasser an. Verlass den Raum, während sie sich anzieht.",
+            "Wasch dir die Hände.",
+            "Dann sprecht: was du gefunden hast, wie es sich angefühlt hat und was zu Hause zu tun ist. Sag, was du **bemerkt** hast: „Deine linke Wade fühlte sich fester an als die rechte.“ Erwähne jeden Knoten oder Fleck ruhig und rate bei Bedarf zur Hausärztin oder zum Hausarzt.",
+            "Vereinbart den nächsten Schritt und bucht ihn, wenn sie möchte."
+          ],
+          "picture": "Eine Landung. Die letzten fünf Minuten prägen, wie man sich an den Flug erinnert.",
+          "memoryAid": {
+            "title": "Langsam, sitzen, schlucken, sprechen, Termin",
+            "text": "Fünf Schritte zum Abschluss."
+          },
+          "onTheCouch": "Halte in der Stunde fünf Minuten dafür frei. Das gehört zur Behandlung und ist kein Extra.",
+          "simpler": "Beende sanft. Hilf beim langsamen Aufsetzen. Gib Wasser. Sag, was du bemerkt hast, und plane den nächsten Besuch."
+        },
+        {
+          "id": "m43-l2-crisis",
+          "heading": "„Heilkrise“: Was wirklich los ist",
+          "paragraphs": [
+            "Dein Arbeitsbuch nennt Nachwirkungen eine **Heilkrise** und sagt, sie seien ein gutes Zeichen. Kenne den Begriff für die Prüfung. Verwende ihn nicht bei Klientinnen, denn er kann ein echtes Problem verdecken.",
+            "**Häufig und mild**: Müdigkeit, Durst, Benommenheit oder Gefühlsregungen und Muskelkater. Eine Weile rosige Haut ist auch normal. Laut deinem Arbeitsbuch sollten sie innerhalb von etwa 24 Stunden abklingen. Muskelkater nach tiefer Arbeit kann etwas länger dauern.",
+            "**Nicht normal**: zunehmende Schmerzen, große oder unerklärliche Blutergüsse, Taubheit oder Schwäche, eine geschwollene Wade, starke Kopfschmerzen, Fieber, Brustschmerzen oder Atemnot. Das braucht ärztliche Hilfe. Es sind keine „austretenden Giftstoffe“.",
+            "Übersichtsarbeiten zeigen, dass Schäden durch Massage selten, aber real sind. Nimm es also ernst, wenn eine Klientin sagt, dass etwas nicht stimmt. Keine weitere Massage, bis es abgeklärt ist."
+          ],
+          "picture": "Ein neues Paar Schuhe. Ein wenig Steifheit ist normal. Eine blutende Ferse ist kein „Einlaufen“.",
+          "memoryAid": {
+            "title": "Mild und abklingend: gut. Stark oder zunehmend: anrufen",
+            "text": "Der Test für jede Nachwirkung."
+          },
+          "onTheCouch": "Sag: „Vielleicht hast du morgen etwas Muskelkater oder bist müde. Wenn etwas schlimmer wird oder dich beunruhigt, ruf mich, die Hausarztpraxis oder den ärztlichen Bereitschaftsdienst an.“",
+          "simpler": "Müdigkeit oder etwas Muskelkater ist häufig und geht vorbei. Zunehmende Schmerzen sind kein gutes Zeichen. Lass es abklären."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m43-q2-1",
+          "prompt": "Welche Nachwirkung braucht ärztlichen Rat?",
+          "options": [
+            "Am Abend schläfrig sein",
+            "Am nächsten Tag eine geschwollene, schmerzende Wade",
+            "Am nächsten Morgen leichter Muskelkater in den Schultern",
+            "Durst haben"
+          ],
+          "answer": 1,
+          "explanation": "Eine geschwollene, schmerzende Wade könnte ein Gerinnsel sein. Die anderen sind mild und verschwinden von selbst."
+        },
+        {
+          "id": "m43-q2-2",
+          "prompt": "Eine Klientin ruft an, ihr Schmerz sei zwei Tage später viel schlimmer. Was sagst du?",
+          "options": [
+            "Toll, das ist eine Heilkrise",
+            "Komm vorbei, ich gehe tiefer",
+            "Trink mehr Wasser und ignorier es",
+            "Bitte lass es abklären, vorher behandle ich dich nicht"
+          ],
+          "answer": 3,
+          "explanation": "Zunehmender Schmerz ist eine Warnung, kein Beweis für Heilung. Ihn ein gutes Zeichen zu nennen, könnte echte Hilfe verzögern."
+        },
+        {
+          "id": "m43-q2-3",
+          "prompt": "Was meint das Arbeitsbuch mit Heilkrise?",
+          "options": [
+            "Nachwirkungen wie Müdigkeit und Ziehen, die bald abklingen sollten",
+            "Einen medizinischen Notfall",
+            "Eine Allergie gegen Öl",
+            "Eine Klientin, die einen Termin verpasst"
+          ],
+          "answer": 0,
+          "explanation": "Es ist der alte Name für gewöhnliche kurzlebige Reaktionen. In einer Prüfung kann danach gefragt werden, aber für Klientinnen sind einfache Worte klarer."
+        },
+        {
+          "id": "m43-q2-4",
+          "prompt": "Warum sollte sich eine Klientin langsam aufsetzen?",
+          "options": [
+            "Das Öl muss einziehen",
+            "Die Massage dauert so länger",
+            "Ihr kann schwindlig werden",
+            "Ihr Handtuch ist vielleicht kalt"
+          ],
+          "answer": 2,
+          "explanation": "Nach ruhigem Liegen kann schnelles Aufstehen Schwindel und einen Sturz auslösen."
+        }
+      ]
+    },
+    {
+      "id": "m43-l3-homecare",
+      "title": "Nachsorge und Selbsthilfe zu Hause",
+      "sections": [
+        {
+          "id": "m43-l3-today",
+          "heading": "Rat für heute",
+          "paragraphs": [
+            "Die Nachsorgeliste deines Arbeitsbuchs: ruhen, Wasser trinken, leicht essen, den Rest des Tages keine harte Anstrengung und Alkohol, Koffein und Rauchen meiden.",
+            "Die Gründe sind vor allem das Wohlbefinden. Wer schläfrig ist, sollte nichts Schweres heben und erst wieder Auto fahren, wenn er wach ist. Ein Getränk hilft bei Durst. Es gibt **kein Gift auszuschwemmen**, sag das also nicht.",
+            "Der NHS empfiehlt 6 bis 8 Tassen oder Gläser **Flüssigkeit** am Tag und sagt, dass Tee und Kaffee mitzählen.",
+            "Bei Sportlerinnen und Sportlern: Frag, wann sie wieder trainieren oder antreten. Tiefenarbeit am Tag vor einem Rennen ist keine gute Idee."
+          ],
+          "picture": "Aus einem warmen Bad steigen. Man bewegt sich langsam und sprintet nicht los.",
+          "memoryAid": {
+            "title": "Ruhen, trinken, warten",
+            "text": "Heute ruhen, bei Durst trinken, mit hartem Training warten."
+          },
+          "onTheCouch": "Gib eine kleine gedruckte Karte mit. Man vergisst das meiste, was man auf der Liege hört.",
+          "simpler": "Lass es heute ruhig angehen. Trink bei Durst. Harte Anstrengung erst morgen."
+        },
+        {
+          "id": "m43-l3-home",
+          "heading": "Übungen für zu Hause, die man wirklich macht",
+          "paragraphs": [
+            "**Nachsorge** gilt für heute. **Selbsthilfe zu Hause** gilt für die Wochen zwischen den Terminen.",
+            "Gib ein oder zwei Dinge, nicht zehn. Mach jedes **konkret**. „Mehr trinken“ funktioniert nicht. „Diese Woche zu jeder Mahlzeit ein Glas“ funktioniert.",
+            "Verknüpf es mit dem Alltag: „Steh auf und roll die Schultern, jedes Mal wenn der Wasserkocher läuft.“",
+            "Ideen: eine Dehnung, ein Spaziergang, eine andere Schreibtischhöhe, ein warmes Bad vor dem Schlafen, eine Atemübung, regelmäßigerer Schlaf. Bei Ernährung, Medikamenten oder gedrückter Stimmung verweise an die richtige Person."
+          ],
+          "picture": "Ein Klebezettel am Kühlschrank, kein Handbuch in der Schublade.",
+          "memoryAid": {
+            "title": "Eine Sache, ein Zeitpunkt, eine Woche",
+            "text": "Was, wann, wie lange."
+          },
+          "onTheCouch": "Ende mit: „Was davon könntest du dir vorstellen zu tun?“ Wer selbst wählt, macht es eher.",
+          "simpler": "Gib eine kleine, klare Aufgabe für zu Hause zu einer festen Zeit. Bei zu vielen wird keine erledigt."
+        },
+        {
+          "id": "m43-l3-stretching",
+          "heading": "Sicheres Dehnen vermitteln",
+          "paragraphs": [
+            "**Erst aufwärmen**, mit einem Spaziergang oder nach dem Sport. **Langsam hineingehen**, beim Ausatmen. **Bei leichtem Zug stoppen**, nie bei Schmerz. **Ruhig halten**: Das NHS-Programm hält 15 bis 20 Sekunden, dein Arbeitsbuch sagt 15 bis 30. **Nicht wippen.** Beide Seiten.",
+            "**Aktives Dehnen**: Die Klientin macht die Arbeit. **Passives Dehnen**: Jemand oder etwas anderes macht sie, deshalb muss sie sagen, wenn es wehtut.",
+            "Dehnen verbessert die Beweglichkeit. Versprich nicht, dass es Verletzungen verhindert.",
+            "Zeig es, lass sie es vormachen und korrigiere. Lehre keine Dehnungen bei einer frischen Verletzung. Schwangere und Menschen mit einer Erkrankung sollten eine Physiotherapeutin oder eine Gesundheitsfachperson fragen, was zu ihnen passt."
+          ],
+          "picture": "Eine Schublade behutsam öffnen. Langsam und stetig gewinnt. Reißt du daran, klemmt sie.",
+          "memoryAid": {
+            "title": "Warm, langsam, leicht, ruhig",
+            "text": "Vier Wörter, die du beim Anleiten sagst."
+          },
+          "onTheCouch": "Dehne mit. Dein eigener Körper ist die beste Zeichnung.",
+          "simpler": "Erst warm werden. Langsam dehnen, bis du einen sanften Zug spürst. 15 bis 20 Sekunden ruhig halten. Nicht wippen."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m43-q3-1",
+          "prompt": "Welcher Rat für zu Hause wird am ehesten befolgt?",
+          "options": [
+            "Trink mehr",
+            "Trink diese Woche zu jeder Mahlzeit ein Glas Wasser",
+            "Leb gesünder",
+            "Stell deine ganze Ernährung um"
+          ],
+          "answer": 1,
+          "explanation": "Er sagt, was, wann und wie lange. Vagem Rat stimmt man leicht zu und vergisst ihn leicht."
+        },
+        {
+          "id": "m43-q3-2",
+          "prompt": "Wie lange hält das NHS-Programm nach dem Sport jede Dehnung?",
+          "options": [
+            "1 bis 2 Sekunden",
+            "5 Minuten",
+            "Bis es wehtut",
+            "15 bis 20 Sekunden"
+          ],
+          "answer": 3,
+          "explanation": "Fünfzehn bis zwanzig Sekunden, ruhig gehalten. Schmerz heißt, man ist zu weit gegangen."
+        },
+        {
+          "id": "m43-q3-3",
+          "prompt": "Eine Klientin fragt, warum sie nach der Massage Wasser trinken soll. Was ist die ehrliche Antwort?",
+          "options": [
+            "Trink etwas, wenn du Durst hast, es ist nur fürs Wohlbefinden",
+            "Um die freigesetzten Giftstoffe auszuspülen",
+            "Um die Milchsäure aus deinen Muskeln zu waschen",
+            "Sonst wirkt die Massage nicht"
+          ],
+          "answer": 0,
+          "explanation": "Durst ist häufig, und Trinken ist an jedem Tag sinnvoll. Die Geschichten von Giftstoffen und Milchsäure sind nicht belegt."
+        },
+        {
+          "id": "m43-q3-4",
+          "prompt": "Was ist passives Dehnen?",
+          "options": [
+            "Am Ende einer Dehnung wippen",
+            "Im Schlaf dehnen",
+            "Jemand oder etwas anderes bewegt den Körper in die Dehnung",
+            "Einen Muskel anspannen, ohne sich zu bewegen"
+          ],
+          "answer": 2,
+          "explanation": "Die Klientin bleibt entspannt, während du oder ein Gurt die Arbeit übernimmt, deshalb muss sie sich melden, wenn es wehtut. Beim aktiven Dehnen tut sie es selbst."
+        }
+      ]
+    },
+    {
+      "id": "m43-l4-records",
+      "title": "Dokumentation führen und aufbewahren",
+      "sections": [
+        {
+          "id": "m43-l4-write",
+          "heading": "Was du aufschreibst",
+          "paragraphs": [
+            "Eine gute Akte lässt eine andere Therapeutin verstehen, was passiert ist, ohne dich zu fragen.",
+            "**Erstbesprechung**: Angaben, Gesundheit, Ziele, unterschriebene Einwilligung. **Befunderhebung**: was sie gesagt hat und was du gefunden hast. Nutz **SOAP**, wenn es hilft: Subjektiv, Objektiv, Assessment, Plan. **Behandlung**: Datum, Bereiche, Techniken, Medium, Druck, Reaktion der Klientin und jede Nebenwirkung. Gegebener **Rat**. **Plan** für das nächste Mal. **Briefe** und E-Mails.",
+            "Eine **Körperskizze** geht schnell: Markiere den Umriss mit Symbolen und füge eine Legende hinzu.",
+            "Schreib noch am selben Tag. Dein Arbeitsbuch sagt: innerhalb von 24 Stunden.",
+            "Halte dich an Fakten: „druckempfindlich 6 von 10 am linken Schulterblatt“ und nicht „jammert viel“. Die Klientin hat das Recht, es zu lesen."
+          ],
+          "picture": "Eine Nachricht an einen Fremden, der heute Abend deine Schicht übernimmt.",
+          "memoryAid": {
+            "title": "Nicht geschrieben heißt nicht geschehen",
+            "text": "Davon geht eine Beschwerdestelle oder ein Gericht aus."
+          },
+          "onTheCouch": "Schreib die letzte Massage, die du gegeben hast, in fünf Zeilen auf, eine pro Überschrift.",
+          "simpler": "Schreib auf, was sie gesagt hat, was du gefunden, getan und geraten hast. Noch am selben Tag. Sei freundlich und sachlich."
+        },
+        {
+          "id": "m43-l4-correct",
+          "heading": "Fehler berichtigen und aufbewahren",
+          "paragraphs": [
+            "**Auf Papier**: schwarze Tinte, lesbar, unterschrieben oder mit Kürzel und datiert. Bei einem Fehler **einmal durchstreichen**, sodass er lesbar bleibt, dann die Änderung datieren und abzeichnen. Keine Korrekturflüssigkeit. Ändere nie nachträglich eine Akte, um besser dazustehen.",
+            "**Am Computer**: Passwort, Sicherungen und ein System, das Änderungen anzeigt.",
+            "**Aufbewahrung**: abschließbarer Schrank oder geschütztes Gerät. Nicht im Auto und nicht auf einem gemeinsamen Familienlaptop.",
+            "**Weitergabe**: nur mit Einwilligung, nur das Nötige und auf sicherem Weg.",
+            "**Wie lange**: Dein Arbeitsbuch sagt **acht Jahre** bei Erwachsenen und bis zum **25. Geburtstag** bei Kindern. Das entspricht den Vorgaben im NHS-Stil, die den 26. Geburtstag nennen, wenn die Person beim Behandlungsende 17 war. Prüfe, was deine Versicherung verlangt.",
+            "**Danach**: Papier schreddern und Dateien richtig löschen."
+          ],
+          "picture": "Ein Logbuch auf einem Schiff. Mit Tinte geschrieben, nie herausgerissen und weggeschlossen.",
+          "memoryAid": {
+            "title": "Acht für Erwachsene, 25 für Kinder",
+            "text": "Bei den einen Jahre, bei den anderen der Geburtstag."
+          },
+          "onTheCouch": "Leg jedes Jahr einen Termin fest, um abgelaufene Akten zu vernichten.",
+          "simpler": "Streich Fehler mit einer Linie durch und zeichne ab. Schließ Akten weg. Bewahre sie bei Erwachsenen acht Jahre auf, bei Kindern bis zum 25. Geburtstag."
+        },
+        {
+          "id": "m43-l4-asked",
+          "heading": "Wenn eine Klientin ihre Akte sehen möchte",
+          "paragraphs": [
+            "Klientinnen können eine Kopie dessen verlangen, was du über sie gespeichert hast. Sie müssen nicht sagen, warum, und meist ist es **kostenlos**.",
+            "Du musst so bald wie möglich antworten, spätestens innerhalb **eines Monats**. Bei einer komplizierten Anfrage darfst du bis zu zwei Monate länger brauchen, musst aber innerhalb des ersten Monats sagen, warum.",
+            "Gib eine **Kopie** und behalte das Original. Prüfe, wer fragt, bevor du etwas schickst."
+          ],
+          "picture": "Eine Bibliothek, die Fotokopien verleiht und nie das einzige Buch.",
+          "memoryAid": {
+            "title": "Ein Monat, eine Kopie, keine Gebühr",
+            "text": "Die drei Fakten, die du kennen musst."
+          },
+          "onTheCouch": "Lies deine letzten drei Akten, als wärst du die Klientin. Wäre dir etwas peinlich?",
+          "simpler": "Menschen dürfen ihre Akte sehen. Gib ihnen innerhalb eines Monats eine Kopie, meist kostenlos."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m43-q4-1",
+          "prompt": "Du hast in einer Papierakte das falsche Bein notiert. Wie berichtigst du es?",
+          "options": [
+            "Mit Korrekturflüssigkeit abdecken",
+            "Einmal durchstreichen, Berichtigung schreiben, datieren und abzeichnen",
+            "Die Seite herausreißen",
+            "So lassen, du wirst dich erinnern"
+          ],
+          "answer": 1,
+          "explanation": "Der erste Eintrag muss lesbar bleiben, damit niemand behaupten kann, du habest etwas verborgen. Flüssigkeit oder eine fehlende Seite wirken verdächtig."
+        },
+        {
+          "id": "m43-q4-2",
+          "prompt": "Wie lange sollen laut Arbeitsbuch die Akten Erwachsener aufbewahrt werden?",
+          "options": [
+            "1 Jahr",
+            "3 Monate",
+            "Für immer",
+            "8 Jahre"
+          ],
+          "answer": 3,
+          "explanation": "Acht Jahre ist auch die Angabe in den Vorgaben im NHS-Stil. Daten für immer aufzubewahren, widerspricht dem Datenschutz, der sagt: nicht länger als nötig."
+        },
+        {
+          "id": "m43-q4-3",
+          "prompt": "Eine Klientin verlangt eine Kopie ihrer Notizen. Was gilt?",
+          "options": [
+            "Innerhalb eines Monats eine Kopie geben, meist kostenlos",
+            "Ablehnen, weil sie dir gehören",
+            "Verlangen, was du willst",
+            "Die Originale aushändigen"
+          ],
+          "answer": 0,
+          "explanation": "Jeder hat ein Recht auf die eigenen Daten. Die Originale behältst du, weil du sie später brauchen könntest."
+        },
+        {
+          "id": "m43-q4-4",
+          "prompt": "Welcher Eintrag gehört in die Akte einer Klientin?",
+          "options": [
+            "Klientin ist ein ziemlicher Jammerlappen",
+            "Bildet es sich wahrscheinlich ein",
+            "Druckempfindlich 6 von 10 am linken Schulterblatt, nach der Behandlung 3",
+            "Nettes Gespräch über den Urlaub, sonst nichts"
+          ],
+          "answer": 2,
+          "explanation": "Er ist sachlich und misst eine Veränderung. Urteile über den Charakter sind unprofessionell, und die Person kann sie lesen."
+        }
+      ]
+    },
+    {
+      "id": "m43-l5-reflect",
+      "title": "Reflektierte Praxis: von jeder Klientin lernen",
+      "sections": [
+        {
+          "id": "m43-l5-why-when",
+          "heading": "Was sie ist und wann man sie nutzt",
+          "paragraphs": [
+            "**Reflektierte Praxis** heißt, über das eigene Tun nachzudenken, damit es beim nächsten Mal besser wird. Du entscheidest, was du behältst und was du änderst.",
+            "**Schön** beschrieb zwei Arten. **Reflexion in der Handlung** geschieht während der Arbeit: „Sie verspannt sich, also lasse ich nach.“ **Reflexion über die Handlung** geschieht danach: „Warum hat sie sich verspannt, und was probiere ich nächste Woche?“",
+            "Mach es bald nach dem Ereignis, solange du dich erinnerst. Schau auch auf das, was gut lief, nicht nur auf Fehler."
+          ],
+          "picture": "Ein Fußballer, der sich im Spiel anpasst und am Montag die Aufzeichnung anschaut.",
+          "memoryAid": {
+            "title": "IM Moment, ÜBER den Moment auf dem Heimweg",
+            "text": "In der Handlung, über die Handlung."
+          },
+          "onTheCouch": "Schreib nach jeder Übungsklientin drei Zeilen: was gut lief, was nicht, was als Nächstes kommt.",
+          "simpler": "Denk während und nach der Arbeit nach. Frag dich, was gut lief und was du ändern willst."
+        },
+        {
+          "id": "m43-l5-models",
+          "heading": "Vier Modelle, die du kennen solltest",
+          "paragraphs": [
+            "**Kolb** (1984): ein Kreis. Etwas **tun**, es **überprüfen**, daraus **lernen**, es **anwenden** und von vorn.",
+            "**Gibbs** (1988): sechs Schritte. **Beschreibung, Gefühle, Bewertung, Analyse, Schlussfolgerung, Aktionsplan.** Gut für schriftliche Kursarbeiten.",
+            "**Was? Na und? Und jetzt?** Drei Fragen, verbunden mit Borton, **Driscoll** und **Rolfe**. Was ist passiert? Warum ist es wichtig? Was werde ich tun?",
+            "**Dewey** kam früher und verstand Reflexion als sorgfältiges, aktives Nachdenken über Erfahrung.",
+            "**Beispiel mit drei Fragen.** Was: Die Klientin sagte, der Druck tue weh. Na und: Ich hatte keine Skala vereinbart, also hat sie es ausgehalten. Und jetzt: Ich vereinbare vor Beginn eine Skala von 1 bis 10."
+          ],
+          "picture": "Ein Kreisverkehr (Kolb), eine Treppe mit sechs Stufen (Gibbs) und drei Trittsteine (Was, Na und, Und jetzt).",
+          "memoryAid": {
+            "title": "Bunte Gänse besuchen abends Schweizer Almen",
+            "text": "Beschreibung, Gefühle, Bewertung, Analyse, Schlussfolgerung, Aktionsplan."
+          },
+          "onTheCouch": "Nutz die drei Fragen für Tagesnotizen und Gibbs für Fallstudien.",
+          "simpler": "Man kann auf verschiedene Weise reflektieren. Am einfachsten sind drei Fragen: Was ist passiert, warum ist es wichtig und was tust du als Nächstes."
+        },
+        {
+          "id": "m43-l5-tools",
+          "heading": "Wege, es zu tun",
+          "paragraphs": [
+            "**Tagebuch**: ein paar Zeilen am Tag, ohne Namen von Klientinnen. **Behandlungsprotokoll**: eine Reflexionszeile in jeder Akte.",
+            "**Video**: Film zehn Minuten deiner Technik, mit schriftlicher Einwilligung der Klientin, und such eine Sache zum Verbessern. Lösch es danach.",
+            "**Tausch unter Lernenden**: Massiert euch gegenseitig und gebt ehrliche Rückmeldung. **Mentorin**: jemand mit mehr Erfahrung, der dir bei der Arbeit zusieht.",
+            "**Rückmeldung von Klientinnen**: Stell eine echte Frage, etwa „Was hätte ich besser machen können?“"
+          ],
+          "picture": "Spiegel in verschiedenen Winkeln in einer Umkleide. Jeder zeigt einen Teil, den du sonst nicht sehen würdest.",
+          "memoryAid": {
+            "title": "Schreiben, filmen, tauschen, fragen",
+            "text": "Vier Spiegel."
+          },
+          "onTheCouch": "Wähl für deine nächste Übungsstunde eine der vier. Eine reicht.",
+          "simpler": "Führ Tagebuch, film dich, tausch Massagen mit einer Freundin oder frag Klientinnen. Ändere dann eine Sache."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m43-q5-1",
+          "prompt": "Du merkst, dass sich eine Klientin verspannt, und nimmst Druck weg. Welche Art der Reflexion ist das?",
+          "options": [
+            "Reflexion über die Handlung",
+            "Reflexion in der Handlung",
+            "Eine SWOT-Analyse",
+            "Ein Aktionsplan"
+          ],
+          "answer": 1,
+          "explanation": "Du denkst nach und änderst etwas, während du arbeitest. Am Abend zurückzublicken wäre Reflexion über die Handlung."
+        },
+        {
+          "id": "m43-q5-2",
+          "prompt": "Was kommt im Zyklus von Gibbs zuerst?",
+          "options": [
+            "Aktionsplan",
+            "Analyse",
+            "Gefühle",
+            "Beschreibung"
+          ],
+          "answer": 3,
+          "explanation": "Du sagst, was passiert ist, bevor du erkundest, wie es sich angefühlt hat. Der Aktionsplan kommt zuletzt."
+        },
+        {
+          "id": "m43-q5-3",
+          "prompt": "Welches Modell nutzt „Was? Na und? Und jetzt?“",
+          "options": [
+            "Driscoll",
+            "Kolb",
+            "Gibbs",
+            "Mezger"
+          ],
+          "answer": 0,
+          "explanation": "Driscoll baute auf Bortons Fragen auf, und Rolfe nutzte dieselben drei. Kolb hat einen vierteiligen Kreis, Gibbs sechs Schritte, und Mezger benannte Massagegriffe."
+        },
+        {
+          "id": "m43-q5-4",
+          "prompt": "Du willst dich bei der Arbeit filmen. Was brauchst du zuerst?",
+          "options": [
+            "Eine Profikamera",
+            "Nichts, wenn es dein eigenes Handy ist",
+            "Die Einwilligung der Klientin, die weiß, wofür der Film ist",
+            "Dass die Klientin schläft"
+          ],
+          "answer": 2,
+          "explanation": "Ein Film von jemandem auf deiner Liege ist sehr privat. Die Person muss wissen, warum du ihn willst, wie du ihn aufbewahrst und wann du ihn löschst."
+        }
+      ]
+    },
+    {
+      "id": "m43-l6-grow",
+      "title": "Ziele, Fortbildung und dein Beruf",
+      "sections": [
+        {
+          "id": "m43-l6-goals",
+          "heading": "Ziele setzen",
+          "paragraphs": [
+            "Hab ein **kurzfristiges** Ziel (diesen Monat), ein **mittelfristiges** (dieses Jahr) und ein **langfristiges** (drei bis fünf Jahre).",
+            "Mach jedes **SMART**: spezifisch, messbar, erreichbar, relevant und terminiert. „Bei Beinen besser werden“ wird zu „Bis zum 31. März zehn Übungs-Beinmassagen machen und zu fünf davon schriftliche Rückmeldung einholen“.",
+            "Nutz **SWOT**, um deinen Stand zu sehen. **Stärken** (Strengths) und **Schwächen** (Weaknesses) betreffen dich. **Chancen** (Opportunities) und **Risiken** (Threats) kommen von außen.",
+            "Zum Beispiel: Stärke, gute Zuhörerin. Schwäche, langsames Abdecken. Chance, ein Laufverein in der Nähe. Risiko, drei andere Therapeutinnen in der Stadt."
+          ],
+          "picture": "Ein Navigationsgerät. Es muss wissen, wo du bist (SWOT) und wohin du willst (SMART).",
+          "memoryAid": {
+            "title": "S und W innen, O und T außen",
+            "text": "Du schaust in den Spiegel, dann aus dem Fenster."
+          },
+          "onTheCouch": "Fülle heute Abend ein SWOT mit vier Feldern über dich aus. Zwei Punkte pro Feld genügen.",
+          "simpler": "Setz kleine, klare Ziele mit Datum. Schreib auf, was du gut kannst, was nicht und was um dich herum passiert."
+        },
+        {
+          "id": "m43-l6-cpd",
+          "heading": "CPD: Hör nie auf zu lernen",
+          "paragraphs": [
+            "**CPD** heißt **continuing professional development**, berufliche Weiterbildung: das Lernen nach der Qualifikation. Berufsverbände verlangen es meist bei der Verlängerung, Versicherungen vielleicht auch.",
+            "Das kann ein Kurs sein, Lesen, einer Kollegin zusehen, Erste Hilfe oder eine neue Technik. Auch unternehmerische Fähigkeiten zählen, etwa Buchführung und Werbung.",
+            "Führ einen **CPD-Plan** (was ich lernen werde, warum, bis wann) und ein **CPD-Protokoll** (Datum, Stunden, was ich gelernt habe, wie es meine Arbeit verändert hat, Zertifikat).",
+            "Achte auch auf deine **persönliche Entwicklung**, etwa Selbstvertrauen, Zeitmanagement und Erholung.",
+            "Eine Studie mit erfahrenen Therapeutinnen nannte „wertvolles Lernen suchen“ neben guten Beziehungen zu Klientinnen, Geschäftssinn und einem starken Netzwerk."
+          ],
+          "picture": "Ein Küchenmesser schärfen. Wenig, aber oft hält es sicher und brauchbar.",
+          "memoryAid": {
+            "title": "Planen, machen, notieren, nutzen",
+            "text": "CPD, die man nicht nutzt, ist nur ein Zertifikat."
+          },
+          "onTheCouch": "Trag diese Lektion ein: heutiges Datum, 15 Minuten und eine Sache, die du anders machen wirst.",
+          "simpler": "Lern nach der Qualifikation weiter. Plane es, schreib es auf und nutze es bei deinen Klientinnen."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m43-q6-1",
+          "prompt": "Welches Ziel ist SMART?",
+          "options": [
+            "Besser massieren",
+            "Bis zum 31. März zehn Übungs-Beinmassagen machen und zu fünf Rückmeldung einholen",
+            "Die beste Therapeutin aller Zeiten sein",
+            "Bald mehr Beine machen"
+          ],
+          "answer": 1,
+          "explanation": "Es hat eine Zahl, ein Datum und eine Prüfmöglichkeit. Die anderen klingen gut, aber du wüsstest nie, wann du sie erreicht hast."
+        },
+        {
+          "id": "m43-q6-2",
+          "prompt": "Was ist in SWOT ein neues Fitnessstudio nebenan?",
+          "options": [
+            "Eine Stärke",
+            "Eine Schwäche",
+            "Ein Ziel",
+            "Eine Chance"
+          ],
+          "answer": 3,
+          "explanation": "Es kommt von außen und könnte Klientinnen bringen, also ist es eine Chance. Stärken und Schwächen betreffen dich oder dein Geschäft."
+        },
+        {
+          "id": "m43-q6-3",
+          "prompt": "Wofür steht CPD?",
+          "options": [
+            "Continuing professional development (berufliche Weiterbildung)",
+            "Client personal data (Kundendaten)",
+            "Certified physical doctor (zertifizierter Arzt)",
+            "Consent, privacy, dignity (Einwilligung, Privatsphäre, Würde)"
+          ],
+          "answer": 0,
+          "explanation": "Es ist das Lernen, das nach der Qualifikation weitergeht. Kundendaten sind auch wichtig, aber das ist Datenschutz."
+        },
+        {
+          "id": "m43-q6-4",
+          "prompt": "Was macht aus einem CPD-Protokoll mehr als eine Kursliste?",
+          "options": [
+            "Mehr Zertifikate sammeln",
+            "Mit schwarzer Tinte schreiben",
+            "Notieren, was du gelernt hast und wie es deine Arbeit verändert hat",
+            "Es jeder Klientin zeigen"
+          ],
+          "answer": 2,
+          "explanation": "Der Wert liegt in der Veränderung. Berufsverbände möchten vielleicht sehen, dass du etwas gelernt hast, nicht nur, dass du teilgenommen hast."
+        }
+      ]
+    }
+  ]
+}

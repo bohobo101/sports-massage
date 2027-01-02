@@ -1,0 +1,332 @@
+{
+  "lessons": [
+    {
+      "id": "m28-l1-principles",
+      "title": "Ejercicio correctivo: los principios",
+      "sections": [
+        {
+          "id": "m28-l1-what",
+          "heading": "Para qué sirve un ejercicio correctivo",
+          "paragraphs": [
+            "Un **ejercicio correctivo** es un movimiento sencillo y planificado que tu cliente hace entre sesiones para apoyar el tratamiento. El fortalecimiento ayuda a sostener una articulación, y el estiramiento ayuda a conservar su amplitud de movimiento.",
+            "No es un entrenamiento. Empieza en pequeño, usa un movimiento que tu cliente pueda manejar y avanza despacio. Lo eliges a partir de lo que encontraste en la valoración de los módulos 18 y 23."
+          ],
+          "picture": "Regar una planta poco y a menudo. Un cubo enorme el domingo no hace el mismo trabajo.",
+          "memoryAid": {
+            "title": "Pequeño, planificado, cómodo",
+            "text": "Empieza en pequeño, planifica cada paso y que sea sin dolor."
+          },
+          "onTheCouch": "Pide a tu cliente que te enseñe el ejercicio antes de irse a casa. Comprueba la técnica y anota cuántas repeticiones y con qué frecuencia.",
+          "simpler": "Un ejercicio correctivo es un movimiento pequeño y planificado que tu cliente hace entre sesiones. Ayuda a recuperar el movimiento y la fuerza. Empieza en pequeño y crece despacio."
+        },
+        {
+          "id": "m28-l1-rules",
+          "heading": "Tres reglas antes de pautar nada",
+          "paragraphs": [
+            "Empieza por **comprobar la seguridad**: no des ningún ejercicio si hay una señal de alarma de los módulos anteriores. Después, **calienta**, con cinco a diez minutos de movimiento suave, como caminar. Luego **enseña y observa**: tu cliente lo hace contigo y tú lo vuelves a comprobar la próxima vez.",
+            "El ejercicio no debe doler. Que la lista sea corta. En un pequeño estudio con adultos de más de 65 años, las personas a las que se dieron dos ejercicios los hicieron mejor que las que recibieron ocho. Anota las series, las repeticiones, la frecuencia y dónde debe notarlo tu cliente."
+          ],
+          "picture": "La lista de la compra. Con dos cosas te acuerdas de las dos. Con ocho, vuelves a casa sin la leche.",
+          "memoryAid": {
+            "title": "Seguro, calienta, enseña",
+            "text": "Comprueba que es seguro, calienta, luego enséñalo y obsérvalo."
+          },
+          "onTheCouch": "Pide a tu cliente que te explique el ejercicio como si fueras tú quien aprende antes de irse. Si puede enseñarlo, puede hacerlo en casa.",
+          "simpler": "Comprueba que es seguro, calienta y observa a tu cliente hacerlo. Da solo unos pocos ejercicios y apúntalos. El ejercicio no debe doler."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m28-q1-1",
+          "prompt": "¿Para qué sirve un ejercicio correctivo?",
+          "options": [
+            "Para construir el entrenamiento más duro posible",
+            "Para apoyar el tratamiento recuperando movimiento y fuerza",
+            "Para sustituir del todo el tratamiento",
+            "Para probar cuánto dolor aguanta tu cliente"
+          ],
+          "explanation": "Apoya el tratamiento recuperando movimiento y fuerza. No es un entrenamiento duro, no sustituye al tratamiento y no es una prueba de dolor."
+        },
+        {
+          "id": "m28-q1-2",
+          "prompt": "¿Qué debe ir antes de los propios ejercicios?",
+          "options": [
+            "Carga pesada",
+            "De cinco a diez minutos de movimiento suave para calentar",
+            "Repeticiones máximas",
+            "Una postura estática larga hasta que duela"
+          ],
+          "explanation": "Calienta con algo fácil, como caminar. La carga pesada y las repeticiones máximas no son un punto de partida, y el ejercicio no debe doler."
+        },
+        {
+          "id": "m28-q1-3",
+          "prompt": "En un pequeño estudio con adultos de más de 65 años, ¿quiénes hicieron mejor sus ejercicios?",
+          "options": [
+            "Las personas a las que se dieron dos",
+            "Las personas a las que se dieron ocho",
+            "Las personas a las que no se dio ninguno",
+            "No hubo diferencia entre ningún grupo"
+          ],
+          "explanation": "Las personas con dos ejercicios los hicieron mejor que las que tenían ocho. Más puede parecer más completo, pero una lista corta es más fácil de hacer bien."
+        },
+        {
+          "id": "m28-q1-4",
+          "prompt": "Tu cliente dice que el ejercicio le duele. ¿Qué haces?",
+          "options": [
+            "Decirle que aguante y siga",
+            "Parar y hacerlo más fácil o cambiarlo",
+            "Doblar las repeticiones",
+            "Ignorarlo, porque el dolor significa que funciona"
+          ],
+          "explanation": "Estos ejercicios no deben doler, así que para y adapta. «Sin dolor no hay ganancia» es una idea tentadora, pero aquí no vale."
+        }
+      ]
+    },
+    {
+      "id": "m28-l2-spine-hip",
+      "title": "Ejercicio correctivo para la columna y la cadera",
+      "sections": [
+        {
+          "id": "m28-l2-spine",
+          "heading": "Columna: elige algo que tu cliente vaya a hacer",
+          "paragraphs": [
+            "El **bird dog (perro-pájaro)** y la **plancha** son dos opciones habituales. El bird dog, a cuatro patas y estirando el brazo y la pierna contrarios, trabaja los extensores de la espalda y los músculos glúteos. La plancha trabaja además los abdominales. El módulo 22 cuenta más sobre la plancha.",
+            "Quizá oigas que toda persona con dolor de espalda necesita ejercicios especiales de core. Una revisión Cochrane halló que son más o menos igual de buenos que otros tipos de ejercicio, así que elige el que a tu cliente le guste, pueda hacer con seguridad y vaya a mantener. Para si el dolor se extiende o aparecen síntomas nuevos."
+          ],
+          "picture": "Un perro de caza señalando un pájaro: una pata hacia delante y la trasera contraria estirada hacia atrás, totalmente quieto.",
+          "memoryAid": {
+            "title": "El mejor es el que se hace",
+            "text": "Ningún tipo de ejercicio es claramente mejor para el dolor de espalda de larga duración, así que elige uno que se vaya a hacer."
+          },
+          "onTheCouch": "Empieza con unos segundos en bird dog y fíjate en si se tambalea o se le hunde la espalda. Hazlo más fácil moviendo solo la pierna.",
+          "simpler": "El bird dog y la plancha trabajan la espalda y el tronco. Ningún tipo de ejercicio es claramente el mejor para el dolor de espalda, así que elige uno que a tu cliente le guste y vaya a seguir haciendo."
+        },
+        {
+          "id": "m28-l2-hip",
+          "heading": "Cadera: fortalece el lado, estira con suavidad delante",
+          "paragraphs": [
+            "La **abducción de cadera**, que consiste en levantar la pierna hacia un lado, trabaja el glúteo medio y los demás músculos de la parte de fuera de la cadera. Tu cliente puede hacerla en decúbito lateral. Añade un peso pequeño solo cuando le resulte fácil.",
+            "Si nota tensa la parte delantera de la cadera, añade un estiramiento corto y suave de los flexores de la cadera. En una revisión de estudios, los estiramientos de 30 a 90 segundos no redujeron el rendimiento, mientras que los muy largos lo redujeron muy ligeramente. Mantén la pelvis estable en los dos ejercicios."
+          ],
+          "picture": "Un puente levadizo, que sube despacio y baja despacio, mientras el castillo no se mueve.",
+          "memoryAid": {
+            "title": "Sube el puente, quieto el castillo",
+            "text": "La pierna se mueve y la pelvis no."
+          },
+          "onTheCouch": "Haz que tu cliente ponga la mano en el hueso de su propia cadera para notar si la pelvis rueda. Si lo hace, que la elevación sea más pequeña.",
+          "simpler": "Levanta la pierna hacia un lado para fortalecer la parte de fuera de la cadera. Estira la parte delantera de la cadera con suavidad y poco rato. Mantén la pelvis quieta."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m28-q2-1",
+          "prompt": "¿Qué tipo de ejercicio es claramente el mejor para el dolor lumbar de larga duración?",
+          "options": [
+            "Los ejercicios de estabilidad del core",
+            "Ninguno es claramente mejor, así que elige el que convenga a tu cliente",
+            "Levantar mucho peso",
+            "Guardar cama"
+          ],
+          "explanation": "Una revisión Cochrane halló que el ejercicio de tipo core da resultados parecidos a otros. Es una buena opción, pero no tiene nada de especial, y no se aconseja guardar cama."
+        },
+        {
+          "id": "m28-q2-2",
+          "prompt": "¿Qué músculo es el objetivo habitual para fortalecer el lado de la cadera?",
+          "options": [
+            "Glúteo medio",
+            "Platisma",
+            "Masetero",
+            "Diafragma"
+          ],
+          "explanation": "El glúteo medio es el objetivo habitual para el lado de la cadera. El platisma, el masetero y el diafragma no son músculos de la cadera."
+        },
+        {
+          "id": "m28-q2-3",
+          "prompt": "Durante una elevación lateral de pierna, la pelvis de tu cliente rueda hacia atrás. ¿Qué debes hacer?",
+          "options": [
+            "Añadir un peso",
+            "Hacer la elevación más pequeña",
+            "Pedirle que siga a toda costa",
+            "Acelerar"
+          ],
+          "explanation": "Una elevación más pequeña permite mantener la pelvis quieta, para que trabajen los músculos correctos. Más peso o velocidad harían más difícil el control."
+        },
+        {
+          "id": "m28-q2-4",
+          "prompt": "¿Qué músculos trabaja sobre todo el bird dog?",
+          "options": [
+            "Los extensores de la espalda y los músculos glúteos",
+            "El bíceps y el tríceps",
+            "Los músculos de la pantorrilla",
+            "Los flexores del cuello"
+          ],
+          "explanation": "El bird dog trabaja los músculos de la espalda y las nalgas. El brazo se estira, pero el bíceps y el tríceps no son el objetivo principal."
+        }
+      ]
+    },
+    {
+      "id": "m28-l3-shoulder-knee",
+      "title": "Ejercicio correctivo para el hombro y la rodilla",
+      "sections": [
+        {
+          "id": "m28-l3-shoulder",
+          "heading": "Hombro: primero balancea, luego fortalece",
+          "paragraphs": [
+            "El **péndulo** es un punto de partida suave. Tu cliente se inclina hacia delante con una mano en una mesa, deja colgar el brazo dolorido y lo balancea con suavidad hacia delante y atrás, de lado a lado y en círculos.",
+            "Después vienen los estiramientos y el fortalecimiento del manguito de los rotadores y de los músculos que rodean el omóplato, todo sin dolor. Mantén el hombro en movimiento, pero reduce el trabajo repetido por encima de la cabeza mientras esté irritado."
+          ],
+          "picture": "Un reloj de péndulo. El cuerpo es la caja, quieta, y el brazo es el péndulo, que se balancea sin esfuerzo.",
+          "memoryAid": {
+            "title": "Balancea, estira, fortalece",
+            "text": "Balanceos suaves para empezar, luego estiramientos y después fuerza."
+          },
+          "onTheCouch": "Comprueba que tu cliente no tenga la espalda encorvada ni las rodillas bloqueadas y que el brazo cuelgue libre. El balanceo debe verse perezoso.",
+          "simpler": "Empieza con balanceos de péndulo suaves, dejando que el brazo cuelgue y se meza. Luego añade estiramientos y fortalecimiento que no duelan. Por ahora, con calma en el trabajo por encima de la cabeza."
+        },
+        {
+          "id": "m28-l3-knee",
+          "heading": "Rodilla: medias sentadillas y caderas",
+          "paragraphs": [
+            "Una **media sentadilla** trabaja los cuádriceps, los glúteos y los isquiotibiales. Tu cliente baja las caderas unos 25 cm, como si fuera a sentarse en una silla, con el peso en los talones, y luego se levanta. El respaldo de una silla o una pared ayudan con el equilibrio.",
+            "Añade la abducción de cadera de la lección 28.2, porque los ejercicios de cadera y rodilla juntos pueden ayudar más al dolor de rótula que los de rodilla solos. La sentadilla puede provocar dolor de rótula, así que usa un recorrido menor u otro ejercicio si duele."
+          ],
+          "picture": "Bajar hacia una taza de váter helada. Despacio, con control y listo para volver a levantarte enseguida.",
+          "memoryAid": {
+            "title": "Flota sobre la silla",
+            "text": "Baja como para sentarte, para bastante antes de una sentadilla completa y levántate empujando con los talones."
+          },
+          "onTheCouch": "Observa de frente y de lado. Si duele, prueba un recorrido menor antes de renunciar al ejercicio.",
+          "simpler": "Una media sentadilla fortalece los muslos y las nalgas. Baja un poco, como si fueras a sentarte en una silla, y levántate. Hazla más pequeña si duele y fortalece también las caderas."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m28-q3-1",
+          "prompt": "¿Cuál es una forma suave de empezar a ejercitar el hombro?",
+          "options": [
+            "Press por encima de la cabeza con pesas",
+            "Balanceos de péndulo",
+            "Dominadas",
+            "Lanzar una pelota con fuerza"
+          ],
+          "explanation": "Los balanceos de péndulo dejan que el brazo cuelgue y se mueva sin mucho esfuerzo. Los otros cargan mucho el hombro o trabajan por encima de la cabeza, lo que puede irritarlo."
+        },
+        {
+          "id": "m28-q3-2",
+          "prompt": "¿Qué grupo muscular es un objetivo habitual para fortalecer la rodilla?",
+          "options": [
+            "Cuádriceps",
+            "Platisma",
+            "Solo el trapecio",
+            "Elevador de la escápula"
+          ],
+          "explanation": "Los cuádriceps son un objetivo habitual para fortalecer la rodilla. El platisma, el trapecio y el elevador de la escápula no son músculos de la rodilla."
+        },
+        {
+          "id": "m28-q3-3",
+          "prompt": "Una media sentadilla provoca dolor de rótula. ¿Qué pruebas?",
+          "options": [
+            "Una sentadilla más profunda",
+            "Un recorrido menor u otro ejercicio",
+            "Más repeticiones",
+            "Un peso mayor"
+          ],
+          "explanation": "La sentadilla puede provocar dolor de rótula, así que reduce el recorrido o cambia de ejercicio. Bajar más, cargar más o hacerlo más tiempo añade más de lo que causa el dolor."
+        },
+        {
+          "id": "m28-q3-4",
+          "prompt": "¿Por qué añadir ejercicios de cadera para el dolor de rótula?",
+          "options": [
+            "Pueden ayudar más que los ejercicios de rodilla solos",
+            "Sustituyen la necesidad de una valoración",
+            "Enderezan la rótula al instante",
+            "La rodilla no tiene músculos"
+          ],
+          "explanation": "Los ejercicios de cadera y rodilla juntos pueden reducir el dolor más que el trabajo de rodilla solo. Las pruebas son de baja calidad, y nada cambia la rótula al instante."
+        }
+      ]
+    },
+    {
+      "id": "m28-l4-ankle-hand",
+      "title": "Ejercicio correctivo para el tobillo, el codo, la muñeca y la mano",
+      "sections": [
+        {
+          "id": "m28-l4-ankle",
+          "heading": "Tobillo: equilibrio y elevaciones de talón",
+          "paragraphs": [
+            "El entrenamiento del equilibrio importa tras un esguince, porque el mal equilibrio a menudo lleva a otro. Empieza sobre una sola pierna junto a una pared. Cuando eso sea estable, quita el apoyo y, más adelante, pruébalo con los ojos cerrados. En deportistas, el entrenamiento del equilibrio redujo el riesgo de esguince casi a la mitad.",
+            "Las **elevaciones de talón** fortalecen la pantorrilla. Empieza con los dos pies y una mano en una silla, y pasa a un solo pie a medida que mejore la fuerza."
+          ],
+          "picture": "Un funambulista con su pértiga. Usa la pértiga al principio y luego déjala.",
+          "memoryAid": {
+            "title": "Pared, sin pared, ojos cerrados",
+            "text": "Tres pasos para el equilibrio: con apoyo, sin apoyo y después sin mirar."
+          },
+          "onTheCouch": "Anota cuánto tiempo puede mantener tu cliente el equilibrio sobre cada pierna y compara los dos lados en cada sesión.",
+          "simpler": "Practica el equilibrio sobre una pierna, con una pared cerca al principio. Añade elevaciones de talón con los dos pies y luego con uno. Un buen equilibrio ayuda a prevenir otro esguince."
+        },
+        {
+          "id": "m28-l4-arm",
+          "heading": "Codo, muñeca y mano",
+          "paragraphs": [
+            "En el codo de tenista, los ejercicios que fortalecen los músculos del antebrazo pueden ayudar, una vez que tu cliente haya reducido lo que lo empeora. Avanza poco a poco a lo largo de semanas.",
+            "En el síndrome del túnel carpiano, hay unas pocas pruebas de que los ejercicios de mano alivian los síntomas. Primero van una férula nocturna y agarrar con menos fuerza. Para cualquier ejercicio de mano que provoque entumecimiento, hormigueo o dolor agudo."
+          ],
+          "picture": "Aprender una escala en el piano. Despacio, suave y con regularidad gana a fuerte y una vez al mes.",
+          "memoryAid": {
+            "title": "Menos tensión, luego más fuerza",
+            "text": "Primero baja la irritación y luego desarrolla el músculo."
+          },
+          "onTheCouch": "Pide a tu cliente que te enseñe cómo agarra una bolsa o un teléfono. Cambia un hábito cada vez.",
+          "simpler": "En el codo de tenista, reduce la carga y luego fortalece el antebrazo. En el túnel carpiano, los ejercicios de mano pueden ayudar un poco. Para si hay entumecimiento, hormigueo o dolor agudo."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m28-q4-1",
+          "prompt": "Con un tobillo inestable, ¿qué debe usar tu cliente al empezar el trabajo de equilibrio?",
+          "options": [
+            "Nada, a toda velocidad",
+            "Un apoyo como una pared, que se retira a medida que mejora el equilibrio",
+            "Un peso grande",
+            "Los ojos cerrados"
+          ],
+          "explanation": "Apoyarse al principio e ir retirando el apoyo poco a poco es la forma segura de ganar equilibrio. La velocidad máxima, los pesos grandes y los ojos cerrados no son un comienzo seguro."
+        },
+        {
+          "id": "m28-q4-2",
+          "prompt": "En el síndrome del túnel carpiano, ¿qué solidez tienen las pruebas sobre los ejercicios de mano?",
+          "options": [
+            "Muy sólidas",
+            "Hay unas pocas",
+            "Siempre lo empeoran",
+            "Sustituyen a la férula nocturna"
+          ],
+          "explanation": "El NHS dice que hay unas pocas pruebas. Se pueden probar junto con una férula nocturna, pero no la sustituyen."
+        },
+        {
+          "id": "m28-q4-3",
+          "prompt": "¿Cuándo debe parar tu cliente un ejercicio de mano o muñeca?",
+          "options": [
+            "Cuando nota un estiramiento cómodo",
+            "Cuando aparece entumecimiento, hormigueo o dolor agudo",
+            "Nunca",
+            "Cuando se aburre"
+          ],
+          "explanation": "El entumecimiento, el hormigueo o el dolor agudo son motivos para parar. Un estiramiento cómodo y el aburrimiento no lo son."
+        },
+        {
+          "id": "m28-q4-4",
+          "prompt": "¿Qué halló la investigación en deportistas sobre el entrenamiento del equilibrio?",
+          "options": [
+            "Redujo el riesgo de esguince de tobillo casi a la mitad",
+            "Causó más esguinces",
+            "Solo ayuda a los nadadores",
+            "No cambió nada"
+          ],
+          "explanation": "Una revisión halló que el entrenamiento del equilibrio redujo el riesgo en un 46 %. Es sencillo, no necesita material y sirve para casi cualquiera que pueda estar de pie con seguridad."
+        }
+      ]
+    }
+  ]
+}

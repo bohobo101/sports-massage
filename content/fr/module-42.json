@@ -1,0 +1,594 @@
+{
+  "lessons": [
+    {
+      "id": "m42-l1-consult",
+      "title": "La première discussion",
+      "sections": [
+        {
+          "id": "m42-l1-before",
+          "heading": "Préparer la scène",
+          "paragraphs": [
+            "Soyez prêt **avant** leur arrivée : table faite, formulaires sortis, téléphone en silencieux, bijoux retirés, et une respiration lente.",
+            "Parlez **avant** qu’ils se déshabillent. Les gens se confient davantage habillés, et vous pourriez trouver une raison de ne pas traiter.",
+            "Asseyez-vous tous les deux, en biais et sans bureau entre vous. Se tenir debout au-dessus de quelqu’un ressemble à un interrogatoire.",
+            "Dites pourquoi vous posez ces questions : « Ces questions m’aident à assurer votre sécurité et à prévoir la séance. »",
+            "Commencez par des questions faciles, puis la santé, puis le mode de vie. Gardez un échange assez court pour laisser tout le temps du soin."
+          ],
+          "picture": "Deux personnes sur un banc de parc, tournées légèrement l’une vers l’autre.",
+          "memoryAid": {
+            "title": "Vêtements sur le dos, chaises en biais",
+            "text": "Deux règles qui détendent presque tout le monde."
+          },
+          "onTheCouch": "Placez deux chaises comme les aiguilles d’une horloge à dix heures dix, et entraînez-vous à une consultation avec un ami.",
+          "simpler": "Préparez-vous à l’avance. Asseyez-vous ensemble et parlez avant que la personne se déshabille. Dites-lui pourquoi vous posez ces questions."
+        },
+        {
+          "id": "m42-l1-ask-listen",
+          "heading": "Bien questionner, puis écouter",
+          "paragraphs": [
+            "Une **question fermée** appelle un oui ou un non : « Prenez-vous un médicament ? » Utile pour les contrôles de sécurité.",
+            "Une **question ouverte** appelle un récit : « Comment votre épaule affecte-t-elle votre journée ? » Utile pour comprendre.",
+            "**L’écoute active** consiste à donner toute son attention, puis à redire ce que vous avez entendu : « Donc c’est pire quand vous levez le bras, et cela a commencé en mai. C’est bien ça ? »",
+            "Laissez les silences se faire. Les gens ajoutent souvent le point important après une pause.",
+            "Observez le **langage corporel** : bras croisés, mâchoire serrée ou réponses d’un mot peuvent trahir une inquiétude. Gardez votre visage et vos épaules détendus.",
+            "**Les clients nerveux** n’ont peut-être jamais eu de massage, peuvent être gênés par leur corps, ou avoir eu une mauvaise expérience. Dites-leur exactement ce qui va se passer, et qu’ils peuvent arrêter à tout moment."
+          ],
+          "picture": "La pêche. Les questions fermées sont un harpon pour un seul poisson. Les questions ouvertes sont un filet.",
+          "memoryAid": {
+            "title": "Demander, marquer une pause, reformuler",
+            "text": "Question, silence, résumé."
+          },
+          "onTheCouch": "Notez un petit détail personnel, comme une course ou des vacances, et demandez-en des nouvelles la prochaine fois.",
+          "simpler": "Les questions à réponse oui ou non sont utiles pour la sécurité. Les questions ouvertes aident à en dire plus. Écoutez, puis répétez."
+        },
+        {
+          "id": "m42-l1-cover",
+          "heading": "Ce qu’il faut aborder, à chaque fois",
+          "paragraphs": [
+            "**Le motif** de la venue et ce qu’ils espèrent. **Coordonnées**, date de naissance, médecin traitant. **Santé** : maladies, médicaments, opérations, allergies, grossesse. **Blessures et douleurs** : où, quand, ce qui soulage ou aggrave. **Vie quotidienne** : travail, sport, sommeil, stress. **Préférences** : pression, zones à éviter, aide éventuelle.",
+            "Vous expliquez ensuite : ce que vous proposez, ce que cela peut et ne peut pas faire, les effets probables après la séance, le prix, la façon dont vous conservez les données, et comment signaler que la pression est mauvaise.",
+            "Commencez à observer dès leur entrée : leur façon de marcher, de s’asseoir et d’enlever un manteau.",
+            "À **chaque** visite suivante, demandez : « Y a-t-il eu un changement depuis la dernière fois ? »"
+          ],
+          "picture": "La liste de contrôle d’un pilote. Même après mille vols, il la relit à voix haute.",
+          "memoryAid": {
+            "title": "Pourquoi, qui, santé, douleur, vie, goûts",
+            "text": "Six rubriques qui tiennent sur une page."
+          },
+          "onTheCouch": "Écrivez les six rubriques sur une fiche, et utilisez-la jusqu’à ce que vous n’en ayez plus besoin.",
+          "simpler": "Demandez pourquoi la personne est venue, et interrogez-la sur sa santé, sa douleur et sa vie. Dites-lui ce que vous allez faire. Reposez la question à chaque visite."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m42-q1-1",
+          "prompt": "Quand la consultation doit-elle avoir lieu ?",
+          "options": [
+            "Une fois allongé sur le ventre",
+            "Avant que le client se déshabille",
+            "Après le massage",
+            "Seulement s’il a l’air malade"
+          ],
+          "explanation": "Les gens se sentent moins exposés habillés, et vous pourriez découvrir que le massage n’est pas sûr aujourd’hui."
+        },
+        {
+          "id": "m42-q1-2",
+          "prompt": "Laquelle est une question ouverte ?",
+          "options": [
+            "C’est votre genou gauche ?",
+            "Prenez-vous des comprimés ?",
+            "Avez-vous bien dormi cette nuit ?",
+            "Comment la douleur affecte-t-elle votre entraînement ?"
+          ],
+          "explanation": "Elle ne peut pas recevoir une réponse par oui ou non, donc le client explique. Les autres sont des questions fermées, encore utiles pour des contrôles rapides."
+        },
+        {
+          "id": "m42-q1-3",
+          "prompt": "Qu’est-ce que l’écoute active comprend ?",
+          "options": [
+            "Redire ce que vous avez entendu pour le vérifier",
+            "Préparer votre réponse pendant qu’ils parlent",
+            "Finir leurs phrases",
+            "Écrire sans lever les yeux"
+          ],
+          "explanation": "Un bref résumé prouve que vous avez écouté et permet de corriger les erreurs. Préparer votre réponse vous fait manquer une partie de ce qu’ils disent."
+        },
+        {
+          "id": "m42-q1-4",
+          "prompt": "Un client régulier vient pour sa dixième séance. Que devez-vous encore demander ?",
+          "options": [
+            "Tout son historique depuis le début",
+            "Rien, puisque vous le connaissez",
+            "Si quelque chose a changé dans sa santé",
+            "Seulement comment il va payer"
+          ],
+          "explanation": "De nouveaux médicaments, blessures ou maladies peuvent modifier votre plan. Les clients réguliers ne pensent pas toujours à les signaler."
+        }
+      ]
+    },
+    {
+      "id": "m42-l2-personal",
+      "title": "Questions personnelles, consentement et confidentialité",
+      "sections": [
+        {
+          "id": "m42-l2-inclusive",
+          "heading": "Demander sans supposer",
+          "paragraphs": [
+            "Ne demandez que ce dont vous avez besoin, et sachez dire pourquoi vous en avez besoin.",
+            "Demandez, ne devinez pas. On ne peut pas savoir l’âge, le genre, la santé ou la situation familiale de quelqu’un en le regardant.",
+            "Essayez une formulation ouverte. « Comment souhaitez-vous que j’indique votre genre ? » fonctionne mieux que deux cases. Demandez le nom et les pronoms que la personne utilise.",
+            "Posez à tout le monde les mêmes questions de santé. Si les règles ou la grossesse affectent votre plan, posez la question à tous les clients.",
+            "Certaines questions blessent plus qu’on ne le croit. « Avez-vous des enfants ? » peut être douloureux. Dites pourquoi vous demandez, et proposez « préfère ne pas répondre ».",
+            "Un formulaire fait gagner du temps, mais discutez des réponses. Les gens cochent « non » par erreur."
+          ],
+          "picture": "Une étiquette vierge plutôt qu’une étiquette pré-imprimée. C’est le client qui écrit dessus, pas vous.",
+          "memoryAid": {
+            "title": "En avez-vous besoin ? Demandez-le. Non ? Retirez-le",
+            "text": "Un test rapide pour chaque ligne de votre formulaire."
+          },
+          "onTheCouch": "Parcourez votre formulaire et écrivez la raison à côté de chaque question. Barrez celles qui n’en ont pas.",
+          "simpler": "Ne devinez rien sur les gens. Posez à tous les mêmes questions, poliment, et dites pourquoi."
+        },
+        {
+          "id": "m42-l2-consent",
+          "heading": "Le consentement, et qui peut le donner",
+          "paragraphs": [
+            "Le consentement doit être **volontaire**, **éclairé** et donné par une personne ayant la **capacité** de décider. Vous l’avez vu dans la leçon 21.1.",
+            "**Éclairé** signifie que la personne sait ce que vous allez faire, où, quels bénéfices sont probables, quels risques existent, comme des courbatures ou une réaction cutanée, et quelles autres options existent.",
+            "Obtenez une signature si vous le pouvez. Un consentement verbal clair est le minimum, et vous le notez.",
+            "**Moins de 16 ans** : votre cahier demande le consentement d’un parent ou d’un tuteur. Faites aussi en sorte qu’il soit présent.",
+            "**Adultes** : partez du principe qu’ils peuvent décider. Un accompagnant ou un ami **ne peut pas** consentir à la place d’un autre adulte simplement parce qu’il est là. Cela exige un pouvoir légal, comme une procuration durable pour la santé (lasting power of attorney).",
+            "Le consentement peut être retiré à tout moment. Redemandez avant de travailler près de la poitrine, des fesses, de la face interne de la cuisse ou du ventre."
+          ],
+          "picture": "Un feu de signalisation que le client tient dans la main. Il peut passer au rouge à tout moment.",
+          "memoryAid": {
+            "title": "Choisir, savoir, pouvoir",
+            "text": "Volontaire, éclairé, capacité, en mots simples."
+          },
+          "onTheCouch": "Dites : « Ensuite, j’aimerais travailler les muscles sur le côté de votre hanche. Cela vous convient ? » et attendez la réponse.",
+          "simpler": "Dites à la personne ce que vous allez faire et ce qui pourrait se passer. C’est elle qui décide. Elle peut changer d’avis à tout moment."
+        },
+        {
+          "id": "m42-l2-private",
+          "heading": "Confidentialité",
+          "paragraphs": [
+            "Ce que les clients vous confient reste confidentiel. Ne parlez pas d’eux à vos amis, n’écrivez rien à leur sujet en ligne, et ne confirmez pas à un conjoint qu’ils sont venus.",
+            "Lorsque vous collectez des données personnelles, vous devez dire qui vous êtes et comment vous les utiliserez, y compris si vous les partagez. Conservez-les en sécurité, exactes et à jour.",
+            "Pour partager avec un autre thérapeute ou un médecin traitant, demandez d’abord, et ne partagez que le nécessaire.",
+            "**L’exception** : si vous pensez qu’une personne court un risque grave de préjudice. Essayez d’en parler d’abord au client si c’est sans danger, puis contactez le service approprié. La leçon 30.2 le détaille."
+          ],
+          "picture": "La chambre forte d’une banque, avec un seul levier d’urgence derrière une vitre.",
+          "memoryAid": {
+            "title": "Silence, sauf si quelqu’un est en danger",
+            "text": "Toute la règle en une phrase."
+          },
+          "onTheCouch": "Mettez une note de confidentialité de deux lignes en haut de votre formulaire, et lisez-la aux nouveaux clients.",
+          "simpler": "Gardez privé ce que les gens vous disent. Demandez avant de le partager. La seule exception est un danger pour quelqu’un."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m42-q2-1",
+          "prompt": "Le mari d’une cliente vous appelle pour savoir si elle est venue aujourd’hui. Que répondez-vous ?",
+          "options": [
+            "Oui, elle est partie à trois heures",
+            "Je regrette, je ne peux pas dire si une personne est cliente ou non",
+            "Non, elle a annulé",
+            "Je vérifie mon agenda et je vous dis"
+          ],
+          "explanation": "Même confirmer un rendez-vous divulgue une information privée, et vous ne savez pas pourquoi il pose la question."
+        },
+        {
+          "id": "m42-q2-2",
+          "prompt": "Quelle formulation est la plus inclusive ?",
+          "options": [
+            "Êtes-vous un homme ou une femme ?",
+            "Je mets féminin, d’accord ?",
+            "Vous avez l’air d’avoir cinquante ans, c’est ça ?",
+            "Comment souhaitez-vous que j’indique votre genre ?"
+          ],
+          "explanation": "Une question ouverte permet à chacun de répondre à sa façon. Les autres devinent, ou n’offrent que deux choix."
+        },
+        {
+          "id": "m42-q2-3",
+          "prompt": "Un client adulte semble hésiter, et la personne qui l’accompagne dit : « Allez-y, il va adorer. » Que faites-vous ?",
+          "options": [
+            "Parler directement au client, et ne continuer que s’il est d’accord",
+            "Croire cette personne sur parole",
+            "Commencer doucement et voir",
+            "Demander à cette personne de signer"
+          ],
+          "explanation": "Le consentement appartient au client. Un proche ne peut pas le donner à la place d’un autre adulte, et la pression des autres ôte le caractère volontaire."
+        },
+        {
+          "id": "m42-q2-4",
+          "prompt": "Un client avait accepté au début, et dit maintenant « laissez mes jambes, s’il vous plaît ». Que se passe-t-il ?",
+          "options": [
+            "Vous continuez, puisqu’il a signé",
+            "Vous terminez la jambe sur laquelle vous êtes",
+            "Vous arrêtez tout de suite le travail sur les jambes",
+            "Vous lui demandez de signer un nouveau formulaire d’abord"
+          ],
+          "explanation": "Le consentement peut être retiré à tout moment, avec ou sans raison. Une signature n’enferme personne."
+        }
+      ]
+    },
+    {
+      "id": "m42-l3-plan",
+      "title": "Planifier un traitement et l’adapter",
+      "sections": [
+        {
+          "id": "m42-l3-plan-write",
+          "heading": "Rédiger un plan",
+          "paragraphs": [
+            "Un plan comporte quatre éléments : **zone**, **durée**, **fréquence** et **style**. Ajoutez l’objectif et la date à laquelle vous le réexaminerez.",
+            "Deux exemples dans le style de votre cahier. **Entretien** : corps entier, 60 minutes, toutes les trois semaines. **Épaules douloureuses** : dos et épaules, travail plus profond, une fois par semaine pendant quatre semaines, puis réexamen.",
+            "Construisez-le **avec** le client. Le meilleur plan est celui qu’il peut se permettre et pour lequel il a le temps.",
+            "Ne vendez jamais plus de séances que nécessaire. Si rien ne s’améliore après quelques visites, changez le plan ou orientez.",
+            "Durées habituelles : 30 minutes pour une zone, 60 pour le corps entier, 90 pour un corps entier lent ou un travail détaillé."
+          ],
+          "picture": "Une fiche de recette : quoi, combien de temps, à quelle fréquence, et quel goût cela doit avoir.",
+          "memoryAid": {
+            "title": "Où, combien de temps, à quelle fréquence, comment",
+            "text": "Quatre cases à remplir."
+          },
+          "onTheCouch": "Imaginez trois clients ce soir, par exemple une personne du personnel infirmier, un coureur et un grand-parent, et rédigez un plan pour chacun.",
+          "simpler": "Notez où vous travaillerez, combien de temps, à quelle fréquence et de quelle manière. Convenez-en avec la personne."
+        },
+        {
+          "id": "m42-l3-adapt",
+          "heading": "Le modifier selon la personne",
+          "paragraphs": [
+            "Adaptez à la personne, à son état, au temps disponible et à ses souhaits.",
+            "**Position** : ne peut pas s’allonger sur le ventre ? Utilisez le décubitus latéral, la position allongée avec le buste relevé, ou la position assise sur une chaise.",
+            "**Peu de temps** : travaillez bien une zone, plutôt que mal tout le corps.",
+            "**Clients en situation de handicap** : demandez ce qui les aide. Adressez-vous à eux, et non à la personne qui les accompagne.",
+            "**Besoins sensoriels** : pas de musique, moins de lumière, une pression régulière plutôt que des effleurages légers.",
+            "**Clients âgés** : la peau est plus fine, les os peuvent être plus fragiles, et ils prennent parfois plusieurs médicaments. Utilisez une pièce chaude, plus de glissement, une pression plus légère, pas de percussions fortes et des séances plus courtes. De rares blessures graves dues au massage ont été signalées, surtout avec un travail intense ou chez des personnes à risque plus élevé, comme les personnes âgées.",
+            "**Se relever** : asseyez-vous d’abord une minute au bord de la table. La tension peut chuter en se levant, et cela provoque des chutes."
+          ],
+          "picture": "Un tailleur avec ses épingles. Le patron est standard, mais l’ajustement est personnel.",
+          "memoryAid": {
+            "title": "Position, pression, période, préférence",
+            "text": "Quatre P que vous pouvez ajuster."
+          },
+          "onTheCouch": "Entraînez-vous au décubitus latéral sur un ami, avec un coussin sous la tête, entre les genoux et devant la poitrine.",
+          "simpler": "Changez la position, la pression et la durée selon la personne. Les personnes âgées ont besoin de mains plus douces et de temps pour se redresser."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m42-q3-1",
+          "prompt": "Que doit comprendre un plan de traitement ?",
+          "options": [
+            "Seulement le prix",
+            "La zone, la durée, la fréquence, le style et une date de réexamen",
+            "Une promesse de guérison",
+            "Les noms d’autres clients ayant le même problème"
+          ],
+          "explanation": "Ces éléments rendent le plan clair, et le réexamen vous évite de répéter ce qui ne fonctionne pas."
+        },
+        {
+          "id": "m42-q3-2",
+          "prompt": "Un client souffrant du dos ne peut pas s’allonger sur le ventre. Que faites-vous ?",
+          "options": [
+            "Lui demander de supporter",
+            "Annuler définitivement",
+            "Le coucher sur le sol",
+            "Proposer le décubitus latéral ou la position assise"
+          ],
+          "explanation": "La position est l’une des choses les plus faciles à changer. Une douleur pendant le massage annulerait son intérêt."
+        },
+        {
+          "id": "m42-q3-3",
+          "prompt": "Pourquoi un client âgé doit-il rester assis une minute au bord de la table avant de se lever ?",
+          "options": [
+            "La tension peut chuter en se levant et provoquer un vertige",
+            "Pour laisser sécher l’huile",
+            "Pour vous laisser le temps de prendre des notes",
+            "Leurs muscles sont trop chauds pour bouger"
+          ],
+          "explanation": "Les vertiges au lever mènent aux chutes. Une minute de pause, et votre bras à proximité, en préviennent la plupart."
+        },
+        {
+          "id": "m42-q3-4",
+          "prompt": "Quatre séances hebdomadaires n’ont rien changé. Que faut-il faire ?",
+          "options": [
+            "Réserver dix séances identiques de plus",
+            "Appuyer deux fois plus fort",
+            "Réexaminer, puis changer le plan ou orienter",
+            "Dire au client que c’est dans sa tête"
+          ],
+          "explanation": "L’absence de changement est une information utile. Une autre cause peut être en jeu, donc réexaminez la situation ou demandez l’avis de quelqu’un de compétent."
+        }
+      ]
+    },
+    {
+      "id": "m42-l4-prepare",
+      "title": "Préparer le client : serviettes et coussins d’appui",
+      "sections": [
+        {
+          "id": "m42-l4-undress",
+          "heading": "Se déshabiller et la dignité",
+          "paragraphs": [
+            "Dites au client exactement ce qu’il doit enlever, et qu’il peut garder ce qu’il souhaite. Les sous-vêtements restent toujours en place.",
+            "Montrez-lui où poser ses vêtements et ses objets de valeur, dans quel sens s’allonger (sur le dos, c’est le **décubitus dorsal**, sur le ventre, c’est le **décubitus ventral**), et quelle serviette utiliser. Puis **quittez la pièce**. Frappez et attendez avant de revenir.",
+            "Demandez-lui de retirer les bijoux qui gêneraient. Rangez les lentilles de contact et les appareils auditifs en lieu sûr, mais laissez garder l’appareil auditif à un client qui en a besoin jusqu’à ce que vous ayez tout expliqué.",
+            "Proposez votre aide pour monter sur la table seulement s’il le souhaite.",
+            "Lavez-vous les mains là où il peut vous voir."
+          ],
+          "picture": "Un vestiaire d’hôtel : panneaux clairs, un crochet, un verrou et un coup frappé à la porte.",
+          "memoryAid": {
+            "title": "Dire, montrer, sortir, frapper",
+            "text": "Dans cet ordre, à chaque fois."
+          },
+          "onTheCouch": "Répétez à voix haute votre petit discours de vingt secondes jusqu’à ce qu’il sonne naturellement.",
+          "simpler": "Dites aux gens quoi enlever et comment s’allonger. Quittez la pièce. Frappez avant de revenir."
+        },
+        {
+          "id": "m42-l4-drape",
+          "heading": "Drapage et coussins d’appui",
+          "paragraphs": [
+            "**Le drapage** consiste à couvrir tout sauf la partie sur laquelle vous travaillez. Cela garde la personne au chaud, protège sa pudeur et lui indique où vous allez toucher.",
+            "**Mise en place** : une grande serviette dans le sens de la longueur sur le corps, et une en travers en haut forment un T. Ne dégagez que la partie nécessaire, et bordez fermement le bord avec le dos de la main.",
+            "**Se retourner** : tenez la serviette levée comme un écran, regardez ailleurs, et demandez à la personne de rouler vers vous ou vers l’extérieur.",
+            "**Coussins d’appui** : sur le ventre, un sous les chevilles et un appui-visage. Sur le dos, un sous les genoux et un petit oreiller sous la tête. Sur le côté, un entre les genoux.",
+            "**Premier contact** : posez vos mains sur la serviette, ou appuyez doucement le long du dos comme les pattes d’un chat, pour que votre toucher ne soit pas une surprise."
+          ],
+          "picture": "Déballer un carré de chocolat et replier le papier sur le reste.",
+          "memoryAid": {
+            "title": "Replier, soigner, recouvrir",
+            "text": "Ne découvrez jamais la partie suivante tant que la précédente n’est pas recouverte."
+          },
+          "onTheCouch": "Chronométrez-vous : découvrez, travaillez et recouvrez une jambe sur un ami, sans trou ni courant d’air.",
+          "simpler": "Couvrez tout le corps sauf la partie sur laquelle vous travaillez. Mettez des coussins sous les chevilles ou les genoux."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m42-q4-1",
+          "prompt": "Où se place le coussin d’appui lorsqu’un client est allongé sur le ventre ?",
+          "options": [
+            "Sous les genoux",
+            "Sous les chevilles",
+            "Seulement sous le ventre",
+            "Sous les mains"
+          ],
+          "explanation": "Il soulage les chevilles et permet aux mollets de se détendre. Sous les genoux sert pour le décubitus dorsal."
+        },
+        {
+          "id": "m42-q4-2",
+          "prompt": "Que signifie « en décubitus dorsal » ?",
+          "options": [
+            "Allongé sur le ventre",
+            "Allongé sur le côté",
+            "Assis",
+            "Allongé sur le dos, face vers le haut"
+          ],
+          "explanation": "« Dorsal » renvoie au dos, et « ventral » au ventre. Le décubitus ventral est allongé sur le ventre."
+        },
+        {
+          "id": "m42-q4-3",
+          "prompt": "Que faites-vous pendant que le client se déshabille ?",
+          "options": [
+            "Vous quittez la pièce, puis vous frappez avant de revenir",
+            "Vous tournez le dos et restez",
+            "Vous l’aidez à enlever ses vêtements",
+            "Vous regardez, pour vérifier sa posture"
+          ],
+          "explanation": "La discrétion instaure la confiance. Si quelqu’un a besoin d’aide pour se déshabiller, demandez-lui par qui il souhaite être aidé."
+        },
+        {
+          "id": "m42-q4-4",
+          "prompt": "Quel est le but principal du drapage ?",
+          "options": [
+            "Éviter que l’huile ne tache la table",
+            "Cacher les mains du thérapeute",
+            "Garder le client couvert, au chaud et en sécurité",
+            "Gagner du temps sur la lessive"
+          ],
+          "explanation": "Seule la zone traitée est découverte. Cela protège la dignité et indique aussi clairement où vous allez travailler."
+        }
+      ]
+    },
+    {
+      "id": "m42-l5-strokes-more",
+      "title": "Les gestes en détail : glissés et pétrissages",
+      "sections": [
+        {
+          "id": "m42-l5-glides",
+          "heading": "Les façons de glisser",
+          "paragraphs": [
+            "La leçon 19.1 vous a présenté les cinq familles. Voici les variantes de votre cahier.",
+            "**Effleurage superficiel** : lent et léger, pour détendre et répartir l’huile. **Effleurage profond** : plus ferme, avec le poids du corps. **Effleurage inverse** : léger, en s’éloignant du cœur. **Caresse** : très légère, pour finir.",
+            "**Talon de la main** : une main posée sur l’autre, en appuyant par le talon.",
+            "**Avant-bras** : la partie souple entre le poignet et le coude. Idéal pour le dos et les cuisses.",
+            "**Coude** : puissant et précis. Allez lentement et demandez souvent. Jamais sur la colonne vertébrale ni sur les zones à risque.",
+            "**Glissé profond aux doigts (finger stripping, ou ciseau)** : trois doigts à environ 45 degrés, l’autre main les soutenant.",
+            "**Came et axe** (cam and spindle) : une main à plat, le pouce tendu, et l’autre main en poing autour de ce pouce. Le poing appuie, et le pouce guide.",
+            "Sur les membres, appuyez **vers le cœur** et revenez légèrement en glissant."
+          ],
+          "picture": "Un rabot, un rouleau à pâtisserie et un ciseau dans une boîte de menuisier. Le même bois, des finitions différentes.",
+          "memoryAid": {
+            "title": "Large avant étroit",
+            "text": "Paume, puis avant-bras, puis doigts ou coude."
+          },
+          "onTheCouch": "Essayez les cinq sur une même cuisse, et demandez à votre ami de noter chacun sur 10 pour le confort.",
+          "simpler": "Vous pouvez glisser avec la paume, l’avant-bras, le coude ou les doigts. Commencez large et léger, puis allez plus étroit et plus profond."
+        },
+        {
+          "id": "m42-l5-kneads",
+          "heading": "Les façons de pétrir",
+          "paragraphs": [
+            "**Pétrissage palmaire** : appuyez et faites des cercles avec la main à plat. **Pétrissage au pouce** : petits cercles pour les petites zones.",
+            "**Soulever** : soulevez le muscle à distance de l’os, pressez doucement, puis relâchez.",
+            "**Pétrissage en torsion (essorage)** : les mains bougent en sens opposés, comme pour essorer une serviette. Bon pour les cuisses et les mollets.",
+            "**Palper-rouler** : saisissez un pli de peau entre les doigts et le pouce, et faites-le rouler. Cela peut piquer, alors allez doucement.",
+            "**Pétrissage aux phalanges** : cercles avec les phalanges souples, bon pour la plante du pied ou la fesse.",
+            "Un pétrissage lent détend. Un pétrissage rapide réveille. Échauffez d’abord avec un effleurage.",
+            "Votre cahier dit que le pétrissage décompose la graisse et élimine l’acide lactique. La leçon 37.5 explique pourquoi vous ne devez pas le promettre."
+          ],
+          "picture": "La journée d’un boulanger : presser la pâte, la soulever, l’essorer, l’étaler.",
+          "memoryAid": {
+            "title": "Presser, soulever, essorer, rouler",
+            "text": "Quatre pétrissages dans un ordre logique."
+          },
+          "onTheCouch": "Ne pincez pas. Si le client dit « ça pince », utilisez davantage la paume et moins le bout des doigts.",
+          "simpler": "Pétrir, c’est presser, soulever, essorer ou rouler. Faites-le lentement pour détendre, et plus vite pour réveiller."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m42-q5-1",
+          "prompt": "Quelle partie de vous appuie dans la technique de la came et de l’axe ?",
+          "options": [
+            "La pointe du coude",
+            "Le poing refermé autour de l’autre pouce",
+            "Le bout des doigts des deux mains",
+            "Tout l’avant-bras"
+          ],
+          "explanation": "Le pouce de la main à plat est l’axe qui guide, et le poing autour de lui est la came qui appuie. Cela ménage vos pouces."
+        },
+        {
+          "id": "m42-q5-2",
+          "prompt": "Dans quel ordre utilisez-vous en général la pression ?",
+          "options": [
+            "Le coude d’abord, la paume en dernier",
+            "Le profond d’abord, pour gagner du temps",
+            "N’importe quel ordre, puisque les tissus s’en moquent",
+            "Large et léger d’abord, puis étroit et profond"
+          ],
+          "explanation": "Les gestes larges réchauffent les tissus et permettent au client de se poser. Commencer par le coude crispe la plupart des gens."
+        },
+        {
+          "id": "m42-q5-3",
+          "prompt": "Quel mouvement est le pétrissage en torsion ?",
+          "options": [
+            "Deux mains qui déplacent le muscle en sens opposés",
+            "Des tapotements avec le côté des mains",
+            "Un pli de peau qu’on fait rouler",
+            "Un long geste vers le cœur"
+          ],
+          "explanation": "Pensez à tordre une serviette mouillée. Faire rouler un pli de peau est un palper-rouler, et les tapotements sont de la percussion."
+        },
+        {
+          "id": "m42-q5-4",
+          "prompt": "Sur une jambe, dans quel sens vos gestes fermes doivent-ils aller ?",
+          "options": [
+            "Vers le pied",
+            "Seulement en travers",
+            "Vers le cœur",
+            "Dans n’importe quel sens avec la même pression"
+          ],
+          "explanation": "Les gestes fermes suivent le sens du retour veineux, et le retour se fait légèrement. Les gestes en travers sont aussi utilisés, mais pour des points précis."
+        }
+      ]
+    },
+    {
+      "id": "m42-l6-strokes-tap",
+      "title": "Friction, percussion, vibration, compression et enchaînement",
+      "sections": [
+        {
+          "id": "m42-l6-focus",
+          "heading": "Friction, compression et vibration",
+          "paragraphs": [
+            "**Friction** : la peau bouge **avec** votre doigt sur les tissus en dessous. **La friction circulaire** utilise de petits cercles. **La friction transversale** va en travers des fibres. Échauffez d’abord, augmentez lentement, et ne l’utilisez jamais sur une blessure récente.",
+            "**Compression** : appuyez droit vers le bas, maintenez, puis relâchez. Votre cahier indique 10 à 15 secondes, environ trois fois. Utilisez la paume, le poing, le pouce ou le coude. Une légère torsion peut être ajoutée.",
+            "**Vibration** : un fin tremblement par le bout des doigts ou la main à plat. **Statique** reste au même endroit. **Courante** se déplace le long. Elle peut détendre ou réveiller un muscle, et peut se faire à travers une serviette.",
+            "**Mobilisation passive** : vous bougez l’articulation pendant que le client reste détendu. **Mobilisation active** : c’est le client qui la bouge."
+          ],
+          "picture": "Un pouce sur une sonnette (compression), une gomme qui efface une marque (friction), et un téléphone en silencieux (vibration).",
+          "memoryAid": {
+            "title": "Frotter, presser, vibrer",
+            "text": "Friction, compression, vibration."
+          },
+          "onTheCouch": "Pour la friction, utilisez très peu d’huile. Si votre doigt glisse sur la peau, ce n’est pas de la friction.",
+          "simpler": "La friction frotte en profondeur, sur un point. La compression appuie et tient. La vibration secoue doucement."
+        },
+        {
+          "id": "m42-l6-tap",
+          "heading": "Percussion : les batteurs",
+          "paragraphs": [
+            "Toute percussion est rapide, légère et souple, avec des poignets détendus.",
+            "**Percussion mains creuses** (cupping) : cela fait le bruit d’un cheval au trot. Ce n’est pas la même chose que les ventouses en verre ou en plastique, qui demandent une formation complémentaire.",
+            "**Hachures** (hacking) : le bord des mains, côté petit doigt, doigts relâchés. **Percussion avec les poings** (pounding) et **martèlement** (beating) : poings relâchés. **Tapotement des doigts** (tapotement léger) : seulement le bout des doigts, pour le visage ou les personnes fragiles.",
+            "Bon avant une épreuve sportive, ou pour réveiller quelqu’un à la fin.",
+            "**Jamais** sur la colonne vertébrale, les tibias, les reins ou le ventre, chez les personnes très minces ou fragiles, au-dessus des varices, ou sur une blessure. Votre cahier autorise de légères percussions mains creuses sur le ventre, mais il est plus sage de les éviter pendant votre apprentissage."
+          ],
+          "picture": "Une batterie : bongos, baguettes, poings et bouts de doigts.",
+          "memoryAid": {
+            "title": "Rebondir, ne pas se poser",
+            "text": "La main repart dès qu’elle touche."
+          },
+          "onTheCouch": "Entraînez-vous sur un coussin. Le son doit être régulier et léger. S’il fait un bruit sourd, relâchez vos poignets.",
+          "simpler": "La percussion est un tapotement rapide et léger sur les parties charnues. Évitez les os, les reins et le ventre."
+        },
+        {
+          "id": "m42-l6-flow",
+          "heading": "Rythme, contact et pression",
+          "paragraphs": [
+            "**Contact** : gardez une main sur le client pendant que vous vous déplacez. Si vous devez rompre le contact, faites-le à une pause naturelle.",
+            "**Gestes de liaison** : un glissé léger qui relie un mouvement au suivant.",
+            "**Rythme** : régulier et constant. Bercez-vous depuis les chevilles, les genoux et les hanches.",
+            "**Direction** : le long des fibres, en travers, ou en cercles.",
+            "**Pression** : commencez léger, augmentez, terminez léger. Le dos et les cuisses en supportent davantage. Le cou, le ventre, les bras et la poitrine en supportent moins. La pression vient du poids que vous mettez, et non du fait de serrer ni de la vitesse.",
+            "**Demandez une note de 1 à 10**, où 1 est à peine perceptible et 10 est trop. Convenez d’un chiffre avant de commencer. Un bon travail ferme est souvent ressenti entre 5 et 7, et le client doit encore respirer facilement."
+          ],
+          "picture": "Une danse lente. Vous restez en contact, vous tenez le rythme, et vous ne marchez pas sur les pieds.",
+          "memoryAid": {
+            "title": "Léger, monter, léger",
+            "text": "Chaque séquence est une colline, pas une falaise."
+          },
+          "onTheCouch": "Surveillez une respiration retenue, des orteils recroquevillés ou une mâchoire serrée. Cela correspond à un 9, quoi qu’ils disent.",
+          "simpler": "Gardez une main sur la personne. Allez en douceur. Commencez léger, allez plus profond, terminez léger. Demandez de 1 à 10 à quel point c’est fort."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m42-q6-1",
+          "prompt": "Qu’est-ce qui distingue la friction de l’effleurage ?",
+          "options": [
+            "Elle utilise toujours plus d’huile",
+            "La peau et le doigt bougent ensemble sur les tissus plus profonds",
+            "Elle couvre tout le dos en un seul geste",
+            "Elle se fait avec les mains en coupelle"
+          ],
+          "explanation": "Dans la friction, la peau ne glisse pas, donc on utilise très peu d’huile. L’effleurage glisse à la surface."
+        },
+        {
+          "id": "m42-q6-2",
+          "prompt": "Où ne faut-il PAS utiliser la percussion ?",
+          "options": [
+            "Sur les cuisses",
+            "Sur les fesses",
+            "Sur les mollets d’un coureur en bonne santé",
+            "Sur les reins"
+          ],
+          "explanation": "La partie basse de chaque rein n’a pas de côte devant elle. Les zones charnues, comme les cuisses et les fesses, sont les lieux habituels."
+        },
+        {
+          "id": "m42-q6-3",
+          "prompt": "Comment augmenter la pression ?",
+          "options": [
+            "Pencher lentement le poids de votre corps",
+            "Serrer plus fort",
+            "Aller plus vite",
+            "Pousser avec les pouces seulement"
+          ],
+          "explanation": "Pencher est régulier et plus doux pour vos mains. Serrer pince, et la vitesse donne seulement une impression de précipitation."
+        },
+        {
+          "id": "m42-q6-4",
+          "prompt": "Vous demandez une note, et le client répond « 9, mais ça va » en retenant sa respiration. Que faites-vous ?",
+          "options": [
+            "Vous continuez, puisqu’il a accepté",
+            "Vous allez jusqu’à 10",
+            "Vous allégez",
+            "Vous arrêtez de lui parler"
+          ],
+          "explanation": "Une respiration retenue montre qu’il se protège. Les muscles se crispent face à la douleur, donc alléger marche en général mieux."
+        }
+      ]
+    }
+  ]
+}

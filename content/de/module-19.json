@@ -1,0 +1,361 @@
+{
+  "lessons": [
+    {
+      "id": "m19-l1-strokes",
+      "title": "Die fünf klassischen Griffe",
+      "sections": [
+        {
+          "id": "m19-l1-glide-knead",
+          "heading": "Effleurage und Petrissage",
+          "paragraphs": [
+            "Die **klassische (schwedische) Massage** nutzt fünf Hauptgriffe: **Effleurage**, **Petrissage**, **Friktion**, **Tapotement** und **Vibration**.",
+            "Effleurage ist ein gleitender Streichgriff über die Haut, meist zum Herzen hin. Er versucht nicht, den Muskel darunter zu bewegen. Es ist der Griff, den du am häufigsten verwendest, besonders zum Beginn und Ende einer Sitzung. Du kannst die flache Hand, eine weiche Faust oder die Fingerrücken benutzen.",
+            "Petrissage ist Kneten: Du drückst, hebst an und lässt das weiche Gewebe wieder los. Zu den Varianten gehören Drücken, Anheben, Rollen und Auswringen. Nutze ihn, wenn du eine tiefere Wirkung als mit Effleurage willst."
+          ],
+          "picture": "Effleurage: eine Tischdecke mit flachen Händen glatt streichen. Petrissage: einen großen Klumpen Brotteig kneten, drücken, anheben und rollen.",
+          "memoryAid": {
+            "title": "Effleurage gleitet, Petrissage knetet",
+            "text": "Die Namen sind französisch. Effleurer heißt streifen, leicht über etwas gleiten. Pétrir heißt kneten, also ist Petrissage der Teig-Griff."
+          },
+          "onTheCouch": "Beginne eine Massage vor einem Wettkampf oder zur Erholung mit langen Effleurage-Zügen am Bein hinauf zum Herzen, um die Region zu wärmen und die Klientin zu entspannen. Geh dann zur Petrissage an Wade und Oberschenkelvorderseite über.",
+          "simpler": "Effleurage ist ein glatter, gleitender Streichgriff, meist zum Herzen hin. Petrissage ist Kneten: Drücken, Anheben und Loslassen des Muskels."
+        },
+        {
+          "id": "m19-l1-rub-tap-shake",
+          "heading": "Friktion, Tapotement und Vibration",
+          "paragraphs": [
+            "Friktion ist eine kleine, feste Reibebewegung, oft kreisend oder quer zur Faserrichtung des Gewebes, die auf tiefere Strukturen zielt. Vermeide sie bei frischen oder entzündeten Verletzungen.",
+            "Tapotement ist rhythmische Klopfung: Hacken, Klatschen, Schlagen oder Trommeln, oft mit schnell wechselnden Händen.",
+            "Vibration ist ein schnelles Schütteln oder Zittern eines Körperteils, das nur kurz angewendet wird."
+          ],
+          "picture": "Friktion: ein hartnäckiger Fleck auf einem Hemd mit dem Daumen reiben. Tapotement: ein Trommler, der einen schnellen Takt klopft. Vibration: ein Wackelpudding auf einem Teller.",
+          "memoryAid": {
+            "title": "Eine Pause Fördert Tiefe Vitalität",
+            "text": "Die fünf Griffe in Reihenfolge: Effleurage, Petrissage, Friktion, Tapotement, Vibration. Eine Pause Fördert Tiefe Vitalität."
+          },
+          "onTheCouch": "Zügiges Tapotement und schnelles Effleurage passen zur Massage vor einem Wettkampf, wenn die Athletin wach und lebendig wirken soll. Friktion setzt du auf eine bestimmte Stelle und nie über eine frische, heiße, geschwollene Verletzung.",
+          "simpler": "Friktion ist kleines, festes Reiben an einer Stelle. Tapotement ist rhythmisches Klopfen oder Hacken. Vibration ist schnelles Schütteln. Verwende Friktion nicht bei einer frischen, entzündeten Verletzung."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m19-q1-1",
+          "prompt": "Welcher Griff ist eine gleitende Bewegung über die Haut, meist zum Herzen hin?",
+          "options": [
+            "Petrissage",
+            "Effleurage",
+            "Tapotement",
+            "Friktion"
+          ],
+          "answer": 1,
+          "explanation": "Effleurage gleitet (effleurer, streifen). Petrissage knetet, Tapotement klopft, und Friktion ist kleines festes Reiben an einer Stelle."
+        },
+        {
+          "id": "m19-q1-2",
+          "prompt": "Welcher Griff gleicht dem Kneten von Brotteig?",
+          "options": [
+            "Effleurage",
+            "Vibration",
+            "Petrissage",
+            "Tapotement"
+          ],
+          "answer": 2,
+          "explanation": "Petrissage (pétrir, kneten): drücken, anheben und loslassen. Effleurage ist die verlockende Antwort, weil er auch ein Hauptgriff ist, aber er gleitet über die Oberfläche. Vibration schüttelt, und Tapotement klopft."
+        },
+        {
+          "id": "m19-q1-3",
+          "prompt": "Hacken und Klatschen sind Arten welches Griffs?",
+          "options": [
+            "Tapotement",
+            "Petrissage",
+            "Effleurage",
+            "Friktion"
+          ],
+          "answer": 0,
+          "explanation": "Tapotement ist Klopfung, der Trommler-Griff. Petrissage umfasst Auswringen und Rollen, aber kein Hacken. Effleurage gleitet, und Friktion reibt."
+        },
+        {
+          "id": "m19-q1-4",
+          "prompt": "Wo solltest du Friktion vermeiden?",
+          "options": [
+            "An einer gesunden, aufgewärmten Wade",
+            "Bei einer frischen oder entzündeten Verletzung",
+            "Am Rücken",
+            "Überall nach Effleurage"
+          ],
+          "answer": 1,
+          "explanation": "Vermeide Friktion bei frischen oder entzündeten Verletzungen, wie du es mit PEACE in Modul 16 gelernt hast. Eine gesunde Wade oder ein gesunder Rücken verträgt Friktion, und auf Effleurage zu folgen ist die normale Reihenfolge, kein Grund, sie zu meiden."
+        }
+      ]
+    },
+    {
+      "id": "m19-l2-effects",
+      "title": "Was Massage im Körper bewirkt",
+      "sections": [
+        {
+          "id": "m19-l2-four-ways",
+          "heading": "Vier mögliche Wirkungsweisen der Massage",
+          "paragraphs": [
+            "Eine bekannte Übersicht von Weerapong, Hume und Kolt ordnete die vorgeschlagenen Wirkungen der Massage in vier Gruppen.",
+            "**Biomechanisch**: Druck kann den Muskel nachgiebiger machen (weniger steif), was den **Bewegungsumfang** vergrößert.",
+            "**Physiologisch**: Druck kann die Durchblutung erhöhen, und Reibung kann den Muskel erwärmen.",
+            "**Neurologisch**: Je nach Technik kann Massage die Nerven des Muskels stärker oder schwächer erregbar machen.",
+            "**Psychologisch**: weniger Angst und bessere Stimmung, was die Entspannung fördert.",
+            "Die Autorinnen und Autoren waren ehrlich: Viele dieser Mechanismen sind vorgeschlagen, aber nicht bewiesen, und es gibt wenige wissenschaftliche Daten darüber, dass Massage die Leistung verbessert."
+          ],
+          "picture": "Vier Türen führen in denselben Massageraum, beschriftet mit Körper, Blut, Gehirn und Stimmung. Manche Türen haben ein Schild „bewiesen“, andere sagen „wir denken, dass“.",
+          "memoryAid": {
+            "title": "Körper, Blut, Gehirn, Stimmung",
+            "text": "Biomechanisch (Gewebe des Körpers), physiologisch (Blut und Wärme), neurologisch (Gehirn und Nerven), psychologisch (Stimmung). Vier Türen, nicht alle vollständig bewiesen."
+          },
+          "onTheCouch": "Wenn eine Klientin fragt, wie Massage hilft, kannst du sagen: Sie kann Steifheit lindern, beim Entspannen helfen, die Stimmung heben und Muskelkater verringern, ohne Dinge zu versprechen, die die Belege nicht zeigen.",
+          "simpler": "Massage kann auf vier Wegen wirken: auf das Gewebe (weniger Steifheit), auf Durchblutung und Wärme, auf die Nerven und auf die Stimmung. Viele davon werden noch erforscht."
+        },
+        {
+          "id": "m19-l2-soreness",
+          "heading": "Wo die Belege am stärksten sind: Muskelkater",
+          "paragraphs": [
+            "Die beste Stütze für Sportmassage gibt es beim Muskelkater. Die Übersicht von Guo aus Modul 17 fand: Massage nach hartem Training war mit weniger Muskelkater nach 24, 48 und 72 Stunden verbunden.",
+            "Dieselbe Übersicht fand nach Massage auch eine bessere Muskelkraft. Die ältere Übersicht von Weerapong hatte weniger Muskelkater, aber keine Wirkung auf die verlorene Muskelfunktion gefunden. Die Forschung ist also noch im Fluss.",
+            "Auch die psychische Seite zählt. Eine Klientin, die sich entspannt und gut umsorgt fühlt, ist besser für die Erholung aufgestellt."
+          ],
+          "picture": "Ein Läufer am Tag nach einem Marathon, der auf der Treppe stöhnt. Auf der anderen Seite ein Läufer, der massiert wurde, immer noch steif, aber etwas bequemer die Treppe hinunterkommt.",
+          "memoryAid": {
+            "title": "Muskelkater? Massage punktet",
+            "text": "Die stärksten Belege für Sportmassage gibt es für Muskelkater nach hartem Training. Dort schneidet sie am besten ab."
+          },
+          "onTheCouch": "Eine Erholungsmassage am Tag nach einem Rennen ist ein guter Einsatz deiner Fähigkeiten. Halte den Druck auf schmerzenden Muskeln angenehm: Du lässt den Muskelkater nachlassen, du zerbrichst nichts.",
+          "simpler": "Die besten Belege für Sportmassage besagen, dass sie Muskelkater nach hartem Training verringert. Die Wirkung auf die Leistung ist weniger sicher."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m19-q2-1",
+          "prompt": "Welche Wirkungsgruppe umfasst weniger Angst und eine bessere Stimmung?",
+          "options": [
+            "Biomechanisch",
+            "Physiologisch",
+            "Neurologisch",
+            "Psychologisch"
+          ],
+          "answer": 3,
+          "explanation": "Psychologisch: die Stimmungstür. Biomechanisch betrifft die Gewebesteifheit, physiologisch Durchblutung und Wärme, und neurologisch die Erregbarkeit der Nerven."
+        },
+        {
+          "id": "m19-q2-2",
+          "prompt": "Wie gut belegt sind laut Weerapong und Kolleginnen und Kollegen die Mechanismen der Massage?",
+          "options": [
+            "Vollständig bewiesen",
+            "Viele sind vorgeschlagen, mit wenigen Daten zur Leistung",
+            "Vollständig widerlegt",
+            "Nur am Nacken bewiesen"
+          ],
+          "answer": 1,
+          "explanation": "Viele sind vorgeschlagen statt bewiesen, und es gibt wenige Daten zur Leistung. „Vollständig bewiesen“ übertreibt, „widerlegt“ untertreibt. Nichts in der Übersicht beschränkt sich auf den Nacken."
+        },
+        {
+          "id": "m19-q2-3",
+          "prompt": "Wo sind die Belege für Sportmassage am stärksten?",
+          "options": [
+            "Athletinnen schneller laufen lassen",
+            "Muskelkater nach hartem Training verringern",
+            "Tendinopathie heilen",
+            "Milchsäure entfernen"
+          ],
+          "answer": 1,
+          "explanation": "Muskelkater? Massage punktet. Schnelleres Laufen ist kaum belegt, Tendinopathie braucht Belastungsmanagement, und Milchsäure ist Thema der nächsten Lektion als Mythos."
+        },
+        {
+          "id": "m19-q2-4",
+          "prompt": "Welche vorgeschlagene biomechanische Wirkung hat Massage?",
+          "options": [
+            "Bessere Stimmung",
+            "Weniger Muskelsteifheit und mehr Bewegungsumfang",
+            "Höhere Nervenerregbarkeit",
+            "Weniger Angst"
+          ],
+          "answer": 1,
+          "explanation": "Biomechanisch ist die Gewebetür: nachgiebigerer Muskel, weniger Steifheit, mehr Bewegungsumfang. Stimmung und Angst sind psychologisch, und Nervenerregbarkeit ist neurologisch."
+        }
+      ]
+    },
+    {
+      "id": "m19-l3-myths",
+      "title": "Massagemythen und ehrliche Aussagen",
+      "sections": [
+        {
+          "id": "m19-l3-lactic",
+          "heading": "Mythos: Massage spült Milchsäure aus",
+          "paragraphs": [
+            "Viele Menschen glauben, Massage beschleunige den Blutfluss und spüle **Milchsäure** aus müden Muskeln.",
+            "Wiltshire und Kolleginnen und Kollegen prüften das 2010. Zwölf Personen führten harte Handgrip-Übungen durch und erholten sich dann durch Ruhe, leichte Bewegung oder Massage (Effleurage und Petrissage). Der Blutfluss im Unterarm war bei passiver Ruhe am höchsten und bei Massage am niedrigsten, und Massage verlangsamte den Abbau von **Laktat**.",
+            "Es war eine kleine Studie am Unterarm, und sie maß Blutfluss und Laktat, nicht, wie sich die Menschen fühlten oder wie sie abschnitten. Aber es ist ein guter Grund, Klientinnen nicht zu versprechen, Massage „spüle Milchsäure aus“."
+          ],
+          "picture": "Eine Masseurin mit einem Saugnapf versucht, Milchsäure aus einem Bein zu spülen, während eine Wissenschaftlerin mit Klemmbrett den Kopf schüttelt.",
+          "memoryAid": {
+            "title": "Massage spült nicht",
+            "text": "In der Wiltshire-Studie senkte Massage den Blutfluss im Unterarm und verlangsamte den Laktatabbau. Denk an Modul 17: Laktat hat sowieso ein Alibi für DOMS."
+          },
+          "onTheCouch": "Wenn eine Klientin sagt „spül meine Milchsäure aus“, erkläre freundlich, dass Laktat von allein abgebaut wird und Massage stattdessen bei Muskelkater und zur Entspannung hilft.",
+          "simpler": "Massage spült keine Milchsäure aus. Eine Studie fand, dass sie den Laktatabbau im Vergleich zur Ruhe sogar verlangsamte. Laktat wird ohnehin von allein abgebaut."
+        },
+        {
+          "id": "m19-l3-friction",
+          "heading": "Tiefe Friktion: beliebt, aber nicht belegt",
+          "paragraphs": [
+            "Die **tiefe Friktionsmassage**, durch James Cyriax (Modul 18) bekannt geworden, wird an Sehnen und Bändern angewendet. Die Idee ist, das Gewebe beweglich zu halten und zu verhindern, dass Narbengewebe dort festklebt, wo es nicht soll.",
+            "Eine systematische Übersicht zur tiefen Friktion bei Tendinopathie fand einen gewissen Nutzen zusammen mit anderen Behandlungen, aber niemand hat gezeigt, dass Friktion allein wirkt. Die Studien waren zu unterschiedlich, um sie zu kombinieren, und Therapeutinnen und Therapeuten wenden sie nicht alle gleich an.",
+            "Das heißt nicht, dass man sie nie verwenden sollte. Es heißt, ehrlich zu sein, dass die Belege begrenzt sind, und sie als einen Teil eines Plans neben Belastungsübungen zu nutzen."
+          ],
+          "picture": "Eine glänzende Flasche mit der Aufschrift „Tiefe Friktion: wirkt Wunder!“, und darunter in kleiner Schrift: „allein nicht bewiesen“.",
+          "memoryAid": {
+            "title": "Beliebt ist nicht bewiesen",
+            "text": "Viele Therapeutinnen und Therapeuten nutzen tiefe Friktion, aber Beliebtheit ist kein Beleg. Prüfe das Etikett, bevor du eine Aussage machst."
+          },
+          "onTheCouch": "Wenn du Friktion bei einem alten Tennisellenbogen einsetzt, sag der Klientin, dass sie als Teil ihres Plans helfen kann, zusammen mit den Belastungsübungen ihrer Physiotherapeutin, statt zu versprechen, dass sie es heilt.",
+          "simpler": "Tiefe Friktion wird bei Sehnen und Bändern häufig angewendet, aber niemand hat gezeigt, dass sie allein wirkt. Nutze sie ehrlich, als einen Teil eines Plans."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m19-q3-1",
+          "prompt": "Was fanden Wiltshire und Kolleginnen und Kollegen nach harter Übung bei Massage?",
+          "options": [
+            "Sie verdoppelte den Blutfluss",
+            "Sie senkte den Blutfluss im Unterarm und verlangsamte den Laktatabbau im Vergleich zur Ruhe",
+            "Sie hatte gar keine Wirkung",
+            "Sie entfernte das gesamte Laktat innerhalb einer Minute"
+          ],
+          "answer": 1,
+          "explanation": "Massage spült nicht: Blutfluss und Laktatabbau waren bei Massage niedriger als bei passiver Ruhe. Den Blutfluss zu verdoppeln ist der Mythos, den sie prüften, und „keine Wirkung“ übersieht, dass der Abbau tatsächlich langsamer wurde."
+        },
+        {
+          "id": "m19-q3-2",
+          "prompt": "Eine Klientin bittet dich, „die Milchsäure auszuspülen“. Was ist die ehrlichste Antwort?",
+          "options": [
+            "„Ja, genau das macht Massage“",
+            "„Laktat wird von allein abgebaut. Massage kann bei Muskelkater und zur Entspannung helfen“",
+            "„Milchsäure verursacht alle Muskelschmerzen“",
+            "„Du brauchst stattdessen ein Sportgetränk“"
+          ],
+          "answer": 1,
+          "explanation": "Sei ehrlich: Laktat wird von allein abgebaut, und die echten Stärken der Massage liegen bei Muskelkater und Entspannung. Zuzustimmen wiederholt den Mythos, Milchsäure verursacht keinen DOMS, und ein Sportgetränk ist nicht die Antwort."
+        },
+        {
+          "id": "m19-q3-3",
+          "prompt": "Was sagte eine systematische Übersicht über tiefe Friktionsmassage bei Tendinopathie?",
+          "options": [
+            "Starke Belege, dass sie wirkt",
+            "Ein gewisser Nutzen zusammen mit anderen Behandlungen, aber nicht als allein wirksam belegt",
+            "Sie ist gefährlich und verboten",
+            "Sie wirkt besser als Übung"
+          ],
+          "answer": 1,
+          "explanation": "Beliebt ist nicht bewiesen: Es gab einen gewissen Nutzen neben anderen Behandlungen, aber Friktion wurde nicht als allein wirksam gezeigt. Das sind keine starken Belege, sie ist nicht verboten, und die Übersicht zeigte nicht, dass sie Übung übertrifft."
+        },
+        {
+          "id": "m19-q3-4",
+          "prompt": "Was war eine Einschränkung der Wiltshire-Studie?",
+          "options": [
+            "Sie hatte Tausende Teilnehmende",
+            "Sie war eine kleine Unterarmstudie, die Blutfluss und Laktat maß, nicht, wie sich Menschen fühlten oder abschnitten",
+            "Sie verwendete keine Massage",
+            "Sie wurde an Pferden durchgeführt"
+          ],
+          "answer": 1,
+          "explanation": "Zwölf Personen, Handgrip-Übung am Unterarm, und gemessen wurden Blutfluss und Laktat. Massage wurde durchaus verwendet (Effleurage und Petrissage), an Menschen, nicht an Pferden."
+        }
+      ]
+    },
+    {
+      "id": "m19-l4-advanced",
+      "title": "Fortgeschrittene Techniken",
+      "sections": [
+        {
+          "id": "m19-l4-str-mfr",
+          "heading": "Soft Tissue Release und myofasziale Entspannung",
+          "paragraphs": [
+            "**Soft Tissue Release (STR)** zielt auf einen verspannten Teil eines Muskels. Dehnst du einen ganzen Muskel, übernehmen die dehnbareren Teile den Großteil der Dehnung, und die verspannte Stelle verändert sich kaum.",
+            "Deshalb **sperrst** du einen Teil des Muskels: Du drückst ihn mit den Daumen, den Fingern, dem Oberkörper oder einem Massagewerkzeug gegen die Strukturen darunter. Die Sperre wirkt wie ein **falscher Ansatzpunkt**, sodass nur das Gewebe zwischen deiner Sperre und dem Muskelende gedehnt wird.",
+            "Dann bewegt sich das Gelenk, um dieses Gewebe in Spannung zu bringen. Bei passivem STR bewegst du den Körper der Klientin. Bei aktivem STR macht die Klientin die Bewegung selbst.",
+            "**Myofasziale Entspannung (MFR)** ist langsamer und sanfter: eine Dehnung mit geringer Last und langer Dauer für den Muskel und seine Faszie (Modul 10). Eine Übersicht von 2015 zu Studien fand die Qualität und die Ergebnisse uneinheitlich, auch wenn neuere Studien ermutigend aussahen."
+          ],
+          "picture": "STR: einen langen Gummiband mit dem Daumen auf den Tisch drücken und dann das eine Ende ziehen. Nur das Stück hinter dem Daumen dehnt sich. MFR: Frischhaltefolie langsam von einer Schüssel lösen, damit sie nicht reißt.",
+          "memoryAid": {
+            "title": "Sperren, dann dehnen",
+            "text": "STR ist wie eine Gitarristin, die eine Saite auf einen Bund drückt, sodass nur diese kurze Länge klingt. Sperren, dann dehnen. MFR ist die langsame: geringe Last, lange Zeit."
+          },
+          "onTheCouch": "Bei einer verspannten unteren Wadenpartie sperre den Schollenmuskel weiter unten am Bein und bring dann den Fuß der Klientin Richtung Schienbein. Verschiebe die Sperre weiter nach unten und wiederhole, um den ganzen Muskel entlang zu arbeiten.",
+          "simpler": "STR: einen Teil des Muskels drücken und halten, dann dehnen, sodass nur das Stück hinter der Sperre gedehnt wird. MFR: eine sanfte, langsame, lange Dehnung von Muskel und Faszie. Die Belege für MFR sind uneinheitlich."
+        },
+        {
+          "id": "m19-l4-met-pnf",
+          "heading": "Muskelenergietechnik und PNF: die Klientin hilft mit",
+          "paragraphs": [
+            "Manche Techniken nutzen die eigenen Muskeln der Klientin. Bei der **Muskelenergietechnik (MET)**, die aus der Osteopathie stammt, spannt die Klientin einen Muskel gegen deinen Widerstand an. Danach hilfst du, ihn zu dehnen und zu entspannen.",
+            "Es gibt zwei Hauptformen. Bei der **postisometrischen Relaxation** drückt der verspannte Muskel selbst gegen dich, ohne sich zu bewegen. Bei der **reziproken Hemmung** arbeitet der gegenüberliegende Muskel (der Antagonist), was hilft, den verspannten zu entspannen.",
+            "**PNF-Dehnung** (propriozeptive neuromuskuläre Fazilitation) funktioniert ähnlich. Bei **Kontraktion-Entspannung** bringst du den Muskel in Dehnung, die Klientin drückt gegen die Dehnung, ohne sich zu bewegen, und entspannt dann, während du ihn ein kleines Stück weiter dehnst. **Kontraktion-Entspannung-Antagonist-Kontraktion** fügt am Ende einen Druck mit dem gegenüberliegenden Muskel hinzu.",
+            "Sei ehrlich, was die Wissenschaft angeht. Ein Cochrane-Review fand keine überzeugenden Belege, dass MET allein bei unspezifischen Kreuzschmerzen wirkt. Ein Review zu PNF fand, dass sie den Bewegungsumfang verbessert, aber warum, ist noch nicht bewiesen. Direkt vor dem Training durchgeführt, kann PNF die Muskelleistung senken, deshalb passt sie besser nach dem Training als vor einem Wettkampf."
+          ],
+          "picture": "Ein sanftes Tauziehen: Die Klientin zieht ein paar Sekunden, lässt los, und das Seil (ihr Muskel) gibt dir ein kleines Stück mehr Spiel.",
+          "memoryAid": {
+            "title": "MET: Klientin spannt an, dann dehnst du. PNF: Drücken, Entspannen, Weiterdehnen",
+            "text": "Bei MET macht die Klientin den Einsatz (Effort), dann dehnst du. Bei PNF drückt sie (Push), der Muskel entspannt (Nap) und du dehnst weiter (Further)."
+          },
+          "onTheCouch": "Nach einem Spiel hebe das gestreckte Bein der Klientin, bis sie eine Dehnung im Beinbeuger spürt. Bitte sie, die Ferse für ein paar Sekunden sanft in deine Schulter zu drücken, dann zu entspannen und auszuatmen, während du das Bein ein Stück höher bringst.",
+          "simpler": "MET und PNF bitten beide die Klientin, gegen dich zu drücken, dann zu entspannen, damit du etwas weiter dehnen kannst. Es gibt wenig Belege, dass MET allein wirkt, und PNF direkt vor dem Training kann die Leistung senken."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m19-q4-1",
+          "prompt": "Was bewirkt deine Sperre bei Soft Tissue Release?",
+          "options": [
+            "Sie erzeugt einen falschen Ansatzpunkt, sodass nur ein Teil des Muskels gedehnt wird",
+            "Sie dehnt den ganzen Muskel gleichmäßig",
+            "Sie stoppt die Gelenkbewegung völlig",
+            "Sie erwärmt den Muskel wie Effleurage"
+          ],
+          "answer": 0,
+          "explanation": "Sperren, dann dehnen: nur das Gewebe hinter deiner Sperre wird gedehnt. Den ganzen Muskel zu dehnen ist das Problem, das STR löst. Das Gelenk muss sich bewegen, damit die Dehnung entsteht, und Erwärmen ist die Aufgabe von Effleurage."
+        },
+        {
+          "id": "m19-q4-2",
+          "prompt": "Bei der postisometrischen Relaxation: Welcher Muskel drückt gegen dich?",
+          "options": [
+            "Der verspannte Muskel selbst",
+            "Der gegenüberliegende Muskel (der Antagonist)",
+            "Kein Muskel: die Klientin bleibt völlig entspannt",
+            "Ein Muskel auf der anderen Körperseite"
+          ],
+          "answer": 0,
+          "explanation": "Bei der postisometrischen Relaxation spannt sich der verspannte Muskel an, ohne sich zu bewegen. Der Antagonist ist verlockend, aber das ist die reziproke Hemmung. MET nutzt immer den eigenen Einsatz der Klientin, ist also nicht völlig passiv."
+        },
+        {
+          "id": "m19-q4-3",
+          "prompt": "Welche Technik nutzt eine Dehnung mit geringer Last und langer Dauer für Muskel und Faszie?",
+          "options": [
+            "Soft Tissue Release",
+            "Myofasziale Entspannung",
+            "Kontraktion-Entspannung",
+            "Tapotement"
+          ],
+          "answer": 1,
+          "explanation": "MFR ist die langsame: geringe Last, lange Zeit. STR ist verlockend, weil sie ebenfalls dehnt, aber sie nutzt eine Sperre. Kontraktion-Entspannung nutzt einen Druck der Klientin, und Tapotement ist schnelles Klopfen."
+        },
+        {
+          "id": "m19-q4-4",
+          "prompt": "Ein Sprinter bittet um PNF-Dehnung direkt vor dem Rennen. Warum könntest du stattdessen nach dem Training vorschlagen?",
+          "options": [
+            "PNF spült das Laktat aus, das er fürs Rennen braucht",
+            "PNF wirkt nur bei kalten Muskeln",
+            "PNF direkt vor dem Training kann die Muskelleistung senken",
+            "PNF muss immer auf tiefe Friktion folgen"
+          ],
+          "answer": 2,
+          "explanation": "Eine Übersicht fand, dass PNF vor dem Training die Muskelleistung senkte, nach dem Training nicht. Massage und Dehnen spülen kein Laktat (Lektion 19.3), und PNF braucht weder kalte Muskeln noch vorherige Friktion."
+        }
+      ]
+    }
+  ]
+}

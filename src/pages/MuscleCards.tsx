@@ -1,3 +1,4 @@
+import { useT } from '../i18n';
 import { useState, type FormEvent } from 'react';
 import CardFigure from '../anatomy/CardFigure';
 import { KIND_LABEL, allMuscleCards, mixSession, type MuscleCard } from '../anatomy/cards';
@@ -16,6 +17,7 @@ export function pickSession(cards: MuscleCard[], saved: ReturnType<typeof readLe
 }
 
 function Item({ card }: { card: MuscleCard }) {
+  const t = useT();
   const [choice, setChoice] = useState<number | undefined>(undefined);
   const [checked, setChecked] = useState<boolean | null>(null);
 
@@ -39,7 +41,7 @@ function Item({ card }: { card: MuscleCard }) {
           {card.highlight && (
             <>
               <CardFigure regions={REGIONS} highlight={card.highlight} />
-              <p className="kit-hint">The striped shape is {REGIONS[card.muscleKey]}</p>
+              <p className="kit-hint">{t('The striped shape is')} {REGIONS[card.muscleKey]}</p>
             </>
           )}
           <fieldset>
@@ -52,18 +54,18 @@ function Item({ card }: { card: MuscleCard }) {
               </label>
             ))}
           </fieldset>
-          {checked === null && <button type="submit" className="vote-btn">Check this answer</button>}
+          {checked === null && <button type="submit" className="vote-btn">{t('Check this answer')}</button>}
         </form>
       )}
       {checked !== null && (
         <div role="status">
           <p><span aria-hidden="true">{checked ? '✓ ' : '✗ '}</span>
-            <strong>{checked ? 'Right' : 'Wrong'}.</strong> The right answer is: {card.options[card.answer]}</p>
+            <strong>{checked ? t('Right') : t('Wrong')}.</strong> {t('The right answer is:')} {card.options[card.answer]}</p>
           <p>{card.explanation}</p>
-          <p className="sources">Sources: {card.sources.map((s) => (
-            <a key={s.url} href={s.url} target="_blank" rel="noopener">{s.title}<span className="kit-sr-only"> (opens in a new tab)</span></a>
+          <p className="sources">{t('Sources:')} {card.sources.map((s) => (
+            <a key={s.url} href={s.url} target="_blank" rel="noopener">{s.title}<span className="kit-sr-only"> {t('(opens in a new tab)')}</span></a>
           ))}</p>
-          <p className="kit-hint">{checked ? 'This card will come back later to check it stuck.' : 'This card will come back soon.'}</p>
+          <p className="kit-hint">{checked ? t('This card will come back later to check it stuck.') : t('This card will come back soon.')}</p>
         </div>
       )}
     </li>
@@ -71,18 +73,19 @@ function Item({ card }: { card: MuscleCard }) {
 }
 
 export default function MuscleCards() {
+  const t = useT();
   // Fixed when the page opens, so an answered card stays on screen until the learner leaves.
   const [session] = useState(() => pickSession(allMuscleCards(), readLearning().cards, Date.now()));
   return (
     <>
-      <h1>Muscle cards</h1>
-      <p className="lead">Short cards on the muscles in the body map. A short set at a time, with missed cards coming back sooner.</p>
+      <h1>{t('Muscle cards')}</h1>
+      <p className="lead">{t('Short cards on the muscles in the body map. A short set at a time, with missed cards coming back sooner.')}</p>
       {session.length === 0 ? (
-        <p className="kit-card">Nothing due right now. You can carry on with the next lesson.</p>
+        <p className="kit-card">{t('Nothing due right now. You can carry on with the next lesson.')}</p>
       ) : (
         <ol className="review-list">{session.map((c) => <Item key={c.id} card={c} />)}</ol>
       )}
-      <p><a href="/mnemonics">Memory aids</a> · <a href="/lessons">Back to lessons</a></p>
+      <p><a href="/mnemonics">{t('Memory aids')}</a> · <a href="/lessons">{t('Back to lessons')}</a></p>
     </>
   );
 }

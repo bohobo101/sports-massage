@@ -1,0 +1,156 @@
+{"lessons": [
+{"id": "m37-l1-hormones", "title": "Hormonas y estrés",
+"sections": [
+{"id": "m37-l1-glands", "heading": "Los mensajeros lentos del cuerpo",
+"paragraphs": [
+"El sistema nervioso envía mensajes rápidos por cables. El **sistema endocrino** envía otros más lentos por la sangre. Los mensajes son sustancias químicas llamadas **hormonas**, fabricadas por glándulas.",
+"Glándulas que conviene saber: la **hipófisis** y la **pineal** en la cabeza, la **tiroides** y las **paratiroides** en el cuello, las **glándulas suprarrenales** encima de los riñones, el **páncreas** y los ovarios o los testículos.",
+"Junto con el sistema nervioso, las hormonas mantienen estable el interior del cuerpo. Este equilibrio es la **homeostasis**."
+],
+"picture": "El sistema nervioso es una llamada de teléfono. El sistema endocrino es una carta por correo: más lenta y llega a muchas direcciones.",
+"memoryAid": {"title": "Los nervios llaman, las hormonas mandan carta", "text": "Rápido y exacto, o lento y amplio."},
+"onTheCouch": "Pregunta en la consulta por trastornos hormonales como la diabetes o las enfermedades de la tiroides, y anota los medicamentos.",
+"simpler": "Las glándulas vierten en la sangre sustancias llamadas hormonas. Viajan por el cuerpo y le dicen qué hacer. Son más lentas que los nervios."},
+{"id": "m37-l1-stress-hormones", "heading": "Estrés corto, estrés largo",
+"paragraphs": [
+"En el estrés corto, los nervios indican a las glándulas suprarrenales que liberen **adrenalina** y **noradrenalina**. El cuerpo se prepara para luchar o correr y luego se calma.",
+"Si el estrés continúa, las suprarrenales liberan **cortisol**. A lo largo de mucho tiempo, las personas pueden sentirse agotadas y bajas de ánimo, y su respuesta inmunitaria puede disminuir.",
+"El NHS incluye entre las señales de estrés la tensión o el dolor muscular, los dolores de cabeza, los problemas de estómago y dormir mal. Por eso las personas estresadas suelen reservar un masaje."
+],
+"picture": "La adrenalina es la pistola de salida de una carrera. El cortisol es la alarma de un coche que nadie ha apagado.",
+"memoryAid": {"title": "Adrenalina para la alarma, cortisol para la campaña", "text": "Una es rápida, el otro sigue y sigue."},
+"onTheCouch": "Un tratamiento lento y tranquilo da a un cliente estresado tiempo para calmarse. Si el estrés afecta a su vida diaria, sugiere además que acuda a su médico de cabecera o al NHS.",
+"simpler": "Un susto te da adrenalina. Semanas de preocupación te dan cortisol. El estrés largo puede causar músculos tensos y mal sueño."}
+],
+"questions": [
+{"id": "m37-q1-1", "prompt": "¿Cómo viajan las hormonas hasta las partes del cuerpo sobre las que actúan?", "options": ["Por los nervios", "Por la sangre", "Por los tendones", "Por la piel"], "explanation": "Las glándulas liberan hormonas en el líquido que las rodea y la sangre las transporta. Los nervios usan señales eléctricas, que son más rápidas."},
+{"id": "m37-q1-2", "prompt": "¿Qué hormona se relaciona sobre todo con el estrés duradero?", "options": ["Adrenalina", "Oxitocina", "Insulina", "Cortisol"], "explanation": "El cortisol de la corteza suprarrenal impulsa la respuesta larga. La adrenalina es la opción tentadora, pero pertenece a la alarma corta."},
+{"id": "m37-q1-3", "prompt": "¿Dónde están las glándulas suprarrenales?", "options": ["Encima de los riñones", "En el cuello", "Detrás de los ojos", "Junto a la vejiga"], "explanation": "El nombre ayuda: supra significa encima y renal, del riñón. La tiroides y las paratiroides están en el cuello."},
+{"id": "m37-q1-4", "prompt": "Un cliente dice que el estrés le impide dormir desde hace meses y que su trabajo se resiente. ¿Cuál es la mejor respuesta?", "options": ["Decirle que el masaje cura el estrés", "Decirle que todo son hormonas y que nada ayuda", "Ofrecerle un masaje para relajarse y sugerirle que además vea a su médico de cabecera", "Negarte a tratarle"], "explanation": "El masaje puede ayudar a alguien a relajarse, pero no es una cura. Cuando el estrés afecta a la vida diaria, el NHS aconseja buscar apoyo, así que haz las dos cosas."}
+]},
+{"id": "m37-l2-digestion", "title": "La digestión y la barriga",
+"sections": [
+{"id": "m37-l2-tube", "heading": "Un tubo largo",
+"paragraphs": [
+"El **tubo digestivo** va de la boca al ano: boca, garganta, esófago, estómago, intestino delgado, intestino grueso.",
+"Unos ayudantes llamados **órganos accesorios** añaden jugos o trocean la comida. Incluyen los dientes, la lengua, las glándulas salivales, el hígado, la vesícula biliar y el páncreas.",
+"El músculo de la pared aprieta en ondas para empujar la comida. Esto es el **peristaltismo**. Tú empiezas el trago a propósito y, después, funciona solo."
+],
+"picture": "Apretar un tubo de pasta de dientes, un apretón detrás de otro.",
+"memoryAid": {"title": "El peristaltismo empuja", "text": "Ondas que aprietan empujan la comida hacia delante."},
+"onTheCouch": "No trabajes la barriga justo después de una comida copiosa y pide permiso antes de tocarla. Muchas personas se sienten expuestas ahí.",
+"simpler": "La comida baja por un tubo largo. La pared la empuja apretando en ondas, sin que tengas que pensarlo."},
+{"id": "m37-l2-colon", "heading": "En qué sentido masajear",
+"paragraphs": [
+"El intestino grueso forma un marco alrededor de la barriga. Sube por el lado derecho del cliente (**colon ascendente**), cruza bajo las costillas (**colon transverso**) y baja por el lado izquierdo (**colon descendente**).",
+"Así que los pases sobre la barriga siguen el mismo camino. Mirando al cliente desde arriba, eso es **en el sentido de las agujas del reloj**.",
+"La investigación lo apoya en parte. Un mapa reciente de revisiones de estudios indica que el masaje abdominal mejoró las puntuaciones de estreñimiento y la calidad de vida, aunque las pruebas siguen siendo limitadas.",
+"No masajees la barriga si hay un dolor sin explicación, un bulto, una cirugía reciente o una posible obstrucción."
+],
+"picture": "Un marco de cuadro sin el lado de abajo. Empieza en la esquina inferior derecha del cliente y da la vuelta como un reloj.",
+"memoryAid": {"title": "Sube por la derecha, cruza, baja por la izquierda", "text": "En el sentido de las agujas del reloj, según lo miras."},
+"onTheCouch": "Usa una mano plana, cálida y lenta, y pide al cliente que doble las rodillas sobre un rodillo para que la barriga se ablande.",
+"simpler": "El intestino grueso sube por la derecha, cruza y baja por la izquierda. Acaricia la barriga en el mismo sentido, como las agujas del reloj."}
+],
+"questions": [
+{"id": "m37-q2-1", "prompt": "¿Qué es el peristaltismo?", "options": ["Masticar la comida en la boca", "Ondas de contracción muscular que empujan la comida", "Jugo del hígado", "Las ganas de comer"], "explanation": "El peristaltismo es el apretar y relajar de la pared intestinal. Masticar trocea la comida y el hígado fabrica bilis, pero ninguno mueve la comida por el tubo."},
+{"id": "m37-q2-2", "prompt": "Estás frente a un cliente tumbado boca arriba. ¿En qué sentido deben ir los pases sobre la barriga?", "options": ["En sentido contrario a las agujas del reloj", "Solo rectos hacia las costillas", "Da igual, no cambia nada", "En el sentido de las agujas del reloj"], "explanation": "El colon sube por la derecha del cliente, cruza y baja por la izquierda, lo que tú ves como el sentido de las agujas del reloj. En sentido contrario irías contra ese recorrido."},
+{"id": "m37-q2-3", "prompt": "¿Cuál de estos es un órgano digestivo accesorio?", "options": ["Hígado", "Estómago", "Esófago", "Intestino grueso"], "explanation": "La comida nunca pasa por el hígado. Ayuda desde un lado fabricando bilis. El estómago, el esófago y el intestino grueso forman parte del propio tubo."},
+{"id": "m37-q2-4", "prompt": "Un cliente pide un masaje abdominal y menciona un bulto nuevo y un dolor que nadie ha revisado. ¿Qué haces?", "options": ["Masajear suavemente sobre el bulto", "Usar pases en el sentido del reloj para deshacerlo", "No tocar la barriga y sugerir una visita al médico de cabecera", "Presionar fuerte para averiguar qué es"], "explanation": "Un bulto o un dolor sin explicación necesita primero un médico. El masaje, aunque sea suave, no es una forma de averiguar qué es."}
+]},
+{"id": "m37-l3-kidneys", "title": "Riñones y vejiga",
+"sections": [
+{"id": "m37-l3-filter", "heading": "El filtro del cuerpo",
+"paragraphs": [
+"Los dos **riñones** filtran la sangre y fabrican orina. En reposo reciben alrededor de un cuarto de la sangre que bombea el corazón.",
+"La orina baja por dos tubos, los **uréteres**, hasta la **vejiga**, que la almacena. Sale por la **uretra**.",
+"Se dice que el masaje «elimina toxinas». Tus riñones y tu hígado hacen ese trabajo todo el día. Algunos clientes necesitan ir al baño tras estar tumbados una hora, pero eso no demuestra que estén saliendo toxinas."
+],
+"picture": "Dos filtros de café, dos tuberías, un depósito, un grifo.",
+"memoryAid": {"title": "Uréteres son dos, uretra es una", "text": "Dos URÉTERes salen de DOS riñones. Una sola uretra sale fuera."},
+"onTheCouch": "Ofrece ir al baño antes de empezar. Con la vejiga llena cuesta relajarse, sobre todo boca abajo.",
+"simpler": "Los riñones limpian la sangre y fabrican pis. Baja a la vejiga y luego sale. El masaje no hace esa limpieza."},
+{"id": "m37-l3-protect", "heading": "Dónde están y por qué vas con cuidado",
+"paragraphs": [
+"Los riñones están a cada lado de la columna, en la parte posterior del abdomen, más o menos de T12 a L3. El derecho está un poco más bajo por el hígado. Las costillas bajas cubren solo la parte de arriba.",
+"Así que sé suave en el hueco entre la última costilla y el hueso de la cadera. La percusión fuerte, como aporrear o el hachamiento, no tiene sitio ahí.",
+"Una **infección renal** puede parecer dolor de espalda. Las pistas son dolor en el costado o en la zona lumbar con fiebre, náuseas o cambios al orinar. No masajees. El cliente necesita atención médica pronto."
+],
+"picture": "Dos puños metidos bajo la parte de atrás de las últimas costillas, con la mitad de abajo asomando.",
+"memoryAid": {"title": "Las costillas hacen de techo, pero solo a medias", "text": "La parte de arriba de cada riñón está protegida. La de abajo no."},
+"onTheCouch": "Si un cliente tiene dolor de espalda y además se siente con fiebre o le duele al orinar, para y sugiere una cita médica urgente o contactar con su línea local de consejo sanitario o con su médico.",
+"simpler": "Tus riñones están atrás, bajo las últimas costillas. No golpees ahí. Un dolor de espalda con fiebre puede ser una infección de riñón."}
+],
+"questions": [
+{"id": "m37-q3-1", "prompt": "¿Qué tubos llevan la orina de los riñones a la vejiga?", "options": ["La uretra", "Los uréteres", "Los bronquios", "Los conductos linfáticos"], "explanation": "Hay dos uréteres, uno por cada riñón. La uretra tiene un nombre parecido, pero lleva la orina de la vejiga al exterior."},
+{"id": "m37-q3-2", "prompt": "¿Por qué evitar la percusión fuerte entre la última costilla y el hueso de la cadera?", "options": ["Ahí están los pulmones", "Da demasiado sueño al cliente", "Ahí la piel es más gruesa", "La parte inferior de cada riñón no está cubierta por costillas"], "explanation": "Las costillas 11 y 12 protegen solo la parte de arriba de los riñones. Por debajo hay músculo y grasa, pero no hueso, así que aporrear no es sensato."},
+{"id": "m37-q3-3", "prompt": "Un cliente tiene dolor en un lado de la espalda, fiebre y dolor al orinar. ¿Cuál es el plan más seguro?", "options": ["No masajear y aconsejar atención médica urgente", "Masajear la zona para soltarla", "Usar percusión para despertar los riñones", "Darle cita para mañana y no decir nada"], "explanation": "Son señales de una infección renal, que puede ser grave si no se trata. El dolor muscular no causa fiebre ni dolor al orinar."},
+{"id": "m37-q3-4", "prompt": "Un cliente pregunta si el masaje elimina toxinas. ¿Cuál es la respuesta honesta?", "options": ["Sí, es su función principal", "Sí, si bebes suficiente agua", "Los riñones y el hígado limpian la sangre, y no se ha demostrado que el masaje lo haga por ellos", "Solo el masaje profundo lo hace"], "explanation": "Los riñones filtran la sangre todo el día. La idea de las toxinas es popular pero no tiene respaldo, así que habla de comodidad y relajación, que los clientes sí refieren."}
+]},
+{"id": "m37-l4-reproductive", "title": "Regla, embarazo y pelvis",
+"sections": [
+{"id": "m37-l4-cycle", "heading": "El ciclo mensual",
+"paragraphs": [
+"En el aparato reproductor femenino, dos **ovarios** guardan los óvulos y fabrican hormonas. Las **trompas uterinas** llevan el óvulo al **útero**. El revestimiento del útero se engrosa en cada ciclo y se desprende como regla.",
+"En el aparato masculino, los **testículos** fabrican espermatozoides y testosterona.",
+"El dolor de regla llega como cólicos dolorosos en la barriga, cuando el útero aprieta. Puede extenderse a la espalda y los muslos. El NHS sugiere calor, ejercicio suave y masajear la barriga y la espalda.",
+"Tu cuaderno advierte de que el masaje abdominal puede resultar incómodo en los primeros días de la regla. Así que pregunta primero y deja que el cliente elija."
+],
+"picture": "Un nido que se reconstruye cada mes y se vacía si nadie se instala.",
+"memoryAid": {"title": "El ovario fabrica, la trompa lleva, el útero espera", "text": "Óvulo, viaje, nido."},
+"onTheCouch": "Haz la pregunta a todo el mundo de la misma manera, por ejemplo: «¿Hay algún motivo por el que prefieras que hoy no te toque la barriga?»",
+"simpler": "El revestimiento del útero se forma y se desprende cada mes. El útero aprieta, y eso puede doler. El calor o el masaje pueden ayudar."},
+{"id": "m37-l4-pregnancy", "heading": "Clientes embarazadas",
+"paragraphs": [
+"En el embarazo, los ligamentos se ablandan y se estiran, lo que puede sobrecargar la zona lumbar y la pelvis. El dolor de espalda es muy frecuente, y el NHS incluye el masaje entre las cosas que pueden ayudar.",
+"Aun así, requiere cuidado. Tu cuaderno aconseja una precaución extra en las primeras 16 semanas, no tocar la barriga ni la zona lumbar, y el visto bueno del médico de cabecera si ha habido problemas.",
+"El masaje para el embarazo es una formación aparte. Hasta que la tengas, y tu seguro la cubra, deriva a alguien que la tenga.",
+"Un coágulo es más probable en el embarazo, así que una sola pantorrilla dolorida e hinchada significa no masajear y atención médica el mismo día."
+],
+"picture": "Una tienda de campaña con los vientos aflojados. Sigue en pie, pero los palos soportan más tensión.",
+"memoryAid": {"title": "Formado, asegurado, de lado", "text": "Tres comprobaciones antes de tratar a una clienta embarazada."},
+"onTheCouch": "Pregunta a todo el mundo, no solo a quienes parezcan embarazadas. Algunas personas aún no lo habrán contado, y a otras la pregunta puede resultarles difícil, así que explica por qué lo preguntas.",
+"simpler": "El embarazo afloja los ligamentos, así que duele la espalda. El masaje puede ayudar, pero necesitas formación y seguro extra antes de hacerlo."}
+],
+"questions": [
+{"id": "m37-q4-1", "prompt": "¿Qué causa la mayor parte del dolor de regla?", "options": ["Ácido láctico atrapado", "La pared del útero que se contrae", "Los riñones que filtran la sangre", "Unos músculos abdominales débiles"], "explanation": "El útero es un músculo, y el dolor de regla viene de sus contracciones. El ácido láctico es un mito popular para todo tipo de dolores y no explica este."},
+{"id": "m37-q4-2", "prompt": "Acabas de titularte en masaje deportivo y una clienta embarazada quiere tratamiento. ¿Qué es lo correcto?", "options": ["Tratarla exactamente como siempre", "Hacer solo trabajo profundo en la barriga", "Decirle que las embarazadas nunca pueden recibir masajes", "Derivarla a alguien con formación y seguro en masaje para el embarazo"], "explanation": "El masaje puede ayudar con el dolor de espalda en el embarazo, así que «nunca» es falso. Pero necesita su propia formación, posturas y cobertura de seguro."},
+{"id": "m37-q4-3", "prompt": "¿Por qué a menudo empieza el dolor de espalda en el embarazo?", "options": ["Los ligamentos se ablandan y se estiran, lo que sobrecarga la espalda y la pelvis", "La columna se acorta", "Los riñones se desplazan a la pelvis", "Los huesos se convierten en cartílago"], "explanation": "El cuerpo ablanda los ligamentos para preparar el parto, y las articulaciones de la zona lumbar y la pelvis soportan entonces más tensión."},
+{"id": "m37-q4-4", "prompt": "¿A quién debes preguntar sobre embarazo o regla, si tu formulario los incluye?", "options": ["Solo a quienes parezcan mujeres", "Solo a las personas de más de 30 años", "A todo el mundo, explicando por qué lo preguntas", "A nadie, basta con suponer"], "explanation": "No puedes saber por fuera qué órganos tiene una persona. Preguntar a todo el mundo igual evita suposiciones, y explicar el motivo ayuda a responder."}
+]},
+{"id": "m37-l5-effects", "title": "Lo que el masaje hace de verdad en cada sistema",
+"sections": [
+{"id": "m37-l5-supported", "heading": "Lo que respalda la investigación",
+"paragraphs": [
+"Tu cuaderno enumera una larga lista de efectos para cada sistema. Puede que te los pidan en un examen, así que apréndete la lista. Como terapeuta, sabe también cuáles tienen pruebas.",
+"**Músculos:** mejor **flexibilidad** y menos agujetas tras un ejercicio intenso son los efectos mejor respaldados. Una revisión de 114 artículos no encontró cambios claros en la fuerza ni en la velocidad.",
+"**Nervios y estado de ánimo:** menos ansiedad y estrés, mejor ánimo y sensación de relajación. Son de las pruebas más constantes.",
+"**Dolor:** alivio a corto plazo en algunos dolores de cuello, hombro, espalda y rodilla. La calidad de los estudios es en general baja.",
+"**Digestión:** cierto respaldo al masaje abdominal para el estreñimiento.",
+"**Piel:** el aceite la suaviza y el frotado la deja caliente y sonrosada un rato."
+],
+"picture": "Una linterna en una habitación oscura. Algunos rincones se ven bien, otros solo a medias y otros todavía nada.",
+"memoryAid": {"title": "Ánimo, movimiento, agujetas", "text": "Las tres cosas con mejor respaldo."},
+"onTheCouch": "Di «muchas personas se notan más sueltas y relajadas, y puede aliviar las agujetas durante un tiempo». Es cierto y sigue sonando apetecible.",
+"simpler": "El masaje puede ayudarte a relajarte, moverte con más facilidad y notar menos dolor. No se ha demostrado que haga todo lo que se dice."},
+{"id": "m37-l5-claims", "heading": "Afirmaciones con las que tener cuidado",
+"paragraphs": [
+"Aparecen en muchos libros de curso, pero las pruebas son débiles o apuntan en sentido contrario.",
+"**«Mejora el riego sanguíneo del músculo y elimina el ácido láctico».** La misma revisión no encontró cambios en la eliminación de lactato ni en el flujo sanguíneo muscular.",
+"**«Elimina toxinas».** Eso lo hacen el hígado y los riñones.",
+"**«Rompe tejido cicatricial, grasa o adherencias».** No se ha demostrado con la presión de las manos.",
+"**«Refuerza las defensas» o «fortalece el corazón».** No hay pruebas suficientes para decírselo a un cliente.",
+"Si un examen pide el efecto de manual, como un retorno más rápido de la sangre al corazón, da la respuesta de manual. Con los clientes, quédate en lo demostrado."
+],
+"picture": "Dos sombreros en un perchero: el de examen y el de cliente. Los dos son tuyos y sabes cuál ponerte.",
+"memoryAid": {"title": "Sombrero de examen, sombrero de cliente", "text": "Apréndete la lista para el examen. Promete solo la parte demostrada."},
+"onTheCouch": "Si un cliente dice «eso me ha sacado todas las toxinas», podrías responder: «Me alegra que te sientas mejor. Lo más probable es que tus músculos y tus nervios se hayan calmado».",
+"simpler": "Algunas cosas que se dicen del masaje no están demostradas, como eliminar toxinas o ácido láctico. No las prometas."}
+],
+"questions": [
+{"id": "m37-q5-1", "prompt": "¿Qué efecto del masaje tiene mejor respaldo de la investigación?", "options": ["Eliminar toxinas de la sangre", "Sentirse más relajado y con menos ansiedad", "Deshacer la grasa", "Fortalecer el corazón"], "explanation": "Las revisiones encuentran una y otra vez mejor ánimo y menos estrés. Las otras afirmaciones son habituales en la publicidad, pero no tienen buenas pruebas."},
+{"id": "m37-q5-2", "prompt": "¿Qué encontró la revisión de 114 artículos sobre el masaje y el lactato?", "options": ["El masaje duplicó su eliminación", "El lactato desapareció al instante", "El lactato se convirtió en grasa", "El masaje no aceleró su eliminación"], "explanation": "La revisión no encontró cambios en la eliminación de lactato ni en el flujo sanguíneo muscular. La historia del ácido láctico es uno de los mitos más repetidos del deporte."},
+{"id": "m37-q5-3", "prompt": "¿Qué aspecto del rendimiento deportivo parece mejorar con más claridad el masaje?", "options": ["La flexibilidad", "La velocidad de sprint", "La fuerza máxima", "La resistencia"], "explanation": "La revisión encontró una ganancia en el rango de movimiento, pero ningún cambio general en fuerza, velocidad o resistencia."},
+{"id": "m37-q5-4", "prompt": "¿Qué frase es segura para poner en tu web?", "options": ["Nuestro masaje desintoxica tus órganos", "Curamos el dolor de espalda", "Muchos clientes se notan más sueltos y relajados después de un masaje", "El masaje refuerza tu sistema inmunitario"], "explanation": "La frase segura describe lo que los clientes suelen sentir y no promete una cura. Las afirmaciones de salud que no puedes demostrar pueden engañar."}
+]}
+]}

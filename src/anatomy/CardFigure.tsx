@@ -1,3 +1,4 @@
+import { useT } from '../i18n';
 import { SHAPES, type MuscleShape } from './muscles';
 
 const cap = (s: string) => s.charAt(0).toUpperCase() + s.slice(1);
@@ -14,8 +15,9 @@ export default function CardFigure({ regions, highlight, onTap, disabled }: {
   onTap?: (shape: MuscleShape) => void;
   disabled?: boolean;
 }) {
+  const t = useT();
   return (
-    <svg viewBox="0 0 640 1115" role="group" aria-label="Front of the body, simplified" className="body-map-svg card-figure">
+    <svg viewBox="0 0 640 1115" role="group" aria-label={t('Front of the body, simplified')} className="body-map-svg card-figure">
       <defs>
         <pattern id="card-stripes" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
           <rect width="8" height="8" className="pat-bg-selected" />

@@ -1,0 +1,454 @@
+{
+  "lessons": [
+    {
+      "id": "m34-l1-ligaments",
+      "title": "Les quatre ligaments du genou : LCA, LCP, LCM et LCL",
+      "sections": [
+        {
+          "id": "m34-l1-cruciate",
+          "heading": "Les croisés : le X à l’intérieur du genou",
+          "paragraphs": [
+            "Deux ligaments se croisent en X à l’intérieur du genou. Le **ligament croisé antérieur** (LCA) empêche le tibia de glisser vers l’avant par rapport au fémur, et contrôle les torsions. Le **ligament croisé postérieur** (LCP) empêche le tibia de glisser vers l’arrière. Le LCP est plus solide et se blesse beaucoup moins souvent.",
+            "La plupart des lésions du LCA surviennent sans que personne ne touche la personne. Elle pivote, change brusquement de direction ou atterrit d’un saut, la jambe presque tendue. Il peut y avoir un claquement, un gonflement dans la journée, et un genou qui se dérobe.",
+            "Les lésions du LCP exigent en général une force importante, comme un genou fléchi qui heurte le tableau de bord d’une voiture, ou une chute sur un genou fléchi. Le genou fléchi peut donner l’impression que le tibia s’est affaissé vers l’arrière."
+          ],
+          "picture": "Deux ceintures de sécurité croisées à l’intérieur du genou. Celle de devant empêche de partir en avant, celle de derrière empêche de glisser en arrière.",
+          "memoryAid": {
+            "title": "LCA à l’atterrissage, LCP au tableau de bord",
+            "text": "Atterrissage et torsion pour le LCA. Un choc sur le tibia, genou fléchi, pour le LCP."
+          },
+          "onTheCouch": "Un claquement, un gonflement rapide et un genou qui se dérobe imposent d’orienter avant tout massage. Après un diagnostic ou une opération, suivez le plan du kinésithérapeute, et n’aidez à détendre la cuisse et le mollet que s’il en est d’accord.",
+          "simpler": "Deux ligaments se croisent à l’intérieur du genou. Celui de devant se déchire souvent lors d’une torsion ou d’une réception de saut. Celui de derrière demande un choc violent. Un genou gonflé qui se dérobe doit être examiné."
+        },
+        {
+          "id": "m34-l1-collateral",
+          "heading": "Les collatéraux : les sangles sur les côtés",
+          "paragraphs": [
+            "Le **ligament collatéral médial** (LCM) est situé côté interne, du fémur au tibia. Le **ligament collatéral latéral** (LCL) est situé côté externe, du fémur à la fibula. Ils empêchent le genou de plier latéralement.",
+            "Le LCM est plus souvent lésé, car le côté externe du genou est plus exposé à un choc, et ce choc ouvre le côté interne. Le point sensible indique quelle sangle est touchée.",
+            "Le **grade 1** est une légère élongation, et le genou reste stable. Le **grade 2** est une déchirure partielle, et le ligament est relâché. Le **grade 3** est une déchirure complète, et le genou est instable."
+          ],
+          "picture": "Les sangles latérales d’un sac à dos. Poussez d’un côté, et la sangle de l’autre côté encaisse la tension.",
+          "memoryAid": {
+            "title": "Étiré, relâché, rompu",
+            "text": "Les grades 1, 2 et 3 en trois mots."
+          },
+          "onTheCouch": "Ne travaillez pas directement sur un ligament récemment blessé. Une fois qu’il cicatrise et qu’il a été évalué, détendez les adducteurs et les quadriceps autour d’une lésion du LCM, ou la bandelette ilio-tibiale et les ischio-jambiers autour du LCL.",
+          "simpler": "Les sangles latérales du genou l’empêchent de plier de côté. Un choc à l’extérieur étire la sangle intérieure. Elle est notée de 1 à 3."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m34-q1-1",
+          "prompt": "Quel ligament empêche le tibia de glisser vers l’avant sous la cuisse ?",
+          "options": [
+            "Ligament croisé postérieur",
+            "Ligament croisé antérieur",
+            "Ligament collatéral médial",
+            "Ligament collatéral latéral"
+          ],
+          "explanation": "Le LCA retient le tibia de glisser vers l’avant. Le LCP l’empêche de glisser vers l’arrière, et les collatéraux contrôlent le mouvement de côté à côté."
+        },
+        {
+          "id": "m34-q1-2",
+          "prompt": "Un genou heurte le tableau de bord lors d’un accident de voiture. Quel ligament est le plus exposé ?",
+          "options": [
+            "Ligament croisé antérieur",
+            "Ligament collatéral latéral",
+            "Ligament collatéral médial",
+            "Ligament croisé postérieur"
+          ],
+          "explanation": "Le choc pousse le tibia vers l’arrière sur un genou fléchi, et le LCP est le ligament qui résiste à cela."
+        },
+        {
+          "id": "m34-q1-3",
+          "prompt": "Pourquoi le LCM est-il lésé plus souvent que le LCL ?",
+          "options": [
+            "Les chocs frappent habituellement le côté externe et ouvrent le côté interne",
+            "C’est le seul ligament du genou",
+            "Il est situé à l’intérieur de l’articulation",
+            "Il s’insère sur la rotule"
+          ],
+          "explanation": "Un choc sur l’extérieur du genou le pousse vers l’intérieur, ce qui étire la sangle interne, le LCM."
+        },
+        {
+          "id": "m34-q1-4",
+          "prompt": "Qu’est-ce qui décrit une entorse de grade 3 d’un ligament collatéral ?",
+          "options": [
+            "Une légère élongation avec un genou stable",
+            "Un hématome sur la peau",
+            "Une déchirure complète avec un genou instable",
+            "Une déchirure partielle qui semble normale"
+          ],
+          "explanation": "Le grade 3 est une déchirure complète. Le grade 1 est une légère élongation, et le grade 2 une déchirure partielle qui laisse le ligament relâché."
+        }
+      ]
+    },
+    {
+      "id": "m34-l2-meniscus",
+      "title": "Cartilage déchiré et corps libres : le genou qui se bloque",
+      "sections": [
+        {
+          "id": "m34-l2-men",
+          "heading": "Ruptures du ménisque",
+          "paragraphs": [
+            "Les deux **ménisques** sont des coussinets en forme de C, en fibrocartilage, placés entre le fémur et le tibia. Ils amortissent les chocs et stabilisent le genou.",
+            "Chez les personnes plus jeunes, une déchirure survient en général par une torsion, le pied étant au sol. Chez les personnes plus âgées, le coussinet s’est usé, et une simple torsion en se levant d’une chaise peut suffire. Les gens continuent souvent à marcher, voire à jouer, et le gonflement s’installe sur deux ou trois jours.",
+            "Les signes sont une douleur le long de l’interligne, une raideur, un accrochage ou un **blocage**, une dérobade, et l’impossibilité de plier ou de tendre complètement le genou. Le tiers externe est bien irrigué et peut cicatriser. Les deux tiers internes sont mal irrigués et ne cicatrisent en général pas."
+          ],
+          "picture": "Une rondelle en caoutchouc dans un robinet. Une fois fendue, le robinet coince, goutte et se bloque.",
+          "memoryAid": {
+            "title": "L’extérieur guérit, l’intérieur peine",
+            "text": "Le sang atteint le bord, pas le milieu."
+          },
+          "onTheCouch": "Le conseil du NHS pour une déchirure récente du ménisque est de ne pas masser le genou. Orientez un genou bloqué, un genou qui ne supporte pas le poids, ou un genou chaud et gonflé. Plus tard, travaillez la cuisse et le mollet, et non l’interligne.",
+          "simpler": "Le genou a deux coussinets souples. Une torsion peut en déchirer un, et le genou peut accrocher ou se bloquer. Ne le massez pas. Faites-le examiner."
+        },
+        {
+          "id": "m34-l2-loose",
+          "heading": "Corps libres",
+          "paragraphs": [
+            "Un **corps libre** est un petit morceau de cartilage, d’os, ou des deux, qui flotte à l’intérieur de l’articulation. Il peut venir d’une blessure, de l’usure, ou parfois sans cause claire.",
+            "Il peut provoquer une douleur vive occasionnelle, des craquements, une dérobade, et un vrai blocage s’il se coince. Certaines personnes sentent une petite bosse qui bouge. D’autres n’ont aucun symptôme.",
+            "Un blocage répété avec une bosse mobile doit être vu par un médecin généraliste, qui peut prescrire des examens d’imagerie."
+          ],
+          "picture": "Un caillou dans une charnière de porte. La porte fonctionne jusqu’à ce que le caillou roule dans l’interstice.",
+          "memoryAid": {
+            "title": "Bloquer, bosse, regarder",
+            "text": "Un blocage et une bosse mobile signifient qu’il faut regarder à l’intérieur."
+          },
+          "onTheCouch": "N’essayez jamais de repousser la bosse ni de forcer un genou bloqué à se tendre. Soutenez-le dans la position où il se trouve, et orientez.",
+          "simpler": "Un petit morceau s’est détaché et flotte dans le genou. De temps en temps, il bloque l’articulation. Orientez, sans forcer."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m34-q2-1",
+          "prompt": "Quelle partie du ménisque a le plus de chances de cicatriser ?",
+          "options": [
+            "Les deux tiers internes",
+            "Le tiers externe",
+            "L’ensemble, de la même façon",
+            "Aucune partie, jamais"
+          ],
+          "explanation": "Le tiers externe est très bien irrigué. Les deux tiers internes le sont peu, donc les déchirures n’y cicatrisent en général pas."
+        },
+        {
+          "id": "m34-q2-2",
+          "prompt": "Que signifie un vrai blocage du genou ?",
+          "options": [
+            "Le genou craque mais bouge librement",
+            "La cuisse est fatiguée après une course",
+            "La peau est tendue",
+            "Quelque chose empêche le genou de bouger dans toute son amplitude"
+          ],
+          "explanation": "Un lambeau de ménisque déchiré ou un corps libre peut se coincer dans l’articulation et bloquer le mouvement. Un craquement sans douleur ni blocage est différent."
+        },
+        {
+          "id": "m34-q2-3",
+          "prompt": "Que conseille le NHS au sujet du massage pour une déchirure récente du ménisque ?",
+          "options": [
+            "Ne pas masser le genou",
+            "Masser fermement l’interligne",
+            "Utiliser la chaleur et le massage ensemble",
+            "Masser seulement la nuit"
+          ],
+          "explanation": "Le conseil d’autosoins du NHS est de ne pas masser le genou, et d’éviter dans un premier temps la chaleur et l’alcool."
+        },
+        {
+          "id": "m34-q2-4",
+          "prompt": "Le genou d’un client est bloqué à moitié plié. Que faites-vous ?",
+          "options": [
+            "Le tendre brusquement",
+            "Utiliser une friction profonde sur la rotule",
+            "Le soutenir dans sa position et orienter vers une aide médicale urgente",
+            "Lui demander de sauter dessus"
+          ],
+          "explanation": "Forcer un genou bloqué peut causer davantage de dégâts. Ne pas pouvoir plier ni tendre la jambe est une raison de consulter en urgence, ou d’appeler votre ligne locale de conseil médical."
+        }
+      ]
+    },
+    {
+      "id": "m34-l3-kneecap",
+      "title": "L’avant du genou : cartilage, tendon, bourse et amyotrophie",
+      "sections": [
+        {
+          "id": "m34-l3-chondro",
+          "heading": "Chondromalacie rotulienne et angle Q",
+          "paragraphs": [
+            "La **chondromalacie rotulienne** est un ramollissement et une dégradation du cartilage sous la rotule. Le cartilage n’a pas de nerfs, il ne peut donc pas faire mal par lui-même. La douleur vient de la membrane de l’articulation et de l’os situé dessous. Les personnes ressentent souvent une douleur sourde à l’avant, dans les escaliers, les squats et les longues positions assises.",
+            "L’**angle Q** est l’angle entre une ligne allant de l’épine iliaque antéro-supérieure (l’EIAS), située à l’avant de l’os iliaque, jusqu’au milieu de la rotule, et une ligne allant de la tubérosité tibiale, la bosse située sous le genou, jusqu’au milieu de la rotule. La moyenne est d’environ 14 degrés chez les hommes et 17 chez les femmes. Votre cours enseigne qu’un angle plus large tire la rotule vers l’extérieur.",
+            "Retenez cela pour l’examen, mais n’accusez pas l’angle. Les recherches n’ont pas montré qu’il prédit de façon fiable les douleurs de genou, et il est mesuré de bien des façons différentes."
+          ],
+          "picture": "Un train sur des rails avec de la rouille sous les roues. Le grincement n’est pas le métal qui souffre : ce sont les passagers qui se plaignent.",
+          "memoryAid": {
+            "title": "Q comme quadriceps",
+            "text": "L’angle Q est la ligne de traction du quadriceps."
+          },
+          "onTheCouch": "Travaillez les quadriceps, la cuisse externe et la hanche, puis orientez le client vers le renforcement de la cuisse et de la hanche. Évitez d’appuyer la rotule dans sa gorge.",
+          "simpler": "Le cartilage sous la rotule peut se ramollir. Il fait mal dans les escaliers et après une position assise. L’angle Q est bon à connaître pour l’examen, mais il n’explique pas la plupart des douleurs de genou."
+        },
+        {
+          "id": "m34-l3-tendon",
+          "heading": "Tendinopathie rotulienne : le genou du sauteur",
+          "paragraphs": [
+            "Le tendon patellaire relie la rotule au tibia. La **tendinopathie rotulienne**, ou genou du sauteur, est une douleur de ce tendon à l’effort, en général à la pointe inférieure de la rotule. Jusqu’à 45 pour cent des sportifs de haut niveau qui sautent, comme les joueurs de basket-ball et de volley-ball, en souffrent.",
+            "Le travail progressif de charge est le traitement principal. Dans un essai, les personnes ont le mieux réagi à un programme par étapes : des maintiens d’abord, puis des mouvements lents, puis des sauts, puis le sport. La douleur restait à un niveau qu’elles pouvaient accepter."
+          ],
+          "picture": "Un élastique de saut à l’élastique utilisé pour trop de sauts. Il doit retrouver sa force par l’entraînement, et non rester dans un tiroir.",
+          "memoryAid": {
+            "title": "Tenir, bouger, sauter, jouer",
+            "text": "Les quatre étapes, dans l’ordre."
+          },
+          "onTheCouch": "Le massage des quadriceps peut rendre la charge plus confortable, mais il ne la remplace pas. Demandez où pointe un doigt. La pointe inférieure de la rotule évoque le tendon. Une main large sur tout l’avant évoque une douleur de l’articulation fémoropatellaire.",
+          "simpler": "Le genou du sauteur est un tendon douloureux juste sous la rotule. Il s’améliore en le chargeant progressivement, par étapes."
+        },
+        {
+          "id": "m34-l3-bursa",
+          "heading": "Bursite prépatellaire : l’hygroma du genou",
+          "paragraphs": [
+            "Une bourse se situe entre la rotule et la peau. Beaucoup d’agenouillements, ou un choc, peuvent la faire gonfler. C’est la **bursite prépatellaire**. Les plombiers, les couvreurs, les poseurs de moquette et les jardiniers en souffrent souvent.",
+            "On voit un gonflement à l’avant de la rotule, sensible, qui peut être chaud. S’il y a eu une coupure ou une morsure, et qu’il y a de la rougeur, de la fièvre ou des frissons, il peut être infecté et nécessite des soins urgents."
+          ],
+          "picture": "Une gelée posée sur la rotule qui tremble quand on la touche. Ne la touchez pas.",
+          "memoryAid": {
+            "title": "Le genou des agenouillés",
+            "text": "Demandez quel est leur métier."
+          },
+          "onTheCouch": "Ne touchez pas au gonflement et ne faites pas agenouiller le client. Travaillez les quadriceps, et conseillez des genouillères et une pause des agenouillements.",
+          "simpler": "S’agenouiller beaucoup peut faire gonfler un coussin de liquide sur la rotule. N’appuyez pas dessus. S’il est chaud ou rouge, ou si la personne a de la fièvre, demandez de l’aide."
+        },
+        {
+          "id": "m34-l3-wasting",
+          "heading": "Pourquoi la cuisse fond après une blessure du genou",
+          "paragraphs": [
+            "Après une blessure du genou, le gonflement et la douleur peuvent amener le système nerveux à réduire la commande du quadriceps. Le muscle est sain, mais le message ne passe pas. On parle d’**inhibition musculaire arthrogénique**. La partie interne, près de la rotule, le vaste médial, paraît souvent plus plate en premier.",
+            "Les ischio-jambiers peuvent se raidir en même temps, si bien que le genou ne se tend pas complètement. La solution est de réactiver le quadriceps tôt, avec des exercices simples, comme serrer doucement la cuisse et sentir la rotule remonter."
+          ],
+          "picture": "Un variateur de lumière. L’ampoule fonctionne, mais quelqu’un a baissé la lumière.",
+          "memoryAid": {
+            "title": "L’interrupteur, pas l’ampoule",
+            "text": "Le muscle va bien. Le signal est atténué."
+          },
+          "onTheCouch": "Comparez les deux cuisses à l’œil, et avec un mètre ruban à la même hauteur de chaque côté. Demandez au client de contracter la cuisse. Si le muscle bouge à peine, c’est le travail d’un kinésithérapeute.",
+          "simpler": "Après une blessure du genou, le cerveau réduit la commande du muscle de la cuisse. Il devient plus petit et plus faible. De douces contractions précoces de la cuisse aident à le réactiver."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m34-q3-1",
+          "prompt": "Pourquoi le cartilage endommagé sous la rotule ne peut-il pas faire mal par lui-même ?",
+          "options": [
+            "Il n’a pas de cellules",
+            "Il n’a pas de nerfs",
+            "Il est fait d’os",
+            "Il est trop épais"
+          ],
+          "explanation": "Le cartilage articulaire n’a pas de nerfs. La douleur vient de la membrane irritée de l’articulation et de l’os situé dessous."
+        },
+        {
+          "id": "m34-q3-2",
+          "prompt": "Que disent les recherches sur l’angle Q ?",
+          "options": [
+            "Un angle large provoque toujours une douleur",
+            "Il ne peut être mesuré qu’avec une imagerie",
+            "Il mesure la cheville",
+            "Il ne prédit pas de façon fiable les douleurs de genou"
+          ],
+          "explanation": "Les études n’ont pas confirmé qu’un angle Q large soit une cause fiable de douleur rotulienne. Apprenez la définition, mais considérez-la comme un petit indice parmi d’autres."
+        },
+        {
+          "id": "m34-q3-3",
+          "prompt": "Où la tendinopathie rotulienne fait-elle habituellement mal ?",
+          "options": [
+            "À la pointe inférieure de la rotule, à l’effort",
+            "Derrière le genou, au repos",
+            "Le long du tibia la nuit",
+            "Sur la hanche externe"
+          ],
+          "explanation": "C’est une douleur liée à la charge du tendon patellaire, en général là où le tendon rejoint la pointe inférieure de la rotule."
+        },
+        {
+          "id": "m34-q3-4",
+          "prompt": "Qu’est-ce qui cause une grande partie de l’amyotrophie précoce du quadriceps après une blessure du genou ?",
+          "options": [
+            "Le muscle qui se détache de l’os",
+            "Un excès de protéines",
+            "Le système nerveux qui réduit la commande du muscle",
+            "La rotule qui grossit"
+          ],
+          "explanation": "C’est l’inhibition musculaire arthrogénique. Le muscle ne reçoit pas le signal complet, si bien qu’il s’affaiblit et s’amincit."
+        }
+      ]
+    },
+    {
+      "id": "m34-l4-calf",
+      "title": "Douleur du mollet : élongation, caillot ou loge ?",
+      "sections": [
+        {
+          "id": "m34-l4-strain",
+          "heading": "Élongations du mollet",
+          "paragraphs": [
+            "Deux muscles forment l’essentiel du mollet. Le **gastrocnémien** traverse le genou et la cheville, et le **soléaire**, situé dessous, ne traverse que la cheville.",
+            "Une élongation du gastrocnémien est en général brusque : un sprinter ou un joueur de tennis pousse sur le pied, genou tendu, et ressent une douleur immédiate, souvent sur le côté interne du mollet. Une élongation du soléaire est plus discrète. Elle s’installe sous forme de tension et se ressent souvent plus bas, ou sur le côté externe.",
+            "Pour les distinguer, changez la position du genou. Genou tendu : le gastrocnémien est sollicité. Genou fléchi : il est relâché, et le soléaire est sollicité. Le test de Thompson, dans le module des tests spéciaux, vérifie que le tendon d’Achille est intact."
+          ],
+          "picture": "Le gastrocnémien crie. Le soléaire grogne.",
+          "memoryAid": {
+            "title": "Genou tendu pour le gastro, fléchi pour le soléaire",
+            "text": "Testez et étirez chacun dans sa propre position du genou."
+          },
+          "onTheCouch": "Pas de massage les premiers jours. Quand cela cicatrise, commencez légèrement et loin de la déchirure, et rapprochez-vous selon le confort. Mais écartez toujours d’abord le cas de la section suivante.",
+          "simpler": "Le gros muscle du mollet se déchire brusquement. Le muscle profond devient douloureux lentement. Un genou tendu teste le gros, et un genou fléchi teste le profond."
+        },
+        {
+          "id": "m34-l4-three",
+          "heading": "Élongation, TVP ou syndrome des loges",
+          "paragraphs": [
+            "Une **thrombose veineuse profonde (TVP)** est un caillot sanguin dans une veine profonde, en général de la jambe. Elle provoque une douleur pulsatile et un gonflement d’une jambe, une peau rouge, bleue ou plus foncée que d’habitude, et des veines gonflées. Le changement de couleur est plus difficile à voir sur une peau brune ou noire. Ne massez jamais une TVP possible, car un caillot peut migrer vers les poumons.",
+            "Une personne qui présente des signes de TVP a besoin d’un rendez-vous urgent chez un médecin généraliste, ou d’appeler votre ligne locale de conseil médical. Si elle a aussi un essoufflement ou une douleur thoracique, appelez le numéro d’urgence de votre pays.",
+            "Le **syndrome des loges aigu** est une douleur intense après une blessure, aggravée par l’étirement, dans un muscle tendu et gonflé. C’est une urgence : appelez le numéro d’urgence de votre pays. La forme **chronique** survient à un moment similaire de chaque course, et disparaît au repos. Elle nécessite un médecin généraliste.",
+            "Posez quatre questions. Y a-t-il eu un moment de blessure précis ? Une jambe est-elle gonflée ? Y a-t-il eu un long voyage, une opération, un alitement, une grossesse, un traitement hormonal ou un cancer ? La douleur n’apparaît-elle qu’à l’effort ?"
+          ],
+          "picture": "Trois personnes qui arrivent en boitant à votre cabinet. L’une a entendu un claquement, une autre sort d’un long vol, et la troisième va bien jusqu’au troisième kilomètre.",
+          "memoryAid": {
+            "title": "Claquement, avion, allure",
+            "text": "Un claquement suggère une élongation, un avion suggère un caillot, et une douleur à une certaine allure ou distance suggère une loge."
+          },
+          "onTheCouch": "En cas de doute, ne massez pas. Dites : « Je souhaite qu’un médecin vérifie cela avant que je ne le traite. » Notez ce que vous avez vu et ce que vous avez conseillé.",
+          "simpler": "Une douleur du mollet n’est pas toujours un muscle froissé. Une jambe gonflée, douloureuse et qui change de couleur peut être un caillot. Ne la massez jamais. Demandez de l’aide."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m34-q4-1",
+          "prompt": "Quelle position du genou sollicite davantage le soléaire ?",
+          "options": [
+            "Tendu complètement",
+            "Fléchi",
+            "Bloqué en arrière",
+            "Cela ne fait aucune différence"
+          ],
+          "explanation": "Fléchir le genou relâche le gastrocnémien, si bien que le soléaire fait davantage de travail."
+        },
+        {
+          "id": "m34-q4-2",
+          "prompt": "Un client a une douleur pulsatile et un gonflement d’un seul mollet après un long vol. Que faites-vous ?",
+          "options": [
+            "Masser vers le cœur",
+            "Étirer fortement le mollet",
+            "Lui donner rendez-vous pour le lendemain",
+            "Ne pas masser, et lui dire de demander un avis médical urgent"
+          ],
+          "explanation": "Ce sont des signes d’une TVP possible. Un caillot peut migrer vers les poumons : un rendez-vous urgent chez le médecin généraliste ou l’appel à votre ligne locale de conseil médical est nécessaire, et le numéro d’urgence de votre pays en cas d’essoufflement ou de douleur thoracique."
+        },
+        {
+          "id": "m34-q4-3",
+          "prompt": "Le tibia d’un coureur se tend à la même distance à chaque course, et s’apaise au repos. À quoi cela ressemble-t-il le plus ?",
+          "options": [
+            "Syndrome des loges chronique à l’effort",
+            "Syndrome des loges aigu",
+            "Une TVP récente",
+            "Une déchirure récente du mollet"
+          ],
+          "explanation": "Une douleur qui s’installe à l’effort et disparaît au repos correspond à la forme chronique. Un médecin généraliste peut prescrire des examens."
+        },
+        {
+          "id": "m34-q4-4",
+          "prompt": "Quel récit correspond le mieux à une élongation du gastrocnémien ?",
+          "options": [
+            "Une tension qui s’installe sur plusieurs semaines",
+            "Une douleur seulement assis",
+            "Une douleur brusque en poussant sur le pied genou tendu",
+            "Des fourmillements dans les deux pieds"
+          ],
+          "explanation": "Les élongations du gastrocnémien sont en général brusques, et surviennent quand le genou est tendu et la cheville fléchie vers le haut. Une installation lente est plus typique du soléaire."
+        }
+      ]
+    },
+    {
+      "id": "m34-l5-toes",
+      "title": "Gros orteils et ongles",
+      "sections": [
+        {
+          "id": "m34-l5-hallux",
+          "heading": "Hallux rigidus : le gros orteil raide",
+          "paragraphs": [
+            "**Hallux** est le gros orteil, et **rigidus** signifie raide. L’**hallux rigidus** est une arthrose de la base du gros orteil. C’est l’arthrose la plus fréquente du pied, et elle commence en général entre 30 et 60 ans.",
+            "Le cartilage s’use, et une bosse osseuse peut se former sur l’articulation, si bien que l’orteil ne peut plus se relever. Pousser sur le pied fait mal, et beaucoup de personnes reportent le poids sur le bord externe du pied pour l’éviter. Cela modifie toute la marche, si bien que les genoux et les hanches peuvent aussi se plaindre.",
+            "Des chaussures à bout large et à semelle rigide ou en bascule aident. Les talons hauts ne sont pas recommandés."
+          ],
+          "picture": "Une porte avec un caillou dessous. Elle s’ouvre jusqu’à un certain point, puis s’arrête net.",
+          "memoryAid": {
+            "title": "Raide à la poussée",
+            "text": "La dernière partie de chaque pas a besoin de cet orteil."
+          },
+          "onTheCouch": "Observez le client marcher. S’il évite le gros orteil, voyez doucement jusqu’où il se plie, et comparez les côtés. Travaillez le mollet et la plante, ne forcez pas l’orteil, et suggérez un pédicure-podologue.",
+          "simpler": "L’articulation du gros orteil s’use et se raidit. Marcher fait mal quand on pousse sur le pied. Des chaussures larges à semelle rigide aident."
+        },
+        {
+          "id": "m34-l5-nails",
+          "heading": "Ongles incarnés et ongles noircis",
+          "paragraphs": [
+            "Un **ongle incarné** pousse dans la peau de l’orteil, en général le gros orteil. Il est rouge, douloureux et gonflé. La prévention est simple : coupez les ongles droit, pas trop court, et portez des chaussures à votre taille. Du pus, ou une sensation de chaleur et de frissons, signifient une infection et un médecin généraliste. Toute personne diabétique doit consulter un médecin généraliste même pour un ongle incarné léger, car les problèmes de pied peuvent être plus graves pour elle.",
+            "Un **ongle noirci** est du sang piégé sous l’ongle, appelé **hématome sous-unguéal**. Il vient d’un choc ou de chaussures qui frottent ou sont trop serrées, comme le savent beaucoup de coureurs. Il peut pulser et paraître bordeaux, bleu ou noir. Les petits n’ont souvent pas besoin de traitement. Les gros, très douloureux, peuvent nécessiter un drainage par un professionnel.",
+            "Une tache sombre sous un ongle qui n’est pas due à une blessure doit être vue par un médecin généraliste, car cela peut être un signe de cancer de la peau."
+          ],
+          "picture": "Un ongle d’orteil noir après un semi-marathon en descente, porté comme une médaille.",
+          "memoryAid": {
+            "title": "Droit en travers, de la place devant",
+            "text": "Coupez droit et laissez de la place devant les orteils."
+          },
+          "onTheCouch": "Regardez toujours les pieds avant de les masser. Évitez les orteils douloureux ou infectés, ne coupez et ne soignez jamais les ongles, et lavez-vous les mains. Suggérez un pédicure-podologue ou un pharmacien.",
+          "simpler": "Les ongles incarnés s’enfoncent dans la peau. Les ongles noircis ont du sang dessous. Ne soignez ni l’un ni l’autre vous-même. Envoyez toute infection, ou tout problème d’ongle chez un diabétique, vers un médecin généraliste."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m34-q5-1",
+          "prompt": "Quelle partie de la marche est la plus difficile avec un hallux rigidus ?",
+          "options": [
+            "Porter la jambe vers l’avant",
+            "Pousser sur les orteils",
+            "Rester immobile",
+            "Poser le talon"
+          ],
+          "explanation": "Le gros orteil doit se relever au moment de la poussée, et dans l’hallux rigidus il ne le peut pas."
+        },
+        {
+          "id": "m34-q5-2",
+          "prompt": "Quelle est la meilleure façon de couper les ongles d’orteils pour éviter qu’ils s’incarnent ?",
+          "options": [
+            "En courbe profonde",
+            "Aussi court que possible",
+            "Seulement dans les coins",
+            "Droit en travers, et pas trop court"
+          ],
+          "explanation": "Couper droit en travers, en laissant un peu de longueur, empêche les bords de s’enfoncer dans la peau."
+        },
+        {
+          "id": "m34-q5-3",
+          "prompt": "Qu’est-ce qu’un hématome sous-unguéal ?",
+          "options": [
+            "Du sang piégé sous l’ongle",
+            "Une bosse sur le dessus du pied",
+            "Une infection entre les orteils",
+            "Une déchirure du mollet"
+          ],
+          "explanation": "Sous-unguéal veut dire sous l’ongle. Il fait suite à un choc, ou à des frottements répétés de chaussures serrées."
+        },
+        {
+          "id": "m34-q5-4",
+          "prompt": "Un client diabétique a un ongle incarné légèrement douloureux. Que devez-vous suggérer ?",
+          "options": [
+            "Dégager le coin soi-même à la maison",
+            "Ne rien faire tant qu’il ne saigne pas",
+            "Consulter un médecin généraliste, même si cela semble léger",
+            "Un massage profond du pied"
+          ],
+          "explanation": "Les problèmes de pied peuvent être plus graves en cas de diabète, et le NHS conseille de consulter un médecin généraliste."
+        }
+      ]
+    }
+  ]
+}

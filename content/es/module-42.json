@@ -1,0 +1,187 @@
+{"lessons": [
+{
+"id": "m42-l1-consult",
+"title": "La primera conversación",
+"sections": [
+{"id": "m42-l1-before", "heading": "Prepara el escenario", "paragraphs": [
+"Ten todo listo **antes** de que llegue: camilla hecha, formularios fuera, teléfono en silencio, joyas quitadas y una respiración lenta.",
+"Habla **antes** de que se desvista. La gente cuenta más cuando está vestida, y puede que encuentres un motivo para no tratar.",
+"Sentaos los dos, en ángulo y sin mesa en medio. Estar de pie por encima de alguien parece un interrogatorio.",
+"Di por qué preguntas: «Estas preguntas me ayudan a cuidar tu seguridad y a planear la sesión».",
+"Empieza con preguntas fáciles, luego la salud y luego el estilo de vida. Sé breve para que quede el tiempo completo del tratamiento."
+], "picture": "Dos personas en un banco del parque, un poco giradas la una hacia la otra.", "memoryAid": {"title": "Ropa puesta, sillas en ángulo", "text": "Dos reglas que relajan a casi todo el mundo."}, "onTheCouch": "Coloca dos sillas como las agujas de un reloj a las dos menos diez y ensaya una consulta con alguien de confianza.", "simpler": "Prepárate con tiempo. Sentaos y hablad antes de que la persona se desvista. Explica por qué preguntas."},
+{"id": "m42-l1-ask-listen", "heading": "Pregunta bien y luego escucha", "paragraphs": [
+"Una **pregunta cerrada** se contesta con sí o no: «¿Tomas algún medicamento?». Va bien para las comprobaciones de seguridad.",
+"Una **pregunta abierta** recibe una historia: «¿Cómo te afecta el hombro en tu día a día?». Va bien para entender.",
+"La **escucha activa** significa prestar toda la atención y luego repetir lo que has oído: «Entonces es peor cuando levantas el brazo, y empezó en mayo. ¿Es así?».",
+"Deja que haya silencios. A menudo la gente añade lo importante después de una pausa.",
+"Observa el **lenguaje corporal**: los brazos cruzados, la mandíbula tensa o las respuestas de una sola palabra pueden indicar preocupación. Mantén relajados tu cara y tus hombros.",
+"Los **clientes nerviosos** quizá nunca hayan recibido un masaje, sientan pudor por su cuerpo o hayan tenido una mala experiencia. Cuéntales exactamente qué va a pasar y que pueden parar cuando quieran."
+], "picture": "La pesca. Las preguntas cerradas son un arpón para un solo pez. Las abiertas son una red.", "memoryAid": {"title": "Pregunta, pausa, devuelve", "text": "Pregunta, silencio, resumen."}, "onTheCouch": "Anota un pequeño detalle personal, como una carrera o unas vacaciones, y pregunta por él la próxima vez.", "simpler": "Las preguntas de sí o no van bien para la seguridad. Las abiertas ayudan a que la gente cuente más. Escucha y luego repítelo."},
+{"id": "m42-l1-cover", "heading": "Qué cubrir, siempre", "paragraphs": [
+"**Motivo** de la visita y qué espera conseguir. **Datos de contacto**, fecha de nacimiento, médico. **Salud**: enfermedades, medicamentos, operaciones, alergias, embarazo. **Lesión y dolor**: dónde, cuándo, qué lo mejora o empeora. **Vida**: trabajo, deporte, sueño, estrés. **Preferencias**: presión, zonas que evitar, cualquier ayuda necesaria.",
+"Después explicas: qué propones, qué puede y qué no puede hacer, los efectos posteriores probables, el precio, cómo guardas los datos y cómo avisarte si la presión no es la adecuada.",
+"Empieza a observar en cuanto entra: cómo camina, se sienta y se quita el abrigo.",
+"En **cada** visita posterior pregunta: «¿Ha cambiado algo desde la última vez?»."
+], "picture": "La lista de comprobación de un piloto. Incluso después de mil vuelos la sigue leyendo en voz alta.", "memoryAid": {"title": "Por qué, quién, salud, dolor, vida, gustos", "text": "Seis apartados que caben en una página."}, "onTheCouch": "Escribe los seis apartados en una tarjeta y úsala hasta que ya no la necesites.", "simpler": "Pregunta por qué ha venido, por su salud, su dolor y su vida. Cuéntale lo que vas a hacer. Vuelve a preguntar en cada visita."}
+],
+"questions": [
+{"id": "m42-q1-1", "prompt": "¿Cuándo debe hacerse la consulta?", "options": ["Cuando ya esté boca abajo", "Antes de que la persona se desvista", "Después del masaje", "Solo si tiene mal aspecto"], "explanation": "La gente se siente menos expuesta con la ropa puesta, y puedes descubrir que hoy el masaje no es seguro."},
+{"id": "m42-q1-2", "prompt": "¿Cuál es una pregunta abierta?", "options": ["¿Es la rodilla izquierda?", "¿Tomas pastillas?", "¿Dormiste anoche?", "¿Cómo afecta el dolor a tu entrenamiento?"], "explanation": "No se puede contestar con sí o no, así que la persona explica. Las demás son preguntas cerradas, que siguen siendo útiles para comprobaciones rápidas."},
+{"id": "m42-q1-3", "prompt": "¿Qué incluye la escucha activa?", "options": ["Repetir lo que has oído para comprobarlo", "Preparar tu respuesta mientras habla", "Terminar sus frases", "Escribir sin levantar la vista"], "explanation": "Un resumen breve demuestra que has escuchado y detecta errores. Si preparas la respuesta, te pierdes parte de lo que dice."},
+{"id": "m42-q1-4", "prompt": "Un cliente habitual viene por décima vez. ¿Qué debes preguntar igualmente?", "options": ["Todo su historial desde el principio", "Nada, porque ya le conoces", "Si ha cambiado algo en su salud", "Solo cómo va a pagar"], "explanation": "Medicamentos, lesiones o enfermedades nuevas pueden cambiar tu plan. A los clientes habituales quizá no se les ocurra mencionarlos."}
+]
+},
+{
+"id": "m42-l2-personal",
+"title": "Preguntas personales, consentimiento y confidencialidad",
+"sections": [
+{"id": "m42-l2-inclusive", "heading": "Preguntar sin dar nada por hecho", "paragraphs": [
+"Pregunta solo lo que necesites, y ten clara la razón.",
+"Pregunta, no adivines. No puedes saber la edad, el género, la salud ni las relaciones de alguien con solo mirar.",
+"Prueba con una redacción abierta. «¿Cómo quieres que anote tu género?» funciona mejor que dos casillas. Pregunta qué nombre y pronombres usa.",
+"Haz a todo el mundo las mismas preguntas de salud. Si la regla o el embarazo afectan a tu plan, haz la pregunta a todos los clientes.",
+"Algunas preguntas duelen más de lo que esperas. «¿Tienes hijos?» puede ser doloroso. Di por qué preguntas y ofrece la opción «prefiero no decirlo».",
+"Un formulario ahorra tiempo, pero repasa las respuestas hablando. La gente marca «no» sin querer."
+], "picture": "Una etiqueta en blanco en lugar de una ya impresa. Escribe tu cliente, no tú.", "memoryAid": {"title": "¿Lo necesitas? Pregúntalo. ¿No? Quítalo", "text": "Una prueba rápida para cada línea de tu formulario."}, "onTheCouch": "Repasa tu formulario y escribe al lado de cada pregunta para qué sirve. Tacha las que no sirvan para nada.", "simpler": "No adivines cosas sobre la gente. Haz a todo el mundo las mismas preguntas, con educación, y di por qué."},
+{"id": "m42-l2-consent", "heading": "El consentimiento y quién puede darlo", "paragraphs": [
+"El consentimiento debe ser **voluntario**, **informado** y darlo alguien con **capacidad**. Lo viste en la lección 21.1.",
+"**Informado** significa que sabe qué vas a hacer, dónde, los beneficios probables, los riesgos, como dolor muscular o una reacción en la piel, y las demás opciones.",
+"Consigue una firma si puedes. Un consentimiento verbal claro es lo mínimo que necesitas, y lo anotas.",
+"**Menores de 16 años**: tu cuaderno pide el consentimiento de un padre, madre o tutor. Que además esté presente.",
+"**Adultos**: supón que pueden decidir. Un acompañante o un amigo **no puede** consentir por otro adulto solo por estar ahí. Para eso hace falta un poder legal, como un poder notarial duradero en materia de salud.",
+"El consentimiento se puede retirar en cualquier momento. Vuelve a preguntar antes de trabajar cerca del pecho, los glúteos, la cara interna del muslo o el abdomen."
+], "picture": "Un semáforo que controla tu cliente. Puede ponerlo en rojo en cualquier momento.", "memoryAid": {"title": "Elige, sabe, puede", "text": "Voluntario, informado y con capacidad, dicho en palabras sencillas."}, "onTheCouch": "Di: «Ahora me gustaría trabajar los músculos del lado de la cadera. ¿Te parece bien?», y espera la respuesta.", "simpler": "Cuenta a la persona qué vas a hacer y qué puede pasar. Ella decide. Puede cambiar de opinión en cualquier momento."},
+{"id": "m42-l2-private", "heading": "Confidencialidad", "paragraphs": [
+"Lo que te cuentan tus clientes se queda contigo. No hables de ellos con amigos, no publiques nada sobre ellos ni confirmes a su pareja que han venido.",
+"Cuando recoges datos personales debes decir a la gente quién eres y cómo los vas a usar, incluido si los compartes. Guárdalos seguros, exactos y al día.",
+"Para compartirlos con otro terapeuta o con un médico, pide permiso antes y comparte solo lo necesario.",
+"**La excepción**: si crees que alguien corre un riesgo grave de sufrir daño. Intenta avisar primero a tu cliente si es seguro, y luego habla con el servicio adecuado. La lección 30.2 trata este tema."
+], "picture": "La cámara acorazada de un banco con una única palanca de emergencia tras un cristal.", "memoryAid": {"title": "Silencio, salvo que haya peligro", "text": "Toda la regla en cinco palabras."}, "onTheCouch": "Pon una nota de privacidad de dos líneas al principio de tu formulario y léesela a los clientes nuevos.", "simpler": "Guarda en privado lo que la gente te cuenta. Pide permiso antes de compartirlo. La única excepción es si alguien está en peligro."}
+],
+"questions": [
+{"id": "m42-q2-1", "prompt": "El marido de una clienta llama para preguntar si ha venido hoy. ¿Qué dices?", "options": ["Sí, se fue a las tres", "Lo siento, no puedo decir quién es o no es cliente", "No, canceló", "Voy a mirar la agenda y te digo"], "explanation": "Incluso confirmar una cita comparte información privada, y no sabes por qué lo pregunta."},
+{"id": "m42-q2-2", "prompt": "¿Qué redacción es la más inclusiva?", "options": ["¿Eres hombre o mujer?", "Pongo mujer, ¿vale?", "Aparentas unos 50, ¿es así?", "¿Cómo quieres que anote tu género?"], "explanation": "Una pregunta abierta deja que cada persona conteste a su manera. Las otras adivinan o solo ofrecen dos opciones."},
+{"id": "m42-q2-3", "prompt": "Una persona adulta parece dudar, y su amigo dice: «Hazlo sin más, le va a encantar». ¿Qué haces?", "options": ["Hablas directamente con tu cliente y solo sigues si está de acuerdo", "Te fías de la palabra del amigo", "Empiezas suave y a ver qué pasa", "Pides al amigo que firme"], "explanation": "El consentimiento es de tu cliente. Un amigo no puede darlo por otro adulto, y la presión de otros hace que no sea voluntario."},
+{"id": "m42-q2-4", "prompt": "Un cliente aceptó al principio y ahora dice: «Deja las piernas, por favor». ¿Qué pasa?", "options": ["Sigues, porque firmó", "Terminas la pierna en la que estás", "Dejas de trabajar las piernas de inmediato", "Le pides que firme antes un formulario nuevo"], "explanation": "El consentimiento se puede retirar en cualquier momento, con o sin motivo. Una firma no ata a nadie."}
+]
+},
+{
+"id": "m42-l3-plan",
+"title": "Planear un tratamiento y adaptarlo",
+"sections": [
+{"id": "m42-l3-plan-write", "heading": "Escribir un plan", "paragraphs": [
+"Un plan tiene cuatro partes: **zona**, **duración**, **frecuencia** y **estilo**. Añade el objetivo y cuándo lo vas a revisar.",
+"Dos ejemplos al estilo de tu cuaderno. **Mantenerse bien**: cuerpo entero, 60 minutos, cada tres semanas. **Hombros doloridos**: espalda y hombros, trabajo más profundo, cada semana durante cuatro semanas y luego revisión.",
+"Constrúyelo **con** tu cliente. El mejor plan es el que puede pagar y para el que tiene tiempo.",
+"Nunca vendas más sesiones de las que necesita. Si no ha mejorado nada tras unas visitas, cambia el plan o deriva.",
+"Tiempos habituales: 30 minutos para una zona, 60 para cuerpo entero, 90 para un cuerpo entero lento o un trabajo detallado."
+], "picture": "Una ficha de receta: qué, cuánto tiempo, cada cuánto y a qué debe saber.", "memoryAid": {"title": "Dónde, cuánto, cada cuánto, cómo", "text": "Cuatro casillas que rellenar."}, "onTheCouch": "Invéntate esta noche tres clientes, como una enfermera, un corredor y un abuelo, y escribe un plan para cada uno.", "simpler": "Anota dónde vas a trabajar, cuánto tiempo, cada cuánto y de qué manera. Acuérdalo con la persona."},
+{"id": "m42-l3-adapt", "heading": "Cambiarlo para ajustarlo a la persona", "paragraphs": [
+"Adáptalo al cuerpo, al estado, al tiempo y a los deseos de quien tienes delante.",
+"**Postura**: ¿no puede tumbarse boca abajo? Usa la postura de lado, tumbado con apoyos o sentado en una silla.",
+"**Poco tiempo**: haz bien una zona, no mal el cuerpo entero.",
+"**Clientes con discapacidad**: pregunta qué les ayuda. Habla con la persona, no con quien la acompaña.",
+"**Necesidades sensoriales**: sin música, menos luz, presión constante en vez de pases ligeros.",
+"**Personas mayores**: la piel es más fina, los huesos pueden ser más débiles y quizá tomen varios medicamentos. Usa una sala cálida, más deslizamiento, menos presión, nada de percusión fuerte y sesiones más cortas. Las raras lesiones graves por masaje se han descrito sobre todo con trabajo fuerte o en personas de más riesgo, como las mayores.",
+"**Al levantarse**: primero, un minuto sentado en el borde de la camilla. La tensión puede bajar al ponerse de pie, y eso causa caídas."
+], "picture": "Un sastre con alfileres. El patrón es estándar, pero el ajuste es personal.", "memoryAid": {"title": "Postura, presión, periodo, preferencia", "text": "Cuatro P que puedes ajustar."}, "onTheCouch": "Practica la postura de lado con alguien de confianza, con una almohada bajo la cabeza, entre las rodillas y delante del pecho.", "simpler": "Cambia la postura, la presión y el tiempo según la persona. Las personas mayores necesitan manos más suaves y tiempo para incorporarse."}
+],
+"questions": [
+{"id": "m42-q3-1", "prompt": "¿Qué debe incluir un plan de tratamiento?", "options": ["Solo el precio", "Zona, duración, frecuencia, estilo y una fecha para revisarlo", "La promesa de una cura", "Los nombres de otros clientes con el mismo problema"], "explanation": "Esas partes hacen que el plan sea claro, y la revisión evita que repitas algo que no funciona."},
+{"id": "m42-q3-2", "prompt": "Un cliente con dolor de espalda no puede tumbarse boca abajo. ¿Qué haces?", "options": ["Pedirle que aguante", "Cancelar para siempre", "Tumbarle en el suelo", "Ofrecer la postura de lado o sentado"], "explanation": "La postura es una de las cosas más fáciles de cambiar. El dolor durante el masaje iría contra su propósito."},
+{"id": "m42-q3-3", "prompt": "¿Por qué una persona mayor debe sentarse un minuto en el borde de la camilla antes de ponerse de pie?", "options": ["La tensión puede bajar al levantarse y causar mareo", "Para que se seque el aceite", "Para darte tiempo de escribir notas", "Sus músculos están demasiado calientes para usarlos"], "explanation": "El mareo al levantarse provoca caídas. Una pausa de un minuto y tu brazo cerca evitan la mayoría."},
+{"id": "m42-q3-4", "prompt": "Cuatro sesiones semanales no han cambiado nada. ¿Qué es lo mejor?", "options": ["Reservar otras diez iguales", "Apretar el doble", "Revisar y luego cambiar el plan o derivar", "Decirle que son imaginaciones suyas"], "explanation": "Que no haya cambios es información útil. Quizá otra cosa esté causando el problema, así que vuelve a mirar o pregunta a alguien que pueda hacerlo."}
+]
+},
+{
+"id": "m42-l4-prepare",
+"title": "Preparar a tu cliente: toallas y apoyos",
+"sections": [
+{"id": "m42-l4-undress", "heading": "Desvestirse con dignidad", "paragraphs": [
+"Di a tu cliente exactamente qué quitarse y que puede dejarse puesto lo que quiera. La ropa interior se queda siempre.",
+"Enséñale dónde dejar la ropa y los objetos de valor, cómo tumbarse (boca arriba es **decúbito supino**, boca abajo es **decúbito prono**) y qué toalla usar. Luego **sal de la sala**. Llama a la puerta y espera antes de volver a entrar.",
+"Pídele que se quite las joyas que vayan a estorbar. Guarda las lentillas y los audífonos en un lugar seguro, pero deja que quien necesita audífono lo lleve puesto hasta que lo hayas explicado todo.",
+"Ofrece ayuda para subir a la camilla solo si la quiere.",
+"Lávate las manos donde pueda verte."
+], "picture": "El probador de un hotel: carteles claros, un gancho, un pestillo y una llamada a la puerta.", "memoryAid": {"title": "Di, enseña, sal, llama", "text": "En ese orden, siempre."}, "onTheCouch": "Ensaya en voz alta tu explicación de 20 segundos hasta que suene natural.", "simpler": "Di qué quitarse y cómo tumbarse. Sal de la sala. Llama antes de volver a entrar."},
+{"id": "m42-l4-drape", "heading": "Toallas y cojines de apoyo", "paragraphs": [
+"**Cubrir** significa tapar todo menos la parte en la que trabajas. Mantiene el calor, protege el pudor y avisa de dónde vas a tocar.",
+"**Preparación**: una toalla grande a lo largo del cuerpo y otra atravesada arriba forman una T. Dobla hacia atrás solo la parte que necesites y remete el borde con firmeza usando el dorso de la mano.",
+"**Darse la vuelta**: sostén la toalla en alto como una pantalla, mira hacia otro lado y pídele que ruede hacia ti o alejándose de ti.",
+"**Cojines**: boca abajo, pon uno bajo los tobillos y usa un reposacabezas facial. Boca arriba, uno bajo las rodillas y una almohada pequeña bajo la cabeza. De lado, entre las rodillas.",
+"**Primer contacto**: apoya las manos sobre la toalla, o presiona con suavidad espalda abajo como las patas de un gato, para que tu toque no sorprenda."
+], "picture": "Desenvolver una sola onza de chocolate y volver a doblar el papel sobre el resto.", "memoryAid": {"title": "Dobla, trata, tapa", "text": "Nunca destapes la parte siguiente hasta que la anterior esté tapada."}, "onTheCouch": "Cronométrate: destapa, trata y vuelve a tapar una pierna de alguien de confianza sin dejar huecos ni corrientes de aire.", "simpler": "Tapa todo el cuerpo menos la parte en la que trabajas. Pon cojines bajo los tobillos o las rodillas."}
+],
+"questions": [
+{"id": "m42-q4-1", "prompt": "¿Dónde va el cojín cuando alguien está boca abajo?", "options": ["Bajo las rodillas", "Bajo los tobillos", "Solo bajo el abdomen", "Bajo las manos"], "explanation": "Quita tensión a los tobillos y deja que las pantorrillas se relajen. Bajo las rodillas es para estar boca arriba."},
+{"id": "m42-q4-2", "prompt": "¿Qué significa decúbito supino?", "options": ["Tumbado boca abajo", "Tumbado de lado", "Sentado", "Tumbado sobre la espalda, boca arriba"], "explanation": "SUPino: boca arriba, mirando hacia lo SUPerior. Prono es boca abajo."},
+{"id": "m42-q4-3", "prompt": "¿Qué haces mientras tu cliente se desviste?", "options": ["Salir de la sala y llamar antes de volver", "Darte la vuelta y quedarte", "Ayudarle a quitarse la ropa", "Mirar para comprobar su postura"], "explanation": "La intimidad genera confianza. Si alguien necesita ayuda para desvestirse, pregúntale quién quiere que le ayude."},
+{"id": "m42-q4-4", "prompt": "¿Cuál es el propósito principal de cubrir con toallas?", "options": ["Que el aceite no manche la camilla", "Ocultar las manos del terapeuta", "Que tu cliente se sienta tapado, con calor y seguro", "Ahorrar tiempo de lavandería"], "explanation": "Solo se destapa la zona que se trata. Protege la dignidad y además deja claro dónde vas a trabajar."}
+]
+},
+{
+"id": "m42-l5-strokes-more",
+"title": "Las maniobras en detalle: deslizamientos y amasamientos",
+"sections": [
+{"id": "m42-l5-glides", "heading": "Formas de deslizar", "paragraphs": [
+"La lección 19.1 te dio las cinco familias. Estas son las variantes de tu cuaderno.",
+"**Effleurage superficial**: lento y ligero, para relajar y extender el aceite. **Effleurage profundo**: más firme, con más peso del cuerpo. **Effleurage inverso**: ligero, alejándose del corazón. **Deslizamiento**: ligero como una pluma, para terminar.",
+"**Talón de la mano**: una mano encima de la otra, presionando a través del talón.",
+"**Antebrazo**: la parte blanda entre la muñeca y el codo. Estupendo para espaldas y muslos.",
+"**Codo**: fuerte y preciso. Ve despacio y pregunta a menudo. Nunca sobre la columna ni en puntos peligrosos.",
+"**Deslizamiento profundo con los dedos (cincel)**: tres dedos a unos 45 grados, con la otra mano reforzándolos.",
+"**Leva y huso**: una mano plana con el pulgar separado y la otra cerrada en puño alrededor de ese pulgar. El puño hace la presión y el pulgar dirige.",
+"En las extremidades, presiona **hacia el corazón** y vuelve deslizando con suavidad."
+], "picture": "Un cepillo de carpintero, un rodillo y un cincel en la caja de herramientas. La misma madera, distinto acabado.", "memoryAid": {"title": "Ancho antes que estrecho", "text": "Palma, luego antebrazo y después dedos o codo."}, "onTheCouch": "Prueba las cinco en un muslo y pide a la otra persona que puntúe la comodidad de cada una sobre 10.", "simpler": "Puedes deslizar con la palma, el antebrazo, el codo o los dedos. Empieza ancho y suave, y luego ve más estrecho y profundo."},
+{"id": "m42-l5-kneads", "heading": "Formas de amasar", "paragraphs": [
+"**Amasamiento palmar**: presiona y haz círculos con la mano plana. **Amasamiento con pulgar**: círculos pequeños para zonas pequeñas.",
+"**Levantamiento**: separa el músculo del hueso, aprieta con suavidad y suelta.",
+"**Retorcimiento**: las manos se mueven en direcciones opuestas, como al escurrir una toalla. Va bien en muslos y pantorrillas.",
+"**Pinza rodada**: levanta un pliegue de piel entre los dedos y los pulgares y hazlo rodar. Puede escocer, así que ve con suavidad.",
+"**Trabajo con los nudillos**: círculos con los nudillos blandos, bueno para la planta del pie o el glúteo.",
+"El amasamiento lento relaja. El rápido resulta vivo. Calienta primero con effleurage.",
+"Tu cuaderno dice que el amasamiento descompone la grasa y elimina el ácido láctico. La lección 37.5 explica por qué no deberías prometer eso."
+], "picture": "El día de un panadero: presiona la masa, la levanta, la retuerce y la estira con el rodillo.", "memoryAid": {"title": "Presiona, levanta, retuerce, rueda", "text": "Cuatro amasamientos en un orden sensato."}, "onTheCouch": "No pellizques. Si la persona dice «eso pellizca», usa más la palma y menos las yemas.", "simpler": "Amasar es presionar, levantar, retorcer o rodar. Hazlo despacio para relajar y más rápido para activar."}
+],
+"questions": [
+{"id": "m42-q5-1", "prompt": "¿Qué parte de ti hace la presión en la leva y huso?", "options": ["La punta del codo", "El puño que rodea el otro pulgar", "Las yemas de las dos manos", "Todo el antebrazo"], "explanation": "El pulgar de la mano plana es el huso que dirige, y el puño que lo rodea es la leva que presiona. Así ahorras tus pulgares."},
+{"id": "m42-q5-2", "prompt": "¿En qué orden conviene normalmente usar la presión?", "options": ["Primero el codo y al final la palma", "Primero profundo, para ahorrar tiempo", "En cualquier orden, porque al tejido le da igual", "Primero ancho y suave, luego estrecho y profundo"], "explanation": "Los pases anchos calientan el tejido y dejan que la persona se acomode. Empezar con el codo hace que casi todo el mundo se tense."},
+{"id": "m42-q5-3", "prompt": "¿Qué movimiento es el retorcimiento?", "options": ["Dos manos que mueven el músculo en direcciones opuestas", "Golpecitos con el canto de las manos", "Un pliegue de piel que rueda", "Un pase largo hacia el corazón"], "explanation": "Piensa en retorcer una toalla mojada. Hacer rodar un pliegue de piel es la pinza rodada, y los golpecitos son percusión."},
+{"id": "m42-q5-4", "prompt": "En una pierna, ¿hacia dónde deben ir tus pases firmes?", "options": ["Hacia el pie", "Solo en transversal", "Hacia el corazón", "En cualquier dirección con la misma presión"], "explanation": "Los pases firmes siguen el sentido en que la sangre regresa por las venas, y el pase de vuelta es suave. También se usan pases transversales, pero en puntos concretos."}
+]
+},
+{
+"id": "m42-l6-strokes-tap",
+"title": "Fricción, percusión, vibración, compresión y fluidez",
+"sections": [
+{"id": "m42-l6-focus", "heading": "Fricción, compresión y vibración", "paragraphs": [
+"**Fricción**: la piel se mueve **con** tu dedo sobre el tejido de debajo. La **fricción circular** usa círculos pequeños. La **fricción transversal** va en cruz sobre las fibras. Calienta primero, sube poco a poco y nunca la uses en una lesión reciente.",
+"**Compresión**: presiona en vertical, mantén y suelta. Tu cuaderno indica de 10 a 15 segundos, unas tres veces. Usa la palma, el puño, el pulgar o el codo. Se puede añadir un ligero giro.",
+"**Vibración**: un temblor fino a través de las yemas o de la mano plana. La **estática** se queda en un sitio. La **deslizante** avanza. Puede relajar o despertar un músculo, y se puede hacer a través de una toalla.",
+"**Movimiento pasivo**: tú mueves la articulación mientras tu cliente está relajado del todo. **Movimiento activo**: la mueve la persona."
+], "picture": "Un pulgar en un timbre (compresión), una goma que borra una marca (fricción) y un teléfono en silencio (vibración).", "memoryAid": {"title": "Frota, presiona, vibra", "text": "Fricción, compresión, vibración."}, "onTheCouch": "Para la fricción usa muy poco aceite. Si el dedo resbala sobre la piel, no es fricción.", "simpler": "La fricción frota hondo en un punto. La compresión presiona y mantiene. La vibración sacude con suavidad."},
+{"id": "m42-l6-tap", "heading": "Percusión: los tamborileros", "paragraphs": [
+"Toda percusión es rápida, ligera y con rebote, con las muñecas sueltas.",
+"**Percusión con manos ahuecadas** (cupping): suena como un caballo al trote. No es lo mismo que la ventosaterapia con vasos de cristal o de plástico, que necesita formación extra.",
+"**Hachamiento**: los cantos de las manos del lado del meñique, con los dedos sueltos. **Percusión con los puños** y **golpeo**: puños flojos. **Golpeteo con los dedos** (tapotement ligero): solo las yemas, para la cara o para personas delicadas.",
+"Va bien antes del deporte, o para espabilar a alguien al final.",
+"**Nunca** sobre la columna, las espinillas, los riñones o el abdomen, en personas delgadas o frágiles, sobre varices ni sobre una lesión. Tu cuaderno permite la percusión ahuecada suave en el abdomen, pero es más prudente dejarlo fuera mientras estás aprendiendo."
+], "picture": "Una batería: bongos, baquetas, puños y yemas.", "memoryAid": {"title": "Rebota, no aterrices", "text": "La mano se va en cuanto toca."}, "onTheCouch": "Practica en un cojín. Debe sonar parejo y ligero. Si suena sordo y pesado, suelta las muñecas.", "simpler": "La percusión son golpecitos rápidos y ligeros en las partes carnosas. Evita los huesos, los riñones y el abdomen."},
+{"id": "m42-l6-flow", "heading": "Ritmo, contacto y presión", "paragraphs": [
+"**Contacto**: mantén una mano sobre tu cliente mientras te desplazas. Si tienes que romper el contacto, hazlo en una pausa natural.",
+"**Pases de enlace**: un deslizamiento ligero que une un movimiento con el siguiente.",
+"**Ritmo**: constante y parejo. Balancéate desde los tobillos, las rodillas y las caderas.",
+"**Dirección**: a lo largo de las fibras, a través de ellas o en círculos.",
+"**Presión**: empieza suave, sube y termina suave. La espalda y los muslos admiten más. El cuello, el abdomen, los brazos y el pecho admiten menos. La presión viene de inclinarte, no de apretar ni de ir más rápido.",
+"**Pregunta en una escala del 1 al 10**, donde 1 casi no se nota y 10 es demasiado. Acordad un número antes de empezar. Un buen trabajo firme suele sentirse como un 5 a 7, y la persona debe seguir respirando con facilidad."
+], "picture": "Un baile lento. Mantienes el contacto, llevas el compás y no pisas a nadie.", "memoryAid": {"title": "Suave, sube, suave", "text": "Cada secuencia es una colina, no un acantilado."}, "onTheCouch": "Fíjate en si contiene la respiración, encoge los dedos de los pies o aprieta la mandíbula. Eso es un 9, diga lo que diga.", "simpler": "Mantén una mano sobre la persona. Muévete con fluidez. Empieza suave, ve más hondo y termina suave. Pregunta cuánto aprieta del 1 al 10."}
+],
+"questions": [
+{"id": "m42-q6-1", "prompt": "¿Qué diferencia la fricción del effleurage?", "options": ["Siempre usa más aceite", "La piel y el dedo se mueven juntos sobre el tejido profundo", "Cubre toda la espalda en un solo pase", "Se hace con las manos ahuecadas"], "explanation": "En la fricción no se resbala sobre la piel, así que se usa muy poco aceite. El effleurage se desliza por la superficie."},
+{"id": "m42-q6-2", "prompt": "¿Dónde NO debes usar percusión?", "options": ["En los muslos", "En los glúteos", "En las pantorrillas de un corredor sano", "Sobre los riñones"], "explanation": "La parte baja de cada riñón no tiene ninguna costilla delante. Las zonas carnosas, como muslos y glúteos, son los sitios habituales."},
+{"id": "m42-q6-3", "prompt": "¿Cómo debes aumentar la presión?", "options": ["Inclinando poco a poco el peso del cuerpo", "Apretando más fuerte", "Yendo más rápido", "Empujando solo con los pulgares"], "explanation": "Inclinarse es estable y cansa menos las manos. Apretar pellizca, y la velocidad solo hace que parezca apresurado."},
+{"id": "m42-q6-4", "prompt": "Pides una puntuación y la persona dice «9, pero está bien» mientras contiene la respiración. ¿Qué haces?", "options": ["Seguir, porque estuvo de acuerdo", "Subir hasta el 10", "Aflojar", "Dejar de hablarle"], "explanation": "Contener la respiración indica que se está protegiendo. Los músculos se tensan contra el dolor, así que ir más suave suele funcionar mejor."}
+]
+}
+]}

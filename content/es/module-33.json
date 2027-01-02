@@ -1,0 +1,128 @@
+{"lessons": [
+{"id": "m33-l1-shoulder-injuries", "title": "Ritmo del hombro, luxación y la articulación AC",
+"sections": [
+{"id": "m33-l1-rhythm", "heading": "Ritmo escapulohumeral: el brazo y la escápula como pareja de baile",
+"paragraphs": [
+"Cuando levantas el brazo, se mueven dos cosas: el hueso del brazo en su cavidad y la escápula sobre las costillas. La forma en que se reparten el trabajo se llama **ritmo escapulohumeral**.",
+"La pareja no se reparte el trabajo por igual en todo el recorrido. En un estudio, la escápula aportó solo alrededor del 3 por ciento del movimiento en los primeros 30 grados. Entre los 90 y los 120 grados aportó cerca de la mitad. En toda la elevación, el brazo se movió unos 2,3 grados por cada grado de la escápula.",
+"Tu curso da una regla práctica: primero se mueve el brazo y, desde unos 70 u 80 grados, el brazo y la escápula se mueven como una unidad. Muchos manuales redondean la proporción a 2 a 1. Apréndete eso para el examen y recuerda que los hombros reales varían."
+],
+"picture": "Dos bailarines. El brazo empieza en solitario, luego se une la escápula y, a la altura del hombro, ya comparten la pista.",
+"memoryAid": {"title": "Primero el brazo, después la escápula", "text": "Dos partes de brazo por una de escápula, más o menos."},
+"onTheCouch": "Ponte detrás del cliente y observa las dos escápulas mientras sube y baja los brazos despacio. Busca un lado que se eleve antes de tiempo, que sobresalga como un ala o que tiemble al bajar. Compara izquierda y derecha antes de decidir nada.",
+"simpler": "Para levantar el brazo, el hueso del brazo empieza y la escápula se une. Si una escápula se mueve de forma muy distinta a la otra, es una pista."},
+{"id": "m33-l1-disl", "heading": "Luxación de hombro",
+"paragraphs": [
+"Una **luxación** es cuando la bola sale por completo de la cavidad. Una **subluxación** es cuando sale en parte y a menudo vuelve sola a su sitio. La mayoría de los hombros se luxan hacia delante, normalmente tras una caída o un choque con el brazo levantado y separado del cuerpo.",
+"Duele muchísimo, el hombro puede verse deformado y no se mueve con normalidad. El rodete, los ligamentos, los tendones y los nervios también pueden dañarse. Salirse una vez hace más probable que vuelva a salirse. La luxación repetida se llama **inestabilidad crónica de hombro**.",
+"Un hombro luxado necesita urgencias. Nadie debe intentar recolocarlo fuera del hospital, porque eso puede dañar tejidos, nervios y vasos sanguíneos."
+],
+"picture": "Una pelota de golf que se cae de su soporte de un golpe.",
+"memoryAid": {"title": "Si se sale, a urgencias", "text": "No lo muevas, no lo empujes, sujétalo y al hospital."},
+"onTheCouch": "Sujeta el brazo tal como está y pide ayuda. Más adelante, con el alta médica, evita estirar el brazo hacia arriba y atrás, por detrás de la cabeza, y trabaja alrededor del hombro mientras el fisioterapeuta reconstruye la fuerza.",
+"simpler": "Si la bola se sale de la cavidad, la persona necesita un hospital. No intentes nunca recolocarla. Una vez curado, el hombro necesita más fuerza que estiramientos."},
+{"id": "m33-l1-acj", "heading": "La articulación AC",
+"paragraphs": [
+"La **articulación acromioclavicular**, o articulación AC, es donde la clavícula se une con la punta del hombro. La lesión habitual es una caída directa sobre el hombro. Los médicos la llaman separación del hombro, que es distinta de una luxación.",
+"El **grado 1** es un esguince de los ligamentos sin cambio de posición. El **grado 2** rompe los ligamentos AC y estira en parte el siguiente grupo, los ligamentos coracoclaviculares, con un pequeño bulto. El **grado 3** rompe por completo los dos grupos y aparece un bulto mayor en la parte de arriba del hombro. Los grados 4 a 6 son más raros y más graves.",
+"La mayoría de las personas recuperan una buena función sin cirugía, aunque el bulto se quede."
+],
+"picture": "Una escuadra de estante que se suelta de la pared. Un poco floja, medio fuera, y luego el estante cae y la escuadra queda sobresaliendo.",
+"memoryAid": {"title": "El bulto crece con el grado", "text": "Ninguno, pequeño, grande: 1, 2, 3."},
+"onTheCouch": "Deriva cualquier lesión reciente para que la valoren. Más adelante, relaja el trapecio superior, el deltoides y los pectorales, y no hagas presión directa sobre la articulación.",
+"simpler": "La articulación AC es el bulto de arriba del hombro. Caer sobre ella puede estirar o romper sus ligamentos. Por lo general, cuanto mayor es el bulto, mayor es la lesión."}
+],
+"questions": [
+{"id": "m33-q1-1", "prompt": "¿Qué ocurre en los primeros 30 grados al levantar el brazo?", "options": ["Casi todo el movimiento lo hace la escápula", "Casi todo el movimiento lo hace el hueso del brazo en su cavidad", "Los dos se mueven exactamente lo mismo", "Solo se mueve el codo"], "explanation": "En el estudio citado, la escápula aportó solo alrededor del 3 por ciento del movimiento en los primeros 30 grados. Participa más a medida que sube el brazo."},
+{"id": "m33-q1-2", "prompt": "Un cliente se cae en un entrenamiento. El hombro se ve deformado y no puede moverlo. ¿Qué debes hacer?", "options": ["Tirar del brazo para recolocarlo", "Masajear el deltoides para relajarlo", "Pedirle que balancee el brazo", "Sujetar el brazo tal como está y enviarle a urgencias"], "explanation": "Puede ser una luxación. Intentar recolocarlo puede dañar nervios y vasos sanguíneos, así que necesita atención hospitalaria."},
+{"id": "m33-q1-3", "prompt": "¿Qué descripción corresponde a una lesión de grado 3 de la articulación AC?", "options": ["Los dos grupos de ligamentos están rotos y hay un bulto mayor", "Los ligamentos tienen un esguince y nada se ha movido", "La bola ha salido de la cavidad del hombro", "Se ha roto el tendón del bíceps"], "explanation": "En el grado 3, los ligamentos AC y coracoclaviculares están rotos por completo, así que la clavícula queda visiblemente alta. Una bola fuera de su cavidad es una luxación."},
+{"id": "m33-q1-4", "prompt": "¿Qué es una subluxación?", "options": ["Una fractura completa", "Un vientre muscular roto", "Una luxación parcial", "Una bolsa sinovial hinchada"], "explanation": "En una subluxación, las superficies articulares solo se separan en parte, y a menudo vuelven solas a su sitio."}
+]},
+{"id": "m33-l2-biceps", "title": "Roturas del tendón del bíceps: el brazo de Popeye",
+"sections": [
+{"id": "m33-l2-tear", "heading": "Qué se rompe y qué se ve",
+"paragraphs": [
+"El bíceps tiene dos tendones en el hombro. La **cabeza larga** se inserta en la parte superior de la cavidad y atraviesa la articulación. La **cabeza corta** se inserta en la apófisis coracoides. La que suele romperse es la cabeza larga.",
+"Muchas roturas llegan tras un desgaste lento por la edad y el uso excesivo. Otras ocurren de golpe, al levantar algo pesado o al caer sobre el brazo extendido.",
+"Puede haber un chasquido o un estallido, dolor agudo en la parte alta del brazo, moratón, calambres y debilidad. El músculo puede amontonarse más cerca del codo. Ese bulto se llama **deformidad de Popeye**. La cabeza corta suele aguantar, así que la mayoría de las personas aún pueden usar el brazo."
+],
+"picture": "Una persiana enrollable a la que se le ha roto la cuerda de arriba. La persiana cae y se amontona abajo.",
+"memoryAid": {"title": "Cabeza larga, viaje largo", "text": "Pasa por dentro de la articulación, así que se desgasta primero."},
+"onTheCouch": "Un bulto nuevo con moratón necesita revisión médica, no masaje. Si es antiguo y ya se ha revisado, un trabajo suave en la parte alta del brazo y el hombro suele servir para la comodidad y el movimiento.",
+"simpler": "El bíceps tiene dos cuerdas arriba. Una puede romperse y el músculo cae formando un bulto. Normalmente se puede seguir usando el brazo, pero hay que revisarlo."},
+{"id": "m33-l2-test", "heading": "La prueba de Ludington",
+"paragraphs": [
+"La **prueba de Ludington** compara los dos tendones de la cabeza larga. La persona entrelaza las manos encima de la cabeza para que los brazos queden apoyados. Apoyas los dedos en la parte delantera de cada brazo, sobre los tendones de la cabeza larga.",
+"La persona tensa y relaja suavemente los dos bíceps a la vez. Si notas que el tendón se tensa en un lado pero no en el otro, la cabeza larga del lado silencioso puede estar rota.",
+"No hay buena investigación sobre su precisión, así que tómala como una pista. El bulto visible y la historia suelen ser más claros."
+],
+"picture": "Sujetar los hilos de dos cometas. Una tira y la otra cuelga floja.",
+"memoryAid": {"title": "Cabeza, manos, tirón", "text": "Manos en la cabeza, tensa y nota el tirón de los dos tendones."},
+"onTheCouch": "Pide permiso primero, usa las yemas de los dedos con suavidad y no explores nunca una lesión reciente, amoratada y dolorosa. Esa, derívala.",
+"simpler": "Manos en la cabeza, tensa los dos brazos y palpa los dos tendones. Si un lado no se tensa, el tendón puede estar roto."}
+],
+"questions": [
+{"id": "m33-q2-1", "prompt": "¿Qué parte del bíceps suele romperse en el hombro?", "options": ["El tendón de la cabeza corta", "El tendón de la cabeza larga", "El tendón de la apófisis coracoides", "Todo el vientre muscular"], "explanation": "La cabeza larga pasa por la articulación del hombro, así que corre más riesgo. La cabeza corta, en la apófisis coracoides, rara vez se rompe."},
+{"id": "m33-q2-2", "prompt": "¿Qué es la deformidad de Popeye?", "options": ["Una bolsa hinchada en la punta del codo", "Un bulto en la parte de arriba del hombro", "La punta de un dedo doblada", "Un bulto en el brazo donde el bíceps ha caído hacia el codo"], "explanation": "Cuando se rompe la cabeza larga, el músculo se amontona más abajo en el brazo. Una punta del codo hinchada es una bursitis olecraniana, y un bulto encima del hombro es una lesión de la articulación AC."},
+{"id": "m33-q2-3", "prompt": "¿Qué se considera una prueba de Ludington positiva?", "options": ["El tendón no se tensa en el lado afectado", "Hormiguean los dedos", "El codo se bloquea estirado", "La escápula sobresale como un ala"], "explanation": "Notas los dos tendones de la cabeza larga cuando la persona tensa. Si un lado no responde, el tendón puede estar roto."},
+{"id": "m33-q2-4", "prompt": "¿Por qué la mayoría de las personas aún pueden usar el brazo tras una rotura de la cabeza larga?", "options": ["El tendón vuelve a crecer en un día", "El bíceps no hace nada en el codo", "La cabeza corta sigue insertada", "El tríceps dobla el codo en su lugar"], "explanation": "La segunda inserción, la cabeza corta, suele quedar intacta y mantiene el bíceps en funcionamiento."}
+]},
+{"id": "m33-l3-elbow", "title": "El codo de golfista y la punta del codo hinchada",
+"sections": [
+{"id": "m33-l3-golf", "heading": "Codo de golfista (epicondilitis medial)",
+"paragraphs": [
+"El **codo de golfista** es dolor en la cara interna del codo. Los músculos que flexionan la muñeca y giran la palma hacia abajo comparten una inserción tendinosa en el **epicóndilo medial**, el saliente óseo de la cara interna. Repetir la misma acción desgasta esa inserción.",
+"El pronador redondo es el músculo que se afecta con más frecuencia, junto con los flexores de la muñeca. Es habitual entre los 40 y los 60 años, y la mayoría de quienes lo tienen no juegan al golf. Lanzar, jugar al tenis, levantar pesas y las tareas domésticas pueden causarlo.",
+"El dolor o el ardor aparecen poco a poco, a lo largo de semanas o meses, y pueden bajar por el antebrazo. El **nervio cubital** pasa justo por detrás del saliente. El hormigueo en los dedos anular y meñique indica que el nervio puede estar irritado."
+],
+"picture": "Escurrir una toalla mojada todo el día hasta que la cara interna del codo protesta.",
+"memoryAid": {"title": "Golf por dentro, tenis por fuera", "text": "El de golf es medial, el de tenis es lateral. Medial significa más cerca del centro."},
+"onTheCouch": "Compáralo con el codo de tenista pidiéndole que flexione la muñeca contra tu mano. Si duele la cara interna del codo, piensa en el de golfista. Trabaja los flexores del antebrazo, no presiones el surco detrás del saliente y para si hormiguea el meñique.",
+"simpler": "El codo de golfista duele en la cara interna del codo. Doblar la muñeca y agarrar lo empeoran. El hormigueo en el meñique significa que hay un nervio implicado."},
+{"id": "m33-l3-olec", "heading": "Bursitis olecraniana",
+"paragraphs": [
+"El **olécranon** es la punta ósea del codo. Sobre él hay una fina bolsa sinovial. Un golpe, o apoyarse mucho tiempo en él, puede hacer que se llene de líquido. Esto es la **bursitis olecraniana**.",
+"La hinchazón suele ser la primera señal y puede parecer un huevo blando en la punta del codo. El dolor llega después, a medida que se estira, sobre todo al presionar o doblar. La gota y la artritis reumatoide también pueden causarla.",
+"Si está roja, caliente y dolorosa, puede estar infectada. La infección puede pasar a la sangre y poner a la persona muy enferma, así que necesita atención médica el mismo día."
+],
+"picture": "Un estudiante apoyado en los codos durante todos los exámenes hasta que aparece un huevo.",
+"memoryAid": {"title": "Caliente y rojo, derivar", "text": "Una hinchazón fría puede verla el médico de cabecera. Una caliente y roja es urgente."},
+"onTheCouch": "No masajees ni aprietes nunca la hinchazón. Comprueba si hay calor, enrojecimiento y piel rota. Acolcha el codo en la camilla y sugiere que deje de apoyarse en él.",
+"simpler": "La almohadilla de la punta del codo se hincha. No la presiones. Si está caliente y roja, busca ayuda médica ese mismo día."}
+],
+"questions": [
+{"id": "m33-q3-1", "prompt": "¿Dónde duele en el codo de golfista?", "options": ["En la cara externa del codo", "En la cara interna del codo", "En la punta del codo", "En el pliegue de la muñeca"], "explanation": "El codo de golfista es medial, en la cara interna. El codo de tenista está en la cara externa, y la hinchazón en la punta sugiere bursitis."},
+{"id": "m33-q3-2", "prompt": "¿Qué movimiento contra resistencia suele provocar el dolor del codo de golfista?", "options": ["Levantar el dorso de la mano", "Estirar la rodilla", "Encoger los hombros", "Doblar la muñeca hacia la palma"], "explanation": "Los flexores de la muñeca se insertan en el epicóndilo medial, así que la flexión de muñeca contra resistencia carga el tendón dolorido. Levantar el dorso de la mano pone a prueba los extensores, como en el codo de tenista."},
+{"id": "m33-q3-3", "prompt": "Un cliente con codo de golfista nota hormigueo en los dedos anular y meñique. ¿Qué nervio está probablemente irritado?", "options": ["Cubital", "Mediano", "Radial", "Ciático"], "explanation": "El nervio cubital pasa justo por detrás del epicóndilo medial e inerva los dedos anular y meñique. El nervio mediano inerva el lado del pulgar."},
+{"id": "m33-q3-4", "prompt": "La punta del codo de un cliente está hinchada, caliente y roja. ¿Qué debes hacer?", "options": ["Drenarla apretando", "Usar fricción profunda alrededor", "No masajearla y aconsejar atención médica el mismo día", "Vendarla fuerte y seguir"], "explanation": "El calor y el enrojecimiento sugieren una infección, que puede extenderse. Necesita atención médica pronto."}
+]},
+{"id": "m33-l4-forearm-fingers", "title": "Presión en el antebrazo y lesiones de los dedos",
+"sections": [
+{"id": "m33-l4-forearm", "heading": "Síndrome compartimental en el antebrazo",
+"paragraphs": [
+"Los músculos están agrupados en compartimentos envueltos en una fascia dura que apenas se estira. Si la presión sube por dentro, el flujo de sangre baja. Esto es el **síndrome compartimental**. Es más frecuente en la pierna, pero el antebrazo también puede tenerlo.",
+"El tipo **crónico** aparece con el ejercicio y se va con el reposo. Tu curso describe un antebrazo «bombeado» en personas que agarran con fuerza durante mucho tiempo, con tejido tenso y duro y a veces los dedos dormidos.",
+"El tipo **agudo** aparece tras una lesión, o por una venda o un yeso demasiado apretados. El dolor es mucho peor de lo que esperarías y empeora aún más al estirar el músculo. Es una emergencia: llama al número de emergencias de tu zona o de tu país, o ve a urgencias."
+],
+"picture": "Una salchicha que se hincha dentro de una piel que no se estira.",
+"memoryAid": {"title": "Dolor desproporcionado", "text": "Si el dolor es mucho mayor que la lesión, busca ayuda ya."},
+"onTheCouch": "No masajees nunca un miembro con tensión aguda y dolor intenso. Para el tipo que aparece con el ejercicio, sugiere ir al médico de cabecera, y recuerda tus propios antebrazos: los terapeutas viven de agarrar.",
+"simpler": "La hinchazón en un espacio estrecho corta la sangre. Si aparece de golpe con un dolor terrible, llama al número de emergencias de tu zona o de tu país. Si solo aparece con el ejercicio, ve al médico de cabecera."},
+{"id": "m33-l4-fingers", "heading": "Lesiones de los dedos",
+"paragraphs": [
+"Un **esguince de dedo** duele, está hinchado y amoratado, y cuesta moverlo o agarrar con él. Un dolor agudo y repentino con un chasquido puede indicar un **dedo fracturado**. No intentes averiguar cuál es tirando de él. Si es posible que haya fractura, dile que contacte con su línea local de consejo sanitario o con su médico.",
+"En el **dedo en martillo**, un golpe en la punta del dedo rompe el tendón que lo estira. La punta se cae, y la persona puede subirla con la otra mano pero no levantarla sola. Necesita una férula, idealmente con tratamiento en el plazo de una semana. Sin ella, el dedo puede quedar rígido o deformado.",
+"El primer cuidado de un esguince sencillo es reposo, una bolsa de hielo envuelta hasta 20 minutos y quitarse los anillos. Pasados unos días, el movimiento suave ayuda a evitar la rigidez."
+],
+"picture": "El dedo de una marioneta al que le han cortado el hilo de arriba. La punta cabecea y no quiere mirar hacia arriba.",
+"memoryAid": {"title": "Anillos fuera, ¿punta arriba?", "text": "Quita los anillos pronto. Luego pregunta: ¿puede la punta levantarse sola?"},
+"onTheCouch": "No masajees ni tires de un dedo recién lesionado. Una punta de dedo caída, o un dedo que apunta en la dirección equivocada, debe verlo un profesional sanitario, por pequeño que parezca.",
+"simpler": "Los dedos pueden tener un esguince, una fractura o un tendón roto. Una punta de dedo caída necesita una férula cuanto antes. Ante la duda, que lo revisen."}
+],
+"questions": [
+{"id": "m33-q4-1", "prompt": "¿Qué historia sugiere un síndrome compartimental agudo?", "options": ["Una molestia leve al día siguiente de hacer jardinería", "Dolor intenso tras una lesión que empeora al estirar el músculo", "Un chasquido en el pulgar sin dolor", "Piel seca en el antebrazo"], "explanation": "Un dolor mucho mayor de lo esperado, peor al estirar, tras una lesión o bajo una venda apretada es el aviso clásico. Es una emergencia."},
+{"id": "m33-q4-2", "prompt": "¿Qué le pasa al dolor compartimental crónico (de esfuerzo) cuando la persona descansa?", "options": ["Siempre empeora", "Se desplaza al cuello", "Se convierte en un moratón", "Desaparece"], "explanation": "El tipo crónico aparece con el ejercicio y se calma con el reposo. Aun así, merece una visita al médico de cabecera."},
+{"id": "m33-q4-3", "prompt": "¿Qué es el dedo en martillo?", "options": ["Una rotura del tendón que estira la punta del dedo", "Un quiste en la palma", "Una fractura de la muñeca", "Un nervio atrapado en el codo"], "explanation": "Un golpe en la punta del dedo rompe el tendón extensor cerca de su extremo, así que la punta se cae y no se levanta sola."},
+{"id": "m33-q4-4", "prompt": "¿Por qué es sensato quitar pronto los anillos de un dedo lesionado?", "options": ["El metal frena la curación", "Los anillos causan infecciones", "La hinchazón podría dejarlos demasiado apretados para quitarlos", "Hace que el hueso suelde"], "explanation": "Los dedos se hinchan, y un anillo atrapado puede quedar muy apretado. El NHS aconseja quitar las joyas de un dedo dolorido."}
+]}
+]}

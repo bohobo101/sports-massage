@@ -1,0 +1,329 @@
+{
+  "lessons": [
+    {
+      "id": "m13-l1-pelvis",
+      "title": "Der Beckengürtel",
+      "sections": [
+        {
+          "id": "m13-l1-bones",
+          "heading": "Drei Knochen, zu einem verschmolzen",
+          "paragraphs": [
+            "Jeder Hüftknochen beginnt sein Leben als drei getrennte Knochen, das **Darmbein** (Ilium), das **Sitzbein** (Ischium) und das **Schambein** (Pubis). Sie verschmelzen in den späten Teenagerjahren.",
+            "Das Darmbein ist der große, fächerförmige Teil oben. Das Sitzbein liegt hinten und unten. Das Schambein liegt vorn.",
+            "Alle drei treffen im **Acetabulum** (Hüftpfanne) zusammen, einer tiefen Schale auf der Außenseite des Hüftknochens. Diese Schale ist die Pfanne des Hüftgelenks.",
+            "Das ganze Becken besteht aus vier Knochen: den beiden Hüftknochen sowie dem Kreuzbein und dem Steißbein hinten."
+          ],
+          "picture": "Stell dich hin und leg die Hände auf die Hüften. Deine Hände ruhen auf dem Darmbein. Setz dich jetzt auf einen harten Stuhl: Die Knochen, die du dort drückst, sind das Sitzbein. Das Schambein liegt vorn, der Teil, den man in der Öffentlichkeit lieber bedeckt.",
+          "memoryAid": {
+            "title": "Hände auf, sitzen, vorn diskret",
+            "text": "Darmbein: wo deine Hände liegen, wenn du mit den Händen auf den Hüften stehst. Sitzbein: das, worauf du sitzt. Schambein: vorn, wo man in der Öffentlichkeit diskret bleibt."
+          },
+          "onTheCouch": "Die Hände-auf-den-Hüften-Prüfung ist eine echte Orientierung. Wenn du am unteren Rücken oder am Gesäß arbeitest, gibt dir das Darmbein die obere Kante des Beckens als Ausgangspunkt.",
+          "simpler": "Jeder Hüftknochen besteht aus drei verschmolzenen Knochen: dem Darmbein (oben), dem Sitzbein (unten und hinten) und dem Schambein (vorn). Sie treffen sich in der Hüftpfanne, dem Acetabulum. Die beiden Hüftknochen plus Kreuzbein und Steißbein bilden das Becken."
+        },
+        {
+          "id": "m13-l1-landmarks",
+          "heading": "Erhebungen, die du spüren kannst",
+          "paragraphs": [
+            "Der **Darmbeinkamm** (Crista iliaca) ist die gebogene obere Kante des Darmbeins. Du kannst ihn an deiner Taille entlang spüren.",
+            "Am vorderen Ende des Kamms liegt der **vordere obere Darmbeinstachel** (Spina iliaca anterior superior, **ASIS**), der knöcherne Punkt vorn an der Hüfte. Oberschenkelmuskeln setzen hier an.",
+            "Am hinteren Ende des Kamms liegt der **hintere obere Darmbeinstachel** (Spina iliaca posterior superior, **PSIS**). Muskeln und Bänder darum herum können eine kleine Delle in der Haut des unteren Rückens bilden.",
+            "Der **Sitzbeinhöcker** (Tuber ischiadicum) ist die raue Erhebung unten am Sitzbein. Er trägt dein Gewicht, wenn du sitzt, und die Muskeln an der Rückseite des Oberschenkels setzen daran an."
+          ],
+          "picture": "Ein Gürtel. Der Darmbeinkamm ist die Stelle, an der der Gürtel sitzt. Die Schnallenregion vorn auf jeder Seite ist der ASIS. Hinten markieren zwei kleine Dellen knapp unter der Gürtellinie den PSIS.",
+          "memoryAid": {
+            "title": "A für vorn, P für hinten",
+            "text": "ASIS ist anterior (die vorderen Punkte des Gürtels). PSIS ist posterior (die Dellen am Rücken). Beide sind die Enden desselben Kamms."
+          },
+          "onTheCouch": "Bei einer Klientin in Bauchlage helfen dir die PSIS-Dellen, die nahe gelegenen Iliosakralgelenke zu finden. Die Sitzbeinhöcker zeigen dir, wo die Beinbeuger beginnen. Arbeite dort also vorsichtig und nur mit klarer Einwilligung.",
+          "simpler": "Der Darmbeinkamm ist die Oberkante des Hüftknochens an der Taille. Der ASIS ist der knöcherne Punkt vorn, der PSIS liegt hinten (oft als Delle), und die Sitzbeinhöcker sind die Sitzknochen."
+        },
+        {
+          "id": "m13-l1-joints",
+          "heading": "Die Gelenke, die den Ring schließen",
+          "paragraphs": [
+            "Vorn treffen sich die beiden Hüftknochen in der Mitte, in der **Schambeinfuge** (Symphysis pubica).",
+            "Hinten verbindet sich jedes Darmbein mit dem Kreuzbein in einem **Iliosakralgelenk** (ISG). Es ist ein **Gelenk mit Gelenkhöhle** (echtes Gelenk), bewegt sich aber nur sehr wenig, nur ein paar Millimeter, und wird von starken Bändern gehalten.",
+            "Die ISG leiten das Gewicht des Oberkörpers von der Wirbelsäule in die Beine weiter und helfen, Stöße abzufangen.",
+            "Vergleich das mit dem Schultergürtel aus Modul 12, der auf Muskeln schwebt und sich frei bewegt. Das Becken ist stabil gebaut und fest verbunden, weil es dein Gewicht trägt."
+          ],
+          "picture": "Ein steinerner Bogen. Das Kreuzbein ist der Schlussstein oben, eingekeilt zwischen den beiden Hüftknochen. Das Gewicht kommt von der Wirbelsäule auf den Schlussstein und wird durch den Bogen in die Beine weitergegeben.",
+          "memoryAid": {
+            "title": "Schulter schwebt, Becken verriegelt",
+            "text": "Schultergürtel: schwebendes Surfbrett, gebaut, um sich zu bewegen. Beckengürtel: steinerner Bogen mit einem Schlussstein (dem Kreuzbein), gebaut, um Gewicht zu tragen."
+          },
+          "onTheCouch": "Klientinnen zeigen manchmal auf einen Schmerz direkt über den PSIS-Dellen und sagen: „Mein ISG“. Notiere, wohin sie zeigen, und verweise, wenn du dir unsicher bist. Deine Aufgabe ist das Weichgewebe darum herum, nicht die Diagnose des Gelenks.",
+          "simpler": "Die Hüftknochen treffen sich vorn in der Schambeinfuge und sind hinten über die Iliosakralgelenke mit dem Kreuzbein verbunden. Die ISG bewegen sich kaum. Sie leiten das Gewicht von der Wirbelsäule in die Beine."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m13-q1-1",
+          "prompt": "Welche drei Knochen verschmelzen zu jedem Hüftknochen?",
+          "options": [
+            "Darmbein, Sitzbein, Schambein",
+            "Darmbein, Kreuzbein, Steißbein",
+            "Oberschenkelknochen, Darmbein, Schambein",
+            "Sitzbein, Kreuzbein, Schambein"
+          ],
+          "answer": 0,
+          "explanation": "Darmbein, Sitzbein und Schambein: Hände auf, sitzen, vorn. Kreuzbein und Steißbein gehören zum Becken, aber nicht zum Hüftknochen, und genau darin liegt die Falle bei den Antworten zwei und vier. Der Oberschenkelknochen ist der Knochen des Oberschenkels."
+        },
+        {
+          "id": "m13-q1-2",
+          "prompt": "Auf welchem Teil des Beckens sitzt du?",
+          "options": [
+            "Dem Darmbeinkamm",
+            "Dem ASIS",
+            "Den Sitzbeinhöckern",
+            "Der Schambeinfuge"
+          ],
+          "answer": 2,
+          "explanation": "Den Sitzbeinhöckern, das „Sitz-Bein“. Der Darmbeinkamm ist dort, wo deine Hände an der Taille ruhen, der ASIS ist der vordere Punkt der Hüfte, und die Schambeinfuge ist das Gelenk vorn."
+        },
+        {
+          "id": "m13-q1-3",
+          "prompt": "Was ist das Acetabulum?",
+          "options": [
+            "Die Pfanne des Hüftgelenks",
+            "Das Gelenk zwischen Kreuzbein und Darmbein",
+            "Die obere Kante des Darmbeins",
+            "Ein Muskel der Hüfte"
+          ],
+          "answer": 0,
+          "explanation": "Die Hüftpfanne, in der Darmbein, Sitzbein und Schambein zusammentreffen. Kreuzbein und Darmbein treffen sich im ISG, die obere Kante des Darmbeins ist der Darmbeinkamm, und es ist ein Knochenmerkmal, kein Muskel."
+        },
+        {
+          "id": "m13-q1-4",
+          "prompt": "Was ist die Hauptaufgabe der Iliosakralgelenke?",
+          "options": [
+            "Viel Bewegung, wie bei der Schulter",
+            "Das Gewicht von der Wirbelsäule in die Beine leiten",
+            "Den Oberschenkel nach außen drehen",
+            "Die beiden Hüftknochen vorn verbinden"
+          ],
+          "answer": 1,
+          "explanation": "Das Gewicht von der Wirbelsäule in die Beine leiten: der Schlussstein im Bogen. Die ISG bewegen sich nur wenige Millimeter, sie gleichen also überhaupt nicht der Schulter. Den Oberschenkel nach außen zu drehen ist Muskelarbeit, und das vordere Gelenk ist die Schambeinfuge."
+        }
+      ]
+    },
+    {
+      "id": "m13-l2-hip-joint",
+      "title": "Das Hüftgelenk",
+      "sections": [
+        {
+          "id": "m13-l2-joint",
+          "heading": "Eine tiefe Pfanne für das Gewicht",
+          "paragraphs": [
+            "Das Hüftgelenk ist ein **Kugelgelenk** zwischen dem Kopf des **Oberschenkelknochens** (Femur) und dem Acetabulum.",
+            "Anders als die flache Schulterpfanne ist das Acetabulum tief und umfasst einen großen Bereich des **Femurkopfes**. Vertieft wird es zusätzlich durch einen Rand aus Faserknorpel, das **Labrum acetabulare** (Pfannenlippe).",
+            "Weil die Hüfte das Körpergewicht trägt, tauscht sie einen Teil der Bewegungsfreiheit gegen Stabilität ein. Sie bewegt sich trotzdem in alle Richtungen, nur weniger weit als die Schulter."
+          ],
+          "picture": "Vergleich den Golfball auf dem Tee der Schulter mit einem Ei, das fest in einem Eierbecher steht. Das Ei kann sich in jede Richtung drehen, ist aber viel schwerer umzuwerfen.",
+          "memoryAid": {
+            "title": "Schulter auf dem Tee, Hüfte im Eierbecher",
+            "text": "Schulter: Ball auf dem Tee, ist sehr beweglich, fällt leicht herunter. Hüfte: Ei im Eierbecher, bewegt sich weniger, bleibt stehen. Das Labrum (die Gelenklippe) ist ein Gummirand an beiden Bechern."
+          },
+          "onTheCouch": "Weil die Hüfte so stabil ist, zeigt sich eine steife Hüfte meist als eingeschränkter Bewegungsumfang und nicht als lockeres Gelenk. Wenn du die Hüfte einer Klientin passiv bewegst, vergleiche links und rechts und notiere jeden Unterschied.",
+          "simpler": "Die Hüfte ist wie die Schulter ein Kugelgelenk, aber die Pfanne ist viel tiefer. Sie bewegt sich weniger als die Schulter, ist aber viel stabiler, weil sie das Körpergewicht trägt."
+        },
+        {
+          "id": "m13-l2-ligaments",
+          "heading": "Bänder, die dich einschrauben",
+          "paragraphs": [
+            "Die Gelenkkapsel ist stark und verdickt sich zu drei Bändern: dem **Ligamentum iliofemorale**, dem **Ligamentum pubofemorale** und dem **Ligamentum ischiofemorale**. Jedes ist nach dem Knochen benannt, von dem es ausgeht, und alle drei verlaufen zum Oberschenkelknochen.",
+            "Wenn du dich aufrecht hinstellst (Hüftstreckung), spannen sich diese Bänder an und ziehen den Femurkopf in die Pfanne. So kannst du dich mit sehr wenig Muskelkraft aufrecht halten.",
+            "Ein kleines Band des Femurkopfes verläuft im Inneren des Gelenks. Es gibt wenig Halt, aber es führt eine Arterie zum Femurkopf.",
+            "Ein „Hüftbruch“ ist meist ein Bruch des **Schenkelhalses** (Collum femoris), häufig bei älteren Menschen, besonders bei Osteoporose. Die Hüfte ist außerdem anfällig für **Arthrose**."
+          ],
+          "picture": "Ein Schraubdeckel. Wenn du dich aufrecht hinstellst, drehen sich die drei Bänder wie ein Deckel, der aufgeschraubt wird, und ziehen die Kugel fest in die Pfanne.",
+          "memoryAid": {
+            "title": "Aufrecht stehen, festschrauben",
+            "text": "Ilio-, pubo-, ischiofemoral: Jedes ist nach einem der drei Hüftknochen aus Lektion 13.1 benannt, und alle enden am Oberschenkelknochen. Aufrecht stehen schraubt sie fest."
+          },
+          "onTheCouch": "Ältere Klientinnen oder Menschen mit Osteoporose hatten vielleicht einen Hüftbruch oder eine Prothese. Frag bei der Erstbesprechung danach, denn das kann die Lagerung und den zulässigen Druck verändern.",
+          "simpler": "Drei starke Bänder, die nach den drei Hüftknochen benannt sind, umgeben das Hüftgelenk. Wenn du dich aufrecht hinstellst, spannen sie sich an und halten die Kugel in der Pfanne. Ein Hüftbruch ist meist ein Bruch am Hals des Oberschenkelknochens."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m13-q2-1",
+          "prompt": "Warum ist die Hüfte stabiler als die Schulter?",
+          "options": [
+            "Sie hat eine tiefere Pfanne und starke Bänder",
+            "Sie hat keine Pfannenlippe",
+            "Sie bewegt sich nur in einer Ebene",
+            "Die Rotatorenmanschette hält sie fest"
+          ],
+          "answer": 0,
+          "explanation": "Eine tiefe Pfanne und starke Bänder: das Ei im Eierbecher. Die Hüfte hat sehr wohl eine Pfannenlippe, sie bewegt sich in allen drei Ebenen, und die Rotatorenmanschette gehört zur Schulter, nicht zur Hüfte."
+        },
+        {
+          "id": "m13-q2-2",
+          "prompt": "Was passiert mit den Hüftbändern, wenn du dich aufrecht hinstellst?",
+          "options": [
+            "Sie werden locker",
+            "Sie spannen sich an und ziehen den Femurkopf in die Pfanne",
+            "Sie reißen",
+            "Nichts, sie arbeiten nur im Sitzen"
+          ],
+          "answer": 1,
+          "explanation": "Sie spannen sich an, wie ein Deckel, der aufgeschraubt wird, sodass du mit wenig Muskelkraft stehen kannst. Locker werden ist das Gegenteil, Reißen ist nicht normal, und sie arbeiten am meisten im Stehen, nicht im Sitzen."
+        },
+        {
+          "id": "m13-q2-3",
+          "prompt": "Welches dieser Bänder gehört NICHT zu den drei Bändern der Hüftkapsel?",
+          "options": [
+            "Iliofemorale",
+            "Pubofemorale",
+            "Ischiofemorale",
+            "Sakrofemorale"
+          ],
+          "answer": 3,
+          "explanation": "Das Sakrofemorale gibt es nicht. Die drei echten Bänder sind nach den drei Hüftknochen benannt (Darmbein, Schambein, Sitzbein). Das Kreuzbein ist keiner der Hüftknochen, daran erkennst du den Fehler."
+        },
+        {
+          "id": "m13-q2-4",
+          "prompt": "Ein „Hüftbruch“ ist meist ein Bruch…",
+          "options": [
+            "Des Darmbeinkamms",
+            "Des Schenkelhalses",
+            "Des Kreuzbeins",
+            "Der Schambeinfuge"
+          ],
+          "answer": 1,
+          "explanation": "Des Schenkelhalses, der schmale Teil direkt unter dem Kugelkopf. Darmbeinkamm und Kreuzbein sind Beckenknochen, und die Schambeinfuge ist ein Gelenk, nicht der übliche Bruch."
+        }
+      ]
+    },
+    {
+      "id": "m13-l3-hip-muscles",
+      "title": "Muskeln der Hüfte",
+      "sections": [
+        {
+          "id": "m13-l3-front",
+          "heading": "Iliopsoas: der Kniehebemuskel",
+          "paragraphs": [
+            "Der **Iliopsoas** (Hüftlendenmuskel) besteht aus zwei Muskeln, dem **Psoas major** (großer Lendenmuskel) und dem **Musculus iliacus** (Darmbeinmuskel). Sie verbinden sich und setzen mit einer gemeinsamen Sehne am **Trochanter minor** (kleiner Rollhügel) des Femurs an. Er ist der stärkste Beuger der Hüfte.",
+            "Der Psoas major beginnt an den unteren Brustwirbeln und an den Lendenwirbeln (T12 bis L4). Der Iliacus beginnt innen im Becken des Darmbeins.",
+            "Weil der Psoas an der Wirbelsäule ansetzt, hilft er auch, die natürliche Lendenkrümmung im Stehen zu halten, und kann den Rumpf beugen."
+          ],
+          "picture": "Marschieren in einer Kapelle, die Knie hoch. Jedes Hochziehen des Knies ist der Iliopsoas, der den Oberschenkel aus der Tiefe von Bauch und Becken hochzieht.",
+          "memoryAid": {
+            "title": "Ilio vom Darmbein, Psoas von der Wirbelsäule",
+            "text": "Der Name verrät, wo er liegt: Ilio- vom Darmbein, Psoas von der Lendenwirbelsäule. Zusammen heben sie das Knie."
+          },
+          "movements": {
+            "everyday": "Treppensteigen, aus dem Auto steigen und Sprinten.",
+            "yoga": "Die Beine im Boot hochhalten und das Knie im Baum anheben. Er wird am hinteren Bein des tiefen Ausfallschritts länger."
+          },
+          "onTheCouch": "Klientinnen, die den ganzen Tag sitzen oder viel Rad fahren, halten die Hüfte stundenlang gebeugt. Der Iliopsoas liegt tief im Bauchraum, deshalb arbeitest du mit großer Sorgfalt an ihm oder lockerst ihn mit Dehnungen statt mit tiefem Druck.",
+          "simpler": "Der Iliopsoas ist der wichtigste Muskel, der das Knie hochhebt (Hüftbeugung). Er besteht aus dem großen Lendenmuskel, der von der unteren Wirbelsäule kommt, und dem Darmbeinmuskel aus dem Inneren des Beckens."
+        },
+        {
+          "id": "m13-l3-glutes",
+          "heading": "Die Gesäßmuskeln: Kraft und Gleichgewicht",
+          "paragraphs": [
+            "Der **Musculus gluteus maximus** (großer Gesäßmuskel) ist der größte der drei und der wichtigste Strecker der Hüfte: Er zieht den Oberschenkel nach hinten, etwa beim Treppensteigen oder beim Aufstehen aus der Hocke.",
+            "Der **Musculus gluteus medius** (mittlerer Gesäßmuskel) und der **Musculus gluteus minimus** (kleiner Gesäßmuskel) liegen darunter, seitlich am Becken. Sie führen den Oberschenkel zur Seite ab (Abduktion) und drehen ihn nach innen.",
+            "Ihre wichtigste Aufgabe ist es, das Becken waagerecht zu halten. Wenn du auf einem Bein stehst, verhindert der mittlere Gesäßmuskel auf dieser Seite, dass das Becken auf der anderen Seite absinkt. Ist er schwach, sinkt die gegenüberliegende Hüfte bei jedem Schritt ab. Das nennt man **Trendelenburg-Gangbild**.",
+            "Der **Musculus tensor fasciae latae** (**TFL**, Spanner der Fascia lata) sitzt vorn an der Hüfte. Zusammen mit dem großen Gesäßmuskel zieht er am **Tractus iliotibialis** (**ITB**), einem langen Streifen zähen Bindegewebes an der Außenseite des Oberschenkels bis zum Schienbein."
+          ],
+          "picture": "Ein Kellner, der beim Gehen ein Tablett mit Getränken trägt. Der mittlere Gesäßmuskel ist die ruhige Hand des Kellners, die das Tablett (dein Becken) bei jedem Schritt waagerecht hält. Ist die Hand schwach, rutschen die Gläser auf der anderen Seite herunter.",
+          "memoryAid": {
+            "title": "Maximus drückt, Medius balanciert",
+            "text": "Maximus ist die maximale Kraft zum Schieben nach hinten (Treppen, Kniebeugen). Medius sitzt in der Mitte der Seite und hält das Tablett beim Gehen waagerecht."
+          },
+          "movements": {
+            "everyday": "Maximus: Treppen, Hügel und Aufstehen. Medius und Minimus: Gehen, seitliches Gehen und Stehen auf einem Bein.",
+            "yoga": "Maximus hebt die Hüfte in der Brücke. Medius und Minimus stabilisieren das Becken im Baum und im Krieger III."
+          },
+          "onTheCouch": "Beobachte eine Klientin beim Gehen, bevor du beginnst. Wenn bei jedem Schritt eine Seite des Beckens absinkt, könnte der mittlere Gesäßmuskel des Standbeins schwach sein. Notiere das für eine Überweisung oder einen Übungsrat. Der ITB selbst ist zähes Bindegewebe, deshalb arbeite an den Muskeln, die daran ziehen, statt den Streifen zu schrubben.",
+          "simpler": "Der große Gesäßmuskel schiebt das Bein nach hinten. Der mittlere und der kleine Gesäßmuskel führen das Bein zur Seite und halten das Becken beim Gehen waagerecht. TFL und großer Gesäßmuskel ziehen am ITB an der Außenseite des Oberschenkels."
+        },
+        {
+          "id": "m13-l3-deep",
+          "heading": "Tiefe Drehmuskeln und Adduktoren",
+          "paragraphs": [
+            "Unter dem großen Gesäßmuskel liegen sechs kleine tiefe Außenrotatoren: der **Musculus piriformis** (Birnenmuskel), der **Musculus obturatorius internus** (innerer Hüftlochmuskel), der **Musculus obturatorius externus** (äußerer Hüftlochmuskel), der **Musculus gemellus superior** (oberer Zwillingsmuskel), der **Musculus gemellus inferior** (unterer Zwillingsmuskel) und der **Musculus quadratus femoris** (viereckiger Oberschenkelmuskel). Sie drehen den Oberschenkel nach außen und helfen, das Hüftgelenk ruhig zu halten.",
+            "Der Piriformis (lateinisch für „birnenförmig“) verläuft von der Vorderseite des Kreuzbeins zum **Trochanter major** (großer Rollhügel). Der **Ischiasnerv** (Nervus ischiadicus) verlässt das Becken meist knapp darunter. Bei manchen Menschen verläuft der Nerv oder ein Teil davon durch den Muskel.",
+            "Auf der Innenseite des Oberschenkels bringen die **Adduktoren** (Musculus adductor longus, brevis und magnus) die Beine wieder zusammen. Der **Musculus pectineus** (Kammmuskel) hilft dabei ebenfalls."
+          ],
+          "picture": "Eine Birne, die oben auf einem dicken Seil liegt. Die Birne ist der Piriformis, das Seil ist der Ischiasnerv. Wird die Birne fest und schwer, kann sie das Seil darunter einquetschen.",
+          "memoryAid": {
+            "title": "Die Birne auf dem Seil",
+            "text": "Piriformis heißt birnenförmig. Der Ischiasnerv verläuft knapp unter der Birne, deshalb kann ein verspannter Piriformis auf ihn drücken und Beschwerden bis ins Gesäß und Bein schicken."
+          },
+          "movements": {
+            "everyday": "Außenrotatoren: den Fuß nach außen drehen, um aus dem Auto zu steigen. Adduktoren: mit den Knien zugreifen, wenn du reitest.",
+            "yoga": "Die tiefen Außenrotatoren helfen, den vorderen Oberschenkel im Krieger II nach außen zu drehen. Die Adduktoren werden länger im Gebundenen Winkel und in den Vorbeugen mit gespreizten Beinen."
+          },
+          "onTheCouch": "Gesäßschmerzen, die im Sitzen schlimmer werden, können vom gereizten Ischiasnerv durch den Piriformis herrühren. Kribbeln, Taubheit oder Schwäche im Bein sind Zeichen, innezuhalten und zu verweisen, weil sie eine ärztliche Untersuchung brauchen.",
+          "simpler": "Sechs kleine tiefe Muskeln unter dem Gesäß drehen den Oberschenkel nach außen. Der größte ist der Piriformis, und der Ischiasnerv verläuft knapp darunter. Die Adduktoren an der Innenseite des Oberschenkels ziehen die Beine zusammen."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m13-q3-1",
+          "prompt": "Welcher Muskel ist der stärkste Beuger der Hüfte?",
+          "options": [
+            "Großer Gesäßmuskel",
+            "Iliopsoas",
+            "Piriformis",
+            "Großer Adduktor"
+          ],
+          "answer": 1,
+          "explanation": "Der Iliopsoas, der Kniehebemuskel. Der große Gesäßmuskel macht das Gegenteil, die Streckung. Der Piriformis dreht den Oberschenkel nach außen, und der große Adduktor zieht die Beine hauptsächlich zusammen."
+        },
+        {
+          "id": "m13-q3-2",
+          "prompt": "Die linke Hüfte einer Klientin sinkt jedes Mal ab, wenn sie auf dem rechten Bein steht. Welcher Muskel ist am wahrscheinlichsten geschwächt?",
+          "options": [
+            "Linker mittlerer Gesäßmuskel",
+            "Rechter mittlerer Gesäßmuskel",
+            "Rechter Iliopsoas",
+            "Linker Piriformis"
+          ],
+          "answer": 1,
+          "explanation": "Der rechte mittlere Gesäßmuskel, die ruhige Hand auf dem Standbein. Die linke Seite ist die verlockende Antwort, weil man dort das Absinken sieht, aber der Muskel der Standseite muss das Tablett waagerecht halten. Iliopsoas und Piriformis halten das Becken nicht hauptsächlich waagerecht."
+        },
+        {
+          "id": "m13-q3-3",
+          "prompt": "Welcher Nerv verläuft meist knapp unter dem Piriformis?",
+          "options": [
+            "Femoralnerv",
+            "Ischiasnerv",
+            "Radialnerv",
+            "Vagusnerv"
+          ],
+          "answer": 1,
+          "explanation": "Der Ischiasnerv, das Seil unter der Birne. Der Femoralnerv verläuft an der Vorderseite des Oberschenkels, der Radialnerv liegt im Arm, und der Vagusnerv ist ein Hirnnerv aus Modul 6."
+        },
+        {
+          "id": "m13-q3-4",
+          "prompt": "Welcher Muskel ist der wichtigste Strecker der Hüfte?",
+          "options": [
+            "Großer Gesäßmuskel",
+            "Kleiner Gesäßmuskel",
+            "Tensor fasciae latae",
+            "Darmbeinmuskel"
+          ],
+          "answer": 0,
+          "explanation": "Der große Gesäßmuskel, die maximale Schubkraft für Treppen und Kniebeugen. Der kleine Gesäßmuskel führt ab und dreht den Oberschenkel nach innen, der TFL arbeitet am ITB, und der Darmbeinmuskel gehört zum Iliopsoas, einem Beuger."
+        },
+        {
+          "id": "m13-q3-5",
+          "prompt": "Was bewirken die Adduktoren?",
+          "options": [
+            "Das Bein zur Seite bewegen",
+            "Die Beine wieder zusammenführen",
+            "Das Knie heben",
+            "Den Oberschenkel nach außen drehen"
+          ],
+          "answer": 1,
+          "explanation": "Sie führen die Beine zusammen, zurück zur Körpermitte. Das Wegbewegen zur Seite ist die Abduktion (mittlerer und kleiner Gesäßmuskel), das Heben des Knies macht der Iliopsoas, und das Nach-außen-Drehen übernehmen die tiefen Außenrotatoren."
+        }
+      ]
+    }
+  ]
+}

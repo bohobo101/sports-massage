@@ -1,0 +1,504 @@
+{
+  "lessons": [
+    {
+      "id": "m5-l1-neck-shoulders-arms",
+      "title": "Cou, épaules et bras",
+      "sections": [
+        {
+          "id": "m5-l1-map",
+          "heading": "Votre corps est une ville",
+          "paragraphs": [
+            "Bienvenue sur la carte des muscles. Pensez au corps comme à une ville. Chaque zone (cou, épaules, bras, tronc, hanches, jambes) est un quartier, et les gros muscles en sont les grands axes. Apprenez les axes quartier par quartier, et vous trouverez votre chemin vers n’importe quel problème.",
+            "La bonne nouvelle : la plupart des noms de muscles sont une description, pas un mot de passe. Ils indiquent la forme, la taille, l’endroit où se trouve le muscle, ou le nombre de ses points d’origine. Déchiffrez le code, et le nom fait la moitié du travail de mémorisation à votre place.",
+            "Nous allons avancer de la tête aux pieds. Cette leçon couvre le cou, les épaules et les bras."
+          ],
+          "picture": "Vous êtes chauffeur de taxi et vous passez « l’examen des taxis londoniens » pour le corps humain. Votre passager monte et dit « biceps, s’il vous plaît ». Vous ne paniquez pas, car vous savez qu’il se trouve dans le quartier du bras, côté avant, comme un chauffeur londonien connaît Baker Street.",
+          "memoryAid": {
+            "title": "Les noms sont des indices",
+            "text": "Bi veut dire deux, tri veut dire trois, quadri veut dire quatre. Maximus est le plus grand, médius est le moyen. Rectus est droit, oblique est en biais. Lisez le nom, trouvez le muscle."
+          },
+          "onTheCouch": "Vos notes et votre formateur utiliseront ces noms toute la journée. « Trapèze supérieur gauche tendu » indique à un autre thérapeute exactement où aller, alors que « nœud dans l’épaule » ne le fera jamais.",
+          "simpler": "Les noms des muscles décrivent en général le muscle : sa forme, sa taille, sa position ou le nombre de ses points d’origine. Nous apprendrons les principaux muscles zone par zone, en commençant par le cou."
+        },
+        {
+          "id": "m5-l1-scm",
+          "heading": "Sterno-cléido-mastoïdien (SCM) : le voisin curieux",
+          "paragraphs": [
+            "Ne laissez pas le nom vous effrayer. Découpez-le en trois : sterno (le sternum), cléido (la clavicule) et **mastoïde** (la bosse osseuse juste derrière et sous l’oreille). Le nom est l’itinéraire : il part du sternum et de la clavicule et remonte jusqu’à la mastoïde. Tout le monde l’appelle le **SCM**.",
+            "Vous en avez un de chaque côté. Un SCM qui travaille seul tourne la tête du côté opposé et l’incline. Les deux ensemble font fléchir la tête vers l’avant.",
+            "Vous vous souvenez de **controlatéral** du module 1 ? Le SCM est votre premier muscle controlatéral. Le gauche tourne votre visage vers la droite."
+          ],
+          "picture": "Votre voisin curieux entend un bruit de l’autre côté de la clôture, à sa droite. Il tourne brusquement la tête pour regarder, et un gros câble ressort du côté gauche de son cou. Ce câble est le SCM gauche, qui fait le mouvement.",
+          "memoryAid": {
+            "title": "Le câble qui fait le contraire",
+            "text": "Sterno, cléido, mastoïde : sternum, clavicule, derrière l’oreille. Le SCM fait le contraire : le gauche regarde à droite."
+          },
+          "movements": {
+            "everyday": "Regarder par-dessus son épaule avant de changer de voie, ou relever la tête de l’oreiller.",
+            "yoga": "Tourner la tête dans le Triangle ou la Torsion assise. Le SCM du côté opposé à la torsion fait le travail."
+          },
+          "onTheCouch": "Voici l’astuce pour trouver n’importe quel muscle : demandez-lui de faire son travail. Demandez à votre client de tourner la tête loin de vous, et le SCM de votre côté ressort comme une corde. Juste sous le SCM passe la gaine carotidienne, qui achemine les grosses artères vers la tête. N’appuyez donc jamais profondément sur le devant du cou.",
+          "simpler": "Le SCM est un muscle en sangle de chaque côté du cou. Il part du sternum et de la clavicule pour remonter jusqu’à la bosse derrière l’oreille. Un côté tourne la tête du côté opposé. Les deux côtés ensemble font fléchir la tête vers l’avant."
+        },
+        {
+          "id": "m5-l1-trapezius",
+          "heading": "Trapèze : le cerf-volant dans le dos",
+          "paragraphs": [
+            "Le **trapèze** est un gros muscle plat qui couvre l’arrière du cou et le haut du dos. Il part du crâne et de la colonne, et se fixe sur l’omoplate et la clavicule.",
+            "Il a trois rôles principaux pour les omoplates : les soulever (le haussement d’épaules), les rapprocher et les abaisser. Il incline aussi la tête vers l’arrière.",
+            "Vous vous souvenez du haussement d’épaules du module 1 ? C’est un mouvement du plan frontal, et c’est le trapèze qui le fait."
+          ],
+          "picture": "Mettez le trapèze gauche et le droit côte à côte, et ils forment un gigantesque cerf-volant en forme de losange dans votre dos. Le haut du cerf-volant est attaché à l’arrière du crâne, les ailes s’étendent jusqu’aux épaules, et la queue descend le long du milieu du dos.",
+          "memoryAid": {
+            "title": "Haut, serrer, bas",
+            "text": "Le trapèze supérieur monte, le trapèze moyen serre, le trapèze inférieur tire vers le bas. Le cerf-volant soulève, pince et redescend."
+          },
+          "movements": {
+            "everyday": "Hausser les épaules, porter des sacs de courses et atteindre une étagère haute.",
+            "yoga": "Rapprocher les omoplates dans le Cobra, et les tourner vers le haut quand les bras passent au-dessus de la tête dans le Guerrier 1."
+          },
+          "onTheCouch": "Voici l’astuce pour trouver n’importe quel muscle : demandez-lui de faire son travail. Posez les mains sur le haut des épaules de votre client et demandez-lui de hausser les épaules. Le trapèze supérieur se durcit sous vos doigts.",
+          "simpler": "Le trapèze est un grand muscle plat à l’arrière du cou et du haut du dos. Il soulève les omoplates (haussement d’épaules), les rapproche et les abaisse. Il incline aussi la tête vers l’arrière."
+        },
+        {
+          "id": "m5-l1-deltoid",
+          "heading": "Deltoïde : l’épaulette des années 80",
+          "paragraphs": [
+            "Le **deltoïde** est le gros muscle qui donne sa forme arrondie à l’épaule. Il tire son nom de la lettre grecque delta (Δ), parce qu’il a la forme d’un triangle.",
+            "C’est le muscle principal qui lève le bras sur le côté (**abduction**). Il a une partie antérieure, une partie moyenne et une partie postérieure : la partie antérieure lève le bras vers l’avant (**flexion**), la partie moyenne le lève sur le côté, et la partie postérieure le ramène en arrière (**extension**)."
+          ],
+          "picture": "Une épaulette triangulaire d’un costume de pouvoir des années 1980, cousue directement sur votre épaule. Prenez une pose de super-héros, bras écartés : ce sont vos deltoïdes qui lèvent.",
+          "memoryAid": {
+            "title": "Delta, triangle",
+            "text": "Delta est un triangle, donc le deltoïde est votre épaulette triangulaire. L’avant lève vers l’avant, le milieu lève sur le côté, l’arrière tire vers l’arrière."
+          },
+          "movements": {
+            "everyday": "Enfiler un manteau, soulever un enfant ou atteindre un placard.",
+            "yoga": "Tenir les bras tendus sur les côtés dans le Guerrier 2, où la partie moyenne doit continuer à travailler pour les maintenir en l’air."
+          },
+          "onTheCouch": "Voici l’astuce pour trouver n’importe quel muscle : demandez-lui de faire son travail. Demandez à votre client de lever le bras sur le côté en opposant une petite résistance avec votre main, et vous sentirez le milieu du deltoïde se tendre.",
+          "simpler": "Le deltoïde est le muscle arrondi au-dessus de l’épaule, en forme de triangle. Il lève le bras sur le côté. Sa partie avant lève le bras vers l’avant et sa partie arrière le ramène en arrière."
+        },
+        {
+          "id": "m5-l1-pecs-lats",
+          "heading": "Pectoraux et grand dorsal : l’étreinte et la traction",
+          "paragraphs": [
+            "Le **grand pectoral** (les pecs) est un gros muscle en éventail qui traverse le haut de la poitrine. Il ramène le bras en travers du devant du corps (**adduction**), le tourne vers l’intérieur, et aide à le lever vers l’avant. Pensez à une grande accolade.",
+            "Le **grand dorsal** (les lats) est un muscle large et triangulaire du bas du dos. Il tire le bras levé vers le bas et vers l’arrière (extension), le ramène sur le côté et le tourne vers l’intérieur. C’est un muscle de l’escalade, de l’aviron et de la natation.",
+            "Les pectoraux travaillent sur le devant, les grands dorsaux sur le dos. Les deux ramènent le bras vers le corps."
+          ],
+          "picture": "Pectoraux : vous accueillez votre mamie à l’aéroport avec une énorme étreinte d’ours. Grands dorsaux : vous vous hissez le long d’un mur d’escalade, en tirant chaque main vers votre hanche.",
+          "memoryAid": {
+            "title": "Les pecs enlacent, les lats tirent",
+            "text": "Les pecs enlacent à l’avant. Les lats tirent à l’arrière."
+          },
+          "movements": {
+            "everyday": "Pecs : pousser une lourde porte ou faire une accolade. Lats : se hisser, ou démarrer une tondeuse avec un cordon.",
+            "yoga": "Les pecs travaillent quand on descend de la Planche vers la Planche basse. Les lats s’allongent quand les bras passent au-dessus de la tête dans le Chien tête en bas."
+          },
+          "onTheCouch": "Les nageurs, les rameurs et les grimpeurs demandent beaucoup à leurs grands dorsaux. Quand un client vous dit son sport, vous pouvez déjà imaginer quelles routes de la carte musculaire supportent le plus de trafic.",
+          "simpler": "Les pectoraux sont sur la poitrine. Ils ramènent le bras en travers du devant du corps, comme dans une étreinte. Les grands dorsaux sont sur le bas du dos. Ils tirent le bras vers le bas et vers l’arrière, comme dans l’escalade ou l’aviron."
+        },
+        {
+          "id": "m5-l1-biceps-triceps",
+          "heading": "Biceps et triceps : les partenaires de comptoir",
+          "paragraphs": [
+            "Le **biceps brachial** se trouve à l’avant du haut du bras. Bi veut dire deux, car il part de deux points. Il plie le coude, et il tourne aussi la paume vers le haut (**supination**, la position de portage de la soupe vue au module 1).",
+            "Le **triceps brachial** se trouve à l’arrière du haut du bras. Tri veut dire trois : il a trois chefs, appelés chef long, chef latéral et chef médial. Il redresse le coude. Le chef long aide aussi à ramener le bras vers l’arrière au niveau de l’épaule.",
+            "Ce sont des partenaires de côtés opposés : quand l’un plie le coude, l’autre le redresse."
+          ],
+          "picture": "Au pub, votre biceps lève la pinte jusqu’à votre bouche (le coude se plie, la paume vers le haut). Votre triceps repousse le verre vide à travers le comptoir pour qu’on le remplisse (le coude se redresse).",
+          "memoryAid": {
+            "title": "Ramener, repousser",
+            "text": "Le biceps ramène vers soi, le triceps repousse. Deux chefs à l’avant, trois à l’arrière."
+          },
+          "movements": {
+            "everyday": "Biceps : soulever un sac de courses ou tourner un tournevis paume vers le haut. Triceps : se relever d’un fauteuil.",
+            "yoga": "Le triceps garde les coudes tendus dans la Planche et contrôle la flexion quand on descend vers la Planche basse. Le biceps aide quand on approfondit une Flexion avant avec les mains."
+          },
+          "onTheCouch": "Voici l’astuce pour trouver n’importe quel muscle : demandez-lui de faire son travail. Demandez à votre client de plier le coude contre votre main, et le biceps ressort. Demandez-lui de repousser votre main en tendant le bras, et le triceps prend le relais.",
+          "simpler": "Le biceps est à l’avant du haut du bras. Il plie le coude et tourne la paume vers le haut. Le triceps est à l’arrière du haut du bras. Il redresse le coude. Ils travaillent comme des partenaires opposés."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m5-q1-1",
+          "prompt": "Le SCM gauche se contracte seul. Dans quel sens le visage tourne-t-il ?",
+          "options": [
+            "Vers la gauche",
+            "Vers la droite",
+            "Droit vers le bas",
+            "Droit vers le haut"
+          ],
+          "explanation": "Vers la droite. Un SCM tourne la tête du côté opposé : le câble qui fait le contraire. Regarder droit vers le bas demande les deux SCM ensemble, et incliner la tête vers le haut et l’arrière est un travail du trapèze."
+        },
+        {
+          "id": "m5-q1-2",
+          "prompt": "Quel muscle soulève les omoplates quand on hausse les épaules ?",
+          "options": [
+            "Deltoïde",
+            "Grand dorsal",
+            "Trapèze",
+            "Grand pectoral"
+          ],
+          "explanation": "Le trapèze : le cerf-volant soulève. Le deltoïde déplace le bras, pas l’omoplate. Les grands dorsaux tirent le bras vers le bas et l’arrière, et les pectoraux le ramènent en travers du devant, donc aucun des deux ne fait un haussement d’épaules."
+        },
+        {
+          "id": "m5-q1-3",
+          "prompt": "Quel muscle tire son nom d’une lettre grecque en forme de triangle ?",
+          "options": [
+            "Deltoïde",
+            "Trapèze",
+            "Triceps brachial",
+            "Biceps brachial"
+          ],
+          "explanation": "Le deltoïde, d’après delta (Δ). Triceps peut tenter à cause du chiffre trois, mais tri veut dire trois chefs, pas trois côtés. Le biceps a deux points d’origine, et le trapèze est le cerf-volant."
+        },
+        {
+          "id": "m5-q1-4",
+          "prompt": "Quel muscle plie le coude et tourne la paume vers le haut ?",
+          "options": [
+            "Triceps brachial",
+            "Deltoïde",
+            "Grand dorsal",
+            "Biceps brachial"
+          ],
+          "explanation": "Le biceps brachial, qui lève la pinte. Le triceps fait l’inverse et redresse le coude. Le deltoïde et les grands dorsaux déplacent le bras au niveau de l’épaule, pas du coude."
+        },
+        {
+          "id": "m5-q1-5",
+          "prompt": "Un client est un passionné d’escalade. Quel muscle du dos, le muscle de la « traction », risque-t-il de beaucoup travailler ?",
+          "options": [
+            "Grand pectoral",
+            "Grand dorsal",
+            "Sterno-cléido-mastoïdien",
+            "Deltoïde"
+          ],
+          "explanation": "Le grand dorsal : les lats tirent. Il tire le bras levé vers le bas et l’arrière, exactement ce que demande l’escalade. Les pectoraux sont le muscle de l’étreinte, à l’avant, le SCM tourne la tête, et le deltoïde lève surtout le bras."
+        }
+      ]
+    },
+    {
+      "id": "m5-l2-trunk",
+      "title": "Le tronc : votre corset intégré",
+      "sections": [
+        {
+          "id": "m5-l2-rectus",
+          "heading": "Grand droit de l’abdomen : les abdos en tablette",
+          "paragraphs": [
+            "**Rectus** veut dire droit, et « abdominis » signifie qu’il se trouve dans l’abdomen. Donc : le muscle droit du ventre. Il descend tout droit sur le devant du ventre, du pubis jusqu’au sternum et aux côtes.",
+            "Il est découpé en blocs par des bandes de tissu résistant appelées **intersections tendineuses**. Quand les blocs se développent, on obtient les fameuses abdos en tablette.",
+            "Son rôle est de recourber le tronc vers l’avant, comme dans un abdominal. C’est la flexion de la colonne."
+          ],
+          "picture": "Une barre de chocolat collée tout droit sur le devant de votre ventre, carrés compris. Chaque abdominal plie la barre en la recourbant.",
+          "memoryAid": {
+            "title": "Rectus est droit",
+            "text": "Rectus est droit, comme une règle, tout du long au milieu. On se redresse, on s’assoit, on a des abdos en tablette."
+          },
+          "movements": {
+            "everyday": "Se redresser au lit, ou se pencher vers l’avant pour toucher ses orteils dans le bain.",
+            "yoga": "Travaille dans la Posture du bateau et la Planche pour stabiliser le tronc. Il s’allonge dans le Cobra."
+          },
+          "onTheCouch": "Vous verrez « grand droit de l’abdomen » dans les programmes d’entraînement et les comptes rendus de kinésithérapie. Vous savez maintenant que cela désigne simplement le muscle droit du ventre qui sert aux abdominaux.",
+          "simpler": "Le grand droit de l’abdomen est un muscle long et droit sur le devant du ventre. Des bandes de tissu le découpent en blocs, qui donnent l’aspect des abdos en tablette. Il recourbe le tronc vers l’avant, comme dans un abdominal."
+        },
+        {
+          "id": "m5-l2-obliques",
+          "heading": "Obliques externe et interne : les mains dans les poches",
+          "paragraphs": [
+            "Oblique veut dire en biais. Les **obliques** se trouvent sur les côtés du ventre, et leurs fibres courent en diagonale.",
+            "L’**oblique externe** est au-dessus. Ses fibres descendent et rentrent vers l’intérieur, dans le même sens que vos doigts quand vous glissez vos mains dans vos poches de devant. L’**oblique interne** est dessous, avec des fibres à angle droit des précédentes, qui montent et rentrent.",
+            "Ensemble, ils tournent le tronc et le penchent sur le côté."
+          ],
+          "picture": "Un jeune dégourdi appuyé contre un mur, les mains dans ses poches de devant, les doigts pointant vers le bas et vers l’intérieur. Ces doigts dessinent la ligne des obliques externes.",
+          "memoryAid": {
+            "title": "Mains dans les poches",
+            "text": "Obliques externes : mains dans les poches, doigts vers le bas et vers l’intérieur. Les obliques internes les croisent à angle droit. Les obliques tournent et s’inclinent sur le côté."
+          },
+          "movements": {
+            "everyday": "Se tourner pour attraper une ceinture de sécurité, ou se pencher pour ramasser un sac posé à côté de soi.",
+            "yoga": "Tourner le tronc dans la Torsion assise, et soutenir le corps dans la Planche latérale."
+          },
+          "onTheCouch": "Quand un client se tourne ou se penche sur le côté pour atteindre quelque chose, ce sont les obliques qui travaillent. Si un client dit qu’il a mal en se tournant, les obliques sont une des routes de votre carte à considérer, avec les muscles du dos.",
+          "simpler": "Les obliques sont sur les côtés du ventre, avec des fibres en biais. La couche externe descend et rentre, comme des mains qui glissent dans des poches. La couche interne la croise. Elles tournent le tronc et le penchent sur le côté."
+        },
+        {
+          "id": "m5-l2-transversus",
+          "heading": "Transverse de l’abdomen : la ceinture",
+          "paragraphs": [
+            "Le plus profond des muscles du ventre. Vous souvenez-vous du plan transversal du module 1, qui coupe en travers ? Le **transverse de l’abdomen** court lui aussi en travers, en enveloppant l’abdomen comme la partie avant d’une ceinture.",
+            "Son rôle est de comprimer l’abdomen. Il travaille fort chaque fois que vous expirez avec force, par exemple lors d’une grosse toux."
+          ],
+          "picture": "Une dame de l’époque victorienne qu’on lace dans un corset. Chaque traction sur les lacets est le transverse de l’abdomen qui rentre le ventre.",
+          "memoryAid": {
+            "title": "Transverse traverse",
+            "text": "Transverse traverse, comme une ceinture. Couche la plus profonde, grande compression."
+          },
+          "movements": {
+            "everyday": "Tousser, rire aux éclats ou gonfler un ballon.",
+            "yoga": "Rentrer le ventre en expirant fortement, dans n’importe quelle posture."
+          },
+          "onTheCouch": "Il est trop profond pour être massé directement, mais vous entendrez les entraîneurs et les clients en parler tout le temps dans le cadre du « gainage ». Vous savez maintenant que c’est le muscle en ceinture qui comprime l’abdomen.",
+          "simpler": "Le transverse de l’abdomen est le muscle du ventre le plus profond. Ses fibres traversent le corps comme une ceinture. Il comprime l’abdomen, par exemple quand vous toussez fort."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m5-q2-1",
+          "prompt": "Quel muscle recourbe le tronc vers l’avant dans un abdominal ?",
+          "options": [
+            "Oblique externe",
+            "Transverse de l’abdomen",
+            "Grand droit de l’abdomen",
+            "Grand dorsal"
+          ],
+          "explanation": "Le grand droit de l’abdomen, le muscle droit des abdos en tablette. Les obliques font surtout la torsion et l’inclinaison latérale, le transverse comprime comme une ceinture, et les grands dorsaux sont dans le dos et déplacent le bras."
+        },
+        {
+          "id": "m5-q2-2",
+          "prompt": "Dans quel sens courent les fibres de l’oblique externe ?",
+          "options": [
+            "Vers le bas et vers l’intérieur, comme des mains qui glissent dans les poches de devant",
+            "Droit de haut en bas",
+            "Tout droit en travers, comme une ceinture",
+            "Vers le haut et vers l’extérieur, en direction des aisselles"
+          ],
+          "explanation": "Vers le bas et vers l’intérieur : les mains dans les poches. Droit de haut en bas, c’est le grand droit, et tout droit en travers comme une ceinture, c’est le transverse. Vers le haut et vers l’extérieur est une mauvaise direction pour n’importe quel muscle du ventre ici."
+        },
+        {
+          "id": "m5-q2-3",
+          "prompt": "Quel muscle du ventre est le plus profond et comprime l’abdomen comme une ceinture ?",
+          "options": [
+            "Grand droit de l’abdomen",
+            "Oblique interne",
+            "Oblique externe",
+            "Transverse de l’abdomen"
+          ],
+          "explanation": "Le transverse de l’abdomen : transverse traverse, comme une ceinture. Le grand droit est en surface, sur le devant. Les obliques sont superposés sur les côtés, avec des fibres en diagonale."
+        }
+      ]
+    },
+    {
+      "id": "m5-l3-hips-thighs",
+      "title": "Hanches et cuisses",
+      "sections": [
+        {
+          "id": "m5-l3-iliopsoas",
+          "heading": "Iliopsoas : le releveur de genou",
+          "paragraphs": [
+            "**Iliopsoas** désigne deux muscles qui partagent un seul tendon : le **grand psoas** et l’**iliaque**. Le psoas part de la colonne lombaire, l’iliaque de l’intérieur du bassin, et les deux se fixent sur le haut du **fémur**, sur une bosse appelée le **petit trochanter**.",
+            "C’est le principal fléchisseur de hanche : il lève la cuisse vers l’avant et relève le genou."
+          ],
+          "picture": "Un soldat de plomb qui défile devant Buckingham Palace, genoux bien hauts, un, deux, un, deux. Chaque levée de genou est l’iliopsoas. Et notre lémurien du module 1 est toujours assis sur vos fémurs, et il vit un trajet cahoteux.",
+          "memoryAid": {
+            "title": "Le psoas fait le pas",
+            "text": "Le psoas fait le pas : l’iliopsoas lève le genou, marche soldat, marche."
+          },
+          "movements": {
+            "everyday": "Monter les escaliers, marcher au pas et lever la jambe pour monter dans la voiture.",
+            "yoga": "Maintenir les jambes levées dans la Posture du bateau. Sur la jambe arrière du Guerrier 1 ou de la Fente basse, il s’allonge."
+          },
+          "onTheCouch": "Il se trouve au plus profond de l’abdomen et du bassin, ce n’est donc pas un muscle sur lequel on appuie simplement. Votre formateur vous montrera si et comment travailler à proximité. Pour l’instant, sachez que « fléchisseur de hanche » dans le récit d’un client désigne en général l’iliopsoas.",
+          "simpler": "L’iliopsoas est le principal fléchisseur de hanche. Il est formé de deux muscles, le grand psoas et l’iliaque, qui se rejoignent et se fixent sur le haut du fémur. Il lève le genou vers le haut et vers l’avant."
+        },
+        {
+          "id": "m5-l3-glutes",
+          "heading": "Grand et moyen fessiers : le derrière et le niveau à bulle",
+          "paragraphs": [
+            "Maximus veut dire le plus grand. Le **grand fessier** est le plus gros des muscles fessiers, et il ramène la cuisse vers l’arrière (extension de hanche), comme l’élan avant de donner un coup de pied dans un ballon.",
+            "Medius veut dire moyen. Le **moyen fessier** est plus profond, sur le côté de la hanche. C’est le muscle principal qui écarte la jambe sur le côté (abduction de hanche).",
+            "Le moyen fessier a un second rôle très important : quand vous vous tenez sur une jambe, il empêche le bassin de tomber du côté opposé. Chaque pas est un moment passé sur une jambe, il travaille donc pendant toute la marche ou la course."
+          ],
+          "picture": "Grand fessier : le gros moteur dans votre poche arrière, qui ramène votre jambe en arrière pour taper dans un ballon. Moyen fessier : un serveur debout sur une jambe, qui porte un plateau de boissons sur la hanche. Si le moyen fessier s’éteint, le plateau bascule et les boissons se renversent partout.",
+          "memoryAid": {
+            "title": "Maxi et médi",
+            "text": "Maximus est le plus grand, le gros frappeur. Medius est moyen, le niveau à bulle qui garde les hanches à plat."
+          },
+          "movements": {
+            "everyday": "Grand fessier : se lever d’une chaise et monter les escaliers. Moyen fessier : chaque pas que vous faites, et se tenir sur une jambe pour mettre une chaussette.",
+            "yoga": "Le grand fessier lève les hanches dans le Pont et travaille dans la Chaise. Le moyen fessier garde le bassin horizontal sur la jambe d’appui dans l’Arbre."
+          },
+          "onTheCouch": "Un test simple que font les kinésithérapeutes : demandez au client de se tenir sur une jambe. Si le bassin reste horizontal, le moyen fessier fait son travail. Si l’autre côté s’abaisse, notez-le et parlez-en à votre formateur.",
+          "simpler": "Le grand fessier est le plus gros muscle fessier et il ramène la cuisse vers l’arrière. Le moyen fessier est sur le côté de la hanche. Il écarte la jambe sur le côté et garde le bassin horizontal quand on se tient sur une jambe."
+        },
+        {
+          "id": "m5-l3-quads",
+          "heading": "Quadriceps : l’équipe des quatre",
+          "paragraphs": [
+            "Quadri veut dire quatre. Le **quadriceps** est une équipe de quatre muscles sur le devant de la cuisse : le **droit fémoral**, le **vaste latéral**, le **vaste médial** et le **vaste intermédiaire**.",
+            "Leur travail commun est de tendre (étendre) le genou. Le droit fémoral aide aussi à lever le genou au niveau de la hanche.",
+            "Le vaste latéral est à l’extérieur, le vaste médial à l’intérieur, le droit fémoral descend au milieu, dessus, et le vaste intermédiaire se cache dessous, sous le droit fémoral."
+          ],
+          "picture": "Quatre copains dans une équipe de tir à la corde, qui tirent tous sur la même corde pour tendre votre genou et donner un coup de pied dans un ballon. Trois sont devant, et un (l’intermédiaire) se cache dessous, et tire toujours.",
+          "memoryAid": {
+            "title": "Positions de l’équipe",
+            "text": "Latéral à l’extérieur, médial à l’intérieur, droit tout droit au milieu, intermédiaire au milieu dessous. Quatre copains, un coup de pied."
+          },
+          "movements": {
+            "everyday": "Se lever, descendre les escaliers et donner un coup de pied dans un ballon.",
+            "yoga": "Maintenir les genoux fléchis dans la Chaise, et contrôler le genou avant dans le Guerrier 1 et le Guerrier 2."
+          },
+          "onTheCouch": "Voici l’astuce pour trouver n’importe quel muscle : demandez-lui de faire son travail. Demandez à votre client, allongé sur le dos, de contracter la cuisse comme s’il enfonçait l’arrière du genou dans la table. Vous sentirez toute l’équipe des quatre se raffermir.",
+          "simpler": "Le quadriceps est formé de quatre muscles sur le devant de la cuisse. Ensemble, ils tendent le genou. Le droit fémoral est au milieu, dessus. Le vaste latéral est à l’extérieur, le vaste médial à l’intérieur, et le vaste intermédiaire est dessous."
+        },
+        {
+          "id": "m5-l3-hamstrings",
+          "heading": "Ischio-jambiers : les partenaires opposés des quadriceps",
+          "paragraphs": [
+            "Trois muscles à l’arrière de la cuisse : le **biceps fémoral** à l’extérieur (latéral), et le **demi-tendineux** et le **demi-membraneux** à l’intérieur (médial).",
+            "Ils fléchissent le genou et ramènent la cuisse vers l’arrière (extension de hanche). Le chef court du biceps fémoral ne traverse que le genou, pas la hanche.",
+            "Ce sont les partenaires opposés des quadriceps : les quadriceps tendent le genou, les **ischio-jambiers** le plient. Les élongations des ischio-jambiers sont courantes dans les sports qui demandent beaucoup de sprints, de départs et d’arrêts, comme le football et le basket."
+          ],
+          "picture": "Deux maisons jumelées du côté intérieur de la rue (les deux jumelles) et une maison individuelle du côté extérieur (le biceps fémoral). Les trois ont des élastiques attachés à votre genou, qui tirent votre talon vers vos fesses.",
+          "memoryAid": {
+            "title": "Deux demis à l’intérieur",
+            "text": "Deux demis à l’intérieur, le biceps fémoral à l’extérieur. Les quadriceps tendent, les ischios fléchissent."
+          },
+          "movements": {
+            "everyday": "Se pencher vers l’avant pour ramasser quelque chose, et marcher ou courir.",
+            "yoga": "S’allongent dans la Flexion avant et le Chien tête en bas. Travaillent pour aider à lever les hanches dans le Pont."
+          },
+          "onTheCouch": "Demandez à n’importe quel footballeur ce qu’il pense de ses ischio-jambiers, car les élongations sont courantes dans son sport. Client allongé sur le ventre, demandez-lui de plier doucement le genou contre votre main, et vous sentirez les ischio-jambiers se tendre.",
+          "simpler": "Les ischio-jambiers sont trois muscles à l’arrière de la cuisse. Deux (le demi-tendineux et le demi-membraneux) sont à l’intérieur, et un (le biceps fémoral) est à l’extérieur. Ils plient le genou et ramènent la cuisse vers l’arrière."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m5-q3-1",
+          "prompt": "Quel muscle lève la cuisse vers l’avant au niveau de la hanche ?",
+          "options": [
+            "Grand fessier",
+            "Iliopsoas",
+            "Ischio-jambiers",
+            "Moyen fessier"
+          ],
+          "explanation": "L’iliopsoas, le soldat du défilé. Le grand fessier et les ischio-jambiers font l’inverse et ramènent la cuisse vers l’arrière. Le moyen fessier écarte la jambe sur le côté."
+        },
+        {
+          "id": "m5-q3-2",
+          "prompt": "Un client se tient sur sa jambe droite et sa hanche gauche s’abaisse. Quel muscle ne fait pas son travail ?",
+          "options": [
+            "Le moyen fessier droit",
+            "Le grand fessier gauche",
+            "Le droit fémoral droit",
+            "L’iliopsoas gauche"
+          ],
+          "explanation": "Le moyen fessier droit, le serveur sur la jambe d’appui. Il maintient le bassin à l’horizontale depuis le côté d’appui, donc quand le côté gauche s’abaisse, regardez le moyen fessier droit. Le grand fessier ramène la cuisse en arrière, le droit fémoral tend le genou, et l’iliopsoas lève le genou."
+        },
+        {
+          "id": "m5-q3-3",
+          "prompt": "Quel muscle du quadriceps se cache sous le droit fémoral ?",
+          "options": [
+            "Vaste latéral",
+            "Vaste médial",
+            "Biceps fémoral",
+            "Vaste intermédiaire"
+          ],
+          "explanation": "Le vaste intermédiaire, le membre de l’équipe caché dessous. Le latéral est à l’extérieur et le médial à l’intérieur. Le biceps fémoral ne fait pas partie de l’équipe des quadriceps : c’est un ischio-jambier, à l’arrière de la cuisse."
+        },
+        {
+          "id": "m5-q3-4",
+          "prompt": "Quel groupe musculaire à l’arrière de la cuisse plie le genou ?",
+          "options": [
+            "Quadriceps",
+            "Gastrocnémien",
+            "Ischio-jambiers",
+            "Iliopsoas"
+          ],
+          "explanation": "Les ischio-jambiers. Les quadriceps sont leurs partenaires opposés à l’avant, et ils tendent le genou. Le gastrocnémien aide aussi à plier le genou, mais il se trouve au mollet, pas à la cuisse. L’iliopsoas lève la cuisse au niveau de la hanche."
+        },
+        {
+          "id": "m5-q3-5",
+          "prompt": "Quel ischio-jambier se trouve à l’extérieur (latéral) de la cuisse ?",
+          "options": [
+            "Demi-tendineux",
+            "Biceps fémoral",
+            "Demi-membraneux",
+            "Droit fémoral"
+          ],
+          "explanation": "Le biceps fémoral, la maison individuelle du côté extérieur. Les deux jumelles sont à l’intérieur. Le droit fémoral est un quadriceps sur le devant de la cuisse."
+        }
+      ]
+    },
+    {
+      "id": "m5-l4-lower-leg",
+      "title": "La partie basse de la jambe",
+      "sections": [
+        {
+          "id": "m5-l4-tibialis",
+          "heading": "Tibial antérieur : le releveur d’orteils",
+          "paragraphs": [
+            "Le **tibial antérieur** se trouve sur le devant de la partie basse de la jambe, du côté externe du **tibia** (l’os de la jambe). Antérieur veut dire devant, donc le nom indique où il se trouve.",
+            "C’est le muscle principal qui relève le pied vers le tibia (**dorsiflexion**). Il tourne aussi la plante du pied vers l’intérieur (**inversion**)."
+          ],
+          "picture": "Vous êtes coincé dans une file d’attente terriblement lente, et vous tapez du pied d’impatience : orteils en l’air, orteils vers le bas, orteils en l’air. Chaque « orteils en l’air » est le tibial antérieur.",
+          "memoryAid": {
+            "title": "Le tapoteur d’orteils",
+            "text": "Le tibial antérieur se trouve sur le devant du tibia et tire le devant du pied vers le haut, comme quand on tapote des orteils dans une file d’attente."
+          },
+          "movements": {
+            "everyday": "Relever les orteils pour passer une bordure, et abaisser le pied doucement après chaque appui du talon.",
+            "yoga": "Ramener les orteils vers les tibias dans la Posture du bâton, et aider aux petites corrections de cheville dans l’Arbre."
+          },
+          "onTheCouch": "Voici l’astuce pour trouver n’importe quel muscle : demandez-lui de faire son travail. Client allongé sur le dos, demandez-lui de ramener ses orteils vers son nez en poussant contre votre main. Le tibial antérieur se raffermit sur le côté externe de l’os de la jambe.",
+          "simpler": "Le tibial antérieur est sur le devant de la partie basse de la jambe, à côté de l’os de la jambe. Il relève le pied vers le tibia et tourne la plante vers l’intérieur."
+        },
+        {
+          "id": "m5-l4-calf",
+          "heading": "Gastrocnémien et soléaire : l’équipe du mollet",
+          "paragraphs": [
+            "Le mot gastrocnémien vient de mots grecs qui signifient « ventre de la jambe ». C’est le muscle volumineux qui donne sa forme au mollet. Il a deux chefs, interne et externe, qui partent du fémur. Comme il part au-dessus du genou, il traverse le genou et aide à le plier.",
+            "Le **soléaire** est large et plat, et il se trouve sous le **gastrocnémien**. Il part sous le genou, du tibia et de la fibula.",
+            "Les deux rejoignent le **tendon d’Achille** (aussi appelé **tendon calcanéen**), qui se fixe sur l’os du talon. Ensemble, ils abaissent le pied en flexion plantaire, comme quand on saute ou qu’on se tient sur la pointe des pieds."
+          ],
+          "picture": "Le gastrocnémien est une grosse cuisse de poulet bien visible à l’arrière de votre jambe. Le soléaire est l’assiette plate sur laquelle elle repose. Les deux se réunissent en une seule corde, le tendon d’Achille, qui tire votre talon vers le haut pour atteindre l’étagère du haut.",
+          "memoryAid": {
+            "title": "Le ventre visible, le soléaire dessous",
+            "text": "Gastrocnémien veut dire ventre de la jambe : la bosse visible. Le soléaire tire son nom de la sole, un poisson plat, et il est couché dessous. Les deux tirent sur le tendon d’Achille pour pointer les orteils."
+          },
+          "movements": {
+            "everyday": "Se tenir sur la pointe des pieds, prendre appui pour marcher et sauter.",
+            "yoga": "S’allonge dans le Chien tête en bas quand les talons cherchent le sol. Travaille quand on se dresse sur la pointe des pieds."
+          },
+          "onTheCouch": "Voici l’astuce pour trouver n’importe quel muscle : demandez-lui de faire son travail. Client allongé sur le ventre, demandez-lui d’appuyer la plante du pied contre votre main, comme sur une pédale de voiture. Le mollet se tend et vous pouvez suivre le trajet jusqu’au tendon d’Achille.",
+          "simpler": "Le mollet compte deux muscles principaux. Le gastrocnémien est en surface et traverse le genou. Le soléaire est plat et se trouve dessous. Les deux se fixent sur le talon par le tendon d’Achille et abaissent le pied."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m5-q4-1",
+          "prompt": "Quel muscle relève le pied vers le tibia ?",
+          "options": [
+            "Soléaire",
+            "Gastrocnémien",
+            "Tibial antérieur",
+            "Biceps fémoral"
+          ],
+          "explanation": "Le tibial antérieur, le tapoteur d’orteils du devant de la jambe. Le soléaire et le gastrocnémien font l’inverse et abaissent le pied. Le biceps fémoral est un ischio-jambier de la cuisse."
+        },
+        {
+          "id": "m5-q4-2",
+          "prompt": "Quel muscle du mollet traverse le genou en plus de la cheville ?",
+          "options": [
+            "Gastrocnémien",
+            "Soléaire",
+            "Tibial antérieur",
+            "Le soléaire et le tibial antérieur"
+          ],
+          "explanation": "Le gastrocnémien, car ses deux chefs partent du fémur, au-dessus du genou. Le soléaire part sous le genou, du tibia et de la fibula, il ne travaille donc que la cheville. Le tibial antérieur est sur le devant de la jambe, pas sur le mollet."
+        },
+        {
+          "id": "m5-q4-3",
+          "prompt": "Le gastrocnémien et le soléaire rejoignent tous deux quel tendon ?",
+          "options": [
+            "Tendon patellaire",
+            "Tendon d’Achille (calcanéen)",
+            "Tendon des ischio-jambiers",
+            "Tendon du biceps"
+          ],
+          "explanation": "Le tendon d’Achille, aussi appelé tendon calcanéen, qui se fixe sur l’os du talon (le calcanéus). Le tendon patellaire est au-devant du genou, les tendons des ischio-jambiers sont derrière le genou, et le tendon du biceps est au coude."
+        }
+      ]
+    }
+  ]
+}

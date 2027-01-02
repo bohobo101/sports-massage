@@ -25,6 +25,7 @@ import Review from './pages/Review';
 import Practise from './pages/Practise';
 import MuscleCards from './pages/MuscleCards';
 import Mnemonics from './pages/Mnemonics';
+import MixUps from './pages/MixUps';
 import { LessonRoute, lessonTitle } from './pages/Lesson';
 import Home from './pages/Home';
 import NotFound from './pages/NotFound';
@@ -54,6 +55,7 @@ export const ROUTES: Record<string, { title: string; Page: ComponentType }> = {
   '/review': { title: `Questions to revisit: ${APP_NAME}`, Page: Review },
   '/muscle-cards': { title: `Muscle cards: ${APP_NAME}`, Page: MuscleCards },
   '/mnemonics': { title: `Memory aids: ${APP_NAME}`, Page: Mnemonics },
+  '/mix-ups': { title: `Common mix-ups: ${APP_NAME}`, Page: MixUps },
   '/privacy': { title: `Privacy notice: ${APP_NAME}`, Page: Privacy },
   '/settings': { title: `Settings: ${APP_NAME}`, Page: Settings },
   '/superusers': { title: `Superusers: ${APP_NAME}`, Page: Superusers },
@@ -92,7 +94,9 @@ export default function App() {
 
   // On route change: new title, page view (only sent after consent), and focus the h1 so screen readers hear the new page.
   useEffect(() => {
-    document.title = route.title;
+    // Titles read "Page: app name". The page part is translated; lesson titles arrive already translated.
+    const name = route.title.split(`: ${APP_NAME}`)[0];
+    document.title = pageTitle(t(name), APP_NAME);
     trackPage(path);
     if (first.current) { first.current = false; return; }
     window.scrollTo(0, 0);
@@ -103,6 +107,7 @@ export default function App() {
   const canInst = useSyncExternalStore(subscribe, canInstall, () => false);
   const tabs: NavItem[] = TABS.map(([href, label, icon]) => ({ href, label: t(label), icon, current: path === href || (href === '/lessons' && /^\/(lessons|modules)\//.test(path)) }));
   const menuItems: MenuItem[] = [
+    { label: t('Common mix-ups'), icon: 'memory', href: '/mix-ups' },
     { label: t('Feedback'), icon: 'feedback', href: '/feedback' },
     ...(canInst ? [{ label: t('Install app'), icon: 'install', onClick: () => void install() } as MenuItem] : []),
     { label: t('Privacy'), icon: 'lock', href: '/privacy' },
@@ -118,7 +123,7 @@ export default function App() {
       <main id="main" ref={main} tabIndex={-1} className="wrap">
         <LanguageAsk headings={ASK_HEADINGS} />
         <CrashGuard key={path} title={STANDARD.crash.title} body={`${STANDARD.crash.saved} ${STANDARD.crash.body}`} action={STANDARD.crash.action}
-          others={[{ label: t('All lessons'), href: '/lessons' }, { label: t('Home'), href: '/' }, { label: STANDARD.crash.tell, href: '/feedback' }]}><Page /></CrashGuard>
+          others={[{ label: t('All lessons'), href: '/lessons' }, { label: t('Home'), href: '/' }, { label: t(STANDARD.crash.tell), href: '/feedback' }]}><Page /></CrashGuard>
       </main>
       <TabBar tabs={tabs} />
       <TeacherSlot path={path} />

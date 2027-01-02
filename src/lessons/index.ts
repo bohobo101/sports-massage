@@ -1,12 +1,17 @@
 import type { Lesson, Module, Question } from './types';
 import { useEffect, useState } from 'react';
+import { useLang } from '../kit-shared/components/Language';
+import type { Lang } from '../kit-shared/lib/lang';
+import { loadLessonTranslations, localiseLessons } from './localise';
 
 export type LessonData = { LESSONS: Lesson[]; MODULES: Module[] };
 
 let loaded: LessonData | null = null;
+const byLang = new Map<Lang, Promise<LessonData>>();
+const readyLang = new Map<Lang, LessonData>();
 
-/** The lesson text and module list, loaded once on first use. Pages show a short wait until it arrives. */
-export function loadLessonData(): Promise<LessonData> {
+/** The English lesson text and module list, loaded once on first use. Pages show a short wait until it arrives. */
+function loadEnglish(): Promise<LessonData> {
   if (loaded) return Promise.resolve(loaded);
   return import('./content').then((m) => {
     loaded = { LESSONS: m.LESSONS, MODULES: m.MODULES };
@@ -14,19 +19,37 @@ export function loadLessonData(): Promise<LessonData> {
   });
 }
 
-/** The lesson data if it has already loaded, otherwise null. Synchronous, for code that runs after a load. */
+/** The lesson text in one language: English with any translated fields applied (content/README.md). Cached per language. */
+export function loadLessonData(lang: Lang = 'en'): Promise<LessonData> {
+  if (lang === 'en') return loadEnglish();
+  let pending = byLang.get(lang);
+  if (!pending) {
+    pending = Promise.all([loadEnglish(), loadLessonTranslations(lang)]).then(([base, overrides]) => {
+      const value = { LESSONS: localiseLessons(base.LESSONS, overrides), MODULES: base.MODULES };
+      readyLang.set(lang, value);
+      return value;
+    });
+    byLang.set(lang, pending);
+  }
+  return pending;
+}
+
+/** The English lesson data if it has already loaded, otherwise null. Synchronous, for code that runs after a load. */
 export const lessonDataNow = (): LessonData | null => loaded;
 
-/** Hook: the lesson data once loaded, otherwise null. Starts the load on first use. */
+/** Hook: the lesson data for the learner's language once loaded, otherwise null. Starts the load on first use. */
 export function useLessonData(): LessonData | null {
-  const [data, setData] = useState<LessonData | null>(loaded);
+  const lang = useLang();
+  const [data, setData] = useState<{ lang: Lang; value: LessonData } | null>(() => {
+    const value = lang === 'en' ? loaded : readyLang.get(lang) ?? null;
+    return value ? { lang, value } : null;
+  });
   useEffect(() => {
-    if (data) return;
     let live = true;
-    loadLessonData().then((d) => { if (live) setData(d); });
+    loadLessonData(lang).then((value) => { if (live) setData({ lang, value }); });
     return () => { live = false; };
-  }, [data]);
-  return data;
+  }, [lang]);
+  return data && data.lang === lang ? data.value : null;
 }
 
 export const lessonById = (id: string, lessons: Lesson[]): Lesson | undefined => lessons.find((l) => l.id === id);

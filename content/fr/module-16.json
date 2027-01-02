@@ -1,0 +1,277 @@
+{
+  "lessons": [
+    {
+      "id": "m16-l1-inflammation",
+      "title": "L’inflammation",
+      "sections": [
+        {
+          "id": "m16-l1-signs",
+          "heading": "Les signes que l’on voit et que l’on sent",
+          "paragraphs": [
+            "L’**inflammation** est la réaction du corps à une lésion. Elle n’a pas besoin d’infection : un muscle déchiré ou une cheville foulée la déclenchent aussi.",
+            "Les quatre signes classiques sont la chaleur, la rougeur, la douleur et le gonflement. La perte de fonction est parfois ajoutée comme cinquième signe.",
+            "L’inflammation est utile. Elle élimine les débris, isole la zone et fait venir les **facteurs de coagulation** qui lancent la réparation."
+          ],
+          "picture": "Vous vous cognez l’orteil contre le pied du lit. En quelques minutes, il est chaud, rouge, il palpite, il a gonflé, et vous ne pouvez plus le plier correctement.",
+          "memoryAid": {
+            "title": "Le test de l’orteil cogné",
+            "text": "Chaud, rouge, ça fait mal, ça gonfle et ça ne fonctionne plus : chaleur, rougeur, douleur, gonflement et perte de fonction. Si vous cochez ces cases, vous avez affaire à une inflammation."
+          },
+          "onTheCouch": "Si une zone est chaude, rouge et gonflée, elle est activement enflammée. Ne massez pas directement dessus. Demandez ce qui s’est passé et quand, travaillez ailleurs, ou orientez si vous avez un doute.",
+          "simpler": "L’inflammation est la réaction du corps à une blessure. Les signes sont la chaleur, la rougeur, la douleur, le gonflement et parfois la perte de fonction. Elle fait partie de la guérison, ce n’est pas seulement un problème."
+        },
+        {
+          "id": "m16-l1-why",
+          "heading": "Pourquoi chaque signe apparaît",
+          "paragraphs": [
+            "Les cellules endommagées libèrent des substances chimiques. L’**histamine** élargit les petits vaisseaux locaux (**vasodilatation**), si bien qu’il arrive plus de sang. Ce sang supplémentaire provoque la chaleur et la rougeur.",
+            "L’histamine rend aussi les capillaires perméables. Le plasma fuit dans le tissu et devient le gonflement (**œdème**).",
+            "Les **prostaglandines** élargissent elles aussi les vaisseaux et sont une cause majeure de la douleur. Les antidouleurs comme l’ibuprofène et l’aspirine agissent en réduisant la production de prostaglandines."
+          ],
+          "picture": "Une autoroute dont on ouvre soudain des voies supplémentaires (vasodilatation). La circulation afflue, la route devient chaude et rouge avec des feux de stop, et la bande d’arrêt d’urgence qui fuit laisse les voitures déborder sur le bas-côté (gonflement).",
+          "memoryAid": {
+            "title": "L’histamine ouvre les vannes",
+            "text": "Histamine : des tuyaux plus larges (chaleur et rougeur) et des tuyaux qui fuient (gonflement). Prostaglandines : les messagers de la douleur que l’ibuprofène fait baisser."
+          },
+          "onTheCouch": "Des clients prennent parfois des antidouleurs anti-inflammatoires avant une séance. La douleur est l’un de vos repères pour la pression, donc interrogez sur les antidouleurs lors de la consultation, et soyez plus prudent s’ils en ont pris.",
+          "simpler": "L’histamine élargit les vaisseaux (chaleur et rougeur) et les rend perméables (gonflement). Les prostaglandines causent une grande partie de la douleur. L’ibuprofène agit en réduisant les prostaglandines."
+        },
+        {
+          "id": "m16-l1-cells",
+          "heading": "L’équipe de nettoyage, et quand elle traîne",
+          "paragraphs": [
+            "Les **neutrophiles**, un type de globules blancs, arrivent tôt. Les **macrophages** sont appelés ensuite pour éliminer les débris.",
+            "L’**inflammation aiguë** est une réponse de courte durée à une blessure.",
+            "Si la cause n’est pas résolue, l’inflammation peut devenir **chronique**. L’**inflammation chronique** est liée à la destruction des tissus et à la **fibrose** (tissu cicatriciel en excès). Ses causes incluent des irritants persistants et des maladies **auto-immunes**, comme la polyarthrite rhumatoïde."
+          ],
+          "picture": "Après une fête, les premiers amis arrivés ramassent vite le désordre (neutrophiles). Puis les agents d’entretien arrivent avec aspirateurs et sacs poubelles pour finir le travail (macrophages).",
+          "memoryAid": {
+            "title": "Les neutrophiles d’abord, les macrophages ramassent",
+            "text": "Neutrophiles : les premiers sur place. Macrophages : « macro » veut dire gros, ce sont ceux qui font le grand nettoyage, après."
+          },
+          "onTheCouch": "Un client atteint de polyarthrite rhumatoïde peut avoir des poussées. Pendant une poussée, les articulations touchées sont enflammées : évitez de travailler dessus et suivez les conseils de son médecin.",
+          "simpler": "Les neutrophiles arrivent en premier, puis les macrophages nettoient. L’inflammation aiguë est de courte durée. L’inflammation chronique dure trop longtemps et peut abîmer les tissus."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m16-q1-1",
+          "prompt": "Lequel n’est PAS l’un des quatre signes classiques de l’inflammation ?",
+          "options": [
+            "La chaleur",
+            "La rougeur",
+            "Le gonflement",
+            "Les démangeaisons"
+          ],
+          "explanation": "Les démangeaisons ne figurent pas sur la liste. Le test de l’orteil cogné comprend la chaleur, la rougeur, la douleur et le gonflement, la perte de fonction étant parfois ajoutée."
+        },
+        {
+          "id": "m16-q1-2",
+          "prompt": "Qu’est-ce qui cause le gonflement pendant l’inflammation ?",
+          "options": [
+            "De la graisse qui s’accumule",
+            "Des capillaires perméables qui laissent passer le plasma dans le tissu",
+            "Une spasme musculaire",
+            "Une croissance osseuse"
+          ],
+          "explanation": "Des capillaires perméables : l’histamine les rend perméables, et le plasma sort dans le tissu. La graisse, le spasme et la croissance osseuse ne provoquent pas le gonflement rapide d’une blessure."
+        },
+        {
+          "id": "m16-q1-3",
+          "prompt": "Quelles substances chimiques sont une cause majeure de la douleur inflammatoire et sont réduites par l’ibuprofène ?",
+          "options": [
+            "Les prostaglandines",
+            "L’histamine",
+            "Le collagène",
+            "Les neutrophiles"
+          ],
+          "explanation": "Les prostaglandines, les messagers de la douleur. L’histamine est la réponse tentante, car elle élargit aussi les vaisseaux, mais l’ibuprofène agit sur les prostaglandines. Le collagène est une protéine de structure, et les neutrophiles sont des cellules."
+        },
+        {
+          "id": "m16-q1-4",
+          "prompt": "Quelles cellules arrivent tôt, et lesquelles viennent ensuite nettoyer les débris ?",
+          "options": [
+            "D’abord les macrophages, puis les neutrophiles",
+            "D’abord les neutrophiles, puis les macrophages",
+            "D’abord les globules rouges, puis les plaquettes",
+            "D’abord les fibroblastes, puis les neutrophiles"
+          ],
+          "explanation": "D’abord les neutrophiles, puis les macrophages pour le nettoyage. Les macrophages en premier sont la même paire dans le mauvais ordre. Les globules rouges et les plaquettes ne font pas le nettoyage, et les fibroblastes sont les bâtisseurs de la prochaine leçon."
+        }
+      ]
+    },
+    {
+      "id": "m16-l2-healing",
+      "title": "Comment guérit le tissu mou",
+      "sections": [
+        {
+          "id": "m16-l2-phases",
+          "heading": "Quatre phases qui se chevauchent",
+          "paragraphs": [
+            "Saignement : dure environ 6 à 8 heures après la blessure (jusqu’à 24 heures pour un écrasement).",
+            "Inflammation : commence dans les 6 à 8 heures, atteint son maximum entre 1 et 3 jours, et s’apaise en quelques semaines.",
+            "**Prolifération** : commence 24 à 48 heures après la blessure et dure jusqu’à 2 ou 3 semaines. De nouveaux vaisseaux se forment et du nouveau tissu se dépose.",
+            "**Remodelage** : commence vers le maximum de la prolifération et se poursuit longtemps, en organisant lentement le nouveau tissu en cicatrice. Les phases se chevauchent au lieu de passer nettement de l’une à l’autre."
+          ],
+          "picture": "Une canalisation d’eau qui éclate dans une maison. D’abord la fuite (saignement). Puis l’équipe d’urgence et les nettoyeurs (inflammation). Ensuite les maçons montent de nouveaux murs (prolifération). Enfin les décorateurs passent des mois à poncer, peindre et finir (remodelage).",
+          "memoryAid": {
+            "title": "La fuite, l’équipe, les maçons, les décorateurs",
+            "text": "Saignement (la fuite), inflammation (l’équipe d’urgence), prolifération (les maçons), remodelage (les décorateurs, qui prennent le plus de temps)."
+          },
+          "onTheCouch": "Demandez toujours quand la blessure est survenue. Si elle date de quelques jours, vous êtes dans l’inflammation ou le début de la reconstruction. Si elle date de plusieurs semaines ou mois, c’est le remodelage, quand le tissu est prêt pour un travail plus approfondi.",
+          "simpler": "Le tissu mou guérit en quatre étapes qui se chevauchent : le saignement (quelques heures), l’inflammation (quelques jours), la construction de nouveau tissu (jusqu’à quelques semaines) et le remodelage en cicatrice (très long)."
+        },
+        {
+          "id": "m16-l2-collagen",
+          "heading": "Le collagène : provisoire d’abord, plus solide ensuite",
+          "paragraphs": [
+            "Les **fibroblastes** sont les cellules bâtisseuses. Pendant la prolifération, elles fabriquent d’abord du **collagène de type III**, un type rapide mais plus faible.",
+            "À mesure que le tissu mûrit, elles fabriquent moins de type III et davantage de **collagène de type I**, plus solide.",
+            "Même après le remodelage, le tissu cicatriciel retrouve rarement toute la résistance du tissu d’origine."
+          ],
+          "picture": "Des maçons dressent un échafaudage et des panneaux de contreplaqué provisoires (type III) pour fermer la brèche rapidement. Plus tard, ils les remplacent par de vraies briques (type I). Le mur est solide, mais jamais tout à fait aussi bon que l’original.",
+          "memoryAid": {
+            "title": "Trois est provisoire, un est le bon",
+            "text": "Le collagène de type III est posé en premier, comme un rafistolage rapide. Le type I est le solide, qui le remplace."
+          },
+          "onTheCouch": "C’est pourquoi une ancienne blessure peut paraître différente sous vos mains : une cicatrice n’est jamais tout à fait identique au tissu d’origine. Interrogez sur les anciennes blessures quand vous sentez un changement de texture.",
+          "simpler": "Les cellules bâtisseuses, les fibroblastes, posent d’abord du collagène de type III, faible, puis le remplacent par du type I, plus solide. Une cicatrice devient rarement aussi solide que le tissu d’origine."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m16-q2-1",
+          "prompt": "Quel est le bon ordre des phases de guérison ?",
+          "options": [
+            "Inflammation, saignement, remodelage, prolifération",
+            "Saignement, inflammation, prolifération, remodelage",
+            "Prolifération, saignement, inflammation, remodelage",
+            "Saignement, remodelage, inflammation, prolifération"
+          ],
+          "explanation": "La fuite, l’équipe, les maçons, les décorateurs : saignement, inflammation, prolifération, remodelage. Les autres brouillent l’ordre. N’oubliez pas non plus que les phases se chevauchent."
+        },
+        {
+          "id": "m16-q2-2",
+          "prompt": "Quand l’inflammation atteint-elle généralement son maximum après une blessure ?",
+          "options": [
+            "Dans la première heure",
+            "Entre 1 et 3 jours",
+            "À 3 semaines",
+            "Après 6 mois"
+          ],
+          "explanation": "Entre 1 et 3 jours. Dans la première heure, le saignement est l’événement principal. À 3 semaines, la prolifération touche à sa fin, et 6 mois correspond à une phase avancée de remodelage."
+        },
+        {
+          "id": "m16-q2-3",
+          "prompt": "Quel collagène est posé en premier, comme un rafistolage rapide ?",
+          "options": [
+            "Type I",
+            "Type III",
+            "Type II",
+            "L’élastine"
+          ],
+          "explanation": "Type III : le provisoire. Le type I est le solide qui le remplace plus tard. Le type II ne fait pas partie de cette histoire de guérison, et l’élastine est une autre protéine."
+        },
+        {
+          "id": "m16-q2-4",
+          "prompt": "Quelle est la solidité d’une cicatrice entièrement remodelée par rapport au tissu d’origine ?",
+          "options": [
+            "Toujours plus solide",
+            "Exactement la même",
+            "Rarement aussi solide",
+            "Elle n’a aucune solidité"
+          ],
+          "explanation": "Rarement aussi solide : le mur de briques est solide, mais jamais tout à fait l’original. « Plus solide » et « la même » sont des mythes optimistes, et une cicatrice a bel et bien une certaine solidité."
+        }
+      ]
+    },
+    {
+      "id": "m16-l3-peace-love",
+      "title": "Aider la guérison : PEACE et LOVE",
+      "sections": [
+        {
+          "id": "m16-l3-peace",
+          "heading": "Juste après la blessure : PEACE",
+          "paragraphs": [
+            "Blaise Dubois et Jean-François Esculier ont publié **PEACE** et **LOVE** pour les blessures des tissus mous, dans le British Journal of Sports Medicine. Beaucoup de gens ont encore appris l’ancienne méthode **RICE** (repos, glace, compression, élévation).",
+            "P est **Protéger** : limitez le mouvement pendant environ 1 à 3 jours, en laissant la douleur vous guider.",
+            "E est **Élever** : surélevez le membre au-dessus du cœur. Les preuves sont faibles, mais le risque est faible aussi.",
+            "A est **Anti-inflammatoires à éviter**. L’inflammation fait partie de la guérison, et les auteurs disent qu’il n’existe pas de preuve de bonne qualité en faveur de la glace sur les blessures des tissus mous. Ne demandez jamais à un client d’arrêter un traitement prescrit.",
+            "PEACE est une approche plus récente. Le NHS conseille encore la glace pendant 20 minutes au maximum toutes les 2 ou 3 heures, donc connaissez les deux. Il conseille aussi d’éviter le massage pendant les deux premiers jours.",
+            "C est **Comprimer**, avec des bandes adhésives, pour limiter le gonflement. E est **Éduquer** : la récupération active vaut mieux que le traitement passif, et des attentes réalistes comptent."
+          ],
+          "picture": "Un signe de paix tenu au-dessus d’une cheville foulée, posée sur un coussin, enveloppée d’un bandage, avec un petit panneau disant « laissez l’équipe travailler ».",
+          "memoryAid": {
+            "title": "La paix d’abord, pendant que l’équipe travaille",
+            "text": "Protéger, Élever, Anti-inflammatoires à éviter, Comprimer, Éduquer. Gardez la paix pendant que l’inflammation fait son travail."
+          },
+          "onTheCouch": "PEACE demande de protéger une blessure récente et d’éviter les traitements qui éteignent l’inflammation. Cela signifie pas de travail profond sur une blessure fraîche. Éduquez le client, et orientez si la blessure semble grave.",
+          "simpler": "Pour une blessure récente, PEACE : protégez-la, surélevez-la, évitez les anti-inflammatoires, comprimez-la et sachez à quoi vous attendre. C’est une approche plus récente que RICE. Le NHS conseille toujours la glace, donc connaissez les deux."
+        },
+        {
+          "id": "m16-l3-love",
+          "heading": "Après les premiers jours : LOVE",
+          "paragraphs": [
+            "L est **Load** (charge) : reprenez progressivement le mouvement et l’exercice tôt, selon les symptômes.",
+            "O est **Optimisme** : des attentes positives aident, tandis que la peur et le moral bas peuvent ralentir la récupération.",
+            "V est **Vascularisation** : commencez un exercice aérobie sans douleur quelques jours après la blessure, pour augmenter la circulation sanguine.",
+            "E est **Exercice** : retrouvez la mobilité, la force et l’équilibre."
+          ],
+          "picture": "Une piste de course en forme de cœur. Le client trottine doucement autour (charge et vascularisation), en souriant (optimisme), puis fait des exercices d’équilibre au centre (exercice).",
+          "memoryAid": {
+            "title": "Retombez amoureux du mouvement",
+            "text": "Load (charge), Optimisme, Vascularisation, Exercice. Après la paix vient l’amour : se remettre en mouvement."
+          },
+          "onTheCouch": "C’est là que le massage a le plus sa place, dans les phases avancées de la guérison, en complément d’un plan actif. Soyez la voix optimiste de la pièce, et encouragez les clients à poursuivre les exercices que leur kinésithérapeute leur a donnés.",
+          "simpler": "Après les premiers jours, LOVE : chargez la blessure progressivement, restez positif, faites circuler le sang par un cardio doux et faites des exercices pour retrouver force et équilibre."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m16-q3-1",
+          "prompt": "Dans PEACE, que signifie le A ?",
+          "options": [
+            "Appliquer de la glace",
+            "Éviter les anti-inflammatoires",
+            "Toujours se reposer",
+            "Évaluer"
+          ],
+          "explanation": "Éviter les anti-inflammatoires, car l’inflammation fait partie de la guérison. « Appliquer de la glace » est la réponse tentante venant de RICE. Le NHS conseille encore la glace, mais elle ne fait pas partie de PEACE. « Toujours se reposer » va à l’encontre de la mise en charge précoce."
+        },
+        {
+          "id": "m16-q3-2",
+          "prompt": "Dans LOVE, que signifie le V ?",
+          "options": [
+            "Vascularisation",
+            "Vélocité",
+            "Vibration",
+            "Visualisation"
+          ],
+          "explanation": "Vascularisation : un cardio sans douleur pour faire circuler le sang dans la zone. Les autres sonnent plausibles mais ne figurent pas dans l’acronyme."
+        },
+        {
+          "id": "m16-q3-3",
+          "prompt": "Un client s’est foulé la cheville hier, elle est chaude et gonflée. Qu’est-ce qui convient le mieux ?",
+          "options": [
+            "Un massage profond en friction sur le ligament",
+            "PEACE : protéger, élever, comprimer, éduquer, et éviter le travail profond sur la zone",
+            "De la glace pendant une heure, puis courir",
+            "Ne rien faire"
+          ],
+          "explanation": "PEACE, et pas de travail profond sur une blessure récente. La friction profonde sur un ligament enflammé va à l’encontre de la protection. Une heure dépasse largement les 20 minutes maximum conseillées par le NHS pour la glace, courir est trop tôt, et ne rien faire laisse passer l’occasion d’éduquer."
+        },
+        {
+          "id": "m16-q3-4",
+          "prompt": "Pourquoi l’optimisme figure-t-il dans LOVE ?",
+          "options": [
+            "C’est juste un joli mot",
+            "La peur et le moral bas peuvent ralentir la guérison, alors que des attentes positives aident",
+            "Il réduit directement le gonflement",
+            "Il remplace l’exercice"
+          ],
+          "explanation": "Les auteurs notent que la peur, la catastrophisation et le moral bas peuvent ralentir la guérison. Ce n’est pas un remplissage, il n’agit pas directement sur le gonflement, et il accompagne l’exercice sans le remplacer."
+        }
+      ]
+    }
+  ]
+}

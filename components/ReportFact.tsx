@@ -1,3 +1,4 @@
+import { useT } from '../src/i18n';
 import { useId, useState } from 'react';
 import { useAuth } from '../src/auth';
 import type { Lesson, Section } from '../src/lessons/types';
@@ -11,6 +12,7 @@ const ISSUES = ['The fact looks wrong', 'It’s hard to understand', 'Something 
  * path (as "Something to fix"), so the note reaches the teacher check. Never greyed out: extra taps are ignored while sending.
  */
 export default function ReportFact({ lesson, section }: { lesson: Lesson; section: Section }) {
+  const t = useT();
   const { user, api } = useAuth();
   const [open, setOpen] = useState(false);
   const [issue, setIssue] = useState<(typeof ISSUES)[number]>(ISSUES[0]);
@@ -35,21 +37,21 @@ export default function ReportFact({ lesson, section }: { lesson: Lesson; sectio
     <div className="report-fact">
       <button type="button" className="report-toggle" aria-expanded={open} aria-controls={panel}
         onClick={() => { setOpen(!open); setStatus('idle'); }}>
-        Report this fact<span className="kit-sr-only"> in {section.heading}</span>
+        {t('Report this fact')}<span className="kit-sr-only"> {t('in {heading}', { heading: section.heading })}</span>
       </button>
       {open && (
         <div id={panel}>
           {!user ? (
             <>
-              <p>Please sign in to report a fact, so Becks knows who to thank or reply to.</p>
-              <a className="kit-btn kit-primary" href="/account">Sign in</a>
+              <p>{t('Please sign in to report a fact, so Becks knows who to thank or reply to.')}</p>
+              <a className="kit-btn kit-primary" href="/account">{t('Sign in')}</a>
             </>
           ) : status === 'sent' ? (
-            <SuccessMessage>Thank you. Becks will check this section.</SuccessMessage>
+            <SuccessMessage>{t('Thank you. Becks will check this section.')}</SuccessMessage>
           ) : (
             <>
               <fieldset>
-                <legend>What is wrong?</legend>
+                <legend>{t('What is wrong?')}</legend>
                 {ISSUES.map((i) => (
                   <label key={i} className="kit-radio">
                     <input type="radio" name={`${panel}-issue`} checked={issue === i} onChange={() => setIssue(i)} />
@@ -58,12 +60,12 @@ export default function ReportFact({ lesson, section }: { lesson: Lesson; sectio
                 ))}
               </fieldset>
               <div className="kit-field">
-                <label htmlFor={noteId}>What should it say? (optional)</label>
+                <label htmlFor={noteId}>{t('What should it say? (optional)')}</label>
                 <textarea id={noteId} rows={3} maxLength={500} value={note} onChange={(e) => setNote(e.target.value)} />
               </div>
-              <button type="button" className="kit-btn kit-primary" onClick={send}>Send report</button>
-              {status === 'sending' && <p role="status">Sending, please wait</p>}
-              {status === 'error' && <ErrorMessage>That didn’t send. Check your connection and try again.</ErrorMessage>}
+              <button type="button" className="kit-btn kit-primary" onClick={send}>{t('Send report')}</button>
+              {status === 'sending' && <p role="status">{t('Sending, please wait')}</p>}
+              {status === 'error' && <ErrorMessage>{t('That didn’t send. Check your connection and try again.')}</ErrorMessage>}
             </>
           )}
         </div>

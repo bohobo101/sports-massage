@@ -1,0 +1,347 @@
+{
+  "lessons": [
+    {
+      "id": "m14-l1-knee",
+      "title": "L’articulation du genou",
+      "sections": [
+        {
+          "id": "m14-l1-bones",
+          "heading": "Quatre os se rencontrent au genou",
+          "paragraphs": [
+            "Le **fémur** est l’os le plus long et le plus solide du corps, à peu près un quart de votre taille. Au genou, il repose sur le **tibia**, le gros os porteur du côté médial (interne) de la jambe.",
+            "La **fibula** est le fin os du côté latéral (externe). Elle ne porte pas de poids. Son rôle principal est d’offrir aux muscles un point d’attache.",
+            "La **rotule** (patella) est le plus grand **os sésamoïde** du corps : un os qui se développe à l’intérieur d’un tendon. Elle se trouve dans le tendon du quadriceps et le protège des frottements.",
+            "Le genou est la plus grande articulation du corps. En réalité, ce sont trois articulations qui partagent une seule capsule : la rotule sur le fémur, et le fémur sur le tibia, du côté interne et du côté externe."
+          ],
+          "picture": "Un grand chef (le fémur) debout sur une table solide (le tibia). Une fine canne (la fibula) est appuyée contre l’extérieur de la table et ne prend presque aucun poids. Le chef porte une assiette ronde (la rotule) calée sur le devant de son tablier, les cordons (le tendon du quadriceps).",
+          "memoryAid": {
+            "title": "La fibula fabule",
+            "text": "La fibula ressemble à un véritable os de jambe mais elle fabule : elle ne porte qu’une petite part de votre poids. Le tibia fait le vrai travail, à l’intérieur."
+          },
+          "onTheCouch": "Client allongé sur le dos, vous sentez la rotule bouger quand les muscles de la cuisse se détendent. La fine fibula est facile à sentir à sa tête, juste sous le côté externe du genou.",
+          "simpler": "Le genou est l’endroit où le fémur (os de la cuisse) rencontre le tibia (os de la jambe), avec la rotule, à l’avant du genou à l’avant. La fibula est le fin os externe de la jambe et ne porte qu’une petite part du poids."
+        },
+        {
+          "id": "m14-l1-menisci",
+          "heading": "Une charnière avec des amortisseurs",
+          "paragraphs": [
+            "Le genou fonctionne surtout comme une charnière, qui plie et redresse. Il ne peut tourner que lorsqu’il est plié.",
+            "Quand vous redressez complètement le genou, le fémur tourne légèrement vers l’intérieur et « verrouille » l’articulation, si bien que vous pouvez rester debout sans beaucoup d’effort musculaire. Un petit muscle à l’arrière, le **poplité**, la fait tourner dans l’autre sens pour déverrouiller le genou avant de le plier.",
+            "Entre le fémur et le tibia se trouvent deux coussinets de **fibrocartilage** en forme de C, les **ménisques** médial et latéral. Ils sont épais sur le bord externe et fins sur le bord interne. Quand ils se déchirent, certaines parties cicatrisent mal.",
+            "Le **ménisque médial** est fixé à la capsule et au ligament interne, il bouge donc moins et se blesse beaucoup plus souvent que le latéral."
+          ],
+          "picture": "Deux tranches d’orange (les ménisques) posées sur une table (le tibia), avec les extrémités arrondies du fémur qui reposent dessus comme deux œufs.",
+          "memoryAid": {
+            "title": "Médial est coincé, donc médial prend les coups",
+            "text": "Le ménisque médial est attaché au ligament interne. Il ne peut pas s’écarter du chemin, c’est donc lui qui se déchire le plus."
+          },
+          "onTheCouch": "Un client qui a une ancienne déchirure du ménisque peut sentir le genou accrocher ou se dérober. Vous travaillez les muscles autour du genou, mais vous n’essayez pas de traiter le ménisque lui-même. Interrogez sur toute intervention chirurgicale lors de la consultation.",
+          "simpler": "Le genou est surtout une charnière. Deux coussinets de cartilage en forme de C, les ménisques, l’amortissent. Le ménisque interne (médial) est attaché, donc il se blesse davantage."
+        },
+        {
+          "id": "m14-l1-ligaments",
+          "heading": "Deux ligaments croisés, deux sangles latérales",
+          "paragraphs": [
+            "À l’intérieur du genou, deux ligaments croisés relient le fémur au tibia. Le **ligament croisé antérieur** (**LCA**) se tend quand le genou se redresse et l’empêche de se plier trop en arrière (**hyperextension**).",
+            "Le **ligament croisé postérieur** (**LCP**) est le plus résistant des deux. Il empêche le fémur de glisser vers l’avant hors du tibia quand le genou est plié et qu’il porte du poids.",
+            "À l’extérieur de la capsule, le **ligament collatéral tibial (médial)** et le **ligament collatéral fibulaire (latéral)** empêchent le genou droit de se plier sur le côté ou de se tordre.",
+            "Un choc violent sur l’extérieur d’un genou droit peut blesser trois structures à la suite : le ligament collatéral tibial, le ménisque médial et le LCA. On appelle cela la « **triade malheureuse** »."
+          ],
+          "picture": "Croisez l’index et le majeur : ce sont les croisés, qui se croisent à l’intérieur du genou. Posez maintenant une sangle de chaque côté du genou, comme les sangles latérales d’une genouillère : ce sont les collatéraux.",
+          "memoryAid": {
+            "title": "Croisés au milieu, sangles sur les côtés",
+            "text": "Croisé veut dire qu’il se croise : le LCA et le LCP se croisent à l’intérieur. Les collatéraux sont les sangles latérales : le tibial du côté interne (côté du tibia), le fibulaire du côté externe (côté de la fibula)."
+          },
+          "onTheCouch": "Les lésions des ligaments du genou sont fréquentes au football, au rugby et au ski. Un client qui a une blessure récente, un gonflement ou un genou qui se dérobe a d’abord besoin d’un examen médical. Le massage des muscles environnants viendra plus tard, pendant la phase de récupération.",
+          "simpler": "Le LCA et le LCP se croisent à l’intérieur du genou et l’empêchent de glisser ou de se plier trop. Les deux ligaments collatéraux, sur les côtés, l’empêchent de se plier latéralement. Un coup sur l’extérieur du genou peut blesser ensemble le ligament interne, le ménisque interne et le LCA."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m14-q1-1",
+          "prompt": "Quel os de la jambe porte le poids de votre corps ?",
+          "options": [
+            "La fibula",
+            "Le tibia",
+            "La rotule",
+            "Le talus"
+          ],
+          "explanation": "Le tibia, la table sur laquelle se tient le chef. La fibula fabule : elle ne porte qu’une petite part du poids. La rotule est à l’avant du genou, et le talus est dans la cheville, sous la jambe."
+        },
+        {
+          "id": "m14-q1-2",
+          "prompt": "Quel type d’os est la rotule ?",
+          "options": [
+            "Un os long",
+            "Un os sésamoïde qui se trouve dans un tendon",
+            "Un os plat du bassin",
+            "Un os du carpe"
+          ],
+          "explanation": "Un os sésamoïde, le plus grand du corps, dans le tendon du quadriceps. Ce n’est pas un os long comme le fémur, ce n’est pas un os du bassin, et les os du carpe sont dans le poignet."
+        },
+        {
+          "id": "m14-q1-3",
+          "prompt": "Quel ménisque se blesse le plus souvent, et pourquoi ?",
+          "options": [
+            "Le latéral, parce qu’il est plus épais",
+            "Le médial, parce qu’il est fixé et bouge moins",
+            "Le latéral, parce qu’il est à l’extérieur",
+            "Les deux de la même façon"
+          ],
+          "explanation": "Le médial : coincé, donc il prend les coups. Il est attaché à la capsule et au ligament interne, il ne peut donc pas s’écarter du chemin. Les deux ménisques sont épais sur le bord externe, l’épaisseur n’est donc pas la raison, et le risque n’est pas égal."
+        },
+        {
+          "id": "m14-q1-4",
+          "prompt": "Quel ligament empêche le genou de se plier trop en arrière ?",
+          "options": [
+            "Ligament croisé antérieur",
+            "Ligament croisé postérieur",
+            "Ligament collatéral fibulaire",
+            "Ligament patellaire"
+          ],
+          "explanation": "Le LCA, qui se tend quand le genou se redresse. Le LCP empêche le fémur de glisser vers l’avant sur un genou plié, le collatéral fibulaire empêche la flexion latérale, et le ligament patellaire relie la rotule au tibia."
+        },
+        {
+          "id": "m14-q1-5",
+          "prompt": "Quel muscle déverrouille le genou redressé pour qu’il puisse se plier ?",
+          "options": [
+            "Le droit fémoral",
+            "Le poplité",
+            "Le soléaire",
+            "Le couturier"
+          ],
+          "explanation": "Le poplité, la petite clé à l’arrière du genou. Le droit fémoral redresse le genou, le soléaire travaille à la cheville, et le couturier plie le genou mais n’est pas le muscle qui le déverrouille."
+        }
+      ]
+    },
+    {
+      "id": "m14-l2-thigh",
+      "title": "Les muscles qui déplacent le genou",
+      "sections": [
+        {
+          "id": "m14-l2-quads",
+          "heading": "Le quadriceps : quatre à l’avant",
+          "paragraphs": [
+            "Le **quadriceps fémoral** est formé de quatre muscles qui redressent (étendent) et stabilisent le genou : le droit fémoral, le vaste latéral, le vaste médial et le vaste intermédiaire.",
+            "Leur tendon commun entoure la rotule et se prolonge en dessous sous forme du **ligament patellaire**, qui s’attache à la **tubérosité tibiale**, la bosse en haut du tibia.",
+            "Le droit fémoral est le seul des quatre qui part du bassin : il traverse donc aussi la hanche et aide à lever le genou."
+          ],
+          "picture": "Un quad : quatre roues, un seul moteur. Les trois vastes sont des roues fixées au fémur. Le droit fémoral est la roue qui remonte et s’accroche au bassin.",
+          "memoryAid": {
+            "title": "Quad : quatre roues, une monte",
+            "text": "Quadri veut dire quatre. Les trois vastes (latéral, médial, intermédiaire) restent sur le fémur. Le droit fémoral monte tout droit (« rectus ») jusqu’au bassin et traverse deux articulations."
+          },
+          "movements": {
+            "everyday": "Se relever du sol, descendre une pente et pédaler.",
+            "yoga": "Tenir les postures de la Chaise et des Guerriers. Le droit fémoral s’allonge aux deux extrémités dans la Danseuse, genou plié et hanche étendue."
+          },
+          "onTheCouch": "Les coureurs et les cyclistes sollicitent beaucoup leurs quadriceps. Comme le droit fémoral traverse la hanche, un étirement pour lui demande la hanche étendue en plus du genou plié.",
+          "simpler": "Le quadriceps est formé de quatre muscles sur l’avant de la cuisse qui redressent le genou. Le droit fémoral traverse aussi la hanche. Ils s’attachent, par la rotule, au haut de la jambe."
+        },
+        {
+          "id": "m14-l2-hams",
+          "heading": "Les ischio-jambiers : trois à l’arrière",
+          "paragraphs": [
+            "Les trois ischio-jambiers sont le **biceps fémoral**, le **demi-tendineux** et le **demi-membraneux**. Ils plient (fléchissent) le genou et aident à étendre la hanche.",
+            "Les trois partent de la tubérosité ischiatique, l’os de l’assise vu au module 13 (le biceps fémoral a aussi un second point de départ sur le fémur).",
+            "Le biceps fémoral fait tourner la jambe vers l’extérieur. Les deux muscles « demi » la font tourner vers l’intérieur.",
+            "Leurs tendons encadrent la **fosse poplitée**, la cavité en forme de losange à l’arrière du genou."
+          ],
+          "picture": "Un hamac à trois cordes, accroché aux os de l’assise et descendant jusque juste sous le genou. Asseyez-vous brusquement et vous tirez sur les trois cordes en même temps.",
+          "memoryAid": {
+            "title": "Deux demis et un biceps",
+            "text": "Deux « demi » jumeaux (demi-tendineux, demi-membraneux) font tourner la jambe vers l’intérieur. Un biceps fémoral la fait tourner vers l’extérieur. Les trois pendent de l’os de l’assise (le court chef du biceps fémoral s’accroche aussi au fémur)."
+          },
+          "movements": {
+            "everyday": "Se pencher pour charger le lave-vaisselle, et ralentir la jambe quand on court.",
+            "yoga": "Ils s’allongent dans la Flexion avant et dans la jambe avant de la Posture de la pyramide. Ils travaillent dans la jambe d’appui du Guerrier 3."
+          },
+          "onTheCouch": "Travaillez le ventre des ischio-jambiers au-dessus du genou, et gardez une pression douce dans la fosse poplitée elle-même. Des ischio-jambiers raides sont fréquents chez les coureurs et les clients qui restent assis toute la journée.",
+          "simpler": "Les trois ischio-jambiers à l’arrière de la cuisse plient le genou et aident à redresser la hanche. Ils partent des os de l’assise. Le creux à l’arrière du genou est la fosse poplitée."
+        },
+        {
+          "id": "m14-l2-straps",
+          "heading": "Deux muscles en sangle : le couturier et le gracile",
+          "paragraphs": [
+            "Le **couturier** (sartorius) est une longue bande qui part de l’EIAS (module 13) et traverse l’avant de la cuisse jusqu’au côté interne du haut du tibia. Il plie le genou et plie, éloigne et tourne la hanche vers l’extérieur : la position assise en tailleur.",
+            "Le **gracile** (droit interne) est une fine sangle sur la face interne de la cuisse. Il rapproche la cuisse et aide à plier le genou."
+          ],
+          "picture": "Un tailleur assis en tailleur sur le sol, en train de coudre. Chaque élément de cette position, hanche fléchie, tournée vers l’extérieur, et genou plié, est le couturier en action.",
+          "memoryAid": {
+            "title": "Le muscle du tailleur",
+            "text": "Sartorius vient du latin sartor, tailleur. Les tailleurs d’autrefois cousaient assis en tailleur sur le sol, et le couturier est le muscle qui vous met dans cette posture. Le gracile est fin et élancé, une sangle fine sur l’intérieur de la cuisse."
+          },
+          "movements": {
+            "everyday": "Couturier : croiser la cheville sur le genou pour faire un lacet. Droit interne : serrer les genoux l’un contre l’autre.",
+            "yoga": "Le couturier aide à placer la jambe levée dans l’Arbre et à s’asseoir en Posture facile, en tailleur. Le gracile s’allonge dans les flexions jambes écartées."
+          },
+          "onTheCouch": "Le couturier traverse la cuisse en diagonale, vos effleurages le long des quadriceps croisent donc ce muscle. Le gracile se trouve avec les adducteurs : la face interne de la cuisse demande donc un consentement clair et un drapage adapté.",
+          "simpler": "Le couturier traverse l’avant de la cuisse et vous permet de vous asseoir en tailleur. Le gracile est une fine sangle sur la face interne de la cuisse, qui rapproche les jambes et aide à plier le genou."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m14-q2-1",
+          "prompt": "Quel muscle du quadriceps traverse aussi la hanche ?",
+          "options": [
+            "Le vaste latéral",
+            "Le vaste médial",
+            "Le droit fémoral",
+            "Le vaste intermédiaire"
+          ],
+          "explanation": "Le droit fémoral, la roue du quad qui monte jusqu’au bassin. Les trois vastes partent tous du fémur, ils ne traversent donc que le genou."
+        },
+        {
+          "id": "m14-q2-2",
+          "prompt": "Où partent les ischio-jambiers ?",
+          "options": [
+            "L’EIAS",
+            "La tubérosité ischiatique",
+            "La crête iliaque",
+            "La tubérosité tibiale"
+          ],
+          "explanation": "La tubérosité ischiatique, les os de l’assise. L’EIAS est le point de départ du couturier, la crête iliaque est le haut du bassin, et la tubérosité tibiale est l’endroit où finissent les quadriceps."
+        },
+        {
+          "id": "m14-q2-3",
+          "prompt": "Quelle est la principale action du quadriceps au genou ?",
+          "options": [
+            "Le plier",
+            "Le redresser",
+            "Le tourner",
+            "Le verrouiller sur le côté"
+          ],
+          "explanation": "Ils le redressent (étendent). Plier est le rôle des ischio-jambiers, la confusion tentante. La rotation ne se produit que genou plié, et la stabilité latérale vient des ligaments collatéraux."
+        },
+        {
+          "id": "m14-q2-4",
+          "prompt": "Quel muscle vous permet de vous asseoir en tailleur ?",
+          "options": [
+            "Le gracile",
+            "Le couturier",
+            "Le demi-membraneux",
+            "Le vaste médial"
+          ],
+          "explanation": "Le couturier : il plie la hanche et le genou et tourne la hanche vers l’extérieur. Le gracile rapproche les jambes, le demi-membraneux est un ischio-jambier, et le vaste médial redresse le genou."
+        }
+      ]
+    },
+    {
+      "id": "m14-l3-ankle",
+      "title": "Cheville et pied",
+      "sections": [
+        {
+          "id": "m14-l3-bones",
+          "heading": "Les os de la cheville et du pied",
+          "paragraphs": [
+            "Chaque membre inférieur compte 30 os, comme le membre supérieur.",
+            "Les bosses de chaque côté de la cheville sont la **malléole médiale** (extrémité du tibia) et la **malléole latérale** (extrémité de la fibula).",
+            "Le pied compte 7 **os du tarse**, 5 **métatarsiens** et 14 phalanges. Le **talus** reçoit le poids du corps depuis le tibia, et le **calcanéus** est l’os du talon.",
+            "Trois voûtes, les voûtes longitudinales médiale et latérale et la voûte transverse, aident à absorber les chocs quand on se tient debout et qu’on bouge."
+          ],
+          "picture": "Deux serre-livres (les malléoles) qui tiennent un bloc (le talus) entre eux, pour qu’il puisse basculer vers l’avant et l’arrière mais ne glisse pas sur le côté.",
+          "memoryAid": {
+            "title": "Sept dans le pied, huit dans le poignet",
+            "text": "Os du tarse : 7, os du carpe : 8. Les métatarsiens (5) et les phalanges (14) correspondent exactement à la main. Comptez 30 os dans la jambe, 30 dans le bras."
+          },
+          "onTheCouch": "Les malléoles sont des repères faciles de chaque côté de la cheville. Travaillez autour d’elles avec douceur plutôt que d’appuyer sur l’os.",
+          "simpler": "Les bosses de la cheville sont les extrémités du tibia (à l’intérieur) et de la fibula (à l’extérieur). Le pied compte 7 os du tarse, 5 métatarsiens et 14 os d’orteils. Le talus reçoit le poids de la jambe, et le calcanéus est le talon."
+        },
+        {
+          "id": "m14-l3-joints",
+          "heading": "De haut en bas à la cheville, de dedans en dehors en dessous",
+          "paragraphs": [
+            "L’articulation de la cheville proprement dite (**articulation talocrurale**) est l’endroit où le talus rencontre le tibia et la fibula. C’est une charnière, elle ne permet donc que la **dorsiflexion** (orteils vers le haut) et la **flexion plantaire** (orteils vers le bas).",
+            "Tourner la plante vers l’intérieur (inversion) et vers l’extérieur (**éversion**) se produit surtout à l’**articulation sous-talienne**, entre le talus et le calcanéus, juste sous la cheville.",
+            "Du côté interne, le **ligament deltoïde** résiste à une éversion excessive. Du côté externe, trois ligaments résistent à une inversion excessive : les ligaments talofibulaires antérieur et postérieur, et le ligament calcanéofibulaire.",
+            "L’entorse la plus courante de la cheville est une **entorse en inversion**, quand on se tord la cheville en posant le pied sur son bord externe. Le **ligament talofibulaire antérieur** (**LTFA**) est celui qui est le plus souvent blessé, puis le ligament calcanéofibulaire."
+          ],
+          "picture": "Vous descendez d’un trottoir et votre cheville se tord, la plante tournée vers l’intérieur. Tout l’étirement se porte sur l’extérieur de la cheville, et la première corde qui casse est celle de devant, le LTFA.",
+          "memoryAid": {
+            "title": "LTFA : Lâche Toujours, Fréquemment Abîmé",
+            "text": "Dans la cheville tordue classique (inversion), le Ligament Talo-Fibulaire Antérieur est celui qui lâche presque toujours en premier."
+          },
+          "onTheCouch": "Interrogez chaque client sportif sur ses anciennes entorses de cheville. Une cheville récemment foulée et gonflée a d’abord besoin de temps et d’un avis médical. Plus tard, le massage des muscles du mollet et des fibulaires peut aider dans le cadre de la récupération.",
+          "simpler": "L’articulation de la cheville est une charnière qui permet de relever et d’abaisser le pied. Tourner la plante vers l’intérieur et vers l’extérieur se produit juste en dessous. La torsion vers l’intérieur est l’entorse la plus courante, et le LTFA, à l’extérieur, est le ligament le plus souvent touché."
+        },
+        {
+          "id": "m14-l3-muscles",
+          "heading": "Trois compartiments de la partie basse de la jambe",
+          "paragraphs": [
+            "Le compartiment antérieur, qui comprend le **tibial antérieur**, est principalement responsable de la dorsiflexion : lever les orteils.",
+            "Le compartiment latéral contient le **long fibulaire** et le **court fibulaire**. Tous deux font l’éversion du pied, et le long fibulaire aide aussi à la flexion plantaire et soutient les voûtes. Leurs tendons passent derrière la malléole latérale.",
+            "Le compartiment postérieur est principalement responsable de la flexion plantaire. Ses muscles superficiels, le gastrocnémien et le soléaire, se rejoignent dans le **tendon calcanéen (d’Achille)** sur le talon. Le gastrocnémien part du fémur, il traverse donc aussi le genou. Le soléaire aide à maintenir la posture pendant la marche."
+          ],
+          "picture": "Appuyer sur la pédale d’accélérateur : orteils vers le bas, c’est le mollet (compartiment postérieur). Lever le pied pour le poser au-dessus du frein, c’est le tibial antérieur, à l’avant.",
+          "memoryAid": {
+            "title": "L’avant lève, l’arrière appuie, le côté renvoie",
+            "text": "Le compartiment antérieur lève les orteils. Le compartiment postérieur appuie sur la pédale. Le compartiment latéral (fibulaires, du côté de la fibula) renvoie la plante vers l’extérieur."
+          },
+          "movements": {
+            "everyday": "Avant : passer une bordure. Arrière : se tenir sur la pointe des pieds. Côté : garder l’équilibre sur les pavés ou un chemin rocailleux.",
+            "yoga": "Les muscles du côté et de l’avant stabilisent la cheville dans l’Arbre. Les muscles de l’arrière s’allongent dans le Chien tête en bas."
+          },
+          "onTheCouch": "Les coureurs ont souvent des mollets très raides. Comme le gastrocnémien traverse le genou et que le soléaire non, étirez le gastrocnémien genou tendu et le soléaire genou plié.",
+          "simpler": "Les muscles de l’avant de la jambe lèvent les orteils. Les muscles latéraux (fibulaires) renvoient la plante vers l’extérieur. Les muscles de l’arrière, le gastrocnémien et le soléaire, pointent les orteils par le tendon d’Achille."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m14-q3-1",
+          "prompt": "Quels mouvements permet l’articulation de la cheville (talocrurale) ?",
+          "options": [
+            "Inversion et éversion",
+            "Dorsiflexion et flexion plantaire",
+            "Rotation",
+            "Abduction et adduction"
+          ],
+          "explanation": "Dorsiflexion et flexion plantaire : c’est une charnière. Inversion et éversion sont la réponse tentante, mais elles se produisent surtout à l’articulation sous-talienne juste en dessous. La rotation et l’abduction ne sont pas des mouvements de cette charnière."
+        },
+        {
+          "id": "m14-q3-2",
+          "prompt": "Un footballeur tord sa cheville de sorte que la plante se tourne vers l’intérieur. Quel ligament est le plus probablement blessé ?",
+          "options": [
+            "Le ligament deltoïde",
+            "Le ligament talofibulaire antérieur",
+            "Le ligament croisé antérieur",
+            "Le ligament patellaire"
+          ],
+          "explanation": "Le LTFA : il lâche toujours en premier lors d’une entorse en inversion. Le ligament deltoïde est du côté interne et résiste à l’éversion, l’inverse. Le LCA et le ligament patellaire sont au genou."
+        },
+        {
+          "id": "m14-q3-3",
+          "prompt": "Quels muscles tournent la plante vers l’extérieur (éversion) ?",
+          "options": [
+            "Le long et le court fibulaires",
+            "Le tibial antérieur",
+            "Le gastrocnémien et le soléaire",
+            "Le poplité"
+          ],
+          "explanation": "Les fibulaires, du côté de la fibula, qui renvoient le pied vers l’extérieur. Le tibial antérieur lève les orteils, le gastrocnémien et le soléaire pointent le pied vers le bas, et le poplité déverrouille le genou."
+        },
+        {
+          "id": "m14-q3-4",
+          "prompt": "Quel muscle du mollet traverse le genou en plus de la cheville ?",
+          "options": [
+            "Le soléaire",
+            "Le gastrocnémien",
+            "Le tibial postérieur",
+            "Le court fibulaire"
+          ],
+          "explanation": "Le gastrocnémien, qui part du fémur. Le soléaire part sous le genou, du tibia et de la fibula, c’est pourquoi on l’étire genou plié. Le tibial postérieur et le court fibulaire partent aussi sous le genou."
+        },
+        {
+          "id": "m14-q3-5",
+          "prompt": "Combien d’os du tarse y a-t-il dans chaque pied ?",
+          "options": [
+            "5",
+            "7",
+            "8",
+            "14"
+          ],
+          "explanation": "Sept os du tarse. Huit est le nombre de carpiens du poignet, l’erreur classique. Cinq est le nombre de métatarsiens, et 14 celui des phalanges."
+        }
+      ]
+    }
+  ]
+}

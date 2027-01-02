@@ -1,0 +1,307 @@
+{"lessons": [
+{"id": "m35-l1-arts-toolkit", "title": "ARTS, la línea de plomada y la sensación final",
+"sections": [
+{"id": "m35-l1-arts", "heading": "ARTS: cuatro preguntas en orden",
+"paragraphs": [
+"Tu curso agrupa la valoración manual en **ARTS**, por sus siglas en inglés. **Asimetría**: ¿qué se ve distinto entre izquierda y derecha? **Rango**: ¿hasta dónde se mueve, de forma activa, pasiva y contra resistencia? **Dolor al tacto** (tenderness): ¿qué notas y dónde duele? **Pruebas especiales** (special tests): ¿qué prueba adicional respondería a la pregunta que te queda?",
+"Las pruebas especiales van al final por una razón. Solo tienen sentido cuando ya has escuchado, mirado, movido y palpado. Una prueba sin una pregunta es solo un truco.",
+"La palpación tiene sus propias herramientas: dedos planos para el tejido superficial, las yemas para el detalle, una pinza para rodar un músculo, la mano plana para zonas más grandes, el codo para la profundidad y el dorso de la mano para comparar el calor."
+],
+"picture": "Un detective con cuatro libretas: mirar, mover, palpar y después probar.",
+"memoryAid": {"title": "ARTS", "text": "Asimetría, Rango, Tenderness (dolor al tacto), Special tests (pruebas especiales)."},
+"onTheCouch": "Escribe las cuatro letras en el margen de tus notas y rellena cada línea todas las veces. Explora primero el lado cómodo, para que el cliente sepa cómo se siente lo normal.",
+"simpler": "Busca diferencias, comprueba el movimiento, palpa los puntos doloridos y, si aún tienes una duda, haz una prueba más."},
+{"id": "m35-l1-plumb", "heading": "La línea de plomada",
+"paragraphs": [
+"Una **línea de plomada** es un cordel con un peso, de modo que cuelga perfectamente recto. Real o imaginaria, te da algo con lo que comparar a una persona.",
+"De lado, colócala justo por delante del tobillo. En una postura de pie equilibrada pasa cerca de la oreja, la punta del hombro, la cadera y la rodilla. Por detrás baja por el centro, así que puedes comparar las orejas, los hombros, las puntas inferiores de las escápulas, los hoyuelos de la parte posterior de la pelvis, los pliegues bajo los glúteos y los pliegues detrás de las rodillas.",
+"Merece la pena anotar una diferencia. No es automáticamente un problema."
+],
+"picture": "Colgar un cuadro con un nivel. Solo estás viendo qué está inclinado, no culpando al cuadro.",
+"memoryAid": {"title": "Oreja, hombro, cadera, rodilla, tobillo", "text": "Dilo de arriba abajo mientras miras."},
+"onTheCouch": "Pide al cliente que marche en el sitio y luego se quede de pie con naturalidad. Si le dices «ponte recto», solo verás su mejor comportamiento.",
+"simpler": "Imagina un cordel recto junto a la persona. Mira qué partes quedan por delante, por detrás, más arriba o más abajo."},
+{"id": "m35-l1-endfeel", "heading": "Sensación final: cómo dice basta una articulación",
+"paragraphs": [
+"La **sensación final** es lo que notan tus manos justo al final de un movimiento pasivo. Te dice qué está frenando la articulación.",
+"Las normales: **dura**, hueso contra hueso, como cuando el codo se estira. **Aproximación de tejidos blandos**, músculo aplastándose contra músculo, como cuando se dobla la rodilla o el codo. **Estiramiento tisular**, un tope firme pero elástico, como cuando el tobillo se dobla hacia arriba. Tu curso lo divide en **firme** (músculo o tendón) y **capsular** (como cuero, de la cápsula articular).",
+"Las de alerta: **vacía**, cuando el cliente te para por el dolor antes de que notes ninguna barrera. **Espasmo**, cuando el músculo agarra de repente. **Bloqueo elástico**, un rebote antes del final, como en un menisco roto. Los topes duros o como de cuero también son anormales cuando llegan demasiado pronto, como con osteofitos o un hombro congelado."
+],
+"picture": "Cerrar puertas. Una encaja en su marco, otra se cierra sobre un cojín, otra estira una cuerda elástica y otra rebota porque hay un zapato en medio.",
+"memoryAid": {"title": "Hueso, aplastar, estirar", "text": "Tres topes normales. Vacío, agarre y rebote son los tres que hay que derivar."},
+"onTheCouch": "Muévete despacio y sujeta el miembro. Compara con el otro lado. Una sensación final vacía o un bloqueo elástico significan parar, anotarlo y derivar.",
+"simpler": "Al final de un movimiento, nota qué te frena. Hueso, aplastamiento y estiramiento son normales. Dolor, agarre o rebote no lo son."}
+],
+"questions": [
+{"id": "m35-q1-1", "prompt": "¿Qué significan las siglas ARTS?", "options": ["Tobillo, costilla, muslo, columna", "Asimetría, rango, dolor al tacto, pruebas especiales", "Preguntar, descansar, tratar, estirar", "Activo, resistido, probado, dolorido"], "explanation": "ARTS es un orden de trabajo: busca diferencias, comprueba el movimiento, palpa y, si aún lo necesitas, usa una prueba especial."},
+{"id": "m35-q1-2", "prompt": "Al doblar la rodilla, el movimiento se detiene porque la pantorrilla toca el muslo. ¿Qué sensación final es?", "options": ["Dura, hueso contra hueso", "Vacía", "Bloqueo elástico", "Aproximación de tejidos blandos"], "explanation": "El músculo toca músculo, así que el tope se siente blando. Es la sensación final normal al doblar la rodilla."},
+{"id": "m35-q1-3", "prompt": "Una rodilla rebota antes de estar del todo recta. ¿Qué podría sugerir esta sensación final?", "options": ["Una rotura de menisco que bloquea la articulación", "Un codo normal", "Isquiotibiales fuertes", "Una cápsula articular sana"], "explanation": "Un bloqueo elástico es anormal y se relaciona con algo que estorba, como un menisco roto. Deriva."},
+{"id": "m35-q1-4", "prompt": "¿Qué es una sensación final vacía?", "options": ["La articulación se siente suelta y sin dolor", "El hueso frena el movimiento", "El cliente te para por el dolor antes de que llegues a ninguna barrera", "El músculo está relajado"], "explanation": "Nada sólido ha frenado el movimiento. Ha sido el dolor. Puede indicar un problema agudo, así que no sigas empujando."}
+]},
+{"id": "m35-l2-everyday", "title": "Pruebas de movimientos cotidianos",
+"sections": [
+{"id": "m35-l2-functional", "heading": "Pruebas funcionales: toma prestada la vida del cliente",
+"paragraphs": [
+"Una **prueba funcional** copia algo de la vida diaria. Muestra lo que el problema le impide hacer al cliente, te da un objetivo y te da algo que repetir más adelante para mostrar el progreso.",
+"Ajusta la prueba a la tarea. Escaleras o entrar en la bañera: subir a un escalón, o probar una pequeña sentadilla a una pierna. Levantarse de una silla: pasar de sentado a de pie. Alcanzar un estante o cepillarse el pelo: alcanzar por encima de la cabeza, o la **prueba del rascado de Apley**, con una mano por encima del hombro y la otra subiendo por la espalda.",
+"Observa cómo se dobla el tobillo, la línea de la rodilla, si la pelvis se inclina y si el cuerpo se ladea para esquivar la parte difícil. «Ahora puede ponerse los calcetines de pie» es un resultado mejor que «se nota más suelto»."
+],
+"picture": "Un examen de conducir en las calles por las que conduces de verdad, no en un circuito.",
+"memoryAid": {"title": "Tarea, prueba, repetición", "text": "Elige su tarea, pruébala, trata y vuelve a probarla."},
+"onTheCouch": "Pregunta: «¿Qué no puedes hacer que te gustaría hacer?». Usa eso como primera y última prueba de la sesión.",
+"simpler": "Copia una tarea diaria, como las escaleras o alcanzar en alto. Mira cómo la hace. Repítela después del tratamiento."},
+{"id": "m35-l2-lower", "heading": "Bajada de escalón, rodilla a la pared y sentadilla",
+"paragraphs": [
+"**Prueba de bajada de escalón:** el cliente se pone sobre un escalón bajo apoyado en una pierna y baja despacio el otro talón hacia el suelo. Observas el control. A menudo provoca dolor de rótula en quienes lo tienen.",
+"**Prueba de rodilla a la pared:** una zancada de rodillas o de pie frente a una pared. El cliente lleva la rodilla delantera hasta tocar la pared sin levantar el talón. Mide del dedo gordo a la pared y compara los dos lados. Unos 12 cm es una marca muy usada para una buena flexión del tobillo. Un pellizco delante sugiere la articulación. Un estiramiento detrás sugiere el sóleo.",
+"**Sentadilla:** muestra las caderas, las rodillas y los tobillos trabajando juntos. Que los talones se levanten suele señalar a los tobillos."
+],
+"picture": "Un ascensor que baja con suavidad, sin dejarse caer en el último piso.",
+"memoryAid": {"title": "Talón abajo, rodilla a la pared", "text": "Si el talón se levanta, no cuenta."},
+"onTheCouch": "Que se sujete a una pared o quédate lo bastante cerca para estabilizarle. Para si hay dolor. Anota los centímetros y el lado, porque «un poco rígido» no se puede comparar la próxima vez.",
+"simpler": "Baja despacio de un escalón para probar el control. Lleva la rodilla a la pared con el talón abajo para probar el tobillo. Haz una sentadilla para probarlo todo a la vez."},
+{"id": "m35-l2-upper", "heading": "Elevación de la pierna recta, cuello y ángel en la pared",
+"paragraphs": [
+"**Elevación activa de la pierna recta:** el cliente está boca arriba y levanta una pierna estirada. Hay dos versiones. En la evaluación del movimiento se mira hasta dónde sube la pierna, lo que muestra la longitud y el control de los isquiotibiales. En la versión pélvica levanta cada pierna solo 5 cm. Si duele y al apretar la pelvis resulta más fácil, las articulaciones de la pelvis pueden necesitar que las revise un fisioterapeuta. Se hace tumbado boca arriba, no boca abajo.",
+"**Movilidad del cuello:** solo movimientos activos. Barbilla al pecho, mirar arriba, girar a cada lado, oreja a cada hombro. Que los haga despacio y pare ante cualquier mareo, sensación de desmayo u hormigueo en el brazo.",
+"**Ángel en la pared:** el cliente se apoya contra una pared y desliza los brazos hacia arriba y abajo, intentando mantener el contacto. Muestra cómo se mueven los hombros y la parte alta de la espalda. También es un ejercicio útil."
+],
+"picture": "Hacer un ángel en la nieve de pie, con una pared en lugar de nieve.",
+"memoryAid": {"title": "Espalda para la pierna, pared para las alas", "text": "Boca arriba para elevar la pierna. Contra la pared para el ángel."},
+"onTheCouch": "No empujes nunca un cuello hasta su límite. Deja que el cliente se mueva y tú solo observa. Mareo, sensación de desmayo, hormigueo o adormecimiento al mover el cuello significan parar y buscar atención médica.",
+"simpler": "Levanta una pierna estirada tumbado boca arriba. Mueve el cuello con suavidad y deja que el cliente haga el trabajo. Desliza los brazos por una pared para ver cómo se mueven los hombros."}
+],
+"questions": [
+{"id": "m35-q2-1", "prompt": "¿Qué hace útil una prueba funcional?", "options": ["Da un diagnóstico médico", "Copia una tarea real y se puede repetir para mostrar el progreso", "Siempre necesita una máquina", "Tiene que doler para que cuente"], "explanation": "Las pruebas funcionales muestran lo que el cliente puede y no puede hacer, y repetirlas muestra los cambios."},
+{"id": "m35-q2-2", "prompt": "En la prueba de rodilla a la pared, ¿qué no debe ocurrir?", "options": ["Que la rodilla se doble", "Que los dedos del pie apunten a la pared", "Que las manos toquen la pared", "Que el talón se despegue del suelo"], "explanation": "Si el talón se levanta, ya no se está probando el tobillo. Apoyar suavemente las manos en la pared para el equilibrio está bien."},
+{"id": "m35-q2-3", "prompt": "¿Cómo debe estar tumbado el cliente para la elevación activa de la pierna recta?", "options": ["Boca arriba", "Boca abajo", "De lado", "Sentado"], "explanation": "Se hace tumbado boca arriba, levantando una pierna estirada cada vez."},
+{"id": "m35-q2-4", "prompt": "Un cliente se marea al mirar arriba durante el movimiento del cuello. ¿Qué haces?", "options": ["Empujar un poco más", "Masajear la parte delantera del cuello", "Parar y organizar consejo médico", "Pedirle que lo haga más rápido"], "explanation": "El mareo al mover el cuello es una señal de alerta. Para, no trates el cuello y deriva."}
+]},
+{"id": "m35-l3-screening", "title": "Cribado del movimiento: las siete pruebas FMS y los fallos comunes",
+"sections": [
+{"id": "m35-l3-seven", "heading": "La evaluación funcional del movimiento",
+"paragraphs": [
+"La **evaluación funcional del movimiento**, o FMS, analiza siete movimientos: **sentadilla profunda**, **paso de valla**, **zancada en línea**, **movilidad de hombro**, **elevación activa de la pierna recta**, **flexión de brazos con estabilidad de tronco** y **estabilidad rotacional**.",
+"Cada uno se puntúa de 0 a 3. Tres es excelente, dos significa que se hace con alguna ayuda o compensación, uno significa que no se puede hacer bien y **cero significa que dolió**. El total máximo es 21. El dolor siempre puntúa cero, por muy limpio que se vea el movimiento, y hay que hacerle seguimiento.",
+"Sé honesto sobre lo que puede hacer. Una revisión encontró que la puntuación no predice de forma fiable quién se va a lesionar. Úsala para ver cómo se mueve alguien y para iniciar una conversación, no para adivinar el futuro."
+],
+"picture": "Un concurso de talentos con siete rondas y un jurado con tarjetas marcadas con 0, 1, 2 y 3.",
+"memoryAid": {"title": "Sentadilla, paso, zancada, alcance, elevación, empuje, giro", "text": "Siete movimientos: tres de pie, dos de flexibilidad y dos para el tronco."},
+"onTheCouch": "La FMS necesita un equipo y formación. Aun así, puedes tomar prestadas las ideas: una sentadilla, una zancada, un alcance y una flexión de brazos dicen mucho sin ningún material.",
+"simpler": "Siete movimientos se puntúan cada uno de 0 a 3. Cero significa dolor. La puntuación muestra cómo se mueve alguien hoy, no quién se hará daño."},
+{"id": "m35-l3-faults", "heading": "Fallos comunes y con qué los relaciona tu curso",
+"paragraphs": [
+"**Las rodillas se van hacia dentro** (colapso en valgo) en una sentadilla o zancada: tu curso lo relaciona con un glúteo medio débil, aductores tensos o mal control del pie.",
+"**El tronco se dobla hacia delante** o **los talones se levantan**: se relaciona con tobillos rígidos, flexores de cadera tensos o una parte alta de la espalda rígida.",
+"**La zona lumbar se hunde** (hiperextensión lumbar) en una flexión de brazos o en el bird dog: se relaciona con un control débil del tronco. En el **bird dog (perro-pájaro)** (a cuatro patas, estirando el brazo y la pierna contrarios), una **basculación lateral de la pelvis** significa que la pelvis se inclina hacia un lado. En una **plancha**, busca una línea recta que se hunda o se eleve en pico.",
+"Son ideas de partida, no veredictos. Pon a prueba la idea. Si crees que los tobillos están frenando la sentadilla, pon una pequeña cuña bajo los talones y vuelve a mirar."
+],
+"picture": "Una cadena de personas pasándose cubos. Quien derrama el agua no siempre es quien va lento.",
+"memoryAid": {"title": "Rodillas adentro, pecho abajo, talones arriba, espalda hundida", "text": "Cuatro fallos que revisar, en ese orden."},
+"onTheCouch": "Elige un fallo, trabaja una causa probable y vuelve a probar enseguida. Si nada cambia, elige otra causa. Eso es razonamiento clínico en un minuto.",
+"simpler": "Busca rodillas que se van hacia dentro, pecho que cae, talones que se levantan o espalda que se hunde. Adivina un motivo, trabájalo y vuelve a mirar."}
+],
+"questions": [
+{"id": "m35-q3-1", "prompt": "¿Qué significa una puntuación de 0 en la FMS?", "options": ["El movimiento fue perfecto", "El movimiento causó dolor", "El cliente era demasiado alto", "La prueba se saltó por falta de tiempo"], "explanation": "Cualquier dolor durante una prueba puntúa cero, se viera como se viera el movimiento, y hay que hacerle seguimiento."},
+{"id": "m35-q3-2", "prompt": "¿Cuál es la puntuación total máxima de la FMS?", "options": ["7", "14", "100", "21"], "explanation": "Son siete pruebas y cada una vale hasta tres puntos."},
+{"id": "m35-q3-3", "prompt": "¿Qué dijo la revisión sobre la FMS y las lesiones?", "options": ["No predice de forma fiable quién se lesionará", "Predice todas las lesiones", "Previene lesiones por sí sola", "Solo funciona en niños"], "explanation": "La revisión encontró que las pruebas no la respaldaban como predictor de lesiones. Sigue siendo una forma ordenada de observar el movimiento."},
+{"id": "m35-q3-4", "prompt": "Los talones se levantan en una sentadilla, pero con una cuña debajo la sentadilla sale fácil. ¿Qué sugiere?", "options": ["Las caderas no tienen fuerza", "Los hombros están tensos", "Los tobillos rígidos son parte del problema", "El cliente no se está esforzando"], "explanation": "La cuña da a los tobillos la flexión que les faltaba. Si la sentadilla mejora, probablemente la movilidad del tobillo la limitaba."}
+]},
+{"id": "m35-l4-tests-foot", "title": "Pruebas especiales: tobillo y pie",
+"sections": [
+{"id": "m35-l4-rules", "heading": "Cuatro reglas para toda prueba especial",
+"paragraphs": [
+"Uno: explica y pide consentimiento. Dos: explora primero el lado sano. Tres: para en el dolor habitual del cliente, porque ya tienes la respuesta. Cuatro: anota la prueba, el lado y exactamente lo que pasó.",
+"**Positivo** significa que la prueba provocó el problema conocido o mostró una diferencia. No significa «diagnóstico hecho». Toda prueba pasa por alto a algunas personas y señala por error a otras.",
+"No hace falta explorar una lesión que ya necesita un hospital. Si sospechas una fractura, una rotura o un coágulo, deriva en vez de explorar."
+],
+"picture": "Un detector de humo. Puede sonar por una tostada quemada y puede quedarse callado con la pila agotada.",
+"memoryAid": {"title": "Permiso, lado sano, parar, apuntar", "text": "Las cuatro reglas en pocas palabras."},
+"onTheCouch": "Di: «Avísame si esto te provoca tu dolor y señala dónde». El punto que señale importa tanto como el dolor.",
+"simpler": "Explica, comprueba primero el lado sano, para cuando duela y anótalo. Una prueba positiva es una pista, no una demostración."},
+{"id": "m35-l4-ankle", "heading": "Percusión del talón, Thompson, inclinación del astrágalo y windlass",
+"paragraphs": [
+"**Prueba de percusión del talón** (bump test): sujeta la pierna justo por encima del tobillo y golpea el talón con el talón de la mano. El dolor en la tibia, el tobillo o el hueso del talón puede indicar una fractura. En un estudio sobre fracturas por estrés de la tibia, una prueba positiva fue bastante convincente, pero se le escaparon muchas, así que una prueba negativa no descarta nada.",
+"**Prueba de Thompson:** el cliente está boca abajo con los pies fuera del borde. Aprieta la pantorrilla. El pie debería apuntar hacia abajo. Si no lo hace, puede haber una rotura del tendón de Aquiles. Deriva con urgencia.",
+"**Prueba de inclinación del astrágalo:** con el pie colgando, inclina el talón hacia dentro, primero con el pie un poco en punta, luego en posición neutra y después doblado hacia arriba. El dolor o una apertura mayor que en el otro lado sugiere una lesión de ligamento. La posición neutra pone a prueba el **ligamento calcaneoperoneo**. Inclinar el talón hacia fuera pone a prueba el **ligamento deltoideo**.",
+"**Prueba de windlass:** el cliente está de pie con la parte delantera de la planta en el borde de un escalón y los dedos libres. Dobla el dedo gordo hacia arriba. El dolor a lo largo de la planta o en el talón sugiere que la fascia plantar está irritada."
+],
+"picture": "El cabrestante de un barco (en inglés, windlass) recogiendo la cadena del ancla. Doblar el dedo gordo tensa la planta.",
+"memoryAid": {"title": "Golpea hueso, aprieta Aquiles, inclina ligamento, enrolla fascia", "text": "Un tejido para cada prueba."},
+"onTheCouch": "En la prueba de Thompson, aprieta las dos pantorrillas. El pie sano te muestra cuánto movimiento esperar.",
+"simpler": "Golpea el talón para el hueso. Aprieta la pantorrilla para el Aquiles. Inclina el talón para los ligamentos. Dobla el dedo gordo para la planta."}
+],
+"questions": [
+{"id": "m35-q4-1", "prompt": "¿Qué es una prueba de Thompson positiva?", "options": ["El pie apunta hacia abajo al apretar la pantorrilla", "El pie no apunta hacia abajo al apretar la pantorrilla", "Hormiguea el dedo gordo", "El talón se siente caliente"], "explanation": "Con el tendón de Aquiles intacto, al apretar el pie apunta hacia abajo. Si no pasa nada, el tendón puede estar roto."},
+{"id": "m35-q4-2", "prompt": "La prueba de percusión del talón es negativa, pero el corredor sigue con un dolor agudo en un punto de la tibia. ¿Qué debes hacer?", "options": ["Descartar por completo una fractura", "Dar fricción profunda en el punto", "Decirle que siga corriendo", "Derivar igualmente, porque la prueba no detecta muchas fracturas por estrés"], "explanation": "En el estudio, la prueba de percusión del talón no detectó muchas fracturas por estrés, así que un resultado negativo no descarta nada en alguien con una historia preocupante."},
+{"id": "m35-q4-3", "prompt": "¿Qué ligamento se pone a prueba al inclinar el talón hacia dentro con el pie en posición neutra?", "options": ["Calcaneoperoneo", "Deltoideo", "Cruzado anterior", "Colateral medial"], "explanation": "En posición neutra, inclinar hacia dentro tensa el ligamento calcaneoperoneo en la cara externa. Inclinar hacia fuera tensa el ligamento deltoideo en la cara interna."},
+{"id": "m35-q4-4", "prompt": "¿Qué tensa la prueba de windlass?", "options": ["La banda iliotibial", "El tendón del bíceps", "La fascia plantar", "El tendón rotuliano"], "explanation": "Doblar el dedo gordo hacia arriba tensa la fascia plantar. Si está irritada, eso provoca el dolor."}
+]},
+{"id": "m35-l5-tests-knee", "title": "Pruebas especiales: la rodilla",
+"sections": [
+{"id": "m35-l5-cruciate", "heading": "Cajón anterior y Lachman: explorar el LCA",
+"paragraphs": [
+"**Prueba del cajón anterior:** el cliente está boca arriba con la rodilla flexionada a 90 grados y la planta del pie apoyada. El pie se mantiene fijo. Tira de la parte alta de la tibia hacia delante. Un deslizamiento mayor que en la otra rodilla, con un tope blando y pastoso, sugiere una rotura del LCA.",
+"**Prueba de Lachman:** la rodilla solo se flexiona unos 20 a 30 grados. Una mano estabiliza el muslo y la otra lleva la tibia hacia delante. De nuevo, busca un deslizamiento mayor y un tope blando.",
+"Lachman suele ser la mejor prueba, porque a los isquiotibiales les cuesta más retener la tibia. En un estudio detectó cerca del 88 por ciento de las roturas, y el cajón anterior cerca del 78 por ciento. La prueba del cajón no es fiable en una rodilla recién lesionada e hinchada."
+],
+"picture": "Abrir un cajón de cocina. Debería pararse con un golpe seco, no seguir deslizándose como sobre papilla.",
+"memoryAid": {"title": "Cajón a 90, Lachman a 30", "text": "Lachman es el perezoso: apenas se flexiona."},
+"onTheCouch": "Hay que practicarlas con tu tutor antes de usarlas. Una rodilla que hizo un chasquido, se hinchó y falló debe derivarse, diga lo que diga la prueba.",
+"simpler": "Tira de la tibia hacia delante. Si se desliza demasiado y se para con suavidad, el ligamento de delante puede estar roto. Lachman se hace con la rodilla solo un poco flexionada."},
+{"id": "m35-l5-collateral", "heading": "Estrés en valgo y Apley",
+"paragraphs": [
+"**Prueba de estrés en valgo:** el cliente está boca arriba. Una mano va en la cara externa del muslo y la otra sujeta la pierna justo por encima del tobillo. Abre con suavidad la cara interna de la rodilla, primero recta y luego un poco flexionada, unos 20 a 30 grados. El dolor o una apertura en la cara interna sugiere una lesión del LCM. La posición ligeramente flexionada es la que explora más directamente el LCM.",
+"**Prueba de Apley:** el cliente está boca abajo con la rodilla flexionada a 90 grados. Primero levanta con suavidad la pierna, separándola, y rótala. Luego presiona hacia abajo a través de la tibia y vuelve a rotar. Si duele más al presionar y rotar que al levantar y rotar, piensa en el **menisco**.",
+"La **prueba de McMurray** es otra que los médicos usan para el menisco. Se flexiona la rodilla y luego se estira con un giro, buscando un chasquido con dolor."
+],
+"picture": "Moler pimienta. Presiona y gira, y mira si el molinillo protesta.",
+"memoryAid": {"title": "Levanta para el ligamento, presiona para la almohadilla", "text": "El dolor al levantar sugiere ligamento. El dolor al presionar sugiere la almohadilla del menisco."},
+"onTheCouch": "No hagas la prueba de Apley a alguien con la rodilla claramente hinchada o bloqueada. El dolor en la línea articular, junto con una historia de giro, suele ser motivo suficiente para derivar.",
+"simpler": "Abre la cara interna de la rodilla para explorar el LCM. Presiona y gira para explorar el menisco. Si duele, deriva."}
+],
+"questions": [
+{"id": "m35-q5-1", "prompt": "¿Cuánto se flexiona la rodilla en la prueba de Lachman?", "options": ["90 grados", "Unos 20 a 30 grados", "Totalmente recta", "Todo lo que se pueda"], "explanation": "Lachman usa una flexión ligera. El cajón anterior usa 90 grados."},
+{"id": "m35-q5-2", "prompt": "¿Qué sugiere una rotura del LCA en estas pruebas?", "options": ["La tibia no se mueve en absoluto", "La rótula hace un chasquido", "El pie apunta hacia abajo", "La tibia se desliza más hacia delante que en el otro lado, con un tope blando"], "explanation": "El LCA normalmente impide que la tibia se deslice hacia delante. Si está roto, hay más deslizamiento y el tope se siente pastoso."},
+{"id": "m35-q5-3", "prompt": "En la prueba de Apley, ¿hacia qué estructura apunta el dolor al presionar y girar?", "options": ["El menisco", "El tendón de Aquiles", "El nervio ciático", "El tendón rotuliano"], "explanation": "Al presionar hacia abajo se aplasta el menisco entre los huesos. Un dolor que empeora al levantar y girar apunta más bien a un ligamento."},
+{"id": "m35-q5-4", "prompt": "¿Qué ligamento explora la prueba de estrés en valgo en busca de una lesión?", "options": ["Colateral lateral", "Cruzado posterior", "Colateral medial", "Calcaneoperoneo"], "explanation": "Abrir la cara interna de la rodilla estira el ligamento colateral medial."}
+]},
+{"id": "m35-l6-tests-hip", "title": "Pruebas especiales: cadera y columna",
+"sections": [
+{"id": "m35-l6-thomas", "heading": "La prueba de Thomas: longitud de los flexores de cadera",
+"paragraphs": [
+"El cliente está boca arriba en el extremo de la camilla y abraza una rodilla contra el pecho hasta que la zona lumbar queda plana. La otra pierna cuelga. Observas la pierna que cuelga.",
+"**El muslo se despega de la camilla:** los flexores profundos de la cadera, el iliopsoas, pueden estar acortados. **La rodilla se estira en vez de colgar a unos 90 grados:** el recto femoral puede estar acortado. **El muslo se desvía hacia fuera:** el TFL y la banda iliotibial pueden estar acortados.",
+"Mantén la pelvis quieta. Si la espalda se arquea, la prueba no te está diciendo la verdad. Su fiabilidad varía de un examinador a otro, así que compara izquierda y derecha y no te fíes solo de ella."
+],
+"picture": "Un balancín. Abraza una rodilla y mira si el otro extremo salta hacia arriba.",
+"memoryAid": {"title": "Arriba, afuera, recta", "text": "Arriba es psoas, afuera es TFL, recta es recto femoral."},
+"onTheCouch": "Quédate junto a la camilla y ayuda al cliente a bajar con seguridad. Ofrece una toalla por pudor. Repite la prueba después del tratamiento para ver si el muslo cuelga más abajo.",
+"simpler": "Abraza una rodilla y deja colgar la otra pierna. Si el muslo se levanta, el flexor profundo de la cadera puede estar tenso. Si la rodilla se estira, la parte delantera del muslo puede estar tensa."},
+{"id": "m35-l6-ober", "heading": "La prueba de Ober",
+"paragraphs": [
+"El cliente está tumbado de lado con la pierna que se explora arriba. Flexiona la pierna de abajo para el equilibrio. Sujeta la pelvis, levanta la pierna de arriba hacia arriba y un poco atrás, y déjala bajar hacia la camilla. Si se queda arriba, tu curso considera tensos el TFL y la banda iliotibial.",
+"Aquí viene el giro. Cuando los investigadores lo comprobaron, la prueba parecía estar limitada sobre todo por la cápsula de la articulación de la cadera y por el glúteo medio y el menor, no por la banda iliotibial. Así que un resultado positivo significa «rigidez en la cara externa de la cadera». No demuestra que la banda esté tensa.",
+"El material de tu curso describe esta prueba con una redacción que pertenece a la prueba de Thomas, sobre la pierna de abajo que cuelga. Apréndela como se explica arriba."
+],
+"picture": "Un puente levadizo que no baja del todo. La parte atascada no siempre es el puente.",
+"memoryAid": {"title": "Ober: encima y abajo", "text": "Pierna encima, atrás y abajo."},
+"onTheCouch": "No dejes que la pelvis ruede hacia atrás. Es la forma más habitual de obtener una respuesta falsa. Trabaja los glúteos y el TFL, y repite la prueba.",
+"simpler": "Tumbado de lado, la pierna de arriba debería bajar hacia la camilla. Si se queda arriba, la cara externa de la cadera está rígida. No siempre es la banda iliotibial."},
+{"id": "m35-l6-slump", "heading": "Un recordatorio rápido: la prueba de slump",
+"paragraphs": [
+"Ya viste la prueba de slump en la lección sobre tensión neural. El cliente se sienta, redondea la espalda, baja la barbilla y luego estira una rodilla y dobla el tobillo hacia arriba. Si eso provoca su dolor punzante u hormigueo habitual y mirar arriba lo alivia, probablemente hay un nervio sensible.",
+"Un estiramiento solo detrás del muslo es normal. Lo que importa es el cambio cuando se mueve la cabeza, porque mover la cabeza no puede estirar los isquiotibiales."
+],
+"picture": "Un cordel que va de la cabeza al talón. Aflójalo arriba y el tirón de abajo desaparece.",
+"memoryAid": {"title": "Cabeza arriba, dolor abajo", "text": "Si levantar la cabeza alivia la pierna, piensa en un nervio."},
+"onTheCouch": "Hazlo despacio y para al primer síntoma conocido. No estires un nervio irritado como tratamiento. Un adormecimiento o debilidad nuevos requieren médico de cabecera.",
+"simpler": "Encórvate, baja la barbilla y estira la rodilla. Si mirar arriba mejora el dolor de la pierna, hay un nervio implicado."}
+],
+"questions": [
+{"id": "m35-q6-1", "prompt": "En la prueba de Thomas, el muslo queda plano, pero la rodilla no cuelga a 90 grados. ¿Qué músculo puede estar acortado?", "options": ["Iliopsoas", "Recto femoral", "Glúteo mayor", "Sóleo"], "explanation": "El recto femoral cruza la cadera y la rodilla. Si está acortado, la rodilla se estira. Un muslo que se levanta señalaría al iliopsoas."},
+{"id": "m35-q6-2", "prompt": "¿Por qué debe quedarse quieta la pelvis en la prueba de Thomas?", "options": ["Hace la prueba más rápida", "Relaja la pantorrilla", "Explora el cuello", "Una espalda arqueada oculta el resultado real"], "explanation": "Si la pelvis se inclina, el muslo puede parecer plano aunque los flexores de la cadera estén acortados."},
+{"id": "m35-q6-3", "prompt": "Según la investigación, ¿qué limita el movimiento en la prueba de Ober?", "options": ["La cápsula de la cadera y los glúteos pequeños", "Solo la banda iliotibial", "El tendón de Aquiles", "Los ligamentos de la rodilla"], "explanation": "Los estudios encontraron que la cápsula, el glúteo medio y el glúteo menor influían más que la banda iliotibial."},
+{"id": "m35-q6-4", "prompt": "¿Qué hallazgo sugiere un nervio en la prueba de slump?", "options": ["Se nota estiramiento en los isquiotibiales", "La espalda se siente caliente", "Mirar arriba alivia los síntomas de la pierna", "La rodilla hace un chasquido"], "explanation": "Mover la cabeza cambia la tensión de los nervios pero no la de los isquiotibiales. Si la pierna cambia, es probable que el nervio esté implicado."}
+]},
+{"id": "m35-l7-tests-arm", "title": "Pruebas especiales: hombro, codo y muñeca",
+"sections": [
+{"id": "m35-l7-shoulder", "heading": "Lata vacía, abrazo del oso y Neer",
+"paragraphs": [
+"**Prueba de la lata vacía:** brazos levantados a la altura del hombro y un poco hacia delante, pulgares hacia abajo, como vaciando una bebida. Presionas suavemente hacia abajo y el cliente se resiste. La debilidad o el dolor sugieren el **supraespinoso**.",
+"**Prueba del abrazo del oso:** la mano descansa sobre el hombro contrario con el codo apuntando hacia delante. El cliente presiona hacia abajo, o mantiene la mano ahí mientras intentas despegarla. La debilidad o el dolor sugieren el **subescapular**.",
+"**Prueba de Neer:** estabiliza la escápula con una mano. Con la otra, rota el brazo hacia dentro y súbelo hacia delante y arriba todo lo que llegue. El dolor conocido sugiere un tejido irritado bajo el acromion.",
+"Ninguna de estas es potente por sí sola. Neer, por ejemplo, solo cambia un poco las probabilidades. Son más útiles juntas, con una buena historia."
+],
+"picture": "Vacía la lata, abraza al oso, alcanza el techo.",
+"memoryAid": {"title": "Lata para el supra, oso para el subescapular", "text": "Neer, cerca de la oreja: el brazo sube del todo."},
+"onTheCouch": "Empieza con una presión ligera. El dolor y la debilidad son hallazgos distintos, así que anota cuál viste. Una debilidad real tras una lesión debe derivarse.",
+"simpler": "Pulgares abajo y presionar explora el músculo superior del manguito. La mano en el otro hombro explora el de delante. El brazo arriba del todo busca pinzamiento."},
+{"id": "m35-l7-elbow", "heading": "Mills, Cozen y Phalen",
+"paragraphs": [
+"**Prueba de Mills** para el codo de tenista: gira la palma del cliente hacia abajo, dobla la muñeca y estira el codo. El dolor en la cara externa del codo es positivo. El movimiento lo haces tú.",
+"La **prueba de Cozen** es su pareja. El cliente cierra el puño y levanta la muñeca hacia atrás mientras tú resistes. El dolor en la cara externa del codo es positivo. El trabajo lo hace el cliente.",
+"Para el codo de golfista, dale la vuelta: resiste mientras el cliente dobla la muñeca hacia la palma y busca dolor en la cara interna.",
+"**Prueba de Phalen** para el túnel carpiano: se juntan los dorsos de las manos con las muñecas totalmente dobladas durante 60 segundos. El hormigueo en el pulgar, el índice, el corazón y la mitad del anular es positivo. Ese es el **nervio mediano**. El material de tu curso menciona aquí el nervio radial, y es un error."
+],
+"picture": "Phalen es una postura de rezo al revés.",
+"memoryAid": {"title": "Mills mueve, Cozen contrae", "text": "Mills es un estiramiento pasivo. Cozen es un esfuerzo activo."},
+"onTheCouch": "Cronometra Phalen con un reloj y para cuando empiece el hormigueo. Un adormecimiento que dura mucho, o un músculo del pulgar que está adelgazando, requiere médico de cabecera.",
+"simpler": "Estira la muñeca hacia abajo para explorar el codo de tenista. Mantén las muñecas dobladas un minuto para explorar el túnel carpiano. El hormigueo en el lado del pulgar señala al nervio mediano."}
+],
+"questions": [
+{"id": "m35-q7-1", "prompt": "¿Qué músculo explora principalmente la prueba de la lata vacía?", "options": ["Subescapular", "Supraespinoso", "Bíceps", "Trapecio"], "explanation": "Los pulgares hacia abajo a la altura del hombro cargan el supraespinoso. El abrazo del oso explora el subescapular."},
+{"id": "m35-q7-2", "prompt": "¿Dónde se coloca la mano en la prueba del abrazo del oso?", "options": ["Encima de la cabeza", "Detrás de la espalda", "En la cadera", "En el hombro contrario"], "explanation": "La mano descansa sobre el hombro contrario y el cliente la mantiene o la presiona ahí."},
+{"id": "m35-q7-3", "prompt": "¿Qué nervio está implicado cuando la prueba de Phalen es positiva?", "options": ["Mediano", "Radial", "Cubital", "Ciático"], "explanation": "El nervio mediano pasa por el túnel carpiano e inerva el pulgar, el índice, el corazón y la mitad del anular."},
+{"id": "m35-q7-4", "prompt": "¿Cuál es la diferencia entre las pruebas de Mills y de Cozen?", "options": ["La de Mills es para la rodilla y la de Cozen para la cadera", "La de Mills explora la cara interna del codo y la de Cozen los huesos de la muñeca", "La de Mills es un estiramiento pasivo y la de Cozen un esfuerzo contra resistencia", "No hay diferencia"], "explanation": "Las dos buscan el dolor del codo de tenista. En la de Mills tú mueves el brazo, y en la de Cozen el cliente empuja contra ti."}
+]},
+{"id": "m35-l8-press", "title": "La prueba de presión de diez segundos y la liberación de puntos gatillo",
+"sections": [
+{"id": "m35-l8-test", "heading": "La prueba de presión de diez segundos",
+"paragraphs": [
+"Tu curso usa una **prueba de presión de diez segundos** para decidir qué hacer con un punto dolorido. Acordad una escala en la que 0 es nada y 10 es insoportable. Presiona despacio hasta que el cliente diga más o menos 7. Mantén diez segundos, o hasta 20 si el punto lleva ahí mucho tiempo. Pregunta qué pasa.",
+"**El dolor sube:** trátalo como irritado. Suelta enseguida y no vuelvas a presionar ahí. **El dolor se mantiene igual:** tu curso lo interpreta como tejido engrosado o cicatricial y pasa a las fricciones. **El dolor se desvanece:** tu curso lo interpreta como un punto gatillo, listo para liberar.",
+"También puedes presionar y volver a comprobar el movimiento. Si después una articulación se mueve mejor, probablemente ese músculo formaba parte de la restricción.",
+"Es una regla práctica de la enseñanza, no una prueba demostrada. No puede confirmar inflamación ni tejido cicatricial, y 7 es un tope, no un objetivo. A muchos clientes les va bien con menos."
+],
+"picture": "El botón de un ascensor. Mantenlo pulsado y mira si subes, te quedas o bajas.",
+"memoryAid": {"title": "Sube para, igual frota, baja mantén", "text": "Sube: suelta. Igual: fricción. Baja: liberación del punto gatillo."},
+"onTheCouch": "Acordad antes una palabra para parar. Observa la cara, la respiración y las manos, porque hay quien dice «bien» mientras se agarra a la camilla.",
+"simpler": "Presiona diez segundos. Si empeora, para. Si se queda igual, plantéate la fricción. Si se desvanece, mantenlo como punto gatillo."},
+{"id": "m35-l8-methods", "heading": "Dos formas de liberar un punto gatillo",
+"paragraphs": [
+"Calienta antes la zona con effleurage y amasamiento. Usa dedos apoyados, pulgares o un codo.",
+"**Método 1, mantener y seguir:** presiona hasta el nivel acordado y mantén unos 20 segundos. A medida que el dolor se desvanece, presiona un poco más para devolverlo al mismo nivel. Continúa hasta 90 segundos.",
+"**Método 2, presionar y soltar:** presiona 5 segundos, afloja 2 sin perder el contacto y repite hasta 2 minutos. Tu curso lo sugiere para los puntos rebeldes.",
+"Termina con effleurage, movimiento y un estiramiento suave. ¿Qué dice la investigación? Este tipo de presión ayuda a tolerar la presión en el punto, pero no redujo claramente el dolor que las personas referían. Así que promete «puede que lo notes más llevadero», no «se te va a curar»."
+],
+"picture": "El método 1 es apoyarse en una puerta pesada hasta que se abre. El método 2 es llamar con educación una y otra vez.",
+"memoryAid": {"title": "20 y sigue, 5 sí y 2 no", "text": "Los números de cada método."},
+"onTheCouch": "Limítate a uno o dos puntos por sesión y avisa al cliente de que puede estar dolorido uno o dos días. Evita la parte delantera del cuello, los salientes óseos y cualquier sitio que hormiguee.",
+"simpler": "Mantén el punto y síguelo mientras cede, o presiona y suelta una y otra vez. Que sea soportable. Termina con pases suaves."},
+{"id": "m35-l8-cycle", "heading": "El ciclo dolor-espasmo-dolor",
+"paragraphs": [
+"Tu curso explica parte de la tensión persistente con el **ciclo dolor-espasmo-dolor**. Algo duele, el músculo se tensa para protegerlo, el músculo tenso duele, y vuelta a empezar.",
+"Es un modelo sencillo, útil para explicar por qué calmar las cosas puede ayudar en cualquier punto del círculo: menos dolor, menos protección, más movimiento. No es toda la historia del dolor persistente, en el que también influyen el sueño, el estrés, las creencias y cómo maneja los mensajes el sistema nervioso."
+],
+"picture": "Un perro ladrando a su propio eco.",
+"memoryAid": {"title": "Duele, aprieta, duele", "text": "Rompe el círculo por cualquier punto."},
+"onTheCouch": "La respiración lenta, el calor, un ritmo sin prisa y una explicación clara ayudan a que alguien deje de protegerse.",
+"simpler": "El dolor hace que los músculos se tensen, y los músculos tensos pueden doler. Calmar cualquier parte del círculo puede ayudar al resto."}
+],
+"questions": [
+{"id": "m35-q8-1", "prompt": "El dolor aumenta durante la presión de diez segundos. ¿Qué haces?", "options": ["Presionar más fuerte", "Soltar de inmediato y no volver a presionar ahí", "Mantener dos minutos", "Pasar a usar el codo"], "explanation": "Un dolor que sube indica que el tejido está irritado. Quita la presión y evita trabajar directamente ahí."},
+{"id": "m35-q8-2", "prompt": "Según tu curso, ¿qué sugiere un dolor que se desvanece en la prueba de presión?", "options": ["Un hueso roto", "Un ligamento roto", "Una infección", "Un punto gatillo que está respondiendo"], "explanation": "Tu curso interpreta una respuesta que se desvanece como un punto gatillo y pasa a las técnicas de liberación."},
+{"id": "m35-q8-3", "prompt": "¿Qué patrón es el método 2?", "options": ["Presionar 5 segundos, aflojar 2 y repetir", "Mantener 20 segundos y seguir", "Frotar rápido durante 10 minutos", "Dar golpecitos con las yemas"], "explanation": "El método 2 es presionar y soltar. El método 1 es una presión más larga que sigue el dolor mientras se desvanece."},
+{"id": "m35-q8-4", "prompt": "¿Qué dice la investigación sobre este tipo de presión en los puntos gatillo?", "options": ["Cura el dolor para siempre", "Nunca se ha estudiado", "Aumentó la tolerancia a la presión, pero no redujo claramente el dolor que decían sentir", "Siempre empeora el dolor"], "explanation": "La revisión encontró mejor tolerancia a la presión, pero ningún beneficio claro para el dolor que las personas referían, así que sé modesto en lo que prometes."}
+]},
+{"id": "m35-l9-spine-exercise", "title": "Ejercicios de McKenzie y de Williams",
+"sections": [
+{"id": "m35-l9-mck", "heading": "McKenzie: normalmente doblarse hacia atrás",
+"paragraphs": [
+"Los **ejercicios de McKenzie** vienen de un fisioterapeuta, Robin McKenzie, que los desarrolló en la década de 1950. Son más conocidos por la **extensión**, arquear suavemente la espalda, pero el método completo es un sistema de valoración. Busca la dirección que hace que los síntomas salgan de la pierna y vuelvan hacia la columna. Eso se llama **centralización**, y es buena señal.",
+"La versión del curso avanza poco a poco. Túmbate boca abajo cinco minutos, con una almohada bajo la barriga si hace falta. Incorpórate sobre los codos cinco minutos, como leyendo un libro. Luego haz diez extensiones de brazos con las caderas apoyadas en el suelo. Termina practicando sentarte erguido.",
+"Una revisión encontró que aliviaba el dolor de espalda duradero a corto plazo y ayudaba a la función a más largo plazo. Funciona mejor cuando la dirección le va bien a la persona."
+],
+"picture": "Una foca en una roca: tumbada, luego apoyada y después con el pecho en alto.",
+"memoryAid": {"title": "De la pierna a la lumbar es bueno", "text": "Un dolor que sube hacia la columna es bueno. Un dolor que baja más por la pierna significa parar."},
+"onTheCouch": "Los ejercicios para un problema de disco deben venir de un fisioterapeuta o un médico. Puedes apoyar el plan: ayuda al cliente a recordar los pasos y vigila si el dolor se extiende pierna abajo.",
+"simpler": "Los ejercicios de McKenzie suelen doblar la espalda suavemente hacia atrás. Si el dolor de la pierna sube hacia la espalda, bien. Si baja más, para."},
+{"id": "m35-l9-will", "heading": "Williams: doblarse hacia delante",
+"paragraphs": [
+"Los **ejercicios de Williams** llevan el nombre de un médico, Paul Williams. Van en sentido contrario: **flexión**, doblar la zona lumbar hacia delante, con trabajo de abdominales y glúteos.",
+"Se diseñaron para personas a las que les duele la espalda al inclinarse hacia atrás. Eso encaja con una curva lumbar muy marcada o con dolor de las articulaciones interapofisarias. La versión de tu curso se hace boca arriba con las rodillas flexionadas: aplana la espalda contra el suelo y mantén cinco, añade una elevación de cabeza, empuja una rodilla contra la mano y luego abraza las dos rodillas.",
+"Compara los dos. McKenzie se usa a menudo cuando el problema es doblarse hacia delante. Williams se usa cuando el problema es inclinarse hacia atrás. Ninguno le va bien a todo el mundo."
+],
+"picture": "McKenzie es una foca, Williams es una cochinilla haciéndose una bola.",
+"memoryAid": {"title": "Williams pliega, McKenzie levanta", "text": "Williams, enroscarse como una cochinilla. McKenzie, alzarse como una foca."},
+"onTheCouch": "Pregunta qué sienta mejor, doblarse o inclinarse hacia atrás, y respétalo. No fuerces nunca a través del dolor. Deriva ante debilidad o adormecimiento de la pierna, o cambios en la vejiga o el intestino.",
+"simpler": "Los ejercicios de Williams enroscan la espalda hacia delante. Pueden ir bien a quienes tienen dolor al inclinarse hacia atrás."}
+],
+"questions": [
+{"id": "m35-q9-1", "prompt": "¿Qué es la centralización?", "options": ["Dolor que se extiende hasta el pie", "Dolor de la pierna que retrocede hacia la columna", "Mover la camilla al centro de la sala", "Apretar los abdominales"], "explanation": "Centralización significa que los síntomas se recogen hacia la columna. Es una señal esperanzadora en el método McKenzie."},
+{"id": "m35-q9-2", "prompt": "¿En qué movimiento se basan los ejercicios de Williams?", "options": ["Extensión", "Rotación", "Inclinación lateral", "Flexión"], "explanation": "Los ejercicios de Williams doblan la zona lumbar hacia delante. Los de McKenzie son más conocidos por la extensión."},
+{"id": "m35-q9-3", "prompt": "Un cliente que hace extensiones de brazos boca abajo nota que el dolor se extiende más por la pierna. ¿Qué debe hacer?", "options": ["Parar y volver a quien le dio los ejercicios", "Hacer el doble", "Subir más", "Aguantar la respiración"], "explanation": "Un dolor que baja más por la pierna es lo contrario de lo que se busca. La dirección puede ser equivocada para esa persona."},
+{"id": "m35-q9-4", "prompt": "A un cliente le duele la espalda al inclinarse hacia atrás, pero está bien encogido. ¿Qué enfoque se diseñó pensando en este patrón?", "options": ["Extensión de McKenzie", "Lachman", "Williams", "Ober"], "explanation": "Los ejercicios de flexión de Williams se diseñaron para evitar la extensión dolorosa. Un fisioterapeuta debe confirmar qué le conviene al cliente."}
+]}
+]}

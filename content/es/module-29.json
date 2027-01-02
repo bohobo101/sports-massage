@@ -1,0 +1,249 @@
+{
+  "lessons": [
+    {
+      "id": "m29-l1-trigger-finger",
+      "title": "Dedo en gatillo: el enganche y el clic",
+      "sections": [
+        {
+          "id": "m29-l1-what",
+          "heading": "Qué se siente",
+          "paragraphs": [
+            "En el dedo en gatillo, un dedo o el pulgar se queda atascado en posición doblada y luego hace un clic o un chasquido al estirarse. El signo principal es ese enganche, que a menudo es peor por la mañana.",
+            "A menudo no se conoce la causa. Un tendón del dedo o del pulgar se engrosa, así que se engancha cuando el dedo se dobla. Las personas de más de 40 años, y las que tienen diabetes o artritis reumatoide, tienen más probabilidades de padecerlo."
+          ],
+          "picture": "El gatillo de una pistola: se engancha y luego se suelta con un clic.",
+          "memoryAid": {
+            "title": "Engancha y hace clic",
+            "text": "Atascado doblado y luego un clic al estirarse."
+          },
+          "onTheCouch": "Pide a tu cliente que te enseñe el enganche y anota si el clic duele o solo suena.",
+          "simpler": "Un dedo se queda atascado doblado y luego hace clic al estirarse. A menudo es peor por la mañana y es más frecuente a partir de los 40."
+        },
+        {
+          "id": "m29-l1-care",
+          "heading": "Qué hacer",
+          "paragraphs": [
+            "Puede mejorar solo. Evitar las actividades que lo empeoran y tomar analgésicos como el ibuprofeno son primeros pasos habituales. Entre los tratamientos están la férula, las inyecciones de corticoides y la cirugía si lo demás no funciona.",
+            "Deriva a tu cliente al médico de cabecera si no mejora o si le impide hacer sus actividades diarias."
+          ],
+          "picture": "Un semáforo que se queda en ámbar: vigílalo, no te lo saltes.",
+          "memoryAid": {
+            "title": "Si se atasca, pide ayuda",
+            "text": "Atascado durante semanas o frenando la vida diaria significa médico."
+          },
+          "onTheCouch": "No fuerces un dedo atascado. Deriva si tu cliente no puede usar la mano para las tareas diarias.",
+          "simpler": "El dedo en gatillo puede calmarse solo. Deriva a tu cliente al médico si no mejora o si le impide hacer las cosas de cada día."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m29-q1-1",
+          "prompt": "¿Cuál es el signo principal del dedo en gatillo?",
+          "options": [
+            "Un dedo que se queda atascado doblado y luego hace clic al estirarse",
+            "Entumecimiento en toda la mano todo el día",
+            "La punta del dedo azul tras el frío",
+            "Un bulto sin dolor solo en la palma"
+          ],
+          "explanation": "El signo típico es un dedo o pulgar que se engancha doblado y hace un clic o chasquido al estirarse."
+        },
+        {
+          "id": "m29-q1-2",
+          "prompt": "¿Qué grupo tiene más probabilidades de desarrollar dedo en gatillo?",
+          "options": [
+            "Menores de 10 años",
+            "Personas de más de 40 años y personas con diabetes o artritis reumatoide",
+            "Solo quienes tocan el piano",
+            "Solo quienes tienen una muñeca rota"
+          ],
+          "explanation": "El NHS indica que las personas de más de 40 años y las que tienen diabetes o artritis reumatoide tienen más probabilidades de padecerlo."
+        },
+        {
+          "id": "m29-q1-3",
+          "prompt": "¿Cuándo debe tu cliente ir al médico de cabecera?",
+          "options": [
+            "Nunca",
+            "Si no mejora o le impide las actividades diarias",
+            "Solo pasados seis años",
+            "Solo si no siente el dedo en absoluto"
+          ],
+          "explanation": "El NHS aconseja ir al médico si los síntomas no mejoran o impiden las actividades diarias habituales."
+        },
+        {
+          "id": "m29-q1-4",
+          "prompt": "¿Qué es sensato que haga un terapeuta ante un dedo atascado?",
+          "options": [
+            "Enderezarlo de golpe",
+            "Derivar si afecta a las tareas diarias y no forzar el dedo",
+            "Masajearlo fuerte hasta que haga clic",
+            "Decirle a su cliente que no es nada"
+          ],
+          "explanation": "Nunca fuerces el dedo. Deriva cuando afecte a la vida diaria."
+        }
+      ]
+    },
+    {
+      "id": "m29-l2-dupuytren",
+      "title": "Contractura de Dupuytren: la palma que tira",
+      "sections": [
+        {
+          "id": "m29-l2-what",
+          "heading": "Qué ocurre",
+          "paragraphs": [
+            "En la contractura de Dupuytren, uno o más dedos se van doblando poco a poco hacia la palma. Suele empezar como bultos, hoyuelos o cordones en la palma. El anular y el meñique son los afectados con más frecuencia, y a menudo aparece en las dos manos.",
+            "El dolor es poco habitual, pero el dedo doblado puede impedir que la mano se apoye plana o limitar las tareas diarias."
+          ],
+          "picture": "Una cuerda en la palma que va tirando de un dedo hacia abajo.",
+          "memoryAid": {
+            "title": "Bultos en la palma, anular y meñique",
+            "text": "Bultos en la palma, sobre todo en el anular y el meñique."
+          },
+          "onTheCouch": "Pide a tu cliente que intente poner la mano plana sobre la camilla y anota si queda plana.",
+          "simpler": "La enfermedad de Dupuytren hace que los dedos se doblen poco a poco hacia la palma. Empieza con bultos en la palma, sobre todo en el anular y el meñique."
+        },
+        {
+          "id": "m29-l2-treatment",
+          "heading": "Tratamiento y derivación",
+          "paragraphs": [
+            "Los casos iniciales no suelen necesitar tratamiento. El médico de cabecera puede derivar si el dedo impide apoyar la mano plana o afecta a las tareas diarias. El NHS enumera la cirugía para quitar el tejido (fasciectomía), un tratamiento con aguja (fasciotomía con aguja) y una cirugía que quita también piel (dermofasciectomía)."
+          ],
+          "picture": "Un puente que se puede reparar, pero solo cuando el daño importa.",
+          "memoryAid": {
+            "title": "Observa y luego deriva",
+            "text": "Al principio, observa. Cuando la mano deje de funcionar, deriva."
+          },
+          "onTheCouch": "Anota en la consulta los bultos y el dedo doblado, y luego deriva. No trabajes en profundidad sobre una palma con contractura sin consejo médico.",
+          "simpler": "La enfermedad de Dupuytren en sus inicios a menudo no necesita tratamiento. Si cuesta usar la mano, el médico puede derivar a un especialista para un tratamiento como cirugía o agujas."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m29-q2-1",
+          "prompt": "¿Qué dedos se ven afectados con más frecuencia por la contractura de Dupuytren?",
+          "options": [
+            "Pulgar e índice",
+            "Anular y meñique",
+            "Solo el corazón",
+            "Los cinco por igual"
+          ],
+          "explanation": "El anular y el meñique son los que se afectan con más frecuencia."
+        },
+        {
+          "id": "m29-q2-2",
+          "prompt": "¿Cómo suele empezar la enfermedad de Dupuytren?",
+          "options": [
+            "Con una ampolla",
+            "Con bultos, hoyuelos o cordones en la palma",
+            "Con una erupción entre los dedos",
+            "Con un moratón bajo la uña"
+          ],
+          "explanation": "Suele empezar como bultos, hoyuelos o cordones en la palma."
+        },
+        {
+          "id": "m29-q2-3",
+          "prompt": "¿Cuándo suele derivar el médico de cabecera a un especialista?",
+          "options": [
+            "Con el primer bulto",
+            "Cuando un dedo doblado impide apoyar la mano plana o afecta a las tareas diarias",
+            "Solo después de un hueso roto",
+            "Nunca"
+          ],
+          "explanation": "Se aconseja derivar cuando el dedo doblado impide apoyar la mano plana o afecta a la vida diaria."
+        },
+        {
+          "id": "m29-q2-4",
+          "prompt": "¿Cuál es una de las opciones de tratamiento del NHS?",
+          "options": [
+            "Fasciotomía con aguja",
+            "Una cura con agua fría",
+            "Solo estiramientos diarios de todo el brazo",
+            "Antibióticos"
+          ],
+          "explanation": "La fasciotomía con aguja es una de las tres opciones principales, junto con la fasciectomía y la dermofasciectomía."
+        }
+      ]
+    },
+    {
+      "id": "m29-l3-tos",
+      "title": "Síndrome del desfiladero torácico: los nervios comprimidos",
+      "sections": [
+        {
+          "id": "m29-l3-what",
+          "heading": "Dónde ocurre y qué se siente",
+          "paragraphs": [
+            "El síndrome del desfiladero torácico ocurre cuando los nervios o los vasos sanguíneos quedan aplastados en el espacio que hay en lo alto de las costillas. Los síntomas pueden incluir dolor en el cuello, el hombro, el brazo o la mano, entumecimiento u hormigueos, debilidad, hinchazón y cambios de color en la mano.",
+            "Entre las causas están los músculos o ligamentos tensos, la mala postura, las lesiones, los movimientos repetitivos del brazo y, en algunas personas, una costilla de más."
+          ],
+          "picture": "Una manguera aplastada donde sale del grifo: el agua se atasca detrás del apretón.",
+          "memoryAid": {
+            "title": "Apretado arriba",
+            "text": "Nervios y vasos pellizcados en lo alto de las costillas."
+          },
+          "onTheCouch": "El entumecimiento, el cambio de color o la hinchazón en el brazo son motivo para derivar, no para masajear la zona.",
+          "simpler": "Los nervios y vasos sanguíneos de lo alto de las costillas pueden quedar comprimidos. Esto puede causar dolor, entumecimiento y debilidad en el brazo y la mano."
+        },
+        {
+          "id": "m29-l3-care",
+          "heading": "Qué hace el terapeuta",
+          "paragraphs": [
+            "La fisioterapia suele ayudar, con estiramientos y fortalecimiento. El NHS dice que puede plantearse la cirugía si los síntomas nerviosos persisten a pesar de la fisioterapia, si los vasos sanguíneos están muy afectados o si la causa es una lesión o una costilla de más.",
+            "Tu papel es detectar los signos, evitar trabajar la zona afectada hasta que un profesional sanitario haya visto a tu cliente y derivar."
+          ],
+          "picture": "Un árbitro que pita y llama al médico.",
+          "memoryAid": {
+            "title": "Detecta, detén, deriva",
+            "text": "Detecta los signos, deja la zona y envía a tu cliente a un profesional sanitario."
+          },
+          "onTheCouch": "Pregunta por los síntomas del brazo al empezar cada sesión y anota cualquier cambio.",
+          "simpler": "Si tu cliente tiene entumecimiento, debilidad o cambio de color en el brazo, derívalo a un médico. La fisioterapia suele ser el primer tratamiento."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m29-q3-1",
+          "prompt": "¿Dónde se produce la compresión en el síndrome del desfiladero torácico?",
+          "options": [
+            "En la rodilla",
+            "En el espacio que hay en lo alto de las costillas",
+            "En el talón",
+            "Solo en la muñeca"
+          ],
+          "explanation": "Los nervios o vasos sanguíneos se comprimen en el desfiladero torácico, el espacio que hay en lo alto de las costillas."
+        },
+        {
+          "id": "m29-q3-2",
+          "prompt": "¿Cuál es un síntoma del síndrome del desfiladero torácico?",
+          "options": [
+            "Entumecimiento, hormigueo o debilidad en el brazo o la mano",
+            "Pérdida repentina de audición",
+            "Ojos secos",
+            "Caries"
+          ],
+          "explanation": "El entumecimiento, el hormigueo y la debilidad en el brazo o la mano son síntomas típicos."
+        },
+        {
+          "id": "m29-q3-3",
+          "prompt": "¿Qué primer tratamiento suele mencionar el NHS?",
+          "options": [
+            "Cirugía inmediata",
+            "Fisioterapia con estiramientos y fortalecimiento",
+            "Solo hielo",
+            "Nada"
+          ],
+          "explanation": "El primer tratamiento es la fisioterapia para enseñar estiramientos y fortalecimiento, con cirugía si los síntomas persisten."
+        },
+        {
+          "id": "m29-q3-4",
+          "prompt": "Tu cliente tiene entumecimiento en el brazo y cambio de color. ¿Qué debes hacer?",
+          "options": [
+            "Dar un masaje profundo en el hombro",
+            "Derivar a un médico y evitar trabajar la zona afectada",
+            "Ignorarlo",
+            "Decirle que haga más ejercicio"
+          ],
+          "explanation": "Deriva y evita la zona afectada hasta que un profesional sanitario haya valorado a tu cliente."
+        }
+      ]
+    }
+  ]
+}

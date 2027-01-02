@@ -1,0 +1,361 @@
+{
+  "lessons": [
+    {
+      "id": "m14-l1-knee",
+      "title": "Das Kniegelenk",
+      "sections": [
+        {
+          "id": "m14-l1-bones",
+          "heading": "Vier Knochen treffen sich am Knie",
+          "paragraphs": [
+            "Der **Oberschenkelknochen** (Femur) ist der längste und stärkste Knochen des Körpers, etwa ein Viertel deiner Körpergröße. Am Knie ruht er auf dem **Schienbein** (Tibia), dem großen tragenden Knochen auf der medialen (inneren) Seite des Beins.",
+            "Das **Wadenbein** (Fibula) ist der dünne Knochen auf der lateralen (äußeren) Seite. Es trägt kein Gewicht. Seine Hauptaufgabe ist, den Muskeln einen Ansatzpunkt zu geben.",
+            "Die **Kniescheibe** (Patella) ist das größte **Sesambein** des Körpers, ein Knochen, der im Inneren einer Sehne wächst. Sie sitzt in der Quadrizepssehne und schützt sie vor Reibung.",
+            "Das Knie ist das größte Gelenk des Körpers. Es sind eigentlich drei Gelenke, die sich eine Kapsel teilen: die Kniescheibe auf dem Oberschenkelknochen sowie der Oberschenkelknochen auf dem Schienbein, auf der Innen- und der Außenseite."
+          ],
+          "picture": "Ein großer Koch (der Oberschenkelknochen) steht auf einem stabilen Tisch (dem Schienbein). Ein dünner Spazierstock (das Wadenbein) lehnt außen am Tisch und nimmt kaum Gewicht auf. Der Koch trägt einen runden Essteller (die Kniescheibe), der vorn in die Schürzenbänder (die Quadrizepssehne) gesteckt ist.",
+          "memoryAid": {
+            "title": "Das Wadenbein schwindelt",
+            "text": "Das Wadenbein sieht aus wie ein richtiger Beinknochen, erzählt aber eine Schwindelgeschichte: Es trägt nur einen kleinen Teil deines Gewichts. Das Schienbein macht die eigentliche Arbeit, innen."
+          },
+          "onTheCouch": "Bei einer Klientin in Rückenlage spürst du die Kniescheibe wandern, wenn die Oberschenkelmuskeln entspannen. Das dünne Wadenbein ist am Köpfchen leicht zu ertasten, knapp unter der Außenseite des Knies.",
+          "simpler": "Am Knie trifft der Oberschenkelknochen auf das Schienbein, vorn liegt die Kniescheibe. Das Wadenbein ist der dünne äußere Unterschenkelknochen und trägt nur einen kleinen Teil des Gewichts."
+        },
+        {
+          "id": "m14-l1-menisci",
+          "heading": "Ein Scharnier mit Stoßdämpfern",
+          "paragraphs": [
+            "Das Knie funktioniert hauptsächlich als Scharnier und beugt und streckt sich. Drehen kann es sich nur, wenn es gebeugt ist.",
+            "Wenn du das Knie ganz streckst, dreht sich der Oberschenkelknochen leicht nach innen und „verriegelt“ das Gelenk, sodass du ohne viel Muskelkraft stehen kannst. Ein kleiner Muskel an der Rückseite, der **Musculus popliteus** (Kniekehlenmuskel), dreht es wieder zurück und entriegelt das Knie, bevor du es beugst.",
+            "Zwischen Oberschenkelknochen und Schienbein liegen zwei C-förmige Polster aus **Faserknorpel**, der **Innen- und der Außenmeniskus** (Menisken). Sie sind am äußeren Rand dick und am inneren Rand dünn. Teile davon heilen schlecht, wenn sie reißen.",
+            "Der **Innenmeniskus** ist an der Gelenkkapsel und am inneren Band befestigt. Deshalb bewegt er sich weniger und wird viel häufiger verletzt als der Außenmeniskus."
+          ],
+          "picture": "Zwei Orangenscheiben (die Menisken), die auf einem Tisch (dem Schienbein) liegen. Die runden Enden des Oberschenkelknochens ruhen darauf wie zwei Eier.",
+          "memoryAid": {
+            "title": "Innen ist fest, also wird innen getroffen",
+            "text": "Der Innenmeniskus ist am inneren Band festgebunden. Er kann nicht ausweichen, deshalb reißt er häufiger."
+          },
+          "onTheCouch": "Eine Klientin mit einem alten Meniskusriss spürt das Knie vielleicht einrasten oder nachgeben. Du arbeitest an den Muskeln um das Knie herum, aber du versuchst nicht, den Meniskus selbst zu behandeln. Frag bei der Erstbesprechung nach Operationen.",
+          "simpler": "Das Knie ist überwiegend ein Scharnier. Zwei C-förmige Knorpelpolster, die Menisken, polstern es. Der innere Meniskus ist festgebunden und wird deshalb öfter verletzt."
+        },
+        {
+          "id": "m14-l1-ligaments",
+          "heading": "Zwei gekreuzte Bänder, zwei seitliche Gurte",
+          "paragraphs": [
+            "Im Knie verlaufen zwei **Kreuzbänder** (Ligamenta cruciata) zwischen Oberschenkelknochen und Schienbein, die sich kreuzen. Das **vordere Kreuzband** (vorderes Kreuzband, **VKB**) spannt sich, wenn das Knie gestreckt wird, und verhindert, dass es zu weit nach hinten überstreckt wird (**Hyperextension**).",
+            "Das **hintere Kreuzband** (**HKB**) ist das stärkere der beiden. Es verhindert, dass der Oberschenkelknochen bei gebeugtem, belastetem Knie vom Schienbein nach vorn rutscht.",
+            "Außerhalb der Kapsel verhindern das **Innenband** (mediales Kollateralband, Tibiales) und das **Außenband** (laterales Kollateralband, Fibulares), dass sich das gestreckte Knie seitlich beugt oder verdreht.",
+            "Ein harter Schlag auf die Außenseite eines gestreckten Knies kann drei Strukturen hintereinander verletzen: das innere Kollateralband, den Innenmeniskus und das VKB. Das nennt man die „schreckliche Triade“ (terrible triad)."
+          ],
+          "picture": "Kreuze Zeige- und Mittelfinger: Das sind die Kreuzbänder, die sich im Knie kreuzen. Leg jetzt an jeder Seite des Knies einen Gurt an wie bei einer Knieschiene: Das sind die Seitenbänder.",
+          "memoryAid": {
+            "title": "Gekreuzt in der Mitte, Gurte an den Seiten",
+            "text": "Kreuzband heißt gekreuzt: VKB und HKB kreuzen sich innen. Die Seitenbänder sind die Seitengurte: Innenband auf der Innenseite (Seite des Schienbeins), Außenband auf der Außenseite (Seite des Wadenbeins)."
+          },
+          "onTheCouch": "Kniebandverletzungen sind im Fußball, im Rugby und beim Skifahren häufig. Eine Klientin mit einer frischen Verletzung, Schwellung oder einem Knie, das nachgibt, braucht zuerst eine ärztliche Untersuchung. Massage der umliegenden Muskeln kommt später, in der Erholungsphase.",
+          "simpler": "VKB und HKB kreuzen sich im Knie und verhindern, dass es zu weit rutscht oder überstreckt. Die beiden Seitenbänder verhindern das seitliche Beugen. Ein Schlag auf die Außenseite des Knies kann das innere Band, den inneren Meniskus und das VKB gemeinsam verletzen."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m14-q1-1",
+          "prompt": "Welcher Unterschenkelknochen trägt dein Körpergewicht?",
+          "options": [
+            "Wadenbein",
+            "Schienbein",
+            "Kniescheibe",
+            "Sprungbein"
+          ],
+          "answer": 1,
+          "explanation": "Das Schienbein, der Tisch, auf dem der Koch steht. Das Wadenbein erzählt eine Schwindelgeschichte: Es trägt nur einen kleinen Teil des Gewichts. Die Kniescheibe ist die Patella, und das Sprungbein sitzt im Knöchel unterhalb des Beins."
+        },
+        {
+          "id": "m14-q1-2",
+          "prompt": "Welche Art Knochen ist die Kniescheibe?",
+          "options": [
+            "Ein langer Knochen",
+            "Ein Sesambein, das in einer Sehne liegt",
+            "Ein flacher Knochen des Beckens",
+            "Ein Handwurzelknochen"
+          ],
+          "answer": 1,
+          "explanation": "Ein Sesambein, das größte des Körpers, in der Quadrizepssehne. Es ist kein langer Knochen wie der Oberschenkelknochen, gehört nicht zum Becken, und Handwurzelknochen sitzen im Handgelenk."
+        },
+        {
+          "id": "m14-q1-3",
+          "prompt": "Welcher Meniskus wird häufiger verletzt, und warum?",
+          "options": [
+            "Der äußere, weil er dicker ist",
+            "Der innere, weil er befestigt ist und sich weniger bewegt",
+            "Der äußere, weil er außen liegt",
+            "Beide gleich häufig"
+          ],
+          "answer": 1,
+          "explanation": "Der innere: fest, deshalb wird er getroffen. Er ist an der Kapsel und am inneren Band festgebunden, kann also nicht ausweichen. Beide Menisken sind am äußeren Rand dick, die Dicke ist also nicht der Grund, und das Risiko ist nicht gleich verteilt."
+        },
+        {
+          "id": "m14-q1-4",
+          "prompt": "Welches Band verhindert, dass sich das Knie zu weit nach hinten überstreckt?",
+          "options": [
+            "Vorderes Kreuzband",
+            "Hinteres Kreuzband",
+            "Fibulares Kollateralband",
+            "Patellarband"
+          ],
+          "answer": 0,
+          "explanation": "Das VKB, das sich spannt, wenn das Knie gestreckt wird. Das HKB verhindert, dass der Oberschenkelknochen bei gebeugtem Knie nach vorn rutscht, das Außenband verhindert seitliches Beugen, und das Patellarband verbindet die Kniescheibe mit dem Schienbein."
+        },
+        {
+          "id": "m14-q1-5",
+          "prompt": "Welcher Muskel entriegelt das gestreckte Knie, damit es sich beugen kann?",
+          "options": [
+            "Musculus rectus femoris",
+            "Musculus popliteus",
+            "Musculus soleus",
+            "Musculus sartorius"
+          ],
+          "answer": 1,
+          "explanation": "Der Popliteus, der kleine Schlüssel an der Rückseite des Knies. Der Rectus femoris streckt das Knie, der Soleus arbeitet am Knöchel, und der Sartorius beugt das Knie, ist aber nicht der Entriegler."
+        }
+      ]
+    },
+    {
+      "id": "m14-l2-thigh",
+      "title": "Muskeln, die das Knie bewegen",
+      "sections": [
+        {
+          "id": "m14-l2-quads",
+          "heading": "Der Quadrizeps: vier auf der Vorderseite",
+          "paragraphs": [
+            "Der **Musculus quadriceps femoris** (Quadrizeps) besteht aus vier Muskeln, die das Knie strecken und stabilisieren: dem **Musculus rectus femoris** (gerader Oberschenkelmuskel), dem **Musculus vastus lateralis** (äußerer breiter Schenkelmuskel), dem **Musculus vastus medialis** (innerer breiter Schenkelmuskel) und dem **Musculus vastus intermedius** (mittlerer breiter Schenkelmuskel).",
+            "Ihre gemeinsame Sehne umschließt die Kniescheibe und läuft darunter als **Patellarsehne** weiter, die an der **Tuberositas tibiae** (Schienbeinhöcker) ansetzt, der Erhebung oben am Schienbein.",
+            "Der Rectus femoris ist der einzige der vier, der am Becken beginnt. Deshalb überquert er auch die Hüfte und hilft, das Knie zu heben."
+          ],
+          "picture": "Ein Quad-Bike: vier Räder, ein Motor. Die drei Vastus-Muskeln sind Räder, die am Oberschenkelknochen festgeschraubt sind. Der Rectus femoris ist das eine Rad, das nach oben greift und sich am Becken festhakt.",
+          "memoryAid": {
+            "title": "Quad-Bike: vier Räder, eines fährt hoch",
+            "text": "Quad heißt vier. Drei Vastus-Muskeln (lateralis, medialis, intermedius) bleiben am Oberschenkelknochen. Der Rectus femoris geht gerade (rectus) hoch zum Becken und überquert zwei Gelenke."
+          },
+          "movements": {
+            "everyday": "Vom Boden aufstehen, bergab gehen und Fahrrad fahren.",
+            "yoga": "Den Stuhl und die Krieger halten. Der Rectus femoris wird an beiden Enden länger in der Tänzerin, wenn das Knie gebeugt und die Hüfte gestreckt ist."
+          },
+          "onTheCouch": "Läuferinnen und Radfahrer belasten ihren Quadrizeps stark. Weil der Rectus femoris die Hüfte überquert, braucht eine Dehnung für ihn sowohl ein gestrecktes Hüftgelenk als auch ein gebeugtes Knie.",
+          "simpler": "Der Quadrizeps sind vier Muskeln auf der Vorderseite des Oberschenkels, die das Knie strecken. Der Rectus femoris überquert außerdem die Hüfte. Sie setzen über die Kniescheibe am oberen Schienbein an."
+        },
+        {
+          "id": "m14-l2-hams",
+          "heading": "Die Beinbeuger (ischiocrurale Muskulatur): drei auf der Rückseite",
+          "paragraphs": [
+            "Die drei Beinbeuger sind der **Musculus biceps femoris** (Zweiköpfiger Oberschenkelmuskel), der **Musculus semitendinosus** (Halbsehnenmuskel) und der **Musculus semimembranosus** (Halbhäutiger Muskel). Sie beugen das Knie und helfen, die Hüfte zu strecken.",
+            "Alle drei beginnen am Sitzbeinhöcker, dem Sitzknochen aus Modul 13 (der Biceps femoris hat zusätzlich einen zweiten Ursprung am Oberschenkelknochen).",
+            "Der Biceps femoris dreht das Bein nach außen. Die beiden „Semi“-Muskeln drehen es nach innen.",
+            "Ihre Sehnen umrahmen die **Kniekehle** (Fossa poplitea), die rautenförmige Vertiefung an der Rückseite des Knies."
+          ],
+          "picture": "Eine dreisträngige Hängematte, die von den Sitzknochen bis knapp unter das Knie reicht. Wenn du dich fest hinsetzt, ziehst du an allen drei Strängen gleichzeitig.",
+          "memoryAid": {
+            "title": "Zwei Semis und ein Bizeps",
+            "text": "Zwei „Semi“-Zwillinge (Semitendinosus, Semimembranosus) drehen das Bein nach innen. Ein Biceps femoris dreht es nach außen. Alle drei hängen am Sitzknochen (der kurze Kopf des Biceps femoris greift außerdem den Oberschenkelknochen)."
+          },
+          "movements": {
+            "everyday": "Sich beugen, um die Spülmaschine zu beladen, und das Bein beim Laufen abbremsen.",
+            "yoga": "Werden in der Vorwärtsbeuge und im vorderen Bein der Pyramide länger. Arbeiten im Standbein des Kriegers III."
+          },
+          "onTheCouch": "Arbeite an den Muskelbäuchen der Beinbeuger oberhalb des Knies und halte den Druck in der Kniekehle selbst sanft. Verspannte Beinbeuger sind bei Läuferinnen und bei Klientinnen, die den ganzen Tag sitzen, häufig.",
+          "simpler": "Die drei Beinbeuger an der Rückseite des Oberschenkels beugen das Knie und helfen, die Hüfte zu strecken. Sie beginnen an den Sitzknochen. Die Kniekehle an der Rückseite des Knies heißt Fossa poplitea."
+        },
+        {
+          "id": "m14-l2-straps",
+          "heading": "Zwei Gurtmuskeln: Schneidermuskel und schlanker Muskel",
+          "paragraphs": [
+            "Der **Musculus sartorius** (Schneidermuskel) ist ein langes Band vom ASIS (Modul 13) quer über die Vorderseite des Oberschenkels bis zur inneren Seite des oberen Schienbeins. Er beugt das Knie und beugt, führt ab und dreht die Hüfte nach außen: die Haltung des Schneidersitzes.",
+            "Der **Musculus gracilis** (Schlanker Muskel) ist ein dünner Gurt an der Innenseite des Oberschenkels. Er führt den Oberschenkel heran und hilft, das Knie zu beugen."
+          ],
+          "picture": "Ein Schneider sitzt im Schneidersitz auf dem Boden und näht. Jeder Teil dieser Haltung, die gebeugte Hüfte, nach außen gedreht, und das gebeugte Knie, ist der Schneidermuskel bei der Arbeit.",
+          "memoryAid": {
+            "title": "Der Muskel des Schneiders",
+            "text": "Sartor ist das lateinische Wort für Schneider. Früher saßen Schneider zum Nähen im Schneidersitz auf dem Boden, und der Sartorius ist der Muskel, der dich in diese Haltung bringt. Gracilis ist schlank und zierlich, ein dünner Gurt auf der Innenseite des Oberschenkels."
+          },
+          "movements": {
+            "everyday": "Sartorius: den Knöchel über das Knie legen, um einen Schnürsenkel zu binden. Gracilis: die Knie zusammendrücken.",
+            "yoga": "Der Sartorius hilft, das angehobene Bein im Baum zu platzieren, und setzt dich in der Leichten Haltung in den Schneidersitz. Der Gracilis wird in den Vorbeugen mit gespreizten Beinen länger."
+          },
+          "onTheCouch": "Der Sartorius verläuft schräg über die Vorderseite des Oberschenkels, deshalb kreuzen deine Streichungen über den Quadrizeps ihn. Der Gracilis liegt zusammen mit den Adduktoren, deshalb braucht die Innenseite des Oberschenkels eine klare Einwilligung und sorgfältiges Abdecken.",
+          "simpler": "Der Sartorius verläuft quer über die Vorderseite des Oberschenkels und ermöglicht den Schneidersitz. Der Gracilis ist ein dünner Gurt an der Innenseite des Oberschenkels, der die Beine zusammenzieht und hilft, das Knie zu beugen."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m14-q2-1",
+          "prompt": "Welcher Muskel des Quadrizeps überquert auch die Hüfte?",
+          "options": [
+            "Vastus lateralis",
+            "Vastus medialis",
+            "Rectus femoris",
+            "Vastus intermedius"
+          ],
+          "answer": 2,
+          "explanation": "Der Rectus femoris, das Quad-Bike-Rad, das zum Becken hochgeht. Alle drei Vastus-Muskeln beginnen am Oberschenkelknochen und überqueren daher nur das Knie."
+        },
+        {
+          "id": "m14-q2-2",
+          "prompt": "Wo beginnen die Beinbeuger?",
+          "options": [
+            "Am ASIS",
+            "Am Sitzbeinhöcker",
+            "Am Darmbeinkamm",
+            "Am Schienbeinhöcker"
+          ],
+          "answer": 1,
+          "explanation": "Am Sitzbeinhöcker, den Sitzknochen. Am ASIS beginnt der Sartorius, der Darmbeinkamm ist die Oberkante des Beckens, und der Schienbeinhöcker ist der Endpunkt des Quadrizeps."
+        },
+        {
+          "id": "m14-q2-3",
+          "prompt": "Was ist die Hauptwirkung des Quadrizeps am Knie?",
+          "options": [
+            "Es beugen",
+            "Es strecken",
+            "Es drehen",
+            "Es seitlich verriegeln"
+          ],
+          "answer": 1,
+          "explanation": "Sie strecken es. Beugen ist Aufgabe der Beinbeuger, die verlockende Verwechslung. Drehen geschieht nur bei gebeugtem Knie, und die seitliche Stabilität kommt von den Seitenbändern."
+        },
+        {
+          "id": "m14-q2-4",
+          "prompt": "Welcher Muskel erlaubt dir, im Schneidersitz zu sitzen?",
+          "options": [
+            "Gracilis",
+            "Sartorius",
+            "Semimembranosus",
+            "Vastus medialis"
+          ],
+          "answer": 1,
+          "explanation": "Der Sartorius: Er beugt Hüfte und Knie und dreht die Hüfte nach außen. Der Gracilis zieht die Beine zusammen, der Semimembranosus ist ein Beinbeuger, und der Vastus medialis streckt das Knie."
+        }
+      ]
+    },
+    {
+      "id": "m14-l3-ankle",
+      "title": "Sprunggelenk und Fuß",
+      "sections": [
+        {
+          "id": "m14-l3-bones",
+          "heading": "Die Knochen von Sprunggelenk und Fuß",
+          "paragraphs": [
+            "Jede untere Extremität hat 30 Knochen, genauso viele wie die obere Extremität.",
+            "Die Erhebungen auf beiden Seiten deines Knöchels sind der **Innenknöchel** (Malleolus medialis, das Ende des Schienbeins) und der **Außenknöchel** (Malleolus lateralis, das Ende des Wadenbeins).",
+            "Der Fuß hat 7 **Fußwurzelknochen** (Tarsalia), 5 **Mittelfußknochen** (Metatarsalia) und 14 Zehenglieder (Phalangen). Das **Sprungbein** (Talus) nimmt das Körpergewicht vom Schienbein auf, und das **Fersenbein** (Kalkaneus) ist der Knochen der Ferse.",
+            "Drei Fußgewölbe, das mediale und das laterale **Längsgewölbe** und das **Quergewölbe**, helfen, Stöße abzufangen, wenn du stehst und dich bewegst."
+          ],
+          "picture": "Zwei Buchstützen (die Knöchel), die einen Block (das Sprungbein) zwischen sich halten, sodass er vor und zurück kippen, aber nicht seitlich rutschen kann.",
+          "memoryAid": {
+            "title": "Sieben im Fuß, acht im Handgelenk",
+            "text": "Fußwurzelknochen 7, Handwurzelknochen 8. Mittelfußknochen (5) und Zehenglieder (14) entsprechen genau der Hand. Zähle 30 Knochen im Bein, 30 im Arm."
+          },
+          "onTheCouch": "Die Knöchel sind leicht zu findende Orientierungspunkte auf beiden Seiten des Sprunggelenks. Arbeite sanft um sie herum, statt auf den Knochen zu drücken.",
+          "simpler": "Die Knöchel sind die Enden des Schienbeins (innen) und des Wadenbeins (außen). Der Fuß hat 7 Fußwurzelknochen, 5 Mittelfußknochen und 14 Zehenglieder. Das Sprungbein nimmt das Gewicht vom Bein, und das Fersenbein ist die Ferse."
+        },
+        {
+          "id": "m14-l3-joints",
+          "heading": "Auf und ab im Sprunggelenk, rein und raus darunter",
+          "paragraphs": [
+            "Das eigentliche Sprunggelenk (**oberes Sprunggelenk**, Articulatio talocruralis) ist dort, wo das Sprungbein auf Schienbein und Wadenbein trifft. Es ist ein Scharnier und erlaubt deshalb nur die **Dorsalextension** (Fuß nach oben, Zehen hoch) und die **Plantarflexion** (Fuß nach unten, Zehen runter).",
+            "Die Sohle nach innen drehen (**Inversion**) und nach außen drehen (**Eversion**) geschieht hauptsächlich im **unteren Sprunggelenk** (Articulatio subtalaris), zwischen Sprungbein und Fersenbein, knapp unter dem Knöchel.",
+            "An der Innenseite verhindert das **Deltaband** (Ligamentum deltoideum) eine zu starke Eversion. An der Außenseite verhindern drei Bänder eine zu starke Inversion: das vordere Talofibularband, das hintere Talofibularband und das Kalkaneofibularband.",
+            "Die häufigste Sprunggelenksverletzung ist die **Inversionsverstauchung** (Umknicken nach innen), bei der man auf die Außenseite des Fußes umknickt. Am häufigsten verletzt wird das **vordere Talofibularband** (**LFTA**), danach das Kalkaneofibularband."
+          ],
+          "picture": "Von einem Bordstein treten und den Knöchel umknicken, sodass die Sohle nach innen kippt. Die ganze Dehnung geht auf die Außenseite des Knöchels, und das erste Seil, das reißt, ist das vordere, das LFTA.",
+          "memoryAid": {
+            "title": "LFTA: Leider Fast Täglich Angerissen",
+            "text": "Beim klassischen Umknicken (Inversion) ist das Anteriore Talofibularband (LFTA) das, das immer zuerst reißt."
+          },
+          "onTheCouch": "Frag jede sportliche Klientin nach alten Knöchelverstauchungen. Ein frisch verstauchter, geschwollener Knöchel braucht zuerst Zeit und ärztlichen Rat. Später kann Massage der Wadenmuskeln und der Fibularismuskeln als Teil der Erholung helfen.",
+          "simpler": "Das Sprunggelenk ist ein Scharnier, mit dem du den Fuß nach oben und unten bewegst. Die Sohle nach innen und außen zu drehen geschieht knapp darunter. Das Umknicken nach innen ist die häufigste Verstauchung, und das LFTA auf der Außenseite ist das Band, das meist verletzt wird."
+        },
+        {
+          "id": "m14-l3-muscles",
+          "heading": "Drei Logen des Unterschenkels",
+          "paragraphs": [
+            "Die vordere Loge (Compartment anterius) mit dem **Musculus tibialis anterior** (vorderer Schienbeinmuskel) ist hauptsächlich für die Dorsalextension zuständig: das Heben der Zehen.",
+            "Die äußere Loge (Compartment laterale) enthält den **Musculus fibularis longus** (langer Wadenbeinmuskel) und den **Musculus fibularis brevis** (kurzer Wadenbeinmuskel). Beide drehen die Sohle nach außen, und der lange Wadenbeinmuskel hilft außerdem bei der Plantarflexion und stützt die Gewölbe. Ihre Sehnen verlaufen hinter dem Außenknöchel.",
+            "Die hintere Loge (Compartment posterius) ist hauptsächlich für die Plantarflexion zuständig. Ihre oberflächlichen Muskeln, der **Musculus gastrocnemius** (Zwillingswadenmuskel) und der **Musculus soleus** (Schollenmuskel), vereinen sich zur **Achillessehne** (Kalkaneussehne) am Fersenbein. Der Gastrocnemius beginnt am Oberschenkelknochen und überquert deshalb auch das Knie. Der Soleus hilft, beim Gehen die Haltung zu halten."
+          ],
+          "picture": "Das Gaspedal drücken: Zehen nach unten ist die Wade (hintere Loge). Den Fuß vom Gaspedal hochheben, um über der Bremse zu schweben, ist der vordere Schienbeinmuskel vorn.",
+          "memoryAid": {
+            "title": "Vorn hebt, hinten drückt, seitlich kickt nach außen",
+            "text": "Die vordere Loge hebt die Zehen. Die hintere Loge drückt das Pedal. Die seitliche Loge (Fibularis, auf der Wadenbeinseite) kickt die Sohle nach außen."
+          },
+          "movements": {
+            "everyday": "Vorn: einen Bordstein hochsteigen. Hinten: auf Zehenspitzen stehen. Seitlich: auf Kopfsteinpflaster oder einem steinigen Weg aufrecht bleiben.",
+            "yoga": "Die Muskeln vorn und seitlich halten das Sprunggelenk im Baum stabil. Die hinteren Muskeln werden im Herabschauenden Hund länger."
+          },
+          "onTheCouch": "Läufer haben oft sehr verspannte Waden. Weil der Gastrocnemius das Knie überquert und der Soleus nicht, dehne den Gastrocnemius mit gestrecktem Knie und den Soleus mit gebeugtem Knie.",
+          "simpler": "Die Muskeln der Vorderseite heben die Zehen. Die Seitenmuskeln (Fibularis) drehen die Sohle nach außen. Die Muskeln der Rückseite, Gastrocnemius und Soleus, strecken den Fuß über die Achillessehne."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m14-q3-1",
+          "prompt": "Welche Bewegungen erlaubt das obere Sprunggelenk (Articulatio talocruralis)?",
+          "options": [
+            "Inversion und Eversion",
+            "Dorsalextension und Plantarflexion",
+            "Rotation",
+            "Abduktion und Adduktion"
+          ],
+          "answer": 1,
+          "explanation": "Dorsalextension und Plantarflexion: Es ist ein Scharnier. Inversion und Eversion ist die verlockende Antwort, aber sie geschehen hauptsächlich im unteren Sprunggelenk darunter. Rotation und Abduktion sind keine Bewegungen dieses Scharniers."
+        },
+        {
+          "id": "m14-q3-2",
+          "prompt": "Ein Fußballer knickt den Knöchel um, sodass die Sohle nach innen kippt. Welches Band ist am wahrscheinlichsten verletzt?",
+          "options": [
+            "Deltaband",
+            "Vorderes Talofibularband",
+            "Vorderes Kreuzband",
+            "Patellarband"
+          ],
+          "answer": 1,
+          "explanation": "Das LFTA: Leider fast täglich angerissen, also reißt es zuerst bei einer Inversionsverstauchung. Das Deltaband liegt an der Innenseite und verhindert die Eversion, das Gegenteil. Das VKB und das Patellarband liegen am Knie."
+        },
+        {
+          "id": "m14-q3-3",
+          "prompt": "Welche Muskeln drehen die Sohle nach außen (Eversion)?",
+          "options": [
+            "Fibularis longus und brevis",
+            "Tibialis anterior",
+            "Gastrocnemius und Soleus",
+            "Popliteus"
+          ],
+          "answer": 0,
+          "explanation": "Die Fibularismuskeln auf der Wadenbeinseite, die nach außen kicken. Der Tibialis anterior hebt die Zehen, Gastrocnemius und Soleus strecken den Fuß nach unten, und der Popliteus entriegelt das Knie."
+        },
+        {
+          "id": "m14-q3-4",
+          "prompt": "Welcher Wadenmuskel überquert sowohl das Knie als auch das Sprunggelenk?",
+          "options": [
+            "Soleus",
+            "Gastrocnemius",
+            "Tibialis posterior",
+            "Fibularis brevis"
+          ],
+          "answer": 1,
+          "explanation": "Der Gastrocnemius, der am Oberschenkelknochen beginnt. Der Soleus beginnt unterhalb des Knies am Schienbein und Wadenbein, deshalb dehnt man ihn mit gebeugtem Knie. Tibialis posterior und Fibularis brevis beginnen ebenfalls unterhalb des Knies."
+        },
+        {
+          "id": "m14-q3-5",
+          "prompt": "Wie viele Fußwurzelknochen hat jeder Fuß?",
+          "options": [
+            "5",
+            "7",
+            "8",
+            "14"
+          ],
+          "answer": 1,
+          "explanation": "Sieben Fußwurzelknochen. Acht sind die Handwurzelknochen im Handgelenk, die klassische Verwechslung. Fünf sind die Mittelfußknochen und 14 die Zehenglieder."
+        }
+      ]
+    }
+  ]
+}

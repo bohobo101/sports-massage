@@ -1,3 +1,5 @@
+import { useLang } from '../kit-shared/components/Language';
+import { useT } from '../i18n';
 import { useEffect, useState, type FormEvent } from 'react';
 import { usePath, normalise } from '../router';
 import { lessonById, passed, PASS_MARK, useLessonData } from '../lessons';
@@ -9,6 +11,7 @@ import { markOpened, recordQuiz, updateExplanation, useLearning, type Vote } fro
 import type { Lesson, Question, Section } from '../lessons/types';
 import { APP_NAME } from '../config';
 import ReportFact from '../../components/ReportFact';
+import WatchOut from '../components/WatchOut';
 import SupportCard from '../kit-shared/components/SupportCard';
 import becks from '../../assets/becks.jpg';
 
@@ -25,13 +28,14 @@ export function nextLessonAfter(lesson: Lesson, lessons: Lesson[]): Lesson | und
 
 /** Route target for /lessons/<id>. Reads the id from the address so the page stays a plain component. */
 export function LessonRoute() {
+  const t = useT();
   const id = normalise(usePath()).replace(/^\/lessons\//, '');
   const data = useLessonData();
   const lesson = data ? lessonById(id, data.LESSONS) : undefined;
   // The title is set here too, because the lesson text may load after the route is chosen.
   useEffect(() => { if (lesson) document.title = lessonTitle(lesson); }, [lesson]);
   if (!data) return <LessonsLoading />;
-  if (!lesson) return <h1>Lesson not found</h1>;
+  if (!lesson) return <h1>{t('Lesson not found')}</h1>;
   return <LessonView lesson={lesson} lessons={data.LESSONS} />;
 }
 
@@ -58,6 +62,7 @@ function LabelIcon({ name }: { name: keyof typeof ICON_PATHS }) {
 }
 
 function ExplanationFeedback({ section }: { section: Section }) {
+  const t = useT();
   const { explanations } = useLearning();
   const saved = explanations[section.id] ?? { vote: null as Vote };
   const [note, setNote] = useState(saved.why ?? '');
@@ -73,41 +78,41 @@ function ExplanationFeedback({ section }: { section: Section }) {
   return (
     <div className="explain-feedback">
       <div role="group" aria-labelledby={`${section.id}-vote`} className="vote-row">
-        <span id={`${section.id}-vote`}>Was this explanation helpful?</span>
+        <span id={`${section.id}-vote`}>{t('Was this explanation helpful?')}</span>
         <button type="button" aria-pressed={saved.vote === 'up'} onClick={() => vote('up')} className="vote-btn">
-          <span aria-hidden="true">👍</span> Helpful
+          <span aria-hidden="true">👍</span> {t('Helpful')}
         </button>
         <button type="button" aria-pressed={saved.vote === 'down'} onClick={() => vote('down')} className="vote-btn">
-          <span aria-hidden="true">👎</span> Not helpful
+          <span aria-hidden="true">👎</span> {t('Not helpful')}
         </button>
       </div>
 
       {saved.vote === 'down' && (
         <form className="why-note" onSubmit={saveNote}>
-          <label htmlFor={`${section.id}-why`}>Tell us why it didn’t help (optional)</label>
+          <label htmlFor={`${section.id}-why`}>{t('Tell us why it didn’t help (optional)')}</label>
           <textarea id={`${section.id}-why`} rows={3} value={note} maxLength={500}
             onChange={(e) => { setNote(e.target.value); setNoteSaved(false); }} />
-          <button type="submit" className="vote-btn">Save note</button>
-          {noteSaved && <p role="status" className="kit-hint">Thank you. Your note is saved on this device.</p>}
+          <button type="submit" className="vote-btn">{t('Save note')}</button>
+          {noteSaved && <p role="status" className="kit-hint">{t('Thank you. Your note is saved on this device.')}</p>}
         </form>
       )}
 
       <div className="understand-row">
         <button type="button" aria-pressed={!!saved.wantedSimpler} className="vote-btn"
           onClick={() => updateExplanation(section.id, { wantedSimpler: !saved.wantedSimpler })}>
-          I don’t understand
+          {t('I don’t understand')}
         </button>
       </div>
       {saved.wantedSimpler && (
         <div className="explain-pair">
-          <section className="kit-card original" aria-label="Original explanation">
-            <h4>Original</h4>
+          <section className="kit-card original" aria-label={t('Original explanation')}>
+            <h4>{t('Original')}</h4>
             {section.paragraphs.map((p) => <p key={p}>{withTerms(p)}</p>)}
           </section>
           <section className="kit-card simpler" aria-labelledby={`${section.id}-simpler`}>
-            <h4 id={`${section.id}-simpler`}>A simpler explanation</h4>
+            <h4 id={`${section.id}-simpler`}>{t('A simpler explanation')}</h4>
             <p>{section.simpler}</p>
-            <p className="kit-hint">Still stuck? <a href="/feedback">Send us a message</a> and we will write it again.</p>
+            <p className="kit-hint">{t('Still stuck?')} <a href="/feedback">{t('Send us a message')}</a> {t('and we will write it again.')}</p>
           </section>
         </div>
       )}
@@ -116,6 +121,8 @@ function ExplanationFeedback({ section }: { section: Section }) {
 }
 
 function Check({ lesson, lessons }: { lesson: Lesson; lessons: Lesson[] }) {
+  const t = useT();
+  const lang = useLang();
   const { quizzes } = useLearning();
   const saved = quizzes[lesson.id];
   /** The questions on the screen: the lesson's own check, or a "Test me again" retest */
@@ -157,29 +164,29 @@ function Check({ lesson, lessons }: { lesson: Lesson; lessons: Lesson[] }) {
     const nextLesson = nextLessonAfter(lesson, lessons);
     return (
       <div aria-live="polite" className="check-result">
-        <h3>Your result</h3>
-        <p className="score-summary"><strong>{result.score === total ? `Ooh, you clever little sausage! ${result.score} out of ${total} right!` : `You got ${result.score} out of ${total} right.`}</strong></p>
-        <p className="kit-hint">You can take the test as many times as you need to. The topics you’re a bit wobbly on will keep coming up till you’ve mastered them.</p>
-        <p>{didPass ? 'You passed this check.' : `The pass mark is ${Math.round(PASS_MARK * 100)} per cent. Not yet, so revise the questions you missed and try again.`}</p>
-        {didPass && <p>Well done, you!</p>}
-        {didPass && <SupportCard actionsDone={Object.values(quizzes).filter((r) => r.passed).length} photoSrc={becks} className="kit-card" />}
+        <h3>{t('Your result')}</h3>
+        <p className="score-summary"><strong>{result.score === total ? t('Ooh, you clever little sausage! {score} out of {total} right!', { score: result.score, total }) : t('You got {score} out of {total} right.', { score: result.score, total })}</strong></p>
+        <p className="kit-hint">{t('You can take the test as many times as you need to. The topics you’re a bit wobbly on will keep coming up till you’ve mastered them.')}</p>
+        <p>{didPass ? t('You passed this check.') : t('The pass mark is {n} per cent. Not yet, so revise the questions you missed and try again.', { n: Math.round(PASS_MARK * 100) })}</p>
+        {didPass && <p>{t('Well done, you!')}</p>}
+        {didPass && <SupportCard lang={lang} actionsDone={Object.values(quizzes).filter((r) => r.passed).length} photoSrc={becks} className="kit-card" />}
         <ol className="answers">
           {active.map((q, i) => (
             <li key={q.id}>
               <p><span aria-hidden="true">{result.checked[i] ? '✓ ' : '✗ '}</span>
-                <strong>{result.checked[i] ? 'Right' : 'Wrong'}:</strong> {q.prompt}</p>
-              {!result.checked[i] && <p>You chose: {q.options[answers[i] ?? 0]}</p>}
-              <p>The right answer is: {q.options[q.answer]}</p>
+                <strong>{result.checked[i] ? t('Right') : t('Wrong')}:</strong> {q.prompt}</p>
+              {!result.checked[i] && <p>{t('You chose:')} {q.options[answers[i] ?? 0]}</p>}
+              <p>{t('The right answer is:')} {q.options[q.answer]}</p>
               <p>{q.explanation}</p>
             </li>
           ))}
         </ol>
         <div className="actions">
-          {!didPass && <a className="vote-btn" href="/review">Revise missed questions</a>}
-          <button type="button" className="vote-btn" onClick={testAgain}>Take the test again</button>
+          {!didPass && <a className="vote-btn" href="/review">{t('Revise missed questions')}</a>}
+          <button type="button" className="vote-btn" onClick={testAgain}>{t('Take the test again')}</button>
           {nextLesson
-            ? <a className="vote-btn" href={`/lessons/${nextLesson.id}`}>Next part</a>
-            : <a className="vote-btn" href="/lessons">Back to lessons</a>}
+            ? <a className="vote-btn" href={`/lessons/${nextLesson.id}`}>{t('Next part')}</a>
+            : <a className="vote-btn" href="/lessons">{t('Back to lessons')}</a>}
         </div>
       </div>
     );
@@ -187,8 +194,8 @@ function Check({ lesson, lessons }: { lesson: Lesson; lessons: Lesson[] }) {
 
   return (
     <form onSubmit={submit} noValidate>
-      {saved && <p className="kit-hint print-hide">Last check: {saved.score} out of {saved.total}, {saved.passed ? 'passed' : 'not passed'}.</p>}
-      {missing > 0 && <p role="alert" className="kit-error">Answer every question. {missing} still to answer.</p>}
+      {saved && <p className="kit-hint print-hide">{t('Last check: {score} out of {total}, {result}.', { score: saved.score, total: saved.total, result: saved.passed ? t('passed') : t('not passed') })}</p>}
+      {missing > 0 && <p role="alert" className="kit-error">{t('Answer every question. {n} still to answer.', { n: missing })}</p>}
       {active.map((q, qi) => (
         <fieldset key={q.id} className="quiz-q">
           <legend><strong>{qi + 1}. {q.prompt}</strong></legend>
@@ -200,66 +207,68 @@ function Check({ lesson, lessons }: { lesson: Lesson; lessons: Lesson[] }) {
           ))}
         </fieldset>
       ))}
-      <button type="submit" className="vote-btn">Check my answers</button>
+      <button type="submit" className="vote-btn">{t('Check my answers')}</button>
     </form>
   );
 }
 
 export function LessonView({ lesson, lessons }: { lesson: Lesson; lessons: Lesson[] }) {
+  const t = useT();
   const { quizzes } = useLearning();
   useEffect(() => { markOpened(lesson.id); }, [lesson.id]);
   const result = quizzes[lesson.id];
-  const status = !result ? 'Not started' : result.passed ? 'Passed' : 'Revise and try again';
+  const status = !result ? t('Not started') : result.passed ? t('Passed') : t('Revise and try again');
   return (
     <>
-      <p className="print-hide"><a href="/lessons">Back to lessons</a></p>
+      <p className="print-hide"><a href="/lessons">{t('Back to lessons')}</a></p>
       <h1>{lesson.code} {lesson.title}</h1>
-      <p className="lead">Module {lesson.module} · about {lesson.minutes} minutes · {status}</p>
-      <p className="print-hide"><button type="button" className="print-link" onClick={() => window.print()}>Print this lesson</button></p>
-      <p className="print-credit">{APP_NAME}, lesson {lesson.code} {lesson.title}. The sources are listed at the end.</p>
-      {!lesson.reviewed && <p className="kit-card" role="note">The facts in this lesson are still being checked against their sources.</p>}
+      <p className="lead">{t('Module {module} · about {minutes} minutes', { module: lesson.module, minutes: lesson.minutes })} · {status}</p>
+      <p className="print-hide"><button type="button" className="print-link" onClick={() => window.print()}>{t('Print this lesson')}</button></p>
+      <p className="print-credit">{t('{app}, lesson {code} {title}. The sources are listed at the end.', { app: APP_NAME, code: lesson.code, title: lesson.title })}</p>
+      {!lesson.reviewed && <p className="kit-card" role="note">{t('The facts in this lesson are still being checked against their sources.')}</p>}
       {lesson.sections.map((s) => (
         <section key={s.id} className="lesson-section" aria-labelledby={`${s.id}-h`}>
           <div className="sec-head"><h2 id={`${s.id}-h`}>{s.heading}</h2><FavouriteToggle kind="sections" id={sectionKey(lesson.id, s.id)} label={s.heading} /></div>
           {s.paragraphs.map((p) => <p key={p}>{withTerms(p)}</p>)}
           {s.picture && (
             <div className="kit-card memory-aid">
-              <h3 id={`${s.id}-pic`}><LabelIcon name="picture" />Picture this</h3>
+              <h3 id={`${s.id}-pic`}><LabelIcon name="picture" />{t('Picture this')}</h3>
               <p>{s.picture}</p>
             </div>
           )}
           {s.memoryAid && (
             <aside className="kit-card memory-aid" aria-labelledby={`${s.id}-aid`}>
-              <h3 id={`${s.id}-aid`}><LabelIcon name="memory" />Memory aid: {s.memoryAid.title}</h3>
+              <h3 id={`${s.id}-aid`}><LabelIcon name="memory" />{t('Memory aid: {title}', { title: s.memoryAid.title })}</h3>
               {s.memoryAid.text.split('\n').map((t) => <p key={t}>{t}</p>)}
             </aside>
           )}
           {s.movements && (
             <div className="kit-card memory-aid">
-              <h3 id={`${s.id}-moves`}><LabelIcon name="movements" />Functional movements</h3>
-              <p><strong>Everyday:</strong> {s.movements.everyday}</p>
-              <p><strong>Yoga:</strong> {s.movements.yoga}</p>
+              <h3 id={`${s.id}-moves`}><LabelIcon name="movements" />{t('Functional movements')}</h3>
+              <p><strong>{t('Everyday:')}</strong> {s.movements.everyday}</p>
+              <p><strong>{t('Yoga:')}</strong> {s.movements.yoga}</p>
             </div>
           )}
           {s.onTheCouch && (
             <div className="kit-card memory-aid">
-              <h3 id={`${s.id}-couch`}><LabelIcon name="couch" />On the couch</h3>
+              <h3 id={`${s.id}-couch`}><LabelIcon name="couch" />{t('On the couch')}</h3>
               <p>{s.onTheCouch}</p>
             </div>
           )}
+          <WatchOut sectionId={s.id} />
           <ExplanationFeedback section={s} />
           <ReportFact lesson={lesson} section={s} />
         </section>
       ))}
       <section className="lesson-section" aria-labelledby="check-h">
-        <h2 id="check-h">Check your learning</h2>
-        <p>Pick one answer for each question. You need {Math.round(PASS_MARK * 100)} per cent to pass.</p>
+        <h2 id="check-h">{t('Check your learning')}</h2>
+        <p>{t('Pick one answer for each question. You need {n} per cent to pass.', { n: Math.round(PASS_MARK * 100) })}</p>
         <Check key={lesson.id} lesson={lesson} lessons={lessons} />
       </section>
       <section className="lesson-section" aria-labelledby="sources-h">
-        <h2 id="sources-h" className="sources-heading">Sources</h2>
+        <h2 id="sources-h" className="sources-heading">{t('Sources')}</h2>
         <ul className="kit-hint">
-          {lesson.sources.map((s) => <li key={s.url}><a href={s.url} target="_blank" rel="noopener">{s.title} (opens in a new tab)</a></li>)}
+          {lesson.sources.map((s) => <li key={s.url}><a href={s.url} target="_blank" rel="noopener">{s.title} {t('(opens in a new tab)')}</a></li>)}
         </ul>
       </section>
     </>

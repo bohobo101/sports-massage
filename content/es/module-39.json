@@ -1,0 +1,190 @@
+{"lessons": [
+{"id": "m39-l1-duties", "title": "Quién es responsable de qué",
+"sections": [
+{"id": "m39-l1-duty", "heading": "El deber de cuidado y la ley principal",
+"paragraphs": [
+"El **deber de cuidado** significa que debes poner un cuidado razonable para no dañar a las personas a las que afecta tu trabajo. Si fallas, podrías enfrentarte a una reclamación o una multa, o perder tu seguro o tu afiliación.",
+"La ley principal es la **Health and Safety at Work etc Act 1974** (Ley de Salud y Seguridad en el Trabajo). Impone deberes a empleadores, empleados y algunos autónomos.",
+"Los **empleadores** deben proteger al personal y al público en la medida en que sea **razonablemente factible**. Eso significa sopesar el riesgo frente al dinero, el tiempo y el esfuerzo de solucionarlo.",
+"Los **empleados** deben cuidar de sí mismos y de los demás, y cooperar.",
+"Si eres **autónomo**, la ley se aplica cuando tu trabajo puede poner en riesgo a otras personas. Tú tratas clientes, así que planifica como si fuera así."
+],
+"picture": "Un paraguas compartido. El empleador lo compra y el empleado tiene que sujetarlo bien.",
+"memoryAid": {"title": "1974, tarea de todos", "text": "Los empleadores proveen, los empleados cooperan."},
+"onTheCouch": "Antes de abrir, pregunta: «¿a quién podría dañar mi trabajo y qué he hecho al respecto?». Escribe la respuesta.",
+"simpler": "Debes procurar no hacer daño a nadie. Los jefes deben mantener a la gente segura y los trabajadores deben ayudar."},
+{"id": "m39-l1-employer", "heading": "Si contratas a alguien",
+"paragraphs": [
+"El día que contratas a alguien empiezan más normas.",
+"Un **seguro de responsabilidad civil patronal** de al menos 5 millones de libras, o te pueden multar con hasta 2500 libras por cada día sin él.",
+"El **póster de la ley de salud y seguridad** en la pared, o el folleto entregado a cada trabajador.",
+"Una política de salud y seguridad por escrito, y evaluaciones de riesgos por escrito, cuando tengas **cinco o más** empleados.",
+"Salas de trabajo a una temperatura razonable, normalmente al menos 16 °C para trabajo en interiores. Los clientes desvestidos necesitan más calor.",
+"Normas del cuaderno que debes reconocer: **PUWER** para equipos seguros, **COSHH** para sustancias, las normas de **EPI** para guantes y delantales, las de **ruido en el trabajo** y el **Management of Health and Safety at Work Regulations 1999** (Reglamento de Gestión de la Salud y la Seguridad en el Trabajo), que exige evaluaciones de riesgos."
+],
+"picture": "Pasar de vivir solo a compartir piso. Aparecen normas nuevas en la nevera.",
+"memoryAid": {"title": "Cinco empleados, por escrito", "text": "Con menos de cinco también lo haces. A partir de cinco debes registrarlo."},
+"onTheCouch": "Aunque trabajes a solas, ten una política de una página y una evaluación de riesgos de una página. Los locales a menudo las piden.",
+"simpler": "Si contratas gente necesitas un seguro, un póster y, con cinco o más empleados, documentos de seguridad por escrito."}
+],
+"questions": [
+{"id": "m39-q1-1", "prompt": "¿Qué significa «razonablemente factible»?", "options": ["Hacer solo lo que sea gratis", "Sopesar el riesgo frente al coste, el tiempo y el esfuerzo de controlarlo", "Eliminar por completo todos los riesgos", "Hacer lo que prefiera el cliente"], "explanation": "La ley no espera un riesgo cero. Espera que hagas lo sensato según el tamaño del peligro."},
+{"id": "m39-q1-2", "prompt": "¿Cuál es la cobertura mínima de responsabilidad civil patronal?", "options": ["50 000 libras", "500 000 libras", "1 millón de libras", "5 millones de libras"], "explanation": "GOV.UK dice que al menos 5 millones de libras con una aseguradora autorizada. No tenerlo puede costar hasta 2500 libras al día."},
+{"id": "m39-q1-3", "prompt": "¿A partir de cuántos empleados debes anotar los resultados de tu evaluación de riesgos?", "options": ["5", "1", "10", "50"], "explanation": "El deber de registrarlo empieza con cinco. Con menos también tienes que evaluar los riesgos, y tener una copia escrita es prudente sea cual sea el tamaño."},
+{"id": "m39-q1-4", "prompt": "¿Qué ley es la principal de salud y seguridad en Gran Bretaña?", "options": ["Equality Act 2010", "Care Act 2014", "Health and Safety at Work etc Act 1974", "Data Protection Act 2018"], "explanation": "La ley de 1974 es la base sobre la que se apoyan las demás normas de seguridad. Las otras tratan de discriminación, cuidados y datos personales."}
+]},
+{"id": "m39-l2-risk", "title": "Cómo hacer una evaluación de riesgos",
+"sections": [
+{"id": "m39-l2-hazard-risk", "heading": "¿Peligro o riesgo?",
+"paragraphs": [
+"Un **peligro** es cualquier cosa que pueda causar daño. Un **riesgo** es lo probable que es el daño y lo grave que sería.",
+"El aceite en el suelo es un peligro. Que alguien resbale con él y se rompa la cadera es el riesgo.",
+"Los cinco pasos del HSE: **identificar** los peligros, **evaluar** los riesgos, **controlar** los riesgos, **registrar** los resultados y **revisar** las medidas.",
+"Piensa en las personas que necesitan más atención: niños, personas mayores, embarazadas y personas con discapacidad."
+],
+"picture": "Un tiburón en el mar es un peligro. Nadar a su lado es un riesgo. Mirarlo desde la playa casi no lo es.",
+"memoryAid": {"title": "Identifico, Evalúo, Controlo, Registro, Reviso", "text": "Los cinco pasos, en orden."},
+"onTheCouch": "Recorre tu sala como si fueras un cliente: puerta, suelo, camilla, cables, velas, aceites. Ese paseo es el paso uno.",
+"simpler": "Un peligro es algo que puede hacerte daño. El riesgo es la probabilidad de que lo haga. Encuéntralo, valóralo, arréglalo, anótalo y vuelve a comprobarlo."},
+{"id": "m39-l2-score", "heading": "Puntuar y corregir",
+"paragraphs": [
+"Tu cuaderno puntúa cada riesgo sobre 25. Da a la **probabilidad** de 1 a 5 y a la **gravedad** de 1 a 5, y luego **multiplícalas**. Una puntuación de 12 o más se considera alta.",
+"Ejemplo: un cable suelto junto a la camilla. Probabilidad 4, gravedad 3, puntuación 12. Pégalo con cinta y mueve la lámpara, y la probabilidad baja a 1. La nueva puntuación es 3.",
+"Para elegir la solución, usa **ERIC** en orden: **Elimina** el peligro, **Redúcelo**, **Aísla** a las personas de él y **Controla** lo que quede con normas o guantes.",
+"Revisa después de un accidente o un casi accidente, o cuando cambies de sala, de equipo o de personal."
+],
+"picture": "Una escalera. El peldaño de arriba es quitar el peligro. El de abajo es repartir guantes.",
+"memoryAid": {"title": "ERIC lo arregla, empezando por arriba", "text": "Eliminar, Reducir, Aislar (Isolate en inglés), Controlar."},
+"onTheCouch": "Puntúa esta noche tres peligros de tu espacio de práctica y vuelve a puntuarlos tras una corrección.",
+"simpler": "La probabilidad por el daño da una puntuación. Intenta primero quitar el peligro. Si no puedes, hazlo más pequeño."}
+],
+"questions": [
+{"id": "m39-q2-1", "prompt": "Ha caído aceite al suelo. ¿Cuál es el riesgo?", "options": ["El aceite", "Que un cliente resbale y se haga daño", "El suelo", "La botella"], "explanation": "El aceite es el peligro, porque podría causar daño. El riesgo es la probabilidad y la consecuencia de que alguien resbale con él."},
+{"id": "m39-q2-2", "prompt": "Probabilidad 3, gravedad 4. ¿Cuál es la puntuación?", "options": ["7", "1", "34", "12"], "explanation": "Se multiplica, así que 3 por 4 son 12. Sumarlos y obtener 7 es el error habitual. En la escala del cuaderno, 12 ya es alto."},
+{"id": "m39-q2-3", "prompt": "¿Qué solución es la más fuerte según ERIC?", "options": ["Quitar el peligro por completo", "Poner un cartel de aviso", "Llevar guantes", "Decir a la gente que tenga cuidado"], "explanation": "Eliminar va primero porque no queda nada que pueda salir mal. Los carteles, los guantes y los recordatorios dependen de que la gente acierte cada vez."},
+{"id": "m39-q2-4", "prompt": "¿Cuándo debes revisar una evaluación de riesgos?", "options": ["Nunca, una vez escrita", "Solo si lo pide un cliente", "Después de un accidente o un casi accidente, o cuando algo cambia", "Cada diez años"], "explanation": "Un equipo nuevo, una sala nueva o un casi accidente pueden traer riesgos nuevos. Una evaluación antigua puede no corresponder a lo que haces ahora."}
+]},
+{"id": "m39-l3-accidents", "title": "Accidentes, primeros auxilios, fuego y electricidad",
+"sections": [
+{"id": "m39-l3-first-aid", "heading": "Primeros auxilios y notificación",
+"paragraphs": [
+"Los empleadores deben contar con primeros auxilios adecuados. En un lugar pequeño y de bajo riesgo puede bastar un botiquín bien surtido y una **persona designada** que lo cuide y pida ayuda.",
+"Si trabajas a solas, ten un botiquín, ten a mano la dirección para dar al número de emergencias de tu zona o de tu país y haz un curso de primeros auxilios. Muchos organismos profesionales lo esperan.",
+"Anota cada accidente en un **libro de accidentes**: quién, qué, cuándo, dónde y qué hiciste.",
+"Los graves deben notificarse según **RIDDOR**. Eso incluye las muertes, lesiones especificadas como la mayoría de las fracturas (no las de dedos de manos ni de pies) y que un miembro del público sea llevado al hospital para recibir tratamiento a causa del trabajo.",
+"La notificación debe llegar en un plazo de **10 días**. Si un trabajador no puede hacer su trabajo habitual durante **más de siete días**, tienes **15 días**."
+],
+"picture": "Tres cajas en un estante: una verde para las tiritas, un libro para las notas y un teléfono rojo para las cosas graves.",
+"memoryAid": {"title": "Diez para lo terrible, quince para la baja", "text": "10 días para un daño grave. 15 días para más de siete días de baja."},
+"onTheCouch": "Pon la dirección completa y el código postal de tu sala en la pared, junto al teléfono. Con el pánico, la gente se olvida.",
+"simpler": "Ten un botiquín. Anota todos los accidentes. Informa al HSE de los graves en un plazo de 10 días."},
+{"id": "m39-l3-fire", "heading": "Fuego y electricidad",
+"paragraphs": [
+"Si diriges o controlas el local, eres la **persona responsable** en caso de incendio. Debes hacer una **evaluación de riesgo de incendio** y revisarla, informar al personal de los riesgos y mantener en funcionamiento las medidas de seguridad.",
+"En una sala de tratamiento: mantén libres las salidas, ten mucho cuidado con las velas y no amontones toallas calientes y aceitosas.",
+"En cuanto a la electricidad, la ley dice que los equipos deben mantenerse seguros. **No** dice que necesites una etiqueta de revisión anual. Mira enchufes y cables antes de usarlos y pide a una persona competente que inspeccione o pruebe cuando el riesgo lo exija. Esto es el **PAT**, la comprobación de aparatos portátiles. La licencia de un ayuntamiento o un local puede fijar su propia norma."
+],
+"picture": "Revisar el gas antes de acostarte: salidas, llamas, enchufes, toallas. Cuatro vistazos.",
+"memoryAid": {"title": "Salida, llama, cable", "text": "Tres cosas que mirar al cerrar."},
+"onTheCouch": "Al empezar cada semana, pasa los dedos por el cable del calefactor de la camilla, desenchufado. Si hay grietas, deja de usarlo.",
+"simpler": "Mantén libre la salida, vigila las velas y revisa cables y enchufes. Quien dirige el lugar debe hacer la revisión de incendios."}
+],
+"questions": [
+{"id": "m39-q3-1", "prompt": "Un cliente se cae de la camilla, se rompe la cadera y lo llevan al hospital. ¿En qué plazo debe llegar la notificación RIDDOR?", "options": ["En 15 días", "En 10 días", "En un año", "No hace falta notificar"], "explanation": "Hay que notificar que un miembro del público sea llevado al hospital por un accidente laboral, y la notificación debe llegar en 10 días. Los quince días se aplican cuando un trabajador está de baja más de siete días."},
+{"id": "m39-q3-2", "prompt": "¿Qué es una persona designada?", "options": ["Un paramédico en el lugar", "El familiar más cercano del cliente", "Un inspector de seguros", "Alguien que cuida el botiquín y pide ayuda"], "explanation": "Los lugares de trabajo pequeños y de bajo riesgo pueden necesitar solo esta función. La ley no les exige formación en primeros auxilios, aunque es buena idea."},
+{"id": "m39-q3-3", "prompt": "¿Exige la ley una etiqueta PAT anual?", "options": ["No, pero los equipos deben mantenerse seguros", "Sí, para todos los aparatos", "Sí, pero solo para las lámparas", "No, y nadie tiene que comprobar nada"], "explanation": "La ley pide equipos seguros y deja los plazos en tus manos. El mito es que la prueba anual es obligatoria. Un local o una licencia municipal aún pueden exigirla."},
+{"id": "m39-q3-4", "prompt": "¿Quién debe hacer la evaluación de riesgo de incendio?", "options": ["Los bomberos", "Cada cliente", "La persona responsable que controla el local", "Quien te vendió la camilla"], "explanation": "GOV.UK la llama persona responsable, como el empleador, el propietario o el casero. Si alquilas una sala, pregunta quién es y lee su evaluación."}
+]},
+{"id": "m39-l4-cover", "title": "Seguros, licencias y trato justo",
+"sections": [
+{"id": "m39-l4-paper", "heading": "El papeleo que te permite trabajar",
+"paragraphs": [
+"El seguro de **mala praxis** o de responsabilidad profesional cubre una reclamación porque tu tratamiento haya dañado a alguien.",
+"La **responsabilidad civil** cubre lesiones o daños que no vienen del tratamiento, como un cliente que tropieza con tu bolsa.",
+"La **responsabilidad civil de productos** cubre el daño causado por algo que vendes o usas.",
+"La **responsabilidad civil patronal** solo hace falta si contratas a personas.",
+"Comprueba que el masaje deportivo, y cada técnica adicional, figure en tu póliza.",
+"Después comprueba: una **licencia municipal** si en tu zona la hay, **TheMusicLicence** si pones música grabada en tu negocio y la **tasa anual de protección de datos** si guardas datos de clientes en formato electrónico. Es de 52 o 78 libras para la mayoría de las organizaciones."
+],
+"picture": "Cuatro paraguas para cuatro tipos de lluvia: tratamiento, tropiezos, productos y personal.",
+"memoryAid": {"title": "Praxis, público, productos, patronal", "text": "Cuatro pes: mala praxis, responsabilidad civil (ante el público), productos y patronal."},
+"onTheCouch": "Haz fotos de tus certificados y llévalas en el móvil. Locales y eventos los piden con poca antelación.",
+"simpler": "El seguro paga si alguien sale herido. Puede que además necesites una licencia municipal, una licencia de música y una tasa de datos."},
+{"id": "m39-l4-dbs", "heading": "Comprobaciones DBS",
+"paragraphs": [
+"Una **comprobación DBS** revisa los antecedentes penales de una persona. DBS significa Disclosure and Barring Service (Servicio de Revelación e Inhabilitación). Cubre Inglaterra y Gales. Escocia e Irlanda del Norte tienen sus propios sistemas.",
+"Hay varios tipos, y el puesto decide cuál está permitido. Cualquiera puede pedir su propia comprobación **básica**, que muestra las condenas no canceladas.",
+"Tu cuaderno dice que un negocio debe guardar registros DBS del personal que trabaja con niños o adultos vulnerables."
+],
+"picture": "Una linterna con varios niveles de brillo. El puesto decide cuánto puedes subirlo.",
+"memoryAid": {"title": "DBS: Debe Ser Seguro", "text": "DBS: una comprobación que ayuda a mantener segura a la gente."},
+"onTheCouch": "Un club deportivo, un colegio o una residencia pueden pedirte tu comprobación antes de que trates a nadie allí. Averigua qué tipo necesitan con la herramienta de GOV.UK.",
+"simpler": "Una comprobación DBS muestra si alguien tiene antecedentes penales. Algunos trabajos la exigen."},
+{"id": "m39-l4-equality", "heading": "Tratar a todos con justicia",
+"paragraphs": [
+"La **Equality Act 2010** (Ley de Igualdad) protege nueve características: edad, discapacidad, reasignación de género, matrimonio y unión civil, embarazo y maternidad, raza, religión o creencias, sexo y orientación sexual.",
+"No debes rechazar a un cliente ni tratarlo peor por ninguna de ellas. También debes hacer **ajustes razonables** para las personas con discapacidad, como una camilla más baja o un formulario en letra grande.",
+"Sí puedes decir que no por un motivo de seguridad, como una contraindicación, o por el comportamiento. Explica por qué y anótalo.",
+"Tu cuaderno señala que la ley tiene algunas excepciones. Son limitadas, así que consulta con tu organismo profesional antes de apoyarte en una, por ejemplo un servicio para un solo sexo."
+],
+"picture": "La puerta de una tienda. Todo el mundo entra por ella, y hay una rampa.",
+"memoryAid": {"title": "Estado de salud, no característica", "text": "Rechaza por un problema de salud o por el comportamiento. Nunca por quién es alguien."},
+"onTheCouch": "Añade una línea a tu formulario de reserva: «Cuéntame cualquier cosa que haga tu visita más fácil».",
+"simpler": "Trata a todos con justicia, sean quienes sean. Puedes decir que no por seguridad, pero no por quién es alguien."}
+],
+"questions": [
+{"id": "m39-q4-1", "prompt": "Un cliente tropieza con tu bolsa y se rompe las gafas. ¿Qué seguro es este?", "options": ["Mala praxis", "Responsabilidad civil", "Responsabilidad civil patronal", "Responsabilidad civil de productos"], "explanation": "El daño no vino del tratamiento, así que es responsabilidad civil. La mala praxis cubriría un daño causado por el propio masaje."},
+{"id": "m39-q4-2", "prompt": "¿Qué motivo para rechazar a un cliente es aceptable?", "options": ["Tiene 70 años", "Usa silla de ruedas", "Es gay", "Tiene fiebre"], "explanation": "La fiebre es un motivo de seguridad y se aplica a cualquiera. Los otros están protegidos por la Equality Act, y rechazar por ellos sería discriminación."},
+{"id": "m39-q4-3", "prompt": "Pones la radio en tu consulta. ¿Qué debes comprobar?", "options": ["Si necesitas TheMusicLicence", "Si al cliente le gusta el jazz", "Nada, porque la radio siempre se puede poner gratis", "Si necesitas un canal de televisión"], "explanation": "GOV.UK dice que normalmente necesitas una licencia para poner música grabada en tu negocio, y menciona la radio expresamente."},
+{"id": "m39-q4-4", "prompt": "¿Cuál es un ajuste razonable?", "options": ["Cobrar más a los clientes con discapacidad", "Pedir a un cliente con discapacidad que vaya a otro sitio", "Bajar la camilla para alguien a quien le cuesta subir", "Tratarle en el suelo sin preguntar"], "explanation": "El objetivo es eliminar la barrera. Pregunta a la persona qué le ayudaría, porque nadie lo sabe mejor."}
+]},
+{"id": "m39-l5-germs", "title": "Gérmenes, niveles de limpieza y etiquetas de aviso",
+"sections": [
+{"id": "m39-l5-bugs", "heading": "Cuatro tipos de germen",
+"paragraphs": [
+"Un **patógeno** es algo diminuto que puede causar enfermedad. La mayoría de los microbios son inofensivos o útiles.",
+"**Bacterias**: células individuales. El impétigo es un ejemplo.",
+"**Virus**: mucho más pequeños, y necesitan células vivas para multiplicarse. Los resfriados, las verrugas y el herpes labial son ejemplos.",
+"**Hongos**: el pie de atleta y la tiña. La tiña, aunque en inglés se llame «ringworm», no es un gusano.",
+"**Parásitos**: viven sobre otra criatura o dentro de ella. Los ácaros de la sarna son un ejemplo.",
+"En tu sala viajan por las manos, las toallas, las fundas del hueco facial, las gotitas y los tarros de crema abiertos. Rompe la cadena lavándote las manos, usando ropa limpia para cada cliente y quedándote en casa cuando estés enfermo. Tras una diarrea o vómitos, espera al menos dos días desde la última vez."
+],
+"picture": "Cuatro invitados no deseados en una fiesta. Todos entraron en las manos de alguien.",
+"memoryAid": {"title": "Bichos Van Fastidiando Pieles", "text": "Bacterias, Virus, hongos (Fungi), Parásitos."},
+"onTheCouch": "Usa una espátula o un dosificador para las cremas. Meter los dedos en el tarro comparte gérmenes con todos los clientes siguientes.",
+"simpler": "Los gérmenes pueden ser bacterias, virus, hongos o criaturas diminutas. Se propagan por las manos y las toallas. Lávate y cámbialo todo entre una persona y otra."},
+{"id": "m39-l5-levels", "heading": "Limpiar, desinfectar, esterilizar",
+"paragraphs": [
+"**Limpiar** elimina la suciedad y la grasa con agua y jabón. Hazlo primero, porque la suciedad estorba al desinfectante.",
+"**Desinfectar** mata la mayoría de los gérmenes en superficies como la camilla.",
+"Un **antiséptico** está hecho para ser seguro sobre la piel viva.",
+"**Esterilizar** lo mata todo, incluidas las esporas resistentes. El instrumental médico lo necesita, a menudo con vapor a presión en un **autoclave**. Tu cuaderno también menciona las perlas de vidrio calientes y los armarios de luz UV, que puedes ver en salones de belleza.",
+"El masaje toca piel intacta, así que lavar y desinfectar con cuidado suele bastar. Deja actuar el desinfectante el tiempo que indica la etiqueta."
+],
+"picture": "Recoger después de una fiesta: limpiar el derrame, rociar la mesa o quemar la casa. Lo último acaba con todo, pero rara vez hace falta.",
+"memoryAid": {"title": "Limpia, luego mata casi todo, luego mata todo", "text": "Limpiar, desinfectar, esterilizar, de menor a mayor fuerza."},
+"onTheCouch": "Limpia la camilla y el reposacaras después de cada cliente y pon fundas nuevas.",
+"simpler": "Limpiar quita la suciedad. Desinfectar mata la mayoría de los gérmenes. Esterilizar los mata todos. Tu camilla necesita las dos primeras cosas."},
+{"id": "m39-l5-symbols", "heading": "Etiquetas de aviso",
+"paragraphs": [
+"Los productos químicos llevan **pictogramas de peligro** en rombos rojos. Los que es más probable que veas:",
+"**Llama**: arde con facilidad, como el alcohol de friegas.",
+"**Signo de exclamación**: puede irritar la piel o los ojos, o ser nocivo.",
+"**Corrosión**: quema la piel o los ojos y ataca los metales, como algunos limpiadores fuertes.",
+"**Persona con una estrella en el pecho**: peligro grave para la salud a largo plazo.",
+"**Calavera y tibias cruzadas**: venenoso, incluso en pequeña cantidad.",
+"**Árbol muerto y pez**: daña la vida acuática, así que no lo tires por el fregadero.",
+"Los demás son la bomba explotando, la llama sobre un círculo (aviva el fuego) y la bombona de gas."
+],
+"picture": "Señales de tráfico para botellas. Miras antes de girar.",
+"memoryAid": {"title": "El rombo avisa, el dibujo dice de qué", "text": "Léelo antes de abrirlo."},
+"onTheCouch": "Esta noche, da la vuelta a cada botella de tu armario de limpieza y nombra sus símbolos.",
+"simpler": "Los rombos rojos te avisan. Una llama significa que arde. Una calavera significa veneno. Lee antes de usar."}
+],
+"questions": [
+{"id": "m39-q5-1", "prompt": "¿Qué germen causa el pie de atleta?", "options": ["Una bacteria", "Un hongo", "Un virus", "Un ácaro"], "explanation": "El pie de atleta es una infección por hongos, como la tiña. Los ácaros causan la sarna."},
+{"id": "m39-q5-2", "prompt": "¿Cuál es la diferencia entre desinfectar y esterilizar?", "options": ["Son lo mismo", "Esterilizar solo quita la suciedad", "Desinfectar es solo para la piel", "Desinfectar mata la mayoría de los gérmenes y esterilizar los mata todos"], "explanation": "Esterilizar destruye además las esporas resistentes, que la desinfección puede dejar. Un producto hecho para la piel es un antiséptico."},
+{"id": "m39-q5-3", "prompt": "¿Por qué limpiar la camilla antes de desinfectarla?", "options": ["La suciedad y el aceite impiden que el desinfectante actúe bien", "El desinfectante solo funciona sobre madera seca", "Hace que la sala huela mejor", "La ley prohíbe hacer las dos cosas a la vez"], "explanation": "Los gérmenes pueden esconderse bajo la grasa. Primero agua y jabón, y así el desinfectante puede alcanzarlos."},
+{"id": "m39-q5-4", "prompt": "Una botella tiene un rombo rojo con una llama. ¿Qué te indica?", "options": ["Que debe usarse caliente", "Que es venenoso para los peces", "Que arde con facilidad", "Que es seguro sobre la piel"], "explanation": "La llama significa inflamable, así que mantenlo lejos de velas y calefactores. El símbolo del árbol muerto y el pez es el de la vida acuática."}
+]}
+]}

@@ -1,0 +1,321 @@
+{
+  "lessons": [
+    {
+      "id": "m12-l1-girdle",
+      "title": "La ceinture scapulaire",
+      "sections": [
+        {
+          "id": "m12-l1-bones",
+          "heading": "Deux os et une omoplate flottante",
+          "paragraphs": [
+            "La **ceinture scapulaire** (ou pectorale) est formée de deux os de chaque côté : la **clavicule** et la **scapula** (omoplate). Les ceintures gauche et droite ne sont pas reliées entre elles, si bien que chaque côté bouge indépendamment.",
+            "La seule articulation osseuse entre tout le bras et le tronc est l’**articulation sterno-claviculaire**, où l’extrémité interne de la clavicule rencontre le haut du **sternum**. À l’extrémité externe, la clavicule rejoint l’**acromion** de la scapula, à l’**articulation acromio-claviculaire** (AC).",
+            "La scapula n’est pas reliée aux côtes par une articulation. Elle est maintenue en place par les muscles, c’est pourquoi elle peut glisser autant.",
+            "La clavicule est l’os le plus souvent cassé du corps, en général à la suite d’une chute sur les bras tendus ou d’un coup sur le côté de l’épaule."
+          ],
+          "picture": "Un cintre (la clavicule) accroché en haut du sternum d’un côté, avec une grande planche de surf plate (la scapula) qui pend de l’autre. La planche n’est fixée à rien : elle flotte sur le dos des côtes, retenue seulement par une foule de muscles qui tiennent des cordes.",
+          "memoryAid": {
+            "title": "Un seul boulon, une planche qui flotte",
+            "text": "L’articulation sterno-claviculaire est le seul boulon osseux entre le bras et le tronc. Tout le reste est du muscle qui maintient la planche en place."
+          },
+          "onTheCouch": "Comme ce sont les muscles qui maintiennent la scapula, une omoplate tendue ou fatiguée modifie la façon dont tout le bras bouge. Quand un client est allongé à plat ventre, vous pouvez souvent voir et sentir les bords de la scapula et sa position.",
+          "simpler": "La ceinture scapulaire est formée de la clavicule et de l’omoplate. La clavicule rejoint le sternum : c’est le seul lien osseux entre le bras et le corps. L’omoplate est tenue uniquement par des muscles."
+        },
+        {
+          "id": "m12-l1-landmarks",
+          "heading": "Repères sur l’omoplate",
+          "paragraphs": [
+            "Sur le dos de la scapula court une crête appelée l’**épine de la scapula**. Le creux au-dessus est la **fosse supra-épineuse** et le creux au-dessous est la **fosse infra-épineuse**. La face antérieure, contre les côtes, est la **fosse subscapulaire**.",
+            "L’épine se termine à l’acromion, la pointe osseuse de l’épaule. Le **processus coracoïde** est un crochet à l’avant, où s’attachent des muscles de la poitrine et du bras. La **cavité glénoïde** est la cavité peu profonde dans laquelle se loge l’**humérus**."
+          ],
+          "picture": "Un bouclier avec une épée plantée en travers. La lame de l’épée est l’épine. Au-dessus de l’épée, « supra » (au-dessus) et en dessous « infra » (au-dessous). La poignée de l’épée dépasse en haut de l’épaule : c’est l’acromion.",
+          "memoryAid": {
+            "title": "Supra dessus, infra dessous, sub devant",
+            "text": "Supra veut dire au-dessus de l’épine, infra veut dire au-dessous, sub désigne la face cachée contre les côtes. Nommez la fosse, et vous avez nommé le muscle qui s’y trouve."
+          },
+          "onTheCouch": "Repérez l’épine de la scapula sur un client allongé à plat ventre, et vous avez une carte : le muscle situé au-dessus s’installe dans la fosse supra-épineuse, celui du dessous dans la fosse infra-épineuse.",
+          "simpler": "L’omoplate a une crête (l’épine) sur le dos. Au-dessus se trouve le creux supra-épineux, en dessous le creux infra-épineux. La pointe de l’épaule est l’acromion, et la cavité est la cavité glénoïde."
+        },
+        {
+          "id": "m12-l1-movers",
+          "heading": "Les muscles qui dirigent l’omoplate",
+          "paragraphs": [
+            "Sur le dos : le **trapèze** rapproche les omoplates, relève les épaules et aide à étendre la tête. Les **rhomboïdes** (grand et petit) rapprochent aussi les omoplates, vers la colonne.",
+            "Sur le devant : le **dentelé antérieur** tire la scapula vers l’avant autour des côtes, et amène le bras du côté du corps vers l’avant. Le **petit pectoral** tire l’épaule vers l’avant et vers le bas."
+          ],
+          "picture": "Ramer dans une barque. En tirant les rames vers soi, le trapèze et les rhomboïdes rapprochent vos omoplates. En poussant les rames vers l’avant pour le coup suivant, le dentelé antérieur fait glisser vos omoplates vers l’avant autour des côtes.",
+          "memoryAid": {
+            "title": "Ramer en arrière, tendre en avant",
+            "text": "Le trapèze et les rhomboïdes ramènent en arrière (ils rapprochent les omoplates). Le dentelé antérieur tend en avant (il écarte les omoplates, autour des côtes)."
+          },
+          "movements": {
+            "everyday": "Trapèze et rhomboïdes : ouvrir un gros tiroir. Dentelé antérieur : pousser une porte ou tendre le bras vers l’avant pour prendre une tasse.",
+            "yoga": "Le dentelé antérieur plaque les omoplates contre les côtes dans la Planche. Le trapèze et les rhomboïdes les rapprochent quand vous joignez les mains dans le dos."
+          },
+          "onTheCouch": "Le trapèze et les rhomboïdes se trouvent entre les omoplates et la colonne, un endroit privilégié pour les clients qui restent voûtés à un bureau. Interrogez-les sur leur posture au travail et à l’entraînement quand cette zone est raide.",
+          "simpler": "Le trapèze et les rhomboïdes ramènent les omoplates en arrière. Le dentelé antérieur les tire vers l’avant autour des côtes. Le petit pectoral tire l’épaule vers l’avant et vers le bas."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m12-q1-1",
+          "prompt": "Quelle est la seule articulation osseuse entre le bras et le tronc ?",
+          "options": [
+            "L’articulation acromio-claviculaire",
+            "L’articulation sterno-claviculaire",
+            "L’articulation gléno-humérale",
+            "L’omoplate contre les côtes"
+          ],
+          "explanation": "L’articulation sterno-claviculaire, le seul boulon. L’articulation AC relie la clavicule à la scapula, les deux font partie de la ceinture. L’articulation gléno-humérale relie le bras à la ceinture, et non au tronc, et la scapula n’a pas d’articulation avec les côtes : ce sont les muscles qui la tiennent."
+        },
+        {
+          "id": "m12-q1-2",
+          "prompt": "Quel est l’os le plus souvent cassé du corps ?",
+          "options": [
+            "La scapula",
+            "La clavicule",
+            "L’humérus",
+            "Le scaphoïde"
+          ],
+          "explanation": "La clavicule, souvent à la suite d’une chute sur les bras tendus. Le scaphoïde est la réponse tentante, mais c’est l’os du carpe le plus souvent cassé, pas l’os le plus cassé de tout le corps. La scapula et l’humérus se cassent moins souvent."
+        },
+        {
+          "id": "m12-q1-3",
+          "prompt": "Où se trouve la fosse infra-épineuse ?",
+          "options": [
+            "Au-dessus de l’épine de la scapula",
+            "Au-dessous de l’épine de la scapula",
+            "Sur la face antérieure de la scapula",
+            "Sur l’humérus"
+          ],
+          "explanation": "Au-dessous de l’épine : infra veut dire au-dessous. Au-dessus de l’épine se trouve la fosse supra-épineuse, et la face antérieure, contre les côtes, est la fosse subscapulaire."
+        },
+        {
+          "id": "m12-q1-4",
+          "prompt": "Quel muscle fait glisser la scapula vers l’avant autour des côtes ?",
+          "options": [
+            "Le grand rhomboïde",
+            "Le trapèze",
+            "Le dentelé antérieur",
+            "Le grand dorsal"
+          ],
+          "explanation": "Le dentelé antérieur, qui tend en avant. Les rhomboïdes et le trapèze font l’inverse, en ramenant les omoplates l’une vers l’autre. Le grand dorsal déplace surtout l’humérus, pas principalement la scapula."
+        }
+      ]
+    },
+    {
+      "id": "m12-l2-shoulder-joint",
+      "title": "L’articulation de l’épaule et la coiffe des rotateurs",
+      "sections": [
+        {
+          "id": "m12-l2-joint",
+          "heading": "L’articulation la plus mobile du corps",
+          "paragraphs": [
+            "L’articulation de l’épaule proprement dite est l’**articulation gléno-humérale** : la tête arrondie de l’humérus se loge dans la cavité glénoïde de la scapula. C’est une **articulation sphéroïde**, et elle a la plus grande amplitude de mouvement de toutes les articulations du corps.",
+            "Cette liberté a un coût en stabilité. La cavité est peu profonde, légèrement approfondie par une lèvre de fibrocartilage appelée le **labrum glénoïdal**. Le principal soutien vient des muscles qui traversent l’articulation, et non de l’os ou des ligaments.",
+            "La plupart des luxations de l’épaule se produisent vers l’avant (antérieures). Deux **bourses**, les bourses sous-acromiale et sous-scapulaire, aident à éviter les frottements."
+          ],
+          "picture": "Une balle de golf posée sur un tee. Elle peut rouler dans toutes les directions, ce qui est parfait pour le mouvement, mais elle tomberait au moindre souffle. Le labrum est un petit anneau en caoutchouc autour du tee, et la coiffe des rotateurs est une main qui entoure la balle pour la maintenir en place.",
+          "memoryAid": {
+            "title": "Balle de golf sur un tee",
+            "text": "Grosse balle, petit tee : beaucoup de mouvement, peu de stabilité. Ce sont les muscles, et non l’os, qui la maintiennent."
+          },
+          "onTheCouch": "Comme ce sont les muscles qui maintiennent l’épaule, ils travaillent fort pendant le lancer, la natation et les sports de raquette. Un client qui a déjà fait une luxation de l’épaule a besoin de soins supplémentaires pour les mouvements en fin d’amplitude.",
+          "simpler": "L’épaule est une articulation sphéroïde avec une cavité très peu profonde. Elle bouge plus qu’aucune autre articulation, mais elle est donc moins stable. Ce sont surtout les muscles qui la maintiennent."
+        },
+        {
+          "id": "m12-l2-cuff",
+          "heading": "La coiffe des rotateurs : quatre muscles qui entourent la balle",
+          "paragraphs": [
+            "La **coiffe des rotateurs** est un anneau de quatre muscles dont les tendons relient la scapula à l’humérus et maintiennent la tête de l’humérus dans sa cavité.",
+            "Le **supra-épineux** (dans la fosse supra-épineuse, au-dessus de l’épine) abduit le bras. L’**infra-épineux** (au-dessous de l’épine) fait la rotation latérale du bras. Le **petit rond** fait la rotation latérale et l’extension du bras. Le **sous-scapulaire** (sur le devant de la scapula) fait la rotation médiale du bras.",
+            "Les gros muscles font le gros du travail : le **deltoïde** est le principal abducteur du bras, et le **grand pectoral** et le **grand dorsal** déplacent aussi l’humérus."
+          ],
+          "picture": "Quatre amis assis autour de la balle de l’épaule pour un pique-nique, chacun la tenant pour qu’elle ne puisse pas rouler. Trois sont assis derrière (supra-épineux, infra-épineux, petit rond) et un est assis devant (sous-scapulaire).",
+          "memoryAid": {
+            "title": "La coiffe SIPS sur l’épaule",
+            "text": "Supra-épineux, Infra-épineux, Petit rond, Sous-scapulaire. Le dernier, le sous-scapulaire, est devant et tourne le bras vers l’intérieur. Les deux de derrière (infra-épineux et petit rond) le tournent vers l’extérieur."
+          },
+          "movements": {
+            "everyday": "Lancer, se peigner l’arrière des cheveux et rentrer sa chemise derrière soi.",
+            "yoga": "Stabiliser la balle dans la cavité dans le Chien tête en bas et la Planche latérale. L’infra-épineux et le petit rond font tourner les bras vers l’extérieur dans la Posture de la montagne, paumes vers l’avant."
+          },
+          "onTheCouch": "Vous pouvez atteindre l’infra-épineux et le petit rond sous l’épine de la scapula sur un client à plat ventre. Le supra-épineux se trouve au-dessus de l’épine, sous le trapèze, et le sous-scapulaire est caché sur la face avant de la scapula, contre les côtes.",
+          "simpler": "Quatre muscles, la coiffe des rotateurs, maintiennent la balle de l’épaule dans sa cavité. Le supra-épineux lève le bras sur le côté, l’infra-épineux et le petit rond le tournent vers l’extérieur, et le sous-scapulaire le tourne vers l’intérieur."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m12-q2-1",
+          "prompt": "Qu’est-ce qui stabilise principalement l’articulation de l’épaule ?",
+          "options": [
+            "Une cavité osseuse profonde",
+            "Les muscles qui la traversent, dont la coiffe des rotateurs",
+            "La clavicule",
+            "Les côtes"
+          ],
+          "explanation": "Les muscles qui la traversent : la main qui entoure la balle de golf. La cavité est peu profonde, et c’est tout le problème. La clavicule et les côtes ne maintiennent pas l’humérus en place."
+        },
+        {
+          "id": "m12-q2-2",
+          "prompt": "Quels sont les quatre muscles de la coiffe des rotateurs ?",
+          "options": [
+            "Supra-épineux, infra-épineux, petit rond, sous-scapulaire",
+            "Deltoïde, trapèze, rhomboïdes, grand rond",
+            "Biceps, triceps, brachial, deltoïde",
+            "Supra-épineux, infra-épineux, grand rond, dentelé antérieur"
+          ],
+          "explanation": "SIPS : supra-épineux, infra-épineux, petit rond, sous-scapulaire. La réponse piège remplace le sous-scapulaire par le dentelé antérieur, qui déplace la scapula et ne fait pas partie de la coiffe, qui déplace la scapula. Les autres sont de gros moteurs, pas la coiffe."
+        },
+        {
+          "id": "m12-q2-3",
+          "prompt": "Quel muscle de la coiffe des rotateurs tourne le bras vers l’intérieur (rotation médiale) ?",
+          "options": [
+            "L’infra-épineux",
+            "Le petit rond",
+            "Le sous-scapulaire",
+            "Le supra-épineux"
+          ],
+          "explanation": "Le sous-scapulaire, celui du devant. L’infra-épineux et le petit rond tournent le bras vers l’extérieur, l’inverse, et le supra-épineux abduit."
+        },
+        {
+          "id": "m12-q2-4",
+          "prompt": "Dans quel sens se produisent la plupart des luxations de l’épaule ?",
+          "options": [
+            "Vers le haut",
+            "Vers l’avant (antérieures)",
+            "Vers l’arrière",
+            "Elles ne se luxent jamais"
+          ],
+          "explanation": "Vers l’avant (antérieures), dans la plupart des cas (environ 90 à 97 %, d’après StatPearls). Le haut et l’arrière ne sont pas la direction habituelle, et « jamais » est faux : la grande amplitude de l’épaule est justement ce qui la rend moins stable."
+        },
+        {
+          "id": "m12-q2-5",
+          "prompt": "Quel est le principal abducteur du bras ?",
+          "options": [
+            "Le deltoïde",
+            "Le sous-scapulaire",
+            "Le grand dorsal",
+            "Les rhomboïdes"
+          ],
+          "explanation": "Le deltoïde, avec l’aide du supra-épineux. Le sous-scapulaire fait la rotation médiale, le grand dorsal ramène le bras en arrière, et les rhomboïdes déplacent la scapula."
+        }
+      ]
+    },
+    {
+      "id": "m12-l3-elbow-hand",
+      "title": "Coude, avant-bras, poignet et main",
+      "sections": [
+        {
+          "id": "m12-l3-elbow",
+          "heading": "Le coude : une charnière avec une torsion",
+          "paragraphs": [
+            "L’avant-bras compte deux os : le radius du côté du pouce (latéral) et l’ulna du côté de l’auriculaire (médial). L’**olécrane** de l’ulna est la pointe osseuse de votre coude.",
+            "L’articulation du coude est une articulation en charnière entre l’humérus et l’ulna : elle ne fait que plier et redresser. Elle est soutenue par le **ligament collatéral ulnaire** à l’intérieur et le **ligament collatéral radial** à l’extérieur.",
+            "Juste en dessous, le **ligament annulaire** entoure la tête du radius. Cette **articulation radio-ulnaire** proximale est une articulation en pivot qui permet au radius de rouler sur l’ulna, en tournant la paume vers le haut (supination) ou vers le bas (**pronation**)."
+          ],
+          "picture": "Tenir un bol de soupe. Paume vers le haut pour porter la soupe : c’est la supination. Retournez la paume vers le bas et vous avez versé la soupe par terre : la pronation. Le radius est l’os qui roule pour le faire, du côté du pouce.",
+          "memoryAid": {
+            "title": "Le radius roule, la soupe monte",
+            "text": "Le radius du côté du pouce roule autour de l’ulna. Supination : paume vers le haut pour tenir la soupe. Pronation : paume vers le bas, soupe renversée."
+          },
+          "onTheCouch": "Sentez l’olécrane à l’arrière d’un coude plié, et les deux bosses osseuses de part et d’autre sur l’humérus, les épicondyles médial et latéral. Ce sont vos repères pour les muscles de l’avant-bras.",
+          "simpler": "L’avant-bras compte le radius (côté du pouce) et l’ulna (côté de l’auriculaire). Le coude est une charnière. Une articulation séparée permet au radius de rouler pour tourner la paume vers le haut (supination) ou vers le bas (pronation)."
+        },
+        {
+          "id": "m12-l3-movers",
+          "heading": "Qui plie et redresse le coude",
+          "paragraphs": [
+            "Fléchisseurs du coude : le biceps brachial, le **brachial** et le **brachio-radial**. Le biceps traverse aussi l’épaule, et il aide à tourner la paume vers le haut (supination).",
+            "Extenseurs du coude : le triceps brachial et le petit **anconé**.",
+            "Dans l’avant-bras, les muscles superficiels de la face antérieure, qui fléchissent le poignet et les doigts, partent de l’**épicondyle médial**. Les muscles superficiels de la face postérieure, qui redressent le poignet et les doigts, partent de l’**épicondyle latéral**."
+          ],
+          "picture": "Soulever un verre de bière jusqu’à sa bouche. Le biceps plie le coude et redresse le verre, prêt à boire. Poussez le verre à travers le comptoir, et le triceps redresse le bras.",
+          "memoryAid": {
+            "title": "Les fléchisseurs vont vers l’intérieur, les extenseurs vers l’extérieur",
+            "text": "Les fléchisseurs du poignet partent de l’épicondyle médial (à l’intérieur). Les extenseurs du poignet partent de l’épicondyle latéral (à l’extérieur). Le « coude du golfeur » fait mal sur la bosse intérieure (fléchisseurs), le « coude du tennisman » sur la bosse extérieure (extenseurs)."
+          },
+          "movements": {
+            "everyday": "Plier : soulever une tasse. Redresser : pousser un chariot. Muscles du poignet : taper au clavier, serrer et ouvrir des bocaux.",
+            "yoga": "Le triceps redresse les coudes dans le Chien tête en bas. Les fléchisseurs du poignet s’allongent quand votre poids repose sur les mains à plat dans la Planche."
+          },
+          "onTheCouch": "Les joueurs de raquette et les grimpeurs sollicitent beaucoup les muscles du poignet et des doigts. Remonter ces muscles jusqu’à leurs points de départ communs sur les épicondyles vous aide à comprendre où les clients sentent de la raideur autour du coude.",
+          "simpler": "Le biceps, le brachial et le brachio-radial plient le coude. Le triceps le redresse. Les muscles de l’avant-bras qui plient le poignet partent de la bosse intérieure du coude, ceux qui le redressent partent de la bosse extérieure."
+        },
+        {
+          "id": "m12-l3-hand",
+          "heading": "Poignet et main : 27 os",
+          "paragraphs": [
+            "Chaque membre supérieur compte 30 os : l’humérus, le radius et l’ulna, puis 8 **carpiens** dans le poignet, 5 **métacarpiens** dans la paume et 14 **phalanges** dans les doigts et le pouce.",
+            "Le **scaphoïde** est l’os du carpe le plus souvent cassé, souvent à la suite d’une chute sur la main.",
+            "Les os du carpe forment les parois et le plancher du **canal carpien**, et une bande appelée le **rétinaculum des fléchisseurs** en forme le toit. Neuf tendons et un nerf important le traversent."
+          ],
+          "picture": "Un tunnel construit sous un pont. Les os du carpe sont les briques des parois et du plancher, le rétinaculum des fléchisseurs est la route qui traverse le haut, et neuf « trains » de tendons et un « câble » nerveux passent en dessous.",
+          "memoryAid": {
+            "title": "Si Le Temps Permet, Hugo Court Très Tôt",
+            "text": "Les 8 carpiens dans l’ordre : Scaphoïde, Lunatum, Triquétrum, Pisiforme, Hamatum, Capitatum, Trapézoïde, Trapèze. Suivez-les sur votre poignet, paume vers le haut : commencez sous le pouce sur la rangée la plus proche du bras, traversez jusqu’au petit doigt, descendez sur la rangée plus proche des doigts, puis revenez vers le pouce. Dites la phrase en le faisant."
+          },
+          "onTheCouch": "Vos mains sont vos outils, donc cette leçon vous concerne aussi. Prendre soin de vos poignets, avec une bonne technique et en utilisant l’avant-bras et le poids du corps plutôt que le seul pouce, aide à protéger votre propre canal carpien.",
+          "simpler": "Le poignet compte 8 petits os du carpe, la paume 5 métacarpiens, et les doigts et le pouce 14 phalanges. Le canal carpien est un passage au niveau du poignet que traversent des tendons et un nerf."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m12-q3-1",
+          "prompt": "Quel os de l’avant-bras se trouve du côté du pouce ?",
+          "options": [
+            "L’ulna",
+            "Le radius",
+            "L’humérus",
+            "Le scaphoïde"
+          ],
+          "explanation": "Le radius, l’os qui roule. L’ulna est du côté de l’auriculaire, l’humérus est l’os du bras, et le scaphoïde est un os du carpe du poignet."
+        },
+        {
+          "id": "m12-q3-2",
+          "prompt": "Tourner la paume vers le haut s’appelle…",
+          "options": [
+            "La pronation",
+            "La supination",
+            "La flexion",
+            "L’abduction"
+          ],
+          "explanation": "La supination : paume vers le haut pour tenir la soupe. La pronation est paume vers le bas, l’inverse. La flexion et l’abduction sont d’autres mouvements du module 3, pas la rotation de l’avant-bras."
+        },
+        {
+          "id": "m12-q3-3",
+          "prompt": "Quel muscle redresse (étend) le coude ?",
+          "options": [
+            "Le biceps brachial",
+            "Le brachial",
+            "Le triceps brachial",
+            "Le brachio-radial"
+          ],
+          "explanation": "Le triceps brachial, qui repousse le verre. Le biceps, le brachial et le brachio-radial sont tous des fléchisseurs du coude : ils le plient."
+        },
+        {
+          "id": "m12-q3-4",
+          "prompt": "Où partent les extenseurs superficiels du poignet ?",
+          "options": [
+            "L’épicondyle médial",
+            "L’épicondyle latéral",
+            "L’olécrane",
+            "L’acromion"
+          ],
+          "explanation": "L’épicondyle latéral : les extenseurs vont vers l’extérieur. L’épicondyle médial est le point de départ des fléchisseurs, la confusion tentante. L’olécrane est la pointe du coude et l’acromion la pointe de l’épaule."
+        },
+        {
+          "id": "m12-q3-5",
+          "prompt": "Combien d’os du carpe y a-t-il dans chaque poignet ?",
+          "options": [
+            "5",
+            "8",
+            "14",
+            "27"
+          ],
+          "explanation": "Huit, un pour chaque mot de Si Le Temps Permet, Hugo Court Très Tôt. 5 est le nombre de métacarpiens, 14 celui des phalanges, et 27 est le total pour le poignet et la main réunis."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,269 @@
+{
+  "lessons": [
+    {
+      "id": "m20-l1-goals",
+      "title": "Ziele gemeinsam mit der Klientin setzen",
+      "sections": [
+        {
+          "id": "m20-l1-why-goals",
+          "heading": "Warum Ziele an erster Stelle stehen",
+          "paragraphs": [
+            "Ein **Behandlungsplan** beginnt mit einem Ziel. Zielsetzung richtet die Behandlung auf ein bestimmtes Ergebnis aus, und das kann zu besserer Erholung und zufriedeneren Klientinnen führen.",
+            "Zielsetzung ist eine Abstimmung zwischen dir und der Klientin (und manchmal ihrer Familie oder ihrem Trainer). Du entscheidest das nicht für sie.",
+            "Deine Einschätzung aus Modul 18 fließt direkt hier hinein: Die Schilderung der Klientin und deine Befunde zeigen dir, was realistisch ist."
+          ],
+          "picture": "Ein Navigationsgerät. Bevor es eine Route planen kann, musst du ein Ziel eingeben. Kein Ziel, keine Route.",
+          "memoryAid": {
+            "title": "Ziel vor Route",
+            "text": "Kläre mit der Klientin zuerst, wohin es gehen soll (das Ziel), bevor du planst, wie ihr dorthin kommt (die Behandlung)."
+          },
+          "onTheCouch": "Frag: „Was möchtest du künftig tun können, was dir jetzt nicht möglich ist?“ Ein Fußballer sagt vielleicht: „90 Minuten spielen, ohne dass sich mein Beinbeuger verspannt.“ Das ist sein Ziel.",
+          "simpler": "Vereinbare mit der Klientin ein Ziel, bevor du die Behandlung planst. Ziele werden gemeinsam festgelegt, nicht der Klientin vorgesetzt."
+        },
+        {
+          "id": "m20-l1-smart",
+          "heading": "Ziele nach SMART formulieren",
+          "paragraphs": [
+            "Eine beliebte Art, Ziele zu formulieren, ist **SMART**: spezifisch (Specific), messbar (Measurable), erreichbar (Achievable), relevant (Relevant) und terminiert (Time-bound).",
+            "Eine praktische Methode baut ein Ziel aus bis zu vier Teilen auf: der Aktivität, der nötigen Unterstützung, einem Maß für die Leistung und der Zeit, die es braucht.",
+            "„Sich besser fühlen“ ist ein Wunsch. „5 km ohne Wadenschmerzen innerhalb von 6 Wochen laufen“ ist ein SMART-Ziel."
+          ],
+          "picture": "Eine Dartscheibe mit einem Pfeil, der „5 km schmerzfrei in 6 Wochen laufen“ ins Schwarze trifft, während „sich besser fühlen“ die Scheibe völlig verfehlt hat.",
+          "memoryAid": {
+            "title": "SMART trifft die Mitte",
+            "text": "Spezifisch, messbar, erreichbar, relevant, terminiert. Wenn du nicht erkennen kannst, wann du es erreicht hast, ist es nicht SMART."
+          },
+          "onTheCouch": "Schreibe das SMART-Ziel in den Planteil deiner SOAP-Notizen und prüfe bei jeder Sitzung den Fortschritt daran.",
+          "simpler": "SMART-Ziele sind spezifisch, messbar, erreichbar, relevant und terminiert, zum Beispiel „5 km ohne Wadenschmerzen innerhalb von 6 Wochen laufen“."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m20-q1-1",
+          "prompt": "Wofür steht das M in SMART?",
+          "options": [
+            "Massage",
+            "Messbar",
+            "Muskel",
+            "Motivierend"
+          ],
+          "answer": 1,
+          "explanation": "Messbar: Du erkennst, wann du es erreicht hast. Motivierend klingt plausibel, steht aber nicht in SMART, und Massage und Muskel sind nur Themenwörter."
+        },
+        {
+          "id": "m20-q1-2",
+          "prompt": "Welches ist ein SMART-Ziel?",
+          "options": [
+            "Sich besser fühlen",
+            "Bald fitter werden",
+            "5 km ohne Wadenschmerzen innerhalb von 6 Wochen laufen",
+            "Viele Massagen bekommen"
+          ],
+          "answer": 2,
+          "explanation": "Es ist spezifisch, messbar und hat eine Zeitgrenze. „Sich besser fühlen“ und „bald fitter werden“ lassen sich nicht messen, und „viele Massagen bekommen“ ist eine Behandlung, kein Ergebnis."
+        },
+        {
+          "id": "m20-q1-3",
+          "prompt": "Wer legt die Ziele in der Behandlungsplanung fest?",
+          "options": [
+            "Die Therapeutin oder der Therapeut allein",
+            "Die Klientin und die Therapeutin oder der Therapeut gemeinsam",
+            "Der Trainer der Klientin allein",
+            "Niemand: Ziele sind nicht nötig"
+          ],
+          "answer": 1,
+          "explanation": "Zielsetzung ist eine Abstimmung zwischen Therapeutin oder Therapeut und Klientin, manchmal auch mit Familie oder Trainer. Allein zu entscheiden, in welche Richtung auch immer, übergeht die Sicht der anderen Person, und Ziele sind durchaus wichtig."
+        },
+        {
+          "id": "m20-q1-4",
+          "prompt": "Wo passt das Ziel der Klientin in den SOAP-Notizen am besten?",
+          "options": [
+            "Nur beim Subjektiven",
+            "Beim Objektiven",
+            "Beim Plan",
+            "Es sollte nicht aufgeschrieben werden"
+          ],
+          "answer": 2,
+          "explanation": "Der Plan legt fest, was als Nächstes geschieht und worauf ihr hinarbeitet. Das Ziel kann aus dem stammen, was die Klientin sagt (subjektiv), gehört aber in den Plan. Das Objektive ist für deine Befunde."
+        }
+      ]
+    },
+    {
+      "id": "m20-l2-timing",
+      "title": "Zeitpunkt: vor dem Wettkampf, danach und dazwischen",
+      "sections": [
+        {
+          "id": "m20-l2-pre",
+          "heading": "Vor dem Wettkampf",
+          "paragraphs": [
+            "Die Forschung zur Sportmassage wird meist nach dem Zeitpunkt geordnet: vor einem Wettkampf, während der Leistung, danach zur Erholung und bei der Rehabilitation von Verletzungen.",
+            "Eine Übersicht von Mine und Kolleginnen und Kollegen aus dem Jahr 2018 fand keine Belege, dass Massage vor der Belastung die **maximale Kraft**, die Sprint- oder die Sprungleistung bei jungen, gesunden Menschen verbessert.",
+            "Längere Massage vor dem Wettkampf (mehr als etwa 9 Minuten) führte tendenziell zu schlechteren Ergebnissen bei Kraft, Sprint und Sprung. Massage vor dem Wettkampf sollte also kurz sein und nicht darauf vertrauen, die Leistung zu steigern."
+          ],
+          "picture": "Eine Sprinterin an der Startlinie, halb eingeschlafen nach einer langen, langsamen, entspannenden Massage auf der Liege, während die anderen schon auf der Bahn sind.",
+          "memoryAid": {
+            "title": "Vor dem Rennen: kurz und flott",
+            "text": "Vor dem Wettkampf: kurz halten. Lange Massagen vor Sprint oder Sprung machten die Leistung tendenziell schlechter."
+          },
+          "onTheCouch": "Bei einem Wettkampf sollte eine Massage vor dem Start kurz und zügig sein, nie eine lange, tiefe, entspannende Sitzung. Probiere kurz vor dem Wettkampf keine neuen Techniken an einer Athletin aus.",
+          "simpler": "Massage vor einem Wettkampf scheint Kraft, Sprint und Sprung nicht zu verbessern, und lange Massagen können sie verschlechtern. Halte die Massage vor dem Wettkampf kurz."
+        },
+        {
+          "id": "m20-l2-post",
+          "heading": "Nach dem Wettkampf und dazwischen",
+          "paragraphs": [
+            "Nach hartem Training ist Massage am besten belegt: weniger Muskelkater (Guo, Modul 17).",
+            "Eine Übersicht von Dakić und Kolleginnen und Kollegen aus dem Jahr 2023 kam zu dem Schluss, dass der direkte Einsatz von Massage zur Leistungssteigerung fragwürdig ist. Sie kann indirekter helfen, indem sie Athletinnen und Athleten erholen, entspannen und konzentriert bleiben lässt.",
+            "Eine ältere Übersicht von Brummitt ergab, dass die Belege für Sportmassage dünn sind. Pläne sollten sich deshalb an dem orientieren, was die Klientin braucht und wie sie reagiert, nicht an großen Versprechen."
+          ],
+          "picture": "Eine Läuferin überquert die Ziellinie und setzt sich direkt in einen bequemen Sessel. Ein Schild sagt: „Erholungszone: hier glänzt die Massage“.",
+          "memoryAid": {
+            "title": "Nach dem Rennen hat Massage ihren Platz",
+            "text": "Die besten Belege gibt es für Muskelkater nach hartem Training. Massage hilft Athletinnen und Athleten eher beim Erholen und Entspannen als beim Steigern der Leistung."
+          },
+          "onTheCouch": "Plane bei einer regelmäßigen Klientin mit wöchentlichem Training Erholungssitzungen nach den härtesten Tagen. Frag, wie sie sich danach gefühlt hat, und passe das beim nächsten Mal an.",
+          "simpler": "Massage ist nach hartem Training am nützlichsten, bei Muskelkater und zur Entspannung. Sie verbessert die Leistung selbst kaum direkt."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m20-q2-1",
+          "prompt": "Was fand die Mine-Übersicht zur Massage vor der Belastung bei jungen, gesunden Menschen?",
+          "options": [
+            "Sie verbessert die Sprintgeschwindigkeit stark",
+            "Keine Belege, dass sie Kraft, Sprint oder Sprung verbessert",
+            "Sie verdoppelt die Sprunghöhe",
+            "Sie verhindert alle Verletzungen"
+          ],
+          "answer": 1,
+          "explanation": "Keine Belege für eine Verbesserung, und längere Massagen führten tendenziell zu schlechteren Ergebnissen. Die anderen Antworten sind hoffnungsvolle Behauptungen, die die Übersicht nicht stützte."
+        },
+        {
+          "id": "m20-q2-2",
+          "prompt": "Was geschah tendenziell bei Massage vor dem Wettkampf, wenn sie länger als etwa 9 Minuten dauerte?",
+          "options": [
+            "Bessere Ergebnisse",
+            "Schlechtere Ergebnisse bei Kraft, Sprint und Sprung",
+            "Keine Veränderung",
+            "Weniger Verletzungen"
+          ],
+          "answer": 1,
+          "explanation": "Längere Massage vor dem Wettkampf hatte tendenziell negative Auswirkungen. Daher gilt: vor dem Rennen kurz und flott. Die Übersicht fand weder bessere Ergebnisse noch weniger Verletzungen."
+        },
+        {
+          "id": "m20-q2-3",
+          "prompt": "Wie hilft Massage laut Dakić und Kolleginnen und Kollegen Athletinnen und Athleten am meisten?",
+          "options": [
+            "Sie steigert die Leistung direkt",
+            "Indirekt, indem sie Erholung, Entspannung und Konzentration unterstützt",
+            "Sie baut Muskeln auf",
+            "Sie ersetzt das Training"
+          ],
+          "answer": 1,
+          "explanation": "Indirekt: Erholung, Entspannung und Konzentration. Eine direkte Leistungssteigerung wurde als fragwürdig eingestuft, und Massage baut keine Muskeln auf und ersetzt das Training nicht."
+        },
+        {
+          "id": "m20-q2-4",
+          "prompt": "Eine Sprinterin bittet um eine 30-minütige tiefe Massage direkt vor dem Rennen. Was passt am besten zu den Belegen?",
+          "options": [
+            "Machen: länger ist besser",
+            "Eine kurze, zügige Sitzung vorschlagen und längere Arbeit auf danach verschieben",
+            "Tiefe Friktion an den Beinbeugern anwenden",
+            "Jede Massage verweigern"
+          ],
+          "answer": 1,
+          "explanation": "Vorher kurz und flott, längere Arbeit danach. Lange Massage vor dem Wettkampf verschlechterte tendenziell die Sprintergebnisse, tiefe Friktion kurz vor einem Rennen ist nicht sinnvoll, und eine kurze Sitzung ist in Ordnung."
+        }
+      ]
+    },
+    {
+      "id": "m20-l3-putting-together",
+      "title": "Behandlung an die Heilungsphase anpassen",
+      "sections": [
+        {
+          "id": "m20-l3-stage",
+          "heading": "Die Heilungsphase entscheiden lassen",
+          "paragraphs": [
+            "Die Heilungsphasen aus Modul 16 sind dein bester Wegweiser dafür, was zu tun ist.",
+            "In den ersten Tagen (Blutung und **Entzündung**, mit Höhepunkt nach 1 bis 3 Tagen) folge **PEACE**: Schütze den Bereich und vermeide tiefe Arbeit daran. Andere Bereiche kannst du weiterhin behandeln.",
+            "Während der **Proliferation** (etwa 24 bis 48 Stunden bis zu 2 bis 3 Wochen) wird neues Gewebe gebildet. Es ist noch das schwächere Kollagen Typ III, also arbeite sanft um den Bereich herum. Ein paar Tage nach der Verletzung beginnst du sanft mit **LOVE**: schmerzfreie Bewegung und Übung.",
+            "Der **Umbau** (Remodelling) dauert danach lange. Jetzt ist das Gewebe bereit für festere Handarbeit, während Belastung und Übung aus LOVE weiterlaufen."
+          ],
+          "picture": "Eine Baustelle. In den ersten Tagen hängt ein „Betreten verboten“-Schild um den nassen Beton. Später arbeiten die Bauarbeiter, und du kannst vorsichtig helfen. Monate danach sind die Maler da, und du kannst richtig anpacken.",
+          "memoryAid": {
+            "title": "Nasser Beton, Finger weg",
+            "text": "Erste Tage: PEACE. Nach ein paar Tagen: sanft mit LOVE beginnen. Wochen bis Monate: festere Handarbeit."
+          },
+          "onTheCouch": "Frag immer, wann die Verletzung passiert ist. Eine Beinbeugerzerrung von gestern heißt: keine tiefe Arbeit daran. Eine von vor drei Monaten, jetzt im Umbau, kann zusammen mit dem Krafttraining fester behandelt werden.",
+          "simpler": "Nutze die Heilungsphase zur Wahl der Behandlung. Frische Verletzungen: schützen und keine tiefe Arbeit. Nach ein paar Tagen: sanfte Bewegung beginnen. Ältere Verletzungen im Umbau: festere Handarbeit zusammen mit Übung."
+        },
+        {
+          "id": "m20-l3-review",
+          "heading": "Behandeln, überprüfen, anpassen",
+          "paragraphs": [
+            "Ein Plan ist nie festgelegt. Prüfe bei jeder Sitzung den Fortschritt am SMART-Ziel und beurteile die Lage neu.",
+            "Wenn es besser wird, mach weiter und steigere. Wenn nicht, ändere den Plan oder verweise.",
+            "Diese Schleife aus Einschätzen, Planen, Behandeln und Überprüfen macht aus einer Massage eine Behandlung."
+          ],
+          "picture": "Ein Navigationsgerät berechnet neu: „Sie haben die geplante Route verlassen. Route wird neu berechnet.“ Das Ziel bleibt gleich, aber die Route ändert sich.",
+          "memoryAid": {
+            "title": "Neu berechnen",
+            "text": "Einschätzen, planen, behandeln, überprüfen. Bist du von der Route abgekommen, berechne neu: den Plan ändern oder verweisen, aber das Ziel behalten."
+          },
+          "onTheCouch": "Wenn die Wadenschmerzen einer Klientin nach ein paar Sitzungen nicht besser geworden sind, wiederhole nicht einfach dieselbe Massage. Beurteile neu, denk an Belastung und Warnzeichen, und verweise bei Bedarf an eine Physiotherapeutin oder einen Hausarzt.",
+          "simpler": "Prüfe den Fortschritt bei jeder Sitzung. Wenn es funktioniert, mach weiter. Wenn nicht, ändere den Plan oder verweise."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m20-q3-1",
+          "prompt": "Eine Klientin hat sich gestern die Wade gezerrt. Was passt am besten?",
+          "options": [
+            "Tiefe Arbeit direkt auf die Zerrung",
+            "PEACE, keine tiefe Arbeit an dem Bereich, du kannst an anderen Stellen arbeiten",
+            "Tapotement an der Wade",
+            "Sie soll mit einem Sprint die Sache abschütteln"
+          ],
+          "answer": 1,
+          "explanation": "Nasser Beton, Finger weg: Eine Verletzung von gestern muss geschützt werden. Tiefe Arbeit und Tapotement darauf widersprechen PEACE, und ein Sprint würde sie viel zu früh belasten."
+        },
+        {
+          "id": "m20-q3-2",
+          "prompt": "Wann ist Gewebe bereit für festere Handarbeit zusammen mit Übung?",
+          "options": [
+            "In der ersten Stunde",
+            "Am Höhepunkt der Entzündung",
+            "Während des Umbaus, Wochen bis Monate später",
+            "Nie"
+          ],
+          "answer": 2,
+          "explanation": "Der Umbau ist, wenn die Maler da sind. Die erste Stunde und der Entzündungshöhepunkt nach 1 bis 3 Tagen gehören zur PEACE-Phase, und „nie“ übersieht, dass alte Verletzungen von Arbeit profitieren."
+        },
+        {
+          "id": "m20-q3-3",
+          "prompt": "Nach mehreren Sitzungen verbessert sich eine Klientin nicht. Was tust du?",
+          "options": [
+            "Genau dieselbe Massage wiederholen",
+            "Neu beurteilen, den Plan ändern oder verweisen",
+            "Fester drücken",
+            "Die Klientin ohne Erklärung nicht mehr behandeln"
+          ],
+          "answer": 1,
+          "explanation": "Neu berechnen: neu beurteilen, dann den Plan ändern oder verweisen. Wiederholen oder fester drücken ignoriert das Warnsignal, und die Klientin ohne Erklärung fallen zu lassen, lässt sie ohne Hilfe zurück."
+        },
+        {
+          "id": "m20-q3-4",
+          "prompt": "Was ist die richtige Reihenfolge der Behandlungsschleife?",
+          "options": [
+            "Behandeln, einschätzen, planen, überprüfen",
+            "Einschätzen, planen, behandeln, überprüfen",
+            "Planen, behandeln, einschätzen, überprüfen",
+            "Überprüfen, behandeln, planen, einschätzen"
+          ],
+          "answer": 1,
+          "explanation": "Einschätzen, planen, behandeln, überprüfen. Vor dem Einschätzen zu behandeln ist die verlockende Abkürzung, aber du brauchst die Hinweise, bevor du die Route wählst."
+        }
+      ]
+    }
+  ]
+}

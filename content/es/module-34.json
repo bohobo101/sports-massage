@@ -1,0 +1,165 @@
+{"lessons": [
+{"id": "m34-l1-ligaments", "title": "Los cuatro ligamentos de la rodilla: LCA, LCP, LCM y LCL",
+"sections": [
+{"id": "m34-l1-cruciate", "heading": "Los cruzados: la X dentro de la rodilla",
+"paragraphs": [
+"Dos ligamentos se cruzan formando una X dentro de la rodilla. El **ligamento cruzado anterior** (LCA) impide que la tibia se deslice hacia delante bajo el muslo y controla los giros. El **ligamento cruzado posterior** (LCP) impide que la tibia se deslice hacia atrás. El LCP es más fuerte y se lesiona mucho menos.",
+"La mayoría de las lesiones del LCA ocurren sin que nadie toque a la persona. Pivota, cambia de dirección o aterriza de un salto con la pierna casi recta. Puede haber un chasquido, hinchazón en menos de un día y una rodilla que falla.",
+"Las lesiones del LCP suelen requerir una fuerza potente, como una rodilla flexionada que golpea el salpicadero de un coche o una caída sobre la rodilla flexionada. Con la rodilla flexionada, puede parecer que la tibia se ha hundido hacia atrás."
+],
+"picture": "Dos cinturones de seguridad cruzados dentro de la rodilla. El de delante impide que salgas disparado hacia delante y el de atrás impide que te deslices hacia atrás.",
+"memoryAid": {"title": "LCA aterriza, LCP salpicadero", "text": "Aterrizar y girar para el LCA. Un golpe en la tibia con la rodilla doblada para el LCP."},
+"onTheCouch": "Un chasquido, hinchazón rápida y una rodilla que falla significan derivar antes de cualquier masaje. Tras un diagnóstico o una cirugía, sigue el plan del fisioterapeuta y ayuda con la tensión del muslo y la pantorrilla solo cuando te dé el visto bueno.",
+"simpler": "Dos ligamentos se cruzan dentro de la rodilla. El de delante suele romperse con un giro o un aterrizaje. El de atrás necesita un gran golpe. Una rodilla hinchada que falla debe revisarse."},
+{"id": "m34-l1-collateral", "heading": "Los colaterales: las correas de los lados",
+"paragraphs": [
+"El **ligamento colateral medial** (LCM) está en la cara interna, del fémur a la tibia. El **ligamento colateral lateral** (LCL) está en la cara externa, del fémur al peroné. Impiden que la rodilla se doble hacia los lados.",
+"El LCM se lesiona más a menudo, porque la cara externa de la rodilla está más expuesta a un golpe, y ese golpe abre la cara interna. El punto sensible te dice qué correa es.",
+"En el **grado 1** está ligeramente estirado y la rodilla sigue estable. El **grado 2** es una rotura parcial y el ligamento queda flojo. El **grado 3** es una rotura completa y la rodilla queda inestable."
+],
+"picture": "Las correas laterales de una mochila. Empuja desde un lado y la correa del otro lado soporta la tensión.",
+"memoryAid": {"title": "Estirado, flojo, roto", "text": "Los grados 1, 2 y 3 en tres palabras."},
+"onTheCouch": "No trabajes directamente sobre un ligamento recién lesionado. Cuando esté curando y se haya valorado, relaja los aductores y el cuádriceps alrededor de una lesión del LCM, o la banda iliotibial y los isquiotibiales alrededor del LCL.",
+"simpler": "Las correas laterales de la rodilla impiden que se doble hacia los lados. Un golpe por fuera estira la correa de dentro. Se gradúa del 1 al 3."}
+],
+"questions": [
+{"id": "m34-q1-1", "prompt": "¿Qué ligamento impide que la tibia se deslice hacia delante bajo el muslo?", "options": ["Ligamento cruzado posterior", "Ligamento cruzado anterior", "Ligamento colateral medial", "Ligamento colateral lateral"], "explanation": "El LCA frena el deslizamiento de la tibia hacia delante. El LCP impide que se deslice hacia atrás, y los colaterales controlan el movimiento de lado a lado."},
+{"id": "m34-q1-2", "prompt": "En un accidente de coche, una rodilla golpea el salpicadero. ¿Qué ligamento corre más riesgo?", "options": ["Ligamento cruzado anterior", "Ligamento colateral lateral", "Ligamento colateral medial", "Ligamento cruzado posterior"], "explanation": "El golpe empuja la tibia hacia atrás con la rodilla flexionada, y el LCP es el ligamento que lo resiste."},
+{"id": "m34-q1-3", "prompt": "¿Por qué el LCM se lesiona más a menudo que el LCL?", "options": ["Los golpes suelen caer en la cara externa y abren la cara interna", "Es el único ligamento de la rodilla", "Está dentro de la articulación", "Se inserta en la rótula"], "explanation": "Un golpe en la cara externa de la rodilla la empuja hacia dentro, lo que estira la correa interna, el LCM."},
+{"id": "m34-q1-4", "prompt": "¿Qué describe un esguince de ligamento colateral de grado 3?", "options": ["Un ligero estiramiento con la rodilla estable", "Un moratón en la piel", "Una rotura completa con la rodilla inestable", "Una rotura parcial que se siente normal"], "explanation": "El grado 3 es una rotura completa. El grado 1 es un estiramiento leve y el grado 2 es una rotura parcial que deja el ligamento flojo."}
+]},
+{"id": "m34-l2-meniscus", "title": "Menisco roto y cuerpos libres: la rodilla que se bloquea",
+"sections": [
+{"id": "m34-l2-men", "heading": "Roturas de menisco",
+"paragraphs": [
+"Los dos **meniscos** son almohadillas de fibrocartílago en forma de C entre el muslo y la tibia. Absorben los impactos y estabilizan la rodilla.",
+"En personas más jóvenes, la rotura suele producirse al girar con el pie apoyado. En personas mayores, la almohadilla está desgastada y basta con girar al levantarse de una silla. A menudo se sigue caminando, o incluso jugando, y la hinchazón aumenta a lo largo de dos o tres días.",
+"Las señales son dolor en la línea articular, rigidez, enganches o **bloqueo**, fallos de la rodilla y no poder doblarla ni estirarla del todo. El tercio externo tiene buen riego sanguíneo y puede curar. Los dos tercios internos tienen poco riego y normalmente no pueden."
+],
+"picture": "La arandela de goma de un grifo. Cuando se raja, el grifo se atasca, gotea y se traba.",
+"memoryAid": {"title": "Fuera cura, dentro le cuesta", "text": "La sangre llega al borde, no al centro."},
+"onTheCouch": "El consejo del NHS ante una rotura reciente de menisco es no masajear la rodilla. Deriva una rodilla bloqueada, que no soporte peso o que esté caliente e hinchada. Más adelante, trabaja el muslo y la pantorrilla, no la línea articular.",
+"simpler": "La rodilla tiene dos cojines como de goma. Un giro puede romper uno, y la rodilla puede engancharse o bloquearse. No la masajees. Que la revisen."},
+{"id": "m34-l2-loose", "heading": "Cuerpos libres",
+"paragraphs": [
+"Un **cuerpo libre articular** es un pequeño trozo de cartílago, hueso o ambos que flota dentro de la articulación. Puede venir de una lesión, del desgaste o, a veces, sin una causa clara.",
+"Puede causar dolor agudo de vez en cuando, crujidos, fallos de la rodilla y un bloqueo verdadero si queda atrapado. Algunas personas notan un bultito que se mueve. Otras no tienen ningún síntoma.",
+"El bloqueo repetido con un bulto que se mueve debe verlo el médico de cabecera, que puede pedir pruebas de imagen."
+],
+"picture": "Una piedrecita en la bisagra de una puerta. La puerta va bien hasta que la piedrecita rueda hasta la ranura.",
+"memoryAid": {"title": "Bloqueo, bulto, buscar", "text": "Un bloqueo y un bulto que se mueve indican que alguien tiene que mirar por dentro."},
+"onTheCouch": "No intentes nunca apartar el bulto ni estirar a la fuerza una rodilla bloqueada. Apóyala en la posición en que esté y deriva.",
+"simpler": "Un trocito se ha roto y flota en la rodilla. De vez en cuando traba la articulación. Deriva, no la fuerces."}
+],
+"questions": [
+{"id": "m34-q2-1", "prompt": "¿Qué parte del menisco tiene más probabilidades de curar?", "options": ["Los dos tercios internos", "El tercio externo", "Todo por igual", "Ninguna parte, nunca"], "explanation": "El tercio externo tiene un riego sanguíneo abundante. Los dos tercios internos tienen poco, así que las roturas ahí normalmente no pueden curar."},
+{"id": "m34-q2-2", "prompt": "¿Qué significa un bloqueo verdadero de la rodilla?", "options": ["La rodilla cruje pero se mueve libremente", "El muslo está cansado tras correr", "La piel se siente tirante", "Algo impide que la rodilla recorra todo su rango"], "explanation": "Un fragmento de menisco roto o un cuerpo libre puede atascarse en la articulación y bloquear el movimiento. Crujir sin dolor ni bloqueo es otra cosa."},
+{"id": "m34-q2-3", "prompt": "¿Qué aconseja el NHS sobre el masaje ante una rotura reciente de menisco?", "options": ["No masajear la rodilla", "Masajear con firmeza la línea articular", "Usar calor y masaje a la vez", "Masajear solo por la noche"], "explanation": "El consejo de autocuidado del NHS es no masajear la rodilla, además de evitar el calor y el alcohol al principio."},
+{"id": "m34-q2-4", "prompt": "La rodilla de un cliente se ha quedado atascada a medio doblar. ¿Qué haces?", "options": ["Estirarla rápido", "Usar fricción profunda en la rótula", "Apoyarla tal como está y derivar para atención médica urgente", "Pedirle que salte sobre ella"], "explanation": "Forzar una rodilla bloqueada puede causar más daño. No poder doblar o estirar la pierna es motivo para una cita urgente o para contactar con su línea local de consejo sanitario o con su médico."}
+]},
+{"id": "m34-l3-kneecap", "title": "La parte delantera de la rodilla: cartílago, tendón, bolsa sinovial y pérdida de músculo",
+"sections": [
+{"id": "m34-l3-chondro", "heading": "Condromalacia rotuliana y el ángulo Q",
+"paragraphs": [
+"La **condromalacia rotuliana** es el reblandecimiento y deterioro del cartílago que hay bajo la rótula. El cartílago no tiene nervios, así que no puede doler por sí mismo. El dolor viene del revestimiento de la articulación y del hueso de debajo. Es frecuente un dolor sordo en la parte delantera al usar escaleras, hacer sentadillas o estar mucho tiempo sentado.",
+"El **ángulo Q** es el ángulo entre una línea que va de la parte delantera del hueso de la cadera (la EIAS) al centro de la rótula y otra que va del saliente bajo la rodilla (la tuberosidad tibial) al centro de la rótula. La media es de unos 14 grados en hombres y 17 en mujeres. Tu curso enseña que un ángulo más amplio tira de la rótula hacia fuera.",
+"Apréndelo para el examen, pero no le eches la culpa al ángulo. La investigación no ha encontrado que prediga de forma fiable el dolor de rodilla, y se mide de muchas maneras distintas."
+],
+"picture": "Un tren en una vía con óxido bajo las ruedas. El chirrido que oyes no es que al metal le duela, son los pasajeros quejándose.",
+"memoryAid": {"title": "Q de cuádriceps", "text": "El ángulo Q es la línea de tracción del cuádriceps."},
+"onTheCouch": "Trabaja el cuádriceps, la cara externa del muslo y la cadera, y luego orienta al cliente hacia el fortalecimiento del muslo y la cadera. Evita presionar la rótula contra el surco.",
+"simpler": "El cartílago bajo la rótula puede ablandarse. Duele en las escaleras y tras estar sentado. El ángulo Q conviene saberlo para el examen, pero no explica la mayoría del dolor de rodilla."},
+{"id": "m34-l3-tendon", "heading": "Tendinopatía rotuliana: la rodilla del saltador",
+"paragraphs": [
+"El tendón rotuliano une la rótula con la tibia. La **tendinopatía rotuliana**, o rodilla del saltador, es un dolor en ese tendón con la carga, normalmente justo en la punta inferior de la rótula. Hasta un 45 por ciento de los deportistas de élite de salto, como los de baloncesto y voleibol, la tienen.",
+"El ejercicio con carga es el tratamiento principal. En un ensayo, a las personas les fue mejor con un programa que avanzaba por etapas: primero mantener posiciones quietas, luego movimientos lentos, después saltos y por último el deporte. El dolor se mantuvo en un nivel que podían aceptar."
+],
+"picture": "Una cuerda elástica usada para demasiados saltos. Necesita volver a entrenarse, no quedarse en un cajón.",
+"memoryAid": {"title": "Aguanta, mueve, salta, juega", "text": "Las cuatro etapas, en orden."},
+"onTheCouch": "El masaje del cuádriceps puede hacer más cómoda la carga, pero no la sustituye. Pregunta dónde señala con un dedo. La punta inferior de la rótula sugiere el tendón. Una mano abierta sobre toda la parte delantera sugiere dolor de la articulación de la rótula.",
+"simpler": "La rodilla del saltador es un tendón dolorido justo debajo de la rótula. Mejora al cargarlo poco a poco cada vez más, por pasos."},
+{"id": "m34-l3-bursa", "heading": "Bursitis prerrotuliana: la rodilla de fregona",
+"paragraphs": [
+"Hay una bolsa sinovial entre la rótula y la piel. Arrodillarse mucho, o un golpe, puede hacer que se hinche. Esto es la **bursitis prerrotuliana**. Fontaneros, techadores, instaladores de moquetas y jardineros la tienen a menudo.",
+"Se ve una hinchazón en la parte delantera de la rótula que duele al tocarla y puede estar caliente. Si hubo un corte o una mordedura y hay enrojecimiento, fiebre o escalofríos, puede estar infectada y necesita atención urgente."
+],
+"picture": "Una gelatina encima de la rótula que tiembla cuando la pinchas con el dedo. No la pinches.",
+"memoryAid": {"title": "La rodilla de quien se arrodilla", "text": "Pregunta a qué se dedica."},
+"onTheCouch": "No toques la hinchazón y no pongas al cliente de rodillas. Trabaja el cuádriceps y sugiere rodilleras y un descanso de estar arrodillado.",
+"simpler": "Arrodillarse mucho puede hacer que se hinche un cojín de líquido en la rótula. No lo presiones. Si está caliente, rojo o hay fiebre, busca ayuda."},
+{"id": "m34-l3-wasting", "heading": "Por qué el muslo adelgaza tras una lesión de rodilla",
+"paragraphs": [
+"Tras una lesión de rodilla, la hinchazón y el dolor pueden hacer que el sistema nervioso apague en parte el cuádriceps. El músculo está sano, pero el mensaje no llega. Esto se llama **inhibición muscular artrogénica**. La parte interna cerca de la rótula, el vasto medial, suele ser la primera en verse más plana.",
+"Los isquiotibiales pueden tensarse a la vez, de modo que la rodilla no se estira del todo. La solución es volver a activar pronto el cuádriceps con ejercicios sencillos, como apretar suavemente el muslo y sentir que la rótula se desliza hacia arriba."
+],
+"picture": "Un regulador de luz. La bombilla funciona, pero alguien ha bajado la intensidad.",
+"memoryAid": {"title": "El interruptor, no la bombilla", "text": "El músculo está bien. La señal está atenuada."},
+"onTheCouch": "Compara los dos muslos a simple vista y con una cinta métrica a la misma altura en cada lado. Pide al cliente que apriete el muslo. Si el músculo casi no se mueve, es trabajo para un fisioterapeuta.",
+"simpler": "Tras una lesión de rodilla, el cerebro apaga en parte el músculo del muslo. Se hace más pequeño y débil. Empezar pronto a apretar suavemente el muslo ayuda a encenderlo de nuevo."}
+],
+"questions": [
+{"id": "m34-q3-1", "prompt": "¿Por qué el cartílago dañado bajo la rótula no puede doler por sí mismo?", "options": ["No tiene células", "No tiene nervios", "Está hecho de hueso", "Es demasiado grueso"], "explanation": "El cartílago articular no tiene nervios. El dolor viene del revestimiento articular irritado y del hueso de debajo."},
+{"id": "m34-q3-2", "prompt": "¿Qué dice la investigación sobre el ángulo Q?", "options": ["Un ángulo amplio siempre causa dolor", "Solo se puede medir con una prueba de imagen", "Mide el tobillo", "No predice de forma fiable el dolor de rodilla"], "explanation": "Los estudios no han respaldado que un ángulo Q amplio sea una causa fiable de dolor de rótula. Aprende la definición, pero tómalo como una pista pequeña."},
+{"id": "m34-q3-3", "prompt": "¿Dónde suele doler la tendinopatía rotuliana?", "options": ["En la punta inferior de la rótula, con la carga", "Detrás de la rodilla, en reposo", "A lo largo de la tibia por la noche", "En la cara externa de la cadera"], "explanation": "Es un dolor del tendón rotuliano relacionado con la carga, normalmente donde el tendón se une a la punta inferior de la rótula."},
+{"id": "m34-q3-4", "prompt": "¿Qué causa buena parte de la pérdida temprana de cuádriceps tras una lesión de rodilla?", "options": ["El músculo que se arranca del hueso", "Demasiadas proteínas", "El sistema nervioso que apaga en parte el músculo", "La rótula que se hace más grande"], "explanation": "Es la inhibición muscular artrogénica. El músculo no recibe toda su señal, así que se debilita y adelgaza."}
+]},
+{"id": "m34-l4-calf", "title": "Dolor de pantorrilla: ¿distensión, coágulo o compartimento?",
+"sections": [
+{"id": "m34-l4-strain", "heading": "Distensiones de pantorrilla",
+"paragraphs": [
+"Dos músculos forman la mayor parte de la pantorrilla. El **gastrocnemio** cruza la rodilla y el tobillo, y el **sóleo** está debajo y solo cruza el tobillo.",
+"Una distensión del gastrocnemio suele ser repentina: un velocista o un tenista empuja con la rodilla recta y siente un dolor inmediato, a menudo en la cara interna de la pantorrilla. La del sóleo es más discreta. Va creciendo como una tirantez y suele notarse más abajo o hacia la cara externa.",
+"Para distinguirlas, cambia la rodilla. Con la rodilla recta se carga el gastrocnemio. Con la rodilla flexionada, este deja de estar estirado y se carga el sóleo. La prueba de Thompson, en el módulo de pruebas especiales, comprueba que el tendón de Aquiles está entero."
+],
+"picture": "El gastrocnemio grita. El sóleo refunfuña.",
+"memoryAid": {"title": "Recta para el gastrocnemio, flexionada para el sóleo", "text": "Explora y estira cada uno con la rodilla en su propia posición."},
+"onTheCouch": "Nada de masaje en los primeros días. Cuando esté curando, empieza suave y lejos de la rotura, y acércate según lo permita la comodidad. Pero antes descarta lo de la sección siguiente, siempre, sin excepción.",
+"simpler": "El músculo grande de la pantorrilla se rompe de golpe. El profundo se va resintiendo poco a poco. La rodilla recta pone a prueba el grande y la rodilla flexionada, el profundo."},
+{"id": "m34-l4-three", "heading": "Distensión, TVP o síndrome compartimental",
+"paragraphs": [
+"Una **TVP** es un coágulo de sangre en una vena profunda, normalmente en la pierna. Causa dolor palpitante e hinchazón en una sola pierna, piel roja, azulada o más oscura de lo habitual y venas hinchadas. El cambio de color puede costar más de ver en piel morena o negra. No masajees nunca una posible TVP, porque un coágulo puede viajar a los pulmones.",
+"Alguien con señales de TVP necesita una cita médica urgente o contactar con su línea local de consejo sanitario o con su médico. Si además le falta el aire o tiene dolor en el pecho, llama al número de emergencias de tu zona o de tu país.",
+"El **síndrome compartimental agudo** es un dolor intenso tras una lesión, peor al estirar, en un músculo tenso e hinchado. Es una emergencia: llama al número de emergencias de tu zona o de tu país. El tipo **crónico** aparece en un punto parecido de cada carrera y desaparece con el reposo. Ese necesita un médico de cabecera.",
+"Haz cuatro preguntas. ¿Hubo un momento claro de lesión? ¿Hay una pierna hinchada? ¿Ha habido un viaje largo, cirugía, reposo en cama, embarazo, tratamiento hormonal o cáncer? ¿Solo duele con el ejercicio?"
+],
+"picture": "Tres personas entran cojeando en tu consulta. Una oyó un chasquido, otra bajó de un vuelo largo y otra va bien hasta el tercer kilómetro.",
+"memoryAid": {"title": "Chasquido, avión, ritmo", "text": "Un chasquido sugiere distensión, un avión sugiere un coágulo y el dolor a cierto ritmo o distancia sugiere compartimento."},
+"onTheCouch": "Si no estás seguro, no masajees. Di: «Me gustaría que un médico revise esto antes de tratarlo». Apunta lo que viste y lo que aconsejaste.",
+"simpler": "El dolor de pantorrilla no siempre es un tirón. Una pierna hinchada, dolorida y con el color cambiado puede ser un coágulo. No la masajees nunca. Busca ayuda."}
+],
+"questions": [
+{"id": "m34-q4-1", "prompt": "¿Qué posición de la rodilla carga más el sóleo?", "options": ["Completamente recta", "Flexionada", "Bloqueada hacia atrás", "Da igual"], "explanation": "Al flexionar la rodilla, el gastrocnemio deja de estar estirado, así que el sóleo hace más parte del trabajo."},
+{"id": "m34-q4-2", "prompt": "Un cliente tiene dolor palpitante e hinchazón en una pantorrilla tras un vuelo largo. ¿Qué haces?", "options": ["Masajear hacia el corazón", "Estirar la pantorrilla con fuerza", "Darle cita para mañana", "No masajear y decirle que busque consejo médico urgente"], "explanation": "Son señales de una posible TVP. Un coágulo puede viajar a los pulmones, así que necesita una cita médica urgente o contactar con su línea local de consejo sanitario o con su médico, y llamar al número de emergencias de tu zona o de tu país si le falta el aire o tiene dolor en el pecho."},
+{"id": "m34-q4-3", "prompt": "La pierna de un corredor se tensa a la misma distancia en cada carrera y mejora con el reposo. ¿A qué se parece más?", "options": ["Síndrome compartimental crónico de esfuerzo", "Síndrome compartimental agudo", "Una TVP nueva", "Una rotura reciente de pantorrilla"], "explanation": "Un dolor que crece con el ejercicio y se va con el reposo encaja con el tipo crónico. El médico de cabecera puede pedir pruebas."},
+{"id": "m34-q4-4", "prompt": "¿Qué historia encaja mejor con una distensión del gastrocnemio?", "options": ["Una tirantez que crece durante varias semanas", "Dolor solo al estar sentado", "Dolor repentino al empujar con la rodilla recta", "Hormigueo en los dos pies"], "explanation": "Las distensiones del gastrocnemio suelen ser repentinas y ocurren con la rodilla recta y el tobillo doblado hacia arriba. Una aparición lenta es más propia del sóleo."}
+]},
+{"id": "m34-l5-toes", "title": "Dedos gordos y uñas de los pies",
+"sections": [
+{"id": "m34-l5-hallux", "heading": "Hallux rígido: el dedo gordo rígido",
+"paragraphs": [
+"**Hallux** es el dedo gordo del pie, y **rigidus** significa rígido. El **hallux rígido** es artrosis en la base del dedo gordo. Es la artrosis más frecuente del pie y suele empezar entre los 30 y los 60 años.",
+"El cartílago se desgasta y puede crecer un bulto de hueso encima de la articulación, así que el dedo no puede doblarse hacia arriba. Empujar para dar el paso duele, y muchas personas apoyan el borde externo del pie para evitarlo. Eso cambia toda la forma de caminar, así que las rodillas y las caderas también pueden quejarse.",
+"Ayuda un calzado con puntera amplia y suela rígida o en balancín. No se recomiendan los tacones altos."
+],
+"picture": "Una puerta con una piedrecita debajo. Se abre hasta cierto punto y luego se para en seco.",
+"memoryAid": {"title": "Rígido al despegar", "text": "El último tramo de cada paso necesita ese dedo."},
+"onTheCouch": "Observa caminar al cliente. Si evita el dedo gordo, comprueba con suavidad cuánto se dobla y compara los dos lados. Trabaja la pantorrilla y la planta, no fuerces el dedo y sugiere un podólogo.",
+"simpler": "La articulación del dedo gordo se desgasta y se vuelve rígida. Duele al empujar para dar el paso. Ayudan los zapatos amplios y de suela rígida."},
+{"id": "m34-l5-nails", "heading": "Uñas encarnadas y contusionadas",
+"paragraphs": [
+"Una **uña encarnada** crece hacia dentro de la piel del dedo, normalmente del dedo gordo. Está roja, dolorida e hinchada. Prevenirla es sencillo: corta las uñas rectas, no demasiado cortas, y usa zapatos de tu talla. El pus, o sentir calor y tiritona, indica infección y requiere médico de cabecera. Cualquier persona con diabetes debe ver a un médico incluso si es leve, porque los problemas de los pies pueden ser más graves para ella.",
+"Una **uña contusionada** es sangre atrapada bajo la uña, llamada **hematoma subungueal**. Viene de un golpe o de zapatos que rozan o aprietan demasiado, como saben muchos corredores. Puede palpitar y verse granate, azul o negra. Las pequeñas a menudo no necesitan tratamiento. Las grandes y muy dolorosas pueden necesitar que un profesional las drene.",
+"Una zona oscura bajo una uña que no se deba a una lesión debe verla el médico de cabecera, porque puede ser señal de cáncer de piel."
+],
+"picture": "Una uña negra tras una media maratón cuesta abajo, lucida como una medalla.",
+"memoryAid": {"title": "Recto y con espacio", "text": "Corta recto y deja espacio delante de los dedos."},
+"onTheCouch": "Mira siempre los pies antes de masajearlos. Evita los dedos doloridos o infectados, no cortes ni trates nunca las uñas y lávate las manos. Sugiere un podólogo o un farmacéutico.",
+"simpler": "Las uñas encarnadas se clavan en la piel. Las contusionadas tienen sangre debajo. No trates ninguna por tu cuenta. Envía al médico de cabecera cualquier infección, o cualquier problema de uñas si hay diabetes."}
+],
+"questions": [
+{"id": "m34-q5-1", "prompt": "¿Qué parte de la marcha es más difícil con hallux rígido?", "options": ["Llevar la pierna hacia delante", "Despegar empujando con los dedos", "Estar de pie sin moverse", "Apoyar el talón"], "explanation": "El dedo gordo necesita doblarse hacia arriba al despegar, y con hallux rígido no puede."},
+{"id": "m34-q5-2", "prompt": "¿Cuál es la mejor forma de cortar las uñas de los pies para evitar que se encarnen?", "options": ["En una curva profunda", "Lo más cortas posible", "Solo en las esquinas", "Rectas y no demasiado cortas"], "explanation": "Cortar recto y dejar un poco de largo evita que los bordes se claven en la piel."},
+{"id": "m34-q5-3", "prompt": "¿Qué es un hematoma subungueal?", "options": ["Sangre atrapada bajo la uña", "Un bulto en el empeine", "Una infección entre los dedos", "Un músculo de la pantorrilla roto"], "explanation": "Subungueal significa debajo de la uña. Aparece tras un golpe o el roce repetido de zapatos apretados."},
+{"id": "m34-q5-4", "prompt": "Un cliente con diabetes tiene una uña encarnada un poco dolorida. ¿Qué debes sugerir?", "options": ["Sacar la esquina en casa", "No hacer caso salvo que sangre", "Ver a un médico de cabecera, aunque parezca leve", "Hacerse un masaje profundo de pies"], "explanation": "Los problemas de los pies pueden ser más graves con diabetes, así que el NHS aconseja ver a un médico de cabecera."}
+]}
+]}

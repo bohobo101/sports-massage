@@ -1,0 +1,349 @@
+{
+  "lessons": [
+    {
+      "id": "m11-l1-vertebrae",
+      "title": "Les éléments de base : les vertèbres",
+      "sections": [
+        {
+          "id": "m11-l1-regions",
+          "heading": "Cinq régions, une seule colonne",
+          "paragraphs": [
+            "Vous avez déjà vu les régions de la colonne au module 2. Petit rappel : un adulte a 7 **vertèbres** cervicales (cou), 12 thoraciques (poitrine) et 5 lombaires (bas du dos). En dessous, le **sacrum** est formé de 5 vertèbres soudées, et le **coccyx** de 4 vertèbres soudées.",
+            "Un bébé naît avec 33 vertèbres séparées. Les vertèbres sacrées et coccygiennes se soudent plus tard, à partir de 20 ans environ, et la fusion s’achève vers l’âge mûr."
+          ],
+          "picture": "Un habillage de haut en bas. Un col autour du cou (cervicales), un T-shirt sur les côtes (thoraciques), une ceinture autour du bas du dos (lombaires), le siège (sacrum), et une petite queue repliée dessous (coccyx).",
+          "memoryAid": {
+            "title": "Col, T-shirt, Ceinture, Siège, Queue",
+            "text": "Lien propre à B3x pour les régions, de haut en bas. Et le second lien propre à B3x pour les nombres : Cartels Transportant de Lourds Sacs de Coke, 7, 12, 5, 5, 4."
+          },
+          "onTheCouch": "Quand un client montre l’endroit où il a mal, notez la région dans vos notes : un problème de « col » est cervical, un problème de « ceinture » est lombaire. Vos notes restent claires pour quiconque les lira plus tard.",
+          "simpler": "La colonne compte 7 os du cou, 12 os de la poitrine et 5 os du bas du dos. En dessous se trouvent le sacrum (5 os soudés en un seul) et le coccyx (4 os soudés en un seul)."
+        },
+        {
+          "id": "m11-l1-parts",
+          "heading": "Anatomie d’une vertèbre",
+          "paragraphs": [
+            "Une vertèbre type a un corps massif à l’avant, qui porte le poids, et un arc vertébral à l’arrière. L’arc et le corps entourent un trou, le **foramen vertébral**. Empilées, ces vertèbres alignent leurs trous pour former le **canal rachidien**, dans lequel circule la moelle épinière.",
+            "Sept apophyses partent de l’arc : une **apophyse épineuse** dirigée vers l’arrière, deux **apophyses transverses** dirigées vers les côtés, et quatre **apophyses articulaires** (deux vers le haut, deux vers le bas) qui forment des articulations avec les vertèbres situées au-dessus et en dessous.",
+            "Les bosses que vous sentez le long du milieu du dos de quelqu’un sont les apophyses épineuses."
+          ],
+          "picture": "Une vertèbre vue d’en haut ressemble à un petit oiseau. Le corps est le ventre rebondi à l’avant, les apophyses transverses sont ses ailes déployées, et l’apophyse épineuse est sa queue dirigée vers l’arrière. Le trou au milieu est là où passe la moelle épinière.",
+          "memoryAid": {
+            "title": "Ventre, ailes et queue",
+            "text": "Le corps est le ventre (le poids). Les apophyses transverses sont les ailes (vers les côtés). L’apophyse épineuse est la queue (la bosse que vous sentez)."
+          },
+          "onTheCouch": "Passez doucement les doigts le long du milieu du dos d’un client : vous comptez les apophyses épineuses, les queues des oiseaux. Les longs muscles du dos sont logés dans les gouttières de chaque côté.",
+          "simpler": "Chaque vertèbre a un corps massif à l’avant et un arc à l’arrière, avec un trou pour la moelle épinière. Des saillies osseuses dépassent : une à l’arrière (l’apophyse épineuse, la bosse que l’on sent) et une de chaque côté (les apophyses transverses)."
+        },
+        {
+          "id": "m11-l1-special",
+          "heading": "Les vertèbres particulières",
+          "paragraphs": [
+            "C1 est l’**atlas**. Il n’a ni corps ni apophyse épineuse : c’est un anneau qui soutient le crâne.",
+            "C2 est l’**axis**. Il porte une dent appelée **dent de l’axis** (apophyse odontoïde), qui monte dans l’atlas, si bien que l’atlas et la tête peuvent tourner autour d’elle.",
+            "C7 a une apophyse épineuse beaucoup plus longue que les vertèbres situées au-dessus, elle est donc facile à sentir à la base du cou.",
+            "Les vertèbres thoraciques ont de longues apophyses épineuses inclinées vers le bas, et des facettes où les côtes s’attachent. Les vertèbres lombaires ont des corps gros et épais, et des apophyses épineuses courtes et épaisses."
+          ],
+          "picture": "Atlas, le géant de la mythologie grecque qui porte le globe sur ses épaules : c’est C1 qui soutient votre tête. Sous lui, C2 est une toupie, la dent autour de laquelle tout tourne.",
+          "memoryAid": {
+            "title": "L’atlas porte, l’axis tourne",
+            "text": "L’atlas (C1) porte la tête comme le globe. L’axis (C2) est l’axe sur lequel tourne la tête. C7 est la bosse, en bas du cou, que l’on trouve toujours."
+          },
+          "onTheCouch": "Demandez à un client de baisser le menton vers la poitrine et cherchez la plus grosse bosse à la base du cou : c’est C7, votre repère pour compter vers le bas jusqu’à la colonne thoracique.",
+          "simpler": "C1 (l’atlas) est un anneau qui soutient le crâne. C2 (l’axis) porte une dent autour de laquelle tourne la tête. C7 a une longue bosse que l’on sent à la base du cou. Les vertèbres lombaires sont les plus grosses et les plus épaisses."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m11-q1-1",
+          "prompt": "Combien de vertèbres lombaires un adulte a-t-il en général ?",
+          "options": [
+            "5",
+            "7",
+            "12",
+            "4"
+          ],
+          "explanation": "Cinq : le L de Lourds Sacs de Coke, dans Cartels Transportant de Lourds Sacs de Coke. 7 est le nombre cervical, 12 le nombre thoracique, et 4 le coccyx soudé."
+        },
+        {
+          "id": "m11-q1-2",
+          "prompt": "Quelles sont les bosses que l’on sent au milieu du dos de quelqu’un ?",
+          "options": [
+            "Les apophyses transverses",
+            "Les apophyses épineuses",
+            "Les corps vertébraux",
+            "Les disques intervertébraux"
+          ],
+          "explanation": "Les apophyses épineuses, les queues des oiseaux dirigées vers l’arrière. Les apophyses transverses sont les ailes, sur les côtés et recouvertes de muscles. Les corps et les disques se trouvent à l’avant de la colonne, loin de vos doigts."
+        },
+        {
+          "id": "m11-q1-3",
+          "prompt": "Quelle vertèbre n’a pas de corps et soutient le crâne ?",
+          "options": [
+            "C2, l’axis",
+            "C7",
+            "C1, l’atlas",
+            "L5"
+          ],
+          "explanation": "C1, l’atlas, comme le géant qui porte le globe. L’axis (C2) est la réponse tentante, mais c’est la dent autour de laquelle tourne la tête, pas l’anneau qui la porte. C7 et L5 sont des vertèbres ordinaires avec un corps."
+        },
+        {
+          "id": "m11-q1-4",
+          "prompt": "Quelle apophyse épineuse est la plus facile à sentir à la base du cou ?",
+          "options": [
+            "C1",
+            "C7",
+            "T12",
+            "L1"
+          ],
+          "explanation": "C7, car son apophyse épineuse est beaucoup plus longue que celles situées au-dessus. C1 n’a pas du tout d’apophyse épineuse. T12 et L1 sont beaucoup plus bas dans le dos."
+        },
+        {
+          "id": "m11-q1-5",
+          "prompt": "Qu’est-ce qui traverse le canal rachidien formé par l’empilement des foramens vertébraux ?",
+          "options": [
+            "L’aorte",
+            "La moelle épinière",
+            "Les muscles érecteurs du rachis",
+            "La trachée"
+          ],
+          "explanation": "La moelle épinière, vue au module 6. L’aorte et la trachée passent devant la colonne, pas à travers elle, et les muscles érecteurs se trouvent dans les gouttières à côté des apophyses épineuses."
+        }
+      ]
+    },
+    {
+      "id": "m11-l2-curves-discs",
+      "title": "Courbures, disques et ligaments",
+      "sections": [
+        {
+          "id": "m11-l2-curves",
+          "heading": "Quatre courbures : deux de naissance, deux acquises",
+          "paragraphs": [
+            "Vue de côté, une colonne d’adulte présente quatre courbures : cervicale, thoracique, lombaire et **sacro-coccygienne**.",
+            "Les courbures thoracique et sacro-coccygienne sont des courbures primaires. Elles subsistent de la courbe unique en forme de C que le bébé a dans le ventre.",
+            "Les courbures cervicale et lombaire sont des courbures secondaires. Elles se développent après la naissance : la courbure cervicale quand le bébé apprend à tenir la tête droite, et la courbure lombaire quand l’enfant apprend à se tenir debout et à marcher."
+          ],
+          "picture": "Un bébé recroquevillé dans le ventre, comme une crevette : un grand C. Puis le bébé lève la tête pour vous regarder (une courbe dans le cou) et, plus tard, se lève pour trottiner (une courbe dans le bas du dos). Ces deux nouvelles courbes sont les courbures secondaires.",
+          "memoryAid": {
+            "title": "Tête haute, debout",
+            "text": "Les courbures primaires sont la crevette avec laquelle on naît : thoracique et sacrée. Les courbures secondaires viennent de la tête haute (cervicale) et de la position debout (lombaire)."
+          },
+          "onTheCouch": "Observez un client debout de profil avant de commencer. Le cou et le bas du dos doivent s’incurver vers l’intérieur, et le haut du dos vers l’extérieur. Remarquer une courbure plus marquée ou plus plate que d’habitude fait partie de votre évaluation.",
+          "simpler": "La colonne a quatre courbures. Celles du haut du dos et du sacrum sont là dès la naissance. La courbure du cou se forme quand le bébé tient sa tête droite, et celle du bas du dos quand il apprend à se tenir debout et à marcher."
+        },
+        {
+          "id": "m11-l2-abnormal",
+          "heading": "Quand les courbures vont trop loin",
+          "paragraphs": [
+            "La **cyphose** est une courbure postérieure excessive de la colonne thoracique, le haut du dos voûté. Elle peut résulter de vertèbres qui s’affaissent à cause de l’ostéoporose.",
+            "La **lordose** est une courbure antérieure excessive de la colonne lombaire, le bas du dos creusé. Elle est le plus souvent liée à l’obésité ou à une grossesse avancée.",
+            "La **scoliose** est une courbure latérale, accompagnée d’une torsion. C’est l’anomalie vertébrale la plus courante chez les filles."
+          ],
+          "picture": "Trois personnages. Quelqu’un voûté sur le clavier d’un ordinateur (cyphose). Un lord prétentieux qui se penche en arrière, le ventre en avant (lordose). Et un serpent qui glisse de côté en formant un S dans le dos (scoliose).",
+          "memoryAid": {
+            "title": "Bas, clavier, S",
+            "text": "Même accroche que le module 2. LOrdose, c’est le creux du LOmbaire, comme le lord qui se penche en arrière. La cyphose, c’est la bosse du haut du dos quand on est penché sur un Clavier. La scoliose fait un S : elle se courbe de côté."
+          },
+          "onTheCouch": "Vous ne posez pas ces diagnostics : vous remarquez et vous orientez. Mais connaître ces mots vous permet de comprendre le courrier du médecin d’un client, et un client scoliotique peut sentir qu’un côté du dos travaille plus que l’autre.",
+          "simpler": "La cyphose est un haut du dos voûté. La lordose est un creux prononcé du bas du dos. La scoliose est une courbure latérale en forme de S."
+        },
+        {
+          "id": "m11-l2-discs",
+          "heading": "Disques et ligaments",
+          "paragraphs": [
+            "Entre les corps vertébraux se trouvent les **disques intervertébraux**. Chacun a un anneau externe résistant, l’**anneau fibreux**, et un centre mou en forme de gel, rempli d’eau, le **nucleus pulposus**. Les disques représentent environ 25 % de votre taille entre le bassin et le crâne.",
+            "Si l’anneau s’affaiblit, le nucleus peut ressortir à travers lui : c’est une **hernie discale**. Les endroits les plus fréquents sont entre L4 et L5, et entre L5 et S1, où elle peut comprimer un nerf et provoquer une sciatique (une douleur qui descend dans la jambe).",
+            "Des ligaments maintiennent la colonne. Le **ligament longitudinal antérieur** descend devant les corps vertébraux et résiste à la flexion vers l’arrière. Le **ligament longitudinal postérieur** descend derrière les corps, à l’intérieur du canal, et résiste à la flexion vers l’avant. Le **ligament jaune** relie les arcs derrière la moelle et il est élastique."
+          ],
+          "picture": "Un beignet à la confiture écrasé entre deux blocs de construction. La pâte est l’anneau fibreux et la confiture au milieu est le nucleus pulposus. Si vous l’écrasez trop fort à un endroit, la confiture sort par une partie faible de la pâte : une hernie discale.",
+          "memoryAid": {
+            "title": "Beignet à la confiture avec des sangles devant et derrière",
+            "text": "L’anneau est la pâte, le nucleus est la confiture. Le ligament antérieur est devant, il vous empêche de vous pencher en arrière. Le postérieur est derrière, il vous empêche de vous pencher en avant."
+          },
+          "onTheCouch": "Une douleur dans le dos accompagnée de douleurs, de fourmillements ou d’engourdissements qui descendent dans la jambe peut signifier qu’un nerf est comprimé, peut-être par un disque. C’est un signe qui indique d’orienter le client vers un médecin, pas quelque chose à diagnostiquer ou à traiter sur la table.",
+          "simpler": "Les disques se trouvent entre les vertèbres. Chacun ressemble à un beignet à la confiture : un anneau extérieur résistant, avec une confiture molle à l’intérieur. Si la confiture ressort, elle peut comprimer un nerf. Des ligaments devant et derrière la colonne maintiennent l’ensemble."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m11-q2-1",
+          "prompt": "Quelles sont les deux courbures primaires ?",
+          "options": [
+            "Cervicale et lombaire",
+            "Thoracique et sacro-coccygienne",
+            "Cervicale et thoracique",
+            "Lombaire et sacro-coccygienne"
+          ],
+          "explanation": "Thoracique et sacro-coccygienne, la crevette avec laquelle on naît. Cervicale et lombaire sont la paire tentante, mais ce sont les courbures secondaires acquises en tenant la tête droite et en se tenant debout. Les paires mixtes contiennent chacune une courbure secondaire."
+        },
+        {
+          "id": "m11-q2-2",
+          "prompt": "Quand la courbure lombaire se développe-t-elle ?",
+          "options": [
+            "Dans le ventre",
+            "Quand un bébé tient sa tête droite",
+            "Quand un enfant se tient debout et marche",
+            "Après 20 ans"
+          ],
+          "explanation": "Quand un enfant se tient debout et marche : le debout. Tenir la tête droite donne la courbure cervicale, le ventre donne les courbures primaires, et après 20 ans le sacrum et le coccyx commencent à se souder."
+        },
+        {
+          "id": "m11-q2-3",
+          "prompt": "Un client a un creux profond dans le bas du dos. Quel est le terme pour une courbure lombaire excessive ?",
+          "options": [
+            "Cyphose",
+            "Scoliose",
+            "Lordose",
+            "Sciatique"
+          ],
+          "explanation": "La lordose, le lord qui se penche en arrière. La cyphose est la bosse thoracique, la scoliose est le serpent latéral, et la sciatique est une douleur de jambe due à un nerf comprimé, pas une courbure."
+        },
+        {
+          "id": "m11-q2-4",
+          "prompt": "Comment s’appelle le centre mou et gélatineux d’un disque ?",
+          "options": [
+            "Anneau fibreux",
+            "Nucleus pulposus",
+            "Ligament jaune",
+            "Foramen vertébral"
+          ],
+          "explanation": "Le nucleus pulposus, la confiture. L’anneau fibreux est la pâte qui l’entoure, le ligament jaune est un ligament élastique derrière la moelle, et le foramen vertébral est le trou que traverse la moelle."
+        },
+        {
+          "id": "m11-q2-5",
+          "prompt": "Quel ligament résiste à la flexion vers l’arrière ?",
+          "options": [
+            "Ligament longitudinal postérieur",
+            "Ligament longitudinal antérieur",
+            "Ligament jaune",
+            "Ligament supra-épineux"
+          ],
+          "explanation": "Le ligament longitudinal antérieur : il est devant, il vous empêche de vous pencher en arrière, à l’opposé de lui. Le ligament longitudinal postérieur fait l’inverse, il résiste à la flexion vers l’avant. Le ligament jaune et le ligament supra-épineux sont aussi à l’arrière, donc se pencher en arrière ne les étire pas."
+        }
+      ]
+    },
+    {
+      "id": "m11-l3-back-muscles",
+      "title": "Les muscles qui vous tiennent debout",
+      "sections": [
+        {
+          "id": "m11-l3-erector",
+          "heading": "Muscles érecteurs du rachis : les trois grands",
+          "paragraphs": [
+            "Les **muscles érecteurs du rachis** forment la plus grande partie de la masse musculaire du dos et sont les principaux extenseurs de la colonne : ils vous redressent. Ils contrôlent aussi la flexion vers l’avant, l’inclinaison latérale et la torsion, et ils aident à maintenir la courbure lombaire.",
+            "Ils forment trois colonnes de chaque côté. De l’extérieur vers l’intérieur : l’**iliocostal** (latéral), le **long du dos** (longissimus, au milieu) et l’**épineux** (spinalis, le plus proche de la colonne, médial).",
+            "Chaque colonne a des parties régionales nommées d’après leur zone d’action, comme l’iliocostal lombaire dans le bas du dos ou l’épineux thoracique dans la région de la poitrine."
+          ],
+          "picture": "Trois brins de spaghetti collés en ligne le long de chaque côté du dos, de l’extérieur vers l’intérieur. Le premier s’appelle I, le milieu L, et celui qui est le plus proche de la colonne S.",
+          "memoryAid": {
+            "title": "ILS vous tiennent droit",
+            "text": "Iliocostal, Longissimus, Spinalis : de l’extérieur vers l’intérieur. Trois longs brins qui montent le long du dos. Et ils vous font tenir droit, d’où « érecteur »."
+          },
+          "movements": {
+            "everyday": "Se tenir droit après avoir lacé ses chaussures, et garder le tronc stable en portant quelque chose.",
+            "yoga": "Soulever la poitrine dans le Cobra et la Sauterelle, et empêcher le tronc de se plier vers l’avant dans la Chaise."
+          },
+          "onTheCouch": "Les gros cordons que vous sentez de chaque côté des apophyses épineuses lombaires sont les muscles érecteurs du rachis. Après de longues courses ou des soulevés lourds, ils ont travaillé dur pour maintenir le tronc droit, ce sont donc souvent des zones où les clients sentent de la raideur.",
+          "simpler": "Les muscles érecteurs du rachis sont les gros muscles du dos qui redressent la colonne. Il y a trois colonnes de chaque côté : l’iliocostal à l’extérieur, le long du dos au milieu, et l’épineux à côté de la colonne."
+        },
+        {
+          "id": "m11-l3-deep",
+          "heading": "Les muscles profonds et les inclinaisons latérales",
+          "paragraphs": [
+            "Sous les muscles érecteurs se trouvent les **transversospinaux**. Ils vont des apophyses transverses aux apophyses épineuses. Ils comprennent le **semi-épineux** et le **multifide**. Le multifide du bas du dos aide à étendre la colonne et à l’incliner sur le côté.",
+            "Plus profonds encore, de minuscules muscles segmentaires, les **interépineux** et les **intertransversaires**, relient chaque vertèbre à la suivante et sont importants pour la stabilité de la colonne.",
+            "Dans le cou, les muscles **splénius** étendent, inclinent latéralement et tournent la tête.",
+            "Le **carré des lombes** fait partie de la paroi postérieure de l’abdomen. Il incline la colonne sur le côté et aide à stabiliser le corps et à tenir la posture."
+          ],
+          "picture": "Un échafaudage. Les muscles érecteurs sont les longs poteaux qui montent sur toute la hauteur. Les transversospinaux sont les entretoises en diagonale, allant d’un côté au milieu. Les minuscules muscles segmentaires sont les petites attaches entre chaque étage, qui maintiennent chaque articulation bien en place.",
+          "memoryAid": {
+            "title": "Transverse vers épineuse, du côté vers le milieu",
+            "text": "Les transversospinaux indiquent leur rôle : apophyse transverse vers apophyse épineuse. Le carré des lombes est un carré (quadratus) dans la région lombaire qui vous fait pencher sur le côté."
+          },
+          "movements": {
+            "everyday": "Se pencher sur le côté pour ramasser une valise, puis se redresser.",
+            "yoga": "Le carré des lombes travaille du côté haut quand on remonte d’une inclinaison latérale debout. Du même côté, il s’allonge quand on se penche."
+          },
+          "onTheCouch": "Le carré des lombes se trouve profondément dans le bas du dos, entre les côtes et le bassin. Un client qui s’est penché d’un côté, par exemple en portant un sac lourd sur une hanche, lui a demandé de travailler dur.",
+          "simpler": "Sous les gros muscles du dos se trouvent des muscles plus petits qui relient les points osseux des vertèbres et maintiennent la colonne stable. Le carré des lombes, dans le bas du dos, vous fait pencher sur le côté."
+        },
+        {
+          "id": "m11-l3-front",
+          "heading": "L’équipe de devant",
+          "paragraphs": [
+            "La colonne est aussi soutenue par l’avant. Le grand droit de l’abdomen fléchit la colonne, comme pour se redresser en position assise. Les obliques externe et interne font tourner la taille et inclinent le tronc sur le côté. Le transverse de l’abdomen comprime l’abdomen.",
+            "Leurs fibres suivent des directions différentes, ce qui permet au tronc de bouger et de tourner dans de nombreuses directions, et aide à protéger les organes internes."
+          ],
+          "picture": "Une tente avec des cordes de tension sur tous les côtés. Les muscles du dos tirent par-derrière, les abdominaux tirent par-devant, et les obliques tirent en diagonale. Avec chaque corde qui tire, le mât (la colonne) reste droit.",
+          "memoryAid": {
+            "title": "Le dos redresse, le devant plie",
+            "text": "Les érecteurs du rachis étendent (redressent). Le grand droit fléchit (il vous assoit). Les obliques tournent et inclinent. Le carré des lombes incline depuis l’arrière."
+          },
+          "movements": {
+            "everyday": "Se redresser dans son lit, se tourner pour atteindre la banquette arrière, et se raidir avant de soulever.",
+            "yoga": "Garder le tronc horizontal dans la Planche, et le tourner dans une Torsion assise."
+          },
+          "onTheCouch": "Quand un client a mal au bas du dos, pensez aux cordes de tension : les abdominaux font partie du même système, et vous avez vu les obliques au module 5 et comme auxiliaires respiratoires au module 9.",
+          "simpler": "Les muscles du ventre aident à soutenir la colonne depuis l’avant. Le grand droit fait pencher le tronc vers l’avant, les obliques le tournent et l’inclinent sur le côté, et le transverse comprime le ventre."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m11-q3-1",
+          "prompt": "Quelle est l’action principale des muscles érecteurs du rachis ?",
+          "options": [
+            "Fléchir la colonne",
+            "Étendre la colonne",
+            "Tourner uniquement la tête",
+            "Comprimer l’abdomen"
+          ],
+          "explanation": "Étendre la colonne : ils vous tiennent droit. La flexion est le rôle du grand droit, le rôle inverse. Tourner la tête est le travail du splénius du cou, et comprimer l’abdomen est celui du transverse de l’abdomen."
+        },
+        {
+          "id": "m11-q3-2",
+          "prompt": "Quelle colonne des muscles érecteurs est la plus proche de la colonne vertébrale ?",
+          "options": [
+            "L’iliocostal",
+            "Le long du dos",
+            "L’épineux",
+            "Le multifide"
+          ],
+          "explanation": "L’épineux, le S à la fin d’ILS, le brin le plus médial. L’iliocostal est le brin externe et le long du dos est celui du milieu. Le multifide fait partie des transversospinaux profonds, pas des érecteurs."
+        },
+        {
+          "id": "m11-q3-3",
+          "prompt": "Où vont les transversospinaux ?",
+          "options": [
+            "Des côtes au bassin",
+            "Des apophyses transverses aux apophyses épineuses",
+            "Du crâne à l’omoplate",
+            "D’un disque au suivant"
+          ],
+          "explanation": "Des apophyses transverses aux apophyses épineuses : le nom le dit. Des côtes au bassin se rapproche du carré des lombes, du crâne à l’omoplate correspond à un muscle du cou et de l’épaule, et les muscles s’attachent à l’os, pas aux disques."
+        },
+        {
+          "id": "m11-q3-4",
+          "prompt": "Quel muscle du bas du dos incline principalement la colonne sur le côté ?",
+          "options": [
+            "Le grand droit de l’abdomen",
+            "Le carré des lombes",
+            "L’épineux",
+            "Le transverse de l’abdomen"
+          ],
+          "explanation": "Le carré des lombes, le carré qui vous fait pencher sur le côté. Le grand droit fléchit la colonne, l’épineux l’étend surtout, et le transverse comprime l’abdomen."
+        },
+        {
+          "id": "m11-q3-5",
+          "prompt": "Quel est le rôle principal des minuscules muscles segmentaires entre chaque vertèbre ?",
+          "options": [
+            "De grands mouvements puissants",
+            "La respiration",
+            "Stabiliser la colonne",
+            "Fléchir la hanche"
+          ],
+          "explanation": "Stabiliser la colonne : ce sont les petites attaches de l’échafaudage. Les grands mouvements puissants viennent de gros muscles comme les érecteurs, la respiration est le rôle du diaphragme et des intercostaux, et la flexion de la hanche est le rôle des fléchisseurs de hanche."
+        }
+      ]
+    }
+  ]
+}

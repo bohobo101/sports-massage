@@ -1,0 +1,268 @@
+{
+  "lessons": [
+    {
+      "id": "m26-l1-patellofemoral",
+      "title": "Patellofemoraler Schmerz: Schmerz vorn am Knie",
+      "sections": [
+        {
+          "id": "m26-l1-what",
+          "heading": "Die Kniescheibe und ihre Rinne",
+          "paragraphs": [
+            "Die **Patella**, die Kniescheibe, gleitet in einer Rinne vorn am Oberschenkelknochen auf und ab, wenn sich das Knie beugt und streckt.",
+            "Der **patellofemorale Schmerz** ist ein dumpfer Schmerz vorn am Knie. Er kommt oft beim Treppensteigen, in der Hocke, beim Laufen oder bei langem Sitzen mit gebeugten Knien. Überlastung oder eine plötzliche Steigerung der Aktivität ist eine häufige Ursache, und manchmal läuft die Kniescheibe nicht gut in ihrer Rinne."
+          ],
+          "picture": "Ein Zug auf seinem Gleis. Fahren zu bald zu viele Züge oder sitzt einer etwas schief, leidet das Gleis.",
+          "memoryAid": {
+            "title": "Treppe, Hocke, Kinositz",
+            "text": "Steigen, Hocken und langes Sitzen mit gebeugten Knien sind die klassischen Auslöser."
+          },
+          "onTheCouch": "Frag nach Treppen, langem Sitzen und jeder kürzlichen Änderung beim Training, bei den Schuhen oder beim Laufuntergrund.",
+          "simpler": "Patellofemoraler Schmerz ist ein Schmerz vorn am Knie rund um die Kniescheibe. Treppen, Hocken und langes Sitzen lösen ihn oft aus, und zu viel zu früh ist eine häufige Ursache."
+        },
+        {
+          "id": "m26-l1-care",
+          "heading": "Belastung und Kraft",
+          "paragraphs": [
+            "Schmerzhafte Aktivitäten zurückfahren und Kraft aufbauen ist der übliche Plan. Eine Cochrane-Übersicht ergab, dass Übungen Schmerz verringern und die Funktion verbessern können und dass Arbeit an Hüften und Knien vielleicht mehr hilft als nur an den Knien. Die Evidenz ist von niedriger Qualität, daher ist keine einzelne Übung die beste.",
+            "Hol dringend Rat, wenn das Knie sehr schmerzhaft oder stark geschwollen ist, seine Form verändert hat, blockiert oder wegknickt, kein Gewicht tragen kann oder heiß und rot ist und Fieber dazukommt. Rate zur Hausärztin oder zum Hausarzt, wenn es sich innerhalb einiger Wochen nicht bessert."
+          ],
+          "picture": "Das Knie einer Marionette an zwei Fäden, einer vom Oberschenkel und einer von der Hüfte. Beide müssen gut ziehen.",
+          "memoryAid": {
+            "title": "Hüfte und Oberschenkel teilen die Last",
+            "text": "Stärke die Hüften ebenso wie die Vorderseite des Oberschenkels."
+          },
+          "onTheCouch": "Schau dir neben dem Knie auch die Hüfte an. Hüft- und Oberschenkelmuskeln helfen beide zu steuern, wo die Kniescheibe sitzt.",
+          "simpler": "Reduziere, was wehtut, und stärke dann Hüften und Oberschenkel. Hol dringend Rat, wenn das Knie blockiert, wegknickt, kein Gewicht trägt oder stark geschwollen ist."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m26-q1-1",
+          "prompt": "Was ist die Patella?",
+          "options": ["Die Kniescheibe", "Das Schienbein", "Der Oberschenkelmuskel", "Das Sprunggelenk"],
+          "answer": 0,
+          "explanation": "Die Patella ist die Kniescheibe. Das Schienbein ist die Tibia, der Oberschenkelmuskel ist ein Muskel, und das Sprunggelenk liegt weiter unten."
+        },
+        {
+          "id": "m26-q1-2",
+          "prompt": "Welche Alltagsbewegung löst oft patellofemoralen Schmerz aus?",
+          "options": ["Treppen hoch oder runter gehen", "Eine Tasse heben", "Blinzeln", "Lesen"],
+          "answer": 0,
+          "explanation": "Treppen belasten die Kniescheibe. Eine Tasse heben, Blinzeln und Lesen belasten das Knie kaum."
+        },
+        {
+          "id": "m26-q1-3",
+          "prompt": "Bei welchem Zeichen sollte die Klientin ärztlich untersucht werden?",
+          "options": ["Schmerz vorn am Knie auf Treppen", "Blockieren oder Wegknicken des Knies", "Leichte Steifheit nach dem Sitzen", "Unbehagen in der Hocke"],
+          "answer": 1,
+          "explanation": "Blockieren und Wegknicken müssen ärztlich abgeklärt werden. Die anderen Antworten gehören zum üblichen Muster dieser Beschwerde."
+        },
+        {
+          "id": "m26-q1-4",
+          "prompt": "Für welchen Übungsplan gibt es Hinweise, dass er beim patellofemoralen Schmerz am meisten hilft?",
+          "options": ["Hüften und Knie zusammen", "Nur die Knie", "Dehnungen für den Nacken", "Völlige Ruhe"],
+          "answer": 0,
+          "explanation": "Eine Cochrane-Übersicht ergab, dass Übungen für Hüfte und Knie zusammen den Schmerz stärker verringern können als Knieübungen allein. Die Evidenz ist von niedriger Qualität, aber völlige Ruhe oder Nackendehnungen werden hier nicht gestützt."
+        }
+      ]
+    },
+    {
+      "id": "m26-l2-itb",
+      "title": "Tractus iliotibialis: die Außenseite des Knies",
+      "sections": [
+        {
+          "id": "m26-l2-what",
+          "heading": "Was das Band ist",
+          "paragraphs": [
+            "Der **Tractus iliotibialis (ITB)** ist ein dickes Faszienband an der Außenseite des Oberschenkels, von der Hüfte bis knapp unter das Knie. Der Musculus tensor fasciae latae und der große Gesäßmuskel strahlen beide in ihn ein.",
+            "Schmerz durch den ITB spürt man außen am Knie, oft bei Menschen, die laufen oder Rad fahren. Früher machte man das Reiben des Bandes über den Knochen verantwortlich. Eine Studie an Leichenpräparaten und Bildaufnahmen legt nahe, dass das Band stattdessen bei etwa 30 Grad Kniebeugung gegen eine Schicht empfindlichen Fettgewebes gedrückt wird."
+          ],
+          "picture": "Ein Sicherheitsgurt über einem weichen Kissen. Der Gurt rutscht kaum, aber jedes Mal, wenn er sich spannt, wird das Kissen gequetscht.",
+          "memoryAid": {
+            "title": "Band außen, gedrückt statt gerieben",
+            "text": "Das Band verläuft außen, und Druck auf das Gewebe darunter ist die führende Erklärung."
+          },
+          "onTheCouch": "Frag nach dem Training, vor allem nach Laufen und Radfahren, und wo genau es wehtut. Vergleiche beide Seiten und untersuche neben dem Knie auch die Hüfte.",
+          "simpler": "Der Tractus iliotibialis ist ein kräftiges Band an der Außenseite des Oberschenkels. Schmerz außen am Knie kann daher kommen, dass das Band auf empfindliches Gewebe drückt, wenn sich das Knie immer wieder beugt."
+        },
+        {
+          "id": "m26-l2-care",
+          "heading": "Umgang mit ITB-Schmerz",
+          "paragraphs": [
+            "Die auslösende Aktivität zurückzufahren ist ein vernünftiger Anfang. In einer Übersichtsarbeit hatten Läuferinnen mit ITB-Schmerz weniger Kraft in den Hüftabduktoren, deshalb gehört Hüftkräftigung oft dazu. Das zeigt einen Zusammenhang, keine bewiesene Ursache.",
+            "Das Band selbst wirst du kaum dehnen. In einer Studie verlängerte es sich um weniger als ein halbes Prozent, wenn sich der einstrahlende Muskel anspannte. Arbeite stattdessen an den Muskeln rund um die Hüfte. Hol dringend Rat, wenn das Knie blockiert, wegknickt oder stark geschwollen ist."
+          ],
+          "picture": "Der Versuch, einen Ledergürtel mit den Händen zu dehnen. Weit kommt man nicht, aber man kann die Schnalle verstellen.",
+          "memoryAid": {
+            "title": "Gürtel lassen, Muskeln bearbeiten",
+            "text": "Das Band dehnt sich kaum. Die Muskeln an der Hüfte sind der Teil, den du verändern kannst."
+          },
+          "onTheCouch": "Bitte die Klientin, dir ihre übliche Strecke oder Bewegung zu zeigen, und schlage dann eine Änderung vor, die sie bis zur nächsten Sitzung ausprobieren kann.",
+          "simpler": "Reduziere das Laufen oder Radfahren, das es auslöst, und kräftige die Hüfte. Das Band selbst dehnt sich kaum, arbeite also an den Muskeln, die daran ziehen. Ein blockierendes oder stark geschwollenes Knie braucht dringend Rat."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m26-q2-1",
+          "prompt": "Wo verläuft der Tractus iliotibialis?",
+          "options": ["An der Innenseite des Oberschenkels", "An der Außenseite des Oberschenkels", "Quer über die Kniekehle", "Unter dem Fuß"],
+          "answer": 1,
+          "explanation": "Das Band verläuft an der Außenseite des Oberschenkels. Innenseite, Kniekehle und Fußsohle sind nicht sein Weg."
+        },
+        {
+          "id": "m26-q2-2",
+          "prompt": "Welcher Muskel strahlt in den Tractus iliotibialis ein?",
+          "options": ["Musculus tensor fasciae latae", "Musculus soleus", "Musculus tibialis posterior", "Platysma"],
+          "answer": 0,
+          "explanation": "Der Musculus tensor fasciae latae strahlt zusammen mit dem großen Gesäßmuskel in das Band ein. Musculus soleus, Musculus tibialis posterior und Platysma gehören nicht dazu."
+        },
+        {
+          "id": "m26-q2-3",
+          "prompt": "Warum hilft es wohl wenig, das Band selbst zu dehnen?",
+          "options": ["Es verlängert sich kaum", "Es besteht aus Knochen", "Es gehört zur Wade", "Es ist immer gerissen"],
+          "answer": 0,
+          "explanation": "In einer Studie verlängerte es sich um weniger als ein halbes Prozent. Es ist zähe Faszie, kein Knochen, und ein Riss ist nicht das übliche Problem."
+        },
+        {
+          "id": "m26-q2-4",
+          "prompt": "Was verursacht laut der anatomischen Studie den ITB-Schmerz?",
+          "options": ["Das Band drückt auf eine Schicht empfindlichen Fettgewebes", "Eine gebrochene Kniescheibe", "Ein eingeklemmter Nerv im Fuß", "Zu starkes Dehnen der Wade"],
+          "answer": 0,
+          "explanation": "Das Band scheint bei etwa 30 Grad Kniebeugung auf empfindliches Fettgewebe zu drücken. Die ältere Idee war das Reiben über den Knochen, was die Studie infrage stellte."
+        }
+      ]
+    },
+    {
+      "id": "m26-l3-plantar",
+      "title": "Plantarfaszie: der Schmerz unter der Ferse",
+      "sections": [
+        {
+          "id": "m26-l3-what",
+          "heading": "Die zähe Platte der Fußsohle",
+          "paragraphs": [
+            "Die **Plantarfaszie** ist ein kräftiges Gewebeband entlang der Fußsohle, von der Ferse bis zum Vorderfuß. Sie stützt das Fußgewölbe und fängt die Belastungen beim Gehen und Laufen ab.",
+            "Die **Plantarfasziitis** ist Schmerz unter der Ferse und am Fußgewölbe. Er ist oft bei den ersten Schritten nach Schlaf oder Ruhe am schlimmsten, lässt nach, sobald die Klientin in Bewegung kommt, und kehrt nach langem Stehen, Gehen oder Laufen zurück."
+          ],
+          "picture": "Eine Bogensehne entlang der Fußsohle. Die Spannung hält das Gewölbe oben, und zu viel Zug reizt sie an der Ferse.",
+          "memoryAid": {
+            "title": "Erste Schritte tun weh",
+            "text": "Morgenschmerz unter der Ferse ist ein klassisches Zeichen der Plantarfaszie."
+          },
+          "onTheCouch": "Frag nach den ersten Schritten am Morgen, nach Stunden im Stehen auf harten Böden und nach jeder neuen Aktivität. Suche die druckempfindliche Stelle, die meist knapp vor dem Fersenbein liegt.",
+          "simpler": "Die Plantarfaszie ist ein kräftiges Band unter dem Fuß, das das Gewölbe stützt. Ist sie gereizt, tut die Ferse bei den ersten Schritten nach der Ruhe am meisten weh."
+        },
+        {
+          "id": "m26-l3-care",
+          "heading": "Versorgung und Weiterverweisung",
+          "paragraphs": [
+            "Gepolsterte Schuhe mit guter Gewölbestütze, weniger Stehen und regelmäßige Dehnungen für Wade und Fußsohle sind der übliche Anfang. In einer kleinen Studie brachte langsames Wadenheben mit einem Handtuch unter den Zehen nach drei Monaten bessere Ergebnisse als Dehnen, nach einem Jahr waren beide Gruppen aber ähnlich.",
+            "Rate zur Hausärztin oder zum Hausarzt, wenn der Schmerz stark ist, zunimmt oder nach zwei Wochen Selbstpflege nicht besser ist. Auch Kribbeln oder Gefühlsverlust im Fuß gehört zur Hausärztin oder zum Hausarzt, ebenso jeder Fußschmerz bei einer Klientin mit Diabetes."
+          ],
+          "picture": "Ein zu oft gedehntes Gummiband. Schone es und baue es langsam auf, statt ruckartig daran zu ziehen.",
+          "memoryAid": {
+            "title": "Wade, Sohle, Schuhe",
+            "text": "Prüfe die Wade, behandle die Sohle sanft und schau dir die Schuhe an."
+          },
+          "onTheCouch": "Frag, welche Schuhe die Klientin am meisten trägt. Flipflops, hohe Absätze und nackte Füße auf harten Böden können es alle verschlimmern.",
+          "simpler": "Gute Schuhe, weniger Stehen und Dehnungen für Wade und Sohle sind der übliche Anfang. Geh zur Hausärztin oder zum Hausarzt, wenn es nach zwei Wochen nicht besser ist, wenn der Fuß kribbelt oder sich taub anfühlt oder wenn die Klientin Diabetes hat."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m26-q3-1",
+          "prompt": "Wo verläuft die Plantarfaszie?",
+          "options": ["Entlang der Fußsohle, von der Ferse zu den Zehen", "An der Rückseite des Oberschenkels", "Quer oben über das Knie", "Im Inneren des Ohrs"],
+          "answer": 0,
+          "explanation": "Die Plantarfaszie verläuft entlang der Fußsohle. Oberschenkelrückseite, Knie und Ohr sind nicht ihr Weg."
+        },
+        {
+          "id": "m26-q3-2",
+          "prompt": "Wann ist der Schmerz der Plantarfaszie oft am schlimmsten?",
+          "options": ["Bei den ersten Schritten am Morgen", "Beim Sitzen mit hochgelegten Füßen", "Beim Schwimmen", "Im Schlaf"],
+          "answer": 0,
+          "explanation": "Die ersten Schritte am Morgen sind eine klassische Zeit für Schmerz der Plantarfaszie. Sitzen mit hochgelegten Füßen und Schwimmen entlasten, und im Schlaf wird die Sohle nicht belastet."
+        },
+        {
+          "id": "m26-q3-3",
+          "prompt": "Bei welchem Zeichen sollte die Klientin zur Hausärztin oder zum Hausarzt gehen?",
+          "options": ["Schmerz bei den ersten Schritten am Morgen", "Kribbeln oder Gefühlsverlust im Fuß", "Leichte Druckempfindlichkeit an der Ferse", "Unbehagen nach einem langen Spaziergang"],
+          "answer": 1,
+          "explanation": "Kribbeln oder Gefühlsverlust gehört zur Hausärztin oder zum Hausarzt. Die anderen drei gehören zum üblichen Muster der Plantarfasziitis."
+        },
+        {
+          "id": "m26-q3-4",
+          "prompt": "Eine Klientin mit Diabetes hat leichten Fersenschmerz. Was rätst du?",
+          "options": ["Ihn ignorieren, weil er leicht ist", "Zur Hausärztin oder zum Hausarzt gehen", "Barfuß gehen, um den Fuß abzuhärten", "Sechs Monate warten"],
+          "answer": 1,
+          "explanation": "Fußprobleme können bei Diabetes schwerer verlaufen, deshalb sollte selbst leichter Schmerz abgeklärt werden. Abwarten oder Barfußgehen könnte ein Problem verschlimmern."
+        }
+      ]
+    },
+    {
+      "id": "m26-l4-ankle-foot",
+      "title": "Sprunggelenk und Fuß: Verstauchungen und was man prüft",
+      "sections": [
+        {
+          "id": "m26-l4-what",
+          "heading": "Das Sprunggelenk als Scharnier",
+          "paragraphs": [
+            "Das Sprunggelenk ist ein Scharniergelenk, es bewegt den Fuß also nur nach oben und unten. Das Kippen des Fußes nach innen und außen geschieht in den Gelenken direkt darunter. Bänder auf beiden Seiten halten das Sprunggelenk stabil.",
+            "Etwa neun von zehn Verstauchungen des Sprunggelenks passieren, wenn der Fuß nach innen umknickt und die äußeren Bänder überdehnt, vor allem das **Ligamentum fibulotalare anterius** und das **Ligamentum calcaneofibulare**. Modul 17 behandelt das umgeknickte Sprunggelenk ausführlich, diese Lektion ergänzt, wie man es prüft."
+          ],
+          "picture": "Ein Türscharnier mit einem lockeren Stift auf einer Seite. Drückt man falsch, gibt die lockere Seite nach.",
+          "memoryAid": {
+            "title": "Nach innen gerollt, außen gerissen",
+            "text": "Der Fuß rollt nach innen, und die äußeren Bänder fangen die Belastung ab."
+          },
+          "onTheCouch": "Frag, wie es passiert ist, ob die Klientin ein Knallen oder Knacken gehört hat und ob sie danach gehen konnte. Auch frühere Verstauchungen zählen, weil sie das Risiko für eine weitere erhöhen.",
+          "simpler": "Das Sprunggelenk ist ein Scharnier, das den Fuß nach oben und unten bewegt. Die meisten Verstauchungen passieren, wenn der Fuß nach innen umknickt und die Bänder außen überdehnt."
+        },
+        {
+          "id": "m26-l4-check",
+          "heading": "Ein einfacher Check und Weiterverweisung",
+          "paragraphs": [
+            "Vergleiche beide Sprunggelenke auf Schwellung, Bluterguss und Druckempfindlichkeit und beobachte, wie die Klientin geht. Bei einer Verstauchung sitzt die Druckempfindlichkeit oft direkt über den verletzten Bändern. Druckschmerz auf dem Knochen ist ein Grund, auf einen Bruch zu prüfen.",
+            "Schick die Klientin in die Notaufnahme oder wähle den örtlichen Notruf bei einem Knacken im Moment der Verletzung, veränderter Form, Taubheit oder Kribbeln oder blauer, grauer oder kalter Haut. Wenn sie den Fuß nicht belasten kann, wende dich an den ärztlichen Bereitschaftsdienst oder die Hausarztpraxis. Massiere in den ersten ein bis zwei Tagen nicht, weil das die Schwellung verstärken kann."
+          ],
+          "picture": "Eine Checkliste auf einem Klemmbrett, jedes Kästchen von den Zehen bis zum Schienbein abgehakt.",
+          "memoryAid": {
+            "title": "Zehen zuerst, beide Seiten",
+            "text": "Prüfe zuerst den Fuß, geh dann das Bein hinauf und vergleiche immer beide Seiten."
+          },
+          "onTheCouch": "Bitte die Klientin, ein paar Schritte zu gehen, und achte auf Hinken oder Schmerz beim Belasten.",
+          "simpler": "Vergleiche beide Sprunggelenke und schau der Klientin beim Gehen zu. Ein Knacken, veränderte Form, Taubheit oder kalte Haut heißt Notaufnahme. Massiere eine frische Verstauchung in den ersten ein bis zwei Tagen nicht."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m26-q4-1",
+          "prompt": "Welche Art von Gelenk ist das Sprunggelenk?",
+          "options": ["Ein Scharniergelenk", "Ein Kugelgelenk", "Ein Drehgelenk", "Ein unbewegliches Gelenk"],
+          "answer": 0,
+          "explanation": "Das Sprunggelenk ist ein Scharnier, das den Fuß nach oben und unten bewegt. Durch das Kippen kann es nach mehr aussehen, doch das geschieht in den Gelenken unterhalb."
+        },
+        {
+          "id": "m26-q4-2",
+          "prompt": "Eine Klientin kann das Sprunggelenk gar nicht belasten und hat eine sichtbare Fehlstellung. Was tust du?",
+          "options": ["Sanft massieren", "Zur dringenden ärztlichen Abklärung verweisen", "Einfach weitergehen, bis es nachlässt", "Fest wickeln und abwarten"],
+          "answer": 1,
+          "explanation": "Nicht belasten können und eine Fehlstellung sprechen für einen möglichen Bruch, also verweise dringend. Die anderen Möglichkeiten können schaden."
+        },
+        {
+          "id": "m26-q4-3",
+          "prompt": "Welche Bänder werden beim Umknicken des Sprunggelenks am häufigsten überdehnt?",
+          "options": ["Die äußeren Bänder", "Nur die inneren Bänder", "Die Bänder des Schädels", "Nur die Kniebänder"],
+          "answer": 0,
+          "explanation": "Meist werden die äußeren Bänder überdehnt, wenn der Fuß nach innen umknickt. Die anderen Bänder sind nicht die übliche Stelle beim Umknicken."
+        },
+        {
+          "id": "m26-q4-4",
+          "prompt": "Eine Klientin hat sich gestern das Sprunggelenk verstaucht. Solltest du es heute massieren?",
+          "options": ["Ja, so tief wie möglich", "Nein, Massage kann in den ersten ein bis zwei Tagen die Schwellung verstärken", "Ja, aber nur mit heißen Steinen", "Nur wenn sie nicht darauf stehen kann"],
+          "answer": 1,
+          "explanation": "Der NHS rät in den ersten ein bis zwei Tagen von Massage und Wärme ab. Kann die Klientin nicht darauf stehen, braucht sie ärztlichen Rat, keine Massage."
+        }
+      ]
+    }
+  ]
+}

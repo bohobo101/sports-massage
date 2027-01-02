@@ -1,0 +1,282 @@
+{
+  "lessons": [
+    {
+      "id": "m3-l1-joint-types",
+      "title": "Drei Arten von Gelenken",
+      "sections": [
+        {
+          "id": "m3-l1-what-joins",
+          "heading": "Was die Knochen zusammenhält",
+          "paragraphs": [
+            "Ein Gelenk ist jede Stelle, an der sich zwei Knochen treffen. Wir ordnen Gelenke danach, was den Spalt zwischen den Knochen ausfüllt.",
+            "In einer **Faserverbindung** sind die Knochen durch straffes Bindegewebe miteinander verbunden. Die Schädelnähte zwischen den Schädelknochen sind das klassische Beispiel.",
+            "In einer **Knorpelverbindung** sind die Knochen durch Knorpel verbunden. Beispiele sind die Schambeinfuge vorn am Becken und die Bandscheiben zwischen deinen Wirbeln.",
+            "In einem **echten Gelenk** (Synovialgelenk) sind die Knochen gar nicht direkt verbunden. Sie treffen sich in einer mit Flüssigkeit gefüllten Kapsel. Das sind die häufigsten Gelenke im Körper, und sie bewegen sich frei: denk an Knie, Hüfte, Schulter, Ellenbogen."
+          ],
+          "picture": "Drei Arten, zwei Holzbretter zu verbinden: mit starkem Faden zusammennähen (Faser), einen Gummipuffer dazwischenkleben (Knorpel) oder in eine verschlossene Tüte mit Öl legen, damit sie gleiten (Synovial).",
+          "memoryAid": {
+            "title": "Faser hält, Knorpel polstert, Synovial schwingt",
+            "text": "Faserverbindungen halten die Knochen fest. Knorpelverbindungen polstern und geben ein bisschen nach. Synoviale Gelenke schwingen frei."
+          },
+          "onTheCouch": "Fast jedes Gelenk, das du dehnst oder bewegst, ist ein echtes Gelenk. Faser- und Knorpelverbindungen gibt es auch, aber du bewegst sie nicht durch einen Bewegungsumfang.",
+          "simpler": "Faserverbindungen sind mit zähem Gewebe verbunden (Schädel). Knorpelverbindungen sind durch Knorpel verbunden (Bandscheiben). Echte Gelenke liegen in einer mit Flüssigkeit gefüllten Kapsel und bewegen sich frei (Knie, Schulter)."
+        },
+        {
+          "id": "m3-l1-how-much",
+          "heading": "Wie viel jedes Gelenk sich bewegt",
+          "paragraphs": [
+            "Es gibt eine zweite Art, Gelenke zu ordnen: nach ihrem Bewegungsausmaß.",
+            "Eine **Synarthrose** bewegt sich nicht oder kaum, wie die Schädelnähte. Ihre Aufgabe ist der Schutz.",
+            "Eine **Amphiarthrose** bewegt sich ein wenig, wie die Bandscheiben zwischen den Wirbeln oder die Schambeinfuge.",
+            "Eine **Diarthrose** bewegt sich frei. Jedes echte Gelenk ist eine Diarthrose."
+          ],
+          "picture": "Ein verschlossener Einmachdeckel (fest), ein wackelndes Tischbein (bewegt sich ein wenig) und eine Schwingtür (bewegt sich frei).",
+          "memoryAid": {
+            "title": "Verschlossen, Amphibie, Tänzer",
+            "text": "SYNarthrose: Das Gelenk ist fest verschlossen, wie ein Schloss. AMPHIarthrose ist wie eine Amphibie, ein bisschen von beidem: Sie bewegt sich ein wenig. DIarthrose tanzt DIrekt frei. S, A, D läuft von wenig Bewegung zu viel Bewegung."
+          },
+          "onTheCouch": "Eine einzelne Bandscheibe erlaubt nur wenig Bewegung, aber addiere alle Bandscheiben der Wirbelsäule, und sie biegt sich ein gutes Stück. Deshalb behandelst du die Wirbelsäule als Kette und nicht als ein einzelnes Gelenk.",
+          "simpler": "Manche Gelenke bewegen sich nicht (Schädel), manche ein wenig (Bandscheiben), und manche frei (echte Gelenke wie das Knie)."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m3-q1-1",
+          "prompt": "Die Schädelnähte zwischen den Schädelknochen sind welche Art von Gelenk?",
+          "options": [
+            "Synovial",
+            "Knorpelverbindung",
+            "Faserverbindung",
+            "Kugelgelenk"
+          ],
+          "answer": 2,
+          "explanation": "Die Nähte sind Faserverbindungen: zähes Bindegewebe hält die Schädelknochen fest. Echte Gelenke bewegen sich frei, was der Schädel nicht darf, Knorpelverbindungen nutzen Knorpel, und das Kugelgelenk ist eine Form des echten Gelenks."
+        },
+        {
+          "id": "m3-q1-2",
+          "prompt": "Was ist das Besondere an einem echten Gelenk?",
+          "options": [
+            "Die Knochen sind verwachsen",
+            "Die Knochen treffen sich in einer mit Flüssigkeit gefüllten Kapsel",
+            "Die Knochen sind durch Fasern vernäht",
+            "Es bewegt sich nie"
+          ],
+          "answer": 1,
+          "explanation": "In einem echten Gelenk sind die Knochen nicht direkt verbunden: Sie treffen sich in einer Kapsel mit Flüssigkeit, die freie Bewegung erlaubt. Verwachsene oder vernähte Knochen beschreiben Faserverbindungen, und „bewegt sich nie“ ist das Gegenteil eines echten Gelenks."
+        },
+        {
+          "id": "m3-q1-3",
+          "prompt": "Eine Bandscheibe erlaubt ein wenig Bewegung. Welcher Begriff passt?",
+          "options": [
+            "Synarthrose",
+            "Amphiarthrose",
+            "Diarthrose",
+            "Naht"
+          ],
+          "answer": 1,
+          "explanation": "Die Amphiarthrose bewegt sich ein wenig. Die Synarthrose ist verschlossen (keine Bewegung), die Diarthrose tanzt frei, und eine Naht ist ein Schädelgelenk."
+        }
+      ]
+    },
+    {
+      "id": "m3-l2-cartilage-synovial",
+      "title": "Knorpel und das Innere eines echten Gelenks",
+      "sections": [
+        {
+          "id": "m3-l2-three-cartilages",
+          "heading": "Drei Arten von Knorpel",
+          "paragraphs": [
+            "Knorpel ist ein fester, biegsamer Bindegewebsstoff. Seine Zellen heißen **Chondrozyten**.",
+            "**Hyaliner Knorpel** ist der häufigste. Er ist glatt und glasig und bedeckt die Enden der Knochen in beweglichen Gelenken. Du findest ihn auch im Brustkorb und in der Nase.",
+            "**Faserknorpel** ist voll mit dicken Kollagenbündeln und daher zäh. Die Menisken im Knie und die Bandscheiben der Wirbelsäule sind Faserknorpel.",
+            "**Elastischer Knorpel** hat dehnbare Fasern und springt daher wieder in seine Form zurück. Deine Ohrmuschel ist elastischer Knorpel.",
+            "Knorpel hat keine eigene Blutversorgung. Nährstoffe müssen durch ihn hindurchsickern, weshalb er sehr langsam heilt."
+          ],
+          "picture": "Eine Glasmurmel am Knochenende (hyalin), eine zähe Gummischeibe zwischen zwei Wirbeln (Faserknorpel) und ein weiches Ohr, das du nach vorn faltest und loslässt (elastisch).",
+          "memoryAid": {
+            "title": "Hyalin hält, Faser kämpft, Elastisch im Ohr",
+            "text": "Hyalin hält die glatten Knochenenden. Faserknorpel kämpft gegen die Kraft in Knien und Bandscheiben. Zum elastischen: Probier es jetzt aus. Falte die Ohrspitze nach vorn und lass los. Sie schnellt sofort zurück, weil sie aus elastischem Knorpel besteht."
+          },
+          "onTheCouch": "Einer Klientin mit einem Meniskusriss im Knie wird vielleicht gesagt, dass es langsam oder gar nicht ganz heilt. Jetzt weißt du warum: Faserknorpel hat keine eigene Blutversorgung.",
+          "simpler": "Hyaliner Knorpel bedeckt die Knochenenden. Faserknorpel ist zäh (Kniemenisken, Bandscheiben). Elastischer Knorpel biegt sich (Ohr). Knorpel heilt langsam, weil er keine Blutversorgung hat."
+        },
+        {
+          "id": "m3-l2-inside",
+          "heading": "Im Inneren eines echten Gelenks",
+          "paragraphs": [
+            "Jedes echte Gelenk hat dieselbe Grundausstattung.",
+            "Eine **Gelenkkapsel** aus Bindegewebe umhüllt das Gelenk. Ihre innere Auskleidung, die **Synovialmembran**, bildet die **Gelenkflüssigkeit**, die das Gelenk schmiert und den Knorpel ernährt.",
+            "Die Knochenenden sind mit glattem, hyalinem **Gelenkknorpel** überzogen.",
+            "**Bänder** sind starke Stränge, die Knochen mit Knochen verbinden und das Gelenk davon abhalten, zu weit zu gehen. **Sehnen** sind etwas anderes: Sie verbinden Muskel mit Knochen.",
+            "Viele Gelenke haben außerdem einen **Schleimbeutel** (Bursa), einen kleinen, mit Flüssigkeit gefüllten Sack, der die Reibung verringert, wo eine Sehne, ein Muskel oder die Haut über den Knochen gleitet."
+          ],
+          "picture": "Eine verschlossene Ölkanne (die Kapsel), in der zwei polierte Murmeln (Knochenenden mit Knorpelkappe) gegeneinanderrollen, zusammengehalten von Gepäckgurten (Bänder).",
+          "memoryAid": {
+            "title": "Band verbindet Knochen, Sehne zieht",
+            "text": "Band verBindet Knochen mit Knochen: B, K, K. Sehne zieht: Der Muskel zieht über seine Sehne am Knochen. Bursa klingt nach Börse: ein kleiner Geldbeutel voll Flüssigkeit."
+          },
+          "onTheCouch": "Eine Verstauchung ist ein gedehntes oder gerissenes Band. Eine Muskelzerrung ist ein gedehnter oder gerissener Muskel. Du behandelst sie unterschiedlich, deshalb ist es ab dem ersten Tag wichtig zu wissen, welches Gewebe was verbindet.",
+          "simpler": "Ein echtes Gelenk hat eine Kapsel, Flüssigkeit zum Schmieren, glatten Knorpel auf den Knochenenden, Bänder, die Knochen mit Knochen verbinden, und manchmal einen Schleimbeutel, der die Reibung verringert."
+        },
+        {
+          "id": "m3-l2-six-shapes",
+          "heading": "Sechs Formen echter Gelenke",
+          "paragraphs": [
+            "Echte Gelenke gibt es in sechs Formen, und die Form bestimmt, wie sie sich bewegen.",
+            "**Scharniergelenk**: wie eine Tür, nur in eine Richtung. Ellenbogen-, Knie-, Sprunggelenk- und Fingergelenke. **Zapfengelenk**: ein Knochen dreht sich um einen anderen, wie C1, der sich auf C2 dreht, wenn du den Kopf schüttelst.",
+            "**Eigelenk** (Ellipsoidgelenk): ein ovaler Kopf in einer ovalen Pfanne, wie an den Fingerknöcheln und am Handgelenk. **Sattelgelenk**: zwei gewölbte Flächen, die wie ein Reiter im Sattel ineinanderpassen, wie an der Daumenwurzel.",
+            "**Ebenes Gelenk**: flache Flächen, die gleiten, wie die kleinen Knochen von Hand- und Fußwurzel. **Kugelgelenk**: Hüfte und Schulter, die sich in jede Richtung bewegen.",
+            "Die Schulter hat eine flache Pfanne und ist deshalb das beweglichste Gelenk. Die Hüfte hat eine tiefe Pfanne und starke Bänder, sie tauscht also etwas Beweglichkeit gegen Stabilität ein."
+          ],
+          "picture": "Ein Türscharnier, ein Drehstuhl, ein Ei im Löffel, ein Pferdesattel, zwei Teller, die über den Tisch gleiten, und eine Kugel in einem Becher.",
+          "memoryAid": {
+            "title": "Benannt nach ihrer Form",
+            "text": "Scharnier wie eine Tür. Zapfen wie ein Drehstuhl. Eigelenk wie ein Ei im Löffel. Sattel wie ein Pferdesattel. Eben wie Teller, die gleiten. Kugel wie eine Kugel im Becher."
+          },
+          "onTheCouch": "Die flache Pfanne der Schulter schafft Bewegungsumfang, kostet aber Stabilität. Deshalb arbeiten die Muskeln um sie herum so hart, und deshalb kommen Schulterprobleme bei Klientinnen und Klienten so häufig vor.",
+          "simpler": "Sechs Formen: Scharnier (Ellenbogen), Zapfen (oberer Hals), Eigelenk (Fingerknöchel), Sattel (Daumen), ebenes Gelenk (Handwurzelknochen), Kugelgelenk (Hüfte, Schulter)."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m3-q2-1",
+          "prompt": "Die Menisken im Knie bestehen aus welchem Knorpel?",
+          "options": [
+            "Hyalin",
+            "Elastisch",
+            "Faserknorpel",
+            "Knochen"
+          ],
+          "answer": 2,
+          "explanation": "Faserknorpel kämpft gegen die Kraft, deshalb findet man ihn in den Kniemenisken und den Bandscheiben. Hyaliner Knorpel bedeckt die Knochenenden im Gelenk, was verlockend ist, aber er ist nicht der Meniskus. Elastischer Knorpel sitzt im Ohr."
+        },
+        {
+          "id": "m3-q2-2",
+          "prompt": "Warum heilt Knorpel langsam?",
+          "options": [
+            "Er hat keine eigene Blutversorgung",
+            "Er besteht aus Knochen",
+            "Er hat zu viele Nerven",
+            "Er bewegt sich immer"
+          ],
+          "answer": 0,
+          "explanation": "Knorpel hat keine eigene Blutversorgung, deshalb müssen Nährstoffe langsam hindurchsickern. Er ist kein Knochen, und Nerven oder Bewegung sind nicht der Grund für die langsame Heilung."
+        },
+        {
+          "id": "m3-q2-3",
+          "prompt": "Was verbindet Knochen mit Knochen?",
+          "options": [
+            "Sehne",
+            "Band",
+            "Schleimbeutel",
+            "Gelenkflüssigkeit"
+          ],
+          "answer": 1,
+          "explanation": "Band verbindet Knochen mit Knochen. Sehnen sind die verlockende falsche Antwort: Der Muskel zieht über sie am Knochen, sie verbinden also Muskel mit Knochen. Ein Schleimbeutel verringert die Reibung, und die Gelenkflüssigkeit schmiert das Gelenk."
+        },
+        {
+          "id": "m3-q2-4",
+          "prompt": "Welches Gelenk ist das beweglichste im Körper?",
+          "options": [
+            "Hüfte",
+            "Ellenbogen",
+            "Schulter",
+            "Knie"
+          ],
+          "answer": 2,
+          "explanation": "Die Schulter ist ein Kugelgelenk mit flacher Pfanne, deshalb bewegt sie sich am meisten. Die Hüfte ist ebenfalls ein Kugelgelenk, aber ihre tiefe Pfanne tauscht Beweglichkeit gegen Stabilität. Ellenbogen und Knie sind Scharniergelenke."
+        }
+      ]
+    },
+    {
+      "id": "m3-l3-movements",
+      "title": "Die sechs Bewegungen echter Gelenke",
+      "sections": [
+        {
+          "id": "m3-l3-six",
+          "heading": "Beugen, strecken, weg, zurück, drehen, kreisen",
+          "paragraphs": [
+            "**Flexion** beugt ein Gelenk und verkleinert den Winkel. **Extension** streckt es wieder. Beides geschieht in der Sagittalebene (vor und zurück).",
+            "**Abduktion** führt eine Extremität von der Mittellinie weg. **Adduktion** führt sie zurück zur oder über die Mittellinie. Beides geschieht in der Frontalebene (seitlich).",
+            "**Rotation** dreht einen Knochen um seine eigene lange Achse. Die mediale Rotation dreht die Vorderseite zur Mittellinie, die laterale Rotation dreht sie davon weg. Das geschieht in der Transversalebene.",
+            "**Zirkumduktion** bewegt eine Extremität kreisförmig, wie wenn du mit dem Arm einen Kegel in die Luft zeichnest. Sie verbindet Flexion, Abduktion, Extension und Adduktion."
+          ],
+          "picture": "Steh auf und mach die Reihe: Beuge den Ellenbogen (Flexion), streck ihn wieder (Extension), mach einen Hampelmann mit dem Arm zur Seite (Abduktion), führ ihn zurück (Adduktion), dreh den gestreckten Arm, sodass die Handfläche nach hinten zeigt (Rotation), und dann zeichne einen großen Kreis (Zirkumduktion).",
+          "memoryAid": {
+            "title": "Abduktion führt weg, Adduktion führt heran",
+            "text": "Abduktion führt den Arm von der Mitte weg, Adduktion führt ihn heran. Nimm ihn ab, und du nimmst ihn weg. Addier ihn, und du bringst ihn zurück."
+          },
+          "onTheCouch": "Der Bewegungsumfang wird mit diesen Wörtern gemessen. „Hüftflexion rechts eingeschränkt“ sagt einer anderen Therapeutin genau, welche Bewegung sie prüfen soll.",
+          "simpler": "Flexion beugt, Extension streckt. Abduktion bewegt von der Mitte weg, Adduktion zurück. Rotation dreht. Zirkumduktion zeichnet einen Kreis."
+        },
+        {
+          "id": "m3-l3-special",
+          "heading": "Die Gelenke, die das Muster brechen",
+          "paragraphs": [
+            "Am Sprunggelenk heißt es **Dorsalextension**, wenn man den Fußrücken zum Schienbein hebt. **Plantarflexion** heißt, die Zehen nach unten zu strecken.",
+            "An der Schulter zählt jede Vorwärtsbewegung des Arms als Flexion, auch wenn du ihn gerade über den Kopf hebst.",
+            "Am Unterarm ist das Drehen der Handfläche nach oben (in der anatomischen Grundstellung nach vorn) die **Supination**, und Speiche und Elle liegen nebeneinander. Das Drehen nach unten ist die **Pronation**, und die Speiche kreuzt über die Elle.",
+            "**Hyperextension** heißt, ein Gelenk über seine normale Streckung hinaus zu strecken. Sie kann mit einer Verletzung einhergehen, besonders an Scharniergelenken wie Knie und Ellenbogen."
+          ],
+          "picture": "Eine Schale Suppe auf der nach oben gedrehten Handfläche halten (Supination). Kipp die Hand um, und die Suppe läuft überall hin: Handfläche nach unten, Pronation.",
+          "memoryAid": {
+            "title": "Supination trägt die Suppe",
+            "text": "SUPINATION: Handfläche nach oben, du trägst die SUPPE. PRONATION: Handfläche nach unten, du schüttest die Suppe aus."
+          },
+          "onTheCouch": "Bitte die Klientin, die Zehen nach unten zu strecken und sie dann wieder hochzuziehen. Ihre Wade arbeitet in der Plantarflexion und wird in der Dorsalextension gedehnt. Das sagt dir, wie du den Fuß positionierst, wenn du die Wade behandelst.",
+          "simpler": "Sprunggelenk: Zehen hoch ist Dorsalextension, Zehen runter ist Plantarflexion. Unterarm: Handfläche oben ist Supination, Handfläche unten ist Pronation. Hyperextension geht über das normale Durchstrecken hinaus."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m3-q3-1",
+          "prompt": "Den Arm seitlich auf Schulterhöhe heben ist welche Bewegung?",
+          "options": [
+            "Flexion",
+            "Abduktion",
+            "Adduktion",
+            "Rotation"
+          ],
+          "answer": 1,
+          "explanation": "Abduktion führt den Arm von der Mittellinie seitlich weg, in der Frontalebene. Flexion würde ihn nach vorn heben, Adduktion führt ihn zurück, und Rotation dreht ihn, ohne ihn zu heben."
+        },
+        {
+          "id": "m3-q3-2",
+          "prompt": "Die Zehen nach unten strecken heißt wie?",
+          "options": [
+            "Dorsalextension",
+            "Plantarflexion",
+            "Extension",
+            "Pronation"
+          ],
+          "answer": 1,
+          "explanation": "Plantarflexion streckt die Zehen nach unten. Dorsalextension ist das Gegenteil (Zehen hoch). Extension ist das allgemeine Wort, aber am Sprunggelenk sagen wir Plantarflexion und Dorsalextension, und Pronation ist in dieser Lektion eine Bewegung des Unterarms."
+        },
+        {
+          "id": "m3-q3-3",
+          "prompt": "Die Handfläche nach oben drehen, um eine Schale Suppe zu halten, ist welche Bewegung?",
+          "options": [
+            "Pronation",
+            "Supination",
+            "Zirkumduktion",
+            "Abduktion"
+          ],
+          "answer": 1,
+          "explanation": "Supination trägt die Suppe: Handfläche nach oben. Pronation schüttet sie aus, Zirkumduktion ist ein Kreis, und Abduktion führt von der Mittellinie weg."
+        },
+        {
+          "id": "m3-q3-4",
+          "prompt": "Mit dem gestreckten Arm einen großen Kreis zeichnen ist welche Bewegung?",
+          "options": [
+            "Rotation",
+            "Zirkumduktion",
+            "Abduktion",
+            "Hyperextension"
+          ],
+          "answer": 1,
+          "explanation": "Zirkumduktion zeichnet einen Kreis, indem sie Flexion, Abduktion, Extension und Adduktion verbindet. Rotation ist verlockend, aber Rotation dreht einen Knochen um seine eigene lange Achse, statt mit seinem Ende einen Kreis zu zeichnen."
+        }
+      ]
+    }
+  ]
+}

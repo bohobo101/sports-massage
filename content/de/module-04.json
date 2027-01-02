@@ -1,0 +1,388 @@
+{
+  "lessons": [
+    {
+      "id": "m4-l1-types-structure",
+      "title": "Drei Muskelarten und wie ein Muskel aufgebaut ist",
+      "sections": [
+        {
+          "id": "m4-l1-three-types",
+          "heading": "Drei Arten von Muskeln",
+          "paragraphs": [
+            "Dein Körper hat drei Arten von Muskelgewebe.",
+            "**Skelettmuskulatur** zieht an den Knochen und bewegt dich. Sie ist **quergestreift** (unter dem Mikroskop gestreift) und zieht sich nur zusammen, wenn ein Nerv es ihr sagt, weshalb du sie nach Belieben bewegen kannst.",
+            "**Herzmuskulatur** findest du nur im Herzen. Sie ist ebenfalls quergestreift, und ihre Zellen sind so miteinander verbunden, dass sich das ganze Herz als Einheit zusammenzieht.",
+            "**Glatte Muskulatur** kleidet die Wände der Blutgefäße, des Darms und anderer Organe aus. Sie hat keine Streifen, und sie arbeitet, ohne dass du darüber nachdenkst."
+          ],
+          "picture": "Drei Arbeiter in verschiedenen Kitteln: ein Umzugsmann im gestreiften Hemd, der Kisten hebt (Skelett), ein Trommler im gestreiften Hemd, der den Takt hält (Herz), und ein Klempner im einfachen Overall, der Rohre zusammendrückt (glatt).",
+          "memoryAid": {
+            "title": "Knochen, Takt, Darm",
+            "text": "Die Skelettmuskulatur bewegt die Knochen. Die Herzmuskulatur hält den Takt. Die glatte Muskulatur drückt Darm und Blutgefäße zusammen. Nur die Skelettmuskulatur antwortet, wenn du sie rufst."
+          },
+          "onTheCouch": "Sportmassage arbeitet an der Skelettmuskulatur. Wenn eine Klientin sagt, ihr Muskel fühlt sich fest an, spürst du Skelettmuskulatur und ihre Hüllen, nicht glatte oder Herzmuskulatur.",
+          "simpler": "Die Skelettmuskulatur bewegt Knochen und unterliegt deiner Kontrolle. Die Herzmuskulatur ist das Herz. Die glatte Muskulatur sitzt in Organen und Blutgefäßen und arbeitet von allein."
+        },
+        {
+          "id": "m4-l1-hierarchy",
+          "heading": "Vom ganzen Muskel bis zur kleinsten Einheit",
+          "paragraphs": [
+            "Ein Skelettmuskel ist wie ein Satz ineinandergesteckter Bündel aufgebaut.",
+            "Der ganze **Muskel** besteht aus Bündeln, die **Faszikel** heißen. Jedes Faszikel ist ein Bündel von Muskel**fasern** (jede Faser ist eine lange Muskelzelle).",
+            "Im Inneren jeder Faser verlaufen lange Stränge, die **Myofibrillen** heißen. Jede Myofibrille ist eine Kette winziger, sich wiederholender Einheiten, die **Sarkomere** heißen.",
+            "Das Sarkomer ist die Einheit, die sich tatsächlich zusammenzieht. Alles Größere sind einfach viele Sarkomere, die zusammenarbeiten."
+          ],
+          "picture": "Eine Schnur Würstchen in einer Packung. Öffnest du die Packung (Muskel), findest du Stränge von Gliedern (Faszikel). Jedes Glied (Faser) ist mit langen Fäden gefüllt (Myofibrillen), und jeder Faden besteht aus winzigen Perlen in einer Reihe (Sarkomere).",
+          "memoryAid": {
+            "title": "Ein Seil auseinanderzupfen",
+            "text": "Stell dir ein dickes Schiffsseil vor und zupf es auseinander. Das ganze Seil ist der Muskel. Es teilt sich in Bündel (Faszikel). Jedes Bündel teilt sich in einzelne Stränge (Fasern, je eine Muskelzelle). Jeder Strang ist mit Fäden gefüllt (Myofibrillen). Jeder Faden ist eine Kette winziger Glieder (Sarkomere). Seil, Bündel, Strang, Faden, Glied: vom größten zum kleinsten."
+          },
+          "onTheCouch": "Einzelne Fasern sind viel zu klein, um sie eine nach der anderen zu spüren. Was deine Hände verfolgen, ist die Faserrichtung der Faszikel. Streiche also entlang der Linie, in der der Muskel verläuft.",
+          "simpler": "Muskel besteht aus Faszikeln, Faszikel aus Fasern, Fasern aus Myofibrillen und Myofibrillen aus Sarkomeren. Das Sarkomer ist das, was sich zusammenzieht."
+        },
+        {
+          "id": "m4-l1-wrappings",
+          "heading": "Drei Schichten Hülle",
+          "paragraphs": [
+            "Jede Ebene des Bündels hat ihre eigene Hülle aus Bindegewebe.",
+            "Das **Endomysium** umhüllt jede einzelne Muskelfaser. Das **Perimysium** umhüllt jedes Faszikel. Das **Epimysium** umhüllt den ganzen Muskel.",
+            "Am Ende des Muskels verflicht sich das Kollagen aller drei Schichten mit der Sehne, und die Sehne verschmilzt mit dem Periost am Knochen. So zieht eine Kontraktion am Knochen.",
+            "Diese Hüllen stehen mit dem größeren Netz der Faszien im Körper in Verbindung, das du in Modul 10 richtig kennenlernst."
+          ],
+          "picture": "Russische Puppen aus Frischhaltefolie. Jede Wurst (Faser) ist in Folie eingewickelt, jedes Bündel ist in einem Beutel, und das Ganze steckt in einer Schachtel.",
+          "memoryAid": {
+            "title": "Endo innen, Peri herum, Epi obendrauf",
+            "text": "Endo heißt innen (ein Endoskop geht in dich hinein). Peri heißt herum (ein Perimeter geht um etwas herum). Epi heißt obendrauf (die Epidermis ist die oberste Hautschicht)."
+          },
+          "onTheCouch": "Vieles von dem, was deine Hände als Verspannung spüren, sind diese Hüllen und die Faszien darum herum, nicht nur die sich zusammenziehenden Fasern im Inneren.",
+          "simpler": "Das Endomysium umhüllt eine Faser, das Perimysium ein Bündel, das Epimysium den ganzen Muskel. Alle drei verbinden sich mit der Sehne, die sich mit dem Knochen verbindet."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m4-q1-1",
+          "prompt": "Welche Muskelart ist quergestreift und bewegt sich nach Belieben?",
+          "options": [
+            "Glatt",
+            "Herz",
+            "Skelett",
+            "Alle drei"
+          ],
+          "answer": 2,
+          "explanation": "Die Skelettmuskulatur ist quergestreift und zieht sich zusammen, wenn du es willst. Die Herzmuskulatur ist ebenfalls quergestreift, was verlockend ist, aber sie schlägt, ohne dass du es entscheidest. Glatte Muskulatur hat keine Streifen."
+        },
+        {
+          "id": "m4-q1-2",
+          "prompt": "Vom kleinsten zum größten: Welche Reihenfolge stimmt?",
+          "options": [
+            "Sarkomer, Myofibrille, Faser, Faszikel, Muskel",
+            "Faser, Sarkomer, Faszikel, Myofibrille, Muskel",
+            "Myofibrille, Sarkomer, Faszikel, Faser, Muskel",
+            "Faszikel, Faser, Myofibrille, Sarkomer, Muskel"
+          ],
+          "answer": 0,
+          "explanation": "Zupf das Seil auseinander und lies rückwärts: Glied (Sarkomer), Faden (Myofibrille), Strang (Faser), Bündel (Faszikel), Seil (Muskel). Die anderen Reihenfolgen bringen alles durcheinander, oft indem sie das Faszikel (ein Bündel aus Fasern) unter die Faser setzen."
+        },
+        {
+          "id": "m4-q1-3",
+          "prompt": "Welche Schicht umhüllt einen ganzen Muskel?",
+          "options": [
+            "Endomysium",
+            "Perimysium",
+            "Epimysium",
+            "Periost"
+          ],
+          "answer": 2,
+          "explanation": "Epi heißt obendrauf, also ist das Epimysium die äußere Hülle des ganzen Muskels. Das Endomysium liegt innen und umhüllt eine Faser. Das Perimysium umhüllt ein Faszikel. Das Periost umhüllt den Knochen, nicht den Muskel."
+        },
+        {
+          "id": "m4-q1-4",
+          "prompt": "Welche Einheit zieht sich tatsächlich zusammen?",
+          "options": [
+            "Faszikel",
+            "Sarkomer",
+            "Sehne",
+            "Epimysium"
+          ],
+          "answer": 1,
+          "explanation": "Das Sarkomer ist die sich zusammenziehende Einheit. Ein Faszikel ist ein Bündel vieler Fasern, eine Sehne verbindet Muskel mit Knochen, und das Epimysium ist eine Hülle."
+        }
+      ]
+    },
+    {
+      "id": "m4-l2-attachments-roles",
+      "title": "Ursprung, Ansatz und die Rollen im Team",
+      "sections": [
+        {
+          "id": "m4-l2-origin-insertion",
+          "heading": "Welches Ende sich bewegt",
+          "paragraphs": [
+            "Ein Muskel setzt an beiden Enden am Knochen an, meist über ein Gelenk hinweg.",
+            "Der **Ursprung** ist das Ende, das am Knochen befestigt ist und stillsteht. Der **Ansatz** ist das Ende, das am Knochen befestigt ist, der sich bewegt.",
+            "Zieht sich der Muskel zusammen, zieht er den Ansatz zum Ursprung hin. Muskeln können an ihren Ansatzpunkten ziehen, aber sie können nicht drücken.",
+            "Der Bizeps ist das klassische Beispiel. Er beugt den Ellenbogen, indem er den Unterarm zur Schulter hin hochzieht."
+          ],
+          "picture": "Ein Hund an der Leine, die an einem Laternenpfahl festgebunden ist. Der Laternenpfahl (Ursprung) bleibt stehen. Der Hund (Ansatz) wird herangezogen.",
+          "memoryAid": {
+            "title": "Der Ursprung bleibt, der Ansatz wandert",
+            "text": "Der Ursprung ist die Stelle, an der der Muskel beginnt und stehen bleibt. Der Ansatz ist das Ende, das herangezogen wird."
+          },
+          "onTheCouch": "Wenn du die beiden Ansatzpunkte kennst, weißt du, wo ein Muskel verläuft. So kannst du ihn mit den Händen verfolgen und weißt, welche Bewegung ihn dehnt.",
+          "simpler": "Der Ursprung ist das feste Ende. Der Ansatz ist das Ende, das sich bewegt. Ein Muskel zieht den Ansatz zum Ursprung. Muskeln können nur ziehen."
+        },
+        {
+          "id": "m4-l2-roles",
+          "heading": "Jede Bewegung ist Teamarbeit",
+          "paragraphs": [
+            "Der **Agonist** (oder Hauptbeweger) ist der Hauptmuskel, der eine Bewegung ausführt. Wenn du eine Tasse hebst, ist es der Bizeps.",
+            "Der **Antagonist** hat die gegenteilige Wirkung. Der Trizeps streckt den Ellenbogen. Beim Bizeps-Curl ist er also der Antagonist: Er gibt nach, damit die Bewegung stattfinden kann, und hilft, sie zu kontrollieren.",
+            "Ein **Synergist** unterstützt den Agonisten. Der Brachialis hilft dem Bizeps, den Ellenbogen zu beugen.",
+            "Ein **Fixator** ist ein Synergist, der den Knochen am Ursprung des Agonisten ruhig hält, damit der Agonist eine feste Basis hat, von der er ziehen kann."
+          ],
+          "picture": "Ein Kran auf einem Lastwagen. Der Kranarm hebt (Agonist), eine Hilfswinde bringt zusätzliche Kraft (Synergist), ein Seil auf der anderen Seite lässt langsam nach (Antagonist), und die Stützbeine, die sich auf die Straße herunterklappen, verhindern, dass der Lastwagen kippt (Fixator).",
+          "memoryAid": {
+            "title": "Spür es am eigenen Arm",
+            "text": "Heb eine Tasse zum Mund und spür, was passiert. Der Bizeps wölbt sich und macht das Heben: Agonist. Der Brachialis darunter hilft: Synergist. Der Trizeps auf der Rückseite wird weich und lässt es geschehen: Antagonist. Die Muskeln um dein Schulterblatt halten es ruhig, damit der Bizeps einen festen Halt zum Ziehen hat: Fixatoren."
+          },
+          "onTheCouch": "Wenn eine Bewegung schmerzt, denk an die ganze Mannschaft. Der Agonist ist der offensichtliche Verdächtige, aber die Synergisten und der Antagonist lohnen ebenfalls einen Blick.",
+          "simpler": "Der Agonist leistet die Hauptarbeit. Der Antagonist wirkt dagegen und gibt nach. Der Synergist hilft. Der Fixator hält die Basis ruhig."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m4-q2-1",
+          "prompt": "Welche Rolle spielt der Trizeps bei einem Bizeps-Curl?",
+          "options": [
+            "Agonist",
+            "Antagonist",
+            "Synergist",
+            "Fixator"
+          ],
+          "answer": 1,
+          "explanation": "Der Trizeps hat die gegenteilige Wirkung (er streckt den Ellenbogen), also ist er der Antagonist und gibt nach, damit der Curl möglich ist. Der Bizeps ist der Agonist, der Brachialis ist ein Synergist, und ein Fixator stabilisiert die Basis."
+        },
+        {
+          "id": "m4-q2-2",
+          "prompt": "Welches Ende bewegt sich in der Regel, wenn sich ein Muskel zusammenzieht?",
+          "options": [
+            "Ursprung",
+            "Ansatz",
+            "Beide gleich",
+            "Keines"
+          ],
+          "answer": 1,
+          "explanation": "Der Ansatz wandert, und der Ursprung bleibt stehen. „Beide gleich“ ist verlockend, weil ein Muskel an beiden Enden zieht, aber ein Knochen wird ruhig gehalten, also bewegt sich das Ansatzende."
+        },
+        {
+          "id": "m4-q2-3",
+          "prompt": "Wie heißt ein Muskel, der den Knochen am Ursprung des Agonisten ruhig hält?",
+          "options": [
+            "Antagonist",
+            "Fixator",
+            "Ansatz",
+            "Hauptbeweger"
+          ],
+          "answer": 1,
+          "explanation": "Ein Fixator stemmt die Füße fest, wie die Stützbeine am Kranwagen. Der Antagonist wirkt der Bewegung entgegen, der Ansatz ist eine Befestigungsstelle und keine Rolle, und der Hauptbeweger ist der Agonist selbst."
+        }
+      ]
+    },
+    {
+      "id": "m4-l3-sliding-filaments",
+      "title": "Wie sich ein Muskel zusammenzieht und was ein Knoten sein könnte",
+      "sections": [
+        {
+          "id": "m4-l3-cast",
+          "heading": "Die Besetzung im Inneren eines Sarkomers",
+          "paragraphs": [
+            "Jedes Sarkomer verläuft von einer Endwand, einer **Z-Scheibe**, bis zur nächsten.",
+            "Dünne Filamente aus **Aktin** sind an den Z-Scheiben verankert und zeigen zur Mitte. Dicke Filamente aus **Myosin** liegen in der Mitte und zeigen zu den Z-Scheiben hin.",
+            "Das Myosin ist mit kleinen Köpfchen besetzt, die das Aktin packen können.",
+            "In der Nähe speichert ein Netzwerk namens **sarkoplasmatisches Retikulum** Calcium und ist bereit, es freizusetzen, sobald der Muskel den Befehl zur Kontraktion bekommt."
+          ],
+          "picture": "Ein Ruderboot. Die Myosinköpfchen sind die Ruder, und das Aktin ist das Wasser, gegen das sie ziehen.",
+          "memoryAid": {
+            "title": "Dünnes Aktin, dickes Myosin",
+            "text": "Aktin ist dünn wie Alufolie. Myosin ist mächtig und dick, mit den Köpfchen, die das Ziehen erledigen."
+          },
+          "onTheCouch": "Ein Sarkomer wirst du nie spüren, aber dieses Bild erklärt den nächsten Abschnitt, und es bildet die Grundlage der führenden Idee zu Muskelknoten am Ende dieser Lektion.",
+          "simpler": "Ein Sarkomer hat dünne Aktinfilamente, die an seinen Endwänden (Z-Scheiben) befestigt sind, und dicke Myosinfilamente in der Mitte. Calcium ist in der Nähe gespeichert."
+        },
+        {
+          "id": "m4-l3-sequence",
+          "heading": "Greifen, ziehen, loslassen, wiederholen",
+          "paragraphs": [
+            "Ein Nerv setzt an der Verbindungsstelle zum Muskel einen Botenstoff namens **Acetylcholin** frei. Das löst ein Signal aus, das Calcium aus dem sarkoplasmatischen Retikulum freisetzt.",
+            "Calcium bindet an ein Eiweiß namens **Troponin**, das einen Blocker namens **Tropomyosin** vom Aktin wegschiebt. Jetzt können die Myosinköpfchen greifen und bilden eine **Querbrücke**.",
+            "Beim **Kraftschlag** schwenkt jedes Köpfchen und zieht das Aktin zur Mitte. Dann löst ein frisches Molekül **ATP** (der Treibstoff der Zelle) das Köpfchen, sodass es loslässt und sich zurücksetzt, bereit zum erneuten Greifen.",
+            "Die Filamente werden nicht kürzer: Sie gleiten aneinander vorbei und ziehen die Z-Scheiben näher zusammen. Das ist das Modell der **Gleitfilamente**. Hört der Nerv auf, wird Calcium zurückgepumpt, und der Muskel entspannt sich.",
+            "Ohne ATP können die Köpfchen nicht loslassen. Deshalb werden Muskeln nach dem Tod steif (Totenstarre)."
+          ],
+          "picture": "Calcium ist der Schlüssel zum Bootshaus. Es öffnet das Tor (Tropomyosin), die Ruderer tauchen ihre Ruder ein und ziehen, und jeder Schlag braucht einen frischen Schluck Energiedrink (ATP), um das Ruder wieder herauszuheben.",
+          "memoryAid": {
+            "title": "Calcium öffnet, ATP lässt los",
+            "text": "Calcium ist der Schlüssel, der das Aktin freigibt. ATP ist das, was das Ruder aus dem Wasser löst. Ohne ATP sitzen die Ruder fest: Totenstarre."
+          },
+          "onTheCouch": "Denk daran, dass ein Muskel ATP braucht, um loszulassen, nicht nur um zu ziehen. Diese eine Tatsache steckt hinter der Idee der Energiekrise bei Knoten, die als Nächstes kommt.",
+          "simpler": "Ein Nervensignal setzt Calcium frei. Calcium gibt das Aktin frei. Myosin greift, zieht und lässt mit Hilfe von ATP los. Die Filamente gleiten, und der Muskel verkürzt sich."
+        },
+        {
+          "id": "m4-l3-knots",
+          "heading": "Was ist ein Muskelknoten?",
+          "paragraphs": [
+            "Ein „Knoten“ ist meist das, was Therapeutinnen und Therapeuten einen **Triggerpunkt** nennen: eine sehr empfindliche Stelle innerhalb eines **Hartspannstrangs** aus Muskelgewebe. Drückst du darauf, tut es weh, und der Schmerz kann anderswo hin ausstrahlen, was **übertragener Schmerz** heißt.",
+            "Du spürst vielleicht ein kleines Knötchen. Zu den Ursachen gehören Überlastung, Verletzung, Stress, Bewegungsmangel und eine schlechte Haltung.",
+            "Eine führende Idee ist eine Energiekrise: Ein Abschnitt von Sarkomeren bleibt angespannt, drückt seine eigenen kleinen Blutgefäße zu und hat zu wenig Treibstoff, sodass er nicht loslassen kann. Das ist noch umstritten, also sei misstrauisch gegenüber allen, die Gewissheit behaupten.",
+            "Massage gehört zu den eingesetzten Behandlungen. Anhaltender Druck auf die Stelle, oft **ischämische Kompression** genannt, wurde mit Haltezeiten von etwa 30 bis 90 Sekunden untersucht. Die Belege zur besten Dauer sind gemischt: Eine kleine Studie sprach für 90 Sekunden gegenüber 30, während eine andere keinen Unterschied zwischen 30 und 60 Sekunden fand."
+          ],
+          "picture": "Eine kleine Gruppe Ruderer, die keine Energie mehr hat und deren Ruder im Wasser feststecken, während der Rest der Mannschaft weiterrudert.",
+          "memoryAid": {
+            "title": "Festsitzende Ruder, gleichmäßiger Druck",
+            "text": "Ein Knoten kann ein Abschnitt festsitzender Ruder sein, dem der Treibstoff ausgeht. Gleichmäßiger Druck, nicht Schlagen, ist die klassische Art, ihn zum Loslassen zu bitten."
+          },
+          "onTheCouch": "Bitte die Klientin, den Druck zu bewerten, und bleib auf einer Stufe, in der sie sich entspannen kann. Wenn Druck auf eine Stelle Schmerzen anderswo auslöst, notiere wo: Dieses Ausstrahlungsmuster ist nützliche Information.",
+          "simpler": "Ein Muskelknoten ist meist ein Triggerpunkt: eine druckempfindliche Stelle in einem Hartspannstrang, die Schmerz anderswo hin ausstrahlen kann. Eine Theorie ist ein lokaler Energiemangel. Gleichmäßiger Druck ist eine übliche Behandlung."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m4-q3-1",
+          "prompt": "Was bewirkt Calcium, um eine Kontraktion zu starten?",
+          "options": [
+            "Es löst das Myosin vom Aktin",
+            "Es bindet Troponin, sodass Tropomyosin vom Aktin wegrückt",
+            "Es ist der Treibstoff für den Kraftschlag",
+            "Es verkürzt die Aktinfilamente"
+          ],
+          "answer": 1,
+          "explanation": "Calcium ist der Schlüssel: Es bindet Troponin, das Tropomyosin vom Aktin wegschiebt, damit das Myosin greifen kann. Das Lösen des Myosins ist Aufgabe des ATP, das ATP ist außerdem der Treibstoff, und die Filamente werden nie kürzer, sie gleiten."
+        },
+        {
+          "id": "m4-q3-2",
+          "prompt": "Warum werden Muskeln bei der Totenstarre steif?",
+          "options": [
+            "Es wird zu viel Calcium weggepumpt",
+            "Es gibt kein ATP, daher können die Myosinköpfchen nicht loslassen",
+            "Die Filamente schrumpfen",
+            "Die Nerven feuern weiter"
+          ],
+          "answer": 1,
+          "explanation": "Ohne ATP bleiben die Myosinköpfchen am Aktin festgehakt. Calcium wegzupumpen führt zur Entspannung, nicht zur Steifheit. Die Filamente schrumpfen nicht, und die Nerven feuern nach dem Tod nicht mehr."
+        },
+        {
+          "id": "m4-q3-3",
+          "prompt": "Was passiert im Modell der Gleitfilamente mit den Filamenten selbst?",
+          "options": [
+            "Sie werden kürzer",
+            "Sie gleiten aneinander vorbei",
+            "Sie lösen sich auf",
+            "Sie werden länger"
+          ],
+          "answer": 1,
+          "explanation": "Die Filamente behalten ihre Länge und gleiten aneinander vorbei, wodurch die Z-Scheiben näher zusammenrücken. Man könnte meinen, sie werden kürzer, weil der Muskel kürzer wird, aber es ist die Überlappung, die sich verändert."
+        },
+        {
+          "id": "m4-q3-4",
+          "prompt": "Druck auf einen Triggerpunkt in der Schulter schickt Schmerz bis in den Nacken. Wie heißt das?",
+          "options": [
+            "Übertragener Schmerz",
+            "Totenstarre",
+            "Querbrücke",
+            "Muskelermüdung"
+          ],
+          "answer": 0,
+          "explanation": "Schmerz, der dort gespürt wird, wo nicht gedrückt wird, ist übertragener Schmerz, ein klassisches Zeichen für einen Triggerpunkt. Totenstarre ist die Steifheit nach dem Tod, eine Querbrücke ist das Greifen des Myosins am Aktin, und Ermüdung ist Müdigkeit, nicht Schmerz, der wandert."
+        }
+      ]
+    },
+    {
+      "id": "m4-l4-fibres-contractions",
+      "title": "Faserarten und Kontraktionsarten",
+      "sections": [
+        {
+          "id": "m4-l4-fibre-types",
+          "heading": "Die Schildkröte, der Allrounder und der Hase",
+          "paragraphs": [
+            "Skelettmuskelfasern gibt es in drei Haupttypen, sortiert danach, wie schnell sie sich zusammenziehen und wie sie ihren Treibstoff bilden.",
+            "**Langsame oxidative** Fasern ziehen sich langsam zusammen und nutzen Sauerstoff. Sie haben viele Mitochondrien, viele Blutgefäße und reichlich **Myoglobin** (einen Sauerstoffspeicher), was sie dunkelrot macht. Sie ermüden kaum, deshalb eignen sie sich für die Haltung und um Gelenke ruhig zu halten.",
+            "**Schnelle oxidative** Fasern ziehen sich schnell zusammen, nutzen aber überwiegend Sauerstoff. Sie sind heller, stärker als langsame Fasern und ermüden weniger als schnelle glykolytische. Sie eignen sich für ziemlich schnelle Anstrengungen, die etwas Ausdauer brauchen. Gewöhnliches Gehen nutzt hauptsächlich langsame oxidative Fasern.",
+            "**Schnelle glykolytische** Fasern ziehen sich schnell zusammen und verbrennen Treibstoff ohne Sauerstoff. Sie sind groß, hell, kraftvoll und ermüden schnell, daher eignen sie sich für kurze, kräftige Stöße.",
+            "Die meisten Muskeln enthalten alle drei Typen, in einer unterschiedlichen Mischung, je nachdem, was die Hauptaufgabe des Muskels ist."
+          ],
+          "picture": "Ein Wettrennen zwischen einer Schildkröte (langsam oxidativ), einem gleichmäßigen Jogger (schnell oxidativ) und einem Hasen, der sprintet und nach einer Minute zusammenbricht (schnell glykolytisch).",
+          "memoryAid": {
+            "title": "Rot läuft lange, Weiß brennt aus",
+            "text": "Langsame oxidative Fasern sind rot und halten durch. Schnelle glykolytische Fasern sind weiß und brennen schnell aus. Schnelle oxidative liegen dazwischen."
+          },
+          "onTheCouch": "Jeder Muskel ist eine Mischung, und du kannst die Fasermischung einer Klientin nicht ansehen. Was du sagen kannst, ist, dass Haltungsarbeit sich auf die langsamen, ausdauernden Fasern stützt.",
+          "simpler": "Langsame oxidative Fasern sind rot, langsam und ausdauernd (Haltung). Schnelle oxidative liegen dazwischen (schnelle Anstrengungen mit etwas Ausdauer). Schnelle glykolytische sind weiß, kraftvoll und ermüden schnell (Stöße)."
+        },
+        {
+          "id": "m4-l4-contraction-types",
+          "heading": "Heben, Senken und Halten",
+          "paragraphs": [
+            "Eine **konzentrische** Kontraktion verkürzt den Muskel, während er arbeitet, etwa wenn der Bizeps ein Gewicht hebt.",
+            "Eine **exzentrische** Kontraktion verlängert den Muskel, während er noch arbeitet, indem er die Last langsam und kontrolliert absenkt, wie wenn der Bizeps dasselbe Gewicht wieder herunterlässt.",
+            "Konzentrische und exzentrische Kontraktionen zusammen werden oft **isotonisch** genannt. Streng genommen bedeutet isotonisch aber gleichbleibende Spannung, die Muskeln selten erzeugen. Ein Curl, bei dem sich die Spannung ändert, während der Muskel sich verkürzt, heißt genauer **auxotonisch**.",
+            "Eine **isometrische** Kontraktion erzeugt Spannung, ohne das Gelenk zu bewegen, etwa wenn du gegen ein Gewicht drückst, das du nicht verschieben kannst. Iso heißt gleich: Die Muskellänge und der Gelenkwinkel bleiben gleich."
+          ],
+          "picture": "Eine Hantel, drei Momente: Sie wird hochgezogen (konzentrisch), langsam abgesenkt (exzentrisch), und du drückst gegen eine Hantel, die auf dem Tisch festgeklebt ist (isometrisch).",
+          "memoryAid": {
+            "title": "Konzentrisch nähert, exzentrisch entfernt, isometrisch bleibt",
+            "text": "Konzentrisch: Die Enden des Muskels kommen näher. Exzentrisch: Sie entfernen sich, während er arbeitet. Isometrisch: gleiche Länge, nichts bewegt sich."
+          },
+          "onTheCouch": "Frag, welcher Teil einer Bewegung wehtut. Schmerz beim Absenken (die Treppe hinuntergehen, sich langsam hinsetzen) weist dich auf exzentrische Arbeit hin, was dir hilft, deine Fragen zu planen. Es ist aber keine Diagnose.",
+          "simpler": "Konzentrisch: Der Muskel verkürzt sich (Heben). Exzentrisch: Er verlängert sich kontrolliert (Absenken). Isometrisch: Er arbeitet, aber nichts bewegt sich (Halten)."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m4-q4-1",
+          "prompt": "Welcher Fasertyp eignet sich am besten, um deine Haltung den ganzen Tag zu halten?",
+          "options": [
+            "Schnell glykolytisch",
+            "Langsam oxidativ",
+            "Schnell oxidativ",
+            "Glatte Muskulatur"
+          ],
+          "answer": 1,
+          "explanation": "Langsame oxidative Fasern sind rot, ermüdungsfest und eignen sich für die Haltung. Schnelle glykolytische ermüden schnell, schnelle oxidative eignen sich für schnelle Anstrengungen mit etwas Ausdauer, und glatte Muskulatur ist gar kein Skelettfasertyp."
+        },
+        {
+          "id": "m4-q4-2",
+          "prompt": "Warum sind langsame oxidative Fasern dunkelrot?",
+          "options": [
+            "Sie speichern viel Myoglobin",
+            "Sie sind voll mit Glykogen",
+            "Sie haben keine Blutversorgung",
+            "Sie sind Herzmuskulatur"
+          ],
+          "answer": 0,
+          "explanation": "Das Myoglobin, der Sauerstoffspeicher, gibt ihnen die rote Farbe. Große Glykogenspeicher gehören zu den hellen schnellen glykolytischen Fasern, diese Fasern haben eine reiche Blutversorgung, und sie sind Skelettmuskulatur, nicht Herzmuskulatur."
+        },
+        {
+          "id": "m4-q4-3",
+          "prompt": "Eine schwere Kiste langsam auf den Boden absenken: Welche Kontraktion findet statt?",
+          "options": [
+            "Konzentrisch",
+            "Exzentrisch",
+            "Isometrisch",
+            "Keine: Die Muskeln entspannen sich"
+          ],
+          "answer": 1,
+          "explanation": "Exzentrisch entfernt: Die Muskeln verlängern sich, während sie arbeiten, um die Kiste zu kontrollieren. Konzentrisch würde sie heben, isometrisch würde sie still halten, und völlig entspannte Muskeln würden sie einfach fallen lassen."
+        },
+        {
+          "id": "m4-q4-4",
+          "prompt": "Drücken gegen eine Wand, die sich nicht bewegt, ist welche Kontraktion?",
+          "options": [
+            "Konzentrisch",
+            "Exzentrisch",
+            "Isometrisch",
+            "Zirkumduktion"
+          ],
+          "answer": 2,
+          "explanation": "Isometrisch: Spannung ohne Bewegung im Gelenk. Konzentrisch und exzentrisch verändern beide die Länge des Muskels, um eine Last zu bewegen, und Zirkumduktion ist eine Gelenkbewegung, keine Kontraktionsart."
+        }
+      ]
+    }
+  ]
+}

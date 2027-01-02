@@ -1,0 +1,215 @@
+{
+  "lessons": [
+    {
+      "id": "m9-l1-airways",
+      "title": "Atemwege und Lunge",
+      "sections": [
+        {
+          "id": "m9-l1-route",
+          "heading": "Der Weg hinein: von der Nase bis zu den Alveolen",
+          "paragraphs": [
+            "Die Luft kommt hauptsächlich durch die Nase hinein und hinaus. Von dort geht sie durch den **Rachen** (Pharynx), dann durch den **Kehlkopf** (Larynx), dann durch die **Luftröhre** (Trachea).",
+            "Die Luftröhre besteht aus 16 bis 20 übereinandergestapelten, hufeisenförmigen Knorpelspangen, die sie offen halten. Unten teilt sie sich in die rechte und die linke **Bronchie**, eine für jede Lunge. Diese verzweigen sich immer wieder in kleinere **Bronchiolen**, die in winzigen Lungenbläschen enden, den **Alveolen**.",
+            "Die Röhren, die nur Luft transportieren, bilden die **leitende Zone**. Die Bereiche, in denen tatsächlich Gase ausgetauscht werden, bilden die **respiratorische Zone**."
+          ],
+          "picture": "Ein kopfüber stehender Baum, der in deiner Brust wächst. Die Luftröhre ist der Stamm, die Bronchien sind die zwei dicken Äste, die Bronchiolen sind die Zweige, und die Alveolen sind Trauben, die am Ende jedes Zweiges hängen.",
+          "memoryAid": {
+            "title": "Nette Rentner Können Tierisch Böse Blähungen Ablassen",
+            "text": "Nase, Rachen, Kehlkopf, Trachea, Bronchien, Bronchiolen, Alveolen: der Weg, den die Luft von außen bis zu den Trauben nimmt. Passend, denn Blähungen sind Luft, die den falschen Weg nimmt."
+          },
+          "onTheCouch": "Wenn du vorn am Hals deiner Klientin arbeitest, denk daran, was dort liegt: die Luftröhre und die Halsgefäßscheide aus Modul 5. Ein weiterer Grund, warum in diesem Bereich nie tiefer Druck gegeben wird.",
+          "simpler": "Die Luft geht durch die Nase hinein, den Rachen und den Kehlkopf hinunter, in die Luftröhre, dann in zwei Bronchien, immer kleinere Röhren, und schließlich in winzige Lungenbläschen, die Alveolen."
+        },
+        {
+          "id": "m9-l1-exchange",
+          "heading": "Gasaustausch: der große Tausch",
+          "paragraphs": [
+            "In den Alveolen gelangt Sauerstoff ins Blut, und **Kohlendioxid** tritt aus. Jedes Gas wandert von dort, wo mehr davon ist (ein höherer **Partialdruck**), dorthin, wo weniger davon ist.",
+            "Die Wände der Alveolen und der Kapillaren, die sie umhüllen, sind sehr dünn, das macht den Tausch leicht.",
+            "Dieser Austausch in der Lunge heißt **äußere Atmung**. Der Austausch zwischen dem Blut und den Körpergeweben, etwa deinen Muskeln, heißt **innere Atmung**."
+          ],
+          "picture": "Ein Tauschladen mit einer sehr dünnen Theke. Sauerstoff hüpft von der Alveolenseite hinüber, weil das Bläschen damit überfüllt ist. Kohlendioxid hüpft in die andere Richtung, weil das Blut damit überfüllt ist. Alle wandern von voll zu leer.",
+          "memoryAid": {
+            "title": "Von voll zu leer",
+            "text": "Gase wandern von voll zu leer (von hohem zu niedrigem Partialdruck). Äußere Atmung in der Lunge, innere Atmung im Gewebe."
+          },
+          "onTheCouch": "Der Sauerstoff, den ein arbeitender Muskel verbraucht, gelangte über die Alveolen ins Blut und verließ das Blut dann durch die Kapillaren in diesem Muskel. Erst außen, dann innen: Lunge, dann Beine.",
+          "simpler": "In den Lungenbläschen geht Sauerstoff ins Blut und Kohlendioxid geht hinaus. Gase wandern von dort, wo mehr ist, dorthin, wo weniger ist. Die Wände sind sehr dünn, deshalb geht das leicht."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m9-q1-1",
+          "prompt": "Was hält die Luftröhre offen?",
+          "options": [
+            "Hufeisenförmige Knorpelspangen",
+            "Das Zwerchfell",
+            "Knochen",
+            "Die Alveolen"
+          ],
+          "answer": 0,
+          "explanation": "Hufeisenförmige Knorpelringe, 16 bis 20 davon. Das Zwerchfell ist ein Atemmuskel unterhalb der Lunge, die Luftröhre hat keine Knochen, und die Alveolen liegen am weit entfernten Ende des Luftwegbaums."
+        },
+        {
+          "id": "m9-q1-2",
+          "prompt": "Wo findet der Gasaustausch mit der Luft statt?",
+          "options": [
+            "In der Luftröhre",
+            "In den Bronchien",
+            "In den Alveolen",
+            "Im Kehlkopf"
+          ],
+          "answer": 2,
+          "explanation": "In den Alveolen, den Trauben an den Zweigen. Luftröhre, Bronchien und Kehlkopf gehören alle zur leitende Zone: Sie transportieren Luft, tauschen aber keine Gase aus."
+        },
+        {
+          "id": "m9-q1-3",
+          "prompt": "Warum wandert der Sauerstoff aus den Alveolen ins Blut?",
+          "options": [
+            "Das Herz zieht ihn hinein",
+            "In den Alveolen ist mehr Sauerstoff als im Blut",
+            "Das Zwerchfell drückt ihn hinein",
+            "Das Kohlendioxid zieht ihn hinüber"
+          ],
+          "answer": 1,
+          "explanation": "In den Alveolen ist mehr Sauerstoff: von voll zu leer. Das Herz bewegt Blut, nicht Gas durch eine Membran. Das Zwerchfell bewegt Luft in die Lunge, und jedes Gas wandert aufgrund seines eigenen Unterschieds, sodass Kohlendioxid den Sauerstoff nicht mitzieht."
+        },
+        {
+          "id": "m9-q1-4",
+          "prompt": "Was ist die innere Atmung?",
+          "options": [
+            "Einatmen",
+            "Gasaustausch in der Lunge",
+            "Gasaustausch zwischen dem Blut und den Körpergeweben",
+            "Ausatmen"
+          ],
+          "answer": 2,
+          "explanation": "Der Gasaustausch zwischen Blut und Geweben, etwa Muskeln. Gasaustausch in der Lunge ist die äußere Atmung, die verlockende Verwechslung. Ein- und Ausatmen bewegen Luft, sie sind in diesem Sinn keine Atmung."
+        }
+      ]
+    },
+    {
+      "id": "m9-l2-breathing-muscles",
+      "title": "Die Atemmuskeln",
+      "sections": [
+        {
+          "id": "m9-l2-quiet",
+          "heading": "Ruhiges Atmen: das Zwerchfell übernimmt die Arbeit",
+          "paragraphs": [
+            "Das Atmen folgt einer Regel: Wird ein Raum größer, sinkt der Druck darin, und Luft strömt aus dem Bereich mit höherem Druck hinein. Das heißt **Boyle-Mariotte-Gesetz**.",
+            "Zum ruhigen Einatmen zieht sich das **Zwerchfell** (eine Muskelkuppel unter der Lunge) zusammen und senkt sich. Die **äußeren Zwischenrippenmuskeln**, die Muskeln zwischen den Rippen, heben die Rippen nach oben und außen. Der Brustkorb wird größer, der Druck sinkt, und Luft strömt hinein.",
+            "Das ruhige Ausatmen geschieht passiv: Es braucht keine Energie. Die Muskeln entspannen sich, die Lunge federt durch die **elastische Rückstellung** zurück, und Luft strömt hinaus.",
+            "Ein ruhender Erwachsener atmet etwa 12 bis 18 Mal pro Minute und bewegt bei jedem ruhigen Atemzug etwa 500 Milliliter Luft."
+          ],
+          "picture": "Ein Blasebalg neben dem Kamin. Zieh die Griffe auseinander, und der Blasebalg wird größer, sodass die Luft hineinrauscht. Lass los, und der Blasebalg schnappt von selbst zu und bläst die Luft hinaus.",
+          "memoryAid": {
+            "title": "Runter und raus, die Luft kommt rein",
+            "text": "Das Zwerchfell geht runter, die Rippen gehen hoch und nach außen, die Luft kommt rein. Lass los, alles federt zurück, und die Luft geht hinaus."
+          },
+          "movements": {
+            "everyday": "Jeder Atemzug in Ruhe, auch im Schlaf.",
+            "yoga": "Langsames Bauchatmen in der Totenstellung, bei dem sich der Bauch hebt, wenn sich das Zwerchfell nach unten bewegt."
+          },
+          "onTheCouch": "Beobachte den Rücken deiner Klientin, wenn sie in Bauchlage liegt, wie er sich hebt und senkt. Eine Minute lang Atemzüge zu zählen ist eine schnelle Art, zu sehen, ob sie im üblichen Bereich von 12 bis 18 ruht.",
+          "simpler": "Zum Einatmen senkt sich das Zwerchfell, und die Rippenmuskeln heben die Rippen. Der Brustkorb wird größer, und Luft strömt hinein. Das Ausatmen in Ruhe braucht keine Anstrengung: Die Lunge federt von selbst zurück."
+        },
+        {
+          "id": "m9-l2-forced",
+          "heading": "Angestrengtes Atmen: die Helfer werden gerufen",
+          "paragraphs": [
+            "Wenn du mehr Luft brauchst, etwa bei harter Anstrengung, kommen **Atemhilfsmuskeln** dazu.",
+            "Angestrengtes Einatmen: Die Halsmuskeln, einschließlich der **Skalenusmuskeln**, heben die Brustwand an. Angestrengtes Ausatmen: Die **inneren Zwischenrippenmuskeln** pressen den Brustkorb zusammen, und die Bauchmuskeln, einschließlich der schrägen Bauchmuskeln, drücken die Bauchorgane gegen das Zwerchfell nach oben."
+          ],
+          "picture": "Eine Ruderbesatzung. Bei sanftem Paddeln erledigt ein Ruderer (das Zwerchfell) alles. Im Rennen ruft der Steuermann, und alle anderen greifen zu den Riemen: Die Skalenusmuskeln ziehen am Hals, die Bauchmuskeln und die inneren Zwischenrippenmuskeln ziehen beim Ausatmen kräftig.",
+          "memoryAid": {
+            "title": "Äußere dehnen aus, innere ziehen ein",
+            "text": "Angestrengt ein: Die Skalenusmuskeln heben die oberen Rippen. Angestrengt aus: Bauchmuskeln und innere Zwischenrippenmuskeln pressen zusammen. Bei den Rippenmuskeln gilt: Äußere dehnen den Brustkorb aus (einatmen), innere ziehen ihn zusammen (kräftig ausatmen)."
+          },
+          "movements": {
+            "everyday": "Nach einem Sprint zum Bus wieder zu Atem kommen oder Kerzen ausblasen.",
+            "yoga": "Kräftiges, aktives Ausatmen, wie beim Schädelglanz-Atem (Kapalabhati), nutzt die Bauchmuskeln."
+          },
+          "onTheCouch": "Erinnerst du dich an die schrägen Bauchmuskeln aus Modul 5? Sie dienen nicht nur zum Drehen. Nach einem harten Rennen haben die Hals- und Bauchmuskeln deiner Klientin vielleicht auch als Atemmuskeln gearbeitet. Frag also nach dem Atmen, wenn du nach dem Training fragst.",
+          "simpler": "Bei schwerem Atmen helfen zusätzliche Muskeln. Halsmuskeln wie die Skalenusmuskeln helfen, die Brust zum Einatmen zu heben. Die inneren Rippenmuskeln und die Bauchmuskeln ziehen sich zum Ausatmen zusammen."
+        },
+        {
+          "id": "m9-l2-control",
+          "heading": "Wer entscheidet, wann du atmest?",
+          "paragraphs": [
+            "Die Atemfrequenz wird vom **Atemzentrum** im **verlängerten Mark** (Medulla oblongata) an der Basis des Gehirns gesteuert, mit Unterstützung einer Gruppe in der **Brücke** (Pons).",
+            "Das wichtigste Signal, das es überwacht, ist die Menge an Kohlendioxid im Blut, nicht an Sauerstoff. Steigt das Kohlendioxid, atmest du mehr."
+          ],
+          "picture": "Ein Rauchmelder im Hirnstamm. Er prüft nicht, wie viel frische Luft im Raum ist. Er schnüffelt nach Rauch (Kohlendioxid). Je mehr Rauch, desto stärker zwingt er dich zum Atmen.",
+          "memoryAid": {
+            "title": "CO2 ist der Chef",
+            "text": "Kohlendioxid steuert das Atmen, nicht Sauerstoff. Mehr CO2, mehr Atemzüge. Das verlängerte Mark ist der Manager."
+          },
+          "onTheCouch": "Das ist eine klassische Prüfungsfrage mit Falle. Wenn eine Klientin fragt, warum sie beim Training so stark atmet, kannst du ihr sagen, dass das Gehirn vor allem das Kohlendioxid überwacht, nicht den Sauerstoff.",
+          "simpler": "Ein Teil des Hirnstamms, das verlängerte Mark, steuert das Atmen. Es reagiert vor allem auf Kohlendioxid im Blut. Mehr Kohlendioxid bedeutet schnelleres, tieferes Atmen."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m9-q2-1",
+          "prompt": "Was macht das Zwerchfell, wenn du einatmest?",
+          "options": [
+            "Entspannt sich und wandert nach oben",
+            "Zieht sich zusammen und senkt sich",
+            "Presst die Rippen zusammen",
+            "Bleibt still"
+          ],
+          "answer": 1,
+          "explanation": "Es zieht sich zusammen und senkt sich, der Brustkorb wird größer: runter und raus, die Luft kommt rein. Entspannen und nach oben wandern passiert beim Ausatmen. Das Zusammenpressen der Rippen machen die inneren Zwischenrippenmuskeln beim angestrengten Ausatmen."
+        },
+        {
+          "id": "m9-q2-2",
+          "prompt": "Ruhiges Ausatmen in Ruhe ist…",
+          "options": [
+            "Passiv, durch elastische Rückstellung",
+            "Angetrieben von den Bauchmuskeln",
+            "Angetrieben von den Skalenusmuskeln",
+            "Angetrieben von den äußeren Zwischenrippenmuskeln"
+          ],
+          "answer": 0,
+          "explanation": "Passiv: Der Blasebalg schnappt von selbst zu. Die Bauchmuskeln kommen nur beim angestrengten Ausatmen dazu, die Skalenusmuskeln helfen beim angestrengten Einatmen, und die äußeren Zwischenrippenmuskeln heben die Rippen zum Einatmen."
+        },
+        {
+          "id": "m9-q2-3",
+          "prompt": "Welche Muskeln helfen beim angestrengten Einatmen?",
+          "options": [
+            "Innere Zwischenrippenmuskeln",
+            "Schräge Bauchmuskeln",
+            "Skalenusmuskeln",
+            "Zwillingswadenmuskel"
+          ],
+          "answer": 2,
+          "explanation": "Die Skalenusmuskeln im Hals heben die Brustwand an. Die inneren Zwischenrippenmuskeln und die schrägen Bauchmuskeln helfen beim angestrengten Ausatmen, also der gegenteiligen Aufgabe. Der Zwillingswadenmuskel ist ein Wadenmuskel ohne Rolle beim Atmen."
+        },
+        {
+          "id": "m9-q2-4",
+          "prompt": "Welches Signal steuert vor allem die Atemfrequenz?",
+          "options": [
+            "Sauerstoffgehalt im Blut",
+            "Kohlendioxidgehalt im Blut",
+            "Herzfrequenz",
+            "Muskeltemperatur"
+          ],
+          "answer": 1,
+          "explanation": "Kohlendioxid: CO2 ist der Chef. Sauerstoff ist die verlockende Antwort, aber OpenStax nennt Kohlendioxid als wichtigsten Antrieb. Herzfrequenz und Muskeltemperatur überwacht das Atemzentrum nicht."
+        },
+        {
+          "id": "m9-q2-5",
+          "prompt": "Welche Atemfrequenz ist für einen Erwachsenen in Ruhe normal?",
+          "options": [
+            "4 bis 6 Atemzüge pro Minute",
+            "12 bis 18 Atemzüge pro Minute",
+            "30 bis 40 Atemzüge pro Minute",
+            "60 bis 100 Atemzüge pro Minute"
+          ],
+          "answer": 1,
+          "explanation": "12 bis 18 Atemzüge pro Minute. OpenStax nennt 12 bis 18 für Erwachsene in Ruhe. Die anderen Bereiche liegen alle außerhalb davon, entweder viel zu langsam oder viel zu schnell."
+        }
+      ]
+    }
+  ]
+}

@@ -1,12 +1,22 @@
 import { useSyncExternalStore } from 'react';
 
-/** Tiny history router: plain links, no extra library. */
+import { langPath, pathLang } from './kit-shared/lib/lang';
+
+/** Tiny history router: plain links, no extra library. Routes are the English paths; /fr, /es and /de are added to the address. */
 const listeners = new Set<() => void>();
 const notify = () => listeners.forEach((l) => l());
 
 if (typeof window !== 'undefined') window.addEventListener('popstate', notify);
 
-export function navigate(to: string): void {
+/** Keeps a visitor on /es/... inside Spanish addresses. Tip links have no language. */
+export function inLanguage(to: string, pathname: string): string {
+  const lang = pathLang(pathname);
+  if (!lang || pathLang(to) || to.startsWith('/tip/')) return to;
+  return to === '/' || to.startsWith('/?') ? `/${lang}${to.slice(1)}` : `/${lang}${to}`;
+}
+
+export function navigate(path: string): void {
+  const to = inLanguage(path, location.pathname);
   if (to === location.pathname + location.search) return;
   history.pushState(null, '', to);
   notify();
@@ -15,7 +25,7 @@ export function navigate(to: string): void {
 export function usePath(): string {
   return useSyncExternalStore(
     (l) => { listeners.add(l); return () => { listeners.delete(l); }; },
-    () => location.pathname,
+    () => langPath('en', location.pathname),
     () => '/',
   );
 }

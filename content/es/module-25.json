@@ -1,0 +1,332 @@
+{
+  "lessons": [
+    {
+      "id": "m25-l1-impingement",
+      "title": "Pinzamiento del hombro y manguito de los rotadores",
+      "sections": [
+        {
+          "id": "m25-l1-what",
+          "heading": "El espacio bajo el acromion",
+          "paragraphs": [
+            "El **manguito de los rotadores** son cuatro músculos que sujetan la cabeza del húmero en la cavidad del hombro y la ayudan a moverse. Sus tendones pasan por debajo del **acromion**, la punta ósea del omóplato. Un pequeño cojín lleno de líquido, la **bolsa sinovial**, se sitúa entre los tendones y el hueso.",
+            "En el **pinzamiento**, un tendón roza o se engancha en ese espacio al levantar el brazo. El dolor en la mitad de la elevación, que a menudo se cita como de unos 60 a 120 grados, se llama **arco doloroso**. Muchos expertos hablan hoy de **dolor subacromial**, porque puede que el pellizco no lo explique todo."
+          ],
+          "picture": "Un sándwich. El acromion es la rebanada de arriba, la bolsa sinovial es el relleno blando y los tendones del manguito son la rebanada de abajo.",
+          "memoryAid": {
+            "title": "Hueso, bolsa, tendón",
+            "text": "De arriba abajo: el acromion, luego la bolsa sinovial, luego los tendones del manguito."
+          },
+          "onTheCouch": "Pide a tu cliente que levante el brazo despacio y anota el ángulo en el que empieza el dolor y en el que se alivia. Apúntalo como un número, para poder medir los cambios más adelante.",
+          "simpler": "Los tendones del manguito de los rotadores pasan bajo la punta ósea del omóplato, con un cojín blando en medio. Si un tendón está irritado, levantar el brazo puede doler, sobre todo en la mitad del recorrido."
+        },
+        {
+          "id": "m25-l1-signs",
+          "heading": "Cómo reconocerlo y cuándo derivar",
+          "paragraphs": [
+            "Los signos típicos son dolor en la parte de arriba y de fuera del hombro, dolor al levantar el brazo, sobre todo por encima de la cabeza, debilidad en el brazo y dolor que puede empeorar por la noche. Las pruebas resistidas del módulo 23 te ayudan a comparar los dos lados.",
+            "Sugiere acudir al médico de cabecera o a un fisioterapeuta si no mejora tras unas semanas. Hay que pedir consejo urgente ante un dolor repentino o muy fuerte, un brazo que no se mueve, un cambio de forma o dolor después de una caída. Una debilidad repentina tras una caída puede ser una rotura del manguito de los rotadores."
+          ],
+          "picture": "La puerta de un armario que roza cada vez que la abres del todo. No está rota, pero conviene revisarla.",
+          "memoryAid": {
+            "title": "Arriba duele, de noche molesta",
+            "text": "Dolor al alcanzar algo en alto y dolor que puede empeorar por la noche."
+          },
+          "onTheCouch": "Anima a tu cliente a seguir moviendo el hombro dentro de lo cómodo y a reducir por ahora el trabajo repetido por encima de la cabeza. Dejar de moverlo del todo puede retrasar la recuperación.",
+          "simpler": "El pinzamiento duele más al alcanzar algo por encima de la cabeza y puede molestar por la noche. Una debilidad repentina tras una caída necesita un médico."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m25-q1-1",
+          "prompt": "¿Qué hueso queda por encima de los tendones del manguito de los rotadores, donde estos pueden irritarse?",
+          "options": [
+            "El acromion",
+            "El cúbito",
+            "La rótula",
+            "El esternón"
+          ],
+          "explanation": "Los tendones pasan bajo el acromion, la punta ósea del omóplato. El cúbito está en el antebrazo, la rótula es el hueso de la rodilla y el esternón está en el centro del pecho."
+        },
+        {
+          "id": "m25-q1-2",
+          "prompt": "Tu cliente tiene una debilidad repentina en el hombro después de una caída. ¿Qué es lo correcto?",
+          "options": [
+            "Darle un masaje suave",
+            "Derivar para una valoración médica",
+            "Estirar el brazo por encima de la cabeza",
+            "Esperar un año"
+          ],
+          "explanation": "Una debilidad repentina tras una caída puede indicar una rotura, así que deriva. El masaje, estirar por encima de la cabeza y esperar suponen un riesgo de daño."
+        },
+        {
+          "id": "m25-q1-3",
+          "prompt": "¿Qué grupo de músculos es el manguito de los rotadores?",
+          "options": [
+            "Cuatro músculos que sujetan la cabeza del húmero en la cavidad",
+            "El bíceps y el tríceps",
+            "Los músculos de la pantorrilla",
+            "Los extensores del cuello"
+          ],
+          "explanation": "El manguito de los rotadores son cuatro músculos que sujetan la cabeza del húmero en la cavidad. El bíceps y el tríceps son músculos del brazo ajenos al manguito, y los demás están en otras partes."
+        },
+        {
+          "id": "m25-q1-4",
+          "prompt": "¿Dónde se sitúa la bolsa sinovial?",
+          "options": [
+            "Entre el acromion y los tendones del manguito",
+            "Dentro de la articulación del codo",
+            "Debajo del omóplato, solo contra las costillas",
+            "Dentro del tendón"
+          ],
+          "explanation": "La bolsa sinovial protege los tendones del hueso que tienen encima. Es tentador colocarla debajo de los tendones, pero su función es evitar que rocen contra el acromion."
+        }
+      ]
+    },
+    {
+      "id": "m25-l2-frozen-shoulder",
+      "title": "Hombro congelado: rígido y lento",
+      "sections": [
+        {
+          "id": "m25-l2-what",
+          "heading": "Qué es el hombro congelado",
+          "paragraphs": [
+            "El **hombro congelado**, o capsulitis adhesiva, es una afección en la que la cápsula que rodea la articulación del hombro se inflama, se engrosa y se tensa. El hombro duele y está rígido, y girar el brazo hacia fuera suele ser lo más afectado. Es más frecuente en personas con diabetes.",
+            "A menudo se describe en tres fases: **congelación** (el dolor aumenta), **congelado** (el dolor se alivia, pero la rigidez permanece) y **descongelación** (el movimiento vuelve poco a poco). Las fases se solapan y varían mucho. Puede durar meses o años, y a algunas personas les queda cierta rigidez."
+          ],
+          "picture": "Un estanque en invierno. Se congela despacio, se queda sólido un tiempo y se descongela a su ritmo, diga lo que diga el calendario.",
+          "memoryAid": {
+            "title": "Congelar, congelado, deshielo",
+            "text": "El dolor aumenta, la rigidez se queda, el movimiento vuelve."
+          },
+          "onTheCouch": "Explora el movimiento activo y el pasivo en los dos lados. En el hombro congelado ambos están limitados, porque es la propia cápsula la que está tensa.",
+          "simpler": "En el hombro congelado, el saco que envuelve la articulación se engrosa y se tensa, así que el hombro duele y está rígido. Lo habitual es que primero duela, luego se ponga rígido y después se vaya soltando poco a poco. Esto puede durar meses o años."
+        },
+        {
+          "id": "m25-l2-care",
+          "heading": "Cuidados y qué evitar",
+          "paragraphs": [
+            "El objetivo es un movimiento suave dentro de lo cómodo. Mantener el hombro quieto empeora el dolor, pero el ejercicio intenso también puede hacerlo. En la fase dolorosa, un ejercicio sencillo y sin dolor puede funcionar mejor que un tratamiento intensivo.",
+            "El dolor nocturno es habitual en el hombro congelado, así que pregunta por el sueño. Sugiere acudir al médico de cabecera si tu cliente no tiene un diagnóstico, o si el dolor y la rigidez no desaparecen. Un hombro caliente, muy hinchado o deformado necesita consejo urgente."
+          ],
+          "picture": "Abrir un tarro atascado. Una presión suave y constante funciona, y la fuerza solo hace que la tapa resbale.",
+          "memoryAid": {
+            "title": "Muévelo, nunca lo fuerces",
+            "text": "La quietud lo empeora, y la fuerza también. Quédate en el punto medio cómodo."
+          },
+          "onTheCouch": "Pregunta a tu cliente cómo se sintió tras la última sesión y, si el dolor empeoró al día siguiente, ajusta la presión y el recorrido.",
+          "simpler": "Mantén el hombro congelado en movimiento suave y nunca lo fuerces. El dolor nocturno es habitual. Un hombro caliente y muy hinchado necesita consejo médico urgente."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m25-q2-1",
+          "prompt": "¿Cuál es el cambio principal en el hombro congelado?",
+          "options": [
+            "La cápsula que rodea la articulación se engrosa y se tensa",
+            "El hueso se rompe",
+            "La piel se pone azul",
+            "El nervio se corta"
+          ],
+          "explanation": "La cápsula articular se engrosa y se tensa. La fractura del hueso, el color de la piel y un nervio cortado no son rasgos del hombro congelado."
+        },
+        {
+          "id": "m25-q2-2",
+          "prompt": "¿Cuál es el mejor enfoque para el movimiento en la fase dolorosa?",
+          "options": [
+            "Forzarlo a través de la rigidez",
+            "Mantenerlo en movimiento suave, dentro de lo cómodo",
+            "Mantenerlo totalmente quieto en un cabestrillo",
+            "Usar pesas pesadas"
+          ],
+          "explanation": "Lo mejor es un movimiento suave y cómodo. Mantenerlo quieto empeora el dolor, y forzarlo o levantar mucho peso puede reavivarlo."
+        },
+        {
+          "id": "m25-q2-3",
+          "prompt": "¿Qué rasgo no es habitual en el hombro congelado y necesita consejo urgente?",
+          "options": [
+            "Dolor por la noche",
+            "Un hombro caliente y muy hinchado",
+            "Dificultad para girar el brazo hacia fuera",
+            "Progreso lento a lo largo de meses"
+          ],
+          "explanation": "El calor y una hinchazón marcada no encajan con el patrón habitual. El dolor nocturno, la dificultad para girar el brazo hacia fuera y el progreso lento son típicos."
+        },
+        {
+          "id": "m25-q2-4",
+          "prompt": "¿Qué afección hace que el hombro congelado sea más frecuente?",
+          "options": [
+            "La diabetes",
+            "La alergia al polen",
+            "La miopía",
+            "El codo de tenista"
+          ],
+          "explanation": "El hombro congelado es más frecuente en personas con diabetes, aunque nadie sabe bien por qué. Las otras no tienen ninguna relación conocida en las fuentes de esta lección."
+        }
+      ]
+    },
+    {
+      "id": "m25-l3-elbow",
+      "title": "Codo de tenista: la parte de fuera del codo",
+      "sections": [
+        {
+          "id": "m25-l3-what",
+          "heading": "Dónde duele y por qué",
+          "paragraphs": [
+            "El **codo de tenista**, o epicondilitis lateral, es dolor en el lado externo del codo. Afecta a los tendones que extienden la muñeca y los dedos, que nacen en el saliente óseo de la parte de fuera del codo, el **epicóndilo lateral**. El tendón afectado con más frecuencia es el del extensor radial corto del carpo.",
+            "Suele relacionarse con el sobreuso. Agarrar, girar y repetir movimientos de muñeca en el trabajo, ante un teclado o en el deporte puede provocarlo, y a veces no hay una causa clara."
+          ],
+          "picture": "Una cuerda atada a un árbol, de la que se tira una y otra vez. El nudo del árbol es la parte que acaba resentida.",
+          "memoryAid": {
+            "title": "Saliente de fuera, muñeca atrás",
+            "text": "El dolor está en el saliente externo del codo, y los extensores de la muñeca son el equipo que está detrás."
+          },
+          "onTheCouch": "Pregunta a tu cliente cómo agarra, levanta y teclea. Localiza el saliente de la parte de fuera del codo y compáralo con el del otro lado.",
+          "simpler": "El codo de tenista es dolor en la parte de fuera del codo, donde los músculos que llevan la muñeca hacia atrás se unen al hueso. Lo causa agarrar y levantar cosas repetidamente, no solo el tenis."
+        },
+        {
+          "id": "m25-l3-treat",
+          "heading": "Carga, no solo reposo",
+          "paragraphs": [
+            "El primer paso es reducir las actividades que lo empeoran y luego ganar fuerza con ejercicios de muñeca y antebrazo. Una revisión de 30 ensayos concluyó que el ejercicio ayuda más que el tratamiento pasivo, pero que el efecto es pequeño. A veces se usa el masaje junto con el ejercicio.",
+            "Sugiere acudir al médico de cabecera si sigue doliendo tras al menos dos semanas de reposo y autocuidado. Deriva antes si hay entumecimiento, hormigueo o un codo caliente y muy hinchado, porque eso no encaja con un simple codo de tenista."
+          ],
+          "picture": "Una bolsa de la compra demasiado pesada. Carga menos durante un tiempo y luego añade un poco a medida que el brazo se fortalece.",
+          "memoryAid": {
+            "title": "Controla la carga, construye despacio",
+            "text": "Menos carga por ahora, más fuerza con el tiempo."
+          },
+          "onTheCouch": "Pregunta a tu cliente qué levanta cada día y sugiere un cambio que pueda hacer enseguida.",
+          "simpler": "Reduce lo que hace que duela y luego gana fuerza poco a poco. Hay que ir al médico si no mejora tras dos semanas de autocuidado. El entumecimiento o el hormigueo necesitan revisarse antes."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m25-q3-1",
+          "prompt": "¿Dónde se siente el dolor del codo de tenista?",
+          "options": [
+            "En la parte de dentro del codo",
+            "En el lado externo del codo",
+            "En la parte de atrás del brazo",
+            "En la palma"
+          ],
+          "explanation": "El codo de tenista está en el lado externo del codo. El lado interno tiene una afección distinta, y la parte de atrás del brazo y la palma no son el lugar."
+        },
+        {
+          "id": "m25-q3-2",
+          "prompt": "¿Los tendones de qué músculos se relacionan con el codo de tenista?",
+          "options": [
+            "Los extensores de la muñeca",
+            "Los músculos de la pantorrilla",
+            "Los flexores del cuello",
+            "El diafragma"
+          ],
+          "explanation": "Los extensores de la muñeca, que nacen en el saliente externo del hueso del brazo, se relacionan con el codo de tenista. La pantorrilla, el cuello y el diafragma no intervienen."
+        },
+        {
+          "id": "m25-q3-3",
+          "prompt": "¿Qué dice la investigación sobre el ejercicio para el codo de tenista?",
+          "options": [
+            "Cura a todo el mundo rápidamente",
+            "Ayuda más que el tratamiento pasivo, pero el efecto es pequeño",
+            "Siempre lo empeora",
+            "Solo funciona en tenistas"
+          ],
+          "explanation": "Una revisión de 30 ensayos encontró un pequeño beneficio frente al tratamiento pasivo. Las curas rápidas no son realistas, y la mayoría de las personas con codo de tenista no juega al tenis."
+        },
+        {
+          "id": "m25-q3-4",
+          "prompt": "¿Qué prueba tiene más probabilidades de provocar el dolor del codo de tenista?",
+          "options": [
+            "Extender la muñeca contra resistencia",
+            "Doblar la rodilla",
+            "Encoger los hombros",
+            "Girar la cabeza"
+          ],
+          "explanation": "Extender la muñeca contra resistencia carga los tendones extensores, que nacen en el punto dolorido. Los otros movimientos no los usan."
+        }
+      ]
+    },
+    {
+      "id": "m25-l4-wrist-hand",
+      "title": "Túnel carpiano: hormigueo en la mano",
+      "sections": [
+        {
+          "id": "m25-l4-what",
+          "heading": "Qué comprime el nervio mediano",
+          "paragraphs": [
+            "El **túnel carpiano** es un paso estrecho en la muñeca, formado por los pequeños huesos del carpo y una banda fuerte que cruza el lado de la palma. Por él pasan el **nervio mediano** y nueve tendones que flexionan los dedos y el pulgar.",
+            "En el **síndrome del túnel carpiano**, el nervio queda comprimido en ese túnel. Causa hormigueo, entumecimiento o dolor en el pulgar, el índice y el dedo corazón, y en el lado del anular que mira al pulgar. A menudo empeora por la noche."
+          ],
+          "picture": "Un ascensor abarrotado. Nueve tendones y un nervio comparten un espacio pequeño y, cuando algo se hincha, el nervio acaba aplastado.",
+          "memoryAid": {
+            "title": "Tres dedos y medio",
+            "text": "Pulgar, índice, corazón y medio anular. El meñique se queda fuera."
+          },
+          "onTheCouch": "Pregunta qué dedos hormiguean y cuándo es peor. El hormigueo nocturno que despierta a tu cliente es una pista que conviene anotar.",
+          "simpler": "El nervio mediano pasa por un túnel estrecho en la muñeca. Si se comprime, el pulgar, el índice y el corazón pueden hormiguear o dormirse, a menudo por la noche."
+        },
+        {
+          "id": "m25-l4-care",
+          "heading": "Cuidados y derivación",
+          "paragraphs": [
+            "Una férula de muñeca puesta por la noche es un primer paso habitual. Mantiene la muñeca recta, lo que quita presión al nervio, y puede tardar hasta seis semanas en ayudar. También ayuda reducir el agarre con fuerza, la vibración y la flexión repetida de la muñeca.",
+            "No presiones ni uses fricciones sobre el túnel, porque la presión sobre el nervio puede provocar los síntomas. Sugiere acudir al médico de cabecera si los síntomas empeoran o no desaparecen. Un entumecimiento constante, un pulgar débil o el adelgazamiento del músculo de la base del pulgar necesitan atención pronta."
+          ],
+          "picture": "Una pajita de beber. Si la doblas, no pasa nada por ella. Si la mantienes recta, la bebida fluye.",
+          "memoryAid": {
+            "title": "Muñeca recta, sueño tranquilo",
+            "text": "Una muñeca recta por la noche quita presión al nervio."
+          },
+          "onTheCouch": "Pregunta a tu cliente cómo duerme. Muchas personas duermen con las muñecas dobladas, y eso puede despertarlas con hormigueo.",
+          "simpler": "Una férula que mantenga la muñeca recta por la noche es un buen primer paso. No presiones la parte delantera de la muñeca. Hay que ir al médico si empeora o si el pulgar está débil."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m25-q4-1",
+          "prompt": "¿Qué nervio se comprime en el síndrome del túnel carpiano?",
+          "options": [
+            "Nervio radial",
+            "Nervio mediano",
+            "Nervio ciático",
+            "Nervio femoral"
+          ],
+          "explanation": "El nervio mediano pasa por el túnel carpiano. El radial, el ciático y el femoral no están en el túnel de la muñeca."
+        },
+        {
+          "id": "m25-q4-2",
+          "prompt": "¿Qué dedo suele quedar a salvo en el síndrome del túnel carpiano?",
+          "options": [
+            "El pulgar",
+            "El índice",
+            "El corazón",
+            "El meñique"
+          ],
+          "explanation": "El nervio mediano inerva el pulgar, el índice, el corazón y la mitad del anular. Al meñique lo inerva otro nervio, así que el hormigueo ahí sugiere otra causa."
+        },
+        {
+          "id": "m25-q4-3",
+          "prompt": "¿Por qué debes evitar presionar sobre el túnel carpiano?",
+          "options": [
+            "Está demasiado frío",
+            "La presión sobre el nervio puede provocar los síntomas",
+            "Hace que la muñeca se agrande",
+            "Los huesos de ahí son blandos"
+          ],
+          "explanation": "Presionar sobre el nervio mediano puede desencadenar hormigueo. Los médicos lo hacen brevemente como prueba, pero no es un tratamiento."
+        },
+        {
+          "id": "m25-q4-4",
+          "prompt": "¿Qué hace una férula nocturna en el síndrome del túnel carpiano?",
+          "options": [
+            "Mantiene la muñeca recta",
+            "Estira los tendones",
+            "Calienta la mano",
+            "Dobla la muñeca por completo"
+          ],
+          "explanation": "Una muñeca recta quita presión al nervio. Una muñeca doblada hace lo contrario, y la férula no está para estirar ni calentar nada."
+        }
+      ]
+    }
+  ]
+}

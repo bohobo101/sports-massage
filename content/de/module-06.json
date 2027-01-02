@@ -1,0 +1,421 @@
+{
+  "lessons": [
+    {
+      "id": "m6-l1-wiring",
+      "title": "Die Verkabelung: Nervenzellen",
+      "sections": [
+        {
+          "id": "m6-l1-cns-pns",
+          "heading": "Die Zentrale und die Kabel",
+          "paragraphs": [
+            "Jeder Muskel, den du in Modul 5 gelernt hast, tut nichts, bis ihm ein Nerv Bescheid sagt. Lern also den Chef kennen. Das Nervensystem hat zwei Teile. Das **zentrale Nervensystem** (**ZNS**) sind Gehirn und Rückenmark. Das **periphere Nervensystem** (**PNS**) ist alles andere: alle Nerven, die sich zu Haut, Muskeln und Organen verzweigen.",
+            "Es hat drei Grundaufgaben. Wahrnehmung: bemerken, was innen und außen passiert. Verarbeitung: es einordnen. Reaktion: etwas dagegen tun, etwa einen Muskel bewegen.",
+            "Reaktionen gibt es in zwei Sorten. Das **somatische Nervensystem** steuert willkürliche Reaktionen, die Dinge, die du dir aussuchst, etwa das Heben einer Tasse. Das **autonome Nervensystem** steuert unwillkürliche, etwa deinen Herzschlag. Mehr zum Autopiloten in Lektion 6.4."
+          ],
+          "picture": "Die Zentrale (das ZNS) sitzt in einem hohen Turm: das Gehirn in den oberen Stockwerken, das Rückenmark als Aufzugschacht, der durch die Mitte nach unten läuft. Vom Aufzugschacht laufen Telefonkabel (das PNS) zu jedem Laden in der Stadt: zur Haut, zu den Muskeln, zu den Organen.",
+          "memoryAid": {
+            "title": "Wahrnehmen, sortieren, senden",
+            "text": "Wahrnehmung, Verarbeitung, Reaktion: wahrnehmen, sortieren, senden. ZNS ist zentral: Gehirn und Rückenmark. PNS ist peripher: alles andere."
+          },
+          "onTheCouch": "Deine Klientin spürt deine Hände, weil das PNS diese Berührung zur Zentrale hochträgt. Jeder Strich, den du gibst, ist eine Nachricht, und das Nervensystem entscheidet, was es damit macht.",
+          "simpler": "Das Gehirn und das Rückenmark bilden das zentrale Nervensystem. Alle anderen Nerven bilden das periphere Nervensystem. Das Nervensystem bemerkt Dinge, ordnet sie ein und reagiert dann."
+        },
+        {
+          "id": "m6-l1-neuron",
+          "heading": "Das Neuron: ein Baum mit einem sehr langen Schwanz",
+          "paragraphs": [
+            "Eine Nervenzelle heißt **Neuron**. Sie hat drei Hauptteile. Die **Dendriten** sind kurze, verzweigte Arme, die Nachrichten von anderen Neuronen empfangen. Der **Zellkörper** (auch Soma genannt) enthält den Zellkern, die Kommandozentrale der Zelle. Das **Axon** ist eine lange Faser, die die Nachricht vom Zellkörper zur nächsten Zelle trägt.",
+            "Am Ende des Axons liegen die **Axonendigungen**. Dort, wo sie auf die nächste Zelle treffen, liegt eine Verbindungsstelle, die **Synapse** heißt.",
+            "Nachrichten laufen nur in eine Richtung: hinein über die Dendriten, durch den Zellkörper und hinunter das Axon."
+          ],
+          "picture": "Ein Baum, der mit den Wurzeln aus der Erde gezogen und auf die Seite gelegt wurde. Die buschigen Äste sind die Dendriten, die den Klatsch auffangen. Die Basis des Stammes ist der Zellkörper. Dann zieht sich der Stamm zu einem absurd langen Schwanz (dem Axon), der mit kleinen Wurzeln endet (den Endigungen), die den Klatsch dem nächsten Baum zuflüstern.",
+          "memoryAid": {
+            "title": "D, Z, A: Dackel zieht ab",
+            "text": "Eine Nachricht läuft durch ein Neuron wie ein Dackel, der einem Ball nachjagt: rein über die Dendriten, durch den Zellkörper, weg über das Axon. Nie rückwärts."
+          },
+          "onTheCouch": "Wenn deine Klientin sagt, dein Druck fühle sich „schön fest“ an, ist diese Nachricht von den Dendriten über den Zellkörper zum Axon gelaufen, Neuron für Neuron, bis ins Gehirn, in einem Wimpernschlag.",
+          "simpler": "Ein Neuron ist eine Nervenzelle. Die Dendriten empfangen Nachrichten. Der Zellkörper enthält den Zellkern. Das Axon trägt die Nachricht weiter zur nächsten Zelle, auf die es an einer Synapse trifft."
+        },
+        {
+          "id": "m6-l1-myelin",
+          "heading": "Myelin: die Isolierung",
+          "paragraphs": [
+            "Viele Axone sind in eine fettige Hülle eingewickelt, das **Myelin**. Es funktioniert wie die Kunststoffummantelung eines Stromkabels: Es isoliert das Axon und hilft den Signalen, sich darauf fortzubewegen.",
+            "Myelin wird von Helferzellen gebildet, den **Gliazellen**. Im PNS wickelt sich eine **Schwann-Zelle** um einen Abschnitt eines Axons. Im ZNS gibt ein **Oligodendrozyt** Myelin an mehrere Axonabschnitte gleichzeitig ab.",
+            "Das Myelin hat entlang des Axons kleine Lücken, die **Ranvier-Schnürringe** heißen und für die Bewegung des Signals wichtig sind."
+          ],
+          "picture": "Dein Handy-Ladekabel mit seiner Kunststoffummantelung. Stell dir nun einen winzigen Schwann-Schwan vor, der sich immer wieder um einen Teil des Kabels wickelt, wie ein flauschiger Schal. Im Gehirn wickelt ein Oktopus (der Oligodendrozyt) mehrere Kabel gleichzeitig mit seinen vielen Armen ein.",
+          "memoryAid": {
+            "title": "Schwäne draußen, Oktopus drinnen",
+            "text": "Draußen im PNS wickelt jeder Schwann-Schwan seinen Flügel um ein Kabel. Im ZNS wickeln die Arme des Oktopus viele Kabel auf einmal ein."
+          },
+          "onTheCouch": "Du spürst das Myelin unter deinen Händen nicht, aber es arbeitet jedes Mal, wenn deine Hände aufsetzen. Die isolierten Kabel helfen, das Gefühl deiner Berührung von der Haut deiner Klientin zum Gehirn zu tragen.",
+          "simpler": "Myelin ist eine fettige Hülle um viele Axone. Wie der Kunststoff um einen Draht isoliert es sie und hilft den Signalen. Schwann-Zellen bilden es außerhalb von Gehirn und Rückenmark, Oligodendrozyten innerhalb."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m6-q1-1",
+          "prompt": "Welcher dieser Teile gehört zum zentralen Nervensystem?",
+          "options": [
+            "Der Ischiasnerv",
+            "Das Rückenmark",
+            "Ein Nerv in der Fingerkuppe",
+            "Ein Nerv im Wadenmuskel"
+          ],
+          "answer": 1,
+          "explanation": "Das Rückenmark. Das ZNS besteht nur aus Gehirn und Rückenmark: Zentrale und Aufzugschacht. Der Ischiasnerv sowie die Nerven in der Fingerkuppe und der Wade sind alles Kabel, die zu den Läden hinauslaufen, also gehören sie zum PNS."
+        },
+        {
+          "id": "m6-q1-2",
+          "prompt": "Welcher Teil eines Neurons empfängt Nachrichten von anderen Neuronen?",
+          "options": [
+            "Axon",
+            "Axonendigung",
+            "Dendriten",
+            "Myelin"
+          ],
+          "answer": 2,
+          "explanation": "Die Dendriten, die buschigen Äste, die den Klatsch auffangen. Das Axon trägt die Nachricht weg, und die Axonendigungen geben sie am Ende weiter. Das Myelin gehört gar nicht zum Nachrichtenweg des Neurons, es ist die Isolierung um das Axon."
+        },
+        {
+          "id": "m6-q1-3",
+          "prompt": "Was bewirkt das Myelin?",
+          "options": [
+            "Es isoliert das Axon und hilft Signalen, sich fortzubewegen",
+            "Es speichert den Zellkern",
+            "Es empfängt Nachrichten von anderen Zellen",
+            "Es lässt einen Muskel sich zusammenziehen"
+          ],
+          "answer": 0,
+          "explanation": "Es isoliert das Axon und hilft Signalen, sich fortzubewegen, wie die Kunststoffhülle auf einem Kabel. Der Zellkern liegt im Zellkörper, das Empfangen von Nachrichten ist Aufgabe der Dendriten, und das Myelin bewegt selbst nie einen Muskel."
+        },
+        {
+          "id": "m6-q1-4",
+          "prompt": "Eine Tasse zu heben ist eine willkürliche Bewegung. Welcher Teil des Nervensystems steuert sie?",
+          "options": [
+            "Autonomes Nervensystem",
+            "Somatisches Nervensystem",
+            "Parasympathisches Nervensystem",
+            "Sympathisches Nervensystem"
+          ],
+          "answer": 1,
+          "explanation": "Das somatische Nervensystem steuert willkürliche Reaktionen. Das autonome System steuert unwillkürliche, etwa deinen Herzschlag. Sympathisch und parasympathisch sind die beiden Hälften des autonomen Systems, deshalb sind sie verlockend, aber aus demselben Grund falsch."
+        }
+      ]
+    },
+    {
+      "id": "m6-l2-spinal-nerves",
+      "title": "Das Rückenmark und die Spinalnerven",
+      "sections": [
+        {
+          "id": "m6-l2-31-pairs",
+          "heading": "31 Paar Kabel",
+          "paragraphs": [
+            "Einunddreißig Paar **Spinalnerven** verlassen das Rückenmark. Von jedem Paar liegt einer links und einer rechts. Jeder ist nach der Höhe des Rückenmarks benannt, aus dem er austritt.",
+            "Es gibt 8 **zervikale** Paare (C1 bis C8), 12 **thorakale** (Th1 bis Th12), 5 **lumbale** (L1 bis L5), 5 **sakrale** (S1 bis S5) und 1 **kokzygeales** Paar.",
+            "Hast du den Trick bemerkt? In Modul 2 hast du 7 Halswirbel gelernt, aber es gibt 8 Halsnerven. Die übrigen Zahlen stimmen mit deiner Wirbelsäule überein."
+          ],
+          "picture": "Deine alten Bekannten, die Cowboys, sind zurück und schmuggeln Sekt und Kaffee an Bord. Aber im Hals wurde ein zusätzliches Kabel eingeschmuggelt: 8 Nerven für 7 Wirbel.",
+          "memoryAid": {
+            "title": "Ein zusätzlicher im Hals",
+            "text": "Zähl die Lücken, nicht die Wirbel. Der erste Halsnerv tritt oberhalb von C1 aus, zwischen Schädel und Atlas. Jeder weitere tritt oberhalb seines eigenen Wirbels aus, sodass die Wirbel bei C7 ausgehen und der achte Nerv unterhalb austritt. Hals 8, dann 12, 5 und 5 passen zur Wirbelsäule, und am Ende gibt es nur 1 Paar: 31 Paare insgesamt."
+          },
+          "onTheCouch": "Wenn im Brief einer Physiotherapeutin „L5“ oder „C6“ steht, ist eine Höhe des Rückenmarks gemeint. Wenn du die Nummerierung kennst, kannst du ihren Notizen folgen und in ihrer Sprache mit ihr reden.",
+          "simpler": "Es gibt 31 Paar Spinalnerven: 8 im Nacken, 12 im Brustbereich, 5 im unteren Rücken, 5 im Kreuzbein und 1 am Steißbein."
+        },
+        {
+          "id": "m6-l2-roots",
+          "heading": "Hintertür rein, Vordertür raus",
+          "paragraphs": [
+            "Jeder Spinalnerv ist ein **Mischnerv**: Er trägt sensorische Fasern (ankommende Nachrichten) und motorische Fasern (ausgehende Befehle).",
+            "Nahe am Rückenmark teilt sich jeder Nerv in zwei Wurzeln. Die sensorischen Fasern treten durch die Rückseite ein, die **Hinterwurzel** (Dorsalwurzel). Die motorischen Fasern verlassen sie durch die Vorderseite, die **Vorderwurzel** (Ventralwurzel).",
+            "Nachrichten, die zum ZNS hinlaufen, heißen **afferent**. Befehle, die zu den Muskeln hinauslaufen, heißen **efferent**."
+          ],
+          "picture": "Eine belebte Kneipe. Der Klatsch (sensorische Neuigkeiten) kommt durch die Hintertür herein, bei den Mülltonnen. Die Befehle (motorische Anweisungen) marschieren durch die Vordertür hinaus auf die Hauptstraße.",
+          "memoryAid": {
+            "title": "SAME DAVE",
+            "text": "SAME: Sensorisch ist Afferent, Motorisch ist Efferent. DAVE: Dorsal ist Afferent, Ventral ist Efferent. Afferent kommt an, Efferent geht hinaus."
+          },
+          "onTheCouch": "Taubheit oder Kribbeln ist ein sensorisches (afferentes) Problem. Schwäche ist ein motorisches (efferentes). Wenn eine Klientin Beschwerden schildert, kannst du schon vermuten, welche Art Faser sich beschwert.",
+          "simpler": "Spinalnerven tragen sowohl sensorische als auch motorische Fasern. Sensorische Nachrichten kommen über die Hinterwurzel (dorsal) ins Rückenmark. Motorische Befehle verlassen es über die Vorderwurzel (ventral)."
+        },
+        {
+          "id": "m6-l2-sciatic",
+          "heading": "Der Ischiasnerv: die Autobahn",
+          "paragraphs": [
+            "Nerven aus Hals, unterem Rücken und Kreuzbein treffen sich und vermischen sich in Netzwerken, den **Geflechten** (Plexus). Der **Plexus brachialis** (C4 bis Th1) versorgt den Arm. Das **Kreuzbeingeflecht** (L4, L5 und S1 bis S4) bringt den Hauptdarsteller hervor: den **Ischiasnerv** (Nervus ischiadicus).",
+            "Der Ischiasnerv ist der größte Nerv des menschlichen Körpers. Er verlässt das Becken, verläuft unter dem **Birnenmuskel** (einem tiefen Gesäßmuskel) und zieht über die Rückseite des Oberschenkels nach unten. Knapp oberhalb der Kniekehle teilt er sich in zwei Äste: den Schienbeinnerv und den gemeinsamen Wadenbeinnerv.",
+            "**Ischialgie** ist der Name für Beschwerden, wenn dieser Nerv gereizt oder eingeklemmt ist. Der NHS beschreibt Schmerzen, Kribbeln, Taubheit oder Schwäche, meist im Gesäß und an der Rückseite eines Beins, oft bis zum Fuß hinunter."
+          ],
+          "picture": "Eine sechsspurige Autobahn verlässt die Stadt durch einen Tunnel unter dem Gesäß (die Brücke des Birnenmuskels), führt nach Süden über die Rückseite des Oberschenkels und teilt sich am Knotenpunkt hinter dem Knie in zwei Bundesstraßen.",
+          "memoryAid": {
+            "title": "Ischias, das dickste Kabel",
+            "text": "Stell dir ein dickes Seil vor, das den unteren Rücken verlässt, unter dem Birnenmuskel im Gesäß hindurchschlüpft, die Rückseite des Oberschenkels hinunterläuft und knapp oberhalb der Kniekehle in zwei Teile gespalten wird."
+          },
+          "onTheCouch": "Manche Anzeichen brauchen Notfallversorgung, keine Massage. Der NHS sagt: Bei Ischialgie an beiden Seiten, bei Taubheit im Genital- oder Gesäßbereich oder bei neuen Problemen, Blase oder Darm zu kontrollieren, sofort in die Notaufnahme gehen oder den örtlichen Notruf wählen. Hör auf, behandle nicht weiter und schick die Klientin direkt zur Hilfe.",
+          "simpler": "Der Ischiasnerv ist der dickste Nerv des Körpers. Er verläuft vom unteren Rücken unter einem Gesäßmuskel hindurch die Rückseite des Oberschenkels hinunter und teilt sich nahe dem Knie in zwei Teile. Ischialgie sind Schmerzen oder Kribbeln, wenn dieser Nerv gereizt ist."
+        },
+        {
+          "id": "m6-l2-dermatomes",
+          "heading": "Dermatome: die Hautkarte",
+          "paragraphs": [
+            "Ein **Dermatom** ist ein Hautbereich, der von den sensorischen Fasern eines einzelnen Spinalnervs versorgt wird. Setzt du alle zusammen, erhältst du eine Körperkarte in Streifen.",
+            "Therapeutinnen und Therapeuten nutzen diese Karte, um zu fragen: Passt dieser Taubheitsfleck zu einem einzelnen Spinalnerv? Wenn ja, liegt das Problem vielleicht an der Wurzel dieses Nervs, dort wo er die Wirbelsäule verlässt, und nicht im Muskel, den du gerade ansiehst."
+          ],
+          "picture": "Deine Klientin trägt einen gestreiften Pullover und eine Leggings. Jeder Streifen steckt in seiner eigenen Steckdose an der Wirbelsäule. Wird ein Streifen unscharf, weißt du, welche Steckdose du dir ansehen musst.",
+          "memoryAid": {
+            "title": "Derma heißt Haut",
+            "text": "Derma heißt Haut (denk an Dermatologe). Ein Dermatom ist der Hautbereich eines einzelnen Nervs."
+          },
+          "onTheCouch": "Eine Klientin mit Taubheit in einem sauberen Streifen das Bein hinunter hat vielleicht gar keinen „verspannten Muskel“. Ein Muster, das einem einzelnen Dermatom folgt, kann auf ein Problem der Nervenwurzel hinweisen, und das zu diagnostizieren ist nicht deine Aufgabe. Verweise sie also an eine Hausärztin oder einen Physiotherapeuten.",
+          "simpler": "Ein Dermatom ist der Hautbereich, den ein einzelner Spinalnerv versorgt. Wenn die Taubheit diesem Bereich folgt, liegt das Problem vielleicht dort, wo der Nerv die Wirbelsäule verlässt."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m6-q2-1",
+          "prompt": "Wie viele Paar zervikale Spinalnerven gibt es?",
+          "options": [
+            "7",
+            "8",
+            "12",
+            "5"
+          ],
+          "answer": 1,
+          "explanation": "Acht. Die Cowboys schmuggeln ein zusätzliches Kabel in den Hals. Sieben ist die Zahl der Halswirbel, deshalb ist die Antwort so verlockend. Zwölf ist thorakal, und fünf ist lumbal oder sakral."
+        },
+        {
+          "id": "m6-q2-2",
+          "prompt": "Welche Wurzel trägt sensorische Nachrichten ins Rückenmark?",
+          "options": [
+            "Vorderwurzel",
+            "Hinterwurzel",
+            "Motorische Wurzel",
+            "Ischiaswurzel"
+          ],
+          "answer": 1,
+          "explanation": "Die Hinterwurzel: Der Klatsch kommt durch die Hintertür (DAVE, Dorsal ist Afferent). Die Vorderwurzel ist die Vordertür, durch die die motorischen Befehle austreten. Eine „motorische Wurzel“ oder „Ischiaswurzel“ gibt es unter diesen Namen nicht."
+        },
+        {
+          "id": "m6-q2-3",
+          "prompt": "Wo verläuft der Ischiasnerv im Oberschenkel?",
+          "options": [
+            "Über die Vorderseite des Oberschenkels",
+            "Über die Innenseite des Oberschenkels",
+            "Über die Rückseite des Oberschenkels",
+            "Außen am Schienbein hinunter"
+          ],
+          "answer": 2,
+          "explanation": "Über die Rückseite des Oberschenkels, nachdem er unter dem Birnenmuskel hindurchgelaufen ist. Die Vorderseite des Oberschenkels gehört dem Quadrizeps, und das Schienbein liegt unterhalb des Knies, nachdem der Nerv sich schon in seine beiden Äste geteilt hat."
+        },
+        {
+          "id": "m6-q2-4",
+          "prompt": "Eine Klientin mit Rückenschmerzen erwähnt neue Taubheit im Gesäßbereich und Probleme, ihre Blase zu kontrollieren. Was tust du?",
+          "options": [
+            "Den unteren Rücken sanft massieren",
+            "Die Beinbeuger dehnen",
+            "Den Termin nächste Woche erneut buchen",
+            "Aufhören und sie sofort zur medizinischen Hilfe schicken"
+          ],
+          "answer": 3,
+          "explanation": "Aufhören und sofort zur Hilfe schicken. Der NHS nennt diese Anzeichen als Gründe für die Notaufnahme oder den Notruf. Sanfte Massage, Dehnen oder ein späterer Termin verzögern die Versorgung bei einem möglicherweise ernsten Problem der Wirbelsäule."
+        }
+      ]
+    },
+    {
+      "id": "m6-l3-sensation-pain",
+      "title": "Empfindung und Schmerz",
+      "sections": [
+        {
+          "id": "m6-l3-receptors",
+          "heading": "Die Spione des Körpers",
+          "paragraphs": [
+            "**Sinnesrezeptoren** sind die Spione, die an die Zentrale berichten. Jede Art horcht auf etwas anderes.",
+            "**Mechanorezeptoren** nehmen körperliche Reize wie Druck und Vibration wahr. **Thermorezeptoren** bemerken Wärme und Kälte. **Chemorezeptoren** erkennen chemische Stoffe, so schmeckst und riechst du. **Nozizeptoren** melden potenziell schädigende Reize, die wir als Schmerz spüren."
+          ],
+          "picture": "Eine Spionageagentur. Agent Mechano spürt jeden Druck und jedes Summen. Agent Thermo trägt ein Thermometer. Agent Chemo schnüffelt an allem. Agent Noci ist der nervöse, der den Alarmknopf drückt, sobald etwas Schaden anrichten könnte.",
+          "memoryAid": {
+            "title": "Noci sagt nein",
+            "text": "Nozizeptoren sagen „Nein!“ zu Schaden. Mechano spürt den maschinenartigen Druck. Thermo spürt die Temperatur. Chemo schmeckt und riecht."
+          },
+          "onTheCouch": "Deine Massagestriche sind eine Party für die Mechanorezeptoren. Fester Druck, sanftes Streichen und Vibrationstechniken sind allesamt unterschiedliche Botschaften für Agent Mechano.",
+          "simpler": "Rezeptoren sind Sensoren. Mechanorezeptoren spüren Druck und Vibration. Thermorezeptoren spüren Temperatur. Chemorezeptoren erkennen chemische Stoffe. Nozizeptoren erkennen Dinge, die schaden könnten, und wir spüren sie als Schmerz."
+        },
+        {
+          "id": "m6-l3-proprioception",
+          "heading": "Propriozeption: der sechste Sinn",
+          "paragraphs": [
+            "Schließ die Augen und berühre deine Nase. Wie hat deine Hand sie gefunden? Mit **Propriozeptoren**.",
+            "Ein Propriozeptor ist ein Rezeptor in der Nähe eines beweglichen Körperteils, der meldet, wo sich die Gewebe gerade befinden, während sie sich bewegen. Man findet sie in Muskeln, Sehnen, Gelenkkapseln und Bändern.",
+            "Zwei wichtige leben in und neben deinen Muskeln: die **Muskelspindeln**, die in Linie mit den Muskelfasern liegen, und die **Golgi-Sehnenorgane**, die in den Sehnen sitzen. Was sie tun, siehst du in Lektion 6.4."
+          ],
+          "picture": "Dein Körper hat ein eingebautes Navi. Selbst in einem stockdunklen Raum weiß er genau, wo dein Ellenbogen ist, weil Tausende winziger Propriozeptoren ihre Position unablässig an die Zentrale melden.",
+          "memoryAid": {
+            "title": "Proprio heißt eigen",
+            "text": "Proprio heißt „eigen“, wie in Eigentum. Propriozeption heißt zu wissen, wo dein eigener Körper ist."
+          },
+          "onTheCouch": "Wenn du das entspannte Bein einer Klientin durch eine Dehnung führst, melden die Propriozeptoren in Muskeln, Sehnen und Gelenkkapseln jeden Teil davon. Sie wissen, wo das Bein ist, selbst wenn die Klientin die Augen geschlossen und das Gesicht in der Kopfstütze hat.",
+          "simpler": "Propriozeptoren sind Sensoren in Muskeln, Sehnen, Bändern und Gelenkkapseln. Sie melden dem Gehirn, wo deine Körperteile sind und wie sie sich bewegen, selbst wenn du die Augen geschlossen hast."
+        },
+        {
+          "id": "m6-l3-gate",
+          "heading": "Schmerz-Gate-Control: warum Reiben hilft",
+          "paragraphs": [
+            "Du stößt dir den Ellenbogen und reibst ihn, ohne nachzudenken. Und es hilft. Warum?",
+            "1965 stellten Ronald Melzack und Patrick Wall die **Gate-Control-Theorie** des Schmerzes vor. Dicke Nervenfasern tragen Berührung und Druck. Dünne Nervenfasern tragen Schmerz und Temperatur. Berührung und Druck reizen die dicken Fasern, und diese Aktivität hilft, das „Tor“ für die Schmerzsignale zu schließen, sodass weniger Schmerz durchkommt."
+          ],
+          "picture": "Ein Nachtclub mit einer einzigen Tür. Eine Menge lauter Berührungs- und Drucksignale (große Türsteher) drängt zur Tür und füllt den Eingang. Die kleinen, jammernden Schmerzsignale dahinter kommen nicht so leicht durch.",
+          "memoryAid": {
+            "title": "Reib die Beule, schließ das Tor",
+            "text": "Dicke Fasern tragen Berührung, dünne Fasern tragen Schmerz. Stößt du dir das Schienbein, reibst es, und die dicken Berührungsfasern schlagen das Tor vor dem Schmerz zu."
+          },
+          "onTheCouch": "Gate Control ist ein Grund, warum Berührung Schmerz lindern kann. Deine Hände schicken buchstäblich die großen Türsteher vor.",
+          "simpler": "Berührung und Druck laufen über dicke Nervenfasern, Schmerz über dünne. Wenn du eine schmerzende Stelle reibst, blockieren die Berührungssignale einen Teil der Schmerzsignale. Diese Idee heißt Gate Control."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m6-q3-1",
+          "prompt": "Welcher Rezeptor erkennt potenziell schädigende Reize?",
+          "options": [
+            "Mechanorezeptor",
+            "Nozizeptor",
+            "Thermorezeptor",
+            "Propriozeptor"
+          ],
+          "answer": 1,
+          "explanation": "Der Nozizeptor: Noci sagt nein. Mechanorezeptoren spüren Druck und Vibration, Thermorezeptoren spüren Temperatur, und Propriozeptoren melden die Position des Körpers. Jeder davon kann nahe an einer Gefahr liegen, aber nur Nozizeptoren melden sie als Schmerz."
+        },
+        {
+          "id": "m6-q3-2",
+          "prompt": "Deine Klientin schließt die Augen und weiß trotzdem, dass ihr Knie gebeugt ist. Welcher Sinn ist das?",
+          "options": [
+            "Propriozeption",
+            "Nozizeption",
+            "Chemorezeption",
+            "Thermorezeption"
+          ],
+          "answer": 0,
+          "explanation": "Propriozeption, das Navi des Körpers. Nozizeption betrifft Schaden, Chemorezeption ist Schmecken und Riechen, und Thermorezeption ist Temperatur. Keiner davon sagt dir, wo dein Knie ist."
+        },
+        {
+          "id": "m6-q3-3",
+          "prompt": "Warum hilft es laut Gate-Control-Theorie, einen angestoßenen Ellenbogen zu reiben?",
+          "options": [
+            "Es erwärmt die Haut, sodass die Nozizeptoren abschalten",
+            "Es leitet das Blut vom Bluterguss weg",
+            "Berührungssignale auf dicken Fasern helfen, das Tor vor dem Schmerz zu schließen",
+            "Es dehnt den Muskel, sodass er sich entspannt"
+          ],
+          "answer": 2,
+          "explanation": "Berührung auf den dicken Fasern hilft, das Tor vor den Schmerzsignalen der dünnen Fasern zu schließen. Erwärmen, Blut ableiten und Dehnen klingen plausibel, aber keines davon beschreibt die Gate-Control-Theorie."
+        }
+      ]
+    },
+    {
+      "id": "m6-l4-reflexes-autopilot",
+      "title": "Reflexe und Autopilot",
+      "sections": [
+        {
+          "id": "m6-l4-reflex-arc",
+          "heading": "Reflexe: die Abkürzung des Rückenmarks",
+          "paragraphs": [
+            "Du fasst eine heiße Pfanne an, und deine Hand ist schon weg, bevor du ein unhöfliches Wort sagen kannst. Das ist ein **Reflex**: eine automatische Reaktion.",
+            "Rezeptoren in der Haut spüren die Hitze und die ersten Anzeichen einer Gewebeschädigung. Das Signal läuft zum Rückenmark, wo es direkt ein Motoneuron aktiviert. Dieses Neuron sagt dem Bizeps, sich zusammenzuziehen, und dein Arm zieht sich zurück.",
+            "Dieser Weg (Rezeptor, sensorischer Nerv, Rückenmark, motorischer Nerv, Muskel) heißt **Reflexbogen**. Das Rückenmark erledigt ihn, ohne auf Befehle aus den oberen Stockwerken des Gehirns zu warten."
+          ],
+          "picture": "Ein Sicherheitsbeamter im Erdgeschoss der Zentrale. Er sieht Rauch und zieht selbst den Feueralarm. Er wartet nicht auf den Aufzug in das Chefbüro im obersten Stock.",
+          "memoryAid": {
+            "title": "Der Reflex umgeht den Chef",
+            "text": "Spüren, Rückenmark, zurückschnellen. Der Reflexbogen wartet nicht auf den Chef oben: Er nimmt die Abkürzung durch das Rückenmark."
+          },
+          "onTheCouch": "Eine Klientin, die zurückzuckt, wenn du eine empfindliche Stelle berührst, übertreibt nicht: Das können Schutzreflexe sein. Lass nach und sprich mit ihr.",
+          "simpler": "Ein Reflex ist eine automatische Bewegung. Ein Signal läuft von einem Sensor ins Rückenmark und direkt zurück zu einem Muskel, ohne dass das Gehirn zuerst entscheidet. Die Hand von einer heißen Pfanne zu nehmen ist ein Beispiel."
+        },
+        {
+          "id": "m6-l4-spindles-gto",
+          "heading": "Spindeln und Golgi: die Dehnungswächter",
+          "paragraphs": [
+            "Muskelspindeln spüren, wie stark und wie schnell ein Muskel gedehnt wird. Wird er plötzlich gedehnt, lösen sie den **Dehnungsreflex** aus: Der Muskel zieht sich zusammen, was ihn vor Überdehnung schützt. Sie können außerdem den Gegenspieler hemmen, den Antagonisten, damit er die Dehnung nicht verstärkt. Das heißt **reziproke Hemmung**.",
+            "Der Kniesehnenreflex ist das berühmte Beispiel. Du klopfst auf die Patellarsehne unterhalb der Kniescheibe, der Quadrizeps wird leicht gedehnt, die Spindeln feuern, und der Unterschenkel schnellt nach vorn.",
+            "Golgi-Sehnenorgane sitzen in der Sehne, dort wo sie auf den Muskel trifft. Sie spüren Spannung (Kraft) statt Dehnung. Werden sie durch eine länger anhaltende Dehnung gereizt, lassen sie den gedehnten Muskel erschlaffen."
+          ],
+          "picture": "Zwei Wächter an einem Gummiseil. Spindel-Stefan beobachtet das Seil: Dehnst du es schnell, reißt er es zurück. Golgi-Gaby beobachtet die Verankerung: Dauert der Zug lange genug, sagt sie „schon gut, lass los“, und das Seil entspannt sich.",
+          "memoryAid": {
+            "title": "Spindel spannt, Golgi lässt los",
+            "text": "Muskelspindeln erkennen Dehnung und Tempo und sagen „spann an“. Golgi-Sehnenorgane messen die Spannung und sagen „lass los“."
+          },
+          "onTheCouch": "Spindeln reagieren darauf, wie schnell ein Muskel gedehnt wird. Eine plötzliche, federnde Dehnung kann den Muskel deshalb anspannen, statt ihn loslassen zu lassen. Langsame, gehaltene Dehnungen geben Golgi-Gaby Zeit, dem Muskel beim Entspannen zu helfen.",
+          "simpler": "Muskelspindeln spüren Dehnung. Eine plötzliche Dehnung lässt den Muskel zum Selbstschutz anspannen. Golgi-Sehnenorgane spüren Spannung. Eine lange, gehaltene Dehnung bringt sie dazu, den Muskel zu entspannen."
+        },
+        {
+          "id": "m6-l4-autonomic",
+          "heading": "Autopilot: Kampf oder Flucht, Ruhe und Verdauung",
+          "paragraphs": [
+            "Das autonome Nervensystem steuert unwillkürliche Aufgaben. Es hat zwei Hauptteile, die in entgegengesetzte Richtungen arbeiten.",
+            "Der **sympathische** Teil ist mit der Reaktion Kampf oder Flucht verbunden. Der Herzschlag steigt, die Durchblutung der Skelettmuskulatur nimmt zu, und die Durchblutung des Verdauungssystems nimmt ab, sodass die Verdauung herunterfährt.",
+            "Der **parasympathische** Teil heißt „Ruhe und Verdauung“. Er verlangsamt den Herzschlag und kümmert sich um die Verdauung: Magen, Leber, Bauchspeicheldrüse, Gallenblase und Dünndarm."
+          ],
+          "picture": "Sympathisch: ein Erdmännchen in höchster Alarmbereitschaft, das Herz rast, bereit zur Flucht. Parasympathisch: ein Faultier nach dem Sonntagsessen, langsamer Herzschlag, der Bauch gluckert sanft.",
+          "memoryAid": {
+            "title": "Der Sympathikus sprintet, der Parasympathikus paddelt",
+            "text": "Sympathisch: Kampf oder Flucht, Sprint. Parasympathisch: Ruhe und Verdauung, gemütliches Paddeln. S für Stress, P für Pause."
+          },
+          "onTheCouch": "Hat dir schon einmal der Bauch einer Klientin mitten in der Behandlung gegluckert? Verdauung ist Aufgabe von Ruhe und Verdauung, es ist also ein fröhliches Zeichen, dass diese Seite des Autopiloten Dienst tut. Dafür musst du dich nicht entschuldigen.",
+          "simpler": "Das autonome Nervensystem steuert Dinge, die du nicht kontrollierst. Die sympathische Seite macht dich handlungsbereit: schnelleres Herz, Blut für die Muskeln, Verdauung pausiert. Die parasympathische Seite beruhigt: langsameres Herz, Verdauung läuft wieder."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m6-q4-1",
+          "prompt": "Wo wird das Signal beim Reflex der heißen Pfanne verarbeitet?",
+          "options": [
+            "In den oberen Stockwerken des Gehirns",
+            "Im Rückenmark",
+            "Im Muskel selbst",
+            "In der Haut"
+          ],
+          "answer": 1,
+          "explanation": "Im Rückenmark, das das Motoneuron direkt aktiviert: der Sicherheitsbeamte im Erdgeschoss. Auf das Gehirn zu warten wäre langsamer. Die Haut spürt die Hitze und der Muskel bewegt, aber keiner von beiden entscheidet."
+        },
+        {
+          "id": "m6-q4-2",
+          "prompt": "Welcher Rezeptor bringt einen Muskel dazu, sich zusammenzuziehen, wenn er plötzlich gedehnt wird?",
+          "options": [
+            "Golgi-Sehnenorgan",
+            "Nozizeptor",
+            "Muskelspindel",
+            "Thermorezeptor"
+          ],
+          "answer": 2,
+          "explanation": "Die Muskelspindel, Spindel-Stefan, löst den Dehnungsreflex aus. Das Golgi-Sehnenorgan wirkt umgekehrt und entspannt den Muskel bei länger anhaltender Spannung. Nozizeptoren und Thermorezeptoren melden Schaden und Temperatur, nicht Dehnung."
+        },
+        {
+          "id": "m6-q4-3",
+          "prompt": "Welcher Rezeptor spürt Spannung und hilft dem Muskel, sich bei einer langen, gehaltenen Dehnung zu entspannen?",
+          "options": [
+            "Muskelspindel",
+            "Golgi-Sehnenorgan",
+            "Mechanorezeptor in der Haut",
+            "Chemorezeptor"
+          ],
+          "answer": 1,
+          "explanation": "Das Golgi-Sehnenorgan, Golgi-Gaby an der Verankerung. Die Spindel spürt Dehnung und spannt den Muskel an. Mechanorezeptoren der Haut spüren Druck auf der Haut, und Chemorezeptoren erkennen chemische Stoffe."
+        },
+        {
+          "id": "m6-q4-4",
+          "prompt": "Welches dieser Dinge passiert bei der Reaktion Kampf oder Flucht?",
+          "options": [
+            "Der Herzschlag wird langsamer",
+            "Die Verdauung wird schneller",
+            "Die Durchblutung der Skelettmuskulatur nimmt zu",
+            "Die Durchblutung des Verdauungssystems nimmt zu"
+          ],
+          "answer": 2,
+          "explanation": "Die Durchblutung der Skelettmuskulatur nimmt zu, bereit für die Flucht des Erdmännchens. Ein langsamerer Herzschlag und eine geschäftigere Verdauung sind Aufgaben von Ruhe und Verdauung (parasympathisch), und bei Kampf oder Flucht sinkt die Durchblutung des Darms, sie steigt nicht."
+        }
+      ]
+    }
+  ]
+}

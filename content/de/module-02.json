@@ -1,0 +1,323 @@
+{
+  "lessons": [
+    {
+      "id": "m2-l1-living-bone",
+      "title": "Knochen lebt",
+      "sections": [
+        {
+          "id": "m2-l1-not-scaffolding",
+          "heading": "Keine trockenen Stöcke",
+          "paragraphs": [
+            "Vergiss das verstaubte Skelett aus dem Biologieraum. Der Knochen in dir ist **lebendes Gewebe** mit Blutgefäßen, Nerven und Zellen, die den ganzen Tag beschäftigt sind.",
+            "Dein Skelett hält dich gegen die Schwerkraft aufrecht, gibt den Muskeln etwas zum Ziehen und schützt empfindliche Organe wie Gehirn, Herz und Lunge.",
+            "Es ist außerdem ein Vorratsschrank. Der Knochen speichert Mineralstoffe wie Calcium und Phosphat, und er beherbergt das Knochenmark, das Blutzellen bildet.",
+            "Der Knochen ist von einer zähen Haut umhüllt, dem **Periost** (der Knochenhaut). Sehnen und Bänder setzen daran an, und so gelangt der Zug des Muskels bis zum Knochen."
+          ],
+          "picture": "Eine geschäftige Baustelle, die nie schließt. In einer Ecke wird ein Gerüst aufgestellt, während in einer anderen alte Wände fallen, und das Gebäude sieht nie zwei Jahre hintereinander genau gleich aus.",
+          "memoryAid": {
+            "title": "Peri heißt um herum",
+            "text": "Periost: peri heißt um herum (wie ein Zaun um ein Grundstück), osteon heißt Knochen. Es ist die zähe Hülle, die wie ein Zaun um jeden Knochen läuft."
+          },
+          "onTheCouch": "Wenn du über einen knöchernen Orientierungspunkt wie das Schienbein drückst, drückst du auf das Periost, und das enthält Nerven. Bearbeite den Muskel neben dem Knochen, nicht den Knochen selbst.",
+          "simpler": "Knochen lebt. Er stützt dich, schützt Organe, speichert Calcium und bildet Blutzellen. Seine äußere Haut ist das Periost, an dem Sehnen und Bänder ansetzen."
+        },
+        {
+          "id": "m2-l1-cells",
+          "heading": "Die Bauarbeiter und die Abräumer",
+          "paragraphs": [
+            "Drei Arten von Knochenzellen teilen sich die Arbeit.",
+            "**Osteoblasten** bauen auf. Sie legen neuen Knochen an und bilden das Kollagen und die Calciumsalze, aus denen die Knochenmatrix besteht.",
+            "**Osteoklasten** räumen ab. Sie bauen alten, beschädigten oder nicht mehr benötigten Knochen ab.",
+            "**Osteozyten** sind die Hüter: reife Knochenzellen, die in der harten Knochenmatrix sitzen und sie in Stand halten.",
+            "Das ständige Gleichgewicht zwischen Aufbau und Abbau formt deine Knochen das ganze Leben lang langsam um. Das nennt man **Umbau**."
+          ],
+          "picture": "Zwei Trupps auf der Baustelle. Die Bauer kommen mit Ziegeln und Zement. Die Abräumer kommen mit Abrissbirnen. Welcher Trupp in größerer Zahl auftaucht, entscheidet, ob das Gebäude wächst oder schrumpft.",
+          "memoryAid": {
+            "title": "Blasten bauen, Klasten klauen",
+            "text": "Osteo-B-lasten bauen auf. Osteo-K-lasten räumen ab. Osteo-zyten bleiben, wo sie sind, und halten alles in Ordnung."
+          },
+          "onTheCouch": "Du spürst diese Zellen nicht, aber sie erklären, warum Knochen nach einem Bruch heilt und warum ein Mensch, der eine Zeit lang ruhiggestellt war, eine Weile schwächere Knochen haben kann.",
+          "simpler": "Osteoblasten bauen Knochen auf. Osteoklasten bauen ihn ab. Osteozyten halten ihn instand. Das Gleichgewicht zwischen ihnen formt den Knochen ständig um."
+        },
+        {
+          "id": "m2-l1-use-it",
+          "heading": "Wer rastet, der rostet",
+          "paragraphs": [
+            "Der Knochen verändert seine Form und seine Festigkeit entsprechend der Belastung, die du auf ihn ausübst. Mehr Belastung, stärkerer Knochen. Weniger Belastung, schwächerer Knochen. Diese Idee heißt oft **Wolff-Gesetz**.",
+            "Regelmäßiges Training erhöht die Knochendichte, und Krafttraining (Heben, Drücken, Tragen) wirkt stärker als Ausdauertraining wie Radfahren.",
+            "Nimmst du die Belastung weg, gewinnen die Abräumer. Ein gebrochener Knochen, der im Gips ruhiggestellt wird, wird dünner. Astronauten im All können jeden Monat etwa 1 Prozent ihrer Knochendichte verlieren."
+          ],
+          "picture": "Ein Bein im Gipsverband, und in seinem Inneren feiern winzige Osteoklasten mit Abrissbirnen eine Party, weil die Bauer nach Hause gegangen sind: Niemand verlangt vom Knochen, dass er etwas trägt.",
+          "memoryAid": {
+            "title": "Belasten, um zu halten",
+            "text": "Belaste den Knochen, und die Bauer gewinnen. Lass ihn untätig, und die Abräumer gewinnen. Belaste ihn, um ihn zu erhalten."
+          },
+          "onTheCouch": "Eine Klientin, die gerade aus dem Gips kommt, hat in dieser Extremität möglicherweise dünneren Knochen. Dein Druck und die Übungen, die sie macht, sollten sich langsam steigern und vom medizinischen Team begleitet werden.",
+          "simpler": "Knochen wird stärker, wenn er Last trägt, und schwächer, wenn er keine trägt. Ein Glied im Gips verliert Knochen, weil die Osteoklasten gewinnen."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m2-q1-1",
+          "prompt": "Welche Zellen bauen neuen Knochen auf?",
+          "options": [
+            "Osteoklasten",
+            "Osteoblasten",
+            "Osteozyten",
+            "Chondrozyten"
+          ],
+          "answer": 1,
+          "explanation": "Osteoblasten bauen auf (Bauer bauen). Osteoklasten tun das Gegenteil und räumen Knochen ab. Osteozyten pflegen reifen Knochen, bauen ihn aber nicht neu, und Chondrozyten sind Knorpelzellen, keine Knochenzellen."
+        },
+        {
+          "id": "m2-q1-2",
+          "prompt": "Der Unterarm einer Klientin war sechs Wochen im Gips. Welche Zellen hatten in diesem Knochen die Oberhand?",
+          "options": [
+            "Osteoblasten",
+            "Osteozyten",
+            "Osteoklasten",
+            "Rote Blutkörperchen"
+          ],
+          "answer": 2,
+          "explanation": "Ohne Belastung gewinnen die Abräumer, also haben die Osteoklasten die Oberhand, und der Knochen wird dünner. Die Osteoblasten würden gewinnen, wenn der Knochen belastet würde. Osteozyten erhalten den Knochen, entscheiden aber nicht über das Gleichgewicht, und rote Blutkörperchen entstehen im Knochenmark, bauen den Knochen aber nicht um."
+        },
+        {
+          "id": "m2-q1-3",
+          "prompt": "Welche Art von Training hat den größten Einfluss auf die Knochendichte?",
+          "options": [
+            "Sanftes Dehnen",
+            "Krafttraining",
+            "Schwimmen",
+            "Ruhe"
+          ],
+          "answer": 1,
+          "explanation": "Krafttraining belastet den Knochen am stärksten, und es wirkt stärker als Ausdauertraining. Dehnen und Schwimmen setzen den Knochen wenig Last aus, und Ruhe nimmt die Last weg, was den Knochen schwächt."
+        },
+        {
+          "id": "m2-q1-4",
+          "prompt": "Was ist das Periost?",
+          "options": [
+            "Das Knochenmark im Inneren des Knochens",
+            "Die zähe Haut um einen Knochen",
+            "Eine Art Knochenzelle",
+            "Der Knorpel am Gelenk"
+          ],
+          "answer": 1,
+          "explanation": "Peri heißt um herum: Das Periost ist die faserige Haut um den Knochen, an der Sehnen und Bänder ansetzen. Das Mark liegt im Knochen, die Knochenzellen sind Osteoblasten, Osteoklasten und Osteozyten, und der Gelenkknorpel ist ein eigenes Gewebe."
+        }
+      ]
+    },
+    {
+      "id": "m2-l2-two-skeletons",
+      "title": "Das Achsenskelett und das Skelett der Extremitäten",
+      "sections": [
+        {
+          "id": "m2-l2-two-halves",
+          "heading": "Ein Pfahl und die Dinge, die daran hängen",
+          "paragraphs": [
+            "Ein erwachsener Mensch hat 206 Knochen. Kinder haben mehr, weil einige Knochen im Wachstum miteinander verschmelzen.",
+            "Wir teilen sie in zwei Gruppen ein. Das **Achsenskelett** ist der zentrale Pfahl: Schädel, Wirbelsäule, Rippen und Brustbein (Sternum). Es hat 80 Knochen und schützt Gehirn, Rückenmark, Herz und Lunge.",
+            "Das **Skelett der Extremitäten** ist alles, was an diesem Pfahl hängt: die Arme und Beine, dazu die **Gürtel**, an denen sie befestigt sind. Das sind 126 Knochen.",
+            "Schulterblatt, Schlüsselbein und Becken gehören zum Skelett der Extremitäten, nicht zum Achsenskelett. Ihre Aufgabe ist es, die Gliedmaßen am Körper aufzuhängen."
+          ],
+          "picture": "Ein Garderobenständer. Der Pfahl ist das Achsenskelett. Die Mäntel an den Haken sind die Arme und Beine, und die Haken selbst sind die Gürtel.",
+          "memoryAid": {
+            "title": "Achse und Anhang",
+            "text": "Axial klingt nach Achse, der Linie in der Mitte: Schädel, Wirbelsäule, Rippen, Brustbein. Appendikulär klingt nach Anhang, also nach den Teilen, die abstehen: Gliedmaßen und Gürtel."
+          },
+          "onTheCouch": "Diese Begriffe helfen dir zu sagen, wo ein Problem sitzt. Ein steifer oberer Rücken liegt im Achsenskelett. Ein schmerzendes Handgelenk liegt im Skelett der Extremitäten.",
+          "simpler": "Achsenskelett: Schädel, Wirbelsäule, Rippen und Brustbein, in der Mitte des Körpers. Skelett der Extremitäten: Arme, Beine und die Gürtel, die sie festhalten."
+        },
+        {
+          "id": "m2-l2-upper-limb",
+          "heading": "Knochen von Schulter und Arm",
+          "paragraphs": [
+            "Der Schultergürtel hat zwei Knochen: das **Schlüsselbein** (Clavicula) und das **Schulterblatt** (Skapula).",
+            "Das Gelenk, in dem das Schlüsselbein auf das Brustbein trifft, ist die einzige knöcherne Verbindung zwischen dem ganzen Arm und dem Achsenskelett. Alles andere wird von Muskeln und Bändern gehalten. Das Schlüsselbein ist außerdem der Knochen, der am häufigsten im Körper bricht.",
+            "Der **Oberarmknochen** (Humerus) ist der Knochen des Oberarms. Der Unterarm hat zwei Knochen: die **Speiche** (Radius) auf der Daumenseite und die **Elle** (Ulna) auf der Kleinfingerseite.",
+            "Die Elle ist der wichtigste Knochen am Ellenbogen. Die Speiche ist der wichtigste Knochen am Handgelenk."
+          ],
+          "picture": "Ein Daumen-hoch-Aufkleber mit der Aufschrift „Spitze!“, quer auf die Daumenseite deines Unterarms geklebt.",
+          "memoryAid": {
+            "title": "Daumen hoch, das ist spitze",
+            "text": "Zeig den Daumen: Die Speiche verläuft auf der Daumenseite. Die Elle liegt auf der Seite des kleinen Fingers."
+          },
+          "onTheCouch": "Weil das Schulterblatt eher an Muskeln als an einem Knochen hängt, leisten die Muskeln darum (du lernst sie in Modul 5 kennen) viel Haltearbeit und fühlen sich oft fest an.",
+          "simpler": "Schultergürtel: Schlüsselbein und Schulterblatt. Oberarm: Oberarmknochen. Unterarm: Speiche (Daumenseite) und Elle (Kleinfingerseite)."
+        },
+        {
+          "id": "m2-l2-lower-limb",
+          "heading": "Knochen von Hüfte und Bein",
+          "paragraphs": [
+            "Das **Becken** ist der Beckengürtel, der die Beine mit der Wirbelsäule verbindet.",
+            "Der **Oberschenkelknochen** (Femur) ist der längste und stärkste Knochen des Körpers.",
+            "Die **Kniescheibe** (Patella) sitzt in der Sehne des Quadrizeps, des großen Muskels an der Vorderseite des Oberschenkels.",
+            "Der Unterschenkel hat zwei Knochen. Das **Schienbein** (Tibia) liegt innen und trägt das Gewicht. Das **Wadenbein** (Fibula) liegt außen und ist viel dünner. Es trägt nur einen kleinen Anteil des Körpergewichts."
+          ],
+          "picture": "Ein Lemur sitzt auf deinem Oberschenkel und umklammert deinen Femur. Darunter steht ein dicker Baumstamm (Tibia) mit einem dünnen Zweig (Fibula), der sich außen dagegenlehnt.",
+          "memoryAid": {
+            "title": "Femur, Lemur; das Wadenbein flunkert",
+            "text": "Femur reimt sich auf Lemur, und ein Lemur klammert sich an deinen Oberschenkel. Das Wadenbein flunkert ein bisschen: Es sieht aus wie ein Beinknochen, trägt aber sehr wenig Gewicht."
+          },
+          "onTheCouch": "Die Vorderseite des Unterschenkels ist Schienbein mit sehr wenig Muskel darüber. Halte den Druck vom Knochen fern und arbeite stattdessen am Muskel daneben.",
+          "simpler": "Das Becken verbindet die Beine mit der Wirbelsäule. Der Femur ist der Oberschenkelknochen. Die Patella ist die Kniescheibe. Die Tibia ist der dicke Schienbeinknochen. Die Fibula ist der dünne Knochen außen."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m2-q2-1",
+          "prompt": "Zu welchem Teil des Skeletts gehören die Rippen?",
+          "options": [
+            "Skelett der Extremitäten",
+            "Achsenskelett",
+            "Beckengürtel",
+            "Schultergürtel"
+          ],
+          "answer": 1,
+          "explanation": "Die Rippen gehören zum Achsenskelett, zusammen mit Schädel, Wirbelsäule und Brustbein. Zum Skelett der Extremitäten gehören Gliedmaßen und Gürtel, und die Rippen sind keins von beiden."
+        },
+        {
+          "id": "m2-q2-2",
+          "prompt": "Welcher dieser Knochen gehört zum Skelett der Extremitäten?",
+          "options": [
+            "Brustbein",
+            "Schädel",
+            "Schulterblatt",
+            "Wirbel"
+          ],
+          "answer": 2,
+          "explanation": "Das Schulterblatt gehört zum Schultergürtel, der den Arm am Körper aufhängt, also zum Skelett der Extremitäten. Man könnte es für axial halten, weil es am Rücken liegt, aber Brustbein, Schädel und Wirbel sind die axialen Knochen."
+        },
+        {
+          "id": "m2-q2-3",
+          "prompt": "Welcher Unterarmknochen liegt auf der Daumenseite?",
+          "options": [
+            "Elle",
+            "Oberarmknochen",
+            "Speiche",
+            "Wadenbein"
+          ],
+          "answer": 2,
+          "explanation": "Daumen hoch, das ist spitze: Die Speiche liegt auf der Daumenseite. Die Elle liegt auf der Seite des kleinen Fingers, der Oberarmknochen ist der Oberarm, und das Wadenbein ist im Bein."
+        },
+        {
+          "id": "m2-q2-4",
+          "prompt": "Welcher Unterschenkelknochen ist dünn und trägt nur einen kleinen Anteil des Körpergewichts?",
+          "options": [
+            "Schienbein",
+            "Oberschenkelknochen",
+            "Kniescheibe",
+            "Wadenbein"
+          ],
+          "answer": 3,
+          "explanation": "Das Wadenbein flunkert: Es sieht aus wie ein Beinknochen, trägt aber nur einen kleinen Anteil des Körpergewichts. Das Schienbein ist der wichtigste Gewichtsträger, der Femur ist der Oberschenkelknochen und die Patella ist die Kniescheibe."
+        }
+      ]
+    },
+    {
+      "id": "m2-l3-spine-counts",
+      "title": "Die Wirbelsäule: Abschnitte und Anzahl",
+      "sections": [
+        {
+          "id": "m2-l3-regions",
+          "heading": "Fünf Abschnitte, von oben nach unten",
+          "paragraphs": [
+            "Die Wirbelsäule hat fünf Abschnitte. Von oben: **Halswirbelsäule** (HWS, Nacken), **Brustwirbelsäule** (BWS, Brust), **Lendenwirbelsäule** (LWS, unterer Rücken), **Kreuzbein** (Sakrum) und **Steißbein** (Kokzyx).",
+            "Die Anzahl ist 7 Halswirbel, 12 Brustwirbel und 5 Lendenwirbel. Diese 24 Wirbel können sich jeweils ein wenig bewegen.",
+            "Darunter sind 5 Wirbel zum Kreuzbein verschmolzen und 4 zum Steißbein.",
+            "Jeden Wirbel benennt man nach seinem Abschnittsbuchstaben und seiner Nummer, von oben nach unten gezählt: C1 bis C7, Th1 bis Th12, L1 bis L5."
+          ],
+          "picture": "Anziehen von oben nach unten: ein Kragen um den Hals (Halswirbelsäule), ein T-Shirt über den Rippen (Brustwirbelsäule), ein Gürtel um den Lendenbereich (Lendenwirbelsäule), ein Sitz zum Darauf-Sitzen (Kreuzbein) und ein eingerollter Schwanz ganz unten (Steißbein).",
+          "memoryAid": {
+            "title": "Cowboys trinken lieber Sekt und Kaffee",
+            "text": "Cowboys (C, Halswirbel 7), Trinken (T, Brustwirbel 12), Lieber (L, Lendenwirbel 5), Sekt (S, Kreuzbein 5 verschmolzen), Kaffee (K, Steißbein 4 verschmolzen)."
+          },
+          "onTheCouch": "Therapeutinnen und Therapeuten benutzen diese Bezeichnungen ständig. „Verspannt um C7“ heißt: die Basis des Nackens, wo der große Knubbel meist sitzt, wenn die Klientin das Kinn senkt.",
+          "simpler": "Nacken 7, Brust 12, unterer Rücken 5, dann das Kreuzbein (5 verschmolzen) und das Steißbein (4 verschmolzen)."
+        },
+        {
+          "id": "m2-l3-differences",
+          "heading": "Warum jeder Abschnitt anders aussieht",
+          "paragraphs": [
+            "Die Halswirbel haben kleine Körper. Die beiden obersten sind besonders: C1 (der **Atlas**) hat keinen Körper und trägt den Schädel, und C2 (der **Axis**) hat einen Zapfen namens Dens, um den sich C1 dreht.",
+            "Die Brustwirbel haben Gelenkflächen, an denen die Rippen ansetzen, und lange Dornfortsätze, die nach unten geneigt sind.",
+            "Die Lendenwirbel haben die größten und dicksten Körper, weil sie das meiste Körpergewicht tragen."
+          ],
+          "picture": "Ein Stapel Bauklötze, bei dem jeder Klotz nach unten hin größer wird, weil mehr Turm auf ihm lastet.",
+          "memoryAid": {
+            "title": "Der Atlas trägt die Welt",
+            "text": "Im Mythos trägt der Atlas die Welt. C1, der Atlas, trägt deinen Kopf. C2, der Axis, ist die Achse, um die er sich dreht."
+          },
+          "onTheCouch": "Der Lendenbereich trägt die meiste Last, deshalb berichten Klientinnen und Klienten dort häufig über Schmerzen.",
+          "simpler": "Die Halswirbel sind klein. Die Brustwirbel tragen die Rippen. Die Lendenwirbel sind am größten, weil sie das meiste Gewicht tragen."
+        },
+        {
+          "id": "m2-l3-curves",
+          "heading": "Vier Krümmungen",
+          "paragraphs": [
+            "Von der Seite gesehen hat die Wirbelsäule vier Krümmungen, die ihr helfen, Last wie eine Feder abzufangen.",
+            "Die Brust- und die Kreuzbeinkrümmung sind schon vor der Geburt angelegt. Die Hals- und die Lendenkrümmung bilden sich danach aus, wenn ein Baby den Kopf hebt und später lernt zu stehen.",
+            "Zu starke Krümmungen haben Namen. **Kyphose** ist ein zu starker Rundrücken in der Brustwirbelsäule. **Lordose** ist ein zu starkes Hohlkreuz in der Lendenwirbelsäule. **Skoliose** ist eine seitliche Krümmung mit einer Drehung."
+          ],
+          "picture": "Ein Baby auf dem Bauch, das den Kopf hebt (die Halskrümmung entsteht), und dann ein Kleinkind, das aufsteht (die Krümmung im unteren Rücken entsteht).",
+          "memoryAid": {
+            "title": "Lende, Tastatur, S",
+            "text": "LOrdose ist das Hohlkreuz in der Lende. Kyphose ist der Buckel oben, wie man ihn vom Sitzen über der Tastatur bekommt (Kyphose: K wie Kopf gesenkt). Skoliose ist seitlich gebogen, wie ein S."
+          },
+          "onTheCouch": "Du bemerkst einen runden oberen Rücken oder ein tiefes Hohlkreuz, wenn eine Klientin steht. Halte fest, was du siehst, stelle aber keine Diagnose: Dafür gibt es die Untersuchung in Modul 18.",
+          "simpler": "Die Wirbelsäule hat vier Krümmungen. Kyphose ist ein zu starker Rundrücken oben, Lordose ein zu starkes Hohlkreuz unten und Skoliose eine seitliche Krümmung."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m2-q3-1",
+          "prompt": "Wie viele Lendenwirbel gibt es?",
+          "options": [
+            "7",
+            "12",
+            "5",
+            "4"
+          ],
+          "answer": 2,
+          "explanation": "Cowboys trinken lieber Sekt und Kaffee: 7, 12, 5, 5, 4. Die Lende steht für L, also 5. Sieben ist die Halswirbelsäule, 12 ist die Brustwirbelsäule und 4 ist das verschmolzene Steißbein."
+        },
+        {
+          "id": "m2-q3-2",
+          "prompt": "Die Wirbel welches Abschnitts verbinden sich mit den Rippen?",
+          "options": [
+            "Halswirbelsäule",
+            "Brustwirbelsäule",
+            "Lendenwirbelsäule",
+            "Kreuzbein"
+          ],
+          "answer": 1,
+          "explanation": "Die Brustwirbelsäule, der T-Shirt-Abschnitt, der die Rippen umhüllt. Die Halswirbelsäule ist der Nacken, die Lendenwirbelsäule der untere Rücken und das Kreuzbein der Sitz, und keiner davon trägt Rippen."
+        },
+        {
+          "id": "m2-q3-3",
+          "prompt": "Warum sind die Lendenwirbel die größten?",
+          "options": [
+            "Sie schützen das Herz",
+            "Sie tragen das meiste Körpergewicht",
+            "Sie verbinden sich mit dem Schädel",
+            "Sie sind miteinander verschmolzen"
+          ],
+          "answer": 1,
+          "explanation": "Je tiefer der Wirbel liegt, desto mehr Gewicht lastet auf ihm, deshalb sind die Lendenkörper am größten. Die Rippen und das Brustbein schützen das Herz, C1 verbindet sich mit dem Schädel, und die Lendenwirbel sind nicht verschmolzen (Kreuzbein und Steißbein sind es)."
+        },
+        {
+          "id": "m2-q3-4",
+          "prompt": "Ein zu starkes Hohlkreuz im unteren Rücken heißt wie?",
+          "options": [
+            "Kyphose",
+            "Skoliose",
+            "Lordose",
+            "Osteoporose"
+          ],
+          "answer": 2,
+          "explanation": "LOrdose ist das Hohlkreuz in der Lende. Kyphose ist ein zu starker Rundrücken weiter oben, Skoliose ist eine seitliche Krümmung und Osteoporose ist dünner Knochen, keine Krümmung."
+        }
+      ]
+    }
+  ]
+}

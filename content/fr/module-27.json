@@ -1,0 +1,332 @@
+{
+  "lessons": [
+    {
+      "id": "m27-l1-trigger-points",
+      "title": "Théorie des points gâchettes : le nœud qui fait mal",
+      "sections": [
+        {
+          "id": "m27-l1-what",
+          "heading": "Ce qu’est un point gâchette",
+          "paragraphs": [
+            "Un **point gâchette** est décrit comme un petit point très sensible dans une bande de muscle tendue. Le presser peut faire mal à cet endroit, et parfois ailleurs, ce qu’on appelle une **douleur référée**.",
+            "La sensibilité est réelle, mais l’explication fait débat. Une revue de 2015 a jugé la théorie des points gâchettes réfutée, même si la douleur ressentie par les personnes, elle, ne l’est pas. Une revue des tests manuels a aussi montré que les examinateurs sont souvent en désaccord sur l’endroit exact de ces points."
+          ],
+          "picture": "Une corde de guitare tendue avec un seul nœud. Pincez le nœud, et toute la corde vibre, et le son va plus loin que le nœud.",
+          "memoryAid": {
+            "title": "Point sensible, douleur lointaine",
+            "text": "Un point gâchette est sensible là où vous appuyez, et peut faire mal ailleurs."
+          },
+          "onTheCouch": "Pressez doucement, puis demandez si la douleur reste au même endroit ou se propage, et si c’est la douleur pour laquelle le client est venu. Notez ce qu’il dit.",
+          "simpler": "Un point gâchette est un point sensible dans une bande de muscle tendue. Le presser peut faire mal à cet endroit et parfois ailleurs. Les experts ne sont pas d’accord sur sa cause."
+        },
+        {
+          "id": "m27-l1-use",
+          "heading": "Utiliser l’idée en toute sécurité",
+          "paragraphs": [
+            "La méthode habituelle consiste à appuyer régulièrement, en augmentant jusqu’à un niveau que le client supporte, et à maintenir jusqu’à ce que la douleur s’apaise. Une revue de 15 études a montré que cela peut réduire la douleur de nuque à court terme. Il y a moins à dire sur les résultats durables.",
+            "Une douleur référée peut être attendue, prévenez donc le client. Arrêtez si la douleur est vive ou trop forte, ou s’il y a un engourdissement ou des fourmillements. Ne pressez jamais sur une fracture ou un caillot sanguin suspecté. Une douleur et un gonflement d’un seul mollet ou d’une seule cuisse demandent un avis médical urgent, et non un massage."
+          ],
+          "picture": "Tourner un variateur de lumière, sans l’actionner brutalement. Augmentez lentement, maintenez, et laissez la luminosité s’atténuer.",
+          "memoryAid": {
+            "title": "Monter, tenir, apaiser",
+            "text": "Augmentez la pression lentement, maintenez-la, et attendez que la douleur s’apaise."
+          },
+          "onTheCouch": "Convenez d’un mot d’arrêt ou d’un signe de la main avant de commencer, pour que le client puisse vous arrêter à tout moment.",
+          "simpler": "Pressez lentement et maintenez jusqu’à ce que la douleur s’apaise. Elle peut être ressentie ailleurs, prévenez donc le client. Arrêtez si elle est vive ou trop forte, ou s’il y a un engourdissement ou des fourmillements."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m27-q1-1",
+          "prompt": "Qu’est-ce que la douleur référée ?",
+          "options": [
+            "Une douleur ressentie à un endroit différent de celui du problème",
+            "Une douleur due à un os cassé",
+            "Une douleur qui ne dure qu’une seconde",
+            "Une douleur causée par le froid"
+          ],
+          "explanation": "La douleur référée est ressentie ailleurs que sa source. Les autres options décrivent d’autres choses."
+        },
+        {
+          "id": "m27-q1-2",
+          "prompt": "Comment présenter la théorie des points gâchettes à un client ?",
+          "options": [
+            "Comme un fait prouvé",
+            "Comme une idée sur laquelle les experts sont encore en désaccord, même si la douleur est réelle",
+            "Comme la preuve que la douleur est imaginaire",
+            "Comme un diagnostic"
+          ],
+          "explanation": "La douleur est réelle, mais l’explication est contestée. Dire qu’elle est prouvée va trop loin dans un sens, et dire qu’elle est imaginaire va trop loin dans l’autre."
+        },
+        {
+          "id": "m27-q1-3",
+          "prompt": "Quand faut-il arrêter la pression sur un point gâchette ?",
+          "options": [
+            "Quand le client respire lentement",
+            "En cas d’engourdissement, de fourmillements ou de douleur vive",
+            "Quand une douleur sourde est ressentie à proximité",
+            "Quand le client pose une question"
+          ],
+          "explanation": "Engourdissement, fourmillements ou douleur vive imposent d’arrêter. Une douleur sourde à proximité peut être une douleur référée ordinaire : prévenez le client et vérifiez qu’elle reste supportable."
+        },
+        {
+          "id": "m27-q1-4",
+          "prompt": "Un client a une douleur pulsatile et un gonflement d’un seul mollet. Que faites-vous ?",
+          "options": [
+            "Presser fermement le point sensible",
+            "Ne pas masser, et lui dire de demander un avis médical urgent",
+            "Appuyer plus légèrement",
+            "Étirer le mollet et faire le point la semaine prochaine"
+          ],
+          "explanation": "Ces signes peuvent évoquer un caillot sanguin, qui demande un avis médical urgent. Aucun massage ni étirement n’est sans danger tant qu’un caillot n’a pas été écarté, même léger."
+        }
+      ]
+    },
+    {
+      "id": "m27-l2-prt",
+      "title": "Technique de libération positionnelle : trouver la position de confort",
+      "sections": [
+        {
+          "id": "m27-l2-what",
+          "heading": "Placer le corps dans une position confortable",
+          "paragraphs": [
+            "La **technique de libération positionnelle (TLP)** est très proche du **strain-counterstrain**, que l’ostéopathe Lawrence Jones a mis au point en 1955. Vous trouvez un point sensible, puis vous placez passivement le corps dans une position de confort, où le tissu est raccourci et la sensibilité diminue.",
+            "Vous maintenez cette position, souvent environ 90 secondes en strain-counterstrain, puis vous ramenez lentement le client en position neutre et vous testez à nouveau le point. On parle de technique indirecte, car vous vous éloignez de la tension au lieu d’aller vers elle."
+          ],
+          "picture": "Démêler un collier emmêlé. Tenez-le dans la position où les nœuds se défont, puis dégagez-le lentement.",
+          "memoryAid": {
+            "title": "Trouver, replier, tenir, revenir",
+            "text": "Trouvez le point sensible, repliez le corps autour, maintenez, et revenez lentement."
+          },
+          "onTheCouch": "Demandez au client de noter la sensibilité avant et après. Un changement de quelques points sur une échelle simple vaut la peine d’être noté.",
+          "simpler": "Trouvez un point sensible, puis placez le client dans une position où cela cesse de faire mal. Maintenez environ une minute et demie, ramenez-le lentement, et vérifiez à nouveau le point."
+        },
+        {
+          "id": "m27-l2-when",
+          "heading": "Ce que disent les preuves, et quand arrêter",
+          "paragraphs": [
+            "Une revue de cinq petits essais a trouvé des preuves de faible qualité que le strain-counterstrain peut réduire la sensibilité quand un point est pressé. Pour la lombalgie, les preuves que la TLP ajoute un bénéfice à d’autres traitements sont très incertaines, et elle n’a pas été montrée efficace seule.",
+            "C’est une méthode douce, elle peut donc convenir à un client qui ne souhaite pas une pression ferme. Arrêtez si la position provoque une nouvelle douleur, un engourdissement, des fourmillements ou des vertiges, et orientez d’abord si quoi que ce soit dans l’anamnèse vous inquiète."
+          ],
+          "picture": "Un coussin qui cale une chaise bancale. Vous trouvez l’endroit où elle cesse de tanguer.",
+          "memoryAid": {
+            "title": "Trouver le point de confort",
+            "text": "Le point de confort est l’endroit où la sensibilité s’apaise."
+          },
+          "onTheCouch": "Demandez au client de noter le point sensible sur dix, avant, pendant et après. Dites-lui franchement que cela aide certaines personnes, et que la recherche reste peu fournie.",
+          "simpler": "C’est une méthode douce qui peut soulager un point sensible, mais les preuves sont faibles. Arrêtez si la position provoque une nouvelle douleur, un engourdissement, des fourmillements ou des vertiges."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m27-q2-1",
+          "prompt": "Quelle position recherche-t-on dans la libération positionnelle ?",
+          "options": [
+            "L’étirement le plus loin possible",
+            "Une position de confort, où la sensibilité diminue",
+            "La position qui fait le plus mal",
+            "Debout bien droit"
+          ],
+          "explanation": "Vous raccourcissez le tissu jusqu’à ce que la sensibilité diminue. Un étirement fort fait l’inverse, car il va vers la tension."
+        },
+        {
+          "id": "m27-q2-2",
+          "prompt": "Quand faut-il arrêter une libération positionnelle ?",
+          "options": [
+            "Quand la sensibilité s’apaise",
+            "Quand la position provoque une nouvelle douleur, un engourdissement ou des fourmillements",
+            "Quand le client se détend",
+            "Après avoir maintenu dix secondes"
+          ],
+          "explanation": "De nouveaux symptômes imposent d’arrêter. Une sensibilité qui s’apaise et un client détendu sont ce que vous recherchez, et dix secondes est plus court que la durée habituelle de maintien."
+        },
+        {
+          "id": "m27-q2-3",
+          "prompt": "Que faut-il faire après avoir maintenu la position ?",
+          "options": [
+            "Ramener le client lentement, puis tester à nouveau le point",
+            "Le ramener brusquement",
+            "Appuyer sur le point le plus fort possible",
+            "Terminer sans vérifier"
+          ],
+          "explanation": "Revenez lentement en position neutre, puis testez à nouveau pour voir ce qui a changé. Un retour brusque ou une pression forte pourraient faire revenir la douleur, et sans vérification vous n’apprenez rien."
+        },
+        {
+          "id": "m27-q2-4",
+          "prompt": "Quelle est la solidité des preuves en faveur de la libération positionnelle ?",
+          "options": [
+            "Très solides",
+            "Limitées, avec de petites études de faible qualité",
+            "Elle a été prouvée inutile",
+            "Personne ne l’a jamais étudiée"
+          ],
+          "explanation": "Les revues ont trouvé un certain bénéfice sur la sensibilité, mais les études étaient petites et de faible qualité. Ce n’est pas une preuve qu’elle fonctionne, ni qu’elle ne fonctionne pas."
+        }
+      ]
+    },
+    {
+      "id": "m27-l3-transverse",
+      "title": "Frictions transversales : travailler en travers des fibres",
+      "sections": [
+        {
+          "id": "m27-l3-what",
+          "heading": "Ce qu’est une friction transversale",
+          "paragraphs": [
+            "Une **friction transversale** est un petit mouvement profond perpendiculaire au sens des fibres, et non le long de celles-ci. Elle est liée à James Cyriax et s’utilise surtout sur les tendons et les ligaments. Votre doigt et la peau du client bougent ensemble, donc vous ne glissez pas sur la peau.",
+            "L’objectif traditionnel est de prévenir ou de défaire les **adhérences**, des bandes de tissu cicatriciel qui collent les couches entre elles. Cela n’a pas été prouvé. Une revue Cochrane n’a trouvé que deux petits essais, portant sur 57 personnes, et pas assez de preuves pour dire si cela aide."
+          ],
+          "picture": "Jouer une corde de guitare en la faisant osciller d’un côté à l’autre avec le bout d’un doigt, sans jamais glisser le long de la corde.",
+          "memoryAid": {
+            "title": "En travers, pas le long",
+            "text": "Déplacez-vous en travers des fibres, le doigt et la peau bougeant comme un seul ensemble."
+          },
+          "onTheCouch": "Restez dans ce que le client supporte. Dites-lui que les preuves sont limitées, et convenez ensemble de la façon dont vous jugerez si cela aide.",
+          "simpler": "Une friction transversale est un petit mouvement profond en travers des fibres d’un tendon ou d’un ligament. On l’a utilisée pour assouplir le tissu cicatriciel, mais la recherche n’a pas montré qu’elle fonctionne."
+        },
+        {
+          "id": "m27-l3-timing",
+          "heading": "Le moment, et quand ne pas l’utiliser",
+          "paragraphs": [
+            "Laissez une blessure récente tranquille. Le NHS déconseille le massage pendant les deux premiers jours après une entorse ou une élongation, car il peut aggraver le gonflement.",
+            "N’utilisez pas de frictions sur une peau lésée, infectée ou malade, sur une articulation enflammée comme dans la polyarthrite rhumatoïde, sur une bursite, sur des dépôts calciques dans les tissus mous, ou sur un nerf comprimé, comme dans le syndrome du canal carpien."
+          ],
+          "picture": "Un panneau « peinture fraîche » sur un banc. Revenez quand elle est sèche, et ne vous asseyez jamais sur la partie marquée cassée.",
+          "memoryAid": {
+            "title": "Peau, articulations, bourses, nerfs",
+            "text": "Vérifiez les problèmes de peau, les articulations enflammées, les bursites et les nerfs comprimés avant de commencer."
+          },
+          "onTheCouch": "Demandez comment la zone s’est sentie après la dernière séance, et si le gonflement a diminué.",
+          "simpler": "Ne massez pas une blessure récente pendant les deux premiers jours. Évitez les frictions sur une peau abîmée, sur une articulation enflammée, sur une bursite ou sur un nerf comprimé."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m27-q3-1",
+          "prompt": "Dans quel sens se déplace une friction transversale ?",
+          "options": [
+            "Le long des fibres",
+            "En travers des fibres",
+            "Seulement de haut en bas le long de la colonne",
+            "En cercle autour de l’articulation"
+          ],
+          "explanation": "Transversal veut dire en travers. Le mouvement le long des fibres est un geste différent, et la colonne ou le cercle ne sont pas la direction."
+        },
+        {
+          "id": "m27-q3-2",
+          "prompt": "Que sont les adhérences ?",
+          "options": [
+            "Des bandes de tissu cicatriciel qui collent les couches entre elles",
+            "Des os soudés",
+            "Des cellules sanguines en excès",
+            "Des petites excroissances de peau"
+          ],
+          "explanation": "Les adhérences sont des bandes de tissu qui font coller les couches entre elles. Ce ne sont ni des os, ni du sang, ni des excroissances de peau."
+        },
+        {
+          "id": "m27-q3-3",
+          "prompt": "Quand faut-il éviter les frictions transversales ?",
+          "options": [
+            "Sur un problème de tendon ancien, avec une peau saine",
+            "Sur une bursite ou un nerf comprimé",
+            "Quand le client est détendu",
+            "Après avoir expliqué les limites des preuves"
+          ],
+          "explanation": "La bursite et un nerf comprimé sont deux raisons d’éviter les frictions. Un problème de tendon ancien est justement le cas où elles ont traditionnellement été utilisées."
+        },
+        {
+          "id": "m27-q3-4",
+          "prompt": "Que dit la revue Cochrane sur la friction transversale profonde pour les tendons ?",
+          "options": [
+            "Elle défait toutes les adhérences",
+            "Il n’y a pas assez de preuves pour savoir si elle aide",
+            "Elle doit remplacer l’exercice",
+            "Elle fonctionne pour tout le monde"
+          ],
+          "explanation": "Seuls deux petits essais ont été trouvés, donc la réponse honnête est que nous ne savons pas. L’affirmation sur la destruction des adhérences est traditionnelle et n’a pas été prouvée."
+        }
+      ]
+    },
+    {
+      "id": "m27-l4-connective",
+      "title": "Massage du tissu conjonctif : accrocher et tirer sous la peau",
+      "sections": [
+        {
+          "id": "m27-l4-what",
+          "heading": "Accrocher et tirer le tissu sous la peau",
+          "paragraphs": [
+            "Le **massage du tissu conjonctif (MTC)** vient d’Allemagne, où il s’appelle Bindegewebsmassage. Il agit sur la peau et le tissu situé juste en dessous. Le thérapeute utilise le majeur replié pour accrocher le tissu et faire de courts et de longs gestes de traction.",
+            "Dans les essais que nous avons lus, le client était assis bien droit, et le traitement commençait à la base de la colonne avant de remonter le dos. L’idée est que la traction sur cette couche déclenche des réflexes qui agissent sur la circulation et la douleur, même dans d’autres parties du corps. Cela reste une théorie."
+          ],
+          "picture": "Accrocher un doigt sous le bord d’un drap-housse et tirer dessus, pour qu’un pli se déplace de l’autre côté du lit.",
+          "memoryAid": {
+            "title": "Accrocher, tirer, commencer en bas",
+            "text": "Accrochez avec le majeur, tirez le tissu, et commencez à la base de la colonne."
+          },
+          "onTheCouch": "C’est une compétence manuelle, donc apprenez-la avec votre formateur avant de l’utiliser. Prévenez le client que cela ressemble à une traction et non à un massage ordinaire.",
+          "simpler": "Le massage du tissu conjonctif accroche et tire la couche juste sous la peau avec un doigt replié. Il commence souvent à la base de la colonne."
+        },
+        {
+          "id": "m27-l4-use",
+          "heading": "Ce que disent les preuves, et ce qu’il faut vérifier",
+          "paragraphs": [
+            "La recherche repose sur de petits essais. Dans un essai sur une lombalgie chronique, le MTC et le massage classique ont apporté un bénéfice d’ampleur similaire. Dans un essai portant sur 40 personnes souffrant de migraine, le MTC a davantage agi sur la douleur de nuque et l’incapacité, tandis que le drainage lymphatique manuel a davantage agi sur le soulagement de la douleur et le bien-être.",
+            "Vérifiez d’abord la peau : coupures, éruptions, infection, ou tout ce que vous ne reconnaissez pas. Ne travaillez pas sur une peau lésée, ni sur un client qui a de la fièvre ou une suspicion de fracture."
+          ],
+          "picture": "Deux bus différents qui arrivent au même arrêt. Pour la douleur de dos, le MTC et le massage classique ont donné à peu près le même résultat.",
+          "memoryAid": {
+            "title": "Vérifier la peau d’abord",
+            "text": "Repérez les coupures, les éruptions et les changements avant de commencer."
+          },
+          "onTheCouch": "Notez la couleur de la peau avant et après. Interrogez sur les maladies et les médicaments qui affectent la peau, et consultez un médecin traitant en cas de doute.",
+          "simpler": "De petites études suggèrent qu’il aide certaines personnes à peu près autant que le massage ordinaire. Vérifiez d’abord la peau, et ne traitez pas une coupure, une éruption ou une infection."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m27-q4-1",
+          "prompt": "Sur quoi agit le massage du tissu conjonctif ?",
+          "options": [
+            "La peau et le tissu situé juste en dessous",
+            "Les os",
+            "Seulement les muscles les plus profonds",
+            "Seulement les articulations"
+          ],
+          "explanation": "Il agit sur la peau et le tissu situé juste en dessous. Il ne presse pas profondément dans le muscle, et il ne mobilise ni les articulations ni les os."
+        },
+        {
+          "id": "m27-q4-2",
+          "prompt": "Quel geste est typique du massage du tissu conjonctif ?",
+          "options": [
+            "Des hachures rapides",
+            "Accrocher et tirer avec un doigt replié",
+            "De longs effleurages glissants à l’huile",
+            "Pétrir avec les deux mains"
+          ],
+          "explanation": "Le doigt replié accroche le tissu et tire. Les hachures, les effleurages à l’huile et le pétrissage relèvent du massage classique."
+        },
+        {
+          "id": "m27-q4-3",
+          "prompt": "Que faut-il vérifier en premier ?",
+          "options": [
+            "La peau, pour les coupures, les éruptions ou l’infection",
+            "La pointure du client",
+            "Sa force de préhension",
+            "Son équilibre"
+          ],
+          "explanation": "Les gestes tirent directement sur la peau, elle doit donc être saine. La force de préhension et l’équilibre sont utiles pour d’autres évaluations, mais ils ne disent pas si c’est sans danger."
+        },
+        {
+          "id": "m27-q4-4",
+          "prompt": "Pour une lombalgie chronique, comment le MTC s’est-il comparé au massage classique dans un essai de 2023 ?",
+          "options": [
+            "Le MTC était bien meilleur",
+            "Les deux étaient semblables",
+            "Le MTC a aggravé l’état des personnes",
+            "Seul le massage classique a aidé"
+          ],
+          "explanation": "Les deux groupes se sont améliorés d’un niveau similaire. C’était un petit essai, c’est donc un guide et non le dernier mot."
+        }
+      ]
+    }
+  ]
+}

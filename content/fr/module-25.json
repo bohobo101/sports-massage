@@ -1,0 +1,332 @@
+{
+  "lessons": [
+    {
+      "id": "m25-l1-impingement",
+      "title": "Conflit de l’épaule et coiffe des rotateurs",
+      "sections": [
+        {
+          "id": "m25-l1-what",
+          "heading": "L’espace sous l’acromion",
+          "paragraphs": [
+            "La **coiffe des rotateurs** regroupe quatre muscles qui maintiennent la tête de l’humérus dans la cavité de l’épaule et l’aident à bouger. Leurs tendons passent sous l’**acromion**, la pointe osseuse de l’omoplate. Un petit coussinet rempli de liquide, la **bourse séreuse**, se trouve entre les tendons et l’os.",
+            "Dans le **conflit**, un tendon frotte ou se coince dans cet espace quand le bras se lève. La douleur au milieu du mouvement, souvent située entre 60 et 120 degrés environ, s’appelle un **arc douloureux**. Beaucoup d’experts parlent désormais de **douleur sous-acromiale**, car le pincement n’explique peut-être pas tout."
+          ],
+          "picture": "Un sandwich. L’acromion est la tranche du dessus, la bourse est la garniture moelleuse, et les tendons de la coiffe sont la tranche du dessous.",
+          "memoryAid": {
+            "title": "Os, bourse, tendon",
+            "text": "De haut en bas : l’acromion, puis la bourse, puis les tendons de la coiffe."
+          },
+          "onTheCouch": "Demandez au client de lever le bras lentement, et notez l’angle où la douleur commence et où elle s’apaise. Notez-le en chiffres, pour mesurer l’évolution plus tard.",
+          "simpler": "Les tendons de la coiffe des rotateurs passent sous la pointe osseuse de l’omoplate, avec un coussinet moelleux entre les deux. Si un tendon est irrité, lever le bras peut faire mal, surtout au milieu du mouvement."
+        },
+        {
+          "id": "m25-l1-signs",
+          "heading": "Le repérer, et quand orienter",
+          "paragraphs": [
+            "Les signes typiques sont une douleur au sommet et à l’extérieur de l’épaule, une douleur en levant le bras, surtout au-dessus de la tête, une faiblesse du bras, et une douleur qui peut être pire la nuit. Les tests résistés du module 23 vous aident à comparer les deux côtés.",
+            "Conseillez un médecin traitant ou un kinésithérapeute si l’état ne s’améliore pas après quelques semaines. Demandez un avis urgent en cas de douleur soudaine ou très forte, de bras qui ne bouge plus, de changement de forme de l’épaule, ou de douleur après une chute. Une faiblesse soudaine après une chute peut être une déchirure de la coiffe."
+          ],
+          "picture": "La porte d’un placard qui racle à chaque fois qu’on l’ouvre en grand. Elle n’est pas cassée, mais elle mérite un coup d’œil.",
+          "memoryAid": {
+            "title": "La douleur en haut, le mal de nuit",
+            "text": "Douleur en levant vers le haut, et douleur qui peut être pire la nuit."
+          },
+          "onTheCouch": "Encouragez le client à garder l’épaule en mouvement dans la limite du confort, et à réduire pour le moment les gestes répétés au-dessus de la tête. Arrêter tout mouvement peut ralentir la récupération.",
+          "simpler": "Le conflit fait le plus mal en atteignant au-dessus de la tête, et peut causer une douleur la nuit. Une faiblesse soudaine après une chute demande un médecin."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m25-q1-1",
+          "prompt": "Quel os se trouve au-dessus des tendons de la coiffe, là où ils peuvent être irrités ?",
+          "options": [
+            "L’acromion",
+            "L’ulna",
+            "La patella",
+            "Le sternum"
+          ],
+          "explanation": "Les tendons passent sous l’acromion, la pointe osseuse de l’omoplate. L’ulna est dans l’avant-bras, la patella est la rotule du genou et le sternum est l’os du milieu de la poitrine."
+        },
+        {
+          "id": "m25-q1-2",
+          "prompt": "Un client présente une faiblesse soudaine de l’épaule après une chute. Quelle est la bonne conduite ?",
+          "options": [
+            "Le masser doucement",
+            "L’orienter vers une évaluation médicale",
+            "Étirer le bras au-dessus de la tête",
+            "Attendre un an"
+          ],
+          "explanation": "Une faiblesse soudaine après une chute peut signifier une déchirure, donc orientez. Le massage, l’étirement au-dessus de la tête et l’attente font tous courir un risque."
+        },
+        {
+          "id": "m25-q1-3",
+          "prompt": "Quel groupe de muscles constitue la coiffe des rotateurs ?",
+          "options": [
+            "Quatre muscles qui maintiennent la tête de l’humérus dans la cavité",
+            "Le biceps et le triceps",
+            "Les muscles du mollet",
+            "Les extenseurs du cou"
+          ],
+          "explanation": "La coiffe des rotateurs compte quatre muscles qui maintiennent la tête humérale dans la cavité. Le biceps et le triceps sont des muscles du bras situés hors de la coiffe, et les autres sont ailleurs."
+        },
+        {
+          "id": "m25-q1-4",
+          "prompt": "Où se trouve la bourse ?",
+          "options": [
+            "Entre l’acromion et les tendons de la coiffe",
+            "À l’intérieur de l’articulation du coude",
+            "Sous l’omoplate, contre les côtes seulement",
+            "À l’intérieur du tendon"
+          ],
+          "explanation": "La bourse protège les tendons de l’os situé au-dessus. Il est tentant de la placer sous les tendons, mais son rôle est d’empêcher les tendons de frotter sur l’acromion."
+        }
+      ]
+    },
+    {
+      "id": "m25-l2-frozen-shoulder",
+      "title": "Épaule gelée : raide et lente",
+      "sections": [
+        {
+          "id": "m25-l2-what",
+          "heading": "Ce qu’est l’épaule gelée",
+          "paragraphs": [
+            "L’**épaule gelée**, ou capsulite rétractile, est une affection où la capsule autour de l’articulation de l’épaule s’enflamme, s’épaissit et se rétracte. L’épaule est douloureuse et raide, et la rotation externe du bras est en général la plus touchée. Elle est plus fréquente chez les personnes diabétiques.",
+            "On la décrit souvent en trois stades : le **gel** (la douleur s’installe), le **gelé** (la douleur s’apaise mais la raideur reste) et le **dégel** (le mouvement revient lentement). Les stades se chevauchent et varient beaucoup. Cela peut durer des mois, voire des années, et certaines personnes gardent une raideur résiduelle."
+          ],
+          "picture": "Un étang en hiver. Il gèle lentement, reste solide un moment, puis dégèle à son propre rythme, quel que soit le calendrier.",
+          "memoryAid": {
+            "title": "Gel, gelé, dégel",
+            "text": "La douleur s’installe, la raideur reste, le mouvement revient."
+          },
+          "onTheCouch": "Testez le mouvement actif et passif des deux côtés. Dans l’épaule gelée, les deux sont limités, car la capsule elle-même est rétractée.",
+          "simpler": "Dans l’épaule gelée, la capsule autour de l’articulation s’épaissit et se rétracte, donc l’épaule est douloureuse et raide. Elle fait d’abord mal, puis se raidit, puis se libère lentement. Cela peut durer des mois, voire des années."
+        },
+        {
+          "id": "m25-l2-care",
+          "heading": "Soins, et ce qu’il faut éviter",
+          "paragraphs": [
+            "Le but est un mouvement doux, dans la limite du confort. Garder l’épaule immobile aggrave la douleur, mais un exercice intense aussi. Au stade douloureux, un exercice simple et sans douleur peut être plus efficace qu’un traitement intensif.",
+            "La douleur nocturne est fréquente dans l’épaule gelée, donc demandez comment le client dort. Conseillez un médecin traitant si le client n’a pas de diagnostic, ou si la douleur et la raideur ne disparaissent pas. Une épaule chaude, très gonflée ou dont la forme a changé demande un avis urgent."
+          ],
+          "picture": "Ouvrir un bocal coincé. Une pression douce et régulière fonctionne, et la force ne fait que faire glisser le couvercle.",
+          "memoryAid": {
+            "title": "Bouger, ne jamais forcer",
+            "text": "L’immobilité aggrave, la force aussi. Restez dans le milieu confortable."
+          },
+          "onTheCouch": "Demandez au client comment il s’est senti après la dernière séance. Si la douleur était pire le lendemain, ajustez la pression et l’amplitude.",
+          "simpler": "Gardez une épaule gelée en mouvement doucement, et ne la forcez jamais. La douleur nocturne est fréquente. Une épaule chaude et très gonflée demande un avis médical urgent."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m25-q2-1",
+          "prompt": "Quel est le principal changement dans l’épaule gelée ?",
+          "options": [
+            "La capsule autour de l’articulation s’épaissit et se rétracte",
+            "L’os se casse",
+            "La peau devient bleue",
+            "Le nerf est sectionné"
+          ],
+          "explanation": "La capsule de l’articulation s’épaissit et se rétracte. La fracture osseuse, la couleur de la peau et un nerf sectionné ne sont pas des caractéristiques de l’épaule gelée."
+        },
+        {
+          "id": "m25-q2-2",
+          "prompt": "Quelle est la meilleure approche du mouvement au stade douloureux ?",
+          "options": [
+            "Forcer à travers la raideur",
+            "La garder en mouvement doucement, dans la limite du confort",
+            "La garder totalement immobile dans une écharpe",
+            "Utiliser des charges lourdes"
+          ],
+          "explanation": "Un mouvement doux et confortable est le meilleur. Garder l’épaule immobile aggrave la douleur, et forcer ou soulever des charges lourdes peut la réveiller."
+        },
+        {
+          "id": "m25-q2-3",
+          "prompt": "Quel signe n’est pas habituel dans l’épaule gelée et demande un avis urgent ?",
+          "options": [
+            "Douleur la nuit",
+            "Une épaule chaude et très gonflée",
+            "Difficulté à tourner le bras vers l’extérieur",
+            "Évolution lente sur des mois"
+          ],
+          "explanation": "La chaleur et un gonflement marqué ne correspondent pas au tableau habituel. La douleur nocturne, la difficulté à tourner le bras vers l’extérieur et l’évolution lente sont tous typiques."
+        },
+        {
+          "id": "m25-q2-4",
+          "prompt": "Quelle affection rend l’épaule gelée plus fréquente ?",
+          "options": [
+            "Le diabète",
+            "Le rhume des foins",
+            "La myopie",
+            "Le coude du tennisman"
+          ],
+          "explanation": "L’épaule gelée est plus fréquente chez les personnes diabétiques, même si l’on ne sait pas vraiment pourquoi. Les autres n’ont pas de lien connu dans les sources de cette leçon."
+        }
+      ]
+    },
+    {
+      "id": "m25-l3-elbow",
+      "title": "Coude du tennisman : l’extérieur du coude",
+      "sections": [
+        {
+          "id": "m25-l3-what",
+          "heading": "Où est la douleur, et pourquoi",
+          "paragraphs": [
+            "Le **coude du tennisman**, ou épicondylite latérale, est une douleur du côté externe du coude. Il concerne les tendons qui redressent le poignet et les doigts, et qui partent de la bosse osseuse externe du coude, l’**épicondyle latéral**. Le tendon le plus souvent touché est celui du court extenseur radial du carpe.",
+            "Il est en général lié à la surcharge. Serrer, tordre et répéter des mouvements du poignet au travail, au clavier ou dans le sport peut le déclencher, et parfois aucune cause claire n’est trouvée."
+          ],
+          "picture": "Une corde attachée à un arbre, qu’on tire encore et encore. Le nœud sur l’arbre est la partie qui finit par faire mal.",
+          "memoryAid": {
+            "title": "Bosse externe, poignet en arrière",
+            "text": "La douleur est sur la bosse externe du coude, et les extenseurs du poignet sont l’équipe derrière."
+          },
+          "onTheCouch": "Demandez comment le client serre, soulève et tape au clavier. Repérez la bosse externe du coude et comparez-la avec l’autre côté.",
+          "simpler": "Le coude du tennisman est une douleur à l’extérieur du coude, là où les muscles qui relèvent le poignet vers l’arrière rejoignent l’os. Il est causé par des prises et des soulèvements répétés, pas seulement par le tennis."
+        },
+        {
+          "id": "m25-l3-treat",
+          "heading": "La charge, pas seulement le repos",
+          "paragraphs": [
+            "La première étape est de réduire les activités qui aggravent la douleur, puis de renforcer le poignet et l’avant-bras par des exercices. Une revue de 30 essais a montré que l’exercice aide davantage qu’un traitement passif, mais que l’effet reste faible. Le massage est parfois utilisé en complément de l’exercice.",
+            "Conseillez un médecin traitant si la douleur persiste après au moins deux semaines de repos et d’auto-soins. Orientez plus tôt en cas d’engourdissement, de fourmillements, ou de coude chaud et très gonflé, car ces signes ne correspondent pas à un simple coude du tennisman."
+          ],
+          "picture": "Un sac de courses trop lourd. Portez moins pendant un moment, puis ajoutez un peu de poids au fur et à mesure que le bras se renforce.",
+          "memoryAid": {
+            "title": "Gérer la charge, construire lentement",
+            "text": "Moins de charge pour le moment, plus de force avec le temps."
+          },
+          "onTheCouch": "Demandez ce que le client soulève chaque jour, et proposez un changement qu’il peut faire tout de suite.",
+          "simpler": "Réduisez ce qui fait mal, puis renforcez lentement. Consultez un médecin traitant si l’état ne s’améliore pas après deux semaines d’auto-soins. Un engourdissement ou des fourmillements demandent un contrôle plus rapide."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m25-q3-1",
+          "prompt": "Où la douleur du coude du tennisman est-elle ressentie ?",
+          "options": [
+            "À l’intérieur du coude",
+            "Du côté externe du coude",
+            "À l’arrière du haut du bras",
+            "Dans la paume"
+          ],
+          "explanation": "Le coude du tennisman se situe du côté externe du coude. Le côté interne relève d’une autre affection, et l’arrière du bras et la paume ne sont pas le site."
+        },
+        {
+          "id": "m25-q3-2",
+          "prompt": "Les tendons de quels muscles sont liés au coude du tennisman ?",
+          "options": [
+            "Les extenseurs du poignet",
+            "Les muscles du mollet",
+            "Les fléchisseurs du cou",
+            "Le diaphragme"
+          ],
+          "explanation": "Les extenseurs du poignet, qui partent de la bosse externe de l’os du bras, sont liés au coude du tennisman. Le mollet, le cou et le diaphragme ne sont pas concernés."
+        },
+        {
+          "id": "m25-q3-3",
+          "prompt": "Que disent les recherches sur l’exercice pour le coude du tennisman ?",
+          "options": [
+            "Il guérit tout le monde rapidement",
+            "Il aide davantage qu’un traitement passif, mais l’effet est faible",
+            "Il aggrave toujours la situation",
+            "Il ne fonctionne que pour les joueurs de tennis"
+          ],
+          "explanation": "Une revue de 30 essais a trouvé un petit bénéfice par rapport au traitement passif. Les guérisons rapides ne sont pas réalistes, et la plupart des personnes ayant un coude du tennisman ne jouent pas au tennis."
+        },
+        {
+          "id": "m25-q3-4",
+          "prompt": "Quel test risque le plus de réveiller la douleur du coude du tennisman ?",
+          "options": [
+            "Tendre le poignet contre une résistance",
+            "Plier le genou",
+            "Hausser les épaules",
+            "Tourner la tête"
+          ],
+          "explanation": "Tendre le poignet contre une résistance sollicite les tendons des extenseurs du poignet, qui partent du point sensible. Les autres mouvements ne les utilisent pas."
+        }
+      ]
+    },
+    {
+      "id": "m25-l4-wrist-hand",
+      "title": "Canal carpien : fourmillements dans la main",
+      "sections": [
+        {
+          "id": "m25-l4-what",
+          "heading": "Ce qui comprime le nerf médian",
+          "paragraphs": [
+            "Le **canal carpien** est un passage étroit au niveau du poignet, formé par les petits os du carpe et une forte bande qui traverse la face palmaire. Le **nerf médian** et neuf tendons qui fléchissent les doigts et le pouce passent par ce canal.",
+            "Dans le **syndrome du canal carpien**, le nerf est comprimé dans ce canal. Il provoque des fourmillements, un engourdissement ou une douleur dans le pouce, l’index et le majeur, et la moitié de l’annulaire côté pouce. Il est souvent pire la nuit."
+          ],
+          "picture": "Un ascenseur bondé. Neuf tendons et un nerf partagent un petit espace, et quand tout gonfle, le nerf est écrasé.",
+          "memoryAid": {
+            "title": "Trois doigts et demi",
+            "text": "Pouce, index, majeur et la moitié de l’annulaire. L’auriculaire n’est pas concerné."
+          },
+          "onTheCouch": "Demandez quels doigts picotent, et quand c’est pire. Les fourmillements nocturnes qui réveillent le client sont un indice à noter.",
+          "simpler": "Le nerf médian passe dans un tunnel étroit au niveau du poignet. S’il est comprimé, le pouce, l’index et le majeur peuvent picoter ou s’engourdir, souvent la nuit."
+        },
+        {
+          "id": "m25-l4-care",
+          "heading": "Soins et orientation",
+          "paragraphs": [
+            "Une attelle de poignet portée la nuit est une première étape habituelle. Elle maintient le poignet droit, ce qui soulage la pression sur le nerf, et elle peut mettre jusqu’à six semaines à faire effet. Réduire les prises fortes, les vibrations et les flexions répétées du poignet aide aussi.",
+            "Ne pressez pas et n’utilisez pas de friction sur le canal, car la pression sur le nerf peut déclencher les symptômes. Conseillez un médecin traitant si les symptômes s’aggravent ou ne disparaissent pas. Un engourdissement constant, un pouce faible ou un amincissement du muscle à la base du pouce demandent une prise en charge rapide."
+          ],
+          "picture": "Une paille à boire. Pliez-la, et rien ne passe. Gardez-la droite, et la boisson coule.",
+          "memoryAid": {
+            "title": "Poignet droit, sommeil tranquille",
+            "text": "Un poignet droit la nuit soulage la pression sur le nerf."
+          },
+          "onTheCouch": "Demandez comment le client dort. Beaucoup de gens dorment les poignets pliés, ce qui peut les réveiller avec des fourmillements.",
+          "simpler": "Une attelle qui maintient le poignet droit la nuit est une bonne première étape. Ne pressez pas le devant du poignet. Consultez un médecin si l’état s’aggrave, ou si le pouce est faible."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m25-q4-1",
+          "prompt": "Quel nerf est comprimé dans le syndrome du canal carpien ?",
+          "options": [
+            "Le nerf radial",
+            "Le nerf médian",
+            "Le nerf sciatique",
+            "Le nerf fémoral"
+          ],
+          "explanation": "Le nerf médian passe dans le canal carpien. Le nerf radial, le nerf sciatique et le nerf fémoral ne passent pas par ce tunnel du poignet."
+        },
+        {
+          "id": "m25-q4-2",
+          "prompt": "Quel doigt est en général épargné dans le syndrome du canal carpien ?",
+          "options": [
+            "Le pouce",
+            "L’index",
+            "Le majeur",
+            "L’auriculaire"
+          ],
+          "explanation": "Le nerf médian innerve le pouce, l’index, le majeur et la moitié de l’annulaire. L’auriculaire est innervé par un autre nerf, donc des fourmillements à cet endroit suggèrent une autre cause."
+        },
+        {
+          "id": "m25-q4-3",
+          "prompt": "Pourquoi faut-il éviter de presser sur le canal carpien ?",
+          "options": [
+            "Il fait trop froid",
+            "La pression sur le nerf peut déclencher les symptômes",
+            "Cela agrandit le poignet",
+            "Les os y sont mous"
+          ],
+          "explanation": "Presser au-dessus du nerf médian peut déclencher des fourmillements. Les médecins le font brièvement comme test, mais ce n’est pas un traitement."
+        },
+        {
+          "id": "m25-q4-4",
+          "prompt": "À quoi sert une attelle de nuit dans le syndrome du canal carpien ?",
+          "options": [
+            "Maintenir le poignet droit",
+            "Étirer les tendons",
+            "Réchauffer la main",
+            "Fléchir complètement le poignet"
+          ],
+          "explanation": "Un poignet droit soulage la pression sur le nerf. Un poignet plié fait l’inverse, et l’attelle ne sert ni à étirer ni à réchauffer quoi que ce soit."
+        }
+      ]
+    }
+  ]
+}

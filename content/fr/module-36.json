@@ -1,0 +1,347 @@
+{
+  "lessons": [
+    {
+      "id": "m36-l1-face-upper",
+      "title": "Muscles du visage : cuir chevelu, yeux et nez",
+      "sections": [
+        {
+          "id": "m36-l1-expression",
+          "heading": "Des muscles qui bougent la peau, pas l’os",
+          "paragraphs": [
+            "La plupart des muscles tirent sur l’os. Les muscles de la **mimique faciale** sont différents. Ils commencent sur le crâne et se terminent dans la peau, si bien que lorsqu’ils se raccourcissent, votre visage bouge.",
+            "C’est pourquoi le visage d’un client vous en apprend tant. Un froncement de sourcils ou une grimace sur la table, c’est une rangée de petits muscles qui tirent sur la peau."
+          ],
+          "picture": "Un rideau de théâtre. Tirez la corde, et le tissu bouge, pendant que le mur derrière reste immobile.",
+          "memoryAid": {
+            "title": "Du crâne à la peau",
+            "text": "Les muscles du visage commencent sur le crâne et finissent dans la peau. Les muscles du corps vont d’os à os."
+          },
+          "onTheCouch": "Observez le visage du client quand il est allongé sur le dos. Un front qui se crispe peut vous indiquer que la pression est trop forte, avant qu’il ne le dise.",
+          "simpler": "Les muscles du visage sont fixés au crâne d’un côté, et à la peau de l’autre. Quand ils tirent, la peau bouge et forme une expression."
+        },
+        {
+          "id": "m36-l1-upper-map",
+          "heading": "Du cuir chevelu au nez",
+          "paragraphs": [
+            "L’**occipito-frontal** a deux ventres : le **frontal**, sur le front, et l’**occipital**, à l’arrière de la tête. Il n’y a pas de muscle sur le dessus, seulement une large aponévrose plate qui les relie. Il bouge le cuir chevelu et lève les sourcils.",
+            "L’**orbiculaire de l’œil** est un anneau autour de chaque œil, et il le ferme. L’**élévateur de la paupière supérieure** fait l’inverse et relève la paupière supérieure.",
+            "Le **corrugateur du sourcil** ramène les sourcils en un froncement. Le **procerus** est placé entre les sourcils et tire leurs extrémités internes vers le bas, ce qui plisse le haut du nez. Le **nasal** recouvre le nez : il comprime l’arête et peut faire battre les ailes du nez."
+          ],
+          "picture": "Un chapeau avec une sangle sur le dessus : un coussinet à l’avant, un coussinet à l’arrière, et une sangle plate entre les deux.",
+          "memoryAid": {
+            "title": "Le frontal lève, le corrugateur fronce",
+            "text": "Le frontal lève les sourcils par surprise. Le corrugateur les plisse comme du carton ondulé."
+          },
+          "onTheCouch": "Dans un massage du cuir chevelu, vous faites glisser la peau et cette aponévrose plate sur le crâne. Allez lentement, et utilisez le bout des doigts.",
+          "simpler": "Le muscle du front lève vos sourcils. Un anneau autour de chaque œil le ferme. Des petits muscles entre les sourcils vous font froncer."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m36-q1-1",
+          "prompt": "Qu’est-ce qui distingue les muscles de la mimique faciale de la plupart des autres muscles ?",
+          "options": [
+            "Ils sont commandés par le cœur",
+            "Ils s’insèrent dans la peau, donc ils bougent le visage",
+            "Ils n’ont pas d’innervation",
+            "Ils ne s’attachent qu’aux dents"
+          ],
+          "explanation": "Ils commencent sur le crâne et finissent dans la peau, donc leur raccourcissement déplace la peau. Ils ont tout de même une innervation, comme tous les muscles squelettiques."
+        },
+        {
+          "id": "m36-q1-2",
+          "prompt": "Qu’est-ce qui relie le frontal à l’occipital au-dessus du sommet de la tête ?",
+          "options": [
+            "Un troisième ventre musculaire",
+            "Le trapèze",
+            "Une capsule articulaire",
+            "Une large aponévrose plate"
+          ],
+          "explanation": "Les deux ventres sont reliés par une aponévrose plate appelée aponévrose épicrânienne. On pense souvent à un muscle, mais il n’y en a pas sur le sommet. Le trapèze se termine à l’arrière du crâne."
+        },
+        {
+          "id": "m36-q1-3",
+          "prompt": "Quel muscle ferme l’œil ?",
+          "options": [
+            "Orbiculaire de l’œil",
+            "Élévateur de la paupière supérieure",
+            "Orbiculaire des lèvres",
+            "Frontal"
+          ],
+          "explanation": "L’orbiculaire de l’œil est l’anneau autour de l’œil. L’orbiculaire des lèvres est l’anneau autour de la bouche, et l’élévateur de la paupière supérieure relève la paupière. Pensez à « oculaire »."
+        },
+        {
+          "id": "m36-q1-4",
+          "prompt": "Les sourcils d’un client se rapprochent en un froncement pendant votre travail. Quel muscle le fait surtout ?",
+          "options": [
+            "Occipital",
+            "Nasal",
+            "Corrugateur du sourcil",
+            "Masséter"
+          ],
+          "explanation": "Le corrugateur ramène les sourcils vers le centre et vers le bas. L’occipital est à l’arrière de la tête, le nasal travaille le nez et le masséter ferme la mâchoire. Un froncement est un signal pour demander si la pression est trop forte."
+        }
+      ]
+    },
+    {
+      "id": "m36-l2-face-lower",
+      "title": "Muscles du visage : sourire, moue et mastication",
+      "sections": [
+        {
+          "id": "m36-l2-mouth",
+          "heading": "Les muscles autour de la bouche",
+          "paragraphs": [
+            "L’**orbiculaire des lèvres** est l’anneau autour des lèvres. Il les ferme et les fait avancer.",
+            "Les muscles qui élèvent : le **zygomatique** va de l’os de la pommette à la commissure des lèvres, et la tire vers le haut et l’arrière pour former un sourire. L’**élévateur de l’angle de la bouche** relève la commissure, et l’**élévateur de la lèvre supérieure** relève la lèvre du haut. Le **risorius** tire la commissure vers le côté, en un rictus.",
+            "Les muscles qui abaissent : l’**abaisseur de l’angle de la bouche**, que votre cahier appelle aussi triangulaire, tire la commissure vers le bas. L’**abaisseur de la lèvre inférieure** tire la lèvre du bas vers le bas.",
+            "Le **mentonnier**, au menton, pousse la lèvre inférieure vers le haut dans une moue. Le **buccinateur** forme une grande partie de la joue. Il la presse vers l’intérieur, ce qui permet de siffler, de souffler, et de garder la nourriture entre les dents. Le **platysma** est une fine nappe sur l’avant du cou. Il tire les commissures vers le bas et plisse la peau du cou."
+          ],
+          "picture": "La bouche d’une marionnette avec des fils : deux qui montent vers les pommettes, un de chaque côté vers l’extérieur, et deux qui descendent vers le menton.",
+          "memoryAid": {
+            "title": "L’élévateur lève, l’abaisseur abaisse",
+            "text": "Le nom vous dit le travail. « Anguli » désigne la commissure (l’angle), « labii » la lèvre."
+          },
+          "onTheCouch": "Dans un massage du visage, de petits gestes vers le haut, de la commissure des lèvres jusqu’à la pommette, suivent le zygomatique.",
+          "simpler": "Les muscles de la pommette tirent votre bouche vers le haut pour sourire. Ceux du menton la tirent vers le bas. Un anneau autour des lèvres les ferme."
+        },
+        {
+          "id": "m36-l2-chewing",
+          "heading": "Les muscles de la mâchoire",
+          "paragraphs": [
+            "Le **masséter** est le principal muscle de la mastication. Il élève la **mandibule**, l’os de la mâchoire inférieure, pour fermer la bouche.",
+            "Le **temporal** s’étale sur la tempe et aide. Il ramène aussi la mâchoire vers l’arrière. Posez les doigts sur vos tempes et serrez les dents, vous le sentirez.",
+            "Plus en profondeur, les muscles **ptérygoïdiens** aident aussi. Le **ptérygoïdien médial** aide à élever la mâchoire, et le **ptérygoïdien latéral** aide à l’ouvrir et à la faire glisser d’un côté à l’autre. Vous ne pouvez pas les masser directement depuis l’extérieur."
+          ],
+          "picture": "Une presse à sandwich. Le masséter et le temporal tirent le couvercle vers le bas.",
+          "memoryAid": {
+            "title": "Le masséter mâche, le temporal est à la tempe",
+            "text": "Les deux ferment la mâchoire. Celui de la tempe la ramène aussi vers l’arrière."
+          },
+          "onTheCouch": "De petits cercles doux sur le masséter et le temporal peuvent être agréables pour un client qui serre les dents. Un blocage de la mâchoire, ou une douleur qui ne s’apaise pas, relève du dentiste ou du médecin généraliste.",
+          "simpler": "Le muscle puissant à l’angle de la mâchoire et celui de la tempe ferment tous deux la bouche. Serrez les dents et sentez-les gonfler."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m36-q2-1",
+          "prompt": "Quel muscle tire la commissure des lèvres vers le haut et l’arrière pour former un sourire ?",
+          "options": [
+            "Abaisseur de l’angle de la bouche",
+            "Zygomatique",
+            "Mentonnier",
+            "Corrugateur du sourcil"
+          ],
+          "explanation": "Le zygomatique va de la pommette à la commissure. L’abaisseur de l’angle fait l’inverse, le mentonnier pousse la lèvre inférieure vers le haut dans une moue, et le corrugateur travaille les sourcils."
+        },
+        {
+          "id": "m36-q2-2",
+          "prompt": "Quel est le principal muscle de la mastication ?",
+          "options": [
+            "Buccinateur",
+            "Peaucier",
+            "Risorius",
+            "Masséter"
+          ],
+          "explanation": "Le masséter élève la mâchoire inférieure. Le buccinateur est un piège : il aide en gardant la nourriture entre les dents, mais il ne ferme pas la mâchoire."
+        },
+        {
+          "id": "m36-q2-3",
+          "prompt": "Vous posez les doigts sur vos tempes et serrez les dents. Que sentez-vous gonfler ?",
+          "options": [
+            "Le temporal",
+            "Le frontal",
+            "Le sterno-cléido-mastoïdien",
+            "L’orbiculaire de l’œil"
+          ],
+          "explanation": "Le temporal s’étale sur la tempe et aide à fermer la mâchoire. Le frontal est plus haut sur le front, et le sterno-cléido-mastoïdien est dans le cou."
+        },
+        {
+          "id": "m36-q2-4",
+          "prompt": "Que vous apprend le nom « élévateur de la lèvre supérieure » ?",
+          "options": [
+            "Il abaisse la lèvre inférieure",
+            "Il ferme l’œil",
+            "Il relève la lèvre supérieure",
+            "Il ouvre la mâchoire"
+          ],
+          "explanation": "Élévateur signifie qui relève, labii signifie de la lèvre, et superioris signifie supérieure. Les noms latins décrivent souvent le travail, et les découper vous fait gagner beaucoup d’apprentissage."
+        }
+      ]
+    },
+    {
+      "id": "m36-l3-shapes",
+      "title": "Formes des muscles, tonus et réparation",
+      "sections": [
+        {
+          "id": "m36-l3-fibre-shapes",
+          "heading": "Pourquoi les muscles ont des formes différentes",
+          "paragraphs": [
+            "La façon dont les faisceaux de fibres sont disposés détermine le comportement d’un muscle.",
+            "Les muscles **parallèles** ont des faisceaux qui suivent leur longueur. Certains sont des sangles plates, comme le sartorius. D’autres ont un ventre renflé et sont dits **fusiformes**, comme le biceps brachial.",
+            "Les muscles **circulaires** sont des anneaux qui referment une ouverture, comme celui autour de la bouche.",
+            "Les muscles **convergents** s’étalent largement et se rejoignent en un point, comme le grand pectoral.",
+            "Les muscles **pennés** ressemblent à une plume, les fibres rejoignant le tendon en biais. Ils ne peuvent pas déplacer le tendon aussi loin, mais ils logent davantage de fibres, donc ils produisent plus de tension pour leur taille. Le deltoïde a plusieurs plumes ensemble, c’est pourquoi on dit qu’il est **multipenné**."
+          ],
+          "picture": "Une sangle, un ballon de rugby, un beignet, un éventail et une plume, posés sur votre table.",
+          "memoryAid": {
+            "title": "Penna veut dire plume",
+            "text": "Les muscles en plume sont forts, mais ils ne vont pas loin. Les longs muscles parallèles vont plus loin."
+          },
+          "onTheCouch": "Glissez le long des fibres pour les suivre, et en travers pour travailler dessus. Cela ne fonctionne que si vous savez dans quel sens elles courent, alors imaginez d’abord la forme.",
+          "simpler": "Les muscles ont la forme de sangles, de ballons, d’anneaux, d’éventails et de plumes. Les longs muscles font bouger une articulation plus loin. Ceux en forme de plume sont forts pour leur taille."
+        },
+        {
+          "id": "m36-l3-tone-and-size",
+          "heading": "Tonus, croissance, amyotrophie et réparation",
+          "paragraphs": [
+            "Le tissu musculaire a quatre propriétés. **Excitabilité** : il répond à un signal. **Contractilité** : il peut se raccourcir en force. **Extensibilité** : il peut s’étirer. **Élasticité** : il reprend sa forme.",
+            "Un muscle au repos n’est jamais complètement relâché. Quelques unités motrices travaillent à tour de rôle, ce qui donne le **tonus musculaire** et maintient votre posture. Un tonus très bas ou très élevé peut venir d’une affection nerveuse ou cérébrale, si bien que des changements soudains nécessitent un médecin.",
+            "À l’entraînement, les fibres s’épaississent. C’est l’**hypertrophie**. On ne fabrique pas beaucoup de nouvelles cellules musculaires. Sans usage, le muscle diminue, c’est l’**atrophie**. La perte liée à l’âge est la **sarcopénie**.",
+            "Après une lésion, les **cellules satellites** aident à réparer les fibres. Si la lésion est trop importante, du tissu cicatriciel comble le vide. C’est la **fibrose**."
+          ],
+          "picture": "Une équipe de sécurité de nuit. Seuls quelques gardes patrouillent à la fois, et ils se relaient, si bien que le bâtiment est toujours surveillé et que personne ne s’épuise.",
+          "memoryAid": {
+            "title": "Hyper grossit, atrophie s’en va",
+            "text": "Hypertrophie : le muscle grossit. Atrophie : le muscle s’en va."
+          },
+          "onTheCouch": "Comparez les deux côtés. Une cuisse plus fine que l’autre après une blessure peut être une atrophie, et le client a besoin d’un renforcement avec un kinésithérapeute en plus du massage.",
+          "simpler": "Les muscles peuvent ressentir, se raccourcir, s’étirer et reprendre leur forme. Même au repos, ils sont légèrement actifs. L’entraînement épaissit les fibres, et l’inactivité les amincit."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m36-q3-1",
+          "prompt": "Quelle disposition des fibres permet d’avoir la plus grande force pour sa taille ?",
+          "options": [
+            "Parallèle",
+            "Penné",
+            "Circulaire",
+            "Fusiforme"
+          ],
+          "explanation": "Les muscles pennés logent davantage de fibres, donc ils produisent plus de tension pour leur taille, bien qu’ils déplacent moins loin le tendon. Le fusiforme est une sorte de muscle parallèle."
+        },
+        {
+          "id": "m36-q3-2",
+          "prompt": "Qu’est-ce que l’hypertrophie ?",
+          "options": [
+            "La fabrication de nombreuses nouvelles cellules musculaires",
+            "Un muscle qui rétrécit par manque d’usage",
+            "Un muscle sans tonus",
+            "Des fibres musculaires qui s’épaississent"
+          ],
+          "explanation": "L’entraînement ajoute des protéines aux fibres que vous avez déjà. L’idée de fabriquer beaucoup de nouvelles cellules est une confusion fréquente. Le rétrécissement est l’atrophie."
+        },
+        {
+          "id": "m36-q3-3",
+          "prompt": "Le grand pectoral s’étale sur la poitrine et se rassemble en un point sur le bras. Quelle est sa forme ?",
+          "options": [
+            "Convergente",
+            "Circulaire",
+            "Penné",
+            "Fusiforme"
+          ],
+          "explanation": "Des fibres larges qui se rejoignent en une seule insertion forment un muscle convergent. Les muscles pennés ont des fibres qui rejoignent un tendon sur toute sa longueur, comme une plume."
+        },
+        {
+          "id": "m36-q3-4",
+          "prompt": "Qu’est-ce que le tonus musculaire ?",
+          "options": [
+            "La taille apparente d’un muscle",
+            "Jusqu’où un muscle peut s’étirer",
+            "La légère tension d’un muscle, même au repos",
+            "La douleur après l’effort"
+          ],
+          "explanation": "Le tonus vient de quelques unités motrices qui travaillent à tour de rôle, même au repos. Dans la salle de sport, le mot désigne l’aspect d’un muscle, ce qui est une autre idée."
+        }
+      ]
+    },
+    {
+      "id": "m36-l4-feel",
+      "title": "À quoi ressemble un tissu problématique",
+      "sections": [
+        {
+          "id": "m36-l4-textures",
+          "heading": "Une carte pour le bout de vos doigts",
+          "paragraphs": [
+            "Votre cahier liste ce que les thérapeutes décrivent souvent sous leurs mains. Considérez-les comme des descriptions, non comme des diagnostics, car les études sur les douleurs de dos montrent que les examinateurs sont souvent en désaccord sur ce qu’ils sentent.",
+            "**Sain** : souple et élastique. **Tension générale** : ferme, difficile à bouger, parfois sensible ou chatouilleux.",
+            "**Spasme** : un resserrement soudain que le client ne peut pas éteindre.",
+            "**Tissu cicatriciel** : la réparation du corps après une blessure. Une cicatrice récente peut paraître ferme, avec un peu de souplesse. Une plus ancienne peut paraître plus dure.",
+            "**Adhérences** : des bandes de tissu cicatriciel qui relient des surfaces qui devraient être séparées. Les gens appellent souvent adhérence tout point raide, mais les vraies adhérences se forment après une blessure, une infection ou une opération, et vous ne pouvez pas promettre à un client que le massage les fera disparaître.",
+            "**Granuleux ou crissant** : souvent appelé « cristaux ». Les vrais cristaux se trouvent dans la goutte, qui rend une articulation chaude et très douloureuse. Une sensation de crissement près de l’omoplate n’est pas une preuve de cristaux."
+          ],
+          "picture": "Du pain à différents stades : pâte molle, pâte ferme, et une croûte.",
+          "memoryAid": {
+            "title": "Décrire, ne pas diagnostiquer",
+            "text": "Dites « cela paraît ferme et sensible », et non « vous avez une adhérence »."
+          },
+          "onTheCouch": "Notez ce que vous avez senti, où, et ce que le client a rapporté. « Bande ferme, bord interne de l’omoplate droite, sensible 5 sur 10 » est une note utile.",
+          "simpler": "Un bon muscle est souple et élastique. Un muscle tendu est ferme. Les cicatrices paraissent plus dures. Dites ce que vous sentez, mais ne devinez pas la cause."
+        },
+        {
+          "id": "m36-l4-stop-signs",
+          "heading": "Les sensations qui signifient stop",
+          "paragraphs": [
+            "L’**œdème** est un excès de liquide dans les tissus. Appuyez doucement avec un doigt puis relâchez : si un creux reste, c’est un signe d’œdème. Le liquide peut venir d’une station debout prolongée, ou d’un caillot, ou d’un problème cardiaque, rénal ou hépatique. Si la cause n’est pas connue, ne massez pas. Suggérez un médecin généraliste. Un gonflement avec un essoufflement nécessite un appel au numéro d’urgence de votre pays.",
+            "**Inflammation** : chaleur, rougeur, gonflement et douleur. La rougeur se voit moins bien sur une peau brune ou noire, donc sentez la chaleur. Ne touchez pas.",
+            "**Un creux ou un trou** dans un muscle après une douleur soudaine peut être une déchirure. Ne massez pas. Orientez le client vers une aide médicale.",
+            "**Une douleur vive ou persistante** quand vous appuyez signifie arrêter."
+          ],
+          "picture": "Quatre feux rouges : un creux, de la chaleur, un trou et une douleur vive.",
+          "memoryAid": {
+            "title": "Creux, chaleur, trou, vive",
+            "text": "Un seul de ces quatre signes suffit : les mains s’arrêtent et on cherche pourquoi."
+          },
+          "onTheCouch": "Si vous trouvez un creux qui reste, arrêtez, dites calmement au client ce que vous avez remarqué, notez-le, et orientez-le vers un médecin généraliste.",
+          "simpler": "Arrêtez si la peau garde une marque d’enfoncement, si elle est chaude, s’il y a un trou dans le muscle, ou si la douleur est vive. Faites examiner la personne."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m36-q4-1",
+          "prompt": "Vous pressez une cheville gonflée et un creux reste. Le client ne sait pas pourquoi elle est gonflée. Que faites-vous ?",
+          "options": [
+            "Masser fermement vers le cœur",
+            "Ne pas masser et suggérer un médecin généraliste",
+            "Appliquer une friction profonde",
+            "L’ignorer, car c’est toujours normal"
+          ],
+          "explanation": "Un creux qui reste est un signe de liquide. La cause peut être simple, ou venir du cœur, des reins, du foie ou d’un caillot, donc elle doit être vérifiée d’abord. Pousser le liquide vers l’avant peut être dangereux."
+        },
+        {
+          "id": "m36-q4-2",
+          "prompt": "Quelle note est la bonne pratique ?",
+          "options": [
+            "Cristaux dans l’épaule droite",
+            "Le client a des adhérences",
+            "Mauvaise épaule, réparée",
+            "Bande ferme près de l’omoplate droite, sensible 5 sur 10"
+          ],
+          "explanation": "La meilleure note dit ce que vous avez senti, où, et comment le client l’a vécu. Nommer des cristaux ou des adhérences est une supposition que vos doigts ne peuvent pas prouver."
+        },
+        {
+          "id": "m36-q4-3",
+          "prompt": "Que sont les vraies adhérences ?",
+          "options": [
+            "Des bandes de tissu cicatriciel qui relient des surfaces qui devraient être séparées",
+            "Tout muscle qui paraît tendu",
+            "Des cristaux d’acide lactique",
+            "Des gouttes de liquide en excès"
+          ],
+          "explanation": "Les adhérences sont du tissu cicatriciel interne, en général après une opération, une infection ou une blessure. On appelle adhérences des muscles tendus, mais c’est un usage abusif du mot. Le liquide en excès est un œdème."
+        },
+        {
+          "id": "m36-q4-4",
+          "prompt": "Pendant un massage des ischio-jambiers, vous sentez un creux dans le muscle, et le client dit que cela a « claqué » hier. Et ensuite ?",
+          "options": [
+            "Frotter en travers du trou pour le refermer",
+            "Étirer fortement les ischio-jambiers",
+            "Arrêter, et l’envoyer chercher une aide médicale",
+            "Utiliser des percussions autour"
+          ],
+          "explanation": "Un trou après un claquement soudain peut être un muscle déchiré. Il doit être évalué. Une friction, un étirement ou des percussions pourraient aggraver une déchirure récente."
+        }
+      ]
+    }
+  ]
+}

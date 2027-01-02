@@ -1,0 +1,168 @@
+{
+  "lessons": [
+    {
+      "id": "m31-l1-de-quervain",
+      "title": "Tenosinovitis de De Quervain: el lado del pulgar de la muñeca",
+      "sections": [
+        {
+          "id": "m31-l1-what",
+          "heading": "Qué es y a quién le ocurre",
+          "paragraphs": [
+            "La tenosinovitis de De Quervain es un problema de los tendones del lado del pulgar de la muñeca. El síntoma principal es el dolor ahí, peor al agarrar, pellizcar y girar. Puede haber hinchazón y una sensación de crujido o chasquido al mover el pulgar.",
+            "Afecta sobre todo a personas de 30 a 50 años, y es unas diez veces más frecuente en mujeres. A menudo no se conoce la causa."
+          ],
+          "picture": "Dos tendones que pasan por un túnel estrecho en el lado del pulgar y se rozan cada vez que agarras una taza.",
+          "memoryAid": {
+            "title": "Agarra, pellizca, gira",
+            "text": "Las tres acciones que lo desencadenan."
+          },
+          "onTheCouch": "Pregunta a tu cliente por el agarre y la pinza en las tareas diarias, como teclear, levantar cosas o coger en brazos a un niño, y anota cualquier hinchazón en el lado del pulgar de la muñeca.",
+          "simpler": "La enfermedad de De Quervain es un dolor en el lado del pulgar de la muñeca. Duele más al agarrar, pellizcar o girar. Es más frecuente en mujeres de 30 a 50 años."
+        },
+        {
+          "id": "m31-l1-treatment",
+          "heading": "Tratamiento y qué hacer",
+          "paragraphs": [
+            "El primer paso suele ser el reposo, con una férula durante unos 10 a 14 días. Después se empiezan ejercicios suaves de muñeca. Los analgésicos pueden ayudar, y la fisioterapia puede ayudar a reducir el dolor y ganar fuerza. A veces se pone una inyección de corticoides. El folleto dice que ayuda a entre el 50 y el 70 % de los pacientes y que tarda de tres a cuatro semanas en hacer efecto.",
+            "Suele mejorar solo, aunque puede tardar varias semanas o meses. La cirugía solo se ofrece en algunos casos, normalmente sin ingreso."
+          ],
+          "picture": "Una muñeca torcida a la que se le da tiempo, como un moratón que cura a su ritmo lento.",
+          "memoryAid": {
+            "title": "Reposo, férula y luego mover",
+            "text": "Primero reposo y férula, luego ejercicio suave."
+          },
+          "onTheCouch": "No trabajes la zona dolorida sin el consejo del médico o del fisioterapeuta. Deriva a tu cliente si no se calma.",
+          "simpler": "Reposa la muñeca y lleva una férula un par de semanas, y después haz ejercicios suaves. A menudo se calma sin cirugía. Deriva a tu cliente si no mejora."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m31-q1-1",
+          "prompt": "¿Dónde está el dolor en la tenosinovitis de De Quervain?",
+          "options": [
+            "En el lado del meñique de la muñeca",
+            "En el lado del pulgar de la muñeca",
+            "En la parte de atrás de la rodilla",
+            "En lo alto del hombro"
+          ],
+          "explanation": "El problema está en los tendones del lado del pulgar de la muñeca."
+        },
+        {
+          "id": "m31-q1-2",
+          "prompt": "¿Qué acción suele empeorar la enfermedad de De Quervain?",
+          "options": [
+            "Descansar con la mano sobre una mesa",
+            "Agarrar, pellizcar y girar",
+            "Subir escaleras",
+            "Dormir boca arriba"
+          ],
+          "explanation": "Agarrar, pellizcar y girar empeoran el dolor."
+        },
+        {
+          "id": "m31-q1-3",
+          "prompt": "¿Quién tiene más probabilidades de desarrollar la enfermedad de De Quervain?",
+          "options": [
+            "Niños menores de 10 años",
+            "Mujeres de 30 a 50 años",
+            "Hombres de más de 80",
+            "Solo chicos adolescentes"
+          ],
+          "explanation": "Afecta sobre todo a personas de 30 a 50 años y es unas diez veces más frecuente en mujeres."
+        },
+        {
+          "id": "m31-q1-4",
+          "prompt": "¿Cuál es el primer paso habitual del tratamiento?",
+          "options": [
+            "Cirugía de inmediato",
+            "Reposo, a menudo con una férula de 10 a 14 días",
+            "Pesas pesadas",
+            "Fricción profunda sobre el tendón"
+          ],
+          "explanation": "El primer tratamiento es reposo y férula durante unos 10 a 14 días. Los ejercicios vienen después."
+        }
+      ]
+    },
+    {
+      "id": "m31-l2-osgood",
+      "title": "Osgood-Schlatter: el bulto bajo la rótula",
+      "sections": [
+        {
+          "id": "m31-l2-what",
+          "heading": "Qué es",
+          "paragraphs": [
+            "La enfermedad de Osgood-Schlatter causa dolor y un bulto sensible en la parte delantera de la tibia, justo debajo de la rótula. Es frecuente en adolescentes que corren y saltan, como futbolistas, jugadores de rugby y gimnastas, y a menudo aparece durante un estirón.",
+            "El dolor viene de que el tendón de los músculos del muslo tira de una zona de hueso en crecimiento. Suele afectar a una rodilla y desaparece cuando termina el crecimiento."
+          ],
+          "picture": "Una placa de crecimiento bajo una cuerda de tira y afloja: tiran fuerte de ella mientras creces y se calma cuando el crecimiento para.",
+          "memoryAid": {
+            "title": "Crece, corre, bulto",
+            "text": "El estirón más correr y saltar dan un bulto bajo la rodilla."
+          },
+          "onTheCouch": "Con un cliente joven con dolor de rodilla bajo la rótula, considera la fase de crecimiento y la carga de entrenamiento, y deriva para un diagnóstico antes de trabajar la zona en profundidad.",
+          "simpler": "La enfermedad de Osgood-Schlatter da dolor y un bulto sensible justo debajo de la rótula en jóvenes que corren y saltan mientras crecen. Desaparece cuando dejan de crecer."
+        },
+        {
+          "id": "m31-l2-care",
+          "heading": "Cuidados y cuándo derivar",
+          "paragraphs": [
+            "El folleto dice que el tratamiento no es quirúrgico. Incluye evitar las actividades que causan dolor, antiinflamatorios y analgésicos sencillos, hielo y fisioterapia con estiramientos. En algunos casos se usan muletas o un yeso que permite caminar, para dar reposo.",
+            "A menudo queda un bulto cuando la enfermedad se ha calmado, y rara vez afecta al funcionamiento de la rodilla."
+          ],
+          "picture": "Una rodilla en su día de descanso, dejando que la placa de crecimiento se calme.",
+          "memoryAid": {
+            "title": "Reposo, hielo, estirar",
+            "text": "Afloja en la actividad, ponle hielo y estira con un fisio."
+          },
+          "onTheCouch": "Pregunta a la familia o a tu joven cliente qué actividades duelen y acordad un plan de reposo con el fisio.",
+          "simpler": "Evita la actividad que duele, usa hielo y analgésicos y estira con fisioterapia. Deriva a cualquier cliente joven para una revisión adecuada antes de tratar la rodilla."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m31-q2-1",
+          "prompt": "¿Dónde está el bulto en la enfermedad de Osgood-Schlatter?",
+          "options": [
+            "Detrás de la rodilla",
+            "En la parte delantera de la tibia, debajo de la rótula",
+            "En el empeine",
+            "Dentro de la cadera"
+          ],
+          "explanation": "El bulto sensible está en la parte delantera de la espinilla, justo debajo de la rótula."
+        },
+        {
+          "id": "m31-q2-2",
+          "prompt": "¿Cuándo es más probable que aparezca la enfermedad de Osgood-Schlatter?",
+          "options": [
+            "En la vejez",
+            "Durante un estirón en la adolescencia",
+            "Después de los 60",
+            "Solo en invierno"
+          ],
+          "explanation": "A menudo aparece durante un crecimiento rápido, como la pubertad, y es frecuente en adolescentes."
+        },
+        {
+          "id": "m31-q2-3",
+          "prompt": "¿Qué tratamiento se usa en la enfermedad de Osgood-Schlatter?",
+          "options": [
+            "Cirugía de rodilla inmediata",
+            "Evitar la actividad que duele, hielo, analgésicos y fisioterapia",
+            "Sentadillas pesadas a diario",
+            "Ignorarlo hasta que se vaya"
+          ],
+          "explanation": "El tratamiento es sin cirugía: reposo de la actividad que lo agrava, analgésicos, hielo y fisioterapia."
+        },
+        {
+          "id": "m31-q2-4",
+          "prompt": "¿Qué suele pasar cuando el niño o la niña termina de crecer?",
+          "options": [
+            "Empeora",
+            "Desaparece, aunque puede quedar un bulto",
+            "Necesita cirugía",
+            "Se extiende a la cadera"
+          ],
+          "explanation": "La enfermedad se resuelve sola y suele desaparecer tras el crecimiento. A menudo queda un bulto sin dolor."
+        }
+      ]
+    }
+  ]
+}

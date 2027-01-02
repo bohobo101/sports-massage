@@ -1,0 +1,176 @@
+{
+  "lessons": [
+    {
+      "id": "m31-l1-de-quervain",
+      "title": "Tendovaginitis de Quervain: die Daumenseite des Handgelenks",
+      "sections": [
+        {
+          "id": "m31-l1-what",
+          "heading": "Was es ist und wer es bekommt",
+          "paragraphs": [
+            "Die Tendovaginitis de Quervain ist ein Problem der Sehnen auf der Daumenseite des Handgelenks. Hauptbeschwerde ist ein Schmerz dort, der beim Greifen, beim Pinzettengriff und beim Drehen stärker wird. Es kann eine Schwellung geben und ein Knirschen oder Schnappen, wenn sich der Daumen bewegt.",
+            "Am häufigsten sind Menschen zwischen 30 und 50 betroffen, Frauen etwa zehnmal häufiger. Die Ursache ist oft unbekannt."
+          ],
+          "picture": "Zwei Sehnen, die auf der Daumenseite durch einen engen Tunnel laufen und jedes Mal reiben, wenn du eine Tasse greifst.",
+          "memoryAid": {
+            "title": "Greifen, kneifen, drehen",
+            "text": "Die drei Bewegungen, die es auslösen."
+          },
+          "onTheCouch": "Frage die Klientin nach Greifen und Kneifen im Alltag, etwa beim Tippen, beim Heben oder beim Hochheben eines Kindes, und notiere jede Schwellung auf der Daumenseite des Handgelenks.",
+          "simpler": "De Quervain ist ein Schmerz auf der Daumenseite des Handgelenks. Er wird beim Greifen, Kneifen oder Drehen stärker. Am häufigsten trifft es Frauen zwischen 30 und 50."
+        },
+        {
+          "id": "m31-l1-treatment",
+          "heading": "Behandlung und was zu tun ist",
+          "paragraphs": [
+            "Der erste Schritt ist meist Ruhe mit einer Schiene, die etwa 10 bis 14 Tage getragen wird. Danach beginnen sanfte Übungen für das Handgelenk. Schmerzmittel können helfen, und Physiotherapie kann Schmerzen lindern und Kraft aufbauen. Manchmal wird eine Kortisonspritze gegeben. Laut dem Merkblatt hilft sie 50 bis 70 Prozent der Betroffenen und braucht drei bis vier Wochen, um zu wirken.",
+            "Meist wird es von selbst besser, auch wenn das mehrere Wochen oder Monate dauern kann. Eine Operation wird nur in manchen Fällen angeboten, meist ambulant."
+          ],
+          "picture": "Ein verstauchtes Handgelenk, das Zeit bekommt, wie ein Bluterguss mit langsamem Heilungsplan.",
+          "memoryAid": {
+            "title": "Ruhe, Schiene, dann bewegen",
+            "text": "Erst Ruhe und Schiene, dann sanfte Übungen."
+          },
+          "onTheCouch": "Arbeite ohne Rat der Hausarztpraxis oder Physiotherapie nicht an der schmerzhaften Stelle. Verweise die Klientin weiter, wenn es sich nicht beruhigt.",
+          "simpler": "Schone das Handgelenk und trage ein paar Wochen eine Schiene, dann mache sanfte Übungen. Oft beruhigt es sich ohne Operation. Verweise die Klientin weiter, wenn es nicht besser wird."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m31-q1-1",
+          "prompt": "Wo sitzt der Schmerz bei der Tendovaginitis de Quervain?",
+          "options": [
+            "Auf der Kleinfingerseite des Handgelenks",
+            "Auf der Daumenseite des Handgelenks",
+            "In der Kniekehle",
+            "Oben auf der Schulter"
+          ],
+          "answer": 1,
+          "explanation": "Das Problem liegt in den Sehnen auf der Daumenseite des Handgelenks."
+        },
+        {
+          "id": "m31-q1-2",
+          "prompt": "Welche Tätigkeit verschlimmert De Quervain meist?",
+          "options": [
+            "Mit der Hand auf dem Tisch ruhen",
+            "Greifen, Kneifen und Drehen",
+            "Treppensteigen",
+            "Auf dem Rücken schlafen"
+          ],
+          "answer": 1,
+          "explanation": "Greifen, Kneifen und Drehen verstärken den Schmerz."
+        },
+        {
+          "id": "m31-q1-3",
+          "prompt": "Wer bekommt am ehesten De Quervain?",
+          "options": [
+            "Kinder unter 10",
+            "Frauen zwischen 30 und 50",
+            "Männer über 80",
+            "Nur männliche Jugendliche"
+          ],
+          "answer": 1,
+          "explanation": "Am häufigsten sind Menschen zwischen 30 und 50 betroffen, Frauen etwa zehnmal häufiger."
+        },
+        {
+          "id": "m31-q1-4",
+          "prompt": "Was ist meist der erste Behandlungsschritt?",
+          "options": [
+            "Sofort operieren",
+            "Ruhe, oft mit einer Schiene für 10 bis 14 Tage",
+            "Schwere Gewichte",
+            "Tiefe Friktion auf der Sehne"
+          ],
+          "answer": 1,
+          "explanation": "Ruhe und eine Schiene für etwa 10 bis 14 Tage sind die erste Behandlung. Danach folgen Übungen."
+        }
+      ]
+    },
+    {
+      "id": "m31-l2-osgood",
+      "title": "Morbus Osgood-Schlatter: die Beule unter der Kniescheibe",
+      "sections": [
+        {
+          "id": "m31-l2-what",
+          "heading": "Was es ist",
+          "paragraphs": [
+            "Der Morbus Osgood-Schlatter verursacht Schmerzen und eine druckempfindliche Beule vorn am Schienbein, direkt unter der Kniescheibe. Er ist häufig bei Jugendlichen, die viel laufen und springen, etwa beim Fußball, Rugby oder Turnen, und tritt oft während eines Wachstumsschubs auf.",
+            "Der Schmerz entsteht, weil die Sehne der Oberschenkelmuskeln an einem wachsenden Knochenbereich zieht. Meist ist nur ein Knie betroffen, und es verschwindet, wenn das Wachstum abgeschlossen ist."
+          ],
+          "picture": "Eine Wachstumsfuge unter einem Tau beim Tauziehen: Im Wachstum wird kräftig daran gezogen, dann beruhigt es sich, wenn das Wachstum endet.",
+          "memoryAid": {
+            "title": "Wachsen, laufen, Beule",
+            "text": "Wachstumsschub plus Laufen und Springen ergibt eine Beule unter dem Knie."
+          },
+          "onTheCouch": "Bei jungen Klientinnen mit Knieschmerzen unter der Kniescheibe: Prüfe Wachstumsphase und Trainingsbelastung und verweise zur Diagnose weiter, bevor du tief an der Stelle arbeitest.",
+          "simpler": "Morbus Osgood-Schlatter macht Schmerzen und eine druckempfindliche Beule direkt unter der Kniescheibe bei jungen Menschen, die im Wachstum viel laufen und springen. Es verschwindet, wenn sie ausgewachsen sind."
+        },
+        {
+          "id": "m31-l2-care",
+          "heading": "Versorgung und wann weiterverweisen",
+          "paragraphs": [
+            "Laut dem Merkblatt wird nicht operiert. Zur Behandlung gehören, schmerzauslösende Tätigkeiten zu meiden, entzündungshemmende und einfache Schmerzmittel, Eis und Physiotherapie mit Dehnen. In manchen Fällen werden zur Ruhigstellung Gehstützen oder ein Gehgips eingesetzt.",
+            "Oft bleibt eine Beule, nachdem sich die Erkrankung beruhigt hat, und sie beeinträchtigt die Kniefunktion selten."
+          ],
+          "picture": "Ein Knie am Ruhetag, das der Wachstumsfuge Zeit gibt, sich zu beruhigen.",
+          "memoryAid": {
+            "title": "Ruhe, Eis, dehnen",
+            "text": "Die Tätigkeit drosseln, kühlen, mit einer Physiotherapeutin oder einem Physiotherapeuten dehnen."
+          },
+          "onTheCouch": "Frage die Eltern oder die junge Klientin, welche Tätigkeiten wehtun, und vereinbare mit der Physiotherapie einen Ruheplan.",
+          "simpler": "Meide die schmerzende Tätigkeit, nutze Eis und Schmerzmittel und dehne mit Physiotherapie. Verweise junge Klientinnen zur richtigen Abklärung weiter, bevor du das Knie behandelst."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m31-q2-1",
+          "prompt": "Wo sitzt die Beule beim Morbus Osgood-Schlatter?",
+          "options": [
+            "In der Kniekehle",
+            "Vorn am Schienbein, unter der Kniescheibe",
+            "Oben auf dem Fuß",
+            "Im Inneren der Hüfte"
+          ],
+          "answer": 1,
+          "explanation": "Die druckempfindliche Beule sitzt vorn am Schienbein, direkt unter der Kniescheibe."
+        },
+        {
+          "id": "m31-q2-2",
+          "prompt": "Wann tritt Morbus Osgood-Schlatter am ehesten auf?",
+          "options": [
+            "Im hohen Alter",
+            "Während eines Wachstumsschubs in der Jugend",
+            "Nach dem 60. Lebensjahr",
+            "Nur im Winter"
+          ],
+          "answer": 1,
+          "explanation": "Er tritt oft bei raschem Wachstum wie in der Pubertät auf und ist bei Jugendlichen häufig."
+        },
+        {
+          "id": "m31-q2-3",
+          "prompt": "Welche Behandlung wird bei Morbus Osgood-Schlatter eingesetzt?",
+          "options": [
+            "Sofortige Knieoperation",
+            "Die schmerzende Tätigkeit meiden, Eis, Schmerzmittel und Physiotherapie",
+            "Täglich schwere Kniebeugen",
+            "Ignorieren, bis es weg ist"
+          ],
+          "answer": 1,
+          "explanation": "Behandelt wird ohne Operation: auslösende Tätigkeiten einschränken, Schmerzmittel, Eis und Physiotherapie."
+        },
+        {
+          "id": "m31-q2-4",
+          "prompt": "Was passiert meist, wenn das Kind ausgewachsen ist?",
+          "options": [
+            "Es wird schlimmer",
+            "Es verschwindet, wobei eine Beule bleiben kann",
+            "Es muss operiert werden",
+            "Es breitet sich auf die Hüfte aus"
+          ],
+          "answer": 1,
+          "explanation": "Die Erkrankung heilt von selbst aus und verschwindet meist nach dem Wachstum. Oft bleibt eine schmerzlose Beule."
+        }
+      ]
+    }
+  ]
+}

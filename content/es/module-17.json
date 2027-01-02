@@ -1,0 +1,247 @@
+{
+  "lessons": [
+    {
+      "id": "m17-l1-strains",
+      "title": "Distensiones musculares",
+      "sections": [
+        {
+          "id": "m17-l1-strain-or-sprain",
+          "heading": "¿Distensión o esguince?",
+          "paragraphs": [
+            "Estas dos palabras se mezclan constantemente. Una **distensión** es un músculo estirado en exceso o roto (un «tirón muscular»). Un **esguince** es un **ligamento** roto o torcido, el tejido que mantiene unida una articulación.",
+            "El NHS (el servicio de salud británico) dice que las distensiones son más frecuentes en los pies, las piernas y la espalda. Los esguinces son más frecuentes en las muñecas, los tobillos, los pulgares y las rodillas.",
+            "Ambos pueden causar dolor, sensibilidad al tacto, debilidad, hinchazón o moratones, dificultad para usar la zona y espasmos o calambres musculares. Como los síntomas se parecen tanto, dónde duele y cómo ocurrió son tus mejores pistas."
+          ],
+          "picture": "Una cuerda de tira y afloja (distensión: los músculos tiran) junto a una bisagra de puerta torcida (esguince: la articulación se retuerce).",
+          "memoryAid": {"title": "T de Tirón, G de Giro", "text": "disTensión lleva T de Tirón: el músculo se estiró demasiado. esGuince lleva G de Giro: la articulación se retorció y su ligamento se rompió. La distensión es del músculo, el esguince es de la articulación."},
+          "onTheCouch": "En la consulta inicial, pregunta «¿Qué estabas haciendo cuando pasó?». Un esprint repentino apunta a una distensión muscular. Un tobillo doblado o una rodilla torcida apuntan a un esguince de ligamento.",
+          "simpler": "Una distensión es un músculo que ha sufrido un tirón o se ha roto. Un esguince es un ligamento torcido o roto en una articulación. Los síntomas se parecen, así que pregunta dónde duele y cómo ocurrió."
+        },
+        {
+          "id": "m17-l1-grades",
+          "heading": "Grados de distensión y los famosos isquiotibiales",
+          "paragraphs": [
+            "Las distensiones suelen clasificarse del 1 al 3. Grado 1: solo se dañan unas pocas fibras y la fuerza casi nunca se ve afectada. Grado 2: rotura parcial. Grado 3: rotura completa, a veces con un bulto de músculo por encima de un hueco donde está la rotura.",
+            "Sistemas más nuevos, como la **British Athletics Muscle Injury Classification**, usan resonancias magnéticas para graduar con más precisión. La escala sencilla del 1 al 3 sigue siendo la que la mayoría de los clientes habrá oído.",
+            "Los isquiotibiales son un ejemplo clásico. En los velocistas, la cabeza larga del **bíceps femoral** es la que más se lesiona. Las distensiones suelen ocurrir cuando un músculo se sobrecarga mientras se alarga (una **contracción excéntrica**, del Módulo 4)."
+          ],
+          "picture": "Una cuerda con tres niveles de daño. Grado 1: unos pocos hilos deshilachados. Grado 2: media cuerda rota. Grado 3: partida limpiamente en dos, con los extremos amontonados.",
+          "memoryAid": {"title": "Deshilachada, a medias, partida", "text": "Grado 1, unos hilos deshilachados. Grado 2, rota a medias. Grado 3, partida del todo. Cuanto mayor el número, mayor la rotura."},
+          "onTheCouch": "Un dolor agudo y repentino en la parte de atrás del muslo al esprintar es una distensión de isquiotibiales clásica. Si notas un hueco o un bulto amontonado, o la persona no puede caminar con normalidad, puede ser un grado 3: no trates, deriva.",
+          "simpler": "El grado 1 son unas pocas fibras dañadas, el grado 2 una rotura parcial y el grado 3 una rotura completa. La cabeza larga del bíceps femoral es el isquiotibial que los velocistas se lesionan más a menudo."
+        }
+      ],
+      "questions": [
+        {"id": "m17-q1-1", "prompt": "¿Qué tejido se lesiona en una distensión?", "options": ["Ligamento", "Músculo", "Hueso", "Cartílago"], "explanation": "Músculo: disTensión lleva T de Tirón, el músculo que ha sufrido el tirón. El ligamento es la opción tentadora, pero eso es un esguince. Las lesiones de hueso son fracturas, y «distensión» no se refiere al cartílago."},
+        {"id": "m17-q1-2", "prompt": "¿Qué es una distensión de grado 3?", "options": ["Unas pocas fibras dañadas", "Una rotura parcial", "Una rotura completa", "Dolor muscular al día siguiente del ejercicio"], "explanation": "Una rotura completa: partida del todo. Unas pocas fibras es el grado 1 y una rotura parcial es el grado 2. El dolor del día siguiente son las agujetas (DOMS), que veremos en la Lección 17.4."},
+        {"id": "m17-q1-3", "prompt": "En los velocistas, ¿qué isquiotibial se distiende con más frecuencia?", "options": ["Semitendinoso", "Semimembranoso", "Cabeza larga del bíceps femoral", "Glúteo mayor"], "explanation": "La cabeza larga del bíceps femoral. El semitendinoso y el semimembranoso son los otros dos isquiotibiales, por eso tientan, pero se lesionan menos al esprintar. El glúteo mayor no es un isquiotibial."},
+        {"id": "m17-q1-4", "prompt": "Tu cliente sintió un dolor repentino en la parte de atrás del muslo al esprintar y notas un hueco en el músculo. ¿Qué debes hacer?", "options": ["Masaje profundo para deshacer la rotura", "Estirarlo con fuerza", "No tratar; derivar, porque puede ser una rotura completa", "Decirle que son solo agujetas"], "explanation": "Un hueco sugiere una rotura de grado 3, que necesita valoración médica. El masaje profundo y los estiramientos fuertes podrían empeorar una rotura reciente. Las agujetas aparecen poco a poco después del ejercicio, no como un dolor agudo y repentino."}
+      ]
+    },
+    {
+      "id": "m17-l2-sprains",
+      "title": "Esguinces de ligamento y el tobillo doblado",
+      "sections": [
+        {
+          "id": "m17-l2-grades",
+          "heading": "Grados de esguince",
+          "paragraphs": [
+            "Los esguinces también se gradúan del 1 al 3, y la pregunta clave es si la articulación se mantiene estable.",
+            "Grado 1: el ligamento está estirado con solo roturas diminutas, y la articulación es estable. Grado 2: rotura parcial, con más hinchazón y sensibilidad, y poca o leve inestabilidad. Grado 3: rotura completa, y la articulación suele ser inestable.",
+            "Las fuentes describen los grados de forma algo distinta, así que tómalos como una guía aproximada. Un médico o un fisioterapeuta confirma el grado, a veces con una prueba de imagen."
+          ],
+          "picture": "La puerta de un jardín sujeta por una correa. Grado 1: la correa está algo estirada, pero la puerta aún cierra. Grado 2: la correa está medio rota y la puerta cede un poco. Grado 3: la correa se ha partido y la puerta se balancea suelta.",
+          "memoryAid": {"title": "¿La puerta aún cierra?", "text": "Los grados de esguince van de la puerta. 1: cierra bien. 2: cede un poco. 3: se balancea suelta. Estable, algo floja, inestable."},
+          "onTheCouch": "Si tu cliente dice que una articulación «le falla» o la nota suelta desde una lesión, puede que el ligamento no la esté sujetando. Necesita la valoración de un fisioterapeuta o un médico antes de que trabajes en ella.",
+          "simpler": "Esguince de grado 1: ligamento estirado, articulación estable. Grado 2: roto en parte, algo inestable. Grado 3: roto del todo, articulación inestable."
+        },
+        {
+          "id": "m17-l2-ankle",
+          "heading": "El tobillo doblado",
+          "paragraphs": [
+            "El esguince más común que verás es el **esguince lateral de tobillo**: el pie se vuelca sobre su borde exterior.",
+            "Ocurre cuando el pie se invierte con fuerza (planta girada hacia dentro) mientras está **en flexión plantar** (apuntando hacia abajo), por ejemplo al caer sobre el pie de otra persona.",
+            "El **ligamento peroneoastragalino anterior** (**LPAA**) es el ligamento del tobillo que más se lesiona y el más débil de los ligamentos laterales. Normalmente cede primero, luego el **ligamento calcaneoperoneo** (CFL, por sus siglas en inglés) y después el **ligamento peroneoastragalino posterior**."
+          ],
+          "picture": "Alguien que juega al fútbol cae sobre el pie en punta, que se vuelca sobre el borde exterior. Una cuerdecita llamada LPAA, delante del hueso del tobillo, salta la primera y grita «¡Siempre me toca a mí!»",
+          "memoryAid": {"title": "LPAA: La Primera que Acaba Averiada", "text": "En un tobillo doblado, el LPAA casi siempre cede primero, y es el ligamento del tobillo que más se lesiona. Si la torcedura es peor, el daño avanza hacia atrás: peroneoastragalino anterior, luego calcaneoperoneo y después peroneoastragalino posterior."},
+          "onTheCouch": "En un tobillo doblado, palpa con suavidad justo delante y debajo del maléolo lateral (el bulto óseo de fuera) para ver dónde le duele. Si es reciente y está caliente e hinchado, sigue PEACE del Módulo 16. El NHS dice que hay que pedir ayuda si la persona no puede apoyar nada de peso en él.",
+          "simpler": "Un tobillo se dobla cuando un pie en punta gira hacia dentro. El LPAA, en la parte delantera del hueso externo del tobillo, es el primero que se lesiona y el que más."
+        }
+      ],
+      "questions": [
+        {"id": "m17-q2-1", "prompt": "¿Qué distingue sobre todo un esguince de grado 3 de uno de grado 1?", "options": ["El color del moratón", "El ligamento está roto del todo y la articulación es inestable", "Afecta a un músculo", "Solo ocurre en la muñeca"], "explanation": "Grado 3: la puerta se balancea suelta porque la correa se ha partido. El color del moratón no determina el grado. Una lesión muscular sería una distensión, y los esguinces de grado 3 pueden darse en muchas articulaciones, no solo en la muñeca."},
+        {"id": "m17-q2-2", "prompt": "¿Qué posición del pie suele causar un esguince lateral de tobillo?", "options": ["Eversión y dorsiflexión", "Inversión y flexión plantar", "Eversión y flexión plantar", "Inversión y dorsiflexión"], "explanation": "Inversión (planta hacia dentro) con flexión plantar (dedos apuntando): caer sobre un pie en punta que se vuelca sobre su borde exterior. Las opciones con eversión giran la planta hacia fuera, al revés, y en las de dorsiflexión los dedos van levantados y no en punta."},
+        {"id": "m17-q2-3", "prompt": "¿Qué ligamento del tobillo se lesiona con más frecuencia?", "options": ["Ligamento calcaneoperoneo", "Ligamento peroneoastragalino posterior", "Ligamento peroneoastragalino anterior", "Ligamento deltoideo"], "explanation": "El LPAA: La Primera que Acaba Averiada. El calcaneoperoneo tienta porque suele ser el siguiente, y el peroneoastragalino posterior va el último. El ligamento deltoideo está en la cara interna del tobillo."},
+        {"id": "m17-q2-4", "prompt": "Tu cliente se dobló el tobillo hace 2 horas y no puede apoyar nada de peso. ¿Qué es lo más adecuado?", "options": ["Trabajo profundo sobre el LPAA", "Aconsejarle que se lo revisen, como indica la guía del NHS", "Decirle que salga a correr para que se le pase", "Estirar el tobillo en inversión"], "explanation": "No poder cargar peso es una de las razones que da el NHS para pedir ayuda. El trabajo profundo y estirar en inversión forzarían una lesión reciente, y salir a correr ignora una señal de aviso."}
+      ]
+    },
+    {
+      "id": "m17-l3-tendinopathy",
+      "title": "Tendinopatía",
+      "sections": [
+        {
+          "id": "m17-l3-name",
+          "heading": "Por qué decimos tendinopatía y no tendinitis",
+          "paragraphs": [
+            "**Tendinopatía** significa un tendón dolorido que funciona mal. Oirás a menudo «**tendinitis**», pero «-itis» significa inflamación.",
+            "Cuando los investigadores observaron al microscopio los problemas de tendón por sobreuso, rara vez encontraron las células inflamatorias clásicas. Sobre todo encontraron tejido que se había deteriorado y no conseguía curarse. Así que «tendinopatía» pasó a ser el término general preferido.",
+            "Las zonas habituales son el **tendón de Aquiles**, el **tendón rotuliano** (debajo de la rótula), el **manguito de los rotadores** y los tendones extensores del antebrazo en la parte externa del codo (**codo de tenista**)."
+          ],
+          "picture": "Una doctora mira por el microscopio un Aquiles dolorido, buscando un fuego (inflamación), y encuentra en cambio una cuerda deshilachada y desordenada.",
+          "memoryAid": {"title": "Sin fuego, solo hilos sueltos", "text": "«-itis» significa fuego. Los tendones por sobreuso suelen mostrar deshilachado, no fuego, así que llámalo tendin-o-patía: un tendón que está malito, no uno que arde."},
+          "onTheCouch": "Alguien que corre con el Aquiles dolorido, alguien que salta con dolor justo debajo de la rótula o alguien que pinta con dolor en la parte externa del codo son historias típicas de tendinopatía. Pregunta si su entrenamiento o su carga de trabajo ha cambiado hace poco.",
+          "simpler": "Los problemas de tendón por sobreuso normalmente no están inflamados, así que «tendinopatía» es mejor palabra. Las zonas habituales son el Aquiles, el tendón rotuliano, el manguito de los rotadores y la parte externa del codo."
+        },
+        {
+          "id": "m17-l3-continuum",
+          "heading": "El continuo: la carga es el regulador",
+          "paragraphs": [
+            "Jill Cook y Craig Purdam describieron los problemas de tendón como un continuo con tres fases: **tendinopatía reactiva**, **deterioro del tendón** y **tendinopatía degenerativa**.",
+            "La carga (cuánto y con qué frecuencia se trabaja el tendón) es lo que más mueve un tendón a lo largo del continuo. Añadir demasiada carga demasiado rápido lo empuja hacia delante. Reducir la carga, sobre todo al principio, puede permitir que retroceda.",
+            "Más tarde, los autores añadieron que un mismo tendón puede tener zonas en distintas fases a la vez («reactiva sobre degenerativa»). La investigación aún está probando lo útil que es el modelo en la consulta, así que trátalo como un mapa útil, no como una regla."
+          ],
+          "picture": "Un puente de cuerda. Demasiada gente a la vez y las cuerdas empiezan a resentirse (reactiva). Si sigues sobrecargándolo, empiezan a deshilacharse (deterioro). Si lo dejas mucho tiempo, hay trozos que se pudren (degenerativa). Menos gente al principio deja que las cuerdas se recuperen.",
+          "memoryAid": {"title": "Reacciona, se deshilacha, se degrada", "text": "Reactiva, deterioro, degenerativa: reacciona, se deshilacha, se degrada. La carga es el regulador que mueve el tendón, y bajarla pronto puede hacer que retroceda."},
+          "onTheCouch": "El masaje no sustituye a la gestión de la carga. Anima a tus clientes a seguir el programa de carga que les dio su fisioterapeuta, y sugiere que lo visiten si un tendón sigue resintiéndose después de entrenar.",
+          "simpler": "Los problemas de tendón pasan por tres fases: reactiva, deterioro y degenerativa. La carga es lo que más mueve un tendón hacia delante o hacia atrás."
+        }
+      ],
+      "questions": [
+        {"id": "m17-q3-1", "prompt": "¿Por qué se prefiere «tendinopatía» a «tendinitis» para los problemas de tendón por sobreuso?", "options": ["Es más corta", "Rara vez se encuentran células inflamatorias clásicas en estos tendones", "Tendinitis solo se refiere al Aquiles", "Significan exactamente lo mismo"], "explanation": "Sin fuego, solo hilos sueltos: al microscopio, los tendones por sobreuso rara vez muestran la inflamación clásica. No es más corta, «tendinitis» no se limita al Aquiles, y justamente no significan lo mismo."},
+        {"id": "m17-q3-2", "prompt": "¿Cuáles son las tres fases del continuo del tendón, en orden?", "options": ["Degenerativa, reactiva, deterioro", "Reactiva, deterioro, degenerativa", "Sangrado, inflamación, remodelación", "Deterioro, reactiva, degenerativa"], "explanation": "Reacciona, se deshilacha, se degrada: reactiva, deterioro, degenerativa. Dos opciones cambian el orden. Sangrado, inflamación y remodelación son fases de curación del Módulo 16, así que es una confusión tentadora."},
+        {"id": "m17-q3-3", "prompt": "Según el modelo del continuo, ¿qué es lo que más mueve un tendón entre las fases?", "options": ["El masaje", "La carga", "Solo la edad", "La alimentación"], "explanation": "La carga es el regulador. El masaje puede aliviar los síntomas, pero no es lo que nombra el modelo. La edad y la alimentación pueden influir, pero el modelo pone la carga en el centro."},
+        {"id": "m17-q3-4", "prompt": "Un dolor justo debajo de la rótula en alguien que juega al voleibol implica probablemente ¿qué tendón?", "options": ["Tendón de Aquiles", "Tendón rotuliano", "Tendón del supraespinoso", "Tendón del bíceps femoral"], "explanation": "El tendón rotuliano pasa justo por debajo de la rótula, y saltar lo carga mucho. El Aquiles está detrás del tobillo, el supraespinoso en el hombro y el bíceps femoral detrás de la rodilla."}
+      ]
+    },
+    {
+      "id": "m17-l4-doms",
+      "title": "Dolor muscular después del ejercicio (agujetas o DOMS)",
+      "sections": [
+        {
+          "id": "m17-l4-what",
+          "heading": "Qué son las agujetas",
+          "paragraphs": [
+            "**DOMS** son las siglas en inglés de **delayed onset muscle soreness**, dolor muscular de aparición tardía, las agujetas: los músculos rígidos y doloridos que notas uno o dos días después de un ejercicio intenso o al que no estás acostumbrado.",
+            "Suele ir aumentando durante el primer día, alcanza su pico entre las 24 y las 72 horas y desaparece en aproximadamente una semana.",
+            "El trabajo **excéntrico** (músculos que se alargan bajo carga, como caminar o correr cuesta abajo o bajar un peso grande) es el que más agujetas causa. El trabajo **isométrico** causa menos, y el **concéntrico** poco o nada."
+          ],
+          "picture": "Alguien baja a grandes zancadas una colina el domingo, tan feliz, y el martes baja las escaleras de espaldas, gimiendo y agarrado a la barandilla.",
+          "memoryAid": {"title": "Agujetas: Demora y Descenso", "text": "Dos D. Demora: el dolor es peor entre el día 1 y el 3, no durante la sesión. Descenso: correr cuesta abajo y otros trabajos excéntricos (músculos que se alargan bajo carga) son los que más causan."},
+          "onTheCouch": "Pregunta por el ejercicio reciente. Músculos doloridos y sensibles uno o dos días después de una sesión nueva o más dura, que van mejorando día a día, suenan a agujetas. Un dolor agudo y repentino durante el ejercicio suena, en cambio, a distensión.",
+          "simpler": "Las agujetas son el dolor que notas uno o dos días después de un ejercicio duro o nuevo. Alcanzan su pico entre el día 1 y el 3 y se van en una semana. El trabajo excéntrico, como correr cuesta abajo, es el que más las causa."
+        },
+        {
+          "id": "m17-l4-cause",
+          "heading": "No es el ácido láctico, y dónde encaja el masaje",
+          "paragraphs": [
+            "Un mito popular dice que las agujetas se deben al **ácido láctico**. Pero el **lactato** vuelve a niveles normales mucho antes de que el dolor alcance su pico, así que no puede ser la causa.",
+            "La principal explicación es un daño diminuto en las fibras musculares, seguido de una respuesta inflamatoria. El mecanismo exacto todavía no se comprende del todo.",
+            "Una revisión de 2017 de Guo y colaboradores reunió ensayos con 504 personas. El masaje tras un ejercicio intenso se asoció con menos dolor a las 24, 48 y 72 horas, y con mejor fuerza muscular. Los autores dicen que el masaje «podría ser eficaz», así que es un resultado prometedor más que una garantía."
+          ],
+          "picture": "Un personaje llamado ácido láctico con coartada: «¡Me fui de la fiesta horas antes de que empezara el lío!» Los verdaderos culpables son un montón de roturas diminutas en las fibras musculares.",
+          "memoryAid": {"title": "El lactato tiene coartada", "text": "El lactato vuelve a la normalidad mucho antes del pico de las agujetas. Se fue pronto de la escena, así que no puede ser el culpable. Busca mejor las roturas diminutas."},
+          "onTheCouch": "El masaje después de una competición y de recuperación es uno de los trabajos más habituales del masaje deportivo. Hay algunas pruebas a favor del masaje para las agujetas, pero mantén una presión cómoda en los músculos doloridos y di con sinceridad que ayuda, no que cura.",
+          "simpler": "Las agujetas no se deben al ácido láctico, que desaparece mucho antes del pico de dolor. La causa probable es un daño muscular diminuto. La investigación sugiere que el masaje puede reducirlas."
+        }
+      ],
+      "questions": [
+        {"id": "m17-q4-1", "prompt": "¿Cuándo suelen alcanzar su pico las agujetas?", "options": ["Durante el ejercicio", "En menos de una hora", "Entre las 24 y las 72 horas", "Después de 2 semanas"], "explanation": "Entre las 24 y las 72 horas: van con Demora. El dolor durante el ejercicio o en la primera hora apunta a otra cosa, como una distensión. A las 2 semanas las agujetas deberían haber desaparecido hace tiempo."},
+        {"id": "m17-q4-2", "prompt": "¿Qué tipo de ejercicio causa más agujetas?", "options": ["Concéntrico", "Excéntrico", "Isométrico", "Solo estiramientos"], "explanation": "Excéntrico: recuerda las dos D, Demora y Descenso. El isométrico causa menos y el concéntrico muy poco. Los estiramientos suaves por sí solos no se consideran una causa importante."},
+        {"id": "m17-q4-3", "prompt": "¿Por qué el ácido láctico no puede ser la causa de las agujetas?", "options": ["Solo se produce en el corazón", "Los niveles de lactato vuelven a la normalidad mucho antes del pico de dolor", "El cuerpo nunca produce lactato", "Solo se acumula en los huesos"], "explanation": "El lactato tiene coartada: vuelve a la normalidad mucho antes del pico de las agujetas. Los músculos que trabajan sí producen lactato, así que las otras opciones son sencillamente falsas."},
+        {"id": "m17-q4-4", "prompt": "¿Qué encontró la revisión de 2017 de Guo y colaboradores sobre el masaje y las agujetas?", "options": ["El masaje empeoraba el dolor", "El masaje se asoció con menos dolor entre las 24 y las 72 horas", "El masaje no tenía ningún efecto", "El masaje curaba las agujetas al instante"], "explanation": "Menos dolor a las 24, 48 y 72 horas, además de mejor fuerza. No encontró que el masaje empeorara las cosas ni que no hiciera nada, y «curar al instante» exagera un hallazgo de «podría ser eficaz»."}
+      ]
+    },
+    {
+      "id": "m17-l5-shin-heel",
+      "title": "Dolor de espinilla, hueso y talón",
+      "sections": [
+        {
+          "id": "m17-l5-shin",
+          "heading": "¿Periostitis tibial o fractura por estrés?",
+          "paragraphs": [
+            "La **periostitis tibial** es dolor y sensibilidad a lo largo de la espinilla, normalmente causado por el ejercicio. Su nombre médico es **síndrome de estrés tibial medial (MTSS)**, porque el dolor se sitúa a lo largo del borde interno (medial) de la parte baja de la tibia.",
+            "Es más probable cuando alguien empieza a hacer ejercicio tras un parón, corre o salta sobre superficies duras o tiene mala técnica de carrera. No es grave y suele mejorar en unas semanas.",
+            "Una **fractura por estrés** es una grieta diminuta en un hueso por un esfuerzo repetido. La tibia y los metatarsianos del pie son zonas habituales. Physiopedia describe el MTSS como una fase temprana del mismo camino hacia una fractura por estrés de la tibia.",
+            "La pista es lo extendido que está el dolor. La periostitis tibial duele a lo largo de una franja larga de hueso, de más de 5 cm. Una fractura por estrés duele en un punto pequeño, y apretar ese punto duele. Su dolor empeora al correr o saltar y se alivia con el reposo. Las fracturas por estrés no siempre se ven en una radiografía."
+          ],
+          "picture": "Periostitis tibial: una franja larga y dolorida pintada con rodillo por la cara interna de la espinilla. Fractura por estrés: un punto rojo y enfadado hecho con rotulador.",
+          "memoryAid": {"title": "¿Franja o punto?", "text": "La periostitis tibial es una franja, la fractura por estrés es un punto. Si la persona puede señalar el dolor con la punta de un dedo, piensa en el hueso y deriva."},
+          "onTheCouch": "Alguien que corre dice que le duele la espinilla. Pídele que te lo muestre. Si recorre con la mano un tramo largo de la cara interna, encaja con la periostitis tibial. Si señala un punto sensible concreto en el hueso, para y envíale a su médico de cabecera.",
+          "simpler": "Periostitis tibial: dolor a lo largo de un tramo largo de la cara interna de la espinilla, por correr demasiado. Fractura por estrés: una grieta diminuta, así que el dolor está en un punto que duele al apretar. Dolor en un punto significa derivar."
+        },
+        {
+          "id": "m17-l5-heel",
+          "heading": "Dolor plantar del talón",
+          "paragraphs": [
+            "La **fascia plantar** es la banda resistente bajo el pie que une el hueso del talón con los dedos. Forzarla provoca **fascitis plantar**: dolor en la planta del pie, alrededor del talón y el arco.",
+            "El dolor suele ser peor en los primeros pasos después de dormir o descansar, y se alivia al moverte. Estirar la planta también duele, por ejemplo al levantar los dedos o subir escaleras.",
+            "Es más probable en personas de unos 40 a 60 años, en quienes acaban de empezar a hacer ejercicio sobre superficies duras y en quienes tienen los gemelos tensos. Estar mucho de pie, el calzado poco acolchado y el sobrepeso aumentan el riesgo.",
+            "El NHS dice que hay que ver al médico de cabecera si no ha mejorado tras 2 semanas de autocuidado, si es intenso o vuelve una y otra vez, si el pie hormiguea o se duerme, o si una persona con diabetes tiene dolor en el pie."
+          ],
+          "picture": "La cuerda de un arco tensada bajo el pie, del talón a los dedos. A primera hora de la mañana está rígida y vibra con dolor, y luego se suelta al caminar.",
+          "memoryAid": {"title": "Los primeros pasos duelen más", "text": "El dolor plantar del talón tiene mal despertar: es peor en los primeros pasos al salir de la cama y mejora en cuanto arranca."},
+          "onTheCouch": "Los gemelos tensos son un factor de riesgo, así que revisa los gemelos de quien tenga dolor de talón. Si el pie le hormiguea o se le duerme, o tiene diabetes, envíale a su médico de cabecera.",
+          "simpler": "La fascia plantar va por debajo del pie, del talón a los dedos. Cuando se fuerza, el talón duele más en los primeros pasos de la mañana. Hormigueo, entumecimiento o diabetes significan ir al médico de cabecera."
+        }
+      ],
+      "questions": [
+        {"id": "m17-q5-1", "prompt": "Alguien que corre señala un punto pequeño de la tibia que duele al apretarlo. ¿En qué deberías pensar primero?", "options": ["Una fractura por estrés, así que deriva", "Periostitis tibial, así que masajea el punto con firmeza", "Fascitis plantar", "Agujetas de su última carrera"], "explanation": "Franja o punto: un punto sensible concreto en el hueso sugiere una fractura por estrés. La periostitis tibial duele a lo largo de una franja larga, de más de 5 cm. La fascitis plantar está bajo el talón, y las agujetas son dolor muscular, no óseo."},
+        {"id": "m17-q5-2", "prompt": "¿Cuál es el nombre médico de la periostitis tibial?", "options": ["Fascitis plantar", "Síndrome de estrés tibial medial", "Esguince lateral de tobillo", "Tendinopatía de Aquiles"], "explanation": "El dolor está en el borde interno (medial) de la tibia, por estrés. El esguince lateral de tobillo es una lesión de ligamento, y las otras dos son del talón y la planta."},
+        {"id": "m17-q5-3", "prompt": "¿Cuándo suele ser peor el dolor plantar del talón?", "options": ["Solo al nadar", "Solo por la noche en la cama", "En los primeros pasos después de dormir o descansar", "Al final de una carrera larga, y por la mañana ya no está"], "explanation": "Los primeros pasos duelen más, y se alivia al moverte. Nadar se sugiere como opción suave, no es un desencadenante, y el dolor nocturno en la cama no es su patrón típico."},
+        {"id": "m17-q5-4", "prompt": "Tu cliente con dolor de talón dice que el pie ha empezado a hormiguear. ¿Qué debes hacer?", "options": ["Masajear más profundo para deshacer el tejido", "Decirle que es normal en la fascitis plantar", "Pedirle que camine sin calzado por suelos duros", "Sugerirle que vea a su médico de cabecera"], "explanation": "El NHS incluye el hormigueo o la pérdida de sensibilidad en el pie como motivo para ver al médico de cabecera. Un masaje más profundo no resolverá la duda, el hormigueo no es un signo normal y caminar sin calzado por suelos duros es una de las cosas que hay que evitar."}
+      ]
+    },
+    {
+      "id": "m17-l6-red-flags",
+      "title": "Rotura de Aquiles, hombro congelado y conmoción cerebral",
+      "sections": [
+        {
+          "id": "m17-l6-achilles",
+          "heading": "Rotura del tendón de Aquiles",
+          "paragraphs": [
+            "Una **rotura del tendón de Aquiles** es un desgarro completo del tendón de la parte de atrás del tobillo. Suele ocurrir con un impulso repentino del gemelo, como al esprintar.",
+            "La gente suele decir que sintió como si alguien le hubiera dado una patada o un golpe detrás del talón o del gemelo, y al girarse no había nadie. Puede haber un chasquido o un crujido. Después les cuesta caminar y no pueden ponerse de puntillas.",
+            "Esto necesita atención el mismo día: urgencias o un centro de atención urgente. En los hospitales suelen poner la pierna en una bota o un yeso con los dedos apuntando hacia abajo."
+          ],
+          "picture": "Alguien que juega al fútbol se gira para reñir a quien le ha dado la patada, y detrás el campo está vacío.",
+          "memoryAid": {"title": "La patada del fantasma", "text": "Si tu cliente dice «alguien me ha dado una patada» y nadie lo ha hecho, piensa en rotura de Aquiles. ¿No puede ponerse de puntillas? A urgencias."},
+          "onTheCouch": "Si alguien entra cojeando y dice que notó una patada detrás del tobillo y no puede ponerse de puntillas, no des masaje. Envíale a urgencias enseguida.",
+          "simpler": "Una rotura de Aquiles se siente como una patada en la parte de atrás de la pierna, a veces con un chasquido. La persona no puede ponerse de puntillas. Envíale a urgencias el mismo día."
+        },
+        {
+          "id": "m17-l6-frozen",
+          "heading": "Hombro congelado",
+          "paragraphs": [
+            "El **hombro congelado** (capsulitis adhesiva) deja el hombro dolorido y rígido durante meses, a veces años. La cápsula que rodea la articulación glenohumeral (Módulo 12) se engrosa y se tensa.",
+            "Suele pasar por fases. Primero es sobre todo doloroso (fase de congelación), después sobre todo rígido (congelado) y luego el movimiento vuelve poco a poco (descongelación). La mayoría de la gente mejora en 6 a 18 meses, aunque la descongelación puede tardar hasta 2 años.",
+            "Es más frecuente entre los 40 y los 70 años, más en mujeres, y se asocia con la diabetes. El dolor suele ser peor por la noche. Se reducen tanto los movimientos que hace la persona como los que haces tú por ella."
+          ],
+          "picture": "Un hombro que pasa por el tiempo atmosférico: congelándose (ay, qué frío hace), congelado (hielo macizo, no se mueve), descongelándose (gotea despacio y vuelve a la vida).",
+          "memoryAid": {"title": "Congelándose, congelado, descongelándose", "text": "Duele, luego se atasca, luego mejora despacio. Como un estanque en invierno."},
+          "onTheCouch": "Una mujer de unos cincuenta años con diabetes dice que lleva meses con el hombro rígido y dolorido y que no la deja dormir. Si no ha ido a su médico de cabecera, sugiérele que vaya. Trabaja con suavidad dentro del movimiento que tiene y no fuerces la articulación rígida.",
+          "simpler": "El hombro congelado es un hombro dolorido y rígido que dura meses. Primero duele, luego se pone rígido y después se va soltando. Es más frecuente de los 40 a los 70 años, y más en mujeres y personas con diabetes."
+        },
+        {
+          "id": "m17-l6-concussion",
+          "heading": "Conmoción cerebral",
+          "paragraphs": [
+            "La **conmoción cerebral** es una lesión del cerebro por un golpe en la cabeza o el cuerpo. La guía británica para el deporte de base la resume así: «Ante la duda, al banquillo».",
+            "Cualquier persona que pueda tener una conmoción debe salir del juego inmediatamente. Nadie debe volver a hacer deporte en las 24 horas siguientes a una sospecha de conmoción, y debe llamar a su línea local de consejo sanitario o a su médico en esas 24 horas. Se aconseja una vuelta gradual al trabajo, los estudios y el deporte.",
+            "Llama al número de emergencias de tu zona o de tu país si se quedó inconsciente y no ha despertado, no consigue mantenerse despierta, tiene una convulsión, le cuesta caminar, mantener el equilibrio, entender o hablar, o su comportamiento ha cambiado. El NHS dice que no se practiquen deportes de contacto durante al menos 3 semanas después de un golpe en la cabeza."
+          ],
+          "picture": "El árbitro levanta un gran cartel que dice «Ante la duda, al banquillo», mientras la persona lesionada se sienta en el banquillo con un polo de hielo.",
+          "memoryAid": {"title": "Ante la duda, al banquillo", "text": "Es el lema de la guía. Hoy fuera, nada de deporte en 24 horas y nada de deportes de contacto en 3 semanas."},
+          "onTheCouch": "En un evento a pie de campo, alguien que ha recibido un golpe en la cabeza quiere un masaje rápido para volver a jugar. No le trates para que vuelva. Asegúrate de que salga del juego y de que el responsable médico del equipo lo sepa.",
+          "simpler": "La conmoción cerebral es una lesión del cerebro por un golpe. Ante la duda, al banquillo: fuera del campo ya, nada de deporte en 24 horas, llamar a la línea local de consejo sanitario o al médico, y al número de emergencias ante señales de alarma como una convulsión o no despertar."
+        }
+      ],
+      "questions": [
+        {"id": "m17-q6-1", "prompt": "Tu cliente dice que sintió como una patada detrás del tobillo, pero no había nadie. No puede ponerse de puntillas. ¿Qué debes hacer?", "options": ["Enviarle a urgencias el mismo día", "Aplicar fricción profunda en el tendón", "Darle otra cita dentro de una semana", "Decirle que son solo agujetas"], "explanation": "La patada del fantasma y no poder ponerse de puntillas sugieren una rotura de Aquiles, que necesita urgencias el mismo día. La fricción o esperar una semana retrasarían la atención, y las agujetas no causan un dolor repentino como una patada."},
+        {"id": "m17-q6-2", "prompt": "En el hombro congelado, ¿qué fase es sobre todo rigidez más que dolor?", "options": ["Reactiva", "Congelado", "Congelación", "Descongelación"], "explanation": "La congelación es sobre todo dolorosa, en la fase de congelado predomina la rigidez y en la descongelación vuelve el movimiento. Reactiva es una fase del continuo del tendón de la lección 17.3, no del hombro congelado."},
+        {"id": "m17-q6-3", "prompt": "¿Qué significa «Ante la duda, al banquillo» en el deporte de base británico?", "options": ["Solo tiene que parar quien se ha quedado inconsciente", "Un masaje rápido puede quitar la conmoción", "Quien pueda tener una conmoción sale enseguida y no vuelve en 24 horas", "Se puede volver tras 10 minutos de descanso"], "explanation": "Retirar de inmediato y nada de deporte en 24 horas. Un descanso corto no basta, no hace falta quedarse inconsciente para tener una conmoción, y el masaje no trata una lesión cerebral."},
+        {"id": "m17-q6-4", "prompt": "¿Qué cliente es el caso más típico de hombro congelado?", "options": ["Velocista de 20 años con un chasquido detrás del tobillo", "Alguien que corre y tiene un punto sensible en la espinilla", "Alguien que juega al rugby y se quedó inconsciente", "Mujer de 55 años con diabetes y el hombro rígido y dolorido desde hace meses"], "explanation": "El hombro congelado es más frecuente de los 40 a los 70 años, más en mujeres y asociado a la diabetes. Los otros son una rotura de Aquiles, una posible fractura por estrés y una conmoción cerebral."}
+      ]
+    }
+  ]
+}

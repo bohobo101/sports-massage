@@ -1,0 +1,526 @@
+{
+  "lessons": [
+    {
+      "id": "m17-l1-strains",
+      "title": "Élongations musculaires",
+      "sections": [
+        {
+          "id": "m17-l1-strain-or-sprain",
+          "heading": "Élongation ou entorse ?",
+          "paragraphs": [
+            "Ces deux mots se ressemblent beaucoup, et on les confond tout le temps. Une **élongation** est un muscle trop étiré ou déchiré (un « muscle froissé »). Une **entorse** est un **ligament** déchiré ou tordu, le tissu qui maintient une articulation.",
+            "Le NHS indique que les élongations sont les plus fréquentes au pied, à la jambe et au dos. Les entorses sont les plus fréquentes aux poignets, aux chevilles, aux pouces et aux genoux.",
+            "Les deux peuvent provoquer une douleur, une sensibilité, une faiblesse, un gonflement ou un bleu, une difficulté à utiliser la zone, ainsi qu’une crampe ou un spasme musculaire. Comme les symptômes se recouvrent beaucoup, l’endroit où ça fait mal et la façon dont c’est arrivé sont vos meilleurs indices."
+          ],
+          "picture": "Une corde de tir à la corde (élongation : les muscles tirent) à côté d’un gond de porte tordu (entorse : l’articulation est arrachée).",
+          "memoryAid": {
+            "title": "Élongation : le muscle tiré, entorse : la charnière tordue",
+            "text": "Élongation : le muscle a été tiré trop loin. Entorse : l’articulation a été tordue, et son ligament a cédé. On se fait une élongation à un muscle, une entorse à une articulation."
+          },
+          "onTheCouch": "Pendant la consultation, demandez : « Que faisiez-vous quand c’est arrivé ? » Un sprint soudain fait penser à une élongation musculaire. Une cheville retournée ou un genou tordu fait penser à une entorse de ligament.",
+          "simpler": "Une élongation est un muscle tiré ou déchiré. Une entorse est un ligament tordu ou déchiré au niveau d’une articulation. Les symptômes se ressemblent, donc demandez où ça fait mal et comment c’est arrivé."
+        },
+        {
+          "id": "m17-l1-grades",
+          "heading": "Les degrés d’élongation, et l’ischio-jambier célèbre",
+          "paragraphs": [
+            "Les élongations se classent en général de 1 à 3. Degré 1 : seules quelques fibres sont endommagées, et la force est rarement touchée. Degré 2 : une déchirure partielle. Degré 3 : une déchirure complète, parfois avec une bosse de muscle au-dessus d’un creux à l’endroit de la déchirure.",
+            "Des systèmes plus récents, comme la **British Athletics Muscle Injury Classification**, utilisent l’IRM pour classer plus précisément. L’échelle simple de 1 à 3 reste celle que la plupart de vos clients auront entendue.",
+            "Les ischio-jambiers en sont l’exemple classique. Chez les sprinteurs, le **chef long du biceps fémoral** est le plus souvent blessé. Les élongations surviennent souvent quand un muscle est surchargé pendant qu’il s’allonge (une **contraction excentrique**, vue au module 4)."
+          ],
+          "picture": "Une corde avec trois niveaux de dégâts. Degré 1 : quelques fils effilochés. Degré 2 : la moitié de la corde déchirée. Degré 3 : cassée net, avec les bouts repliés.",
+          "memoryAid": {
+            "title": "Effilé, à moitié, cassé",
+            "text": "Degré 1, quelques fils effilochés. Degré 2, déchiré à moitié. Degré 3, cassé net. Plus le chiffre est grand, plus la déchirure est grande."
+          },
+          "onTheCouch": "Une douleur vive soudaine à l’arrière de la cuisse en sprint est une élongation classique des ischio-jambiers. Si vous sentez un creux ou une bosse compacte, ou si le client ne peut pas marcher normalement, cela peut être un degré 3 : ne traitez pas, orientez.",
+          "simpler": "Le degré 1 est quelques fibres endommagées, le degré 2 une déchirure partielle, le degré 3 une déchirure complète. Le chef long du biceps fémoral est l’ischio-jambier que les sprinteurs se déchirent le plus souvent."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m17-q1-1",
+          "prompt": "Quel tissu est blessé dans une élongation ?",
+          "options": [
+            "Le ligament",
+            "Le muscle",
+            "L’os",
+            "Le cartilage"
+          ],
+          "explanation": "Le muscle : élongation, le muscle tiré. Le ligament est la réponse tentante, mais c’est une entorse. Les blessures osseuses sont des fractures, et le cartilage n’est pas ce que désigne « élongation »."
+        },
+        {
+          "id": "m17-q1-2",
+          "prompt": "Qu’est-ce qu’une élongation de degré 3 ?",
+          "options": [
+            "Quelques fibres endommagées",
+            "Une déchirure partielle",
+            "Une déchirure complète",
+            "Des courbatures le lendemain de l’effort"
+          ],
+          "explanation": "Une déchirure complète : cassé net. Quelques fibres correspondent au degré 1, et une déchirure partielle au degré 2. Les courbatures du lendemain sont les courbatures retardées, vues dans la leçon 17.4."
+        },
+        {
+          "id": "m17-q1-3",
+          "prompt": "Chez les sprinteurs, quel ischio-jambier est le plus souvent élongé ?",
+          "options": [
+            "Le semi-tendineux",
+            "Le semi-membraneux",
+            "Le chef long du biceps fémoral",
+            "Le grand fessier"
+          ],
+          "explanation": "Le chef long du biceps fémoral. Le semi-tendineux et le semi-membraneux sont les deux autres ischio-jambiers, donc ils sont tentants, mais ils sont moins souvent blessés en sprint. Le grand fessier n’est pas un ischio-jambier du tout."
+        },
+        {
+          "id": "m17-q1-4",
+          "prompt": "Un client ressent une douleur soudaine à l’arrière de la cuisse pendant un sprint, et vous sentez un creux dans le muscle. Que faites-vous ?",
+          "options": [
+            "Un massage profond pour défaire la déchirure",
+            "Un étirement poussé",
+            "Ne traitez pas, orientez, car cela peut être une déchirure complète",
+            "Dites-lui que ce sont des courbatures"
+          ],
+          "explanation": "Un creux suggère une déchirure de degré 3, qui demande un avis médical. Le massage profond et l’étirement poussé peuvent aggraver une déchirure fraîche. Les courbatures arrivent progressivement après l’effort, pas sous forme de douleur vive soudaine."
+        }
+      ]
+    },
+    {
+      "id": "m17-l2-sprains",
+      "title": "Entorses de ligament et cheville retournée",
+      "sections": [
+        {
+          "id": "m17-l2-grades",
+          "heading": "Les degrés d’entorse",
+          "paragraphs": [
+            "Les entorses se classent elles aussi de 1 à 3, et la question clé est de savoir si l’articulation reste stable.",
+            "Degré 1 : le ligament est étiré avec seulement de minuscules déchirures, et l’articulation est stable. Degré 2 : une déchirure partielle, avec plus de gonflement et de sensibilité, et une instabilité faible ou modérée. Degré 3 : une déchirure complète, et l’articulation est en général instable.",
+            "Les sources décrivent les degrés un peu différemment, donc considérez-les comme un guide approximatif. Un médecin ou un kinésithérapeute confirme le degré, parfois avec une imagerie."
+          ],
+          "picture": "Un portail de jardin retenu par une sangle. Degré 1 : la sangle est un peu étirée, mais le portail se ferme encore. Degré 2 : la sangle est à moitié déchirée et le portail s’affaisse un peu. Degré 3 : la sangle est cassée et le portail pend librement.",
+          "memoryAid": {
+            "title": "Le portail se ferme-t-il encore ?",
+            "text": "Les degrés d’entorse dépendent du portail. 1 : il se ferme bien. 2 : il s’affaisse un peu. 3 : il pend librement. Stable, un peu instable, instable."
+          },
+          "onTheCouch": "Si un client dit qu’une articulation « lâche » ou semble instable depuis une blessure, il est possible que le ligament ne la retienne plus. Cela demande un examen par un kinésithérapeute ou un médecin avant que vous n’interveniez.",
+          "simpler": "Entorse de degré 1 : ligament étiré, articulation stable. Degré 2 : partiellement déchiré, un peu instable. Degré 3 : entièrement déchiré, articulation instable."
+        },
+        {
+          "id": "m17-l2-ankle",
+          "heading": "La cheville retournée",
+          "paragraphs": [
+            "L’entorse la plus fréquente que vous rencontrerez est l’**entorse latérale de la cheville** : se retourner sur l’extérieur de la cheville.",
+            "Elle survient quand le pied est brutalement mis en **inversion** (la plante tournée vers l’intérieur) pendant qu’il est en **flexion plantaire** (pointe vers le bas), par exemple en atterrissant sur le pied de quelqu’un.",
+            "Le **ligament talofibulaire antérieur** (**LTFA**) est le ligament de la cheville le plus souvent blessé, et le plus faible des ligaments latéraux. Il cède en général en premier, puis vient le **ligament calcanéofibulaire** (LCF), puis le **ligament talofibulaire postérieur**."
+          ],
+          "picture": "Un footballeur qui atterrit sur un pied pointé, qui bascule sur son bord extérieur. Une petite corde LTFA, à l’avant de l’os de la cheville, lâche en premier en criant : « Toujours moi ! »",
+          "memoryAid": {
+            "title": "LTFA : Lâche Toujours, Fréquemment Abîmé",
+            "text": "Dans une cheville retournée, le LTFA lâche presque toujours en premier, et c’est le ligament de la cheville le plus souvent blessé. Si le retournement est plus grave, les dégâts progressent vers l’arrière : talofibulaire antérieur, puis calcanéofibulaire, puis talofibulaire postérieur."
+          },
+          "onTheCouch": "Pour une cheville retournée, palpez doucement juste devant et sous la malléole latérale (la bosse osseuse à l’extérieur) pour voir où le client est sensible. Si la blessure est récente, chaude et gonflée, suivez PEACE, vu au module 16. Le NHS indique de consulter si le client ne peut pas poser du tout le pied au sol.",
+          "simpler": "Une cheville retournée survient quand un pied pointé se tourne vers l’intérieur. Le LTFA, à l’avant de la malléole externe, est blessé en premier et le plus souvent."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m17-q2-1",
+          "prompt": "Qu’est-ce qui distingue surtout une entorse de degré 3 d’une entorse de degré 1 ?",
+          "options": [
+            "La couleur du bleu",
+            "Le ligament est entièrement déchiré et l’articulation est instable",
+            "Elle touche un muscle",
+            "Elle ne survient qu’au poignet"
+          ],
+          "explanation": "Degré 3 : le portail pend librement, car la sangle est cassée. La couleur du bleu ne détermine pas le degré. Une blessure musculaire serait une élongation, et les entorses de degré 3 peuvent toucher beaucoup d’articulations, pas seulement le poignet."
+        },
+        {
+          "id": "m17-q2-2",
+          "prompt": "Quelle position du pied provoque en général une entorse latérale de la cheville ?",
+          "options": [
+            "Éversion et dorsiflexion",
+            "Inversion et flexion plantaire",
+            "Éversion et flexion plantaire",
+            "Inversion et dorsiflexion"
+          ],
+          "explanation": "Inversion (plante tournée vers l’intérieur) et flexion plantaire (pointe vers le bas) : atterrir sur un pied pointé qui bascule sur son bord extérieur. Les options avec éversion tournent la plante vers l’extérieur, l’inverse, et les options avec dorsiflexion relèvent les orteils au lieu de les pointer."
+        },
+        {
+          "id": "m17-q2-3",
+          "prompt": "Quel ligament de la cheville est le plus souvent blessé ?",
+          "options": [
+            "Le ligament calcanéofibulaire",
+            "Le ligament talofibulaire postérieur",
+            "Le ligament talofibulaire antérieur",
+            "Le ligament deltoïde"
+          ],
+          "explanation": "Le LTFA : il lâche toujours en premier. Le calcanéofibulaire est tentant car il vient souvent ensuite, et le talofibulaire postérieur est le dernier. Le ligament deltoïde se trouve à l’intérieur de la cheville."
+        },
+        {
+          "id": "m17-q2-4",
+          "prompt": "Un client s’est retourné la cheville il y a 2 heures et ne peut pas poser le pied. Qu’est-ce qui convient le mieux ?",
+          "options": [
+            "Un travail profond sur le LTFA",
+            "Lui conseiller de la faire examiner, comme le recommande le NHS",
+            "Lui dire de la faire passer en courant",
+            "Étirer la cheville en inversion"
+          ],
+          "explanation": "Ne pas pouvoir poser le pied est une raison que donne le NHS pour consulter. Le travail profond et l’étirement en inversion solliciteraient une blessure fraîche, et courir pour faire passer ignore un signal d’alerte."
+        }
+      ]
+    },
+    {
+      "id": "m17-l3-tendinopathy",
+      "title": "Tendinopathie",
+      "sections": [
+        {
+          "id": "m17-l3-name",
+          "heading": "Pourquoi dire tendinopathie et non tendinite",
+          "paragraphs": [
+            "La **tendinopathie** désigne un tendon douloureux et en mauvais état. On entend souvent « **tendinite** », mais le suffixe « -ite » veut dire inflammation.",
+            "Quand les chercheurs ont examiné au microscope les problèmes de tendon liés à la surcharge, ils ont rarement trouvé les cellules inflammatoires classiques. Ils ont surtout trouvé un tissu dégradé, qui n’arrivait pas à guérir. Le terme « tendinopathie » est donc devenu le terme générique préféré.",
+            "Les sites fréquents sont le **tendon d’Achille**, le **tendon rotulien** (sous la rotule), la **coiffe des rotateurs** et les tendons extenseurs de l’avant-bras, à l’extérieur du coude (**coude du tennisman**)."
+          ],
+          "picture": "Un médecin qui regarde au microscope un tendon d’Achille douloureux, à la recherche d’un feu (inflammation), et qui trouve à la place une corde effilochée et désordonnée.",
+          "memoryAid": {
+            "title": "Pas de feu, juste de l’effilochage",
+            "text": "« -ite » veut dire feu. Les tendons de surcharge montrent surtout de l’effilochage, pas du feu. On dit donc tendino-pathie : un tendon en mauvais état, pas un tendon qui brûle."
+          },
+          "onTheCouch": "Un coureur avec un tendon d’Achille douloureux, un sauteur qui a mal juste sous la rotule, ou un peintre qui a mal à l’extérieur du coude, sont des cas typiques de tendinopathie. Demandez si leur entraînement ou leur charge de travail a changé récemment.",
+          "simpler": "Les problèmes de tendon liés à la surcharge ne sont en général pas enflammés, donc « tendinopathie » est le meilleur terme. Les sites fréquents sont le tendon d’Achille, le tendon rotulien, la coiffe des rotateurs et l’extérieur du coude."
+        },
+        {
+          "id": "m17-l3-continuum",
+          "heading": "Le continuum : la charge est le curseur",
+          "paragraphs": [
+            "Jill Cook et Craig Purdam ont décrit les problèmes de tendon comme un continuum en trois stades : la **tendinopathie réactive**, la **défaillance de la réparation** du tendon, et la **tendinopathie dégénérative**.",
+            "La charge (quantité et fréquence du travail du tendon) est le principal facteur qui fait avancer un tendon dans le continuum. Ajouter trop de charge trop vite le fait avancer. Réduire la charge, surtout au début, peut le faire reculer.",
+            "Les auteurs ont ajouté plus tard qu’un même tendon peut présenter des zones à des stades différents en même temps (« réactif sur dégénératif »). Les chercheurs testent encore l’utilité de ce modèle en clinique, donc considérez-le comme une carte utile, pas comme une règle."
+          ],
+          "picture": "Un pont de cordes. Trop de monde à la fois, et les cordes commencent à tendre (réactif). Si l’on continue de surcharger, elles s’effilochent (défaillance). Si l’on attend trop longtemps, certaines parties pourrissent (dégénératif). Moins de monde au début laisse les cordes récupérer.",
+          "memoryAid": {
+            "title": "Réagit, s’effiloche, se dégrade",
+            "text": "Réactif, défaillance, dégénératif : le tendon réagit, s’effiloche, puis se dégrade. La charge est le curseur qui le fait avancer, et la baisser tôt peut le faire reculer."
+          },
+          "onTheCouch": "Le massage ne remplace pas la gestion de la charge. Encouragez les clients à suivre le programme de renforcement que leur kinésithérapeute leur a donné, et conseillez une consultation si un tendon se réveille après chaque entraînement.",
+          "simpler": "Les problèmes de tendon suivent trois stades : réactif, défaillance et dégénératif. La charge est le principal facteur qui fait avancer ou reculer un tendon."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m17-q3-1",
+          "prompt": "Pourquoi préfère-t-on « tendinopathie » à « tendinite » pour les problèmes de tendon liés à la surcharge ?",
+          "options": [
+            "C’est plus court",
+            "Les cellules inflammatoires classiques sont rarement trouvées dans ces tendons",
+            "La tendinite ne désigne que le tendon d’Achille",
+            "Ils veulent dire exactement la même chose"
+          ],
+          "explanation": "Pas de feu, juste de l’effilochage : au microscope, les tendons de surcharge montrent rarement une inflammation classique. Le mot n’est pas plus court, « tendinite » ne se limite pas au tendon d’Achille, et les deux termes ne veulent pas dire la même chose."
+        },
+        {
+          "id": "m17-q3-2",
+          "prompt": "Quels sont les trois stades du continuum du tendon, dans l’ordre ?",
+          "options": [
+            "Dégénératif, réactif, défaillance",
+            "Réactif, défaillance, dégénératif",
+            "Saignement, inflammation, remodelage",
+            "Défaillance, réactif, dégénératif"
+          ],
+          "explanation": "Réagit, s’effiloche, se dégrade : réactif, défaillance, dégénératif. Deux options mélangent l’ordre. Saignement, inflammation et remodelage sont les phases de guérison du module 16, d’où la confusion tentante."
+        },
+        {
+          "id": "m17-q3-3",
+          "prompt": "Selon le modèle du continuum, qu’est-ce qui fait surtout avancer un tendon dans les stades ?",
+          "options": [
+            "Le massage",
+            "La charge",
+            "L’âge seul",
+            "L’alimentation"
+          ],
+          "explanation": "La charge est le curseur. Le massage peut soulager les symptômes, mais ce n’est pas ce que désigne le modèle. L’âge et l’alimentation peuvent jouer un rôle, mais le modèle place la charge au centre."
+        },
+        {
+          "id": "m17-q3-4",
+          "prompt": "Une joueuse de volley a mal juste sous la rotule. Quel tendon est le plus probablement concerné ?",
+          "options": [
+            "Le tendon d’Achille",
+            "Le tendon rotulien",
+            "Le tendon du supra-épineux",
+            "Le tendon du chef long du biceps fémoral"
+          ],
+          "explanation": "Le tendon rotulien passe juste sous la rotule, et les sauts le sollicitent fortement. Le tendon d’Achille se trouve à l’arrière de la cheville, le supra-épineux à l’épaule, et le biceps fémoral à l’arrière du genou."
+        }
+      ]
+    },
+    {
+      "id": "m17-l4-doms",
+      "title": "Courbatures après l’effort (DOMS)",
+      "sections": [
+        {
+          "id": "m17-l4-what",
+          "heading": "Ce que sont les DOMS",
+          "paragraphs": [
+            "**DOMS** est l’abréviation de **delayed onset muscle soreness**, qu’on traduit par **courbatures retardées** : les muscles raides et douloureux qu’on ressent un ou deux jours après un effort inhabituel ou intense.",
+            "Elles s’installent en général au cours de la première journée, atteignent leur maximum entre 24 et 72 heures, et disparaissent en une semaine environ.",
+            "Le travail **excentrique** (muscles qui s’allongent sous charge, comme marcher ou courir en descente, ou descendre une charge lourde) provoque le plus de courbatures. Le travail **isométrique** en provoque moins, et le travail **concentrique** peu ou pas."
+          ],
+          "picture": "Quelqu’un qui descend joyeusement une grande colline le dimanche, puis le mardi descend les escaliers à reculons, en gémissant, en tenant la rampe.",
+          "memoryAid": {
+            "title": "DOMS : Décalées et Descente",
+            "text": "Deux D. Décalées : la douleur est pire entre 1 et 3 jours, et non pendant la séance. Descente : la course en descente et les autres efforts excentriques (muscles qui s’allongent sous charge) en provoquent le plus."
+          },
+          "onTheCouch": "Interrogez sur les efforts récents. Des muscles endoloris et sensibles un ou deux jours après une séance nouvelle ou plus dure, qui s’améliorent de jour en jour, ressemblent aux courbatures. Une douleur vive et soudaine pendant l’effort ressemble plutôt à une élongation.",
+          "simpler": "Les DOMS sont les courbatures qu’on ressent un ou deux jours après un effort intense ou nouveau. Elles atteignent leur maximum entre 1 et 3 jours et disparaissent en une semaine. Le travail excentrique, comme la course en descente, en provoque le plus."
+        },
+        {
+          "id": "m17-l4-cause",
+          "heading": "Pas l’acide lactique, et la place du massage",
+          "paragraphs": [
+            "Un mythe répandu dit que les DOMS sont causées par l’**acide lactique**. Mais le **lactate** revient à des niveaux normaux bien avant que les courbatures n’atteignent leur maximum, donc il ne peut pas en être la cause.",
+            "L’explication principale est de minuscules lésions des fibres musculaires, suivies d’une réponse inflammatoire. Le mécanisme exact n’est pas encore totalement compris.",
+            "Une revue de 2017, menée par Guo et ses collègues, a regroupé des essais portant sur 504 personnes. Un massage après un effort intense était associé à moins de douleurs à 24, 48 et 72 heures, et à une meilleure force musculaire. Les auteurs disent que le massage « pourrait être efficace » : c’est un résultat prometteur, pas une garantie."
+          ],
+          "picture": "Un personnage « acide lactique » avec un alibi : « Je suis parti de la fête des heures avant que les ennuis commencent ! » Les vrais coupables sont les nombreuses petites déchirures dans les fibres musculaires.",
+          "memoryAid": {
+            "title": "Le lactate a un alibi",
+            "text": "Le lactate est revenu à la normale bien avant le maximum des DOMS. Il a quitté les lieux tôt, il ne peut donc pas être le coupable. Cherchez plutôt les minuscules déchirures."
+          },
+          "onTheCouch": "Le massage après l’effort et le massage de récupération font partie des demandes les plus courantes en massage sportif. Le massage contre les DOMS est soutenu par quelques preuves, mais gardez une pression confortable sur les muscles douloureux, et dites franchement qu’il aide sans guérir.",
+          "simpler": "Les DOMS ne sont pas causées par l’acide lactique, qui disparaît bien avant le maximum de la douleur. De minuscules lésions musculaires sont la cause probable. Les recherches suggèrent que le massage peut réduire les DOMS."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m17-q4-1",
+          "prompt": "Quand les DOMS atteignent-elles en général leur maximum ?",
+          "options": [
+            "Pendant l’effort",
+            "Dans l’heure",
+            "Entre 24 et 72 heures",
+            "Après 2 semaines"
+          ],
+          "explanation": "Entre 24 et 72 heures : elles sont décalées. Une douleur pendant l’effort ou dans l’heure qui suit indique autre chose, comme une élongation. Au bout de 2 semaines, les DOMS devraient avoir disparu depuis longtemps."
+        },
+        {
+          "id": "m17-q4-2",
+          "prompt": "Quel type d’effort provoque le plus de DOMS ?",
+          "options": [
+            "Concentrique",
+            "Excentrique",
+            "Isométrique",
+            "Seulement l’étirement"
+          ],
+          "explanation": "Excentrique : souvenez-vous des deux D, Décalées et Descente. L’isométrique en provoque moins, et le concentrique très peu. Un étirement doux seul n’est pas reconnu comme une grande cause."
+        },
+        {
+          "id": "m17-q4-3",
+          "prompt": "Pourquoi l’acide lactique ne peut-il pas être la cause des DOMS ?",
+          "options": [
+            "Il n’est produit que dans le cœur",
+            "Les taux de lactate reviennent à la normale bien avant le maximum de la douleur",
+            "Le corps ne produit jamais de lactate",
+            "Il ne s’accumule que dans les os"
+          ],
+          "explanation": "Le lactate a un alibi : il est revenu à la normale bien avant le maximum des DOMS. Les muscles en action produisent bien du lactate, donc les autres options sont tout simplement fausses."
+        },
+        {
+          "id": "m17-q4-4",
+          "prompt": "Qu’a trouvé la revue de 2017 menée par Guo et ses collègues sur le massage et les DOMS ?",
+          "options": [
+            "Le massage aggravait les douleurs",
+            "Le massage était associé à moins de douleurs entre 24 et 72 heures",
+            "Le massage n’avait aucun effet",
+            "Le massage guérissait les DOMS tout de suite"
+          ],
+          "explanation": "Moins de douleurs à 24, 48 et 72 heures, et une meilleure force. Elle n’a pas trouvé que le massage aggravait les choses ni qu’il ne faisait rien, et « guérit tout de suite » exagère un résultat qui dit « pourrait être efficace »."
+        }
+      ]
+    },
+    {
+      "id": "m17-l5-shin-heel",
+      "title": "Douleurs du tibia, de l’os et du talon",
+      "sections": [
+        {
+          "id": "m17-l5-shin",
+          "heading": "Périostite tibiale ou fracture de fatigue ?",
+          "paragraphs": [
+            "La **périostite tibiale** (« shin splints » en anglais) est une douleur et une sensibilité le long du tibia, en général causées par l’effort. Son nom médical est **syndrome de stress tibial médial (MTSS)**, parce que la douleur se trouve le long du bord interne (médial) de la partie basse du tibia.",
+            "Elle est plus probable quand quelqu’un reprend le sport après une pause, court ou saute sur des surfaces dures, ou a une mauvaise technique de course. Elle n’est pas grave et s’améliore en général en quelques semaines.",
+            "Une **fracture de fatigue** est une petite fissure d’un os causée par des contraintes répétées. Le tibia et les métatarsiens du pied sont des sites fréquents. Physiopedia décrit le MTSS comme un stade précoce sur le même chemin qui mène à une fracture de fatigue du tibia.",
+            "L’indice est l’étendue de la douleur. La périostite fait mal le long d’une bande d’os, sur plus de 5 cm. Une fracture de fatigue fait mal en un seul petit point, et appuyer sur ce point fait mal. Sa douleur s’aggrave avec la course ou les sauts et s’apaise au repos. Les fractures de fatigue ne se voient pas toujours à la radiographie."
+          ],
+          "picture": "Périostite tibiale : une longue bande douloureuse peinte à l’intérieur du tibia avec un rouleau de peinture. Fracture de fatigue : un seul point rouge et furieux tracé au marqueur.",
+          "memoryAid": {
+            "title": "Bande ou point ?",
+            "text": "La périostite est une bande, la fracture de fatigue est un point. Si le client peut poser un seul bout de doigt sur la douleur, pensez os et orientez."
+          },
+          "onTheCouch": "Une coureuse dit que son tibia lui fait mal. Demandez-lui de vous montrer. Si elle passe la main sur une longue portion du tibia interne, cela correspond à une périostite. Si elle désigne un seul point sensible sur l’os, arrêtez-vous et envoyez-la chez son médecin traitant.",
+          "simpler": "Périostite tibiale : douleur le long d’une longue portion du tibia interne, due à un excès de course. Fracture de fatigue : une petite fissure, donc la douleur est localisée en un point qui fait mal à la pression. Une douleur localisée signifie orienter."
+        },
+        {
+          "id": "m17-l5-heel",
+          "heading": "Douleur plantaire du talon",
+          "paragraphs": [
+            "Le **fascia plantaire** est la bande résistante sous le pied qui relie l’os du talon aux orteils. Quand il est sollicité, on a une **fasciite plantaire** : une douleur sous le pied, autour du talon et de la voûte.",
+            "La douleur est en général la plus forte aux premiers pas après le sommeil ou le repos, et s’apaise quand on bouge. Étirer la plante fait mal aussi, par exemple en relevant les orteils ou en montant les escaliers.",
+            "Elle est plus probable chez les personnes d’environ 40 à 60 ans, celles qui viennent de commencer le sport sur des surfaces dures, et celles qui ont des mollets raides. Rester longtemps debout, des chaussures peu amorties et le surpoids augmentent le risque.",
+            "Le NHS conseille de consulter un médecin traitant si l’état ne s’améliore pas après 2 semaines d’auto-soins, s’il est sévère ou revient sans cesse, si le pied picote ou s’engourdit, ou si une personne diabétique a mal au pied."
+          ],
+          "picture": "Un arc tendu sous le pied, du talon aux orteils. Le matin, la corde est raide et pince douloureusement, puis elle se détend en marchant.",
+          "memoryAid": {
+            "title": "Les premiers pas font le plus mal",
+            "text": "La douleur plantaire du talon est une mauvaise humeur du matin : pire aux premiers pas hors du lit, et mieux quand on s’est mis en route."
+          },
+          "onTheCouch": "Les mollets raides sont un facteur de risque, donc examinez les mollets d’un client qui a mal au talon. Si son pied picote ou s’engourdit, ou s’il est diabétique, envoyez-le chez son médecin traitant.",
+          "simpler": "Le fascia plantaire court sous le pied, du talon aux orteils. Quand il est sollicité, le talon fait le plus mal aux premiers pas du matin. Picotements, engourdissement ou diabète signifient consulter un médecin."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m17-q5-1",
+          "prompt": "Un coureur montre un seul petit point sur son tibia qui fait mal à la pression. À quoi pensez-vous en premier ?",
+          "options": [
+            "Une fracture de fatigue, donc orientez-le",
+            "Une périostite, donc massez fermement le point",
+            "Une fasciite plantaire",
+            "Des courbatures après sa dernière course"
+          ],
+          "explanation": "Bande ou point : une seule zone sensible sur l’os suggère une fracture de fatigue. La périostite fait mal le long d’une bande de plus de 5 cm. La fasciite plantaire se trouve sous le talon, et les DOMS sont une douleur musculaire, pas osseuse."
+        },
+        {
+          "id": "m17-q5-2",
+          "prompt": "Quel est le nom médical des périostites tibiales ?",
+          "options": [
+            "Fasciite plantaire",
+            "Syndrome de stress tibial médial",
+            "Entorse latérale de la cheville",
+            "Tendinopathie d’Achille"
+          ],
+          "explanation": "La douleur se trouve sur le bord interne (médial) du tibia, à cause du stress. Une entorse latérale de la cheville est une blessure de ligament, et les deux autres concernent le talon et la plante."
+        },
+        {
+          "id": "m17-q5-3",
+          "prompt": "Quand la douleur plantaire du talon est-elle en général la plus forte ?",
+          "options": [
+            "Seulement en nageant",
+            "Seulement la nuit au lit",
+            "Aux premiers pas après le sommeil ou le repos",
+            "Vers la fin d’une longue course, puis disparue le matin"
+          ],
+          "explanation": "Les premiers pas font le plus mal, et la douleur s’apaise en bougeant. La natation est proposée comme option douce, pas comme déclencheur, et la douleur nocturne au lit n’est pas son profil typique."
+        },
+        {
+          "id": "m17-q5-4",
+          "prompt": "Un client souffrant du talon dit que son pied commence à picoter. Que faites-vous ?",
+          "options": [
+            "Massez plus profondément pour défaire le tissu",
+            "Dites-lui que c’est normal pour une fasciite plantaire",
+            "Demandez-lui de marcher pieds nus sur des sols durs",
+            "Conseillez-lui de voir son médecin traitant"
+          ],
+          "explanation": "Le NHS cite les picotements ou la perte de sensibilité du pied comme raison de consulter un médecin traitant. Un massage plus profond ne répond pas à la question, les picotements ne sont pas un signe normal, et marcher pieds nus sur des sols durs fait partie de ce qu’il faut éviter."
+        }
+      ]
+    },
+    {
+      "id": "m17-l6-red-flags",
+      "title": "Rupture d’Achille, épaule gelée et commotion",
+      "sections": [
+        {
+          "id": "m17-l6-achilles",
+          "heading": "Rupture du tendon d’Achille",
+          "paragraphs": [
+            "Une **rupture du tendon d’Achille** est une déchirure complète du tendon à l’arrière de la cheville. Elle survient souvent lors d’une poussée brutale du mollet, par exemple en sprint.",
+            "Les personnes disent souvent qu’elles ont eu l’impression qu’on leur donnait un coup de pied ou un coup à l’arrière du talon ou du mollet, et qu’elles se retournent sans voir personne. Il peut y avoir un claquement. Ensuite, elles ont du mal à marcher et ne peuvent pas se tenir sur la pointe des pieds.",
+            "Cela demande une prise en charge le jour même : les urgences ou un centre de soins urgents. En général, l’hôpital place la jambe dans une botte ou un plâtre, les orteils pointés vers le bas."
+          ],
+          "picture": "Un footballeur qui se retourne pour remonter les bretelles à celui qui l’a frappé, et le terrain derrière lui est vide.",
+          "memoryAid": {
+            "title": "Frappé par un fantôme",
+            "text": "Si un client dit « on m’a donné un coup de pied » alors que personne n’était là, pensez à une rupture d’Achille. Ne peut pas se tenir sur la pointe des pieds ? Direction les urgences."
+          },
+          "onTheCouch": "Si un client arrive en boitant en disant qu’il a senti un coup à l’arrière de la cheville et qu’il ne peut pas se mettre sur la pointe des pieds, ne massez pas. Envoyez-le aux urgences tout de suite.",
+          "simpler": "Un tendon d’Achille rompu donne l’impression d’un coup à l’arrière de la jambe, parfois avec un claquement. Le client ne peut pas se tenir sur la pointe des pieds. Envoyez-le aux urgences le jour même."
+        },
+        {
+          "id": "m17-l6-frozen",
+          "heading": "Épaule gelée",
+          "paragraphs": [
+            "L’**épaule gelée** (capsulite rétractile) rend l’épaule douloureuse et raide pendant des mois, parfois des années. La capsule autour de l’articulation gléno-humérale (module 12) s’épaissit et se rétracte.",
+            "Elle évolue en stades. D’abord elle est surtout douloureuse (le stade de gel), puis surtout raide (le stade gelé), puis le mouvement revient lentement (le dégel). La plupart des gens s’améliorent en 6 à 18 mois, même si le dégel peut durer jusqu’à 2 ans.",
+            "Elle est la plus fréquente entre 40 et 70 ans, plus fréquente chez les femmes, et liée au diabète. La douleur est souvent pire la nuit. Les mouvements que fait le client, comme ceux que vous lui faites, sont réduits."
+          ],
+          "picture": "Une épaule qui traverse les saisons : le gel (aïe, ça pince de froid), le gelé (glace compacte, impossible de bouger), le dégel (qui coule lentement, et la vie revient).",
+          "memoryAid": {
+            "title": "Gel, gelé, dégel",
+            "text": "D’abord ça fait mal, puis c’est bloqué, puis ça va lentement mieux. Comme un étang en hiver."
+          },
+          "onTheCouch": "Une femme dans la cinquantaine, diabétique, dit que son épaule est raide et douloureuse depuis des mois et la réveille la nuit. Si elle n’a pas vu son médecin traitant, conseillez-le-lui. Travaillez doucement dans les mouvements qu’elle a, et ne forcez pas l’articulation raide.",
+          "simpler": "L’épaule gelée est une épaule douloureuse et raide qui dure des mois. Elle fait d’abord mal, puis se raidit, puis se libère lentement. Elle est la plus fréquente entre 40 et 70 ans, plus chez les femmes et les personnes diabétiques."
+        },
+        {
+          "id": "m17-l6-concussion",
+          "heading": "Commotion cérébrale",
+          "paragraphs": [
+            "La **commotion cérébrale** est une lésion du cerveau causée par un coup à la tête ou au corps. Les recommandations britanniques pour le sport amateur la résument ainsi : « Dans le doute, on le sort du jeu. »",
+            "Toute personne susceptible d’avoir une commotion doit sortir du jeu tout de suite. Il ne faut pas reprendre le sport dans les 24 heures qui suivent une commotion suspectée, et la personne concernée doit appeler sa ligne locale de conseil médical dans ce délai. Un retour progressif au travail, à l’école et au sport est conseillé.",
+            "Appelez le numéro d’urgence de votre pays si la personne a perdu connaissance et ne s’est pas réveillée, n’arrive pas à rester éveillée, a une crise d’épilepsie, a des difficultés à marcher, à garder l’équilibre, à comprendre ou à parler, ou si son comportement a changé. Le NHS indique de ne pas pratiquer de sport de contact pendant au moins 3 semaines après un traumatisme crânien."
+          ],
+          "picture": "Un arbitre qui brandit une grande pancarte : « Dans le doute, on le sort du jeu », pendant que le joueur est assis sur le banc avec une glace à l’eau.",
+          "memoryAid": {
+            "title": "Dans le doute, on le sort",
+            "text": "C’est le vrai message. Sorti aujourd’hui, pas de sport pendant 24 heures, et pas de sport de contact pendant 3 semaines."
+          },
+          "onTheCouch": "Lors d’un événement au bord du terrain, un joueur qui a reçu un coup à la tête veut un petit massage pour repartir. Ne le traitez pas pour le renvoyer sur le terrain. Assurez-vous qu’il soit retiré du jeu et que le responsable médical de l’équipe soit informé.",
+          "simpler": "La commotion est une lésion du cerveau causée par un coup. Dans le doute, on le sort : hors du terrain maintenant, pas de sport pendant 24 heures, appel à votre ligne locale de conseil médical, et le numéro d’urgence de votre pays pour les signaux d’alerte comme une crise ou une perte de connaissance."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m17-q6-1",
+          "prompt": "Un client dit qu’on lui a donné un coup à l’arrière de la cheville alors que personne n’était là. Il ne peut pas se tenir sur la pointe des pieds. Que faites-vous ?",
+          "options": [
+            "L’envoyer aux urgences le jour même",
+            "Utiliser une friction profonde sur le tendon",
+            "Le reprendre dans une semaine",
+            "Lui dire que ce sont des courbatures"
+          ],
+          "explanation": "Frappé par un fantôme et incapable de se mettre sur la pointe des pieds suggère une rupture d’Achille, qui demande les urgences le jour même. La friction ou l’attente d’une semaine retarderaient les soins, et les DOMS ne donnent pas de douleur soudaine de type coup."
+        },
+        {
+          "id": "m17-q6-2",
+          "prompt": "Dans l’épaule gelée, quel stade est surtout la raideur plutôt que la douleur ?",
+          "options": [
+            "Réactif",
+            "Gelé",
+            "Gel",
+            "Dégel"
+          ],
+          "explanation": "Le gel est surtout douloureux, le gelé est surtout raide, et le dégel est le moment où le mouvement revient. Réactif est un stade du continuum des tendons vu dans la leçon 17.3, et non de l’épaule gelée."
+        },
+        {
+          "id": "m17-q6-3",
+          "prompt": "Que signifie « Dans le doute, on le sort du jeu » dans le sport amateur britannique ?",
+          "options": [
+            "Seuls les joueurs qui ont perdu connaissance doivent s’arrêter",
+            "Un massage rapide peut effacer une commotion",
+            "Toute personne susceptible d’avoir une commotion sort tout de suite et ne revient pas avant 24 heures",
+            "Les joueurs peuvent reprendre après 10 minutes de repos"
+          ],
+          "explanation": "Le retirer immédiatement et pas de sport pendant 24 heures. Un court repos ne suffit pas, il n’est pas nécessaire d’avoir perdu connaissance pour avoir une commotion, et le massage ne soigne pas une lésion du cerveau."
+        },
+        {
+          "id": "m17-q6-4",
+          "prompt": "Quel client correspond le mieux à l’épaule gelée ?",
+          "options": [
+            "Un jeune sprinteur de 20 ans avec un claquement à l’arrière de la cheville",
+            "Un coureur avec un seul point sensible sur le tibia",
+            "Un joueur de rugby qui a perdu connaissance",
+            "Une femme de 55 ans diabétique, avec une épaule raide et douloureuse depuis des mois"
+          ],
+          "explanation": "L’épaule gelée est la plus fréquente entre 40 et 70 ans, plus chez les femmes, et liée au diabète. Les autres cas sont une rupture d’Achille, une possible fracture de fatigue et une commotion."
+        }
+      ]
+    }
+  ]
+}

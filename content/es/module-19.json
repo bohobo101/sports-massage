@@ -1,0 +1,161 @@
+{
+  "lessons": [
+    {
+      "id": "m19-l1-strokes",
+      "title": "Las cinco maniobras clásicas",
+      "sections": [
+        {
+          "id": "m19-l1-glide-knead",
+          "heading": "Effleurage y amasamiento",
+          "paragraphs": [
+            "El **masaje clásico (sueco)** usa cinco maniobras principales: **effleurage**, **amasamiento**, **fricción**, **tapotement** y **vibración**.",
+            "El effleurage es un movimiento de deslizamiento, como una caricia sobre la piel, normalmente hacia el corazón. No intenta mover el músculo de debajo. Es la maniobra que más usas, sobre todo para abrir y cerrar una sesión. Puedes usar la palma, el puño suave o el dorso de los dedos.",
+            "El amasamiento (petrissage) consiste en amasar: comprimes, levantas y sueltas el tejido blando. Sus variantes son apretar, levantar, rodar y retorcer. Úsalo cuando quieras un efecto más profundo que el del effleurage."
+          ],
+          "picture": "Effleurage: alisar un mantel con las manos planas. Amasamiento: amasar una gran bola de masa de pan, apretándola, levantándola y haciéndola rodar.",
+          "memoryAid": {"title": "El effleurage se desliza, el petrissage amasa", "text": "Los nombres son franceses. Effleurer significa rozar ligeramente, así que el effleurage se desliza por la superficie. Pétrir significa amasar, así que el petrissage es la maniobra de la masa de pan."},
+          "onTheCouch": "Empieza un masaje antes de una competición o de recuperación con pasadas largas de effleurage por la pierna hacia el corazón para calentar la zona y que la persona se relaje, y después pasa al amasamiento del gemelo y los cuádriceps.",
+          "simpler": "El effleurage es un deslizamiento suave, normalmente hacia el corazón. El amasamiento consiste en amasar: apretar, levantar y soltar el músculo."
+        },
+        {
+          "id": "m19-l1-rub-tap-shake",
+          "heading": "Fricción, tapotement y vibración",
+          "paragraphs": [
+            "La fricción es un frotamiento pequeño y firme, a menudo circular o transversal a las fibras del tejido, dirigido a estructuras más profundas. Evítala en lesiones recientes o inflamadas.",
+            "El tapotement es una percusión rítmica: hachamiento, palmadas, golpeo o machaqueo, a menudo con las manos alternándose deprisa.",
+            "La vibración es una sacudida o temblor rápido de una parte del cuerpo, que se aplica durante poco tiempo."
+          ],
+          "picture": "Fricción: frotar con el pulgar una mancha rebelde en una camisa. Tapotement: un batería marcando un ritmo rápido. Vibración: una gelatina temblando en un plato.",
+          "memoryAid": {"title": "En Poco, Fuera Tensiones Viejas", "text": "Las cinco maniobras en orden: Effleurage, Petrissage (amasamiento), Fricción, Tapotement, Vibración. En Poco, Fuera Tensiones Viejas."},
+          "onTheCouch": "Un tapotement enérgico y un effleurage rápido van bien en un masaje antes de competir, cuando quieres que el deportista se sienta con chispa. La fricción va en un punto concreto, y nunca sobre una lesión reciente, caliente e hinchada.",
+          "simpler": "La fricción es un frotamiento pequeño y firme en un punto. El tapotement son golpecitos o hachamiento rítmicos. La vibración es una sacudida rápida. No uses fricción en una lesión reciente e inflamada."
+        }
+      ],
+      "questions": [
+        {"id": "m19-q1-1", "prompt": "¿Qué maniobra es un deslizamiento sobre la piel, normalmente hacia el corazón?", "options": ["Amasamiento", "Effleurage", "Tapotement", "Fricción"], "explanation": "El effleurage se desliza (effleurer, rozar). El amasamiento amasa, el tapotement golpetea y la fricción es un frotamiento pequeño y firme en un punto."},
+        {"id": "m19-q1-2", "prompt": "¿Qué maniobra es como amasar masa de pan?", "options": ["Effleurage", "Vibración", "Amasamiento", "Tapotement"], "explanation": "Amasamiento (petrissage, de pétrir, amasar): comprimir, levantar y soltar. El effleurage tienta porque también es una maniobra principal, pero se desliza por la superficie. La vibración sacude y el tapotement golpetea."},
+        {"id": "m19-q1-3", "prompt": "El hachamiento y las palmadas son tipos de ¿qué maniobra?", "options": ["Tapotement", "Amasamiento", "Effleurage", "Fricción"], "explanation": "El tapotement es percusión, la maniobra del batería. El amasamiento incluye retorcer y rodar, no hachar. El effleurage se desliza y la fricción frota."},
+        {"id": "m19-q1-4", "prompt": "¿Dónde debes evitar la fricción?", "options": ["En un gemelo sano y ya caliente", "En una lesión reciente o inflamada", "En la espalda", "En cualquier sitio después del effleurage"], "explanation": "Evita la fricción en lesiones recientes o inflamadas, como aprendiste con PEACE en el Módulo 16. Un gemelo o una espalda sanos pueden recibir fricción, y hacerla después del effleurage es el orden normal, no un motivo para evitarla."}
+      ]
+    },
+    {
+      "id": "m19-l2-effects",
+      "title": "Lo que el masaje hace en el cuerpo",
+      "sections": [
+        {
+          "id": "m19-l2-four-ways",
+          "heading": "Cuatro posibles formas en que actúa el masaje",
+          "paragraphs": [
+            "Una conocida revisión de Weerapong, Hume y Kolt clasificó los efectos propuestos del masaje en cuatro grupos.",
+            "**Biomecánico**: la presión puede hacer que el músculo sea más distensible (menos rígido), lo que aumenta el **rango de movimiento**.",
+            "**Fisiológico**: la presión puede aumentar el riego sanguíneo, y el frotamiento puede calentar el músculo.",
+            "**Neurológico**: según la técnica, el masaje puede hacer que los nervios del músculo sean más o menos excitables.",
+            "**Psicológico**: menos ansiedad y mejor estado de ánimo, que ayudan a relajarse.",
+            "Los autores fueron sinceros: muchos de estos mecanismos son propuestas más que hechos probados, y hay pocos datos científicos de que el masaje mejore el rendimiento."
+          ],
+          "picture": "Cuatro puertas que dan a la misma sala de masaje, con los carteles Cuerpo, Sangre, Cerebro y Ánimo. En algunas puertas pone «demostrado» y en otras «eso creemos».",
+          "memoryAid": {"title": "Cuerpo, sangre, cerebro, ánimo", "text": "Biomecánico (tejido del cuerpo), fisiológico (sangre y calor), neurológico (cerebro y nervios), psicológico (ánimo). Cuatro puertas, no todas demostradas del todo."},
+          "onTheCouch": "Cuando alguien te pregunte cómo ayuda el masaje, puedes decir que puede aliviar la rigidez, ayudar a relajarse y levantar el ánimo, y reducir el dolor muscular, sin prometer cosas que las pruebas no demuestran.",
+          "simpler": "El masaje puede actuar de cuatro maneras: sobre el tejido (menos rigidez), sobre el riego y el calor, sobre los nervios y sobre el ánimo. Muchas de ellas aún se están investigando."
+        },
+        {
+          "id": "m19-l2-soreness",
+          "heading": "Donde las pruebas son más sólidas: el dolor muscular",
+          "paragraphs": [
+            "El mayor respaldo del masaje deportivo es para el dolor muscular. Conociste la revisión de Guo en el Módulo 17: el masaje tras un ejercicio intenso se asoció con menos dolor a las 24, 48 y 72 horas.",
+            "Esa misma revisión también encontró mejor fuerza muscular tras el masaje. La revisión anterior de Weerapong había encontrado menos dolor, pero ningún efecto sobre la pérdida de función muscular, así que la investigación sigue avanzando.",
+            "La parte psicológica también cuenta. Alguien que se siente relajado y cuidado está en mejores condiciones para recuperarse."
+          ],
+          "picture": "A un lado, alguien el día después de un maratón gimiendo en las escaleras. Al otro, alguien que recibió un masaje, aún rígido pero bajando con algo más de comodidad.",
+          "memoryAid": {"title": "¿Dolorido? El masaje puntúa", "text": "Las pruebas más sólidas del masaje deportivo son para el dolor muscular tras un ejercicio intenso. Ahí es donde más puntúa."},
+          "onTheCouch": "Un masaje de recuperación el día después de una carrera es un buen uso de tus habilidades. Mantén una presión cómoda en los músculos doloridos: estás aliviando el dolor, no intentando romper nada.",
+          "simpler": "La mejor prueba a favor del masaje deportivo es que reduce el dolor muscular tras un ejercicio intenso. Los efectos sobre el rendimiento son menos seguros."
+        }
+      ],
+      "questions": [
+        {"id": "m19-q2-1", "prompt": "¿Qué grupo de efectos incluye menos ansiedad y mejor estado de ánimo?", "options": ["Biomecánico", "Fisiológico", "Neurológico", "Psicológico"], "explanation": "Psicológico: la puerta del ánimo. El biomecánico trata de la rigidez del tejido, el fisiológico del riego y el calor, y el neurológico de la excitabilidad de los nervios."},
+        {"id": "m19-q2-2", "prompt": "Según Weerapong y colaboradores, ¿hasta qué punto están demostrados los mecanismos del masaje?", "options": ["Demostrados del todo", "Muchos son propuestas, con pocos datos sobre el rendimiento", "Refutados por completo", "Solo demostrados para el cuello"], "explanation": "Muchos son propuestas más que hechos probados, y hay pocos datos sobre el rendimiento. «Demostrados del todo» exagera y «refutados» se queda corto. Nada en la revisión los limita al cuello."},
+        {"id": "m19-q2-3", "prompt": "¿Dónde son más sólidas las pruebas a favor del masaje deportivo?", "options": ["Hacer que los deportistas corran más rápido", "Reducir el dolor muscular tras un ejercicio intenso", "Curar la tendinopatía", "Eliminar el ácido láctico"], "explanation": "¿Dolorido? El masaje puntúa. Correr más rápido no tiene buen respaldo, la tendinopatía necesita gestión de la carga y el ácido láctico es el mito de la próxima lección."},
+        {"id": "m19-q2-4", "prompt": "¿Cuál es un efecto biomecánico propuesto del masaje?", "options": ["Mejor estado de ánimo", "Menos rigidez muscular y más rango de movimiento", "Más excitabilidad nerviosa", "Menos ansiedad"], "explanation": "Biomecánico es la puerta del tejido del cuerpo: músculo más distensible, menos rigidez, más rango. El ánimo y la ansiedad son psicológicos, y la excitabilidad nerviosa es neurológica."}
+      ]
+    },
+    {
+      "id": "m19-l3-myths",
+      "title": "Mitos del masaje y afirmaciones honestas",
+      "sections": [
+        {
+          "id": "m19-l3-lactic",
+          "heading": "Mito: el masaje elimina el ácido láctico",
+          "paragraphs": [
+            "Mucha gente cree que el masaje acelera el riego sanguíneo y arrastra el **ácido láctico** fuera de los músculos cansados.",
+            "Wiltshire y colaboradores lo pusieron a prueba en 2010. Doce personas hicieron un ejercicio intenso de apretar la mano y después se recuperaron con reposo, ejercicio ligero o masaje (effleurage y amasamiento). El riego en el antebrazo fue mayor con el reposo pasivo y menor con el masaje, y el masaje ralentizó la eliminación del **lactato**.",
+            "Fue un estudio pequeño del antebrazo, y midió el riego y el lactato, no cómo se sentían o rendían las personas. Pero es una buena razón para no prometer a tus clientes que el masaje «elimina el ácido láctico»."
+          ],
+          "picture": "Un masajista intenta desatascar el ácido láctico de una pierna con un desatascador, mientras una científica con una carpeta niega con la cabeza.",
+          "memoryAid": {"title": "El masaje no desatasca", "text": "En el estudio de Wiltshire, el masaje redujo el riego del antebrazo y ralentizó la eliminación del lactato. Recuerda del Módulo 17: de todos modos, el lactato tiene coartada para las agujetas."},
+          "onTheCouch": "Si alguien te dice «elimíname el ácido láctico», explícale con amabilidad que el lactato se va solo, y que el masaje ayuda más bien con el dolor muscular y la relajación.",
+          "simpler": "El masaje no elimina el ácido láctico. Un estudio vio que incluso ralentizaba la eliminación del lactato en comparación con el reposo. Además, el lactato se va solo."
+        },
+        {
+          "id": "m19-l3-friction",
+          "heading": "Fricción profunda: popular, pero sin demostrar",
+          "paragraphs": [
+            "El masaje de **fricción profunda**, que hizo famoso James Cyriax (Módulo 18), se usa en tendones y ligamentos. La idea es mantener el tejido móvil y evitar que el tejido cicatricial se pegue donde no debe.",
+            "Una revisión sistemática de la fricción profunda para la tendinopatía encontró algún beneficio junto a otros tratamientos, pero nadie ha demostrado que la fricción funcione por sí sola. Los estudios eran demasiado distintos para combinarlos, y no todos los terapeutas la aplican igual.",
+            "Eso no significa no usarla nunca. Significa decir con sinceridad que las pruebas son limitadas y usarla como una parte de un plan junto con ejercicio de carga."
+          ],
+          "picture": "Un frasco reluciente con la etiqueta «Fricción profunda: ¡hace maravillas!» y debajo, en letra diminuta, «no demostrado por sí sola».",
+          "memoryAid": {"title": "Popular no es demostrado", "text": "Muchos terapeutas usan la fricción profunda, pero la popularidad no es una prueba. Lee la etiqueta antes de hacer la afirmación."},
+          "onTheCouch": "Si usas fricción en un codo de tenista antiguo, di a tu cliente que puede ayudar como parte de su plan, junto a los ejercicios de carga de su fisioterapeuta, en lugar de prometer que lo arreglará.",
+          "simpler": "La fricción profunda se usa mucho en tendones y ligamentos, pero nadie ha demostrado que funcione sola. Úsala con honestidad, como parte de un plan."
+        }
+      ],
+      "questions": [
+        {"id": "m19-q3-1", "prompt": "¿Qué encontraron Wiltshire y colaboradores sobre el masaje tras un ejercicio intenso?", "options": ["Duplicó el riego sanguíneo", "Redujo el riego del antebrazo y ralentizó la eliminación del lactato en comparación con el reposo", "No tuvo ningún efecto", "Eliminó todo el lactato en un minuto"], "explanation": "El masaje no desatasca: el riego y la eliminación del lactato fueron menores con masaje que con reposo pasivo. Duplicar el riego es el mito que ponían a prueba, y «ningún efecto» olvida que incluso ralentizó la eliminación."},
+        {"id": "m19-q3-2", "prompt": "Alguien te pide que le «elimines el ácido láctico». ¿Cuál es la respuesta más honesta?", "options": ["«Sí, eso es justo lo que hace el masaje»", "«El lactato se va solo. El masaje puede ayudar con el dolor muscular y la relajación»", "«El ácido láctico causa todos los dolores musculares»", "«Lo que necesitas es una bebida isotónica»"], "explanation": "Sé sincero: el lactato se va solo, y las verdaderas bazas del masaje son el dolor muscular y la relajación. Darle la razón repite el mito, el ácido láctico no causa las agujetas y una bebida isotónica no es la respuesta."},
+        {"id": "m19-q3-3", "prompt": "¿Qué dijo una revisión sistemática sobre el masaje de fricción profunda para la tendinopatía?", "options": ["Hay pruebas sólidas de que funciona", "Algún beneficio junto a otros tratamientos, pero no se ha demostrado que funcione por sí solo", "Es peligroso y está prohibido", "Funciona mejor que el ejercicio"], "explanation": "Popular no es demostrado: hubo algún beneficio en el codo y el hombro junto a otros tratamientos, pero no se ha demostrado que la fricción funcione sola. No son pruebas sólidas, no está prohibida y la revisión no mostró que supere al ejercicio."},
+        {"id": "m19-q3-4", "prompt": "¿Cuál fue una limitación del estudio de Wiltshire?", "options": ["Usó miles de personas", "Fue un estudio pequeño del antebrazo que midió el riego y el lactato, no cómo se sentían o rendían", "No usó masaje", "Se hizo con caballos"], "explanation": "Doce personas, ejercicio de apretar con la mano en el antebrazo, y midió riego y lactato. Desde luego usó masaje (effleurage y amasamiento), en personas, no en caballos."}
+      ]
+    },
+    {
+      "id": "m19-l4-advanced",
+      "title": "Técnicas avanzadas",
+      "sections": [
+        {
+          "id": "m19-l4-str-mfr",
+          "heading": "Liberación de tejidos blandos y liberación miofascial",
+          "paragraphs": [
+            "La **liberación de tejidos blandos (STR)** se dirige a una parte tensa de un músculo. Cuando estiras un músculo entero, las partes más flexibles hacen casi todo el estiramiento, y el punto tenso puede que apenas cambie.",
+            "Por eso **bloqueas** una parte del músculo: la presionas contra las estructuras de debajo con los pulgares, los dedos, la parte superior del cuerpo o una herramienta de masaje. El bloqueo actúa como un **punto de inserción falso**, así que solo se estira el tejido entre tu bloqueo y el extremo del músculo.",
+            "Después, la articulación se mueve para estirar ese tejido. En la STR pasiva, mueves tú el cuerpo de tu cliente. En la STR activa, hace el movimiento la propia persona.",
+            "La **liberación miofascial (MFR)** es más lenta y suave: un estiramiento de poca carga y larga duración del músculo y su fascia (Módulo 10). Una revisión de ensayos de 2015 vio que la investigación era desigual en calidad y resultados, aunque estudios más nuevos parecían alentadores."
+          ],
+          "picture": "STR: sujetar con el pulgar una cinta elástica larga contra la mesa y tirar de un extremo. Solo se estira la parte que está más allá del pulgar. MFR: retirar el film transparente de un cuenco, despacio, para que no se rompa.",
+          "memoryAid": {"title": "Bloquea y luego estira", "text": "La STR es como un guitarrista que pisa una cuerda contra un traste y solo suena ese tramo corto. Bloquea y luego estira. La MFR es la lenta: poca carga, mucho tiempo."},
+          "onTheCouch": "Para una pantorrilla baja tensa, bloquea el sóleo en la parte baja de la pierna y después lleva el pie de tu cliente hacia arriba, hacia la espinilla. Baja el bloqueo y repite para ir trabajando a lo largo del músculo.",
+          "simpler": "STR: presiona y sujeta una parte del músculo y luego estíralo, de modo que solo se estire lo que está más allá del bloqueo. MFR: un estiramiento suave, lento y largo del músculo y la fascia. Las pruebas sobre la MFR son desiguales."
+        },
+        {
+          "id": "m19-l4-met-pnf",
+          "heading": "Energía muscular y PNF: tu cliente ayuda",
+          "paragraphs": [
+            "Algunas técnicas usan los propios músculos de la persona. En la **técnica de energía muscular (MET)**, que procede de la osteopatía, tu cliente contrae un músculo contra tu resistencia. Después ayudas a estirarlo y relajarlo.",
+            "Hay dos tipos principales. En la **relajación postisométrica**, es el propio músculo tenso el que empuja contra ti sin moverse. En la **inhibición recíproca**, trabaja el músculo contrario (el antagonista), lo que ayuda a relajar el tenso.",
+            "El **estiramiento PNF** (facilitación neuromuscular propioceptiva) funciona de forma parecida. En la **contracción-relajación**, llevas el músculo a estiramiento, tu cliente empuja contra él sin moverse y luego se relaja mientras lo estiras un poco más. La **contracción-relajación-contracción del antagonista** añade al final un empuje con el músculo contrario.",
+            "Sé sincero con la ciencia. Una revisión Cochrane no encontró pruebas convincentes de que la MET funcione sola para el dolor lumbar. Una revisión del PNF vio que sí mejora el rango de movimiento, pero aún no está demostrado por qué. Si se hace justo antes del ejercicio, el PNF puede reducir el rendimiento muscular, así que conviene más después de entrenar que antes de competir."
+          ],
+          "picture": "Un suave tira y afloja: tu cliente tira unos segundos, suelta, y la cuerda (su músculo) te da un poco más de holgura.",
+          "memoryAid": {"title": "MET: Mete Esfuerzo, Tú estiras. PNF: empuja, siesta, más allá", "text": "MET: tu cliente Mete Esfuerzo y luego Tú estiras. PNF: empuja, el músculo se echa una siestecita (se relaja) y entonces lo estiras más allá."},
+          "onTheCouch": "Después de un partido, levanta la pierna estirada de tu cliente hasta que note el estiramiento en los isquiotibiales. Pídele que empuje suavemente el talón contra tu hombro unos segundos y que luego se relaje y suelte el aire mientras subes la pierna un poco más.",
+          "simpler": "La MET y el PNF piden a tu cliente que empuje contra ti y luego se relaje, para poder estirar un poco más. Hay pocas pruebas de que la MET funcione sola, y el PNF justo antes del ejercicio puede bajar el rendimiento."
+        }
+      ],
+      "questions": [
+        {"id": "m19-q4-1", "prompt": "En la liberación de tejidos blandos, ¿qué hace tu bloqueo?", "options": ["Crea un punto de inserción falso, así que solo se estira una parte del músculo", "Hace que todo el músculo se estire por igual", "Impide que la articulación se mueva", "Calienta el músculo como el effleurage"], "explanation": "Bloquea y luego estira: solo se estira el tejido más allá del bloqueo. Estirar todo el músculo es el problema que la STR resuelve, la articulación tiene que moverse para que haya estiramiento y calentar es tarea del effleurage."},
+        {"id": "m19-q4-2", "prompt": "En la relajación postisométrica, ¿qué músculo empuja contra ti?", "options": ["El propio músculo tenso", "El músculo contrario (el antagonista)", "Ninguno: tu cliente se mantiene del todo relajado", "Un músculo del otro lado del cuerpo"], "explanation": "En la relajación postisométrica, el músculo tenso se contrae sin moverse. El antagonista tienta, pero eso es la inhibición recíproca. La MET siempre usa el esfuerzo de tu cliente, así que no es del todo pasiva."},
+        {"id": "m19-q4-3", "prompt": "¿Qué técnica usa un estiramiento de poca carga y larga duración del músculo y la fascia?", "options": ["Liberación de tejidos blandos", "Liberación miofascial", "Contracción-relajación", "Tapotement"], "explanation": "La MFR es la lenta: poca carga, mucho tiempo. La STR tienta porque también estira, pero usa un bloqueo. La contracción-relajación usa un empuje de tu cliente, y el tapotement son golpecitos rápidos."},
+        {"id": "m19-q4-4", "prompt": "Alguien que esprinta pide estiramiento PNF justo antes de su carrera. ¿Por qué podrías sugerir hacerlo después de entrenar?", "options": ["El PNF elimina el lactato que necesita para la carrera", "El PNF solo funciona en músculos fríos", "El PNF justo antes del ejercicio puede reducir el rendimiento muscular", "El PNF siempre debe ir después de la fricción profunda"], "explanation": "Una revisión vio que el PNF antes del ejercicio reducía el rendimiento muscular, pero no cuando se hacía después. Ni el masaje ni los estiramientos eliminan el lactato (lección 19.3), y el PNF no necesita músculos fríos ni fricción previa."}
+      ]
+    }
+  ]
+}

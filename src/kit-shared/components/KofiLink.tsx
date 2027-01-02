@@ -1,12 +1,12 @@
 'use client';
-import { tipPath, recordClick, wordingFor, type TipSpot } from '../lib/kofi';
+import { tipPath, recordClick, wordingFor, type KofiLang, type TipSpot } from '../lib/kofi';
 
 /**
  * Every Ko-fi link in every app (PLAYBOOK section 5.10). Opens the app's own `/tip/<spot>` page in a new tab, so clicks are counted.
  * `look`: "pill" (under the first intro text) or "filled" (everywhere else). `lang`: the page language, for the screen reader text. Web only.
  */
 export default function KofiLink({ spot, look, label, onClick, lang = 'en' }:
-  { spot: TipSpot; look: 'pill' | 'filled'; label: string; onClick?: () => void; lang?: 'en' | 'fr' }) {
+  { spot: TipSpot; look: 'pill' | 'filled'; label: string; onClick?: () => void; lang?: KofiLang }) {
   return (
     <a className={`kofi-link kofi-${look}`} href={tipPath(spot)} target="_blank" rel="noopener" data-placement={spot}
       onClick={() => { recordClick(); onClick?.(); }}>

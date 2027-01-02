@@ -1,0 +1,316 @@
+{
+  "lessons": [
+    {
+      "id": "m13-l1-pelvis",
+      "title": "La ceinture pelvienne",
+      "sections": [
+        {
+          "id": "m13-l1-bones",
+          "heading": "Trois os soudés en un",
+          "paragraphs": [
+            "Chaque os iliaque naît sous forme de trois os distincts, l’**ilium**, l’**ischion** et le **pubis**, qui se soudent à la fin de l’adolescence.",
+            "L’ilium est la grande partie en éventail du haut. L’ischion est à l’arrière et en bas. Le pubis est à l’avant.",
+            "Les trois se rencontrent à l’**acétabulum**, une cupule profonde sur la face externe de l’os iliaque. Cette cupule est la cavité de l’articulation de la hanche.",
+            "Le bassin entier compte quatre os : les deux os iliaques, plus le sacrum et le coccyx à l’arrière."
+          ],
+          "picture": "Tenez-vous debout, les mains sur les hanches. Vos mains reposent sur l’ilium. Asseyez-vous maintenant sur une chaise dure : les os qui appuient sur l’assise sont l’ischion. Le pubis est à l’avant, la partie que l’on garde à l’abri des regards en public.",
+          "memoryAid": {
+            "title": "Mains dessus, assis dessus, devant exposé",
+            "text": "Ilium : là où vont vos mains quand vous vous tenez les mains sur les hanches. Ischion : celui sur lequel vous vous asseyez (« is-chion »). Pubis : à l’avant, où il est poli de le garder privé en public."
+          },
+          "onTheCouch": "Les mains sur les hanches est un vrai contrôle de repère. Quand vous commencez à travailler le bas du dos ou les fessiers, l’ilium vous donne le bord supérieur du bassin à partir duquel travailler.",
+          "simpler": "Chaque os iliaque est formé de trois os soudés : l’ilium (en haut), l’ischion (en bas et à l’arrière) et le pubis (à l’avant). Ils se rencontrent à la cavité de la hanche, l’acétabulum. Les deux os iliaques, plus le sacrum et le coccyx, forment le bassin."
+        },
+        {
+          "id": "m13-l1-landmarks",
+          "heading": "Les bosses que vous pouvez sentir",
+          "paragraphs": [
+            "La **crête iliaque** est le bord supérieur incurvé de l’ilium. On la sent le long de la taille.",
+            "À l’extrémité avant de la crête se trouve l’**épine iliaque antéro-supérieure** (**EIAS**), la pointe osseuse à l’avant de la hanche. Des muscles de la cuisse s’y attachent.",
+            "À l’extrémité arrière de la crête se trouve l’**épine iliaque postéro-supérieure** (**EIPS**). Les muscles et les ligaments qui l’entourent peuvent former une petite fossette dans la peau du bas du dos.",
+            "La **tubérosité ischiatique** est la bosse rugueuse au bas de l’ischion. Elle supporte votre poids quand vous êtes assis, et les muscles de la face arrière de la cuisse s’y attachent."
+          ],
+          "picture": "Une ceinture. La crête iliaque est là où repose la ceinture. La zone de la boucle, à l’avant de chaque côté, est l’EIAS. À l’arrière, deux petites fossettes juste sous la ligne de ceinture marquent l’EIPS.",
+          "memoryAid": {
+            "title": "A pour l’avant, P pour l’arrière",
+            "text": "EIAS : Antérieure (les pointes avant de la ceinture). EIPS : Postérieure (les fossettes du dos). Les deux sont les extrémités de la même crête."
+          },
+          "onTheCouch": "Sur un client allongé à plat ventre, les fossettes de l’EIPS vous aident à trouver les articulations sacro-iliaques, toutes proches. Les tubérosités ischiatiques sont votre repère pour le point de départ des ischio-jambiers : travaillez-y avec précaution et avec un consentement clair.",
+          "simpler": "La crête iliaque est le haut de l’os iliaque, à la taille. L’EIAS est la pointe osseuse à l’avant, l’EIPS se trouve à l’arrière (souvent une fossette), et les tubérosités ischiatiques sont les os de l’assise."
+        },
+        {
+          "id": "m13-l1-joints",
+          "heading": "Les articulations qui verrouillent l’anneau",
+          "paragraphs": [
+            "À l’avant, les deux os iliaques se rejoignent au milieu, à la **symphyse pubienne**.",
+            "À l’arrière, chaque ilium rejoint le sacrum à une **articulation sacro-iliaque** (**SI**). C’est une **articulation synoviale**, mais elle bouge très peu, de quelques millimètres seulement, et elle est maintenue par de solides ligaments.",
+            "Les articulations SI transmettent la charge du haut du corps, depuis la colonne vers les jambes, et elles aident à absorber les chocs.",
+            "Comparez avec la ceinture scapulaire du module 12, qui flotte sur les muscles et bouge librement. Le bassin est construit solide et étroitement uni, car il porte votre poids."
+          ],
+          "picture": "Une arche de pierre. Le sacrum est la clé de voûte en haut, coincée entre les deux os iliaques. Le poids descend de la colonne sur la clé de voûte et ressort par l’arche vers les jambes.",
+          "memoryAid": {
+            "title": "L’épaule flotte, le bassin se verrouille",
+            "text": "Ceinture scapulaire : planche de surf qui flotte, faite pour bouger. Ceinture pelvienne : arche de pierre avec une clé de voûte (le sacrum), faite pour porter le poids."
+          },
+          "onTheCouch": "Des clients désignent parfois une douleur juste au-dessus des fossettes de l’EIPS et l’appellent « mon articulation SI ». Notez l’endroit qu’ils désignent, et orientez si vous avez un doute. Votre rôle concerne les tissus mous autour, et non le diagnostic de l’articulation.",
+          "simpler": "Les os iliaques se rejoignent à l’avant, à la symphyse pubienne, et à l’arrière ils se relient au sacrum par les articulations sacro-iliaques. Les articulations SI bougent à peine. Elles font passer le poids de la colonne vers les jambes."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m13-q1-1",
+          "prompt": "Quels trois os se soudent pour former chaque os iliaque ?",
+          "options": [
+            "Ilium, ischion, pubis",
+            "Ilium, sacrum, coccyx",
+            "Fémur, ilium, pubis",
+            "Ischion, sacrum, pubis"
+          ],
+          "explanation": "L’ilium, l’ischion et le pubis : mains dessus, assis dessus, devant. Le sacrum et le coccyx font partie du bassin mais pas de l’os iliaque, c’est le piège des réponses deux et quatre. Le fémur est l’os de la cuisse."
+        },
+        {
+          "id": "m13-q1-2",
+          "prompt": "Sur quelle partie du bassin vous asseyez-vous ?",
+          "options": [
+            "La crête iliaque",
+            "L’EIAS",
+            "Les tubérosités ischiatiques",
+            "La symphyse pubienne"
+          ],
+          "explanation": "Les tubérosités ischiatiques, « l’ischion » sur lequel on s’assoit. La crête iliaque est l’endroit où les mains reposent à la taille, l’EIAS est la pointe avant de la hanche, et la symphyse pubienne est l’articulation à l’avant."
+        },
+        {
+          "id": "m13-q1-3",
+          "prompt": "Qu’est-ce que l’acétabulum ?",
+          "options": [
+            "La cavité de l’articulation de la hanche",
+            "L’articulation entre le sacrum et l’ilium",
+            "Le bord supérieur de l’ilium",
+            "Un muscle de la hanche"
+          ],
+          "explanation": "La cavité de la hanche, où se rencontrent l’ilium, l’ischion et le pubis. Le sacrum et l’ilium se rejoignent à l’articulation SI, le bord supérieur de l’ilium est la crête iliaque, et c’est un élément osseux, pas un muscle."
+        },
+        {
+          "id": "m13-q1-4",
+          "prompt": "Quel est le rôle principal des articulations sacro-iliaques ?",
+          "options": [
+            "Beaucoup de mouvement, comme l’épaule",
+            "Transmettre la charge de la colonne vers les jambes",
+            "Tourner la cuisse vers l’extérieur",
+            "Relier les deux os iliaques à l’avant"
+          ],
+          "explanation": "Transmettre la charge de la colonne vers les jambes : la clé de voûte de l’arche. Les articulations SI ne bougent que de quelques millimètres, elles n’ont donc rien à voir avec l’épaule. Tourner la cuisse vers l’extérieur est le rôle des muscles, et l’articulation à l’avant est la symphyse pubienne."
+        }
+      ]
+    },
+    {
+      "id": "m13-l2-hip-joint",
+      "title": "L’articulation de la hanche",
+      "sections": [
+        {
+          "id": "m13-l2-joint",
+          "heading": "Une cavité profonde conçue pour porter le poids",
+          "paragraphs": [
+            "L’articulation de la hanche est une **articulation sphéroïde** entre la tête du **fémur** et l’acétabulum.",
+            "Contrairement à la cavité peu profonde de l’épaule, l’acétabulum est profond et enveloppe une grande partie de la **tête fémorale**. Il est encore approfondi par un rebord de fibrocartilage appelé le **labrum acétabulaire**.",
+            "Comme la hanche porte le poids du corps, elle échange un peu d’amplitude de mouvement contre de la stabilité. Elle bouge toujours dans toutes les directions, mais moins loin que l’épaule."
+          ],
+          "picture": "Comparez la balle de golf de l’épaule sur son tee avec un œuf bien calé dans un coquetier. L’œuf peut tourner dans toutes les directions, mais il est bien plus difficile à faire tomber.",
+          "memoryAid": {
+            "title": "Épaule sur tee, hanche dans coquetier",
+            "text": "Épaule : balle sur tee, elle bouge beaucoup et tombe facilement. Hanche : œuf dans un coquetier, elle bouge moins et reste en place. Le labrum est un rebord en caoutchouc sur les deux cupules."
+          },
+          "onTheCouch": "Comme la hanche est si stable, une hanche raide se manifeste en général par une amplitude limitée, et non par une articulation qui paraît lâche. Quand vous mobilisez passivement la hanche d’un client, comparez l’amplitude gauche et droite et notez toute différence.",
+          "simpler": "La hanche est une articulation sphéroïde comme l’épaule, mais sa cavité est beaucoup plus profonde. Elle bouge moins que l’épaule, mais elle est bien plus stable, car elle porte le poids."
+        },
+        {
+          "id": "m13-l2-ligaments",
+          "heading": "Des ligaments qui vissent la hanche en place",
+          "paragraphs": [
+            "La capsule articulaire est solide et s’épaissit en trois ligaments, l’**iliofémoral**, le **pubofémoral** et l’**ischiofémoral**. Chacun tire son nom de l’os dont il part, et les trois rejoignent le fémur.",
+            "Quand vous vous tenez bien droit (extension de la hanche), ces ligaments se tendent et tirent la tête du fémur dans la cavité. Cela vous permet de vous tenir debout avec très peu d’effort musculaire.",
+            "Un petit ligament de la tête du fémur passe à l’intérieur de l’articulation. Il apporte peu de soutien, mais il transporte une artère jusqu’à la tête fémorale.",
+            "Une « hanche cassée » est en général une fracture du **col fémoral**, fréquente chez les personnes âgées, surtout en cas d’ostéoporose. La hanche est aussi sujette à l’**arthrose**."
+          ],
+          "picture": "Un couvercle de bocal. Quand vous vous tenez bien droit, les trois ligaments se tordent comme un couvercle qu’on visse, et ramènent la boule bien serrée dans la cavité.",
+          "memoryAid": {
+            "title": "Se tenir droit, visser",
+            "text": "Iliofémoral, pubofémoral, ischiofémoral : chacun porte le nom d’un des trois os de la hanche vus à la leçon 13.1, et tous se terminent au fémur. Se tenir droit les visse bien."
+          },
+          "onTheCouch": "Les clients plus âgés, ou toute personne ayant une ostéoporose, peuvent avoir eu une fracture ou une prothèse de hanche. Interrogez-les lors de la consultation, car cela peut changer le positionnement et la pression qui reste sans danger.",
+          "simpler": "Trois ligaments solides, nommés d’après les trois os de la hanche, entourent l’articulation. Quand vous vous tenez bien droit, ils se tendent et maintiennent la boule en place. Une hanche cassée est en général une cassure du col du fémur."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m13-q2-1",
+          "prompt": "Pourquoi la hanche est-elle plus stable que l’épaule ?",
+          "options": [
+            "Elle a une cavité plus profonde et des ligaments solides",
+            "Elle n’a pas de labrum",
+            "Elle ne bouge que dans un seul plan",
+            "La coiffe des rotateurs la maintient"
+          ],
+          "explanation": "Une cavité profonde et des ligaments solides : l’œuf dans le coquetier. La hanche a bien un labrum, elle bouge dans les trois plans, et la coiffe des rotateurs appartient à l’épaule, pas à la hanche."
+        },
+        {
+          "id": "m13-q2-2",
+          "prompt": "Que se passe-t-il pour les ligaments de la hanche quand vous vous tenez bien droit ?",
+          "options": [
+            "Ils se relâchent",
+            "Ils se tendent et tirent la tête fémorale dans la cavité",
+            "Ils se déchirent",
+            "Rien, ils ne travaillent qu’assis"
+          ],
+          "explanation": "Ils se tendent, comme on visse le couvercle, ce qui permet de se tenir debout avec peu d’effort musculaire. Le relâchement est le contraire de ce qui se passe, une déchirure n’est pas normale, et ils travaillent le plus en position debout, pas assise."
+        },
+        {
+          "id": "m13-q2-3",
+          "prompt": "Lequel de ces éléments n’est PAS l’un des trois ligaments de la capsule de la hanche ?",
+          "options": [
+            "Iliofémoral",
+            "Pubofémoral",
+            "Ischiofémoral",
+            "Sacrofémoral"
+          ],
+          "explanation": "Sacrofémoral est inventé. Les trois vrais sont nommés d’après les trois os de la hanche (ilium, pubis, ischion). Le sacrum n’est pas un des os de la hanche, c’est ainsi qu’on repère le faux."
+        },
+        {
+          "id": "m13-q2-4",
+          "prompt": "Une « hanche cassée » est en général une fracture de…",
+          "options": [
+            "La crête iliaque",
+            "Le col du fémur",
+            "Le sacrum",
+            "La symphyse pubienne"
+          ],
+          "explanation": "Le col fémoral, la partie étroite juste sous la boule. La crête iliaque et le sacrum sont des os du bassin, et la symphyse pubienne est une articulation, pas la cassure habituelle."
+        }
+      ]
+    },
+    {
+      "id": "m13-l3-hip-muscles",
+      "title": "Les muscles de la hanche",
+      "sections": [
+        {
+          "id": "m13-l3-front",
+          "heading": "Iliopsoas : le releveur de genou",
+          "paragraphs": [
+            "L’**iliopsoas** est formé de deux muscles, le **grand psoas** et l’**iliaque**, qui se rejoignent et s’attachent par un seul tendon au **petit trochanter** du fémur. C’est le fléchisseur le plus puissant de la hanche.",
+            "Le grand psoas part des vertèbres thoraciques basses et lombaires (T12 à L4). L’iliaque part de l’intérieur de la cuvette de l’ilium.",
+            "Comme le psoas s’attache à la colonne, il aide aussi à maintenir la courbure naturelle du bas du dos en position debout, et il peut fléchir le tronc."
+          ],
+          "picture": "Un défilé de fanfare, les genoux levés haut. Chaque levée de genou est l’iliopsoas qui tire le fémur vers le haut, depuis le fond du ventre et du bassin.",
+          "memoryAid": {
+            "title": "Ilio de l’ilium, psoas de la colonne",
+            "text": "Le nom indique où il se trouve : ilio- vient de l’ilium, psoas vient de la colonne lombaire. Ensemble, ils lèvent le genou."
+          },
+          "movements": {
+            "everyday": "Monter les escaliers, sortir d’une voiture et sprinter.",
+            "yoga": "Maintenir les jambes levées dans la Posture du bateau, et lever le genou dans l’Arbre. Il s’allonge sur la jambe arrière de la Fente basse."
+          },
+          "onTheCouch": "Les clients qui restent assis toute la journée ou font beaucoup de vélo gardent leurs hanches fléchies pendant des heures. L’iliopsoas se trouve profondément dans l’abdomen : travaillez-le avec grand soin, ou détendez-le par des étirements plutôt que par une pression profonde.",
+          "simpler": "L’iliopsoas est le principal muscle qui lève le genou (flexion de la hanche). Il est formé du grand psoas, qui part de la partie basse de la colonne, et de l’iliaque, qui part de l’intérieur du bassin."
+        },
+        {
+          "id": "m13-l3-glutes",
+          "heading": "Les fessiers : puissance et équilibre",
+          "paragraphs": [
+            "Le **grand fessier** est le plus gros des trois et l’extenseur principal de la hanche : il pousse la cuisse vers l’arrière, comme dans la montée des escaliers ou quand on se relève d’une position accroupie.",
+            "Le **moyen fessier** et le **petit fessier** se trouvent en dessous, sur le côté du bassin. Ils abduisent la cuisse (la font sortir sur le côté) et la tournent vers l’intérieur.",
+            "Leur rôle le plus important est de maintenir le bassin à l’horizontale. Quand vous vous tenez sur une jambe, le moyen fessier de ce côté empêche le bassin de tomber de l’autre côté. S’il est faible, la hanche opposée s’abaisse à chaque pas, c’est la **marche de Trendelenburg**.",
+            "Le **tenseur du fascia lata** (**TFL**) se trouve à l’avant de la hanche. Avec le grand fessier, il tire sur la **bandelette ilio-tibiale** (**BIT**), une longue bande de fascia résistant qui descend le long de la face externe de la cuisse jusqu’au tibia."
+          ],
+          "picture": "Un serveur qui marche en portant un plateau de boissons. Le moyen fessier est la main stable du serveur, qui garde le plateau (votre bassin) à l’horizontale à chaque pas. Si la main est faible, les boissons glissent du côté opposé.",
+          "memoryAid": {
+            "title": "Le maxi pousse, le moyen équilibre",
+            "text": "Le grand fessier est la puissance maximale pour pousser vers l’arrière (escaliers, squats). Le moyen fessier se trouve au milieu de votre côté et garde le plateau horizontal quand vous marchez."
+          },
+          "movements": {
+            "everyday": "Grand fessier : escaliers, côtes et se relever. Moyen et petit fessiers : marcher, faire des pas de côté et se tenir sur une jambe.",
+            "yoga": "Le grand fessier lève les hanches dans le Pont. Le moyen et le petit fessiers stabilisent le bassin dans l’Arbre et le Guerrier 3."
+          },
+          "onTheCouch": "Observez un client marcher avant le soin. Si un côté du bassin s’abaisse à chaque pas, le moyen fessier de la jambe d’appui est peut-être faible. Notez-le pour une orientation ou des conseils d’exercice. La bandelette ilio-tibiale est elle-même un fascia résistant, travaillez donc les muscles qui tirent dessus plutôt que de frotter la bandelette.",
+          "simpler": "Le grand fessier pousse la jambe vers l’arrière. Le moyen et le petit fessiers éloignent la jambe sur le côté et maintiennent le bassin à l’horizontale quand vous marchez. Le TFL et le grand fessier tirent sur la bandelette ilio-tibiale, le long de l’extérieur de la cuisse."
+        },
+        {
+          "id": "m13-l3-deep",
+          "heading": "Rotateurs profonds et adducteurs",
+          "paragraphs": [
+            "Sous le grand fessier se trouvent six petits rotateurs latéraux profonds : le **piriforme**, l’**obturateur interne**, l’obturateur externe, les jumeaux supérieur et inférieur, et le carré fémoral. Ils tournent la cuisse vers l’extérieur et aident à stabiliser l’articulation de la hanche.",
+            "Le piriforme (du latin « en forme de poire ») va de la face antérieure du sacrum au **grand trochanter**. Le **nerf sciatique** quitte en général le bassin juste en dessous. Chez certaines personnes, le nerf, ou une partie de celui-ci, traverse le muscle.",
+            "Sur la face interne de la cuisse, les **adducteurs** (long, court et grand adducteurs) ramènent les jambes l’une vers l’autre. Le **pectiné** aide aussi."
+          ],
+          "picture": "Une poire posée sur une grosse corde. La poire est le piriforme, la corde est le nerf sciatique. Si la poire se tend et s’alourdit, elle peut écraser la corde en dessous.",
+          "memoryAid": {
+            "title": "La poire sur la corde",
+            "text": "Piriforme veut dire en forme de poire. Le nerf sciatique passe juste sous la poire, donc un piriforme tendu peut le comprimer et envoyer des symptômes dans la fesse et la jambe."
+          },
+          "movements": {
+            "everyday": "Rotateurs : tourner le pied vers l’extérieur pour sortir d’une voiture. Adducteurs : serrer les genoux quand on monte à cheval.",
+            "yoga": "Les rotateurs profonds aident à tourner la cuisse avant vers l’extérieur dans le Guerrier 2. Les adducteurs s’allongent dans la Posture du papillon et les flexions jambes écartées."
+          },
+          "onTheCouch": "Une douleur de fesse qui s’aggrave en position assise peut venir d’un piriforme qui irrite le nerf sciatique. Des picotements, un engourdissement ou une faiblesse dans la jambe sont des signes pour s’arrêter et orienter, car ils demandent un examen médical.",
+          "simpler": "Six petits muscles profonds sous les fessiers font tourner la cuisse vers l’extérieur. Le plus gros est le piriforme, et le nerf sciatique passe juste en dessous. Les adducteurs de l’intérieur de la cuisse rapprochent les jambes."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m13-q3-1",
+          "prompt": "Quel muscle est le fléchisseur le plus puissant de la hanche ?",
+          "options": [
+            "Le grand fessier",
+            "L’iliopsoas",
+            "Le piriforme",
+            "Le grand adducteur"
+          ],
+          "explanation": "L’iliopsoas, le releveur de genou. Le grand fessier fait l’inverse, l’extension. Le piriforme fait tourner la cuisse vers l’extérieur, et le grand adducteur rapproche surtout les jambes."
+        },
+        {
+          "id": "m13-q3-2",
+          "prompt": "La hanche gauche d’un client s’abaisse à chaque fois qu’il se tient sur sa jambe droite. Quel muscle est probablement faible ?",
+          "options": [
+            "Le moyen fessier gauche",
+            "Le moyen fessier droit",
+            "L’iliopsoas droit",
+            "Le piriforme gauche"
+          ],
+          "explanation": "Le moyen fessier droit, la main stable de la jambe d’appui. Le côté gauche est la réponse tentante, parce que c’est là que l’on voit l’abaissement, mais c’est le muscle du côté d’appui qui doit garder le plateau horizontal. L’iliopsoas et le piriforme ne mettent pas principalement le bassin à niveau."
+        },
+        {
+          "id": "m13-q3-3",
+          "prompt": "Quel nerf passe en général juste sous le piriforme ?",
+          "options": [
+            "Le nerf fémoral",
+            "Le nerf sciatique",
+            "Le nerf radial",
+            "Le nerf vague"
+          ],
+          "explanation": "Le nerf sciatique, la corde sous la poire. Le nerf fémoral descend à l’avant de la cuisse, le nerf radial est dans le bras, et le nerf vague est un nerf crânien vu au module 6."
+        },
+        {
+          "id": "m13-q3-4",
+          "prompt": "Quel muscle est l’extenseur principal de la hanche ?",
+          "options": [
+            "Le grand fessier",
+            "Le petit fessier",
+            "Le tenseur du fascia lata",
+            "L’iliaque"
+          ],
+          "explanation": "Le grand fessier, la poussée maximale pour les escaliers et les squats. Le petit fessier éloigne et tourne la cuisse vers l’intérieur, le TFL agit sur la bandelette ilio-tibiale, et l’iliaque fait partie de l’iliopsoas, un fléchisseur."
+        },
+        {
+          "id": "m13-q3-5",
+          "prompt": "Que font les adducteurs ?",
+          "options": [
+            "Ils éloignent la jambe sur le côté",
+            "Ils rapprochent les jambes l’une de l’autre",
+            "Ils lèvent le genou",
+            "Ils tournent la cuisse vers l’extérieur"
+          ],
+          "explanation": "Ils rapprochent les jambes, en les ramenant vers la ligne médiane. S’éloigner sur le côté est l’abduction (moyen et petit fessiers), lever le genou est le rôle de l’iliopsoas, et tourner vers l’extérieur est le rôle des rotateurs profonds."
+        }
+      ]
+    }
+  ]
+}

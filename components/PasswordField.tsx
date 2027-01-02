@@ -1,3 +1,4 @@
+import { useT } from '../src/i18n';
 import { useId, useState } from 'react';
 
 /**
@@ -7,12 +8,13 @@ import { useId, useState } from 'react';
  */
 export default function PasswordField({ value, onChange, mode = 'current', error, hint }:
   { value: string; onChange: (v: string) => void; mode?: 'current' | 'new'; error?: string | null; hint?: string }) {
+  const t = useT();
   const id = useId();
   const [hidden, setHidden] = useState(false);
   const describedBy = [hint && `${id}-hint`, error && `${id}-error`].filter(Boolean).join(' ') || undefined;
   return (
     <div className="kit-field">
-      <label htmlFor={`${id}-pw`}>Password</label>
+      <label htmlFor={`${id}-pw`}>{t('Password')}</label>
       {hint && <p className="kit-hint" id={`${id}-hint`}>{hint}</p>}
       {error && <p className="kit-error" id={`${id}-error`}>{error}</p>}
       <div className="kit-pw-row">
@@ -31,7 +33,7 @@ export default function PasswordField({ value, onChange, mode = 'current', error
             <path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z" /><circle cx="12" cy="12" r="3" />
           </svg>
         )}
-        <span>{hidden ? 'Show' : 'Hide'}</span>
+        <span>{hidden ? t('Show') : t('Hide')}</span>
       </button>
       </div>
     </div>

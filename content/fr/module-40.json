@@ -1,0 +1,361 @@
+{
+  "lessons": [
+    {
+      "id": "m40-l1-room",
+      "title": "Aménager la salle de soins",
+      "sections": [
+        {
+          "id": "m40-l1-space",
+          "heading": "Espace, intimité et sécurité",
+          "paragraphs": [
+            "Votre cahier suggère une salle d’environ 8 à 16 mètres carrés, avec environ un mètre libre de chaque côté de la table, pour pouvoir en faire le tour.",
+            "**Accès** : une personne en fauteuil roulant ou avec un genou douloureux peut-elle entrer ? Y a-t-il des toilettes à proximité ?",
+            "**Intimité** : une porte qui ferme, des fenêtres occultées, et un endroit pour se changer. Affichez un panneau « séance en cours ».",
+            "**Sol** : propre, sec, sans tapis qui glissent ni câbles qui traînent. L’huile rend le sol glissant, essuyez donc les gouttes immédiatement.",
+            "**Lavage** : vous avez besoin d’eau chaude courante, de savon et d’un moyen de sécher vos mains à proximité.",
+            "**Rangement et déchets** : un placard pour le linge propre, un bac séparé avec couvercle pour le linge utilisé, et une poubelle avec sac. Rangez les dossiers clients sous clé."
+          ],
+          "picture": "Une petite chambre d’hôtel. Chaque chose a sa place, et rien ne gêne le lit.",
+          "memoryAid": {
+            "title": "Un mètre tout autour",
+            "text": "Si vous pouvez faire le tour les bras écartés, la place est suffisante."
+          },
+          "onTheCouch": "Allongez-vous sur votre propre table et regardez le plafond, puis asseyez-vous et regardez autour de vous. Vous repérerez l’ampoule trop vive, le courant d’air et le coin poussiéreux.",
+          "simpler": "Laissez de la place pour faire le tour de la table. Préservez l’intimité, gardez la pièce propre et sèche, et prévoyez un endroit où vous laver les mains."
+        },
+        {
+          "id": "m40-l1-senses",
+          "heading": "Chaud, tamisé, calme",
+          "paragraphs": [
+            "**Chaleur** : une personne allongée immobile, la peau nue, se refroidit vite. Le minimum habituel sur le lieu de travail est de 16 °C, et un client en massage a besoin d’une température plus élevée. Ayez une couverture prête, et demandez.",
+            "**Lumière** : douce, et qui ne brille pas dans les yeux. Assez vive pour que vous voyiez bien la peau.",
+            "**Son** : une musique basse, ou le silence. Votre cahier suggère environ 40 décibels, le niveau d’une bibliothèque silencieuse. Vous avez en général besoin d’une licence pour diffuser de la musique enregistrée dans une entreprise.",
+            "**Air** : aérez la pièce entre deux clients.",
+            "**Odeur** : neutre est le choix le plus sûr. Un parfum peut déclencher des maux de tête ou paraître trop fort à certaines personnes.",
+            "**Décor** : couleurs calmes et peu d’encombrement. Adaptez-le à vos clients : un athlète préférera peut-être un décor de clinique à des bougies."
+          ],
+          "picture": "Une salle de cinéma juste avant le film : chaude, tamisée, silencieuse, et vous savez où est la sortie.",
+          "memoryAid": {
+            "title": "Contrôle des cinq sens",
+            "text": "Voir, entendre, sentir, toucher, et goûter (un verre d’eau prêt)."
+          },
+          "onTheCouch": "Demandez « comment trouvez-vous la température ? » une fois le client couvert, puis à nouveau à mi-séance.",
+          "simpler": "Rendez la pièce chaude, doucement éclairée, calme et aérée. Demandez à la personne si elle est à l’aise."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m40-q1-1",
+          "prompt": "Quel espace le cahier suggère-t-il autour de la table ?",
+          "options": [
+            "Aucun, la poser contre le mur",
+            "Environ un mètre de chaque côté",
+            "Environ dix mètres",
+            "Juste assez pour un pied"
+          ],
+          "explanation": "Vous devez pouvoir faire le tour et prendre une position en fente. Contre un mur, vous devriez vous étirer par-dessus le client, ce qui sollicite votre dos."
+        },
+        {
+          "id": "m40-q1-2",
+          "prompt": "Pourquoi la pièce doit-elle être plus chaude qu’un bureau ordinaire ?",
+          "options": [
+            "L’huile gèle à la température d’un bureau",
+            "La loi fixe 30 °C pour le massage",
+            "Cela fait travailler le thérapeute plus vite",
+            "Le client est allongé immobile, la peau nue"
+          ],
+          "explanation": "Un corps immobile avec de l’huile sur la peau nue perd de la chaleur. Le minimum habituel sur le lieu de travail n’est qu’un point de départ : fiez-vous à ce que ressent le client."
+        },
+        {
+          "id": "m40-q1-3",
+          "prompt": "De l’huile tombe sur le sol en pleine séance. Que faites-vous ?",
+          "options": [
+            "L’essuyer immédiatement",
+            "Attendre la fin de la journée",
+            "La recouvrir avec un tapis qui glisse",
+            "Dire au client d’enjamber la flaque"
+          ],
+          "explanation": "Une glissade pourrait vous blesser, vous ou le client. Un tapis qui glisse sur de l’huile aggrave le risque."
+        },
+        {
+          "id": "m40-q1-4",
+          "prompt": "Pourquoi une odeur neutre est-elle le choix le plus sûr ?",
+          "options": [
+            "Les parfums sont interdits dans les cliniques",
+            "L’odeur empêche l’huile d’agir",
+            "Les parfums forts gênent certaines personnes",
+            "Les clients ne sentent rien allongés"
+          ],
+          "explanation": "Certaines personnes ont des maux de tête ou se sentent mal avec un parfum. Demandez avant d’utiliser une senteur."
+        }
+      ]
+    },
+    {
+      "id": "m40-l2-couch",
+      "title": "Choisir et entretenir votre table",
+      "sections": [
+        {
+          "id": "m40-l2-choose",
+          "heading": "Quelle table ?",
+          "paragraphs": [
+            "**Hauteur** : tenez-vous à côté, le bras pendant et le poing relâché. Vos phalanges doivent effleurer le dessus. Abaissez la table pour le travail profond ou pour un client corpulent. Relevez-la pour le travail léger.",
+            "Les recherches sur la posture des masseurs confirment que la hauteur de table compte. Une table réglable par pédale ou par moteur est la plus respectueuse de votre dos.",
+            "**Largeur** : environ 61 cm est la norme, selon votre cahier. Une table plus large convient aux clients corpulents, mais vous devez tendre les bras plus loin.",
+            "**Charge** : vérifiez la limite du fabricant. Votre cahier indique environ 225 kg comme valeur typique. N’oubliez pas que votre propre poids, quand vous vous penchez, compte aussi.",
+            "**Dossier** : utile pour les clients qui ne peuvent pas rester allongés à plat. Une table plate est plus légère à transporter.",
+            "**Rembourrage** : une mousse ferme qui ne s’affaisse pas jusqu’à la planche. Ajoutez un support de visage, des coussins d’appui et des repose-bras.",
+            "**Garantie** : souvent d’environ deux ans."
+          ],
+          "picture": "Acheter des chaussures de randonnée. L’ajustement passe en premier, la couleur en dernier.",
+          "memoryAid": {
+            "title": "Les phalanges effleurent la table",
+            "text": "Le test rapide de la hauteur."
+          },
+          "onTheCouch": "Avant chaque client, regardez qui arrive et réglez la hauteur. Un client à la cage thoracique profonde est plus haut une fois allongé qu’un client mince.",
+          "simpler": "Vos phalanges doivent juste toucher le dessus de la table. Vérifiez le poids qu’elle supporte. Une table réglable est idéale."
+        },
+        {
+          "id": "m40-l2-care",
+          "heading": "Liste de matériel et entretien",
+          "paragraphs": [
+            "**Matériel** : table et housses, drap d’examen en papier, au moins deux grandes serviettes par client, une couverture, des oreillers et des coussins d’appui, un produit de massage en flacons à pompe, des mouchoirs, des lingettes, du gel hydroalcoolique, une poubelle, un chariot, une horloge, de l’eau et des gobelets, des formulaires de consultation, une trousse de premiers secours.",
+            "**Entretien de la table** : essuyez le vinyle avec un chiffon doux et de l’eau savonneuse, puis utilisez un désinfectant autorisé par le fabricant. Pas de solvants, car ils fissurent le vinyle.",
+            "**Sécurité** : vérifiez les pieds, les verrous, les câbles et les charnières avant chaque séance. Si quelque chose est desserré, retirez la table de l’usage."
+          ],
+          "picture": "Un pilote qui fait le tour de l’avion avant le décollage. Cela prend une minute, et se fait à chaque fois.",
+          "memoryAid": {
+            "title": "Pieds, verrous, charge",
+            "text": "Trois vérifications avant que quiconque ne monte."
+          },
+          "onTheCouch": "Appuyez sur la table des deux mains à chaque extrémité avant le premier client de la journée.",
+          "simpler": "Ayez des serviettes, des oreillers et des mouchoirs propres prêts. Nettoyez la table à l’eau savonneuse. Vérifiez qu’elle est solide avant que quelqu’un ne s’allonge dessus."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m40-q2-1",
+          "prompt": "Quel est le test rapide pour la hauteur de table ?",
+          "options": [
+            "Le dessus est à la hauteur de votre poitrine",
+            "Les phalanges d’un poing relâché effleurent le dessus",
+            "Vous pouvez vous asseoir dessus les pieds à plat",
+            "C’est la hauteur d’un plan de travail de cuisine"
+          ],
+          "explanation": "La hauteur des phalanges vous permet de vous pencher avec les bras tendus et le dos long. À hauteur de poitrine, vous pousseriez avec les épaules."
+        },
+        {
+          "id": "m40-q2-2",
+          "prompt": "Pourquoi éviter les solvants sur une table en vinyle ?",
+          "options": [
+            "Ils la rendent trop propre",
+            "Ils réchauffent la mousse",
+            "Ce sont les seuls produits qui enlèvent l’huile",
+            "Ils peuvent endommager le revêtement"
+          ],
+          "explanation": "Les solvants dessèchent et fissurent le vinyle, et les fissures retiennent les microbes. L’eau savonneuse enlève bien l’huile."
+        },
+        {
+          "id": "m40-q2-3",
+          "prompt": "Vous avez un client très corpulent aujourd’hui. Comment modifier la table ?",
+          "options": [
+            "L’abaisser",
+            "La relever",
+            "L’incliner sur un côté",
+            "Retirer le rembourrage"
+          ],
+          "explanation": "Un corps large relève votre surface de travail, donc une table plus basse vous ramène à une hauteur où vous pouvez utiliser votre poids."
+        },
+        {
+          "id": "m40-q2-4",
+          "prompt": "Un pied de la table vacille avant une séance. Que faites-vous ?",
+          "options": [
+            "Demander au client de rester immobile",
+            "Mettre un livre dessous",
+            "Ne pas l’utiliser avant la réparation",
+            "Ne l’utiliser que pour les clients légers"
+          ],
+          "explanation": "Un effondrement pourrait blesser gravement quelqu’un, quel que soit son poids. Signalez-le ou réparez-le avant de réutiliser la table."
+        }
+      ]
+    },
+    {
+      "id": "m40-l3-mediums",
+      "title": "Huiles, crèmes, poudres, gels et cires",
+      "sections": [
+        {
+          "id": "m40-l3-types",
+          "heading": "Choisir le bon glissement",
+          "paragraphs": [
+            "Un **support de massage** permet à vos mains de glisser sans tirer sur la peau ni sur les poils.",
+            "**Huile** : long glissement, une petite quantité suffit. Peut tacher et rancir.",
+            "**Crème ou lotion** : pénètre plus vite, donc vous en remettez davantage. Bonne pour les mains, les pieds et le visage.",
+            "**Poudre** : prise sèche et pression plus profonde, convient à la peau grasse. Ne la secouez jamais dans l’air, car respirer de la poussière irrite.",
+            "**Gel** : à base d’eau, léger, et sèche vite. Moins bon pour la peau sèche.",
+            "**Baume ou cire** : glissement faible et forte prise, donc bon pour le travail profond et thérapeutique. Cela peut tirer les poils. Prélevez le produit avec une spatule propre, et vérifiez l’absence d’huiles de fruits à coque."
+          ],
+          "picture": "Patins à glace, baskets et chaussures d’escalade. L’huile glisse, la crème est entre les deux, la cire accroche.",
+          "memoryAid": {
+            "title": "Plus de glisse, moins de prise",
+            "text": "Les longs gestes relaxants veulent du glissement. Le travail profond et lent veut de la prise."
+          },
+          "onTheCouch": "Essayez le même geste d’avant-bras avec l’huile, puis avec la cire. Vous sentirez pourquoi les thérapeutes sportifs apprécient la cire.",
+          "simpler": "L’huile glisse et convient aux longs gestes. La cire accroche et convient au travail profond. La crème se situe entre les deux."
+        },
+        {
+          "id": "m40-l3-oils",
+          "heading": "Les huiles de votre cahier",
+          "paragraphs": [
+            "Ces descriptions viennent de votre cahier. Elles sont utiles pour choisir et pour l’examen. Ce ne sont pas des promesses qu’une huile traite une affection.",
+            "**Amande douce** : légère, convient à la plupart des peaux. **À éviter en cas d’allergie aux fruits à coque.**",
+            "**Pépins de raisin** : très légère, sans odeur, convient à toutes les peaux.",
+            "**Noyau d’abricot** : légère, pénètre lentement, choisie pour les peaux âgées ou sensibles. L’abricot appartient au même groupe botanique que l’amande, donc demandez avant de l’utiliser sur une personne allergique aux amandes.",
+            "**Avocat** : épaisse et riche, à mélanger avec une huile plus légère.",
+            "**Onagre** : riche et coûteuse, à utiliser dans un mélange.",
+            "**Jojoba** : en réalité une cire liquide, convient à toutes les peaux, et coûteuse.",
+            "**Les huiles essentielles** sont différentes. Ce sont des extraits végétaux puissants, et leur usage demande une formation en aromathérapie."
+          ],
+          "picture": "Un nuancier de peinture du plus fin au plus épais : pépins de raisin, amande, abricot, jojoba, avocat.",
+          "memoryAid": {
+            "title": "Le raisin convient à tous",
+            "text": "Si vous voulez une seule huile légère qui ne vient pas d’un fruit à coque, commencez par les pépins de raisin."
+          },
+          "onTheCouch": "Gardez une huile légère sans fruit à coque et une cire. Cela couvre la plupart des clients sportifs.",
+          "simpler": "L’huile de pépins de raisin est légère et convient à la plupart des gens. L’huile d’amande est une huile de fruit à coque : ne l’utilisez pas si la personne est allergique aux fruits à coque."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m40-q3-1",
+          "prompt": "Quel support donne le plus de prise pour un travail lent et profond ?",
+          "options": [
+            "L’huile",
+            "Le baume ou la cire",
+            "Le gel",
+            "La poudre secouée dans l’air"
+          ],
+          "explanation": "La cire a un faible glissement, donc vos mains tiennent le tissu. L’huile glisse, ce qui convient mieux aux longs gestes fluides."
+        },
+        {
+          "id": "m40-q3-2",
+          "prompt": "Quelle huile faut-il éviter en cas d’allergie aux fruits à coque ?",
+          "options": [
+            "Pépins de raisin",
+            "Olive",
+            "Tournesol",
+            "Amande douce"
+          ],
+          "explanation": "L’huile d’amande peut conserver une partie des protéines du fruit à coque, surtout lorsqu’elle est peu raffinée. Vérifiez aussi les cires et les mélanges, qui peuvent en contenir."
+        },
+        {
+          "id": "m40-q3-3",
+          "prompt": "Pourquoi ne jamais secouer de la poudre directement au-dessus d’un client ?",
+          "options": [
+            "La poussière peut irriter les poumons et les yeux",
+            "Elle fond dans l’huile",
+            "Elle tache le plafond",
+            "Elle rend la pression trop légère"
+          ],
+          "explanation": "Mettez-en un peu dans vos mains, loin des visages. Les nuages de poussière sont désagréables pour vous deux."
+        },
+        {
+          "id": "m40-q3-4",
+          "prompt": "Un client demande une huile essentielle de lavande, et vous n’avez pas de formation en aromathérapie. Que répondez-vous ?",
+          "options": [
+            "Je la mettrai pure",
+            "J’en ajouterai beaucoup, car c’est naturel",
+            "Je n’ai pas de formation en huiles essentielles, j’utiliserai donc une huile simple",
+            "Je devinerai une quantité sûre"
+          ],
+          "explanation": "Les huiles essentielles sont puissantes et peuvent irriter la peau ou être inadaptées à certaines personnes. Naturel ne veut pas dire sans danger, et votre assurance peut ne pas vous couvrir."
+        }
+      ]
+    },
+    {
+      "id": "m40-l4-oil-safety",
+      "title": "Tests cutanés, allergies, rangement et serviettes",
+      "sections": [
+        {
+          "id": "m40-l4-patch",
+          "heading": "Tests cutanés et allergies",
+          "paragraphs": [
+            "Demandez à chaque client ses allergies avant d’ouvrir un flacon, y compris pour les fruits à coque, les pansements, le latex et les parfums.",
+            "**Test cutané**, tel que l’enseigne votre cahier : lavez et séchez le pli du coude, appliquez un peu du produit, laissez agir 24 heures, et regardez s’il y a rougeur, démangeaison ou boutons. En cas de réaction, n’utilisez pas le produit.",
+            "Les réactions cutanées peuvent mettre des heures, voire des jours, à apparaître. Un test sans réaction réduit le risque sans l’éliminer. **Ne faites jamais de test cutané à une personne ayant une allergie grave connue** à un ingrédient. Écartez simplement le produit.",
+            "Si la peau réagit pendant une séance : arrêtez, essuyez le produit, lavez à l’eau, et refroidissez la zone avec un linge humide. Donnez au client le nom du produit.",
+            "**Appelez le numéro d’urgence de votre pays** si les lèvres, la langue ou la gorge gonflent, si la respiration est difficile, ou si la personne s’effondre. Si elle a un stylo d’adrénaline, elle doit l’utiliser immédiatement."
+          ],
+          "picture": "Tester une goutte de peinture au dos d’une porte avant de peindre la pièce.",
+          "memoryAid": {
+            "title": "Coude, un jour, des rougeurs ?",
+            "text": "Où, combien de temps, et ce que vous cherchez."
+          },
+          "onTheCouch": "Gardez la liste complète des ingrédients de chaque produit dans un classeur. Si un client réagit, vous pouvez la lui montrer en quelques secondes.",
+          "simpler": "Essayez un peu à l’intérieur du coude pendant un jour. Si cela rougit ou démange, n’utilisez pas le produit. Si quelqu’un ne peut plus respirer, appelez le numéro d’urgence de votre pays."
+        },
+        {
+          "id": "m40-l4-store",
+          "heading": "Ranger l’huile et laver les serviettes",
+          "paragraphs": [
+            "Conservez la **fiche de données de sécurité** et l’étiquette de chaque produit. Si vous transvasez de l’huile, étiquetez le nouveau flacon avec le nom et la date.",
+            "Conservez l’huile dans un endroit frais et sombre, bouchée, debout, et hors de portée des enfants. Votre cahier indique que l’huile ouverte se conserve environ un an. Si elle sent l’aigre ou le vieux fruit à coque, jetez-la.",
+            "Un massage complet du corps utilise environ 20 à 25 ml. Versez-la d’abord dans vos mains, réchauffez-la, puis touchez le client. Ne remettez jamais le reste dans le flacon, car cela propage des microbes.",
+            "**Les serviettes huileuses peuvent prendre feu.** L’huile restée dans le coton peut chauffer d’elle-même après un séchage chaud, même sans flamme. Le conseil des pompiers : utilisez une lessive qui élimine vraiment l’huile, laissez le sèche-linge finir son **cycle de refroidissement**, secouez les serviettes, et ne les empilez ni ne les mettez en sac tant qu’elles sont tièdes."
+          ],
+          "picture": "Un tas de compost qui fume par temps froid. La chaleur s’accumule au centre, là où personne ne la voit.",
+          "memoryAid": {
+            "title": "Bien laver, refroidir, étaler",
+            "text": "Ne jamais les empiler tièdes."
+          },
+          "onTheCouch": "Ne sortez les serviettes que lorsqu’elles sont froides au toucher, et pliez-les le lendemain si possible.",
+          "simpler": "Gardez l’huile au frais et à l’abri de la lumière, avec une étiquette. Ne remettez jamais l’huile usagée dans le flacon. Laissez refroidir complètement les serviettes avant de les empiler, car des serviettes tièdes et huileuses peuvent prendre feu."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m40-q4-1",
+          "prompt": "Combien de temps le test cutané du cahier reste-t-il en place ?",
+          "options": [
+            "5 minutes",
+            "24 heures",
+            "1 heure",
+            "2 semaines"
+          ],
+          "explanation": "Beaucoup de réactions cutanées sont lentes, donc quelques minutes ne suffisent pas. Même un jour sans réaction n’est pas une garantie complète."
+        },
+        {
+          "id": "m40-q4-2",
+          "prompt": "Un client a déjà eu une réaction grave aux fruits à coque. Que faites-vous de votre huile d’amande ?",
+          "options": [
+            "La tester sur lui",
+            "En utiliser une petite quantité",
+            "L’utiliser seulement sur le dos",
+            "La retirer complètement et utiliser un produit sans fruit à coque"
+          ],
+          "explanation": "En cas d’allergie grave connue, même un test pourrait être dangereux. Choisissez autre chose, et vérifiez que vos serviettes et votre cire ne contiennent pas de fruits à coque."
+        },
+        {
+          "id": "m40-q4-3",
+          "prompt": "Pourquoi une pile de serviettes de massage fraîchement séchées peut-elle prendre feu ?",
+          "options": [
+            "L’huile restée dans le coton peut chauffer d’elle-même pendant que la pile est tiède",
+            "Le coton est naturellement explosif",
+            "La lessive brûle",
+            "Des étincelles statiques provoquées par le pliage"
+          ],
+          "explanation": "L’huile restante réagit et dégage de la chaleur, qui reste piégée dans une pile tiède. La bien laver et laisser refroidir les serviettes évite le problème."
+        },
+        {
+          "id": "m40-q4-4",
+          "prompt": "Vous avez versé trop d’huile. Que devient le reste ?",
+          "options": [
+            "Le remettre dans le flacon",
+            "Le garder pour le client suivant",
+            "Le jeter",
+            "L’utiliser sur les charnières de la table"
+          ],
+          "explanation": "Une huile qui a été au contact d’un client peut porter des microbes. La reverser abîmerait tout le flacon."
+        }
+      ]
+    }
+  ]
+}

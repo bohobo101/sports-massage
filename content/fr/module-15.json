@@ -1,0 +1,290 @@
+{
+  "lessons": [
+    {
+      "id": "m15-l1-posture",
+      "title": "La posture",
+      "sections": [
+        {
+          "id": "m15-l1-what",
+          "heading": "Ce qu’est vraiment la posture",
+          "paragraphs": [
+            "La **posture** est la position de votre corps dans l’espace qui vous maintient en équilibre, que vous soyez immobile ou en mouvement. Elle est surtout automatique : vos muscles s’ajustent en permanence contre la gravité sans que vous y pensiez.",
+            "La **posture statique** consiste à tenir une position immobile, comme attendre dans une file. La **posture dynamique** consiste à rester en équilibre pendant que vous bougez, en marchant ou en tendant le bras."
+          ],
+          "picture": "Un funambule. Même quand il se tient « immobile » sur le fil, il fait sans cesse de petites corrections. Votre corps fait la même chose toute la journée, mais sur un sol bien ferme.",
+          "memoryAid": {
+            "title": "Statique reste debout, dynamique danse",
+            "text": "La posture statique, c’est rester debout sans bouger. La posture dynamique, c’est garder l’équilibre en dansant. Les deux sont surtout automatiques."
+          },
+          "onTheCouch": "Observez vos clients debout et en train de marcher quand ils arrivent. La façon dont ils se tiennent sans y penser vous en dit plus que de leur demander de « se tenir droit ».",
+          "simpler": "La posture est la façon dont votre corps se tient en équilibre, à l’arrêt (statique) et en mouvement (dynamique). Elle se fait surtout sans que vous y pensiez."
+        },
+        {
+          "id": "m15-l1-plumb",
+          "heading": "Le fil à plomb",
+          "paragraphs": [
+            "Une façon courante de vérifier la posture debout de profil est le **fil à plomb**, une ligne verticale imaginaire.",
+            "Dans le modèle de référence, la ligne passe par le lobe de l’oreille, la pointe de l’épaule (**acromion**), le **grand trochanter** de la hanche, juste à côté de la face externe du genou, et la **malléole latérale** de la cheville.",
+            "Cet idéal est un point de repère, pas une règle. Physiopedia signale que cette norme est discutée, et presque personne ne s’aligne parfaitement."
+          ],
+          "picture": "Un soldat au garde-à-vous à côté d’un fil à plomb de maçon accroché au plafond. Le fil tombe devant l’oreille, l’épaule, la hanche, le genou et la cheville, de haut en bas.",
+          "memoryAid": {
+            "title": "Oreille, épaule, hanche, genou, cheville",
+            "text": "Le fil à plomb passe de haut en bas par l’oreille, l’épaule, la hanche, le genou et la cheville. Retenez la phrase : « O, É, H, G, C », ou imaginez un soldat au garde-à-vous."
+          },
+          "onTheCouch": "Notez où se trouvent les repères de votre client par rapport à la ligne, par exemple l’oreille nettement en avant de l’épaule. Consignez ce que vous voyez dans vos notes et vérifiez-le lors des séances suivantes.",
+          "simpler": "De profil, une posture debout « bien alignée » place l’oreille, l’épaule, la hanche, le genou et la cheville sur une seule ligne verticale. C’est un guide, pas une cible parfaite."
+        },
+        {
+          "id": "m15-l1-types",
+          "heading": "Postures courantes, et un avertissement honnête",
+          "paragraphs": [
+            "**posture de tête en avant** : le menton avance, le cou est très incliné vers le bas et la tête basculée vers l’arrière en haut.",
+            "**Cyphose** : un arrondi exagéré du haut du dos. **Lordose** : une courbe rentrante exagérée du bas du dos, avec un bassin basculé vers l’avant (**bascule antérieure**).",
+            "**Dos plat** : la courbe du bas du dos est aplatie et le bassin bascule vers l’arrière (**bascule postérieure**). **Sway back** (dos creux en avant) : le bassin bascule vers l’arrière et les hanches et les genoux poussent en arrière, en **hyperextension**.",
+            "L’avertissement honnête : les recherches sur le fait que la posture cause la douleur sont peu claires et peu cohérentes. Certains liens faibles existent, comme la tête projetée en avant avec les douleurs de nuque, mais une posture n’est pas un diagnostic."
+          ],
+          "picture": "Une file d’attente à un arrêt de bus : une tortue qui tend la tête en avant (tête projetée), une dactylo voûtée sur son clavier (cyphose), un canard qui fait ressortir son derrière (lordose), une planche à repasser raide (dos plat) et un adolescent avachi, les hanches poussées en avant (dos creux).",
+          "memoryAid": {
+            "title": "Tortue, dactylo, canard, planche, ado avachi",
+            "text": "La tête projetée, c’est la tortue. La cyphose, c’est la dactylo voûtée sur son clavier. La lordose, c’est le derrière du canard. Le dos plat, c’est la planche à repasser. Le dos creux, c’est l’ado avachi."
+          },
+          "onTheCouch": "Ne dites jamais à un client que sa posture « cause » sa douleur. Décrivez ce que vous voyez, travaillez les tissus qui semblent raides ou sensibles, et orientez si la douleur persiste ou reste inexpliquée.",
+          "simpler": "Les postures courantes sont la tête projetée en avant, la cyphose (dos arrondi), la lordose (grande courbe du bas du dos), le dos plat et le dos creux. Les recherches n’ont pas montré qu’une posture seule cause clairement la douleur."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m15-q1-1",
+          "prompt": "Quels repères la ligne du fil à plomb de profil traverse-t-elle, de haut en bas ?",
+          "options": [
+            "Oreille, épaule, hanche, genou, cheville",
+            "Nez, poitrine, nombril, genou, orteils",
+            "Oreille, coude, hanche, talon",
+            "Menton, sternum, pubis, cheville"
+          ],
+          "explanation": "Oreille, épaule, hanche, genou, cheville : le soldat au garde-à-vous. Nez, poitrine et nombril correspondent à une vue de face, pas de profil. Le coude bouge avec le bras, ce n’est donc pas un repère fixe."
+        },
+        {
+          "id": "m15-q1-2",
+          "prompt": "Quelle posture présente une courbe rentrante exagérée du bas du dos, avec le bassin basculé vers l’avant ?",
+          "options": [
+            "Le dos plat",
+            "Le dos creux",
+            "La lordose",
+            "La cyphose"
+          ],
+          "explanation": "La lordose, le derrière du canard. Le dos plat et le dos creux ont tous deux le bassin basculé vers l’arrière, l’inverse. La cyphose est un arrondi du haut du dos."
+        },
+        {
+          "id": "m15-q1-3",
+          "prompt": "Que disent les recherches sur la posture et la douleur ?",
+          "options": [
+            "Une mauvaise posture cause toujours la douleur",
+            "Le lien est peu clair et peu cohérent",
+            "La posture n’a rien à voir avec le corps",
+            "Seule la cyphose cause la douleur"
+          ],
+          "explanation": "Le lien est peu clair et peu cohérent, avec seulement quelques associations faibles. « Cause toujours la douleur » est le mythe tentant. La posture reste une information utile, mais aucune posture n’est prouvée comme causant la douleur."
+        },
+        {
+          "id": "m15-q1-4",
+          "prompt": "Rester en équilibre en tendant le bras vers une étagère est un exemple de…",
+          "options": [
+            "Posture statique",
+            "Posture dynamique",
+            "Cyphose",
+            "Dos plat"
+          ],
+          "explanation": "Posture dynamique : garder l’équilibre en bougeant. La posture statique consiste à rester immobile. La cyphose et le dos plat sont des types de posture, pas des façons de garder l’équilibre."
+        }
+      ]
+    },
+    {
+      "id": "m15-l2-walking",
+      "title": "Le cycle de la marche",
+      "sections": [
+        {
+          "id": "m15-l2-phases",
+          "heading": "Appui et oscillation",
+          "paragraphs": [
+            "La marche est un cycle qui se répète, avec deux phases pour chaque jambe. Pendant la **phase d’appui**, une partie du pied touche le sol. Pendant la **phase d’oscillation**, le pied est en l’air et avance.",
+            "Dans une marche normale, l’appui représente environ 60 % du cycle et l’oscillation environ 40 %.",
+            "Pendant environ 20 % du cycle, les deux pieds sont au sol : 10 % au début de l’appui et 10 % à la fin. Ce sont les **périodes de double appui**."
+          ],
+          "picture": "Un diagramme en barres peint sur le trottoir : une longue barre verte pour l’appui (60) et une barre bleue plus courte pour l’oscillation (40), avec deux petites zones de recouvrement où les deux empreintes de pied sont au sol.",
+          "memoryAid": {
+            "title": "Soixante au sol, quarante en l’air",
+            "text": "Marche : 60 % d’appui (au sol), 40 % d’oscillation (en l’air). Les deux pieds sont au sol deux fois par cycle, 10 % chaque fois."
+          },
+          "onTheCouch": "Vous pouvez voir un client traverser la pièce en quelques secondes. Regardez une jambe à la fois : passe-t-elle autant de temps au sol que l’autre ?",
+          "simpler": "Chaque jambe passe environ 60 % d’un pas de marche au sol (appui) et 40 % en l’air (oscillation). Les deux pieds sont au sol ensemble pendant de courts moments."
+        },
+        {
+          "id": "m15-l2-stance",
+          "heading": "Cinq moments au sol",
+          "paragraphs": [
+            "Physiopedia découpe la phase d’appui en cinq parties : le **contact initial** (attaque du talon), la **réponse à la charge** (pied à plat), l’**appui intermédiaire**, l’**appui terminal** (talon qui se lève) et la **pré-oscillation** (décollement des orteils).",
+            "L’oscillation comporte trois parties : l’**oscillation initiale**, l’**oscillation intermédiaire** et l’**oscillation terminale**.",
+            "Au contact initial, les releveurs du pied (muscles de l’avant de la jambe) travaillent en excentrique : ils s’allongent en contrôlant le mouvement, pour que le pied descende doucement au lieu de claquer au sol.",
+            "En pré-oscillation, les fléchisseurs plantaires (mollet) poussent le pied, et les ischio-jambiers commencent à plier le genou pour préparer l’oscillation."
+          ],
+          "picture": "Un tampon d’encreur qu’on fait rouler : le talon s’imprime en premier, tout le pied s’aplatit, vous vous tenez au-dessus, le talon se décolle, et enfin les orteils quittent le sol.",
+          "memoryAid": {
+            "title": "Marchez et dites-le",
+            "text": "Levez-vous et faites trois pas lents en disant chaque partie au moment où votre pied la fait : le talon touche, le pied est à plat, on se tient au-dessus, le talon se lève, les orteils quittent le sol. Les cinq parties de l’appui, dans l’ordre, comme une empreinte qui roule du talon vers les orteils."
+          },
+          "onTheCouch": "Les coureurs et les marcheurs sollicitent leurs mollets à chaque poussée et leurs muscles antérieurs de la jambe à chaque attaque du talon. Ce sont des endroits fréquents de tension chez les personnes qui marchent ou courent beaucoup.",
+          "simpler": "Au sol, le pied passe par l’attaque du talon, le pied à plat, l’appui intermédiaire, le talon qui se lève et les orteils qui quittent le sol. Les muscles de l’avant de la jambe abaissent doucement le pied au contact, et le mollet le pousse à la fin."
+        },
+        {
+          "id": "m15-l2-pelvis",
+          "heading": "Garder le bassin à niveau",
+          "paragraphs": [
+            "Quand un pied quitte le sol, vous vous tenez brièvement sur une jambe. Le **moyen fessier** de la jambe d’appui empêche le bassin de descendre de l’autre côté.",
+            "C’est le plateau du serveur vu au module 13. Si le moyen fessier est faible, le côté opposé du bassin s’abaisse à chaque pas : c’est une **marche de Trendelenburg**."
+          ],
+          "picture": "Le serveur de nouveau, cette fois en train de marcher d’un pas vif. Chaque fois qu’un pied se lève, la main du côté d’appui garde le plateau de boissons à l’horizontale.",
+          "memoryAid": {
+            "title": "Le côté d’appui tient le plateau",
+            "text": "Le moyen fessier de la jambe sur laquelle vous vous tenez garde le bassin à niveau. L’abaissement se voit du côté opposé."
+          },
+          "onTheCouch": "Si vous remarquez un affaissement de la hanche quand un client entre, notez sur quelle jambe il se tenait au moment de l’affaissement. C’est le côté à mentionner dans vos notes ou dans une orientation.",
+          "simpler": "Quand vous vous tenez sur une jambe en marchant, le moyen fessier de ce côté garde vos hanches à niveau. S’il est faible, l’autre hanche s’abaisse."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m15-q2-1",
+          "prompt": "Dans une marche normale, quelle est à peu près la part de l’appui dans le cycle ?",
+          "options": [
+            "40 %",
+            "50 %",
+            "60 %",
+            "80 %"
+          ],
+          "explanation": "Environ 60 % : soixante au sol, quarante en l’air. 40 % est l’oscillation, la confusion tentante. 50 % et 80 % ne correspondent pas à la répartition normale."
+        },
+        {
+          "id": "m15-q2-2",
+          "prompt": "Quel est le bon ordre de la phase d’appui ?",
+          "options": [
+            "Décollement des orteils, décollement du talon, pied à plat, attaque du talon, appui intermédiaire",
+            "Attaque du talon, pied à plat, appui intermédiaire, décollement du talon, décollement des orteils",
+            "Appui intermédiaire, attaque du talon, décollement des orteils, pied à plat, décollement du talon",
+            "Pied à plat, attaque du talon, décollement du talon, appui intermédiaire, décollement des orteils"
+          ],
+          "explanation": "Le talon touche, le pied s’aplatit, on se tient au-dessus, le talon se lève, les orteils quittent le sol. Les orteils qui quittent le sol en premier reprennent la même liste à l’envers, et les autres sont mélangées."
+        },
+        {
+          "id": "m15-q2-3",
+          "prompt": "Que font les releveurs du pied au contact du talon ?",
+          "options": [
+            "Ils poussent le corps vers l’avant",
+            "Ils abaissent doucement le pied en travaillant en excentrique",
+            "Ils lèvent le genou",
+            "Rien, ils se reposent"
+          ],
+          "explanation": "Ils s’allongent en contrôlant le mouvement, pour que le pied ne claque pas au sol. Pousser vers l’avant est le rôle du mollet au décollement. Lever le genou relève des fléchisseurs de hanche. Les releveurs du pied ne se reposent certainement pas."
+        },
+        {
+          "id": "m15-q2-4",
+          "prompt": "Quelle part du cycle de marche a les deux pieds au sol ?",
+          "options": [
+            "Environ 20 %",
+            "Environ 60 %",
+            "Aucune",
+            "Environ 40 %"
+          ],
+          "explanation": "Environ 20 %, deux moments de double appui de 10 % chacun. 60 % correspond à l’appui d’une seule jambe et 40 % à l’oscillation. « Aucune » est la course, que l’on verra dans la prochaine leçon."
+        }
+      ]
+    },
+    {
+      "id": "m15-l3-running",
+      "title": "La course, et les schémas musculaires",
+      "sections": [
+        {
+          "id": "m15-l3-flip",
+          "heading": "La course inverse le rapport",
+          "paragraphs": [
+            "La course n’a pas de double appui. Elle comporte en revanche des **phases de suspension**, pendant lesquelles les deux pieds sont en l’air.",
+            "En course, l’oscillation occupe environ 62 % du cycle et l’appui seulement environ 38 %. En marche, c’était l’inverse, avec 60 % d’appui.",
+            "Les forces sont aussi plus grandes. La **force de réaction au sol** peut atteindre environ 250 % du poids du corps à la course.",
+            "Courir demande plus d’équilibre, de force et d’amplitude articulaire que marcher. Quand la vitesse augmente, le tronc se penche en avant et le **centre de masse** s’abaisse."
+          ],
+          "picture": "Un kangourou qui rebondit à côté d’une personne qui promène une poussette tranquillement. Le kangourou passe l’essentiel de son temps en l’air, les deux pieds décollés entre deux bonds. Le promeneur a toujours un pied au sol.",
+          "memoryAid": {
+            "title": "La marche garde un pied au sol, la course décolle",
+            "text": "Marche : chaque pied est au sol environ 60 % du temps, et il y a des moments où les deux pieds sont au sol. Course : chaque pied n’est au sol qu’environ 40 % du temps, et il y a des moments où les deux pieds sont en l’air (vol)."
+          },
+          "onTheCouch": "Chaque foulée de course se pose avec jusqu’à deux fois et demie le poids du corps, donc les muscles des jambes travaillent beaucoup à chaque pas. Demandez aux coureurs leur distance hebdomadaire et toute augmentation récente.",
+          "simpler": "La marche garde toujours un pied au sol. La course comporte des moments où les deux pieds sont en l’air. En course, chaque pied touche le sol moins longtemps et se pose avec une force bien plus grande."
+        },
+        {
+          "id": "m15-l3-crossed",
+          "heading": "Schémas croisés : une idée utile, à manier avec prudence",
+          "paragraphs": [
+            "**Janda** a décrit en 1987 deux schémas musculaires courants, appelés syndrome croisé supérieur et syndrome croisé inférieur.",
+            "**Croisé supérieur** : trapèze supérieur, **élévateur de la scapula**, pectoraux et **muscles sous-occipitaux** raides, avec des fléchisseurs profonds du cou et le trapèze inférieur faibles.",
+            "**Croisé inférieur** : fléchisseurs de hanche et extenseurs du bas du dos raides, avec des abdominaux profonds et des fessiers faibles. Ce schéma va avec une **bascule antérieure du bassin**.",
+            "Ce ne sont pas des diagnostics médicaux, et la recherche ne les soutient pas entièrement. Utilisez-les comme un moyen d’organiser ce que vous sentez, non comme une preuve de ce qui ne va pas."
+          ],
+          "picture": "Tracez un grand X sur la vue de profil d’une personne au niveau des épaules. Un trait du X relie les muscles raides (arrière du cou et devant de la poitrine). L’autre relie les muscles faibles (avant du cou et trapèze inférieur). Tracez un second X au niveau des hanches de la même façon.",
+          "memoryAid": {
+            "title": "Dessinez le X",
+            "text": "Imaginez quelqu’un de profil et tracez un X en travers. X du haut : un trait relie l’arrière du cou à la poitrine, et les deux extrémités sont raides (trapèzes supérieurs, pectoraux). L’autre relie l’avant du cou au milieu du dos, et les deux extrémités sont faibles (fléchisseurs profonds du cou, trapèzes inférieurs). Le X du bas suit le même principe autour du bassin : bas du dos et fléchisseurs de hanche raides, abdominaux et fessiers faibles."
+          },
+          "onTheCouch": "Une personne qui travaille à un bureau, avec des pectoraux et des trapèzes supérieurs raides, correspond au schéma supérieur. Le massage peut soulager le côté raide, mais le côté faible a besoin d’exercice. Orientez donc vers un kinésithérapeute ou un coach plutôt que de prescrire vous-même des exercices, sauf si vous êtes qualifié pour le faire.",
+          "simpler": "Croisé supérieur : poitrine et haut des épaules raides, avant du cou et bas des omoplates faibles. Croisé inférieur : fléchisseurs de hanche et bas du dos raides, ventre et fessiers faibles. Ce sont des idées utiles, pas des diagnostics."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m15-q3-1",
+          "prompt": "Qu’a la course que la marche n’a pas ?",
+          "options": [
+            "Le double appui",
+            "Une phase de vol, les deux pieds en l’air",
+            "Une phase d’appui",
+            "Une phase d’oscillation"
+          ],
+          "explanation": "Une phase de vol, le kangourou en l’air. Le double appui est une caractéristique de la marche, que la course perd. La marche comme la course ont une phase d’appui et une phase d’oscillation."
+        },
+        {
+          "id": "m15-q3-2",
+          "prompt": "En course, quelle phase est la plus longue ?",
+          "options": [
+            "L’appui",
+            "L’oscillation",
+            "Elles sont égales",
+            "Le double appui"
+          ],
+          "explanation": "L’oscillation, environ 62 %. L’appui est la phase la plus longue en marche, et c’est la confusion tentante. La course n’a pas du tout de double appui."
+        },
+        {
+          "id": "m15-q3-3",
+          "prompt": "Dans le syndrome croisé supérieur, quels muscles sont généralement décrits comme raides ?",
+          "options": [
+            "Les fléchisseurs profonds du cou et le trapèze inférieur",
+            "Le trapèze supérieur et les pectoraux",
+            "Les fessiers et les abdominaux",
+            "Les ischio-jambiers et les mollets"
+          ],
+          "explanation": "Le trapèze supérieur et les pectoraux (avec l’élévateur de la scapula et les sous-occipitaux). Les fléchisseurs profonds du cou et le trapèze inférieur forment l’autre diagonale du même X, celle qui est faible. Les fessiers et les abdominaux sont le côté faible du croisé inférieur."
+        },
+        {
+          "id": "m15-q3-4",
+          "prompt": "Comment utiliser l’idée du syndrome croisé avec vos clients ?",
+          "options": [
+            "Comme un diagnostic à annoncer au client",
+            "Comme un moyen d’organiser ce que vous remarquez, non comme une preuve",
+            "La laisser de côté complètement",
+            "Seulement pour les coureurs"
+          ],
+          "explanation": "Comme un moyen d’organiser ce que vous remarquez. Ce n’est pas un diagnostic médical, et les preuves sont incomplètes : ne le présentez donc pas comme tel. Cela reste un outil utile, donc l’écarter complètement le gaspille, et il ne concerne pas que les coureurs."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,482 @@
+{
+  "lessons": [
+    {
+      "id": "m30-l1-law-and-safety",
+      "title": "Santé, sécurité et manutention",
+      "sections": [
+        {
+          "id": "m30-l1-coshh",
+          "heading": "Les produits qui peuvent vous nuire",
+          "paragraphs": [
+            "Les huiles, les crèmes, les sprays nettoyants et l’eau de Javel sont tous des **substances dangereuses pour la santé** au sens du COSHH. La loi dit qu’un employeur doit **empêcher** l’exposition à ces substances ou, lorsque c’est impossible en pratique, la **maîtriser** de façon adéquate.",
+            "Concrètement, cela signifie tenir un registre des produits utilisés, les ranger en sécurité, porter des gants ou un tablier lorsque c’est nécessaire, et veiller à ce que toute personne qui les utilise ait été formée."
+          ],
+          "picture": "Un flacon de produit nettoyant orné d’une tête de mort : c’est une étiquette d’avertissement, pas une décoration. Lisez-la avant d’ouvrir.",
+          "memoryAid": {
+            "title": "Empêcher d’abord, puis maîtriser",
+            "text": "Si vous pouvez éviter l’exposition, évitez-la. Sinon, maîtrisez-la."
+          },
+          "onTheCouch": "Lisez l’étiquette de chaque huile, crème et produit nettoyant avant de l’utiliser, et tenez une liste des produits dans votre salle.",
+          "simpler": "Certains produits peuvent vous blesser. La loi dit d’empêcher l’exposition, et si vous ne pouvez pas l’empêcher, de la maîtriser. Rangez-les en sécurité et lisez les étiquettes."
+        },
+        {
+          "id": "m30-l1-lifting",
+          "heading": "Soulever, déplacer et votre table",
+          "paragraphs": [
+            "Les blessures liées à la manutention sont fréquentes dans le métier de masseur. La loi dit qu’un employeur doit **éviter**, dans la mesure du raisonnablement possible, les manutentions à risque. Si elles ne peuvent pas être évitées, la tâche doit être **évaluée** et le risque **réduit**, et l’évaluation doit être revue si le travail change.",
+            "Pour vous, cela signifie utiliser un chariot pour le matériel lourd, déplacer la table avec le bon outil ou à plusieurs, et transporter le matériel en plusieurs fois plutôt que de vous surcharger."
+          ],
+          "picture": "Un chariot est un auxiliaire à roulettes. Laissez-le porter le plus lourd.",
+          "memoryAid": {
+            "title": "Éviter, évaluer, réduire",
+            "text": "Évitez le port à risque, évaluez ce qui reste, réduisez le risque."
+          },
+          "onTheCouch": "Si vous travaillez lors d’un événement sportif ou en déplacement, prévoyez comment vous transporterez votre matériel avant de quitter la maison.",
+          "simpler": "Évitez de soulever des charges à risque. Si vous devez le faire, vérifiez le risque, réduisez la charge, et utilisez un chariot ou faites deux allers-retours."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m30-q1-1",
+          "prompt": "Au titre du COSHH, que doit faire un employeur face à l’exposition à une substance dangereuse ?",
+          "options": [
+            "Ne rien faire si le produit est populaire",
+            "Empêcher l’exposition, ou, si c’est impossible en pratique, la maîtriser de façon adéquate",
+            "Seulement en informer le client",
+            "Retirer l’étiquette"
+          ],
+          "explanation": "Le COSHH exige d’empêcher l’exposition ou, lorsque c’est impossible en pratique, de la maîtriser de façon adéquate."
+        },
+        {
+          "id": "m30-q1-2",
+          "prompt": "Quelle étape vient en premier selon le règlement sur la manutention manuelle ?",
+          "options": [
+            "Soulever vite",
+            "Éviter les manutentions dangereuses dans la mesure du raisonnablement possible",
+            "Acheter une table plus grande",
+            "Demander au client de la porter"
+          ],
+          "explanation": "Le premier devoir est d’éviter les manutentions dangereuses dans la mesure du raisonnablement possible. Ensuite seulement, on évalue et on réduit le risque restant."
+        },
+        {
+          "id": "m30-q1-3",
+          "prompt": "Quelle est la meilleure façon de transporter une charge lourde de matériel jusqu’à un événement sportif ?",
+          "options": [
+            "Un seul trajet avec tout",
+            "Appliquer la bonne technique et faire plusieurs trajets",
+            "La traîner au sol",
+            "Demander à un inconnu de tout porter"
+          ],
+          "explanation": "Répartir la charge en plusieurs trajets, et utiliser un chariot, réduit le risque de blessure."
+        },
+        {
+          "id": "m30-q1-4",
+          "prompt": "Quel est le but principal de la brochure de la HSE INDG143 sur la manutention manuelle ?",
+          "options": [
+            "Vendre des chariots",
+            "Aider les employeurs à remplir leurs obligations au titre du règlement sur la manutention manuelle",
+            "Remplacer le règlement",
+            "Fixer la hauteur des tables"
+          ],
+          "explanation": "La brochure INDG143 s’adresse aux employeurs et les aide à remplir leurs obligations. Elle ne remplace pas le règlement."
+        }
+      ]
+    },
+    {
+      "id": "m30-l2-safeguarding",
+      "title": "Protection, accompagnant et adultes vulnérables",
+      "sections": [
+        {
+          "id": "m30-l2-adults",
+          "heading": "Que faire si un adulte vous inquiète",
+          "paragraphs": [
+            "Lorsqu’une collectivité locale a des raisons de soupçonner qu’un adulte ayant des besoins de soins et de soutien est exposé à de la maltraitance ou à de la négligence, et qu’il ne peut pas se protéger, elle doit mener elle-même des enquêtes, ou les faire mener. La **maltraitance** comprend la maltraitance financière.",
+            "Votre rôle n’est pas d’enquêter. Notez ce que vous avez vu et entendu, et transmettez votre inquiétude à la personne chargée de la protection dans votre structure, ou à la collectivité locale."
+          ],
+          "picture": "Vous êtes le détecteur de fumée, pas le pompier. Donnez l’alerte, et laissez entrer ceux dont c’est le travail.",
+          "memoryAid": {
+            "title": "Remarquer, noter, signaler",
+            "text": "Remarquez l’inquiétude, notez les faits, signalez-la au responsable de la protection."
+          },
+          "onTheCouch": "Si un client paraît effrayé, couvert de bleus, ou incapable de s’exprimer, arrêtez-vous, n’en parlez pas devant d’autres personnes, et suivez votre procédure de protection.",
+          "simpler": "Si un adulte vous inquiète, notez ce que vous avez vu, et signalez-le à la personne responsable de la protection ou à la collectivité. Vous n’enquêtez pas."
+        },
+        {
+          "id": "m30-l2-chaperone",
+          "heading": "Accompagnant",
+          "paragraphs": [
+            "Le cahier de cours enseigne que vous ne devez pas travailler seul avec un enfant ou un adulte vulnérable, et qu’un accompagnant peut protéger à la fois le client et vous. C’est une recommandation de formation, et sa source publique reste à vérifier : cette leçon n’est donc pas encore marquée comme relue."
+          ],
+          "memoryAid": {
+            "title": "Jamais seul",
+            "text": "Avec un enfant ou un adulte vulnérable, une deuxième personne reste dans la pièce."
+          },
+          "picture": "Une seconde paire d’yeux dans la pièce, qui veille sur vous deux.",
+          "onTheCouch": "Demandez à l’accompagnant de rester dans la pièce pendant toute la séance, et de signer le dossier.",
+          "simpler": "Avec des enfants ou des adultes vulnérables, venez accompagné. Vous ne devez pas être seul avec eux."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m30-q2-1",
+          "prompt": "Si un client adulte vous inquiète, quelle est votre première tâche ?",
+          "options": [
+            "Enquêter vous-même",
+            "Noter ce que vous avez vu et prévenir le responsable de la protection ou la collectivité",
+            "En parler en ligne",
+            "Ne rien faire si le client ne dit rien"
+          ],
+          "explanation": "Consignez les faits et transmettez l’inquiétude. Enquêter n’est pas le rôle du thérapeute."
+        },
+        {
+          "id": "m30-q2-2",
+          "prompt": "Au titre de la loi sur les soins de 2014 (Care Act), qui doit mener les enquêtes sur un adulte exposé à de la maltraitance ou à de la négligence ?",
+          "options": [
+            "Le masseur",
+            "La collectivité locale",
+            "La famille du client",
+            "Seulement le médecin traitant du client"
+          ],
+          "explanation": "La section 42 confie le devoir d’enquête à la collectivité locale."
+        },
+        {
+          "id": "m30-q2-3",
+          "prompt": "La « maltraitance » au sens du Care Act comprend-elle la maltraitance financière ?",
+          "options": [
+            "Non, seulement la maltraitance physique",
+            "Oui",
+            "Seulement pour les enfants",
+            "Seulement si le client est hospitalisé"
+          ],
+          "explanation": "La loi indique que la maltraitance comprend la maltraitance financière."
+        },
+        {
+          "id": "m30-q2-4",
+          "prompt": "Que dit le cahier de cours sur le travail avec un enfant ou un adulte vulnérable ?",
+          "options": [
+            "Travailler seul pour qu’il se détende",
+            "Ne jamais travailler seul, utiliser un accompagnant",
+            "Travailler seulement quand un parent est dans la pièce d’à côté",
+            "Ne pas faire de consultation"
+          ],
+          "explanation": "Le cahier indique de ne jamais travailler avec un enfant ou un adulte vulnérable sans accompagnant."
+        }
+      ]
+    },
+    {
+      "id": "m30-l3-records-and-complaints",
+      "title": "Dossiers clients, données et réclamations",
+      "sections": [
+        {
+          "id": "m30-l3-data",
+          "heading": "Tenir les dossiers clients dans la légalité",
+          "paragraphs": [
+            "Les dossiers clients contiennent des informations de santé, qui sont sensibles. Le RGPD britannique énonce six principes, dont le fait que les données soient utilisées de manière loyale et licite, qu’elles soient exactes, qu’elles ne soient pas conservées plus longtemps que nécessaire, et qu’elles soient protégées et sécurisées.",
+            "En pratique : conservez les dossiers en lieu sûr, ne les partagez pas sans consentement, et ne gardez que ce dont vous avez besoin."
+          ],
+          "picture": "Un dossier client est un journal intime fermé à clé, pas un panneau d’affichage.",
+          "memoryAid": {
+            "title": "Six principes, un tiroir fermé à clé",
+            "text": "Licite, loyal, ciblé, minimal, exact, limité dans le temps, sécurisé."
+          },
+          "onTheCouch": "Demandez au client de confirmer ses coordonnées à chaque visite, et vérifiez que rien n’a changé.",
+          "simpler": "Gardez les dossiers clients en sécurité et confidentiels. Ne gardez que ce dont vous avez besoin, veillez à ce qu’ils soient exacts, et ne les partagez pas sans permission."
+        },
+        {
+          "id": "m30-l3-complaints",
+          "heading": "Lorsqu’un client se plaint",
+          "paragraphs": [
+            "Les thérapeutes enregistrés acceptent d’être liés par le code de conduite, d’éthique et de performance du CNHC. Le cahier de cours conseille d’écouter, de rester calme, et de répondre positivement aux retours négatifs.",
+            "Conservez une note écrite de la réclamation et de ce que vous avez fait. Le code complet en donne le détail, et il doit être lu avant de traiter une réclamation formelle."
+          ],
+          "memoryAid": {
+            "title": "Écouter, noter, répondre",
+            "text": "Laissez-les parler, notez-le, puis répondez calmement."
+          },
+          "picture": "Une réclamation est un retour d’information qui porte un manteau rugueux.",
+          "onTheCouch": "Remerciez le client de vous l’avoir dit, puis notez ce qu’il a dit avec ses propres mots.",
+          "simpler": "Si quelqu’un se plaint, écoutez, notez-le et répondez calmement. Consultez le code de déontologie professionnel pour le détail."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m30-q3-1",
+          "prompt": "Lequel de ces points est l’un des principes du RGPD britannique ?",
+          "options": [
+            "Conserver les données aussi longtemps qu’on le souhaite",
+            "Les données sont maintenues exactes",
+            "Partager les données avec quiconque le demande",
+            "Ranger les dossiers sur un panneau d’affichage public"
+          ],
+          "explanation": "L’exactitude est l’un des principes. Les autres comprennent la licéité, la minimisation des données et la limitation de la conservation."
+        },
+        {
+          "id": "m30-q3-2",
+          "prompt": "Qu’exige le code du CNHC des personnes enregistrées ?",
+          "options": [
+            "Rien, c’est seulement un conseil",
+            "Qu’elles acceptent d’être liées par le code de conduite, d’éthique et de performance",
+            "Que tous les massages soient gratuits",
+            "Qu’elles ne reçoivent jamais de clients à domicile"
+          ],
+          "explanation": "Les personnes enregistrées acceptent d’être liées par le code avant d’intégrer le registre."
+        },
+        {
+          "id": "m30-q3-3",
+          "prompt": "Quelle est une première réponse raisonnable à une réclamation de client ?",
+          "options": [
+            "Contredire le client",
+            "Écouter, rester calme et noter",
+            "Rayer le client de votre carnet",
+            "Publier la réclamation en ligne"
+          ],
+          "explanation": "Écouter calmement et consigner la réclamation est la meilleure première réponse."
+        }
+      ]
+    },
+    {
+      "id": "m30-l4-equipment",
+      "title": "Votre matériel et vos produits",
+      "sections": [
+        {
+          "id": "m30-l4-kit",
+          "heading": "Garder le matériel en sécurité",
+          "paragraphs": [
+            "Le matériel de travail, comme une table de massage, un chariot ou un appareil électrique, doit être maintenu en bon état de marche et réparé. Le règlement sur la fourniture et l’utilisation de l’équipement de travail indique que l’entretien des machines doit être consigné dans un registre.",
+            "Avant chaque client, vérifiez que la table est stable et que les réglages fonctionnent. Signalez toute panne et retirez le matériel défectueux de l’usage jusqu’à sa réparation."
+          ],
+          "picture": "Une table avec un pied bancal est un accident qui ne demande qu’à arriver. Réparez-la avant l’arrivée du client.",
+          "memoryAid": {
+            "title": "Vérifier, signaler, réparer",
+            "text": "Vérifiez avant usage, signalez les pannes, réparez avant de réutiliser."
+          },
+          "onTheCouch": "Testez la hauteur et le verrouillage de la table avant que le client ne monte. Si elle glisse, ne l’utilisez pas.",
+          "simpler": "Vérifiez votre matériel avant chaque client. S’il est cassé, signalez-le et retirez-le de l’usage jusqu’à sa réparation."
+        },
+        {
+          "id": "m30-l4-products",
+          "heading": "Produits dangereux",
+          "paragraphs": [
+            "Les produits nettoyants et certains produits de massage peuvent être dangereux pour la santé. Les recommandations de la HSE sur le COSHH couvrent l’évaluation des risques, l’équipement de protection, les fiches de données de sécurité et la formation du personnel pour ces produits.",
+            "Tenez une liste des produits utilisés, rangez-les en sécurité, et lisez la fiche de données de sécurité de chacun."
+          ],
+          "memoryAid": {
+            "title": "Évaluer, protéger, former",
+            "text": "Évaluez le risque, protégez-vous, formez toute personne qui utilise le produit."
+          },
+          "picture": "L’étiquette d’un flacon est un signal d’avertissement, pas un élément de décoration.",
+          "onTheCouch": "Vérifiez l’étiquette de chaque produit nettoyant et de massage, et gardez les fiches de données de sécurité à portée de main.",
+          "simpler": "Certains produits peuvent vous nuire. Faites une liste, vérifiez la fiche de sécurité de chacun, rangez-les en sécurité, et portez une protection lorsque la fiche l’indique."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m30-q4-1",
+          "prompt": "Que faut-il faire d’une table de massage qui bouge ou glisse ?",
+          "options": [
+            "L’utiliser avec précaution",
+            "La signaler et la retirer de l’usage jusqu’à sa réparation",
+            "Mettre un livre sous le pied",
+            "Dire au client de se tenir"
+          ],
+          "explanation": "Le matériel défectueux doit être retiré de l’usage et réparé. S’en accommoder met en danger le client et vous-même."
+        },
+        {
+          "id": "m30-q4-2",
+          "prompt": "Que dit le règlement sur les registres d’entretien des machines ?",
+          "options": [
+            "Ils ne sont pas nécessaires",
+            "Ils doivent être tenus à jour dans un registre",
+            "Seul le client les conserve",
+            "Ils sont brûlés chaque semaine"
+          ],
+          "explanation": "L’entretien des machines doit être consigné dans un registre tenu à jour."
+        },
+        {
+          "id": "m30-q4-3",
+          "prompt": "Quel document donne les informations de santé et de sécurité d’un produit ?",
+          "options": [
+            "Le reçu",
+            "La fiche de données de sécurité",
+            "La liste des prix",
+            "La fiche client"
+          ],
+          "explanation": "La fiche de données de sécurité contient les informations de santé et de sécurité d’un produit."
+        },
+        {
+          "id": "m30-q4-4",
+          "prompt": "Que couvrent les recommandations de la HSE sur le COSHH pour les produits dangereux ?",
+          "options": [
+            "Seulement le prix",
+            "L’évaluation des risques, l’équipement de protection, les fiches de données de sécurité et la formation",
+            "Rien sur les produits",
+            "Seulement la couleur de l’étiquette"
+          ],
+          "explanation": "Les recommandations du COSHH couvrent l’évaluation des risques, la protection, les fiches de données de sécurité et la formation."
+        }
+      ]
+    },
+    {
+      "id": "m30-l5-hygiene",
+      "title": "Hygiène : vos mains et votre matériel",
+      "sections": [
+        {
+          "id": "m30-l5-hands",
+          "heading": "Se laver les mains",
+          "paragraphs": [
+            "Lavez-vous les mains à l’eau et avec assez de savon pour couvrir toutes les surfaces, puis frottez les paumes, le dos des mains, entre les doigts, les pouces et le bout des doigts. Le manuel écossais de contrôle des infections indique que les étapes du lavage doivent durer au moins 15 secondes. Rincez, séchez avec une serviette, et fermez le robinet avec votre coude.",
+            "Lavez-vous les mains avant et après chaque client."
+          ],
+          "picture": "Une chanson de 15 secondes dans la tête pendant que vos mains travaillent.",
+          "memoryAid": {
+            "title": "Quinze secondes, chaque main",
+            "text": "Savon, frotter toutes les surfaces, rincer, sécher, fermer le robinet du coude."
+          },
+          "onTheCouch": "Lavez-vous avant de toucher le client, et encore à la fin, pour qu’il ne rencontre jamais les microbes de votre client précédent.",
+          "simpler": "Lavez-vous les mains au savon pendant au moins 15 secondes, en couvrant toutes les surfaces. Rincez, séchez, et fermez le robinet avec le coude. Faites-le avant et après chaque client."
+        },
+        {
+          "id": "m30-l5-kit",
+          "heading": "Nettoyer votre matériel",
+          "paragraphs": [
+            "Les conditions de licence des collectivités pour les locaux de massage fixent la base. Les conditions 2023 de Greenwich indiquent que les tables doivent être essuyées avec un désinfectant adapté entre chaque client, que les serviettes doivent être changées entre chaque client, et que le drap d’examen en papier doit être changé entre chaque client. Celles de Richmond indiquent que le matériel doit être entretenu selon les conseils du fabricant, avec des registres tenus à jour, et que les stérilisateurs de table doivent être étalonnés. Ces règles s’appliquent dans ces arrondissements : vérifiez donc les conditions de votre propre collectivité."
+          ],
+          "memoryAid": {
+            "title": "Essuyer, changer, consigner",
+            "text": "Essuyez la table, changez les serviettes et le drap d’examen en papier, et tenez les registres."
+          },
+          "onTheCouch": "Nettoyez la surface de la table et le coussin d’appui après chaque client, et lavez les serviettes à chaud entre chaque client.",
+          "picture": "Un outil propre est un outil en qui l’on peut avoir confiance. Lavez-le, puis séchez-le.",
+          "simpler": "Essuyez la table entre chaque client, changez les serviettes et le drap d’examen en papier, et faites entretenir le matériel. Votre collectivité peut avoir ses propres règles : vérifiez-les."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m30-q5-1",
+          "prompt": "Combien de temps les étapes du lavage des mains doivent-elles durer, selon le manuel écossais de contrôle des infections ?",
+          "options": [
+            "Deux secondes",
+            "Au moins 15 secondes",
+            "Exactement une minute",
+            "Jusqu’à ce que l’eau refroidisse"
+          ],
+          "explanation": "Le manuel indique que les étapes 3 à 8 doivent durer au moins 15 secondes."
+        },
+        {
+          "id": "m30-q5-2",
+          "prompt": "Comment fermer le robinet après s’être lavé les mains ?",
+          "options": [
+            "Avec les mains mouillées",
+            "Avec le coude",
+            "Avec une serviette sale",
+            "Le laisser couler"
+          ],
+          "explanation": "La méthode utilise le coude pour que les mains propres ne touchent pas le robinet."
+        },
+        {
+          "id": "m30-q5-3",
+          "prompt": "Selon les conditions de licence de Greenwich, que doit-on faire de la table entre deux clients ?",
+          "options": [
+            "Rien",
+            "La nettoyer avec un désinfectant adapté",
+            "La couvrir de plastique",
+            "La laisser au soleil"
+          ],
+          "explanation": "Les conditions indiquent que les tables doivent être essuyées avec un désinfectant adapté entre chaque client."
+        },
+        {
+          "id": "m30-q5-4",
+          "prompt": "Quand les mains doivent-elles être lavées, selon les conditions de licence de Richmond ?",
+          "options": [
+            "Seulement en début de journée",
+            "Immédiatement avant chaque soin",
+            "Seulement si elles semblent sales",
+            "Jamais lorsqu’on porte des gants"
+          ],
+          "explanation": "Les conditions de Richmond indiquent que les mains doivent rester propres et être lavées juste avant chaque soin."
+        }
+      ]
+    },
+    {
+      "id": "m30-l6-aftercare",
+      "title": "Après le massage : ce que les clients peuvent ressentir",
+      "sections": [
+        {
+          "id": "m30-l6-after",
+          "heading": "Effets attendus après la séance",
+          "paragraphs": [
+            "La page de Healthdirect cite les bleus, les courbatures et la fatigue comme effets secondaires possibles du massage sportif, selon les techniques utilisées. Elle indique qu’un certain inconfort pendant la séance est possible, et que les clients doivent dire s’ils ont mal.",
+            "Dites au client à quoi s’attendre avant de commencer, pour que les premières heures ne soient pas une surprise."
+          ],
+          "picture": "Un bon entraînement laisse fatigué et un peu raide. Le massage peut avoir le même effet.",
+          "memoryAid": {
+            "title": "Bleu, courbature, fatigue",
+            "text": "Les trois choses que les clients remarquent le plus après."
+          },
+          "onTheCouch": "Avant que le client ne se rhabille, dites-lui quels effets attendre, et quand vous contacter ou consulter son médecin.",
+          "simpler": "Après un massage sportif, un client peut ressentir des bleus, des courbatures ou de la fatigue. Dites-le-lui à l’avance. La licence de Greenwich exige de donner des conseils après chaque soin, y compris sur la conduite à tenir en cas de mauvaise réaction, et de les donner par écrit si possible."
+        },
+        {
+          "id": "m30-l6-refer",
+          "heading": "Quand demander conseil",
+          "paragraphs": [
+            "La page de Healthdirect indique que si vous voulez utiliser le massage sportif pour une affection de santé ou après une blessure, vous devez d’abord en parler à un médecin ou à un kinésithérapeute. Signalez à votre thérapeute toute blessure ou affection, pour qu’il puisse adapter le soin."
+          ],
+          "picture": "Un mot du médecin posé sur la table : vérifier d’abord, puis soigner.",
+          "memoryAid": {
+            "title": "Demander d’abord, toujours signaler",
+            "text": "Consultez d’abord un médecin ou un kinésithérapeute, et signalez toujours vos blessures au thérapeute."
+          },
+          "onTheCouch": "Si un client a une affection ou une blessure que vous ne connaissiez pas, arrêtez, expliquez, et suggérez-lui de consulter son médecin ou son kinésithérapeute avant de continuer.",
+          "simpler": "Si un client a une blessure ou une affection, il doit d’abord consulter un médecin ou un kinésithérapeute. Il doit aussi en parler à son thérapeute."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m30-q6-1",
+          "prompt": "Lequel de ces effets est cité comme effet secondaire possible du massage sportif ?",
+          "options": [
+            "Bleus",
+            "Prise de poids définitive",
+            "Perte d’audition",
+            "Meilleure vue"
+          ],
+          "explanation": "Les bleus, les courbatures et la fatigue sont cités comme effets secondaires possibles."
+        },
+        {
+          "id": "m30-q6-2",
+          "prompt": "Que doit faire un client blessé avant un massage sportif ?",
+          "options": [
+            "Réserver la séance la plus longue",
+            "Consulter d’abord un médecin ou un kinésithérapeute",
+            "Se passer de consultation",
+            "Demander à un ami"
+          ],
+          "explanation": "La page conseille d’en parler d’abord à un médecin ou à un kinésithérapeute, surtout après une blessure."
+        },
+        {
+          "id": "m30-q6-3",
+          "prompt": "Pourquoi faut-il signaler une blessure ou une affection au thérapeute ?",
+          "options": [
+            "Pour qu’il puisse adapter le soin",
+            "Pour faire monter le prix",
+            "Pour que le client puisse se passer de consultation",
+            "Cela ne change rien"
+          ],
+          "explanation": "Le signaler permet au thérapeute d’adapter le soin pour garder le client en sécurité."
+        },
+        {
+          "id": "m30-q6-4",
+          "prompt": "Que faut-il faire avant que le client ne se rhabille ?",
+          "options": [
+            "Rien",
+            "Expliquer quels effets attendre",
+            "Le faire payer deux fois",
+            "Lui dire de faire une course"
+          ],
+          "explanation": "Expliquer ce qu’il faut attendre aide le client à savoir si ce qu’il ressent est normal."
+        }
+      ]
+    }
+  ]
+}

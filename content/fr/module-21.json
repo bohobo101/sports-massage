@@ -1,0 +1,343 @@
+{
+  "lessons": [
+    {
+      "id": "m21-l1-consent",
+      "title": "Consentement et dossiers des clients",
+      "sections": [
+        {
+          "id": "m21-l1-valid",
+          "heading": "Ce qui rend le consentement valable",
+          "paragraphs": [
+            "Avant de traiter qui que ce soit, vous avez besoin de son **consentement**. Le NHS définit trois éléments qui rendent le consentement valable.",
+            "**Volontaire** : la décision appartient au client, sans pression de votre part, de ses amis ou de sa famille. **Éclairé** : il sait ce que le traitement implique, y compris ses bénéfices et ses risques. **Capacité** : il peut comprendre les informations et s’en servir pour décider.",
+            "Un adulte capable peut refuser un traitement, et cette décision doit être respectée."
+          ],
+          "picture": "Un tabouret à trois pieds, étiquetés Volontaire, Éclairé et Capacité. Retirez un pied, et le tabouret, et votre consentement, tombent.",
+          "memoryAid": {
+            "title": "Le tabouret VEC",
+            "text": "Volontaire, Éclairé, Capacité. Les trois pieds, sinon le consentement tombe."
+          },
+          "onTheCouch": "Expliquez ce que vous comptez faire et pourquoi, mentionnez les effets possibles après la séance, et demandez « Vous êtes d’accord ? » avant de commencer. Vérifiez à nouveau avant de travailler une nouvelle zone, et arrêtez si le client vous le demande.",
+          "simpler": "Le consentement est valable quand il est volontaire (c’est son choix), éclairé (il sait ce que cela implique, y compris les risques) et que le client a la capacité de comprendre et de décider."
+        },
+        {
+          "id": "m21-l1-records",
+          "heading": "Tenir les dossiers des clients",
+          "paragraphs": [
+            "Votre consultation et vos notes **SOAP** contiennent des informations sur la santé des clients.",
+            "Selon le **RGPD britannique**, les données de santé sont des données dites de « **catégorie spéciale** », qui demandent une protection renforcée. Elles ne se limitent pas aux diagnostics : tout ce qui révèle quelque chose de la santé d’une personne compte.",
+            "Gardez donc vos notes en sécurité, ne recueillez que ce dont vous avez besoin, et soyez clair avec les clients sur l’usage de leurs informations."
+          ],
+          "picture": "Une armoire à dossiers verrouillée, avec une étiquette dorée « catégorie spéciale » sur le tiroir qui contient les notes des clients.",
+          "memoryAid": {
+            "title": "Les notes de santé ont le cadenas doré",
+            "text": "Les données de santé sont des données de catégorie spéciale. Elles méritent le cadenas le plus solide : les garder en sécurité, ne garder que le nécessaire, et dire aux clients comment elles sont utilisées."
+          },
+          "onTheCouch": "Ne laissez pas les fiches des clients sur le comptoir d’accueil, et ne parlez pas de la blessure d’un client avec un autre client. Conservez vos notes en sécurité, sur papier ou sur support numérique.",
+          "simpler": "Les notes de santé des clients sont des données de catégorie spéciale selon le RGPD britannique. Gardez-les en sécurité et ne recueillez que ce dont vous avez besoin."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m21-q1-1",
+          "prompt": "Quels sont les trois éléments qui rendent le consentement valable, selon le NHS ?",
+          "options": [
+            "Signé, daté, contresigné",
+            "Volontaire, éclairé, capacité",
+            "Oral, écrit, enregistré",
+            "Rapide, simple, gratuit"
+          ],
+          "explanation": "Le tabouret VEC : volontaire, éclairé, capacité. Signer et dater peut enregistrer le consentement, mais cela ne le rend pas valable à lui seul. Les autres options ne sont pas les critères du NHS."
+        },
+        {
+          "id": "m21-q1-2",
+          "prompt": "Le partenaire d’une cliente insiste pour qu’elle ait un massage, mais elle semble réticente. Quel élément du consentement est menacé ?",
+          "options": [
+            "Éclairé",
+            "Volontaire",
+            "Capacité",
+            "Aucun"
+          ],
+          "explanation": "Volontaire : la décision doit être libre de toute pression de ses proches. La cliente peut très bien être informée et avoir la capacité, mais la pression fait tomber le pied volontaire."
+        },
+        {
+          "id": "m21-q1-3",
+          "prompt": "Selon le RGPD britannique, à quelle catégorie appartiennent les notes de santé des clients ?",
+          "options": [
+            "Données ordinaires",
+            "Données de catégorie spéciale",
+            "Données publiques",
+            "Ce ne sont pas des données"
+          ],
+          "explanation": "Les données de santé sont de catégorie spéciale et demandent une protection renforcée. Elles ne sont ni ordinaires ni publiques, et des notes sur des personnes sont bien des données."
+        },
+        {
+          "id": "m21-q1-4",
+          "prompt": "Un adulte capable dit « stop » au milieu d’un massage. Que faites-vous ?",
+          "options": [
+            "Terminer rapidement la zone d’abord",
+            "Arrêter et respecter sa décision",
+            "Le convaincre de continuer",
+            "Continuer plus doucement"
+          ],
+          "explanation": "Arrêtez : un adulte capable peut refuser, et le consentement peut être retiré. Terminer, convaincre ou continuer plus doucement ignorent ce qu’il a dit."
+        }
+      ]
+    },
+    {
+      "id": "m21-l2-contraindications",
+      "title": "Contre-indications : quand ne pas masser",
+      "sections": [
+        {
+          "id": "m21-l2-types",
+          "heading": "Totale, locale et « à prendre avec précaution »",
+          "paragraphs": [
+            "Une **contre-indication** est une raison de ne pas traiter, ou de ne pas traiter d’une certaine façon.",
+            "Les **contre-indications totales (absolues)** signifient aucun massage. La fièvre et une infection générale aiguë en sont des exemples courants, car le massage peut propager l’infection et aggraver les symptômes. Une **TVP** suspectée en est un autre, car travailler le tissu pourrait déloger le caillot.",
+            "Les **contre-indications locales** signifient éviter cette zone, mais vous pouvez traiter ailleurs : plaies ouvertes, brûlures, affections cutanées contagieuses, et le site d’une blessure fraîche. Les **contre-indications relatives** signifient que vous pouvez traiter, mais en adaptant votre geste.",
+            "Selon les sources, certaines affections sont classées dans des groupes différents. Quand vous avez un doute, ne traitez pas et orientez."
+          ],
+          "picture": "Trois feux tricolores. Rouge sur toute la table (totale : pas de massage). Rouge sur une seule plaque de peau et vert partout ailleurs (locale). Orange clignotant (relative : y aller prudemment et adapter).",
+          "memoryAid": {
+            "title": "Table rouge, plaque rouge, orange",
+            "text": "Totale : table rouge, pas de massage. Locale : plaque rouge, évitez cette zone. Relative : orange, adaptez votre traitement. Un doute ? Arrêtez et orientez."
+          },
+          "onTheCouch": "Un client arrive avec de la fièvre et dit avoir la grippe : reportez la séance. Un client avec une égratignure sur le tibia : évitez l’égratignure et traitez le reste.",
+          "simpler": "Les contre-indications totales (comme la fièvre ou une TVP suspectée) signifient aucun massage. Les locales (comme une plaie ouverte) signifient éviter la zone. Les relatives signifient adapter. En cas de doute, ne traitez pas."
+        },
+        {
+          "id": "m21-l2-dvt",
+          "heading": "Pourquoi la TVP est en tête de liste",
+          "paragraphs": [
+            "Vous avez rencontré la TVP au module 18 : douleur pulsatile, gonflement et peau chaude, en général dans un mollet ou une cuisse.",
+            "Le NHS met en garde : un caillot peut migrer vers les poumons (une **embolie pulmonaire**), ce qui est très grave. C’est pourquoi une TVP suspectée est une contre-indication totale au massage, et pourquoi vous orientez au lieu de traiter.",
+            "Si un client a un mollet chaud, gonflé et douloureux, surtout après un long voyage, une opération ou une longue immobilité, ne le massez pas. Conseillez-lui de demander un avis médical urgent."
+          ],
+          "picture": "Un caillot dans une veine de la jambe, comme un bouchon dans un tuyau, avec un panneau : « ne secouez pas le tuyau ».",
+          "memoryAid": {
+            "title": "Ne secouez pas le tuyau",
+            "text": "Un caillot suspecté est un bouchon dans le tuyau. Le massage pourrait le faire bouger. Ne touchez pas, et orientez en urgence."
+          },
+          "onTheCouch": "Interrogez sur les opérations récentes, les longs trajets et les gonflements des jambes dans votre formulaire de consultation. Si les réponses vous inquiètent, orientez avant tout travail sur les jambes.",
+          "simpler": "Un caillot de TVP peut migrer vers les poumons, ce qui est très grave. Ne massez jamais une TVP suspectée : orientez vers un avis médical urgent."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m21-q2-1",
+          "prompt": "Lequel est une contre-indication totale (absolue) ?",
+          "options": [
+            "Une petite égratignure sur le tibia",
+            "Fièvre avec une infection aiguë",
+            "Ischio-jambiers raides",
+            "Une vieille cicatrice guérie"
+          ],
+          "explanation": "La fièvre et l’infection aiguë : table rouge, pas de massage. Une égratignure est une contre-indication locale (éviter cette plaque). Des ischio-jambiers raides sont une raison de masser, et une vieille cicatrice guérie n’est pas une contre-indication."
+        },
+        {
+          "id": "m21-q2-2",
+          "prompt": "Que signifie une contre-indication locale ?",
+          "options": [
+            "Aucun massage du tout",
+            "Éviter la zone touchée, mais vous pouvez traiter ailleurs",
+            "Masser plus fort à cet endroit",
+            "Masser seulement cette zone"
+          ],
+          "explanation": "Plaque rouge : évitez cette zone, traitez le reste. « Aucun massage du tout » est une contre-indication totale, et masser plus fort ou seulement là inverse la règle."
+        },
+        {
+          "id": "m21-q2-3",
+          "prompt": "Pourquoi une TVP suspectée est-elle une contre-indication totale ?",
+          "options": [
+            "Elle rend la peau chatouilleuse",
+            "Le massage pourrait déloger le caillot, qui pourrait migrer vers les poumons",
+            "Elle est contagieuse",
+            "Elle ne touche que les bras"
+          ],
+          "explanation": "Ne secouez pas le tuyau : un caillot délogé pourrait devenir une embolie pulmonaire. La TVP n’est ni contagieuse ni chatouilleuse, et elle touche en général la jambe."
+        },
+        {
+          "id": "m21-q2-4",
+          "prompt": "Vous ne savez pas si une affection peut être massée sans danger. Que faites-vous ?",
+          "options": [
+            "Masser légèrement pour voir",
+            "Ne pas traiter, et orienter",
+            "Demander à un autre client",
+            "Chercher en ligne pendant la séance et continuer"
+          ],
+          "explanation": "Un doute ? Arrêtez et orientez. « Légèrement pour voir » prend encore un risque, demander à un autre client viole la confidentialité, et une recherche rapide en pleine séance n’est pas une base sûre pour traiter."
+        }
+      ]
+    },
+    {
+      "id": "m21-l3-professional",
+      "title": "Pratique professionnelle et un cas pour tout réunir",
+      "sections": [
+        {
+          "id": "m21-l3-code",
+          "heading": "Codes de déontologie et votre champ de compétences",
+          "paragraphs": [
+            "Au Royaume-Uni, le **Complementary and Natural Healthcare Council** (**CNHC**) est l’organisme de régulation volontaire de nombreuses thérapies complémentaires. Les praticiens qui rejoignent son registre doivent accepter de suivre son **code de conduite**, d’éthique et de pratique.",
+            "Ce code couvre le respect de la dignité, de l’individualité et de la vie privée des clients, la confidentialité des informations, et l’obtention du consentement avant de les partager. C’est aussi la référence utilisée en cas de plainte.",
+            "Faire preuve de professionnalisme, c’est aussi connaître votre **champ de compétences** : les limites de ce pour quoi vous êtes formé. Les thérapeutes en massage sportif ne posent pas de diagnostic médical. Quand quelque chose dépasse votre champ, orientez."
+          ],
+          "picture": "Un thérapeute en massage sportif avec une grande carte de son « champ de compétences », et un poteau indicateur au bord qui montre « médecin traitant », « kinésithérapeute » et « urgences ».",
+          "memoryAid": {
+            "title": "Connaissez votre carte, suivez les panneaux",
+            "text": "Restez dans votre champ de compétences. Au bord de votre carte, suivez les panneaux : médecin traitant, kinésithérapeute ou urgences."
+          },
+          "onTheCouch": "Si un client vous demande « Est-ce un cartilage déchiré ? », vous pouvez expliquer ce que vous avez constaté, et lui conseiller de voir un kinésithérapeute ou un médecin pour un diagnostic, plutôt que de deviner.",
+          "simpler": "Suivez un code professionnel (comme celui du CNHC), gardez les informations des clients confidentielles, et orientez tout ce qui dépasse votre formation."
+        },
+        {
+          "id": "m21-l3-case",
+          "heading": "Un cas pour tout réunir",
+          "paragraphs": [
+            "Sam, 28 ans, joue au football le dimanche. Il y a quatre jours, Sam a ressenti une douleur vive à l’arrière de la cuisse droite en sprintant. La zone est contusionnée et sensible, Sam peut marcher, mais allonger la foulée fait mal. Pas d’engourdissement, pas de fièvre, et le mollet n’est pas gonflé.",
+            "Évaluation (modules 17 et 18) : le récit de Sam ne montre aucun signal d’alerte ni de signe de TVP, donc recueillez le consentement, puis testez. Une douleur soudaine en sprint correspond à une **élongation des ischio-jambiers**. Aucun creux n’est senti, donc cela ne ressemble pas à un degré 3.",
+            "Plan (modules 16 et 20) : à quatre jours, Sam se situe entre le maximum de l’inflammation et le début de la prolifération, donc pas de travail profond sur la blessure. Convenez du plan avec Sam, travaillez d’autres zones, expliquez **PEACE** et **LOVE**, fixez avec Sam un objectif **SMART**, et orientez vers un kinésithérapeute pour des exercices de charge. Bilan la semaine prochaine."
+          ],
+          "picture": "Sam sur la table, avec de petits post-it de chaque module collés sur la jambe : « élongation ? », « pas de signal d’alerte », « jour 4 : béton frais », « objectif SMART », « consentement ✓ ».",
+          "memoryAid": {
+            "title": "Comptez sur votre main",
+            "text": "Chaque cas, un doigt à la fois. Pouce : écouter l’histoire et vérifier les signaux d’alerte. Index : consentement, puis test. Majeur : situer le stade de guérison. Annulaire : convenir du plan. Auriculaire : traiter et faire le bilan."
+          },
+          "onTheCouch": "Voilà à quoi ressemble une vraie séance. Chaque module vous donne une pièce, et le cas est l’endroit où elles se réunissent.",
+          "simpler": "Sam a une élongation des ischio-jambiers depuis quatre jours. Pas de signal d’alerte. Il est trop tôt pour un travail profond là, donc traitez autour, expliquez, fixez un objectif avec Sam et orientez pour des exercices."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m21-q3-1",
+          "prompt": "Qu’est-ce que le CNHC ?",
+          "options": [
+            "Une licence obligatoire pour tout massage",
+            "L’organisme de régulation volontaire britannique de nombreuses thérapies complémentaires",
+            "Un hôpital du NHS",
+            "Une technique de massage"
+          ],
+          "explanation": "Un organisme volontaire : l’inscription est un choix, mais les membres doivent suivre son code. Ce n’est ni une licence obligatoire, ni un hôpital, ni une technique."
+        },
+        {
+          "id": "m21-q3-2",
+          "prompt": "Un client vous demande de diagnostiquer son problème de genou. Quelle est la réponse professionnelle ?",
+          "options": [
+            "Deviner le diagnostic le plus probable",
+            "Expliquer ce que vous avez constaté, et orienter pour un diagnostic",
+            "Dire que ce n’est rien",
+            "Refuser d’en parler"
+          ],
+          "explanation": "Restez dans votre champ de compétences : partagez vos constatations et suivez les panneaux. Deviner ou minimiser dépasse votre formation, et refuser d’en parler laisse le client sans aide."
+        },
+        {
+          "id": "m21-q3-3",
+          "prompt": "Dans le cas de Sam, pourquoi pas de travail profond sur les ischio-jambiers ?",
+          "options": [
+            "Les ischio-jambiers n’ont jamais besoin de massage",
+            "À quatre jours, la blessure est encore au début de la guérison",
+            "Sam est trop jeune",
+            "Parce que c’est un dimanche"
+          ],
+          "explanation": "Béton frais, on ne marche pas dessus : le jour 4 est proche du maximum de l’inflammation et du début de la prolifération. Les ischio-jambiers bénéficient du massage plus tard, et ni l’âge ni le jour de la semaine ne sont la raison."
+        },
+        {
+          "id": "m21-q3-4",
+          "prompt": "Quel est le bon ordre pour traiter n’importe quel cas ?",
+          "options": [
+            "Plan, consentement, récit et signaux d’alerte, test, stade de guérison",
+            "Récit et signaux d’alerte, consentement, test, stade de guérison, plan",
+            "Récit, test, signaux d’alerte, stade de guérison, plan, consentement",
+            "Test, récit, consentement, plan, signaux d’alerte"
+          ],
+          "explanation": "Récit et signaux d’alerte, consentement, test, stade de guérison, plan. Les autres ordres testent ou planifient avant de vérifier les signaux d’alerte et d’obtenir le consentement, ce qui n’est pas sûr."
+        }
+      ]
+    },
+    {
+      "id": "m21-l4-more-cases",
+      "title": "Deux cas de plus : un mollet et une épaule",
+      "sections": [
+        {
+          "id": "m21-l4-calf",
+          "heading": "Cas : un mollet douloureux après un long vol",
+          "paragraphs": [
+            "Jo, 45 ans, court beaucoup. Il y a trois jours, Jo revient d’un vol de 9 heures. Maintenant, le mollet gauche fait mal à Jo, il bat, il semble un peu gonflé et plus foncé que le droit, et il est chaud. Jo pense à une crampe et vous demande de « le masser pour l’enlever ».",
+            "Le récit d’abord (module 18). Interrogez sur le vol, les opérations, les médicaments et la respiration. Jo prend la pilule contraceptive combinée. Le NHS cite les trajets de plus de 4 heures en avion, en voiture ou en train, et la pilule combinée, parmi les facteurs qui augmentent le risque de **TVP**.",
+            "Comparez avec ce que vous savez. Les DOMS suivent un entraînement intense ou inhabituel, surtout la course en descente (module 17), et Jo n’a pas couru depuis avant le voyage. La douleur de Jo est dans une seule jambe, avec gonflement, chaleur et peau plus foncée, qui sont les signes de TVP du NHS.",
+            "Plan : pas de massage sur cette jambe (module 21.2). Expliquez calmement pourquoi, et conseillez à Jo de demander un rendez-vous urgent chez le médecin traitant ou d’appeler sa ligne locale de conseil médical. Si Jo a le souffle court ou une douleur thoracique, c’est le numéro d’urgence de votre pays, car le caillot a pu atteindre les poumons. Notez ce que vous avez vu et ce que vous avez conseillé."
+          ],
+          "picture": "La valise de Jo encore près de la porte, avec une étiquette « 9 heures », et à côté d’un mollet normal, un mollet rouge, gonflé et brillant.",
+          "memoryAid": {
+            "title": "Long voyage, un mollet chaud, on ne touche pas",
+            "text": "Un mollet chaud après un long voyage est un panneau stop, pas un nœud. Appelez votre ligne locale de conseil médical, et le numéro d’urgence de votre pays si la respiration se dégrade."
+          },
+          "onTheCouch": "Même si un client est sûr qu’il s’agit d’une crampe, vous pouvez dire : « Je ne vais pas travailler cette jambe aujourd’hui, car ces signes doivent être vérifiés par un médecin d’abord. Je préfère la prudence, et vous revoir une fois que vous aurez été examiné. »",
+          "simpler": "Un mollet gonflé, chaud et douloureux après un long vol pourrait être un caillot. Ne le massez pas. Envoyez le client chez un médecin traitant en urgence ou à votre ligne locale de conseil médical, et au numéro d’urgence de votre pays s’il est essoufflé ou a une douleur thoracique."
+        },
+        {
+          "id": "m21-l4-shoulder",
+          "heading": "Cas : l’épaule d’une nageuse",
+          "paragraphs": [
+            "Priya, 34 ans, nage avec un club quatre fois par semaine. Depuis deux mois, une douleur s’est installée à l’extérieur de son épaule droite. Elle fait mal quand elle lève le bras sur le côté, à mi-course, et quand elle le tend au-dessus de la tête. Il n’y a eu ni chute ni blessure.",
+            "Les signaux d’alerte d’abord. L’épaule n’est ni chaude ni gonflée, Priya n’a pas de fièvre, ni de sueurs nocturnes ni de perte de poids, ni de douleur thoracique ni d’essoufflement. Elle peut encore lever le bras. La douleur d’épaule peut venir du cœur ou de la nuque, donc ces questions comptent.",
+            "Qu’est-ce qui correspond ? Une douleur qui s’installe lentement chez une sportive qui lève les bras au-dessus de la tête, avec un **arc douloureux** à mi-course du mouvement latéral, fait penser à un problème de la **coiffe des rotateurs** (module 12). On parle aujourd’hui de **douleur d’épaule liée à la coiffe des rotateurs**. Les preuves qu’un tendon est « pincé » manquent, donc ne promettez pas de libérer un tendon coincé.",
+            "Plan : le traitement principal est l’exercice, donc orientez Priya vers un kinésithérapeute pour renforcer la coiffe des rotateurs et les muscles autour de l’omoplate. Le massage peut soutenir ce plan, par exemple sur le haut du dos et les muscles de l’épaule, dans les limites du confort. Fixez un objectif SMART, comme nager ses séries habituelles sans douleur."
+          ],
+          "picture": "Un arc-en-ciel dessiné dans l’air au moment où Priya lève le bras sur le côté, avec un petit nuage de dessin animé « aïe » posé au milieu de l’arc-en-ciel.",
+          "memoryAid": {
+            "title": "Arc douloureux : la coiffe. Fièvre, chute ou douleur thoracique : orienter",
+            "text": "Un arc douloureux pointe vers la coiffe des rotateurs. Une épaule chaude avec fièvre, une chute suivie d’une faiblesse, ou une douleur thoracique signifient orienter, non traiter."
+          },
+          "onTheCouch": "Si un client qui a mal à l’épaule ne peut soudain plus lever le bras après une chute, ou si l’articulation est rouge, chaude et qu’il se sent mal, arrêtez-vous et envoyez-le chercher de l’aide médicale le jour même.",
+          "simpler": "Une douleur d’épaule qui s’installe lentement chez une nageuse, et qui fait mal à mi-course d’un mouvement latéral, suggère un problème de coiffe des rotateurs. Vérifiez les signaux d’alerte, orientez vers un kinésithérapeute pour le renforcement, et utilisez le massage pour soutenir le plan."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m21-q4-1",
+          "prompt": "Jo a un mollet chaud, gonflé et pulsatile trois jours après un vol de 9 heures. Que faites-vous ?",
+          "options": [
+            "Ne pas masser la jambe, et conseiller un rendez-vous urgent chez le médecin traitant ou votre ligne locale de conseil médical",
+            "Masser doucement pour soulager la crampe",
+            "Utiliser une friction profonde pour défaire le nœud",
+            "Attendre et voir comment ça va la semaine prochaine"
+          ],
+          "explanation": "Long voyage, un mollet chaud, on ne touche pas : ce sont des signes de TVP, donc orientez en urgence et ne traitez pas. Un massage doux ou une friction pourraient être dangereux, et attendre une semaine retarde les soins."
+        },
+        {
+          "id": "m21-q4-2",
+          "prompt": "Quand Jo doit-il appeler le numéro d’urgence de votre pays plutôt que votre ligne locale de conseil médical ?",
+          "options": [
+            "S’il a besoin d’un arrêt de travail",
+            "S’il devient essoufflé ou a une douleur thoracique",
+            "Si le mollet est encore douloureux demain",
+            "Si ses jambes lui font mal après une forte descente en course"
+          ],
+          "explanation": "Le NHS dit d’appeler le numéro d’urgence de votre pays pour des symptômes de TVP avec essoufflement ou douleur thoracique, car le caillot peut avoir atteint les poumons. Un mollet douloureux seul relève d’un avis urgent du médecin traitant ou de la ligne locale de conseil médical, des jambes qui font mal après une forte descente correspondent aux DOMS, et un arrêt de travail n’est pas une urgence."
+        },
+        {
+          "id": "m21-q4-3",
+          "prompt": "Priya a une douleur d’épaule qui s’installe lentement et fait mal à mi-course d’un mouvement latéral. Qu’est-ce qui correspond le mieux ?",
+          "options": [
+            "Une TVP dans le bras",
+            "Une commotion",
+            "Douleur d’épaule liée à la coiffe des rotateurs",
+            "Tendinopathie d’Achille"
+          ],
+          "explanation": "Un arc douloureux chez une sportive qui lève les bras au-dessus de la tête pointe vers la coiffe des rotateurs. La tendinopathie d’Achille touche la cheville, une TVP cause une douleur pulsatile et un gonflement, non un arc douloureux, et la commotion est une lésion de la tête."
+        },
+        {
+          "id": "m21-q4-4",
+          "prompt": "Quel est le traitement principal de la douleur d’épaule liée à la coiffe des rotateurs ?",
+          "options": [
+            "La friction profonde seule",
+            "Un repos complet avec une écharpe pendant des mois",
+            "Un massage pour libérer le tendon « coincé »",
+            "Un exercice de renforcement, souvent avec un kinésithérapeute"
+          ],
+          "explanation": "L’exercice est le traitement principal, et le massage peut le soutenir. La friction n’a pas été montrée efficace seule (module 19), des mois de repos ne sont pas le plan, et les preuves qu’un tendon est coincé manquent."
+        }
+      ]
+    }
+  ]
+}
