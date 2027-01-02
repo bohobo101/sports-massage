@@ -1,5 +1,6 @@
 import { useEffect } from 'react';
 import { pageTitle } from '../../lib/standard';
+import { useT } from '../i18n';
 import { APP_NAME } from '../config';
 import LessonsLoading from '../components/LessonsLoading';
 import { lessonById, useLessonData, type LessonData } from '../lessons';
@@ -17,6 +18,7 @@ export default function ModulePage() {
 }
 
 function ModulePageView({ LESSONS, MODULES }: LessonData) {
+  const t = useT();
   const learning = useLearning();
   const m = moduleByNumber(Number(normalise(usePath()).slice('/modules/'.length)), MODULES);
   // The title is set here too, because the module list may load after the route is chosen.
@@ -26,7 +28,7 @@ function ModulePageView({ LESSONS, MODULES }: LessonData) {
   const questions = lessons.reduce((n, l) => n + l.questions.length, 0);
   return (
     <>
-      <p className="back"><a href="/lessons">Back to lessons</a></p>
+      <p className="back"><a href="/lessons">{t('Back to lessons')}</a></p>
       <h1>{m.title}</h1>
       <p className="lead">{lessons.length} {lessons.length === 1 ? 'lesson' : 'lessons'} · {questions} check {questions === 1 ? 'question' : 'questions'}</p>
       <ul className="lesson-rows">
