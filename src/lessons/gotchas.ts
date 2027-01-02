@@ -1,0 +1,22 @@
+/**
+ * Common gotchas: things learners often get wrong. Shown as 'Watch out' inside a lesson section and listed on /mix-ups.
+ * Kept apart from the module files so the translations are untouched. English only for now (see content/GOTCHAS.md).
+ * Wording is a suggestion for B3x to approve. Facts and sources: content/GOTCHAS.md.
+ */
+export type Gotcha = { lessonId: string; sectionId: string; title: string; text: string; ask: string; answer: string };
+
+export const GOTCHAS: Gotcha[] = [
+  { lessonId: 'm1-l1-anatomical-position', sectionId: 'm1-l1-why', title: 'Left means their left', text: 'Left and right always mean the client’s left and right. When they’re lying face up with their feet towards you, their left is on your right.', ask: 'A client lies on their back with their feet towards you. Which side of you is their left knee on?', answer: 'Your right.' },
+  { lessonId: 'm1-l1-anatomical-position', sectionId: 'm1-l1-prone-supine', title: 'Prone and supine swap so easily', text: 'Supine is face up. Prone is face down. If they get muddled, remember that you lie on your spine when you’re supine.', ask: 'A client is lying face down. Prone or supine?', answer: 'Prone.' },
+  { lessonId: 'm1-l3-planes-and-movements', sectionId: 'm1-l3-frontal-traps', title: 'A shrug is a frontal plane movement', text: 'A shrug goes up and down, so it’s tempting to call it sagittal. It stays flat against the glass door, which makes it frontal.', ask: 'Which plane is a shoulder shrug in?', answer: 'The frontal plane.' },
+  { lessonId: 'm3-l2-cartilage-synovial', sectionId: 'm3-l2-inside', title: 'Tendon or ligament?', text: 'A ligament joins bone to bone. A tendon joins muscle to bone. Mix them up and your notes about an injury will say the wrong thing.', ask: 'What does a tendon join?', answer: 'Muscle to bone.' },
+  { lessonId: 'm3-l3-movements', sectionId: 'm3-l3-six', title: 'Abduction or adduction?', text: 'They sound nearly the same out loud. Abduction takes a limb away from the midline, and adduction adds it back. Say “A-B” or “A-D” if you need to be clear.', ask: 'You lift your arm out to the side. Is that abduction or adduction?', answer: 'Abduction.' },
+  { lessonId: 'm4-l2-attachments-roles', sectionId: 'm4-l2-origin-insertion', title: 'The origin can be the end that moves', text: 'The origin is usually the steady end and the insertion the one that travels. In a pull-up it flips: your hands stay on the bar and your trunk comes up to them. The names don’t swap.', ask: 'If the origin moves in a pull-up, does it become the insertion?', answer: 'No. The names stay the same.' },
+  { lessonId: 'm5-l1-neck-shoulders-arms', sectionId: 'm5-l1-scm', title: 'The left SCM turns you right', text: 'When one sternocleidomastoid works on its own, your face turns to the opposite side. So a tight left one pulls the head round to look right.', ask: 'Which SCM turns your head to the left?', answer: 'The right one.' },
+  { lessonId: 'm6-l4-reflexes-autopilot', sectionId: 'm6-l4-autonomic', title: 'Sympathetic isn’t the soothing one', text: 'It sounds kind, but sympathetic is fight or flight. Parasympathetic is rest and digest, the one you’re hoping for on the couch.', ask: 'Which system is “rest and digest”?', answer: 'Parasympathetic.' },
+  { lessonId: 'm7-l2-vessels', sectionId: 'm7-l2-arteries-veins', title: 'Arteries aren’t always full of oxygen', text: 'Arteries carry blood away from the heart and veins carry it back. The pulmonary arteries carry oxygen-poor blood, so direction names them, not oxygen.', ask: 'What makes a vessel an artery?', answer: 'It carries blood away from the heart.' },
+  { lessonId: 'm17-l1-strains', sectionId: 'm17-l1-strain-or-sprain', title: 'Strain or sprain?', text: 'A strain is an overstretched or torn muscle. A sprain is a twisted or torn ligament. You strain your hamstring and you sprain your ankle.', ask: 'A client rolled their ankle and hurt a ligament. Strain or sprain?', answer: 'Sprain.' },
+  { lessonId: 'm17-l4-doms', sectionId: 'm17-l4-cause', title: 'Sore legs aren’t lactic acid', text: 'It’s a very popular story, but lactic acid is cleared within hours, long before that next-day soreness peaks. Please don’t promise clients you’ll flush it out.', ask: 'Is next-day muscle soreness caused by lactic acid?', answer: 'No.' },
+];
+
+export const gotchaFor = (sectionId: string) => GOTCHAS.find((g) => g.sectionId === sectionId);
