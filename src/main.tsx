@@ -12,6 +12,7 @@ import '../components/kit.css';
 import './app.css';
 import './kit-shared/components/kofi.css';
 import './kit-shared/components/base.css';
+import './kit-shared/components/controls.css';
 import './print.css';
 import { loadAnalytics } from '../lib/analytics';
 import { registerServiceWorker } from '../lib/pwa';
