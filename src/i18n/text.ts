@@ -863,6 +863,13 @@ export const DICTS: Record<'fr' | 'es' | 'de', Record<string, string>> = {
     "passed": "superada",
   },
   de: {
+    "Common mix-ups": "Häufige Verwechslungen",
+    "All common mix-ups": "Alle häufigen Verwechslungen",
+    "Test yourself": "Teste dich selbst",
+    "Show the answer": "Antwort zeigen",
+    "Watch out": "Achtung",
+    "The things people muddle most often in anatomy and massage.": "Die Dinge, die in Anatomie und Massage am häufigsten verwechselt werden.",
+    "things people often muddle": "Dinge, die oft verwechselt werden",
     "Home": "Start",
     "Lessons": "Lektionen",
     "Practise": "Üben",
