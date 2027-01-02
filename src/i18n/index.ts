@@ -11,7 +11,11 @@ function fill(text: string, vars?: Record<string, string | number>): string {
 /** Returns t("English text") in the learner's language (kit `lang` bundle, PLAYBOOK section 4.8). */
 export function useT() {
   const lang = useLang();
-  return (en: string, vars?: Record<string, string | number>) => fill(tr(lang, en, DICTS), vars);
+  return (en: string, vars?: Record<string, string | number>) => {
+    // Error messages end with their code in brackets: translate the words and keep the code.
+    const code = en.match(/^(.*) (\((?:auth|app)\/[\w-]+\)|\((?:permission-denied|unavailable)\))$/);
+    return code ? `${tr(lang, code[1], DICTS)} ${code[2]}` : fill(tr(lang, en, DICTS), vars);
+  };
 }
 export { LanguageChoice, LanguageAsk } from '../kit-shared/components/Language';
 export { ASK_HEADINGS } from './text';

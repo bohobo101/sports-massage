@@ -33,13 +33,14 @@ function ProgressReport() {
       <h2 id="progress-h">{t('Progress report')}</h2>
       <p>{t('Download a plain PDF listing each lesson, whether you have passed its check, and your score. Share it with your teacher.')}</p>
       <button type="button" className="vote-btn" onClick={download}>{t('Download progress PDF')}</button>
-      <p role="status" className="kit-hint">{message}</p>
+      <p role="status" className="kit-hint">{message && t(message)}</p>
     </section>
   );
 }
 
 /** On-off switch: label on the left, state in words (PLAYBOOK section 17). The state word is visible but not part of the name. */
 function Switch({ id, label, hint, setting }: { id: string; label: string; hint: string; setting: keyof S }) {
+  const t = useT();
   const s = useSettings();
   const on = s[setting];
   return (
@@ -47,7 +48,7 @@ function Switch({ id, label, hint, setting }: { id: string; label: string; hint:
       <button type="button" role="switch" id={id} aria-checked={on} aria-describedby={`${id}-hint`}
         className="switch" onClick={() => updateSettings({ [setting]: !on })}>
         <span className="switch-label">{label}</span>
-        <span className="switch-state" aria-hidden="true"><span className="switch-track" />{on ? 'On' : 'Off'}</span>
+        <span className="switch-state" aria-hidden="true"><span className="switch-track" />{on ? t('On') : t('Off')}</span>
       </button>
       <p id={`${id}-hint`} className="kit-hint">{hint}</p>
     </div>
@@ -66,17 +67,17 @@ export default function Settings() {
       {user?.teacher && (
         <section className="kit-card" aria-labelledby="teacher-h">
           <h2 id="teacher-h">{t('Teacher')}</h2>
-          <Switch id="set-teacher-mode" setting="teacherMode" label="View in teacher mode"
-            hint="Shows the purple Teacher feedback button on every page. Turn it off to see the app as a learner does" />
+          <Switch id="set-teacher-mode" setting="teacherMode" label={t('View in teacher mode')}
+            hint={t('Shows the purple Teacher feedback button on every page. Turn it off to see the app as a learner does')} />
         </section>
       )}
 
       <section className="kit-card" aria-labelledby="read-h">
         <h2 id="read-h">{t('Reading')}</h2>
-        <Switch id="set-dyslexia" setting="dyslexia" label="Dyslexia-friendly text"
-          hint="Uses the Atkinson Hyperlegible font and wider spacing between letters and words" />
-        <Switch id="set-read-aloud" setting="readAloud" label="Read muscle facts aloud"
-          hint="When you tap a muscle, your device reads its name, origin, insertion and action. Screen readers read them anyway, so leave this off if you use one" />
+        <Switch id="set-dyslexia" setting="dyslexia" label={t('Dyslexia-friendly text')}
+          hint={t('Uses the Atkinson Hyperlegible font and wider spacing between letters and words')} />
+        <Switch id="set-read-aloud" setting="readAloud" label={t('Read muscle facts aloud')}
+          hint={t('When you tap a muscle, your device reads its name, origin, insertion and action. Screen readers read them anyway, so leave this off if you use one')} />
       </section>
 
       <section className="kit-card" aria-labelledby="diagram-h">

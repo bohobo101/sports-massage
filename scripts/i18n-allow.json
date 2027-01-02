@@ -1,0 +1,37 @@
+{
+ "literal": [
+  "This app is dedicated to my sports massage anatomy teacher, the inimitable oracle of anatomy, Alice Grayson",
+  "src/assets/fluent-emoji/LICENSE.txt",
+  "Muscles front and back, by OpenStax, Tomáš Kebert and umimeto.org",
+  "CC BY-SA 4.0"
+ ],
+ "same": [],
+ "fr": [
+  "Action",
+  "Contact",
+  "Information Commissioner’s Office",
+  "Menu",
+  "Module",
+  "Muscles",
+  "Original",
+  "Source",
+  "Sources",
+  "{n} minutes"
+ ],
+ "de": [
+  "Feedback",
+  "Hosting",
+  "Information Commissioner’s Office",
+  "Original",
+  "Screenshot {n}",
+  "Screenshots (optional)",
+  "Superuser",
+  "Yoga:",
+  "in {heading}"
+ ],
+ "es": [
+  "Information Commissioner’s Office",
+  "Original",
+  "Yoga:"
+ ]
+}

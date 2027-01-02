@@ -41,7 +41,7 @@ function Item({ card }: { card: MuscleCard }) {
           {card.highlight && (
             <>
               <CardFigure regions={REGIONS} highlight={card.highlight} />
-              <p className="kit-hint">The striped shape is {REGIONS[card.muscleKey]}</p>
+              <p className="kit-hint">{t('The striped shape is')} {REGIONS[card.muscleKey]}</p>
             </>
           )}
           <fieldset>
@@ -60,12 +60,12 @@ function Item({ card }: { card: MuscleCard }) {
       {checked !== null && (
         <div role="status">
           <p><span aria-hidden="true">{checked ? '✓ ' : '✗ '}</span>
-            <strong>{checked ? 'Right' : 'Wrong'}.</strong> The right answer is: {card.options[card.answer]}</p>
+            <strong>{checked ? t('Right') : t('Wrong')}.</strong> {t('The right answer is:')} {card.options[card.answer]}</p>
           <p>{card.explanation}</p>
-          <p className="sources">Sources: {card.sources.map((s) => (
+          <p className="sources">{t('Sources:')} {card.sources.map((s) => (
             <a key={s.url} href={s.url} target="_blank" rel="noopener">{s.title}<span className="kit-sr-only"> {t('(opens in a new tab)')}</span></a>
           ))}</p>
-          <p className="kit-hint">{checked ? 'This card will come back later to check it stuck.' : 'This card will come back soon.'}</p>
+          <p className="kit-hint">{checked ? t('This card will come back later to check it stuck.') : t('This card will come back soon.')}</p>
         </div>
       )}
     </li>

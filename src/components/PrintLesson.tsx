@@ -10,15 +10,15 @@ export function PrintLesson({ lesson }: { lesson: Lesson }) {
     <article className="lesson-print">
       <h2>{lesson.code} {lesson.title}</h2>
       <p className="print-credit">
-        {APP_NAME}. Module {lesson.module}, about {lesson.minutes} minutes.
-        {lesson.reviewed ? '' : ' The facts in this lesson are still being checked against their sources.'}
+        {APP_NAME}. {t('Module {module}, about {minutes} minutes.', { module: lesson.module, minutes: lesson.minutes })}
+        {lesson.reviewed ? '' : ' ' + t('The facts in this lesson are still being checked against their sources.')}
       </p>
       {lesson.sections.map((s) => (
         <section key={s.id} className="print-section">
           <h3>{s.heading}</h3>
           {s.paragraphs.map((p) => <p key={p}>{withTerms(p)}</p>)}
           {s.picture && <p><strong>{t('Picture this:')}</strong> {s.picture}</p>}
-          {s.memoryAid && <p><strong>Memory aid, {s.memoryAid.title}:</strong> {s.memoryAid.text.split('\n').join(' ')}</p>}
+          {s.memoryAid && <p><strong>{t('Memory aid, {title}:', { title: s.memoryAid.title })}</strong> {s.memoryAid.text.split('\n').join(' ')}</p>}
           {s.movements && <p><strong>{t('Everyday:')}</strong> {s.movements.everyday} <strong>{t('Yoga:')}</strong> {s.movements.yoga}</p>}
           {s.onTheCouch && <p><strong>{t('On the couch:')}</strong> {s.onTheCouch}</p>}
         </section>

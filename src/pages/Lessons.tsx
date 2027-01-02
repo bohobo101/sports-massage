@@ -36,7 +36,7 @@ function LessonsView({ LESSONS, MODULES }: LessonData) {
   };
   const searching = query.trim().length > 1;
   const hits = searching ? searchLessons(query) : [];
-  const status = !searching ? '' : !hits.length ? 'No lessons found' : hits.length > LIMIT ? `Showing ${LIMIT} of ${hits.length} lessons` : `${hits.length} ${hits.length === 1 ? 'lesson' : 'lessons'} found`;
+  const status = !searching ? '' : !hits.length ? t('No lessons found') : hits.length > LIMIT ? t('Showing {n} of {total} lessons', { n: LIMIT, total: hits.length }) : t(hits.length === 1 ? '{n} lesson found' : '{n} lessons found', { n: hits.length });
 
   let n = -1;
   return (
@@ -53,7 +53,7 @@ function LessonsView({ LESSONS, MODULES }: LessonData) {
             {hits.slice(0, LIMIT).map(({ lesson, module, where }) => (
               <li key={lesson.id}>
                 <a href={`/lessons/${lesson.id}`}>{lesson.title}</a>
-                <span>{module}{where && ` · in ‘${where}’`}</span>
+                <span>{t(module)}{where && ` · ${t('in ‘{where}’', { where: t(where) })}`}</span>
               </li>
             ))}
           </ul>
@@ -62,11 +62,11 @@ function LessonsView({ LESSONS, MODULES }: LessonData) {
         <>
           <p className="lessons-tools">
             <a href="/favourites"><NavIcon name="favourite" />{t('Favourites')}</a>
-            {toRevisit > 0 && <a href="/review">Questions to revisit: {toRevisit}</a>}
+            {toRevisit > 0 && <a href="/review">{t('Questions to revisit: {n}', { n: toRevisit })}</a>}
           </p>
           {GROUPS.map((g, i) => (
             <section key={g.title} className="tile-group" aria-labelledby={`g${i}-h`}>
-              <h2 id={`g${i}-h`}>{g.title}</h2>
+              <h2 id={`g${i}-h`}>{t(g.title)}</h2>
               <ul className="kit-tiles">
                 {g.modules.map((num) => {
                   const m = moduleByNumber(num, MODULES);
@@ -80,8 +80,8 @@ function LessonsView({ LESSONS, MODULES }: LessonData) {
                       <a className="kit-tile" href={`/modules/${num}`} aria-current={next?.module === num ? 'true' : undefined} style={{ ['--kit-tile' as string]: tileColour(n, TILES) }}>
                         <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d={MODULE_ICONS[num]} /></svg>
                         <span>
-                          <small>{done === total ? 'All passed' : begun ? `${done} of ${total} passed` : `${total} ${total === 1 ? 'lesson' : 'lessons'}`}</small>
-                          <strong>{m.title}</strong>
+                          <small>{done === total ? t('All passed') : begun ? t('{n} of {total} passed', { n: done, total }) : t(total === 1 ? '{n} lesson' : '{n} lessons', { n: total })}</small>
+                          <strong>{t(m.title)}</strong>
                         </span>
                         {begun && <span className="kit-tile-bar" aria-hidden="true"><span style={{ width: `${(done / total) * 100}%` }} /></span>}
                       </a>
@@ -91,7 +91,7 @@ function LessonsView({ LESSONS, MODULES }: LessonData) {
               </ul>
             </section>
           ))}
-          <p className="scale-foot">{totals.sections} modules, {totals.lessons} lessons and {totals.questions} check questions.</p>
+          <p className="scale-foot">{t('{modules} modules, {lessons} lessons and {questions} check questions.', { modules: totals.sections, lessons: totals.lessons, questions: totals.questions })}</p>
         </>
       )}
     </>

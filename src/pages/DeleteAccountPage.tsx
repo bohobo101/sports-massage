@@ -8,7 +8,7 @@ export default function DeleteAccountPage() {
     <>
       <h1>{t('Delete your account')}</h1>
       <div className="kit-card">
-        <p>You can delete your {APP_NAME} account yourself, in the app.</p>
+        <p>{t('You can delete your {app} account yourself, in the app.', { app: APP_NAME })}</p>
         <h2>{t('How to delete it')}</h2>
         <ol>
           <li>{t('Open the app and sign in.')}</li>

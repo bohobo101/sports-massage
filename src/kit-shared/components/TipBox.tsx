@@ -1,5 +1,5 @@
 import KofiLink from './KofiLink';
-import { wordingFor } from '../lib/kofi';
+import { wordingFor, type KofiLang } from '../lib/kofi';
 
 /** Wavy edge drawn as an SVG, top and bottom of the box. */
 const WAVE = 'M0 7Q24 0 49 7T98 7T147 7T196 7T245 7T294 7T343 7T390 7V14H0Z';
@@ -7,9 +7,9 @@ const WAVE = 'M0 7Q24 0 49 7T98 7T147 7T196 7T245 7T294 7T343 7T390 7V14H0Z';
 /**
  * The Ko-fi tip box (PLAYBOOK section 5.10). Goes ABOVE the footer card on every page, never inside it. Web only.
  * `photoSrc` is the Becks photo in the app's public folder (copy `assets/becks.jpg`).
- * `lang` is the page language ("en" or "fr"): the box uses that language's wording and marks it for screen readers.
+ * `lang` is the page language ("en", "fr" or "es"): the box uses that language's wording and marks it for screen readers.
  */
-export default function TipBox({ photoSrc, lang = 'en' }: { photoSrc: string; lang?: 'en' | 'fr' }) {
+export default function TipBox({ photoSrc, lang = 'en' }: { photoSrc: string; lang?: KofiLang }) {
   const WORDING = wordingFor(lang);
   return (
     <section className="kofi-box-wrap" aria-labelledby="kofi-box-heading" lang={lang}>

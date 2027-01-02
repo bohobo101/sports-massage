@@ -113,7 +113,7 @@ legend { font-weight: 700; margin-bottom: 8px; }
 .switch { display: flex; width: 100%; justify-content: space-between; align-items: center; gap: 16px; min-height: 48px; padding: 8px 16px;
   border: 2px solid var(--kit-ink); border-radius: 12px; background: var(--kit-bg); color: var(--kit-ink); font: inherit; font-weight: 700; text-align: left; cursor: pointer; }
 .switch:focus-visible { outline: 3px solid var(--kit-focus); outline-offset: 0; box-shadow: 0 0 0 6px var(--kit-ink); }
-.switch-state { display: inline-flex; align-items: center; gap: 8px; min-width: 5.5em; justify-content: flex-end; }
+.switch-state { display: inline-flex; align-items: center; gap: 8px; min-width: 5.5em; flex: none; justify-content: flex-end; }
 .switch-track { position: relative; width: 44px; height: 24px; border: 2px solid var(--kit-ink); border-radius: 999px; background: var(--kit-bg); flex: none; }
 .switch-track::after { content: ""; position: absolute; top: 2px; left: 2px; width: 16px; height: 16px; border-radius: 50%; background: var(--kit-ink); }
 .switch[aria-checked=true] .switch-track { background: var(--midnight-blue); border-color: var(--midnight-blue); }
