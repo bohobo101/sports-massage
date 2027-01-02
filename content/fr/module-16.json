@@ -196,14 +196,14 @@
             "Blaise Dubois et Jean-François Esculier ont publié **PEACE** et **LOVE** pour les blessures des tissus mous, dans le British Journal of Sports Medicine. Beaucoup de gens ont encore appris l’ancienne méthode **RICE** (repos, glace, compression, élévation).",
             "P est **Protéger** : limitez le mouvement pendant environ 1 à 3 jours, en laissant la douleur vous guider.",
             "E est **Élever** : surélevez le membre au-dessus du cœur. Les preuves sont faibles, mais le risque est faible aussi.",
-            "A est **Éviter les anti-inflammatoires**. L’inflammation fait partie de la guérison, et les auteurs disent qu’il n’existe pas de preuve de bonne qualité en faveur de la glace sur les blessures des tissus mous. Ne demandez jamais à un client d’arrêter un traitement prescrit.",
+            "A est **Anti-inflammatoires à éviter**. L’inflammation fait partie de la guérison, et les auteurs disent qu’il n’existe pas de preuve de bonne qualité en faveur de la glace sur les blessures des tissus mous. Ne demandez jamais à un client d’arrêter un traitement prescrit.",
             "PEACE est une approche plus récente. Le NHS conseille encore la glace pendant 20 minutes au maximum toutes les 2 ou 3 heures, donc connaissez les deux. Il conseille aussi d’éviter le massage pendant les deux premiers jours.",
             "C est **Comprimer**, avec des bandes adhésives, pour limiter le gonflement. E est **Éduquer** : la récupération active vaut mieux que le traitement passif, et des attentes réalistes comptent."
           ],
           "picture": "Un signe de paix tenu au-dessus d’une cheville foulée, posée sur un coussin, enveloppée d’un bandage, avec un petit panneau disant « laissez l’équipe travailler ».",
           "memoryAid": {
             "title": "La paix d’abord, pendant que l’équipe travaille",
-            "text": "Protéger, Élever, Éviter les anti-inflammatoires, Comprimer, Éduquer. Gardez la paix pendant que l’inflammation fait son travail."
+            "text": "Protéger, Élever, Anti-inflammatoires à éviter, Comprimer, Éduquer. Gardez la paix pendant que l’inflammation fait son travail."
           },
           "onTheCouch": "PEACE demande de protéger une blessure récente et d’éviter les traitements qui éteignent l’inflammation. Cela signifie pas de travail profond sur une blessure fraîche. Éduquez le client, et orientez si la blessure semble grave.",
           "simpler": "Pour une blessure récente, PEACE : protégez-la, surélevez-la, évitez les anti-inflammatoires, comprimez-la et sachez à quoi vous attendre. C’est une approche plus récente que RICE. Le NHS conseille toujours la glace, donc connaissez les deux."
@@ -212,7 +212,7 @@
           "id": "m16-l3-love",
           "heading": "Après les premiers jours : LOVE",
           "paragraphs": [
-            "L est **Charge** : reprenez progressivement le mouvement et l’exercice tôt, selon les symptômes.",
+            "L est **Load** (charge) : reprenez progressivement le mouvement et l’exercice tôt, selon les symptômes.",
             "O est **Optimisme** : des attentes positives aident, tandis que la peur et le moral bas peuvent ralentir la récupération.",
             "V est **Vascularisation** : commencez un exercice aérobie sans douleur quelques jours après la blessure, pour augmenter la circulation sanguine.",
             "E est **Exercice** : retrouvez la mobilité, la force et l’équilibre."
@@ -220,7 +220,7 @@
           "picture": "Une piste de course en forme de cœur. Le client trottine doucement autour (charge et vascularisation), en souriant (optimisme), puis fait des exercices d’équilibre au centre (exercice).",
           "memoryAid": {
             "title": "Retombez amoureux du mouvement",
-            "text": "Charge, Optimisme, Vascularisation, Exercice. Après la paix vient l’amour : se remettre en mouvement."
+            "text": "Load (charge), Optimisme, Vascularisation, Exercice. Après la paix vient l’amour : se remettre en mouvement."
           },
           "onTheCouch": "C’est là que le massage a le plus sa place, dans les phases avancées de la guérison, en complément d’un plan actif. Soyez la voix optimiste de la pièce, et encouragez les clients à poursuivre les exercices que leur kinésithérapeute leur a donnés.",
           "simpler": "Après les premiers jours, LOVE : chargez la blessure progressivement, restez positif, faites circuler le sang par un cardio doux et faites des exercices pour retrouver force et équilibre."

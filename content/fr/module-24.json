@@ -14,7 +14,7 @@
           "picture": "Un beignet à la confiture dont on a serré trop fort un côté. La confiture trouve le point faible et s’échappe, et elle peut comprimer le nerf voisin.",
           "memoryAid": {
             "title": "L’anneau tient, la confiture fuit",
-            "text": "L’anneau fibreux est la pâte du beignet. Le noyau pulpeux est la confiture. Un anneau déchiré laisse la gelée comprimer un nerf."
+            "text": "L’anneau fibreux est la pâte du beignet. Le noyau pulpeux est la confiture. Un anneau déchiré laisse la confiture comprimer un nerf."
           },
           "onTheCouch": "La douleur peut s’installer avec le temps ou commencer brutalement après une blessure. Demandez laquelle, où la douleur se propage, et s’il y a des fourmillements, un engourdissement ou une faiblesse.",
           "simpler": "Un disque est un coussin entre deux os de la colonne. Son anneau externe résistant peut se déchirer, et le centre mou peut sortir et comprimer un nerf. Cela peut provoquer une douleur, des fourmillements ou un engourdissement dans une jambe ou un bras."
@@ -269,7 +269,7 @@
           "id": "m24-l4-referral",
           "heading": "Signes d’orientation à ne pas manquer",
           "paragraphs": [
-            "Envoyez le client aux urgences, ou appeler le numéro d’urgence de votre pays, en cas de sciatique des deux côtés, de faiblesse ou d’engourdissement sévère ou qui s’aggrave dans les deux jambes, d’engourdissement autour des organes génitaux ou des fesses, ou de nouveaux problèmes de contrôle de la vessie ou des intestins. Cela peut être le signe d’une compression nerveuse grave.",
+            "Envoyez le client aux urgences, ou appelez le numéro d’urgence de votre pays, en cas de sciatique des deux côtés, de faiblesse ou d’engourdissement sévère ou qui s’aggrave dans les deux jambes, d’engourdissement autour des organes génitaux ou des fesses, ou de nouveaux problèmes de contrôle de la vessie ou des intestins. Cela peut être le signe d’une compression nerveuse grave.",
             "Conseillez le médecin traitant si la douleur s’aggrave, empêche les activités habituelles, ou ne s’améliore pas après quelques semaines. Sinon, le conseil habituel est de continuer à bouger, car la sciatique se calme en général en quelques semaines à quelques mois."
           ],
           "picture": "Un feu tricolore avec un signal d’alerte très clair. Le rouge signifie arrêter et orienter immédiatement.",

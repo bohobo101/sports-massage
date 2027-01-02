@@ -161,7 +161,7 @@
             "text": "L’anneau est la pâte, le nucleus est la confiture. Le ligament antérieur est devant, il vous empêche de vous pencher en arrière. Le postérieur est derrière, il vous empêche de vous pencher en avant."
           },
           "onTheCouch": "Une douleur dans le dos accompagnée de douleurs, de fourmillements ou d’engourdissements qui descendent dans la jambe peut signifier qu’un nerf est comprimé, peut-être par un disque. C’est un signe qui indique d’orienter le client vers un médecin, pas quelque chose à diagnostiquer ou à traiter sur la table.",
-          "simpler": "Les disques se trouvent entre les vertèbres. Chacun ressemble à un beignet à la confiture : un anneau extérieur résistant, avec une gelée molle à l’intérieur. Si la gelée ressort, elle peut comprimer un nerf. Des ligaments devant et derrière la colonne maintiennent l’ensemble."
+          "simpler": "Les disques se trouvent entre les vertèbres. Chacun ressemble à un beignet à la confiture : un anneau extérieur résistant, avec une confiture molle à l’intérieur. Si la confiture ressort, elle peut comprimer un nerf. Des ligaments devant et derrière la colonne maintiennent l’ensemble."
         }
       ],
       "questions": [
@@ -236,7 +236,7 @@
           ],
           "picture": "Trois brins de spaghetti collés en ligne le long de chaque côté du dos, de l’extérieur vers l’intérieur. Le premier s’appelle I, le milieu L, et celui qui est le plus proche de la colonne S.",
           "memoryAid": {
-            "title": "J’aime les spaghettis",
+            "title": "ILS vous tiennent droit",
             "text": "Iliocostal, Longissimus, Spinalis : de l’extérieur vers l’intérieur. Trois longs brins qui montent le long du dos. Et ils vous font tenir droit, d’où « érecteur »."
           },
           "movements": {
@@ -308,7 +308,7 @@
             "L’épineux",
             "Le multifide"
           ],
-          "explanation": "L’épineux, le S à la fin de J’aime les spaghettis, le brin le plus médial. L’iliocostal est le brin externe et le long du dos est celui du milieu. Le multifide fait partie des transversospinaux profonds, pas des érecteurs."
+          "explanation": "L’épineux, le S à la fin d’ILS, le brin le plus médial. L’iliocostal est le brin externe et le long du dos est celui du milieu. Le multifide fait partie des transversospinaux profonds, pas des érecteurs."
         },
         {
           "id": "m11-q3-3",

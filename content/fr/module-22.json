@@ -75,7 +75,7 @@
       "questions": [
         {
           "id": "m22-q1-1",
-          "prompt": "Accroupissement : que font les quadriceps quand vous vous descendez lentement dans la posture de la chaise ?",
+          "prompt": "Accroupissement : que font les quadriceps quand vous descendez lentement dans la posture de la chaise ?",
           "options": [
             "Ils se raccourcissent pour vous tirer vers le bas",
             "Ils s’allongent en travaillant, comme un frein",
@@ -155,11 +155,11 @@
           "prompt": "Appui sur une jambe : quel muscle, sur l’extérieur de la jambe, aide à empêcher la cheville de se retourner ?",
           "options": [
             "Le long fibulaire",
-            "Le droit interne",
+            "Le gracile",
             "Le demi-membraneux",
             "Le vaste médial"
           ],
-          "explanation": "Le long fibulaire descend sur l’extérieur de la jambe et tourne la plante vers l’extérieur, ce qui résiste à un retournement vers l’intérieur. Le droit interne, le demi-membraneux et le vaste médial sont des muscles de la cuisse qui n’atteignent pas la cheville."
+          "explanation": "Le long fibulaire descend sur l’extérieur de la jambe et tourne la plante vers l’extérieur, ce qui résiste à un retournement vers l’intérieur. Le gracile, le demi-membraneux et le vaste médial sont des muscles de la cuisse qui n’atteignent pas la cheville."
         }
       ]
     },

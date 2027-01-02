@@ -30,8 +30,8 @@
           ],
           "picture": "Une balle de golf qui tombe de son tee.",
           "memoryAid": {
-            "title": "Sortie, urgences",
-            "text": "Ne la bougez pas, ne la poussez pas, soutenez-la et partez."
+            "title": "Déboîtée ? Urgences",
+            "text": "Ne la bougez pas, ne la poussez pas, soutenez-la et direction les urgences."
           },
           "onTheCouch": "Soutenez le bras dans la position où il se trouve, et faites venir de l’aide. Plus tard, avec l’accord médical, évitez d’étirer le bras vers le haut et vers l’arrière derrière la tête, et travaillez autour de l’épaule pendant que le kinésithérapeute reconstruit la force.",
           "simpler": "Si la tête de l’os sort de sa cavité, la personne a besoin d’un hôpital. N’essayez jamais de la remettre en place. Une fois guérie, l’épaule a besoin de force plus que d’étirements."
@@ -292,7 +292,7 @@
           "id": "m33-l4-fingers",
           "heading": "Blessures des doigts",
           "paragraphs": [
-            "Un doigt atteint d’une **entorse** est douloureux, gonflé, ecchymosé, et difficile à bouger ou à serrer. Une douleur vive soudaine avec un craquement peut signifier un **doigt fracturé**. Ne cherchez pas à savoir lequel c’est en tirant dessus. Appelez votre ligne locale de conseil santé non urgent si une fracture est possible.",
+            "Un doigt atteint d’une **entorse** est douloureux, gonflé, ecchymosé, et difficile à bouger ou à serrer. Une douleur vive soudaine avec un craquement peut signifier un **doigt fracturé**. Ne cherchez pas à savoir lequel c’est en tirant dessus. Appelez votre ligne locale de conseil médical si une fracture est possible.",
             "Dans le **doigt en maillet**, un coup sur le bout du doigt déchire le tendon qui le redresse. Le bout pend, et la personne peut le relever avec l’autre main, mais pas toute seule. Il nécessite une attelle, idéalement un traitement dans la semaine. Sans cela, le doigt peut rester raide ou déformé.",
             "Pour une entorse simple, les premiers soins sont le repos, une poche de glace enveloppée pendant 20 minutes au plus, et le retrait des bagues. Après quelques jours, un mouvement doux aide à éviter la raideur."
           ],
