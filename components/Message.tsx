@@ -1,3 +1,4 @@
+import { useT } from '../src/i18n';
 import type { ReactNode } from 'react';
 import frowning from '../src/assets/fluent-emoji/frowning-face.svg';
 import heartEyes from '../src/assets/fluent-emoji/smiling-face-heart-eyes.svg';
@@ -9,19 +10,21 @@ import heartEyes from '../src/assets/fluent-emoji/smiling-face-heart-eyes.svg';
  * Faces: Microsoft Fluent Emoji, MIT licence (see src/assets/fluent-emoji/LICENSE.txt).
  */
 export function ErrorMessage({ children }: { children: ReactNode }) {
+  const t = useT();
   return (
     <div className="kit-message kit-message-error" role="alert">
       <img className="kit-message-face" src={frowning} alt="" width={40} height={40} />
-      <p><strong>Oops!</strong> {children}</p>
+      <p><strong>{t('Oops!')}</strong> {children}</p>
     </div>
   );
 }
 
 export function SuccessMessage({ children }: { children: ReactNode }) {
+  const t = useT();
   return (
     <div className="kit-message kit-message-success" role="status">
       <img className="kit-message-face" src={heartEyes} alt="" width={40} height={40} />
-      <p><strong>Good job!</strong> {children}</p>
+      <p><strong>{t('Good job!')}</strong> {children}</p>
     </div>
   );
 }

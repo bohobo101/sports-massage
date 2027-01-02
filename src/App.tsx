@@ -94,7 +94,9 @@ export default function App() {
 
   // On route change: new title, page view (only sent after consent), and focus the h1 so screen readers hear the new page.
   useEffect(() => {
-    document.title = route.title;
+    // Titles read "Page: app name". The page part is translated; lesson titles arrive already translated.
+    const name = route.title.split(`: ${APP_NAME}`)[0];
+    document.title = pageTitle(t(name), APP_NAME);
     trackPage(path);
     if (first.current) { first.current = false; return; }
     window.scrollTo(0, 0);
@@ -121,7 +123,7 @@ export default function App() {
       <main id="main" ref={main} tabIndex={-1} className="wrap">
         <LanguageAsk headings={ASK_HEADINGS} />
         <CrashGuard key={path} title={STANDARD.crash.title} body={`${STANDARD.crash.saved} ${STANDARD.crash.body}`} action={STANDARD.crash.action}
-          others={[{ label: t('All lessons'), href: '/lessons' }, { label: t('Home'), href: '/' }, { label: STANDARD.crash.tell, href: '/feedback' }]}><Page /></CrashGuard>
+          others={[{ label: t('All lessons'), href: '/lessons' }, { label: t('Home'), href: '/' }, { label: t(STANDARD.crash.tell), href: '/feedback' }]}><Page /></CrashGuard>
       </main>
       <TabBar tabs={tabs} />
       <TeacherSlot path={path} />

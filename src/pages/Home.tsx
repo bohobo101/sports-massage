@@ -1,3 +1,4 @@
+import { useLang } from '../kit-shared/components/Language';
 import LessonsLoading from '../components/LessonsLoading';
 import { useLessonData, type LessonData } from '../lessons';
 import SavePrompt from '../../components/SavePrompt';
@@ -15,6 +16,7 @@ export default function Home() {
 
 function HomeView({ LESSONS, MODULES }: LessonData) {
   const t = useT();
+  const lang = useLang();
   const { user } = useAuth();
   const learning = useLearning();
   const passedCount = Object.values(learning.quizzes).filter((r) => r.passed).length;
@@ -33,11 +35,11 @@ function HomeView({ LESSONS, MODULES }: LessonData) {
         </defs>
       </svg>
       <div className="home-top">
-        <span className="home-drop"><img className="home-figure" src="/logo-white.png" alt="A dancer in a blue floral pattern" width="99" height="130" /></span>
+        <span className="home-drop"><img className="home-figure" src="/logo-white.png" alt={t('A dancer in a blue floral pattern')} width="99" height="130" /></span>
         <div className="home-text">
           <h1 className="home-title">{APP_NAME}</h1>
           <p className="lead">{t('Anatomy and physiology for massage therapists, in short daily lessons.')}</p>
-          <TipPill />
+          <TipPill lang={lang} />
         </div>
       </div>
       {new URLSearchParams(location.search).has('deleted') && (
@@ -47,10 +49,10 @@ function HomeView({ LESSONS, MODULES }: LessonData) {
         <section className="kit-card" aria-labelledby="soon-h">
           <h2 id="soon-h">{t('Continue where you left off')}</h2>
           {next
-            ? <p><a className="kit-btn kit-primary" href={`/lessons/${next.id}`}>Continue: {next.code} {next.title}</a></p>
+            ? <p><a className="kit-btn kit-primary" href={`/lessons/${next.id}`}>{t('Continue')}: {next.code} {next.title}</a></p>
             : <p>{t('You have passed every lesson')}</p>}
-          {toRevisit > 0 && <p><a href="/review">Questions to revisit: {toRevisit}</a></p>}
-          <p>Lessons passed: {passedCount} of {LESSONS.length}</p>
+          {toRevisit > 0 && <p><a href="/review">{t('Questions to revisit: {n}', { n: toRevisit })}</a></p>}
+          <p>{t('Lessons passed: {n} of {total}', { n: passedCount, total: LESSONS.length })}</p>
           <p><a className="see-all-link" href="/lessons">{t('See all the lessons')}</a></p>
         </section>
       ) : (

@@ -30,3 +30,5 @@ html { scroll-padding-top: var(--base-pad-top, 5rem); scroll-padding-bottom: var
   :is(a, button, input, select, textarea, summary, [tabindex="0"]):focus-visible { outline: 3px solid Highlight !important; }
   .kit-bar, .kit-tabs { background: Canvas; }
 }
+/* Links to the same page in other languages (PLAYBOOK section 4.9). */
+.seo-page .seo-langs { display: flex; flex-wrap: wrap; gap: 0 24px; padding: 0; list-style: none; }

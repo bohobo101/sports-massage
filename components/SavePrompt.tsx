@@ -1,3 +1,4 @@
+import { useT } from '../src/i18n';
 import { useState } from 'react';
 import { STANDARD } from '../lib/standard';
 
@@ -9,16 +10,17 @@ const KEY = 'kit:savePromptDismissed';
  * Wording is a suggestion until B3x approves it.
  */
 export default function SavePrompt({ signInHref = '/account' }: { signInHref?: string }) {
-  const t = STANDARD.savePrompt;
+  const t = useT();
+  const w = STANDARD.savePrompt;
   const [hidden, setHidden] = useState(() => typeof window !== 'undefined' && window.sessionStorage.getItem(KEY) === '1');
   if (hidden) return null;
   return (
     <section className="kit-card kit-save" aria-labelledby="kit-save-h">
-      <h2 id="kit-save-h">{t.heading}</h2>
-      <p>{t.body}</p>
+      <h2 id="kit-save-h">{t(w.heading)}</h2>
+      <p>{t(w.body)}</p>
       <div className="kit-row">
-        <a className="kit-btn kit-primary" href={signInHref}>{t.action}</a>
-        <button type="button" className="kit-link-btn" onClick={() => { window.sessionStorage.setItem(KEY, '1'); setHidden(true); }}>{t.dismiss}</button>
+        <a className="kit-btn kit-primary" href={signInHref}>{t(w.action)}</a>
+        <button type="button" className="kit-link-btn" onClick={() => { window.sessionStorage.setItem(KEY, '1'); setHidden(true); }}>{t(w.dismiss)}</button>
       </div>
     </section>
   );

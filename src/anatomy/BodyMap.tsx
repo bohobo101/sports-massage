@@ -1,3 +1,4 @@
+import { useT } from '../i18n';
 import { useEffect, useState, type KeyboardEvent } from 'react';
 import { useSettings } from '../settings';
 import { BIARTICULAR_NOTE, MUSCLES, SHAPES, biarticularTag, shapeLabel, speechFor, type MuscleShape } from './muscles';
@@ -17,11 +18,12 @@ function speak(text: string): void {
  * Tap-to-identify diagram. Every muscle shape is a labelled button for screen readers and keyboards.
  * Highlights never rely on colour alone: stripes or dots (setting), outline weight and words.
  */
-export default function BodyMap({ title: frontTitle = 'Front of the body, simplified' }: { title?: string }) {
+export default function BodyMap({ title: frontTitle }: { title?: string }) {
   const s = useSettings();
+  const t = useT();
   const [selected, setSelected] = useState<MuscleShape | null>(null);
   const [view, setView] = useState<FigureView>('front');
-  const title = view === 'front' ? frontTitle : 'Back of the body, simplified';
+  const title = view === 'front' ? frontTitle ?? t('Front of the body, simplified') : t('Back of the body, simplified');
   const opts = { biarticular: true };
 
   useEffect(() => () => { window.speechSynthesis?.cancel(); }, []);
@@ -39,9 +41,9 @@ export default function BodyMap({ title: frontTitle = 'Front of the body, simpli
   return (
     <div className="body-map">
       <div className="body-map-figure">
-      <div className="view-toggle" role="group" aria-label="Choose view">
-        <button type="button" aria-pressed={view === 'front'} onClick={() => showView('front')}>Front view</button>
-        <button type="button" aria-pressed={view === 'back'} onClick={() => showView('back')}>Back view</button>
+      <div className="view-toggle" role="group" aria-label={t('Choose view')}>
+        <button type="button" aria-pressed={view === 'front'} onClick={() => showView('front')}>{t('Front view')}</button>
+        <button type="button" aria-pressed={view === 'back'} onClick={() => showView('back')}>{t('Back view')}</button>
       </div>
       <svg viewBox={view === 'front' ? '0 0 640 1115' : '0 0 300 420'} role="group" aria-labelledby="body-map-title" className="body-map-svg" data-testid="body-map">
         <title id="body-map-title">{title}</title>
@@ -121,7 +123,7 @@ export default function BodyMap({ title: frontTitle = 'Front of the body, simpli
       </svg>
       {view === 'front' && (
         <p className="image-credit">
-          Figure adapted from <a href="https://commons.wikimedia.org/wiki/File:Muscles_front_and_back.svg" target="_blank" rel="noopener">Muscles front and back, by OpenStax, Tomáš Kebert and umimeto.org<span className="kit-sr-only"> (opens in a new tab)</span></a>, licensed <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0<span className="kit-sr-only"> (opens in a new tab)</span></a>. Cropped to the front view, with tap areas added.
+          {t('Figure adapted from')} <a href="https://commons.wikimedia.org/wiki/File:Muscles_front_and_back.svg" target="_blank" rel="noopener">Muscles front and back, by OpenStax, Tomáš Kebert and umimeto.org<span className="kit-sr-only"> {t('(opens in a new tab)')}</span></a>, {t('licensed')} <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0<span className="kit-sr-only"> {t('(opens in a new tab)')}</span></a>. {t('Cropped to the front view, with tap areas added.')}
         </p>
       )}
       </div>
@@ -132,35 +134,35 @@ export default function BodyMap({ title: frontTitle = 'Front of the body, simpli
             <>
               <h3>{shapeLabel(selected)}</h3>
               {facts.biarticular && (
-                <p className="flag-tag"><span className="flag-chip" aria-hidden="true" /> <span><strong>{biarticularTag}</strong>: crosses the {facts.joints}</span></p>
+                <p className="flag-tag"><span className="flag-chip" aria-hidden="true" /> <span><strong>{biarticularTag}</strong>: {t('crosses the')} <span lang="en">{facts.joints}</span></span></p>
               )}
               <dl>
-                <dt>Origin</dt><dd>{facts.origin}</dd>
-                <dt>Insertion</dt><dd>{facts.insertion}</dd>
-                <dt>Action</dt><dd>{facts.action}</dd>
+                <dt>{t('Origin')}</dt><dd lang="en">{facts.origin}</dd>
+                <dt>{t('Insertion')}</dt><dd lang="en">{facts.insertion}</dd>
+                <dt>{t('Action')}</dt><dd lang="en">{facts.action}</dd>
               </dl>
-              {!facts.reviewed && <p className="unreviewed">Not yet checked by a teacher</p>}
-              <p className="sources">Source: {facts.sources.map((src) => (
-                <a key={src.url} href={src.url} target="_blank" rel="noopener">{src.title}<span className="kit-sr-only"> (opens in a new tab)</span></a>
+              {!facts.reviewed && <p className="unreviewed">{t('Not yet checked by a teacher')}</p>}
+              <p className="sources">{t('Source:')} {facts.sources.map((src) => (
+                <a key={src.url} href={src.url} target="_blank" rel="noopener">{src.title}<span className="kit-sr-only"> {t('(opens in a new tab)')}</span></a>
               ))}</p>
             </>
           ) : (
-            <p>{view === 'front' ? 'Tap or select a muscle to see its origin, insertion and action' : 'Muscle highlights are on the front view only in this preview'}</p>
+            <p>{view === 'front' ? t('Tap or select a muscle to see its origin, insertion and action') : t('Muscle highlights are on the front view only in this preview')}</p>
           )}
         </div>
 
-        {view === 'front' && <ul className="map-key" aria-label="Key">
-          <li><svg aria-hidden="true" width="40" height="24"><rect x="2" y="2" width="36" height="20" rx="4" className="muscle is-selected key-swatch" /></svg> Selected muscle (stripes)</li>
-          <li><svg aria-hidden="true" width="40" height="24"><rect x="2" y="2" width="36" height="20" rx="4" className="muscle is-flagged key-swatch" /></svg> Biarticular, the Drama Llama (dots)</li>
-          <li><svg aria-hidden="true" width="40" height="24"><line x1="2" y1="12" x2="38" y2="12" className="line-artery" /></svg> Artery: solid line</li>
-          <li><svg aria-hidden="true" width="40" height="24"><line x1="2" y1="12" x2="38" y2="12" className="line-vein" /></svg> Vein: dashed line</li>
-          <li><svg aria-hidden="true" width="40" height="24"><line x1="2" y1="12" x2="38" y2="12" className="line-nerve" /></svg> Nerve: dotted line</li>
+        {view === 'front' && <ul className="map-key" aria-label={t('Key')}>
+          <li><svg aria-hidden="true" width="40" height="24"><rect x="2" y="2" width="36" height="20" rx="4" className="muscle is-selected key-swatch" /></svg> {t('Selected muscle (stripes)')}</li>
+          <li><svg aria-hidden="true" width="40" height="24"><rect x="2" y="2" width="36" height="20" rx="4" className="muscle is-flagged key-swatch" /></svg> {t('Biarticular, the Drama Llama (dots)')}</li>
+          <li><svg aria-hidden="true" width="40" height="24"><line x1="2" y1="12" x2="38" y2="12" className="line-artery" /></svg> {t('Artery: solid line')}</li>
+          <li><svg aria-hidden="true" width="40" height="24"><line x1="2" y1="12" x2="38" y2="12" className="line-vein" /></svg> {t('Vein: dashed line')}</li>
+          <li><svg aria-hidden="true" width="40" height="24"><line x1="2" y1="12" x2="38" y2="12" className="line-nerve" /></svg> {t('Nerve: dotted line')}</li>
         </ul>}
         {view === 'front' && (
           <p className="flag-note">
-            Why Drama Llama? {BIARTICULAR_NOTE.text}.{' '}
-            <a href={BIARTICULAR_NOTE.source.url} target="_blank" rel="noopener">Source<span className="kit-sr-only">: {BIARTICULAR_NOTE.source.title} (opens in a new tab)</span></a>
-            {!BIARTICULAR_NOTE.reviewed && <> <span className="unreviewed">Not yet checked by a teacher</span></>}
+            {t('Why Drama Llama?')} <span lang="en">{BIARTICULAR_NOTE.text}.</span>{' '}
+            <a href={BIARTICULAR_NOTE.source.url} target="_blank" rel="noopener">{t('Source')}<span className="kit-sr-only">: {BIARTICULAR_NOTE.source.title} {t('(opens in a new tab)')}</span></a>
+            {!BIARTICULAR_NOTE.reviewed && <> <span className="unreviewed">{t('Not yet checked by a teacher')}</span></>}
           </p>
         )}
       </div>

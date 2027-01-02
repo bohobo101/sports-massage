@@ -44,9 +44,9 @@ export default function Superusers() {
           return (
             <li key={p.uid} className="kit-card">
               <p><strong>{label}</strong>{p.name && p.email ? <><br />{p.email}</> : null}</p>
-              <p>{p.superuser ? 'Superuser' : 'Not a superuser'}</p>
+              <p>{p.superuser ? t('Superuser') : t('Not a superuser')}</p>
               <button type="button" className={p.superuser ? 'kit-btn' : 'kit-btn kit-primary'} onClick={() => void toggle(p)}>
-                {p.superuser ? `Remove ${label} as a superuser` : `Make ${label} a superuser`}
+                {p.superuser ? t('Remove {label} as a superuser', { label }) : t('Make {label} a superuser', { label })}
               </button>
             </li>
           );

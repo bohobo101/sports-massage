@@ -29,7 +29,7 @@ function ReviewItem({ id, lessons }: { id: string; lessons: Lesson[] }) {
 
   return (
     <li className="kit-card review-item">
-      <p className="lesson-meta">From {lesson.code} {lesson.title}</p>
+      <p className="lesson-meta">{t('From {code} {title}', { code: lesson.code, title: lesson.title })}</p>
       <form onSubmit={submit} noValidate>
         <fieldset>
           <legend><strong>{q.prompt}</strong></legend>
@@ -46,9 +46,9 @@ function ReviewItem({ id, lessons }: { id: string; lessons: Lesson[] }) {
       {checked !== null && (
         <div role="status">
           <p><span aria-hidden="true">{checked ? '✓ ' : '✗ '}</span>
-            <strong>{checked ? 'Right' : 'Wrong'}.</strong> The right answer is: {q.options[q.answer]}</p>
+            <strong>{checked ? t('Right') : t('Wrong')}.</strong> {t('The right answer is:')} {q.options[q.answer]}</p>
           <p>{q.explanation}</p>
-          <p className="kit-hint">{checked ? 'This question will come back later to check it stuck.' : 'This question will come back soon.'}</p>
+          <p className="kit-hint">{checked ? t('This question will come back later to check it stuck.') : t('This question will come back soon.')}</p>
         </div>
       )}
     </li>

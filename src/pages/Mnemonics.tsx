@@ -14,7 +14,7 @@ export default function Mnemonics() {
             <p><strong>{m.hook}</strong></p>
             <ul>{m.unpack.map((u) => <li key={u}>{u}</li>)}</ul>
             {m.note && <p>{m.note}</p>}
-            <p className="sources">Sources: {m.sources.map((s) => (
+            <p className="sources">{t('Sources:')} {m.sources.map((s) => (
               <a key={s.url} href={s.url} target="_blank" rel="noopener">{s.title}<span className="kit-sr-only"> {t('(opens in a new tab)')}</span></a>
             ))}</p>
           </li>

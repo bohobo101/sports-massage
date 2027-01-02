@@ -17,6 +17,20 @@ export type Dictionaries = Partial<Record<Exclude<Lang, 'en'>, Record<string, st
 export const parseLang = (value: unknown): Lang | null =>
   typeof value === 'string' && (LANGS as readonly string[]).includes(value) ? (value as Lang) : null;
 
+const PREFIXED = LANGS.filter((l) => l !== 'en');
+
+/** The language an address is written in: "/fr/..." is French. Null for an address with no language, which is English or the learner's choice. */
+export function pathLang(pathname: string): Lang | null {
+  return PREFIXED.find((l) => pathname === `/${l}` || pathname.startsWith(`/${l}/`)) ?? null;
+}
+
+/** The same page in another language: English has no prefix, so ("es", "/fr/pieces/") is "/es/pieces/" and ("en", ...) is "/pieces/". */
+export function langPath(lang: Lang, pathname: string): string {
+  const current = pathLang(pathname);
+  const rest = current ? pathname.slice(current.length + 1) || '/' : pathname;
+  return lang === 'en' ? rest : `/${lang}${rest}`;
+}
+
 /** The device language, when the kit supports it; English otherwise. */
 export function detectLang(language: string = typeof navigator !== 'undefined' ? navigator.language || '' : ''): Lang {
   const code = language.toLowerCase().slice(0, 2);

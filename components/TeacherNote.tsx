@@ -1,3 +1,4 @@
+import { useT } from '../src/i18n';
 import { useId, useRef, useState, type FormEvent } from 'react';
 import { ErrorMessage, SuccessMessage } from './Message';
 
@@ -25,6 +26,7 @@ function Kitten() {
  */
 export default function TeacherNote({ page, lessonId, uid, send }:
   { page: string; lessonId?: string; uid: string; send: (d: { message: string; page: string; lessonId?: string; uid: string }) => Promise<void> }) {
+  const t = useT();
   const id = useId();
   const [open, setOpen] = useState(false);
   const [message, setMessage] = useState('');
@@ -59,33 +61,33 @@ export default function TeacherNote({ page, lessonId, uid, send }:
     <div className="teacher-note">
       {open && (
         <section className="teacher-note-panel" aria-labelledby={`${id}-title`} onKeyDown={(e) => { if (e.key === 'Escape') close(); }}>
-          <h2 id={`${id}-title`}>Teacher feedback</h2>
-          <p className="kit-hint">This goes to the top of the pile. It’s about: {lessonId ? `lesson ${lessonId}` : page}.</p>
+          <h2 id={`${id}-title`}>{t('Teacher feedback')}</h2>
+          <p className="kit-hint">{t('This goes to the top of the pile. It’s about:')} {lessonId ? t('lesson {id}', { id: lessonId }) : page}.</p>
           <form onSubmit={submit} noValidate>
             {error && (
               <div className="kit-error-summary" ref={summary} tabIndex={-1} role="alert">
-                <h3>There’s a problem</h3>
-                <ul><li><a href={`#${id}-message`}>{error}</a></li></ul>
+                <h3>{t('There’s a problem')}</h3>
+                <ul><li><a href={`#${id}-message`}>{t(error)}</a></li></ul>
               </div>
             )}
-            <label htmlFor={`${id}-message`}>Your note</label>
-            {error && <p className="kit-error">{error}</p>}
+            <label htmlFor={`${id}-message`}>{t('Your note')}</label>
+            {error && <p className="kit-error">{t(error)}</p>}
             <textarea id={`${id}-message`} ref={field} rows={4} value={message} maxLength={MAX + 1}
               onChange={(e) => setMessage(e.target.value)} />
             <div className="actions">
               <button type="submit" className="kit-btn kit-primary">
-                {status === 'sending' ? 'Sending' : 'Send note'}
+                {status === 'sending' ? t('Sending') : t('Send note')}
               </button>
-              <button type="button" className="kit-btn" onClick={close}>Close</button>
+              <button type="button" className="kit-btn" onClick={close}>{t('Close')}</button>
             </div>
-            {status === 'sent' && <SuccessMessage>Thank you. Your note is saved.</SuccessMessage>}
-            {status === 'error' && <ErrorMessage>Your note didn’t send. Try again.</ErrorMessage>}
+            {status === 'sent' && <SuccessMessage>{t('Thank you. Your note is saved.')}</SuccessMessage>}
+            {status === 'error' && <ErrorMessage>{t('Your note didn’t send. Try again.')}</ErrorMessage>}
           </form>
         </section>
       )}
       <button ref={button} type="button" className="teacher-note-toggle" aria-expanded={open} onClick={toggle}>
         <Kitten />
-        {open ? 'Hide teacher feedback' : 'Teacher feedback'}
+        {open ? t('Hide teacher feedback') : t('Teacher feedback')}
       </button>
     </div>
   );
