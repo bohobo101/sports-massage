@@ -113,7 +113,7 @@
           "paragraphs": [
             "L’articulation de l’épaule proprement dite est l’**articulation gléno-humérale** : la tête arrondie de l’humérus se loge dans la cavité glénoïde de la scapula. C’est une **articulation sphéroïde**, et elle a la plus grande amplitude de mouvement de toutes les articulations du corps.",
             "Cette liberté a un coût en stabilité. La cavité est peu profonde, légèrement approfondie par une lèvre de fibrocartilage appelée le **labrum glénoïdal**. Le principal soutien vient des muscles qui traversent l’articulation, et non de l’os ou des ligaments.",
-            "La plupart des luxations de l’épaule se produisent vers le bas (inférieures). Deux **bourses**, les bourses sous-acromiale et sous-scapulaire, aident à éviter les frottements."
+            "La plupart des luxations de l’épaule se produisent vers l’avant (antérieures). Deux **bourses**, les bourses sous-acromiale et sous-scapulaire, aident à éviter les frottements."
           ],
           "picture": "Une balle de golf posée sur un tee. Elle peut rouler dans toutes les directions, ce qui est parfait pour le mouvement, mais elle tomberait au moindre souffle. Le labrum est un petit anneau en caoutchouc autour du tee, et la coiffe des rotateurs est une main qui entoure la balle pour la maintenir en place.",
           "memoryAid": {
@@ -133,7 +133,7 @@
           ],
           "picture": "Quatre amis assis autour de la balle de l’épaule pour un pique-nique, chacun la tenant pour qu’elle ne puisse pas rouler. Trois sont assis derrière (supra-épineux, infra-épineux, petit rond) et un est assis devant (sous-scapulaire).",
           "memoryAid": {
-            "title": "La coiffe SIPR sur l’épaule",
+            "title": "La coiffe SIPS sur l’épaule",
             "text": "Supra-épineux, Infra-épineux, Petit rond, Sous-scapulaire. Le dernier, le sous-scapulaire, est devant et tourne le bras vers l’intérieur. Les deux de derrière (infra-épineux et petit rond) le tournent vers l’extérieur."
           },
           "movements": {
@@ -165,7 +165,7 @@
             "Biceps, triceps, brachial, deltoïde",
             "Supra-épineux, infra-épineux, grand rond, dentelé antérieur"
           ],
-          "explanation": "SIPR : supra-épineux, infra-épineux, petit rond, sous-scapulaire. La réponse piège remplace le sous-scapulaire par le dentelé antérieur, qui déplace la scapula et ne fait pas partie de la coiffe, qui déplace la scapula. Les autres sont de gros moteurs, pas la coiffe."
+          "explanation": "SIPS : supra-épineux, infra-épineux, petit rond, sous-scapulaire. La réponse piège remplace le sous-scapulaire par le dentelé antérieur, qui déplace la scapula et ne fait pas partie de la coiffe, qui déplace la scapula. Les autres sont de gros moteurs, pas la coiffe."
         },
         {
           "id": "m12-q2-3",
@@ -183,11 +183,11 @@
           "prompt": "Dans quel sens se produisent la plupart des luxations de l’épaule ?",
           "options": [
             "Vers le haut",
-            "Vers le bas (inférieures)",
+            "Vers l’avant (antérieures)",
             "Vers l’arrière",
             "Elles ne se luxent jamais"
           ],
-          "explanation": "Vers le bas (inférieures), d’après OpenStax. Le haut et l’arrière ne sont pas la direction habituelle, et « jamais » est faux : la grande amplitude de l’épaule est justement ce qui la rend moins stable."
+          "explanation": "Vers l’avant (antérieures), dans la plupart des cas (environ 90 à 97 %, d’après StatPearls). Le haut et l’arrière ne sont pas la direction habituelle, et « jamais » est faux : la grande amplitude de l’épaule est justement ce qui la rend moins stable."
         },
         {
           "id": "m12-q2-5",
@@ -233,7 +233,7 @@
           "picture": "Soulever un verre de bière jusqu’à sa bouche. Le biceps plie le coude et redresse le verre, prêt à boire. Poussez le verre à travers le comptoir, et le triceps redresse le bras.",
           "memoryAid": {
             "title": "Les fléchisseurs vont vers l’intérieur, les extenseurs vers l’extérieur",
-            "text": "Les fléchisseurs du poignet partent de l’épicondyle médial (à l’intérieur). Les extenseurs du poignet partent de l’épicondyle latéral (à l’extérieur). La « coude du golfeur » fait mal sur la bosse intérieure (fléchisseurs), le « coude du tennisman » sur la bosse extérieure (extenseurs)."
+            "text": "Les fléchisseurs du poignet partent de l’épicondyle médial (à l’intérieur). Les extenseurs du poignet partent de l’épicondyle latéral (à l’extérieur). Le « coude du golfeur » fait mal sur la bosse intérieure (fléchisseurs), le « coude du tennisman » sur la bosse extérieure (extenseurs)."
           },
           "movements": {
             "everyday": "Plier : soulever une tasse. Redresser : pousser un chariot. Muscles du poignet : taper au clavier, serrer et ouvrir des bocaux.",
@@ -252,7 +252,7 @@
           ],
           "picture": "Un tunnel construit sous un pont. Les os du carpe sont les briques des parois et du plancher, le rétinaculum des fléchisseurs est la route qui traverse le haut, et neuf « trains » de tendons et un « câble » nerveux passent en dessous.",
           "memoryAid": {
-            "title": "Adieu l’auriculaire, voici le pouce",
+            "title": "Si Le Temps Permet, Hugo Court Très Tôt",
             "text": "Les 8 carpiens dans l’ordre : Scaphoïde, Lunatum, Triquétrum, Pisiforme, Hamatum, Capitatum, Trapézoïde, Trapèze. Suivez-les sur votre poignet, paume vers le haut : commencez sous le pouce sur la rangée la plus proche du bras, traversez jusqu’au petit doigt, descendez sur la rangée plus proche des doigts, puis revenez vers le pouce. Dites la phrase en le faisant."
           },
           "onTheCouch": "Vos mains sont vos outils, donc cette leçon vous concerne aussi. Prendre soin de vos poignets, avec une bonne technique et en utilisant l’avant-bras et le poids du corps plutôt que le seul pouce, aide à protéger votre propre canal carpien.",
@@ -313,7 +313,7 @@
             "14",
             "27"
           ],
-          "explanation": "Huit, un pour chaque mot de Adieu l’auriculaire, voici le pouce. 5 est le nombre de métacarpiens, 14 celui des phalanges, et 27 est le total pour le poignet et la main réunis."
+          "explanation": "Huit, un pour chaque mot de Si Le Temps Permet, Hugo Court Très Tôt. 5 est le nombre de métacarpiens, 14 celui des phalanges, et 27 est le total pour le poignet et la main réunis."
         }
       ]
     }

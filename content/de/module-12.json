@@ -117,9 +117,9 @@
           "paragraphs": [
             "Das eigentliche Schultergelenk ist das **Glenohumeralgelenk** (Schultergelenk im engeren Sinn): Der kugelige Kopf des Oberarmknochens sitzt in der Gelenkpfanne des Schulterblatts. Es ist ein **Kugelgelenk** und hat die größte Bewegungsfreiheit aller Gelenke des Körpers.",
             "Diese Freiheit kostet Stabilität. Die Pfanne ist flach und wird nur ein wenig durch eine Lippe aus Faserknorpel vertieft, das **Labrum glenoidale** (Gelenkpfannenlippe). Die Hauptstütze kommt von den Muskeln, die das Gelenk überqueren, nicht von Knochen oder Bändern.",
-            "Die meisten Schulterluxationen passieren nach unten (inferior). Zwei **Schleimbeutel**, der subakromiale und der subskapulare, helfen, Reibung zu verhindern."
+            "Die meisten Schulterluxationen passieren nach vorn (anterior). Zwei **Schleimbeutel**, der subakromiale und der subskapulare, helfen, Reibung zu verhindern."
           ],
-          "picture": "Ein Golfball auf einem Tee. Er kann in jede Richtung rollen, was für Bewegung großartig ist, aber bei einem Windstoß fiele er herunter. Die Lippe ist ein kleiner Gummiring um den Tee, und die Rotatorenmanschette ist eine Hand, die den Ball umfasst und festhält.",
+          "picture": "Ein Golfball auf einem Tee. Er kann in jede Richtung rollen, was für Bewegung großartig ist, aber bei einem Windstoß fiele er herunter. Das Labrum (die Gelenklippe) ist ein kleiner Gummiring um den Tee, und die Rotatorenmanschette ist eine Hand, die den Ball umfasst und festhält.",
           "memoryAid": {
             "title": "Golfball auf dem Tee",
             "text": "Großer Ball, kleiner Tee: viel Bewegung, wenig Stabilität. Muskeln, nicht Knochen, halten ihn fest."
@@ -190,12 +190,12 @@
           "prompt": "In welche Richtung erfolgen die meisten Schulterluxationen?",
           "options": [
             "Nach oben",
-            "Nach unten (inferior)",
+            "Nach vorn (anterior)",
             "Nach hinten",
             "Sie luxieren nie"
           ],
           "answer": 1,
-          "explanation": "Nach unten (inferior), laut OpenStax. Nach oben oder nach hinten ist nicht die übliche Richtung, und „nie“ ist falsch: Gerade der große Bewegungsumfang der Schulter macht sie weniger stabil."
+          "explanation": "Nach vorn (anterior), in den meisten Fällen (etwa 90 bis 97 Prozent, laut StatPearls). Nach oben oder nach hinten ist nicht die übliche Richtung, und „nie“ ist falsch: Gerade der große Bewegungsumfang der Schulter macht sie weniger stabil."
         },
         {
           "id": "m12-q2-5",

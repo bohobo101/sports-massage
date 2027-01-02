@@ -114,7 +114,7 @@
           "picture": "Les artères sont des routes nationales qui partent Au loin depuis le centre-ville, construites solides pour un trafic rapide. Les veines sont les routes plus calmes qui ramènent Vers la ville, avec des portillons à sens unique (les valves) pour que personne ne puisse faire marche arrière.",
           "memoryAid": {
             "title": "Artère : Aller ; Veine : reVenir",
-            "text": "Les artères vont Au loin du cœur. Les veines reviennent, grâce à leurs valves. Le sens, et non l’oxygène, détermine le nom."
+            "text": "Les artères s’éloignent du cœur. Les veines reviennent, grâce à leurs valves. Le sens, et non l’oxygène, détermine le nom."
           },
           "onTheCouch": "Vous sentirez un pouls dans une artère (au poignet, par exemple), car les artères s’étirent et reviennent à chaque battement du cœur.",
           "simpler": "Les artères transportent le sang loin du cœur et ont des parois épaisses. Les veines ramènent le sang vers le cœur, et beaucoup ont des valves. Les vaisseaux pulmonaires font exception pour l’oxygène, mais la règle du sens reste vraie."
@@ -146,7 +146,7 @@
             "title": "La systolique serre, la diastolique dort",
             "text": "La systolique, c’est le Serrement, en haut. La diastolique, c’est le Dodo, en dessous."
           },
-          "onTheCouch": "La hypertension artérielle apparaît sur les fiches de consultation. Savoir ce que signifient les chiffres vous aide à lire le formulaire, et votre formation vous dira quand demander à un client de consulter d’abord son médecin traitant.",
+          "onTheCouch": "L’hypertension artérielle apparaît sur les fiches de consultation. Savoir ce que signifient les chiffres vous aide à lire le formulaire, et votre formation vous dira quand demander à un client de consulter d’abord son médecin traitant.",
           "simpler": "La tension artérielle comporte deux chiffres. Le chiffre du haut (systolique) est la pression quand le cœur pompe. Le chiffre du bas (diastolique) est la pression quand il se repose entre deux battements."
         }
       ],
@@ -245,8 +245,8 @@
             "title": "Une jambe chaude et gonflée ? Pas sur ma table",
             "text": "Une jambe, qui pulse, gonflée, décolorée : pensez à une TVP. Plus essoufflement ou douleur thoracique : appelez le numéro d’urgence de votre pays."
           },
-          "onTheCouch": "Un client de retour d’un long vol avec un mollet douloureux et gonflé doit consulter un médecin, pas venir sur votre table. Ne « masser » jamais un caillot suspecté. S’il a aussi du mal à respirer ou une douleur thoracique, appeler le numéro d’urgence de votre pays.",
-          "simpler": "Une TVP est un caillot sanguin dans une veine profonde, en général de la jambe. Les signes sont douleur, gonflement et changement de couleur dans une seule jambe. Elle demande une aide médicale urgente, et si la personne a du mal à respirer ou une douleur thoracique, appeler le numéro d’urgence de votre pays."
+          "onTheCouch": "Un client de retour d’un long vol avec un mollet douloureux et gonflé doit consulter un médecin, pas venir sur votre table. Ne « massez » jamais un caillot suspecté. S’il a aussi du mal à respirer ou une douleur thoracique, appelez le numéro d’urgence de votre pays.",
+          "simpler": "Une TVP est un caillot sanguin dans une veine profonde, en général de la jambe. Les signes sont douleur, gonflement et changement de couleur dans une seule jambe. Elle demande une aide médicale urgente, et si la personne a du mal à respirer ou une douleur thoracique, appelez le numéro d’urgence de votre pays."
         }
       ],
       "questions": [

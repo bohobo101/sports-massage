@@ -135,7 +135,7 @@
           "picture": "Eine belebte Kneipe. Der Klatsch (sensorische Neuigkeiten) kommt durch die Hintertür herein, bei den Mülltonnen. Die Befehle (motorische Anweisungen) marschieren durch die Vordertür hinaus auf die Hauptstraße.",
           "memoryAid": {
             "title": "SAME DAVE",
-            "text": "SAME: Sensorisch ist Afferent, Motorisch ist Efferent. DAVE: Dorsal ist Afferent, Ventral ist Efferent. Afferent ankommt, Efferent ausgeht."
+            "text": "SAME: Sensorisch ist Afferent, Motorisch ist Efferent. DAVE: Dorsal ist Afferent, Ventral ist Efferent. Afferent kommt an, Efferent geht hinaus."
           },
           "onTheCouch": "Taubheit oder Kribbeln ist ein sensorisches (afferentes) Problem. Schwäche ist ein motorisches (efferentes). Wenn eine Klientin Beschwerden schildert, kannst du schon vermuten, welche Art Faser sich beschwert.",
           "simpler": "Spinalnerven tragen sowohl sensorische als auch motorische Fasern. Sensorische Nachrichten kommen über die Hinterwurzel (dorsal) ins Rückenmark. Motorische Befehle verlassen es über die Vorderwurzel (ventral)."
@@ -153,7 +153,7 @@
             "title": "Ischias, das dickste Kabel",
             "text": "Stell dir ein dickes Seil vor, das den unteren Rücken verlässt, unter dem Birnenmuskel im Gesäß hindurchschlüpft, die Rückseite des Oberschenkels hinunterläuft und knapp oberhalb der Kniekehle in zwei Teile gespalten wird."
           },
-          "onTheCouch": "Manche Anzeichen brauchen Notfallversorgung, keine Massage. Der NHS sagt: bei Ischialgie an beiden Seiten, bei Taubheit im Genital- oder Gesäßbereich oder bei neuen Problemen, die Blase oder Darm zu kontrollieren sofort in die Notaufnahme gehen oder den den lokalen Notruf wählen. Hör auf, behandle nicht weiter und schick die Klientin direkt zur Hilfe.",
+          "onTheCouch": "Manche Anzeichen brauchen Notfallversorgung, keine Massage. Der NHS sagt: Bei Ischialgie an beiden Seiten, bei Taubheit im Genital- oder Gesäßbereich oder bei neuen Problemen, Blase oder Darm zu kontrollieren, sofort in die Notaufnahme gehen oder den örtlichen Notruf wählen. Hör auf, behandle nicht weiter und schick die Klientin direkt zur Hilfe.",
           "simpler": "Der Ischiasnerv ist der dickste Nerv des Körpers. Er verläuft vom unteren Rücken unter einem Gesäßmuskel hindurch die Rückseite des Oberschenkels hinunter und teilt sich nahe dem Knie in zwei Teile. Ischialgie sind Schmerzen oder Kribbeln, wenn dieser Nerv gereizt ist."
         },
         {
@@ -271,7 +271,7 @@
             "text": "Dicke Fasern tragen Berührung, dünne Fasern tragen Schmerz. Stößt du dir das Schienbein, reibst es, und die dicken Berührungsfasern schlagen das Tor vor dem Schmerz zu."
           },
           "onTheCouch": "Gate Control ist ein Grund, warum Berührung Schmerz lindern kann. Deine Hände schicken buchstäblich die großen Türsteher vor.",
-          "simpler": "Berührung und Druck laufen über dicke Nervenfasern, Schmerz über dünne. Wenn du eine wunde Stelle reibst, blockieren die Berührungssignale einen Teil der Schmerzsignale. Diese Idee heißt Gate Control."
+          "simpler": "Berührung und Druck laufen über dicke Nervenfasern, Schmerz über dünne. Wenn du eine schmerzende Stelle reibst, blockieren die Berührungssignale einen Teil der Schmerzsignale. Diese Idee heißt Gate Control."
         }
       ],
       "questions": [
@@ -359,7 +359,7 @@
           ],
           "picture": "Sympathisch: ein Erdmännchen in höchster Alarmbereitschaft, das Herz rast, bereit zur Flucht. Parasympathisch: ein Faultier nach dem Sonntagsessen, langsamer Herzschlag, der Bauch gluckert sanft.",
           "memoryAid": {
-            "title": "Sympathisch sprintet, Para paddelt",
+            "title": "Der Sympathikus sprintet, der Parasympathikus paddelt",
             "text": "Sympathisch: Kampf oder Flucht, Sprint. Parasympathisch: Ruhe und Verdauung, gemütliches Paddeln. S für Stress, P für Pause."
           },
           "onTheCouch": "Hat dir schon einmal der Bauch einer Klientin mitten in der Behandlung gegluckert? Verdauung ist Aufgabe von Ruhe und Verdauung, es ist also ein fröhliches Zeichen, dass diese Seite des Autopiloten Dienst tut. Dafür musst du dich nicht entschuldigen.",

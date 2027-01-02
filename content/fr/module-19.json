@@ -25,7 +25,7 @@
           "heading": "Friction, tapotement et vibration",
           "paragraphs": [
             "La friction est un petit mouvement de frottement ferme, souvent circulaire ou en travers des fibres du tissu, qui vise des structures plus profondes. Évitez-la sur les blessures fraîches ou enflammées.",
-            "Le tapotement est une percussion rythmée : hachage, claquement, tapotement ou martèlement, souvent avec des mains qui alternent rapidement.",
+            "Le tapotement est une percussion rythmée : hachures, claquement, tapotement ou martèlement, souvent avec des mains qui alternent rapidement.",
             "La vibration est un secouement rapide ou un tremblement d’une partie du corps, utilisé pendant un court moment."
           ],
           "picture": "Friction : frotter une tache tenace sur une chemise avec le pouce. Tapotement : un batteur qui marque un rythme rapide. Vibration : une gelée qui tremble dans une assiette.",
@@ -62,14 +62,14 @@
         },
         {
           "id": "m19-q1-3",
-          "prompt": "Le hachage et le claquement sont des variantes de quel geste ?",
+          "prompt": "Les hachures et le claquement sont des variantes de quel geste ?",
           "options": [
             "Le tapotement",
             "Le pétrissage",
             "L’effleurage",
             "La friction"
           ],
-          "explanation": "Le tapotement est une percussion, le geste du batteur. Le pétrissage comprend l’essorage et le roulement, pas le hachage. L’effleurage glisse et la friction frotte."
+          "explanation": "Le tapotement est une percussion, le geste du batteur. Le pétrissage comprend l’essorage et le roulement, pas les hachures. L’effleurage glisse et la friction frotte."
         },
         {
           "id": "m19-q1-4",

@@ -15,7 +15,7 @@
           "picture": "Une corde de tir à la corde (élongation : les muscles tirent) à côté d’un gond de porte tordu (entorse : l’articulation est arrachée).",
           "memoryAid": {
             "title": "Élongation : le muscle tiré, entorse : la charnière tordue",
-            "text": "Élongation : le muscle a été tiré trop loin. Entorse : l’articulation a été tordue, et son ligament a cédé. On élonge un muscle, on entorse une articulation."
+            "text": "Élongation : le muscle a été tiré trop loin. Entorse : l’articulation a été tordue, et son ligament a cédé. On se fait une élongation à un muscle, une entorse à une articulation."
           },
           "onTheCouch": "Pendant la consultation, demandez : « Que faisiez-vous quand c’est arrivé ? » Un sprint soudain fait penser à une élongation musculaire. Une cheville retournée ou un genou tordu fait penser à une entorse de ligament.",
           "simpler": "Une élongation est un muscle tiré ou déchiré. Une entorse est un ligament tordu ou déchiré au niveau d’une articulation. Les symptômes se ressemblent, donc demandez où ça fait mal et comment c’est arrivé."
@@ -267,7 +267,7 @@
           "picture": "Quelqu’un qui descend joyeusement une grande colline le dimanche, puis le mardi descend les escaliers à reculons, en gémissant, en tenant la rampe.",
           "memoryAid": {
             "title": "DOMS : Décalées et Descente",
-            "text": "Deux D. Décalées : la douleur est pire à 1 ou 3 jours, et non pendant la séance. Descente : la course en descente et les autres efforts excentriques (muscles qui s’allongent sous charge) en provoquent le plus."
+            "text": "Deux D. Décalées : la douleur est pire entre 1 et 3 jours, et non pendant la séance. Descente : la course en descente et les autres efforts excentriques (muscles qui s’allongent sous charge) en provoquent le plus."
           },
           "onTheCouch": "Interrogez sur les efforts récents. Des muscles endoloris et sensibles un ou deux jours après une séance nouvelle ou plus dure, qui s’améliorent de jour en jour, ressemblent aux courbatures. Une douleur vive et soudaine pendant l’effort ressemble plutôt à une élongation.",
           "simpler": "Les DOMS sont les courbatures qu’on ressent un ou deux jours après un effort intense ou nouveau. Elles atteignent leur maximum entre 1 et 3 jours et disparaissent en une semaine. Le travail excentrique, comme la course en descente, en provoque le plus."
@@ -463,7 +463,7 @@
           "heading": "Commotion cérébrale",
           "paragraphs": [
             "La **commotion cérébrale** est une lésion du cerveau causée par un coup à la tête ou au corps. Les recommandations britanniques pour le sport amateur la résument ainsi : « Dans le doute, on le sort du jeu. »",
-            "Toute personne susceptible d’avoir une commotion doit sortir du jeu tout de suite. Il ne faut pas reprendre le sport dans les 24 heures qui suivent une commotion suspectée, et la personne concernée doit Appelez votre ligne locale de conseil santé non urgent dans ce délai. Un retour progressif au travail, à l’école et au sport est conseillé.",
+            "Toute personne susceptible d’avoir une commotion doit sortir du jeu tout de suite. Il ne faut pas reprendre le sport dans les 24 heures qui suivent une commotion suspectée, et la personne concernée doit appeler sa ligne locale de conseil médical dans ce délai. Un retour progressif au travail, à l’école et au sport est conseillé.",
             "Appelez le numéro d’urgence de votre pays si la personne a perdu connaissance et ne s’est pas réveillée, n’arrive pas à rester éveillée, a une crise d’épilepsie, a des difficultés à marcher, à garder l’équilibre, à comprendre ou à parler, ou si son comportement a changé. Le NHS indique de ne pas pratiquer de sport de contact pendant au moins 3 semaines après un traumatisme crânien."
           ],
           "picture": "Un arbitre qui brandit une grande pancarte : « Dans le doute, on le sort du jeu », pendant que le joueur est assis sur le banc avec une glace à l’eau.",
@@ -472,7 +472,7 @@
             "text": "C’est le vrai message. Sorti aujourd’hui, pas de sport pendant 24 heures, et pas de sport de contact pendant 3 semaines."
           },
           "onTheCouch": "Lors d’un événement au bord du terrain, un joueur qui a reçu un coup à la tête veut un petit massage pour repartir. Ne le traitez pas pour le renvoyer sur le terrain. Assurez-vous qu’il soit retiré du jeu et que le responsable médical de l’équipe soit informé.",
-          "simpler": "La commotion est une lésion du cerveau causée par un coup. Dans le doute, on le sort : hors du terrain maintenant, pas de sport pendant 24 heures, appel à votre ligne locale de conseil santé non urgent, et le numéro d’urgence de votre pays pour les signaux d’alerte comme une crise ou une perte de connaissance."
+          "simpler": "La commotion est une lésion du cerveau causée par un coup. Dans le doute, on le sort : hors du terrain maintenant, pas de sport pendant 24 heures, appel à votre ligne locale de conseil médical, et le numéro d’urgence de votre pays pour les signaux d’alerte comme une crise ou une perte de connaissance."
         }
       ],
       "questions": [

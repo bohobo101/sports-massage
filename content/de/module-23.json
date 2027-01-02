@@ -1,3 +1,262 @@
 {
-  "lessons": []
+  "lessons": [
+    {
+      "id": "m23-l1-palpation",
+      "title": "Palpation: den Körper mit den Händen lesen",
+      "sections": [
+        {
+          "id": "m23-l1-what",
+          "heading": "Wozu die Palpation dient",
+          "paragraphs": [
+            "**Palpation** bedeutet, den Körper durch Tasten mit den Händen zu beurteilen. Du fühlst Temperatur, Beschaffenheit, Festigkeit, Druckempfindlichkeit und Schwellung und vergleichst eine Seite mit der anderen.",
+            "Die Palpation ist Teil der objektiven Untersuchung und steht damit neben dem, was dir die Klientin erzählt. Sie hat Grenzen: Eine Übersichtsarbeit von 2021 zur Palpation des unteren Rückens fand, dass Untersuchende oft uneinig sind, was sie fühlen. Schreib auf, was du gefunden hast, und rate daraus keine Diagnose."
+          ],
+          "picture": "Ein Detektiv mit ganz sanften Fingern, der unter einem Teppich nach Spuren tastet. Warm, hart, weich oder knotig: Jede Spur kommt ins Notizbuch.",
+          "memoryAid": {
+            "title": "Fühlen, vergleichen, notieren",
+            "text": "Fühle das Gewebe, vergleiche mit der anderen Seite, notiere, was du gefunden hast. Drei Schritte, jedes Mal."
+          },
+          "onTheCouch": "Palpiere zuerst die gesunde Seite. Der eigene Körper der Klientin ist das Beste, womit du die schmerzende Seite vergleichen kannst.",
+          "simpler": "Palpation ist das Abtasten des Körpers mit den Händen. Du prüfst, wie warm, fest, schmerzhaft oder geschwollen ein Bereich ist, und vergleichst ihn mit der anderen Seite. Dann schreibst du es auf."
+        },
+        {
+          "id": "m23-l1-layers",
+          "heading": "Durch die Schichten fühlen",
+          "paragraphs": [
+            "Unter der Haut liegt meist eine Schicht aus lockerem Gewebe und Fettgewebe, dann Muskel, dann Knochen. Finde zuerst die knöchernen Orientierungspunkte, denn sie zeigen dir, wo du am Körper bist.",
+            "Deine Fingerspitzen sind voller Nervenendigungen, nutze also die Fingerkuppen für Beschaffenheit, Schwellung und Knoten. Für die Temperatur nimm den Handrücken, weil die Haut dort dünner und wärmeempfindlicher ist. Beginne sanft, bewege dich langsam und bitte die Klientin, dir zu sagen, wenn es empfindlich ist."
+          ],
+          "picture": "Eine Zwiebel schälen, Schicht für Schicht, aber mit Deckel drauf, damit niemand weint.",
+          "memoryAid": {
+            "title": "Kuppen für Knoten, Rücken für Wärme",
+            "text": "Die Fingerkuppen fühlen Beschaffenheit und Knoten. Der Handrücken fühlt Wärme."
+          },
+          "onTheCouch": "Ist eine Klientin nach einer Verletzung direkt am Knochen druckempfindlich, verweise weiter. Ärztinnen und Ärzte sehen Knochendruckschmerz als Anlass, auf einen Bruch zu prüfen.",
+          "simpler": "Finde zuerst die Knochen, denn sie zeigen dir, wo du bist. Nutze die Fingerkuppen, um Beschaffenheit und Knoten zu fühlen, und den Handrücken für Wärme. Beginne sanft und geh langsam vor."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m23-q1-1",
+          "prompt": "Warum palpierst du zuerst die gesunde Seite?",
+          "options": [
+            "Es geht schneller",
+            "So hast du etwas, womit du die schmerzende Seite vergleichen kannst",
+            "Es wärmt die schmerzende Seite auf",
+            "Es beweist, welcher Muskel verletzt ist"
+          ],
+          "answer": 1,
+          "explanation": "Der eigene Körper der Klientin ist der beste Vergleich. Es geht nicht schneller, es wärmt die andere Seite nicht auf, und Palpation allein kann nicht beweisen, welcher Muskel verletzt ist."
+        },
+        {
+          "id": "m23-q1-2",
+          "prompt": "Welcher Teil deiner Hand eignet sich am besten, um die Temperatur zu beurteilen?",
+          "options": [
+            "Die Knöchel",
+            "Die Fingerspitzen",
+            "Der Handrücken",
+            "Der Handballen"
+          ],
+          "answer": 2,
+          "explanation": "Die Haut am Handrücken ist dünner und nimmt Wärme am besten wahr. Die Fingerspitzen sind verlockend, sie eignen sich aber am besten für Beschaffenheit, Schwellung und Knoten."
+        },
+        {
+          "id": "m23-q1-3",
+          "prompt": "Was ist die richtige Reihenfolge, um einen Bereich durch Palpation zu beurteilen?",
+          "options": [
+            "Fühlen, vergleichen, notieren",
+            "Diagnostizieren, fühlen, behandeln",
+            "Behandeln, fühlen, notieren",
+            "Notieren, raten, vergleichen"
+          ],
+          "answer": 0,
+          "explanation": "Fühlen, vergleichen, notieren. Eine Diagnose gehört nicht zur Palpation, und du notierst Fakten, statt zu raten."
+        },
+        {
+          "id": "m23-q1-4",
+          "prompt": "Was fand eine Übersichtsarbeit von 2021 zur Palpation des unteren Rückens?",
+          "options": [
+            "Untersuchende sind sich immer einig",
+            "Die Übereinstimmung zwischen Untersuchenden schwankt stark",
+            "Sie kann die Anamnese ersetzen",
+            "Sie ist gefährlich"
+          ],
+          "answer": 1,
+          "explanation": "Die Arbeit fand, dass die Zuverlässigkeit stark schwankt. Deshalb ist die Palpation weder gefährlich noch nutzlos, aber du solltest dich nicht allein auf sie verlassen."
+        }
+      ]
+    },
+    {
+      "id": "m23-l2-nerve-tension",
+      "title": "Nervendehnungstests: Slump und gestrecktes Beinheben",
+      "sections": [
+        {
+          "id": "m23-l2-what",
+          "heading": "Den Draht spannen",
+          "paragraphs": [
+            "Der Ischiasnerv verläuft vom unteren Rücken das Bein hinunter, deshalb kann das Bewegen von Wirbelsäule und Bein ihn unter Spannung setzen. Tests, die das tun, heißen **Nervendehnungstests** oder neurale Tests.",
+            "Beim **gestreckten Beinheben (SLR)** liegt die Klientin auf dem Rücken, und du hebst das Bein mit gestrecktem Knie an. Beim **Slump-Test** sitzt die Klientin, lässt den Rücken rund zusammensinken, senkt das Kinn zur Brust und streckt dann ein Knie."
+          ],
+          "picture": "Ein Gartenschlauch mit einem Knick. Zieh am fernen Ende, und du spürst die Spannung bis zurück zum Wasserhahn.",
+          "memoryAid": {
+            "title": "Heben und zusammensinken",
+            "text": "SLR hebt das Bein im Liegen. Slump rundet den Rücken im Sitzen. Beide spannen denselben langen Nerv an."
+          },
+          "onTheCouch": "Geh langsam vor und hör auf, sobald die gewohnten Beschwerden der Klientin auftreten. Ein Test, der ihren gewohnten Beinschmerz auslöst, ist ein Hinweis, keine Diagnose.",
+          "simpler": "Manche Tests spannen den Nerv, der das Bein hinunterläuft. Du hebst das gestreckte Bein der liegenden Klientin (gestrecktes Beinheben), oder die sitzende Klientin sinkt zusammen und streckt ein Knie (Slump)."
+        },
+        {
+          "id": "m23-l2-reading",
+          "heading": "Ein positives Ergebnis lesen",
+          "paragraphs": [
+            "Ein Test gilt als **positiv**, wenn er die eigenen Beschwerden der Klientin auslöst, sich deutlich anders anfühlt als am anderen Bein und sich verändert, wenn man ein weiter entferntes Gelenk bewegt, etwa Nacken oder Sprunggelenk. Eine Dehnung hinter beiden Oberschenkeln reicht nicht.",
+            "Das gestreckte Beinheben erkennt die meisten Bandscheibenprobleme, die auf einen Nerv drücken, ist aber oft auch aus anderen Gründen positiv. Ein Cochrane-Review fand, dass die meisten dieser Tests allein schlecht abschneiden, nutze sie also zusammen mit der Geschichte der Klientin."
+          ],
+          "picture": "Eine Ampel. Grün: keine Beschwerden. Gelb: Beschwerden an einem bestimmten Punkt. Rot: neue oder ernste Anzeichen, die dich sofort stoppen.",
+          "memoryAid": {
+            "title": "Meiner, einseitig, veränderlich",
+            "text": "Mein gewohnter Schmerz, auf einer Seite, und er verändert sich, wenn sich ein entferntes Gelenk bewegt."
+          },
+          "onTheCouch": "Schreib den Winkel oder den Punkt in der Bewegung auf, an dem die Beschwerden begannen. Dann kannst du bei der nächsten Sitzung vergleichen.",
+          "simpler": "Ein positiver Test löst die eigenen Beschwerden der Klientin aus, fühlt sich anders an als am anderen Bein und verändert sich, wenn du Nacken oder Sprunggelenk bewegst. Er ist ein Hinweis, kein Beweis."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m23-q2-1",
+          "prompt": "Welche Struktur wird beim gestreckten Beinheben absichtlich unter Spannung gesetzt?",
+          "options": [
+            "Der Bizeps am Arm",
+            "Der Ischiasnerv",
+            "Die Haut an der Fußsohle",
+            "Die Kniescheibe"
+          ],
+          "answer": 1,
+          "explanation": "Der Test spannt den Ischiasnerv und seine Wurzeln an. Auch die Beinbeuger werden gedehnt, deshalb zählt ein Ziehen hinter dem Oberschenkel allein nicht als positiv."
+        },
+        {
+          "id": "m23-q2-2",
+          "prompt": "Was macht einen Nervendehnungstest positiv?",
+          "options": [
+            "Eine Dehnung hinter beiden Oberschenkeln",
+            "Die eigenen Beschwerden der Klientin, anders als am anderen Bein",
+            "Dass sich das Bein sehr hoch heben lässt",
+            "Irgendein Unbehagen"
+          ],
+          "answer": 1,
+          "explanation": "Der Test muss die eigenen Beschwerden der Klientin auslösen und sich von der anderen Seite unterscheiden. Eine Dehnung hinter beiden Oberschenkeln ist normal, und Unbehagen allein reicht nicht."
+        },
+        {
+          "id": "m23-q2-3",
+          "prompt": "Eine Klientin mit Beinschmerzen erwähnt neue Taubheit rund ums Gesäß und Probleme beim Wasserlassen. Was tust du?",
+          "options": [
+            "Zuerst den Slump-Test machen",
+            "Aufhören und sie in die Notaufnahme schicken oder den örtlichen Notruf wählen",
+            "Sanft massieren und nächste Woche neu beurteilen",
+            "Ihr raten, nächsten Monat in die Hausarztpraxis zu gehen"
+          ],
+          "answer": 1,
+          "explanation": "Das sind Notfallzeichen für Druck auf die Nerven am unteren Ende der Wirbelsäule. Testen, massieren oder auf einen Termin in der Hausarztpraxis warten würde die Versorgung im Krankenhaus verzögern."
+        },
+        {
+          "id": "m23-q2-4",
+          "prompt": "Das gestreckte Beinheben ist positiv. Was beweist das?",
+          "options": [
+            "Die Klientin hat einen Bandscheibenvorfall",
+            "Für sich allein nichts, aber es ist ein nützlicher Hinweis",
+            "Die Klientin muss operiert werden",
+            "Der Beinbeuger ist gerissen"
+          ],
+          "answer": 1,
+          "explanation": "Der Test ist oft aus anderen Gründen als einer Bandscheibe positiv, er ist also ein Hinweis, den du zur Geschichte hinzufügst. Er kann weder ein Bandscheibenproblem noch einen Riss oder die Notwendigkeit einer Operation bestätigen."
+        }
+      ]
+    },
+    {
+      "id": "m23-l3-muscle-joint-tests",
+      "title": "Muskel- und Gelenktests: gegen Widerstand, aktiv und passiv",
+      "sections": [
+        {
+          "id": "m23-l3-resisted",
+          "heading": "Einen Muskel gegen deine Hand testen",
+          "paragraphs": [
+            "Bei einem **Widerstandstest** drückt die Klientin gegen deine Hand, während du still hältst. Der Muskel arbeitet, aber das Gelenk bewegt sich nicht. Notiere Schmerz oder Schwäche und vergleiche beide Seiten.",
+            "Der Tennisellenbogen ist ein gutes Beispiel. Die Klientin streckt das Handgelenk gegen Widerstand, und Schmerz außen am Ellenbogen deutet darauf hin, dass die Sehnen der Handgelenkstrecker unzufrieden sind."
+          ],
+          "picture": "Ein Armdrücken mit einem sehr höflichen Freund, der verspricht, sofort aufzuhören, wenn es wehtut.",
+          "memoryAid": {
+            "title": "Drücken, halten, vergleichen",
+            "text": "Die Klientin drückt, du hältst still, dann vergleichst du die Seiten."
+          },
+          "onTheCouch": "Der Arzt James Cyriax lehrte, dass Schmerz beim Widerstandstest auf Muskel oder Sehne hinweist. Eine Studie von 1996 zu schmerzenden Beinbeugern stellte in Frage, wie genau das ist, behandle es also als Wegweiser.",
+          "simpler": "Beim Widerstandstest drückt die Klientin gegen deine Hand, während du still hältst. Schmerz oder Schwäche ist ein Hinweis, dass Muskel oder Sehne beteiligt sind."
+        },
+        {
+          "id": "m23-l3-joint",
+          "heading": "Das Gelenk für die Klientin bewegen",
+          "paragraphs": [
+            "Beim **aktiven Test** bewegt die Klientin das Gelenk selbst. Beim **passiven Test** entspannt sie, und du bewegst es für sie. Der Vergleich der beiden verrät dir viel.",
+            "Kann die Klientin den Arm nicht heben, du aber für sie, hat das Gelenk selbst den Bewegungsumfang. Kann ihn keiner von euch weit bewegen, ist das Gelenk steif. Die Schultersteife (frozen shoulder) schränkt sowohl die aktive als auch die passive Bewegung ein."
+          ],
+          "picture": "Eine klemmende Tür langsam öffnen und spüren, wo sie hakt und wo sie stoppt.",
+          "memoryAid": {
+            "title": "Sie bewegt, du bewegst",
+            "text": "Sie bewegt es: aktiv. Du bewegst es: passiv. Vergleiche beides."
+          },
+          "onTheCouch": "Notiere, wie weit das Gelenk ging, was es gestoppt hat und wie sich der Anschlag anfühlte. Therapeutinnen nennen dieses letzte Gefühl das **Endgefühl**.",
+          "simpler": "Zuerst bewegt die Klientin das Gelenk, dann entspannt sie, und du bewegst es. Kannst du es weiter bewegen als sie, ist nicht das Gelenk das Hindernis. Kann es keiner von euch, ist das Gelenk steif."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m23-q3-1",
+          "prompt": "Was solltest du beim Widerstandstest mit deiner Hand tun?",
+          "options": [
+            "Sofort nachgeben",
+            "Still halten, damit die Klientin gegen dich drückt",
+            "Die Gliedmaße wegziehen",
+            "Stärker drücken als die Klientin"
+          ],
+          "answer": 1,
+          "explanation": "Still halten, damit der Muskel arbeitet, ohne dass sich das Gelenk bewegt. Nachgeben oder Wegziehen hebt den Test auf, und die Klientin zu überwältigen belastet das Gewebe zu stark."
+        },
+        {
+          "id": "m23-q3-2",
+          "prompt": "Im Ansatz von Cyriax deutet Schmerz beim Widerstandstest auf:",
+          "options": [
+            "Muskel oder Sehne",
+            "Haut",
+            "Knochen",
+            "Die andere Körperseite"
+          ],
+          "answer": 0,
+          "explanation": "Cyriax verband den Widerstandstest mit Muskel und Sehne, weil der Muskel arbeitet, während das Gelenk still bleibt. Spätere Forschung stellte seine Genauigkeit in Frage, er ist also ein Wegweiser und kein Beweis."
+        },
+        {
+          "id": "m23-q3-3",
+          "prompt": "Warum verwendest du in jeder Sitzung dieselbe Methode?",
+          "options": [
+            "Es geht schneller",
+            "Veränderungen sind dann eher echt und nicht durch deinen Druck verursacht",
+            "Die Klientin merkt es nicht",
+            "Man braucht dann keine Notizen mehr"
+          ],
+          "answer": 1,
+          "explanation": "Eine gleichbleibende Methode macht den Vergleich fair. Schnelligkeit ist nicht das Ziel, und du brauchst trotzdem Notizen, um vergleichen zu können."
+        },
+        {
+          "id": "m23-q3-4",
+          "prompt": "Eine Klientin kann den Arm nicht heben, und du kannst ihn auch nicht für sie heben. Was passt am besten?",
+          "options": [
+            "Nur ein schwacher Muskel",
+            "Ein steifes Gelenk, wie bei einer Schultersteife",
+            "Eine normale Schulter",
+            "Tennisellenbogen"
+          ],
+          "answer": 1,
+          "explanation": "Aktive und passive Bewegung sind beide eingeschränkt, das passt zu einem steifen Gelenk. Wäre nur der Muskel schwach, könntest du den Arm trotzdem für sie bewegen."
+        }
+      ]
+    }
+  ]
 }

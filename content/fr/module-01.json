@@ -23,11 +23,11 @@
         },
         {
           "id": "m1-l1-why",
-          "heading": "Leur gauche, pas la vôtre",
+          "heading": "Sa gauche, pas la vôtre",
           "paragraphs": [
             "La gauche et la droite appartiennent toujours au corps que vous décrivez, jamais à vous.",
             "Ainsi, quand vous faites face à votre client, son bras gauche se trouve à votre droite. Tout nouveau thérapeute s’y trompe au moins une fois. Mieux vaut se tromper ici, où ça ne coûte rien.",
-            "Le devant et le derrière obéissent à la même règle. Le devant du corps reste le devant, même quand le client est allongé face contre la table, le ventre écrasé contre le table."
+            "Le devant et le derrière obéissent à la même règle. Le devant du corps reste le devant, même quand le client est allongé face contre la table, le ventre écrasé contre la table."
           ],
           "picture": "Serrez la main de votre client. Votre main droite rejoint la sienne en travers : sa main droite est à votre gauche. Face à face, la gauche et la droite changent de côté.",
           "memoryAid": {
@@ -45,7 +45,7 @@
             "**Décubitus ventral** signifie allongé sur le ventre, face vers le bas. **Décubitus dorsal** signifie allongé sur le dos, face vers le haut.",
             "Ventral et dorsal indiquent seulement la manière dont le client est allongé. Ils ne modifient pas les mots de direction de la leçon suivante. Le devant du corps reste le devant, quel que soit le sens dans lequel il est posé."
           ],
-          "picture": "Dorsal : votre client est couché sur le dos, en équilibre avec un bol de soupe posé sur le ventre. On ne transporte de la soupe que face vers le haut. Ventral : le même client, face contre la table, le nez dans le têtière, bave discrètement (ils le font tous, n’en parlez jamais).",
+          "picture": "Dorsal : votre client est couché sur le dos, en équilibre avec un bol de soupe posé sur le ventre. On ne transporte de la soupe que face vers le haut. Ventral : le même client, face contre la table, le nez dans la têtière, bave discrètement (ils le font tous, n’en parlez jamais).",
           "memoryAid": {
             "title": "Colonne et nez",
             "text": "Dorsal : allongé sur la colonne, face en l’air, avec un bol de soupe sur le ventre. Ventral : face vers le bas, nez écrasé."
@@ -64,7 +64,7 @@
             "Vers le haut, comme un plateau",
             "Vers l’avant, pouces à l’opposé du corps"
           ],
-          "explanation": "Vers l’avant, pouces à l’opposé du corps : le ta-da. Les paumes vers les cuisses, c’est la position la plus naturelle quand on se détend, et c’est justement la mauvaise réponse qui tente. Paumes vers l’arrière ou en plateau, ce n’est pas un ta-da.",
+          "explanation": "Vers l’avant, pouces à l’opposé du corps : le ta-da. Les paumes vers les cuisses, c’est la position la plus naturelle quand on se détend, et c’est justement la mauvaise réponse tentante. Paumes vers l’arrière ou en plateau, ce n’est pas un ta-da.",
           "variants": [
             {
               "prompt": "Debout en position anatomique, vers où pointent vos pouces ?",
@@ -90,7 +90,7 @@
         },
         {
           "id": "m1-q1-2",
-          "prompt": "Un client est allongé face contre la table. Quelle posture utilisez-vous encore pour décrire son corps ?",
+          "prompt": "Un client est allongé face contre la table. Quelle posture utilisez-vous toujours pour décrire son corps ?",
           "options": [
             "La position anatomique",
             "Sa posture de détente allongée",
@@ -100,7 +100,7 @@
           "explanation": "Toujours la position anatomique. Quelle que soit la position du client, allongé, assis ou tordu, on le décrit comme s’il se tenait debout en ta-da. Une seule posture pour tous évite les discussions sur le sens de « devant ». Les autres réponses changeraient d’un client à l’autre.",
           "variants": [
             {
-              "prompt": "Un client est allongé face vers le plafond. Quelle posture utilisez-vous encore pour décrire son corps ?",
+              "prompt": "Un client est allongé face vers le plafond. Quelle posture utilisez-vous toujours pour décrire son corps ?",
               "options": [
                 "Sa posture allongée",
                 "La position anatomique",
@@ -146,7 +146,7 @@
           "explanation": "Dorsal : allongé sur la colonne, avec la soupe. Ventral est face vers le bas, à plat sur le nez. Allongé sur le côté veut dire couché sur un flanc. La position anatomique se prend debout, ce n’est donc pas une façon de s’allonger sur la table.",
           "variants": [
             {
-              "prompt": "Un client est allongé face vers le bas, le nez dans le têtière. Comment appelle-t-on cette position ?",
+              "prompt": "Un client est allongé face vers le bas, le nez dans la têtière. Comment appelle-t-on cette position ?",
               "options": [
                 "Dorsal",
                 "Ventral",
@@ -176,7 +176,7 @@
           ],
           "picture": "Supérieur, c’est Superman, qui vole toujours vers la tête. Inférieur, c’est en bas, près des pieds. Postérieur, c’est votre derrière, à l’arrière. Médial, c’est un fouineur qui se place au milieu de tout. Latéral, c’est quelqu’un qui sort discrètement par la porte de côté en disant « à plus tard ».",
           "memoryAid": {
-            "title": "Derrière au dos, Superman en haut",
+            "title": "Le derrière à l’arrière, Superman en haut",
             "text": "Votre postérieur, c’est votre derrière, et il est à l’arrière. Superman est supérieur, il vole au-dessus de tous. Le fouineur reste médial, au milieu de tout. Le latéral fait signe « à plus tard » par la porte de côté."
           },
           "onTheCouch": "Vos notes pourraient dire « tension en bande sur la face latérale de la cuisse, sensible juste au-dessus du genou (supérieur) ». Un autre thérapeute trouvera ce point exact sans vous appeler. C’est pour cela que nous utilisons ces mots savants.",

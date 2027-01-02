@@ -103,7 +103,7 @@
             "Terminez par des gestes lents et légers, et reposez vos mains un instant. Dites doucement que vous avez fini.",
             "Demandez-lui de rouler sur le côté et de se redresser lentement. Proposez de l’eau. Quittez la pièce pendant qu’il s’habille.",
             "Lavez-vous les mains.",
-            "Parlez ensuite : ce que vous avez constaté, ce qu’il a ressenti, et quoi faire à la maison. Dites ce que vous avez **remarqué** : « votre mollet gauche était plus ferme que le droit ». Signalez calmement toute bosse ou marque, et conseillez un médecin traitant si nécessaire.",
+            "Parlez ensuite : ce que vous avez constaté, ce qu’il a ressenti, et quoi faire à la maison. Dites ce que vous avez **remarqué** : « votre mollet gauche était plus ferme que le droit ». Signalez calmement toute bosse ou marque, et conseillez de consulter un médecin si nécessaire.",
             "Convenez de la prochaine étape, et réservez-la s’il le souhaite."
           ],
           "picture": "L’atterrissage d’un avion. Les cinq dernières minutes façonnent le souvenir du vol.",
@@ -128,7 +128,7 @@
             "title": "Léger et qui s’estompe, c’est bon. Fort ou qui s’aggrave, appelez",
             "text": "Le test pour chaque effet secondaire."
           },
-          "onTheCouch": "Dites : « Vous pourriez avoir un peu mal ou être fatigué demain. Si quelque chose s’aggrave ou vous inquiète, appelez-moi, ou votre ligne locale de conseil santé non urgent ».",
+          "onTheCouch": "Dites : « Vous pourriez avoir un peu mal ou être fatigué demain. Si quelque chose s’aggrave ou vous inquiète, appelez-moi, ou votre ligne locale de conseil médical ».",
           "simpler": "Se sentir fatigué ou un peu courbaturé est fréquent et cela passe. Une douleur qui s’aggrave n’est pas bon signe. Faites-la vérifier."
         }
       ],

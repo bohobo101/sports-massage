@@ -1,3 +1,676 @@
 {
-  "lessons": []
+  "lessons": [
+    {
+      "id": "m41-l1-skin-types",
+      "title": "Hauttypen und Hautfarbe",
+      "sections": [
+        {
+          "id": "m41-l1-types",
+          "heading": "Hauttypen und was du verwendest",
+          "paragraphs": [
+            "Das sind Alltagsbezeichnungen, keine Diagnosen. Viele Menschen haben eine Mischung.",
+            "**Normal**: glatt und elastisch, weder trocken noch glänzend. Die meisten Medien passen.",
+            "**Trocken**: rau, schuppig, kann rissig werden oder spannen. Fast alle über 60 haben etwas davon. Nimm ein reichhaltigeres Öl oder eine Creme.",
+            "**Fettig**: glänzend, größere Poren, Pickel. Die **Talgdrüsen** produzieren mehr Öl. Nimm ein leichtes Öl, Gel oder Puder und meide wunde Pickel.",
+            "**Mischhaut**: fettig in der Gesichtsmitte (der **T-Zone**), sonst trockener.",
+            "**Empfindlich**: brennt, rötet sich oder juckt leicht. Nimm schlichte, unparfümierte Produkte und mach einen Hauttest.",
+            "**Reife Haut**: dünner, trockener und weniger elastisch, laut deinem Arbeitsbuch mit weniger wasserbindender Hyaluronsäure. Sie bekommt leichter blaue Flecken und reißt leichter, nimm also mehr Gleitfähigkeit und weniger Zug."
+          ],
+          "picture": "Obst in einer Schale: eine pralle Traube, eine Trockenaprikose, ein glänzender Apfel und ein Pfirsich, der Spuren zeigt, wenn du drückst.",
+          "memoryAid": {
+            "title": "Das Trockene füttern, das Glänzende schonen",
+            "text": "Reichhaltige Produkte für trockene Haut, leichte für fettige."
+          },
+          "onTheCouch": "Fühl den Unterarm, bevor du wählst. Wenn deine Hand hängen bleibt, nimm mehr Gleitmittel.",
+          "simpler": "Trockene Haut braucht reichhaltigeres Öl. Fettige Haut braucht weniger. Alte Haut ist dünn, sei also sanft."
+        },
+        {
+          "id": "m41-l1-colour",
+          "heading": "Hautfarbe und wie Anzeichen anders aussehen",
+          "paragraphs": [
+            "Die Hautfarbe entsteht durch **Melanin** (braun bis schwarz), das Rot des Blutes und das gelbe **Carotin**. Menschen haben ungefähr gleich viele farbbildende Zellen. Unterschiedlich ist, wie viel Melanin diese Zellen bilden.",
+            "Beim **Albinismus** bildet der Körper wenig oder kein Melanin. Haare und Haut sind oft sehr hell, die Haut verbrennt leicht, und häufig ist das Sehvermögen beeinträchtigt.",
+            "Das ist für die Sicherheit wichtig. Rötung ist ein Zeichen für Entzündung, aber auf brauner oder schwarzer Haut kann sie violett, grau oder dunkelbraun aussehen oder gar nicht sichtbar sein. Achte deshalb auf Wärme, Schwellung, Glanz und Schmerz und vergleiche beide Seiten."
+          ],
+          "picture": "Ein roter Stift auf weißem Papier, dann auf braunem Papier. Es ist dieselbe Tinte, aber sie sieht nicht gleich aus.",
+          "memoryAid": {
+            "title": "Nicht nur schauen, fühlen",
+            "text": "Wärme, Schwellung und Schmerz zeigen sich bei jeder Hautfarbe."
+          },
+          "onTheCouch": "Vergleiche bei jeder Klientin mit dem Handrücken die Temperatur beider Waden.",
+          "simpler": "Die Hautfarbe hängt vom Melanin ab. Rötung ist auf dunkler Haut schwer zu sehen, fühl also auch nach Wärme und Schwellung."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m41-q1-1",
+          "prompt": "Welches Produkt passt am besten zu sehr trockener, dünner Haut?",
+          "options": [
+            "Puder",
+            "Ein reichhaltigeres Öl oder eine Creme mit viel Gleitfähigkeit",
+            "Ein schnell trocknendes Gel",
+            "Gar kein Produkt, für mehr Griff"
+          ],
+          "answer": 1,
+          "explanation": "Trockene, dünne Haut reißt, wenn du an ihr zerrst. Puder und Gel können sie noch trockener machen."
+        },
+        {
+          "id": "m41-q1-2",
+          "prompt": "Warum kann eine Entzündung auf dunkler Haut übersehen werden?",
+          "options": [
+            "Dunkle Haut entzündet sich nicht",
+            "Dunkle Haut ist immer wärmer",
+            "Schwellungen treten nie auf",
+            "Rötung kann schwer zu sehen sein"
+          ],
+          "answer": 3,
+          "explanation": "Jede Haut kann sich entzünden. Nur die Farbveränderung ist schwerer zu sehen, prüfe also Wärme, Schwellung und Schmerz."
+        },
+        {
+          "id": "m41-q1-3",
+          "prompt": "Was macht vor allem die Haut eines Menschen dunkler als die eines anderen?",
+          "options": [
+            "Wie viel Melanin die Zellen bilden",
+            "Wie viele Hautschichten jemand hat",
+            "Wie dick das Fettgewebe ist",
+            "Wie viele Schweißdrüsen jemand hat"
+          ],
+          "answer": 0,
+          "explanation": "Die Zahl der farbbildenden Zellen ist bei allen ungefähr gleich. Unterschiedlich ist, wie viel sie produzieren."
+        },
+        {
+          "id": "m41-q1-4",
+          "prompt": "Wo liegt die T-Zone?",
+          "options": [
+            "Beide Schultern und die Wirbelsäule",
+            "Zehen und Fußrücken",
+            "Stirn, Nase und Kinn",
+            "Handfläche und Daumen"
+          ],
+          "answer": 2,
+          "explanation": "Die Stirn bildet den Querbalken des T, Nase und Kinn den Stiel. Bei Mischhaut ist diese Zone eher fettiger."
+        }
+      ]
+    },
+    {
+      "id": "m41-l2-lesions",
+      "title": "Benennen, was du siehst: Hautveränderungen",
+      "sections": [
+        {
+          "id": "m41-l2-words",
+          "heading": "Das richtige Wort für die Veränderung",
+          "paragraphs": [
+            "Eine **Läsion** ist jede einzelne veränderte Hautstelle. Die meisten sind harmlos. Das richtige Wort hilft dir, eine klare Notiz zu machen.",
+            "**Flach**: Eine **Makula** ist eine kleine flache Farbveränderung, etwa eine Sommersprosse. Ein **Fleck** (Patch) ist eine große.",
+            "**Erhaben und fest**: Eine **Papel** ist bis 1 cm groß. Ein **Knoten** ist größer und tiefer. Eine **Plaque** ist erhaben, breit und oben flach.",
+            "**Erhaben mit Inhalt**: Ein **Bläschen** (Vesikel) ist eine kleine Blase, eine **Blase** (Bulla) ist größer als 1 cm. Eine **Pustel** enthält Eiter.",
+            "**Eine Quaddel** ist eine weiche, juckende Erhebung, die kommt und geht, wie bei Nesselsucht oder nach Brennnesseln.",
+            "**Durchbrochen**: Eine **Fissur** ist ein Riss. Ein **Geschwür** ist ein tieferer Hautverlust, der mit einer Narbe abheilt."
+          ],
+          "picture": "Eine Landschaft aus dem Flugzeug: flache Felder, kleine Hügel, Berge, Teiche, Risse und Krater.",
+          "memoryAid": {
+            "title": "Papel, Pustel",
+            "text": "Die Papel ist prall und fest. In der Pustel sitzt Pus, also Eiter."
+          },
+          "onTheCouch": "Schreib auf deine Körperskizze Ort, Größe, Begriff und Veränderung: „linkes Schulterblatt, 4 mm braune Makula, Klientin sagt: keine Veränderung“.",
+          "simpler": "Flache Stellen heißen Makulae. Kleine Erhebungen sind Papeln. Blasen heißen Bläschen oder Bullae. Eiterpickel sind Pusteln. Tiefe offene Stellen sind Geschwüre."
+        },
+        {
+          "id": "m41-l2-moles",
+          "heading": "Muttermale: Vielleicht siehst du sie zuerst",
+          "paragraphs": [
+            "Du siehst Rücken, die ihre Besitzer nie sehen. Das ist eine echte Gelegenheit zu helfen.",
+            "Die meisten Muttermale sind harmlos: rund oder oval, mit glattem Rand. Warnzeichen sind eine Veränderung von **Größe, Form oder Farbe**, unregelmäßige Ränder, mehrere Farben, Juckreiz, Bluten oder Krustenbildung.",
+            "Massiere nicht über ein Muttermal, das dir Sorgen macht. Nenne keine Krankheit und erschrecke die Klientin nicht. Sag: „Mir ist hier ein Muttermal mit unregelmäßigem Rand aufgefallen. Hast du es schon einmal gesehen? Es lohnt sich, es der Hausärztin oder dem Hausarzt zu zeigen.“",
+            "Notiere, was du gesagt hast."
+          ],
+          "picture": "Eine Nachbarin, die bemerkt, dass dein Gartentor offen steht. Sie sagt es dir freundlich, und du gehst nachsehen.",
+          "memoryAid": {
+            "title": "Verändert? Prüfen lassen",
+            "text": "Größe, Form, Farbe. Jede Veränderung gehört zur Hausärztin oder zum Hausarzt."
+          },
+          "onTheCouch": "Biete an, mit dem Handy der Klientin ein Foto zu machen, damit sie es der Ärztin zeigen und später vergleichen kann.",
+          "simpler": "Du siehst den Rücken der Klientin, sie selbst nicht. Sieht ein Muttermal seltsam aus oder hat es sich verändert, rate ihr ruhig, zur Hausärztin oder zum Hausarzt zu gehen."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m41-q2-1",
+          "prompt": "Was ist eine Makula?",
+          "options": [
+            "Eine Blase über 1 cm",
+            "Eine kleine flache Farbveränderung",
+            "Ein Riss in der Haut",
+            "Eine Erhebung voller Eiter"
+          ],
+          "answer": 1,
+          "explanation": "Makulae kann man nicht ertasten, wie eine Sommersprosse. Eine große Blase ist eine Bulla, ein Riss eine Fissur und ein Eiterpickel eine Pustel."
+        },
+        {
+          "id": "m41-q2-2",
+          "prompt": "Was unterscheidet ein Bläschen (Vesikel) von einer Bulla?",
+          "options": [
+            "Eine Bulla ist fest",
+            "Ein Bläschen enthält Eiter",
+            "Ein Bläschen gibt es nur an den Füßen",
+            "Die Größe: Eine Bulla ist eine Blase über 1 cm"
+          ],
+          "answer": 3,
+          "explanation": "Beide sind mit Flüssigkeit gefüllte Blasen. Bis 1 cm ist es ein Bläschen, darüber eine Bulla."
+        },
+        {
+          "id": "m41-q2-3",
+          "prompt": "Du siehst ein Muttermal mit unregelmäßigem Rand und zwei Farben. Was sagst du?",
+          "options": [
+            "Mir ist hier ein Muttermal aufgefallen, das du deiner Hausärztin oder deinem Hausarzt zeigen solltest",
+            "Das sieht nach Krebs aus",
+            "Nichts, um sie nicht zu beunruhigen",
+            "Ich reibe darüber, um zu sehen, ob es sich verändert"
+          ],
+          "answer": 0,
+          "explanation": "Sag ihr, was du siehst und wohin sie gehen soll. Krebs zu benennen ist eine Diagnose, und Schweigen könnte sie Zeit kosten."
+        },
+        {
+          "id": "m41-q2-4",
+          "prompt": "Wenige Minuten nach dem Auftragen des Öls bekommt eine Klientin eine weiche, juckende Erhebung. Welches Wort passt?",
+          "options": [
+            "Fissur",
+            "Geschwür",
+            "Quaddel",
+            "Plaque"
+          ],
+          "answer": 2,
+          "explanation": "Quaddeln sind erhaben, jucken und entstehen schnell, wie bei einer allergischen Reaktion. Hör auf, wisch das Öl ab und achte auf eine Schwellung im Gesicht oder Atemnot."
+        }
+      ]
+    },
+    {
+      "id": "m41-l3-skin-conditions",
+      "title": "Hauterkrankungen: Darf ich massieren?",
+      "sections": [
+        {
+          "id": "m41-l3-catching",
+          "heading": "Die ansteckenden",
+          "paragraphs": [
+            "Verschiebe die ganze Massage, bis sie abgeheilt sind, oder meide die Stelle, wenn sie klein und abgedeckt ist. Bist du unsicher, mach einen neuen Termin.",
+            "**Impetigo**: Wunden, die aufplatzen und goldbraune Krusten hinterlassen, wie festgeklebte Cornflakes. Sehr ansteckend. Keine Massage.",
+            "**Krätze**: starker Juckreiz, nachts schlimmer, mit winzigen Linien und Pünktchen, oft zwischen den Fingern. Milben verbreiten sich durch engen Hautkontakt. Keine Massage, bis behandelt wurde.",
+            "**Gürtelrose**: ein schmerzhafter Bläschenausschlag auf **einer Körperseite**. Keine Massage, solange sie aktiv ist.",
+            "**Zellulitis** (Phlegmone): schmerzhafte, heiße, geschwollene Haut, oft mit Krankheitsgefühl. Dringend ärztliche Hilfe. Keine Massage.",
+            "**Dermatophytose** (Ringelflechte) und **Fußpilz**: Pilzinfektionen. Meide die Stelle, wasch dir die Hände und wechsle die Wäsche. Die Apotheke kann helfen.",
+            "**Herpes labialis** (Lippenherpes): ansteckend, bis er abgeheilt ist. Berühre das Gesicht nicht.",
+            "**Warzen**, auch Dornwarzen: Meide die Stelle."
+          ],
+          "picture": "Schilder „Frisch gestrichen“. Manche heißen „den Raum nicht betreten“, andere „diese Wand nicht anfassen“.",
+          "memoryAid": {
+            "title": "Kruste, Juckreiz, einseitig, heiß",
+            "text": "Impetigo, Krätze, Gürtelrose, Zellulitis: die vier, die den Termin absagen."
+          },
+          "onTheCouch": "Entdeckst du eine davon mitten in der Behandlung, hör auf, wasch dir die Hände, erkläre es ruhig und zieh die Liege ab.",
+          "simpler": "Manche Hautprobleme sind ansteckend. Massiere niemanden mit Impetigo, Krätze, Gürtelrose oder heißer geschwollener Haut."
+        },
+        {
+          "id": "m41-l3-not-catching",
+          "heading": "Die nicht ansteckenden",
+          "paragraphs": [
+            "Klientinnen mit diesen Erkrankungen schämen sich oft. Deine ruhige Miene zählt.",
+            "**Psoriasis**: trockene, schuppige Herde mit silbrigen Schuppen. Nicht ansteckend.",
+            "**Ekzem**: trockene, juckende, rissige Haut. Nicht ansteckend. Die **Kontaktdermatitis** ist eine Form, die durch etwas ausgelöst wird, das die Haut berührt, prüfe also deine Produkte.",
+            "**Rosazea**: Rötung und winzige geplatzte Äderchen im Gesicht. Wärme, Reibung und Produkte können brennen.",
+            "**Akne**: Pickel und fettige Haut an Gesicht, Brust und Rücken. Meide wunde Pickel.",
+            "**Milien** sind winzige weiße Knötchen, meist harmlos. **Seborrhoische Warzen** sind wachsartige, wie aufgeklebt wirkende Male, die mit dem Alter kommen. Ist eines neu oder verändert es sich, rate zur Hausärztin oder zum Hausarzt.",
+            "Ist die Haut **intakt und beschwerdefrei**, kannst du mit einem schlichten Produkt massieren, das die Klientin schon verträgt. Ist sie **offen, nässend oder wund**, meide die Stelle."
+          ],
+          "picture": "Ein rissiger Gehweg. Geh dort, wo er fest ist, und mach einen Bogen um die Löcher.",
+          "memoryAid": {
+            "title": "Heile Haut ja, offene Haut nein",
+            "text": "Der Test in einem Satz für nicht ansteckende Erkrankungen."
+          },
+          "onTheCouch": "Frag: „Ist es in Ordnung, wenn ich darüber arbeite, oder soll ich die Stelle auslassen?“ So bestimmt die Klientin.",
+          "simpler": "Psoriasis und Ekzem sind nicht ansteckend. Du darfst massieren, wenn die Haut nicht wund oder offen ist. Frag zuerst."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m41-q3-1",
+          "prompt": "Goldbraune Krusten um den Mund, „wie Cornflakes“. Was tust du?",
+          "options": [
+            "Überall außer an den Füßen massieren",
+            "Nicht massieren und zur Apotheke oder Hausarztpraxis raten",
+            "Mit Öl bedecken",
+            "Die Krusten abzupfen"
+          ],
+          "answer": 1,
+          "explanation": "Diese Beschreibung passt zu Impetigo, die sich sehr leicht ausbreitet. Mach einen neuen Termin, wenn sie abgeheilt ist."
+        },
+        {
+          "id": "m41-q3-2",
+          "prompt": "Womit kannst du dich bei einer Klientin NICHT anstecken?",
+          "options": [
+            "Krätze",
+            "Dermatophytose",
+            "Impetigo",
+            "Psoriasis"
+          ],
+          "answer": 3,
+          "explanation": "Bei Psoriasis bildet die Haut neue Zellen zu schnell. Die anderen drei werden durch Milben, Pilze und Bakterien verursacht und durch Kontakt übertragen."
+        },
+        {
+          "id": "m41-q3-3",
+          "prompt": "Ein schmerzhafter Bläschenausschlag zieht sich einseitig um die Rippen einer Klientin. Worauf deutet das hin?",
+          "options": [
+            "Gürtelrose: nicht massieren und raten, schnell Rat einzuholen",
+            "Ekzem: eine reichhaltige Creme verwenden",
+            "Eine Muskelzerrung: mit Friktion arbeiten",
+            "Sonnenbrand: leicht arbeiten"
+          ],
+          "answer": 0,
+          "explanation": "Die Einseitigkeit ist der Hinweis. Der NHS rät, so bald wie möglich Rat in der Apotheke, beim ärztlichen Bereitschaftsdienst oder in der Hausarztpraxis einzuholen."
+        },
+        {
+          "id": "m41-q3-4",
+          "prompt": "Eine Klientin hat trockene, aber nicht offene Ekzemstellen. Was ist sinnvoll?",
+          "options": [
+            "Lebenslang jede Massage ablehnen",
+            "Stark parfümiertes Öl verwenden",
+            "Fragen, welche Produkte sie verträgt, und sanft arbeiten, wenn sie einverstanden ist",
+            "Die Stellen abschrubben"
+          ],
+          "answer": 2,
+          "explanation": "Ein Ekzem ist nicht ansteckend, und intakte Haut darf berührt werden. Duftstoffe und Schrubben können es auslösen."
+        }
+      ]
+    },
+    {
+      "id": "m41-l4-types",
+      "title": "Lokal, total, Vorsicht: der ganze Überblick",
+      "sections": [
+        {
+          "id": "m41-l4-four",
+          "heading": "Die Begriffe sortieren",
+          "paragraphs": [
+            "In Lektion 21.2 hast du drei Gruppen kennengelernt. Dein Arbeitsbuch fügt ein paar Begriffe hinzu.",
+            "**Vorsicht**: weitermachen, aber etwas ändern, etwa Lagerung, Druck oder Medium.",
+            "**Lokale Kontraindikation**: die Stelle meiden, den Rest behandeln. Beispiele: ein Bluterguss, eine Wunde, eine Warze, eine frische Verstauchung.",
+            "**Systemische oder totale Kontraindikation**: Der ganze Körper ist betroffen. Heute keine Massage. Beispiele: Fieber, Grippe, Durchfall, Windpocken, Masern, Mumps.",
+            "**Absolute Kontraindikation**: Die Gefahr ist viel größer als jeder Nutzen. Beispiel: Verdacht auf ein Blutgerinnsel.",
+            "**Chronisch absolut**: der Begriff deines Arbeitsbuchs für eine Langzeiterkrankung, bei der Massage die Lage verschlimmern könnte, etwa Nierenversagen, sofern das Behandlungsteam nicht zustimmt.",
+            "**Auch die Einwilligung zählt.** Wer betrunken ist, unter Drogen steht oder nicht versteht, was du anbietest, kann nicht einwilligen. Geh bei Erwachsenen davon aus, dass sie selbst entscheiden können, außer es spricht etwas dagegen."
+          ],
+          "picture": "Straßenschilder: langsamer, Straße voraus gesperrt, Innenstadt gesperrt, Brücke eingestürzt.",
+          "memoryAid": {
+            "title": "Ändern, auslassen, absagen, verweisen",
+            "text": "Vorsicht, lokal, total, absolut."
+          },
+          "onTheCouch": "Setz neben jeden Punkt auf deinem Bogen einen Buchstaben: V, L, T oder A. Dann schreibt sich dein Plan von selbst.",
+          "simpler": "Manchmal passt du an. Manchmal lässt du eine Stelle aus. Manchmal sagst du ab. Ist es gefährlich, schick die Person zur Ärztin."
+        },
+        {
+          "id": "m41-l4-places",
+          "heading": "Gefahrenstellen an jedem Körper",
+          "paragraphs": [
+            "An manchen Stellen liegen Nerven, Gefäße oder Organe dicht unter der Oberfläche. Arbeite dort leicht oder gar nicht, auch bei gesunden Klientinnen.",
+            "**Vorder- und Seitenbereich des Halses**: große Arterien und Nerven. **Achselhöhle.** **Ellenbeuge.** **Innenseite des Ellenbogens** (Musikantenknochen-Nerv). **Leiste**, hoch an der Innenseite des Oberschenkels. **Kniekehle.** **Nierenbereich.** **Bauch**: Die Aorta verläuft vor der Wirbelsäule. **Grube unten am Hals.**",
+            "Spürst du einen Puls unter deinen Fingern, geh weg. Spürt die Klientin Kribbeln oder einen elektrischen Schlag, geh weg."
+          ],
+          "picture": "Kabel und Rohre hinter einer Wand. Wo sie verlaufen, bohrst du nicht.",
+          "memoryAid": {
+            "title": "Pocht oder kribbelt es, zurück",
+            "text": "Puls oder Kribbeln heißt: falsche Stelle."
+          },
+          "onTheCouch": "Such die weiche Mulde hinter deinem eigenen Knie. Stell dir dort deinen Ellenbogen vor, und du wirst ihn nie bei einer Klientin ansetzen.",
+          "simpler": "Drück nicht fest auf Hals, Achsel, Ellenbeuge, Leiste, Kniekehle oder Nieren. Spürst du einen Puls, geh weg."
+        },
+        {
+          "id": "m41-l4-medicines",
+          "heading": "Medikamente, die deinen Druck verändern",
+          "paragraphs": [
+            "Frag immer: „Was nimmst du ein?“ Sag nie jemandem, er solle etwas absetzen.",
+            "**Blutverdünner** (Warfarin, Rivaroxaban, Heparin): Blutergüsse und Blutungen entstehen leicht. Leichter Druck, keine Tiefenarbeit.",
+            "**Schmerz- und Entzündungsmittel**: Die Klientin spürt vielleicht nicht, dass du zu fest drückst.",
+            "**Langzeit-Kortison**: Haut und anderes Gewebe können empfindlich werden. Arbeite leichter.",
+            "**Muskelrelaxanzien**: Die Rückmeldung ist gedämpft."
+          ],
+          "picture": "Ein Rauchmelder mit einer Socke darüber. Der Schmerzalarm der Klientin ist leiser, also musst du genauer hinschauen.",
+          "memoryAid": {
+            "title": "Dünn, taub, schwach",
+            "text": "Blut verdünnt, Schmerz betäubt, Gewebe geschwächt. Alle drei heißen: leichter."
+          },
+          "onTheCouch": "Frag, wann sie das letzte Schmerzmittel genommen hat. War es vor einer Stunde, ist ihr „passt so“ vielleicht nicht verlässlich.",
+          "simpler": "Manche Medikamente führen zu blauen Flecken. Manche verdecken Schmerzen. Frag nach und drück weniger."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m41-q4-1",
+          "prompt": "Eine Klientin hat einen frischen Bluterguss am Oberschenkel und fühlt sich wohl. Was ist das?",
+          "options": [
+            "Eine absolute Kontraindikation",
+            "Eine lokale Kontraindikation",
+            "Kein Problem, also darauf drücken",
+            "Ein Grund, den örtlichen Notruf zu wählen"
+          ],
+          "answer": 1,
+          "explanation": "Lass den Bluterguss in Ruhe und behandle anderswo. Anders wäre es, wenn sie viele blaue Flecken ohne erkennbaren Grund bekommt, dann gehört sie zur Hausärztin oder zum Hausarzt."
+        },
+        {
+          "id": "m41-q4-2",
+          "prompt": "Was tust du bei einer Klientin mit 38,5 °C Temperatur?",
+          "options": [
+            "Mit weniger Öl massieren",
+            "Nur die Beine massieren",
+            "Den Raum wärmen und weitermachen",
+            "Einen neuen Termin machen, wenn sie gesund ist"
+          ],
+          "answer": 3,
+          "explanation": "Eine Temperatur ab 38 °C bedeutet meist eine Infektion. Die betrifft den ganzen Körper, eine Stelle auszulassen hilft also nicht."
+        },
+        {
+          "id": "m41-q4-3",
+          "prompt": "Warum bei jemandem unter Warfarin mit weniger Druck arbeiten?",
+          "options": [
+            "Die Person bekommt leichter Blutergüsse und Blutungen",
+            "Die Haut ist immer fettig",
+            "Die Muskeln sind stärker",
+            "Massage hebt das Medikament auf"
+          ],
+          "answer": 0,
+          "explanation": "Gerinnungshemmer verlangsamen die Blutgerinnung, deshalb kann tiefer Druck einen schweren Bluterguss verursachen. Massage hebt das Medikament nicht auf."
+        },
+        {
+          "id": "m41-q4-4",
+          "prompt": "Du spürst in der Kniekehle unter deinem Daumen einen Puls. Was nun?",
+          "options": [
+            "Fester drücken, um ihn zu lösen",
+            "90 Sekunden halten",
+            "Von dieser Stelle weggehen",
+            "Quer darüber reiben"
+          ],
+          "answer": 2,
+          "explanation": "Ein Puls bedeutet eine Arterie. In der Kniekehle liegen auch Nerven, deshalb ist sie eine Gefahrenstelle."
+        }
+      ]
+    },
+    {
+      "id": "m41-l5-heart",
+      "title": "Herz, Blut und Kreislauf",
+      "sections": [
+        {
+          "id": "m41-l5-circulation",
+          "heading": "Die Liste zum Kreislauf",
+          "paragraphs": [
+            "**Bluthochdruck**: oft ohne Beschwerden. Ist er **behandelt und stabil**, ist sanfte Massage meist ein Fall für Vorsicht. Ist er **sehr hoch oder nicht eingestellt**, keine Massage, bis eine Ärztin zustimmt. Dein Arbeitsbuch führt ihn als vollständige Kontraindikation, halte dich in der Prüfung daran.",
+            "**Herzschwäche, Angina pectoris, kürzlicher Herzinfarkt**: erst die ärztliche Zustimmung. Jemand mit Herzschwäche kann vielleicht nicht flach liegen. Beinschwellungen, die vom Herzen kommen, werden nicht nach oben ausgestrichen.",
+            "**TVT, ein Gerinnsel in einer Vene**: niemals massieren. Ärztliche Hilfe noch am selben Tag.",
+            "**Krampfadern**: kein Druck auf oder direkt unterhalb der Vene. Leichtere Striche anderswo sind meist in Ordnung.",
+            "**Raynaud-Syndrom**: Finger und Zehen verfärben sich bei Kälte. Halte sie warm und sei sanft. Ist eine andere Krankheit die Ursache, hol ärztlichen Rat ein.",
+            "**Hämophilie** oder Blutverdünner: Blutungsrisiko. Ärztliche Zustimmung und nichts Tiefes."
+          ],
+          "picture": "Ein Rohrsystem. Auf ein verstopftes, ausgebeultes oder leckendes Rohr würdest du nicht hämmern.",
+          "memoryAid": {
+            "title": "Verstopft, vorgewölbt, blutend",
+            "text": "Gerinnsel, Krampfader, Hämophilie. Hände weg vom Rohr."
+          },
+          "onTheCouch": "Frag: „Kennst du deinen letzten Blutdruckwert, und ist er gut eingestellt?“ Das bringt mehr als „Hast du Blutdruck?“",
+          "simpler": "Massiere kein Gerinnsel. Drück nicht auf Krampfadern. Hol bei Herzproblemen ärztlichen Rat ein."
+        },
+        {
+          "id": "m41-l5-emergency",
+          "heading": "Wann du den Notruf wählst",
+          "paragraphs": [
+            "**Schlaganfall**: Denk an **FAST**. **F**ace (Gesicht hängt), **A**rms (ein Arm ist schwach), **S**peech (Sprache verwaschen), **T**ime (Zeit, den örtlichen Notruf zu wählen). Ruf auch an, wenn es wieder verschwindet.",
+            "**Herzinfarkt**: Brustschmerz, der nicht aufhört und in Arm, Hals, Kiefer oder Rücken ausstrahlen kann, mit Schwitzen, Übelkeit oder Atemnot.",
+            "**Gerinnsel in der Lunge**: plötzliche Atemnot oder Brustschmerzen, vielleicht mit geschwollenem Bein.",
+            "Hör auf, wähle den örtlichen Notruf, bleib bei der Person und schließ die Tür für den Rettungsdienst auf. Lass sie nicht selbst fahren.",
+            "Monate nach einem Schlaganfall kann Massage mit Zustimmung des Behandlungsteams möglich sein. Das Gefühl kann auf einer Seite verändert sein, sodass die Person nicht merkt, wenn du zu fest drückst."
+          ],
+          "picture": "Eine Feueralarmübung. Du übst sie, damit deine Hände wissen, was zu tun ist.",
+          "memoryAid": {
+            "title": "FAST",
+            "text": "Face, Arms, Speech, Time: Gesicht, Arme, Sprache, Zeit."
+          },
+          "onTheCouch": "Schreib FAST und die Adresse deines Behandlungsraums auf eine Karte und leg sie auf den Rollwagen.",
+          "simpler": "Hängendes Gesicht, schwacher Arm oder verwaschene Sprache heißt: den örtlichen Notruf wählen. Ebenso bei Brustschmerz, der nicht aufhört."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m41-q5-1",
+          "prompt": "Während der Behandlung wird der linke Arm einer Klientin schwach und ihre Sprache verwaschen. Nach fünf Minuten ist es vorbei. Was tust du?",
+          "options": [
+            "Die Massage sanft zu Ende führen",
+            "Den örtlichen Notruf wählen",
+            "Sie bitten, nächste Woche zur Hausarztpraxis zu gehen",
+            "Ihr ein süßes Getränk geben und neu terminieren"
+          ],
+          "answer": 1,
+          "explanation": "Schlaganfallzeichen, die wieder verschwinden, brauchen trotzdem Notfallhilfe. Der NHS sagt, man soll auch dann anrufen, wenn sie aufgehört haben."
+        },
+        {
+          "id": "m41-q5-2",
+          "prompt": "Wie arbeitest du bei Krampfadern?",
+          "options": [
+            "Die Vene kräftig ausstreichen, um sie zu leeren",
+            "Darauf klopfen",
+            "Keinen Teil der Klientin berühren",
+            "Keinen Druck auf die Vene und den Bereich direkt darunter ausüben"
+          ],
+          "answer": 3,
+          "explanation": "Die Venenwand ist gedehnt und die Klappen schließen nicht dicht. Es ist eine lokale Kontraindikation, der übrige Körper kann also meist behandelt werden."
+        },
+        {
+          "id": "m41-q5-3",
+          "prompt": "Eine Klientin hat hohen Blutdruck und ihre Tabletten abgesetzt. Was ist am sichersten?",
+          "options": [
+            "Keine Massage, bis eine Ärztin zugestimmt hat",
+            "Tiefenmassage, um ihn zu senken",
+            "Eine normale Behandlung, weil sie sich wohlfühlt",
+            "Nur am Oberkörper arbeiten"
+          ],
+          "answer": 0,
+          "explanation": "Bluthochdruck macht oft keine Beschwerden, sich wohlzufühlen sagt also wenig. Nicht eingestellt heißt: zuerst ärztlicher Rat."
+        },
+        {
+          "id": "m41-q5-4",
+          "prompt": "Welches Anzeichen passt zu einer TVT?",
+          "options": [
+            "Beide Waden schmerzen nach einem Lauf",
+            "Ein verblassender Bluterguss nach einem Tritt",
+            "Eine Wade ist geschwollen, warm und schmerzhaft",
+            "Ein Krampf, der beim Dehnen aufhört"
+          ],
+          "answer": 2,
+          "explanation": "Eine einseitige Schwellung mit Wärme und Schmerz ist das Muster, das man fürchten muss. Es braucht Hilfe am selben Tag und keine Massage."
+        }
+      ]
+    },
+    {
+      "id": "m41-l6-nerves-joints",
+      "title": "Nerven, Knochen und Gelenke",
+      "sections": [
+        {
+          "id": "m41-l6-nerve",
+          "heading": "Erkrankungen von Nerven und Gehirn",
+          "paragraphs": [
+            "**Taubheit oder verändertes Gefühl**: Übe keinen Druck aus, wo die Klientin ihn nicht spürt. Ist die Ursache unbekannt, verweise zuerst.",
+            "**Diabetes**: Zu viel Zucker kann mit der Zeit die Nerven schädigen, oft in den Füßen. Achte auf Schnitte, die die Klientin nicht bemerkt hat, meide Spritzstellen und frag, was sie bei Unterzucker tut.",
+            "**Multiple Sklerose**: Taubheit, Spasmen, Müdigkeit und Schübe. Keine Massage während eines Schubs. In ruhigen Zeiten sanfte Arbeit mit Zustimmung des Behandlungsteams.",
+            "**Parkinson-Krankheit**: steife Muskeln, Zittern und verlangsamte Bewegung. Ärztliche Zustimmung, sanfte Arbeit und zusätzliche Hilfe beim Auf- und Absteigen von der Liege.",
+            "**Epilepsie**: Frag, was einen Anfall auslöst und was dann zu tun ist. Bei einem Anfall: vor dem Stürzen schützen, nicht festhalten, die Zeit messen. Wähle den örtlichen Notruf, wenn er länger als für die Person üblich dauert, oder länger als 5 Minuten, wenn du das nicht weißt."
+          ],
+          "picture": "Eine knisternde Telefonleitung. Die Meldung, dass du zu fest drückst, kommt vielleicht nicht an.",
+          "memoryAid": {
+            "title": "Nicht gespürt? Nicht gedrückt",
+            "text": "Eine Regel für jede Erkrankung mit Taubheit."
+          },
+          "onTheCouch": "Prüfe vor Beginn mit leichter Berührung das Gefühl an beiden Füßen und notiere Unterschiede.",
+          "simpler": "Spürt jemand eine Stelle nicht, drück dort nicht. Frag Menschen mit Epilepsie oder Diabetes, was ihnen hilft."
+        },
+        {
+          "id": "m41-l6-bone-joint",
+          "heading": "Knochen und Gelenke",
+          "paragraphs": [
+            "**Osteoporose**: schwache Knochen, die leicht brechen, oft ohne Vorwarnung. Zuerst ärztlicher Rat, leichter Druck, keine Klopfung, kein starkes Dehnen und Hilfe beim Umdrehen.",
+            "**Frische Fraktur**: Lass den Bereich aus, bis sie verheilt und freigegeben ist. Anderswo kannst du behandeln.",
+            "**Frische Verstauchung oder Zerrung**: Meide die Stelle in den ersten Tagen.",
+            "**Arthrose**: Rund um das Gelenk arbeiten ist in Ordnung, wenn es ruhig ist. Lass es, wenn es heiß und geschwollen ist.",
+            "**Rheumatoide Arthritis**: eine Autoimmunerkrankung, bei der Gelenke in Schüben anschwellen. Keine Massage an einem Gelenk im Schub. Sei am Nacken sehr sanft und hol ärztlichen Rat ein.",
+            "**Gicht**: ein plötzlich sehr schmerzhaftes, heißes Gelenk, oft die große Zehe. Nicht anfassen.",
+            "**Myositis ossificans**: Knochenbildung im Muskel nach einem harten Stoß. Ein fester, schmerzhafter Knoten nach einem Pferdekuss bedeutet keine Massage und eine Untersuchung.",
+            "**Heißes, geschwollenes Gelenk mit Fieber** könnte eine Gelenkinfektion sein. Dringend ärztliche Hilfe."
+          ],
+          "picture": "Eine Porzellantasse, ein gesprungener Becher und ein Wasserkessel, der gerade gekocht hat. Jedes fasst du anders an.",
+          "memoryAid": {
+            "title": "Heißes Gelenk, Hände weg",
+            "text": "Gilt für Gicht, Schub und Infektion gleichermaßen."
+          },
+          "onTheCouch": "Stell die Liege tiefer und gib älteren Klientinnen Zeit und eine helfende Hand beim Drehen. Ein Sturz richtet mehr Schaden an als ein Strich deiner Handfläche.",
+          "simpler": "Schwache Knochen brauchen leichte Hände. Massiere nie ein heißes, geschwollenes Gelenk. Lass frische Brüche und Verstauchungen in Ruhe."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m41-q6-1",
+          "prompt": "Eine Klientin mit Diabetes spürt deine Berührung an der Fußsohle nicht. Was tust du?",
+          "options": [
+            "Fester drücken, bis sie es spürt",
+            "Dort keinen Druck ausüben und ihr raten, ihr Diabetesteam zu informieren",
+            "Heiße Tücher verwenden, um das Gefühl zu wecken",
+            "Ignorieren und weitermachen"
+          ],
+          "answer": 1,
+          "explanation": "Ohne Gefühl kann sie dich nicht vor zu viel Druck oder Hitze warnen. Auch der Gefühlsverlust in den Füßen muss abgeklärt werden."
+        },
+        {
+          "id": "m41-q6-2",
+          "prompt": "Welche Technik lässt du bei Osteoporose weg?",
+          "options": [
+            "Leichte Effleurage",
+            "Langsames Halten",
+            "Sanftes Streichen der Hände",
+            "Kräftige Klopfung"
+          ],
+          "answer": 3,
+          "explanation": "Schwache Knochen können unter großer Kraft brechen. Üblich sind leichte, langsame Striche mit ärztlicher Zustimmung."
+        },
+        {
+          "id": "m41-q6-3",
+          "prompt": "Ein Gelenk ist heiß, geschwollen und sehr schmerzhaft, und die Klientin fröstelt. Was ist richtig?",
+          "options": [
+            "Dringend ärztliche Hilfe und keine Massage",
+            "Eis und tiefe Friktion",
+            "Das Gelenk dehnen",
+            "In einem Monat neu terminieren"
+          ],
+          "answer": 0,
+          "explanation": "Ein heißes Gelenk mit Fieber könnte infiziert sein und muss schnell behandelt werden. Auch Gicht, die weniger gefährlich ist, sollte man nicht berühren."
+        },
+        {
+          "id": "m41-q6-4",
+          "prompt": "Eine Klientin mit Epilepsie hat einen Anfall auf der Liege. Was solltest du NICHT tun?",
+          "options": [
+            "Die Dauer messen",
+            "Einen Sturz verhindern",
+            "Sie festhalten",
+            "Harte Gegenstände wegräumen"
+          ],
+          "answer": 2,
+          "explanation": "Festhalten kann verletzen. Sorge für Sicherheit, miss die Zeit und wähle den örtlichen Notruf, wenn der Anfall länger als üblich oder länger als fünf Minuten dauert."
+        }
+      ]
+    },
+    {
+      "id": "m41-l7-others",
+      "title": "Krebs, Infektionen, Schwangerschaft und der Arztbrief",
+      "sections": [
+        {
+          "id": "m41-l7-conditions",
+          "heading": "Krebs, HIV und Alltagsinfekte",
+          "paragraphs": [
+            "**Krebs**: Es gibt keinen Beweis, dass Massage ihn streut. Trotzdem ist es keine normale Behandlung. Die Klientin sollte zuerst ihre Onkologin oder Fachpflegekraft fragen. Kein tiefer Druck. Meide Tumore, offene oder verletzte Haut und jeden Bereich unter Strahlentherapie. Eine Schwellung namens **Lymphödem** braucht eine Fachperson. Eine Zusatzausbildung ist sinnvoll.",
+            "**HIV**: wird nicht durch Berührung übertragen. Wer wirksam behandelt wird und eine nicht nachweisbare Viruslast hat, kann es nicht weitergeben. Normale Hygiene genügt. Deck jede Schnittwunde an deinen Händen ab, wie bei allen.",
+            "**Hepatitis, Windpocken, Masern, Mumps, Grippe, Erkältung**: keine Massage, bis die Person gesund und nicht mehr ansteckend ist.",
+            "**Unbekannter Knoten**: nicht anfassen und zur Hausärztin oder zum Hausarzt raten.",
+            "**Allergien**: Finde heraus, was sie auslöst, und lass es weg.",
+            "**Schwangerschaft**: nur für ausgebildete Therapeutinnen. Siehe Lektion 37.4."
+          ],
+          "picture": "Eine umsichtige Gastgeberin. Niemand wird ohne Grund an der Tür abgewiesen, und jeder bekommt, was zu ihm passt.",
+          "memoryAid": {
+            "title": "Team fragen, leicht arbeiten, Stelle meiden",
+            "text": "Drei Schritte bei einer Klientin mit Krebs."
+          },
+          "onTheCouch": "Behandle alle so, als könnten sie eine Infektion haben. Dann musst du dich bei niemandem anders verhalten.",
+          "simpler": "Du kannst dich durch Berührung nicht mit HIV anstecken. Menschen mit Krebs dürfen sanft massiert werden, wenn ihr Behandlungsteam zustimmt."
+        },
+        {
+          "id": "m41-l7-letter",
+          "heading": "An die Hausarztpraxis schreiben",
+          "paragraphs": [
+            "Brauchst du ärztlichen Rat, bitte zuerst die Klientin um Zustimmung. Dann fragt sie selbst in der Praxis nach, oder du schreibst.",
+            "**Ein guter Brief enthält**: deinen Namen, deine Qualifikation und Kontaktdaten, das Datum, den Namen der Ärztin, Name und Geburtsdatum der Klientin, den Grund ihres Besuchs, deine Befunde, dein Vorhaben, die möglichen Risiken und wie du sie senkst, und eine klare Frage. Unterschreib ihn und behalte eine Kopie.",
+            "Eine Ärztin ist vielleicht nicht bereit, dir eine „Erlaubnis“ zu unterschreiben. Frag stattdessen: „Gibt es medizinische Gründe, die dagegen sprechen, oder etwas, das ich anpassen sollte?“",
+            "Dein Arbeitsbuch nennt statt ärztlichen Rats ein unterschriebenes **Freistellungsformular**. Sei vorsichtig. Eine Unterschrift macht eine unsichere Behandlung nicht sicher, und deine Versicherung akzeptiert sie vielleicht nicht.",
+            "Findest du während einer Behandlung etwas: aufhören, ohne zu erschrecken erklären, Hilfe aufzeigen und notieren."
+          ],
+          "picture": "Ein gutes Paketetikett: von wem, an wen, was drin ist und was damit zu tun ist.",
+          "memoryAid": {
+            "title": "Wer, was, Plan, Bitte",
+            "text": "Wer wir sind, was ich gefunden habe, was ich plane, was ich von dir brauche."
+          },
+          "onTheCouch": "Leg jetzt eine Vorlage mit Lücken zum Ausfüllen an. Dann dauert ein Brief fünf Minuten.",
+          "simpler": "Frag zuerst die Klientin. Schreib dann der Ärztin, was du gesehen hast, was du planst und was du wissen möchtest. Behalte eine Kopie."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m41-q7-1",
+          "prompt": "Eine Klientin sagt dir, dass sie HIV hat und behandelt wird. Was ändert sich?",
+          "options": [
+            "Du musst zwei Paar Handschuhe tragen",
+            "Nichts über deine übliche gute Hygiene hinaus",
+            "Du musst sie ablehnen",
+            "Du musst es der nächsten Klientin sagen"
+          ],
+          "answer": 1,
+          "explanation": "HIV wird nicht durch Berührung übertragen. Eine Ablehnung könnte Diskriminierung sein, und es anderen zu erzählen, würde die Vertraulichkeit brechen."
+        },
+        {
+          "id": "m41-q7-2",
+          "prompt": "Was sagst du einer Klientin mit Krebs, die eine Massage möchte?",
+          "options": [
+            "Massage wird ihn streuen",
+            "Tiefe Arbeit hilft, ihn aufzulösen",
+            "Keine Therapeutin kann dich je behandeln",
+            "Bitte frag zuerst dein Krebsteam, und ich arbeite dann sanft"
+          ],
+          "answer": 3,
+          "explanation": "Keine Forschung hat bewiesen, dass Massage Krebs streut. Tiefen Druck und Behandlungsbereiche meidet man, und das Team kennt die Einzelheiten."
+        },
+        {
+          "id": "m41-q7-3",
+          "prompt": "Welche Frage stellst du einer Hausärztin am besten?",
+          "options": [
+            "Gibt es medizinische Gründe, die dagegen sprechen, oder etwas, das ich anpassen sollte?",
+            "Bitte unterschreiben Sie, dass Sie die Schuld übernehmen",
+            "Darf ich machen, was ich will?",
+            "Was fehlt meiner Klientin?"
+          ],
+          "answer": 0,
+          "explanation": "Sie ist klar und schnell zu beantworten. Eine Ärztin übernimmt vielleicht keine Verantwortung für deine Behandlung, und nach einer vollständigen Diagnose zu fragen, ist nicht der Zweck des Briefs."
+        },
+        {
+          "id": "m41-q7-4",
+          "prompt": "Eine Klientin bietet an, ein Formular zu unterschreiben, damit du ein vermutetes Gerinnsel massierst. Was tust du?",
+          "options": [
+            "Annehmen, weil sie unterschrieben hat",
+            "Eine kürzere Behandlung machen",
+            "Ablehnen und sie zu dringender ärztlicher Hilfe schicken",
+            "Sie zweimal unterschreiben lassen"
+          ],
+          "answer": 2,
+          "explanation": "Dem Gerinnsel ist die Unterschrift egal. Deine Sorgfaltspflicht bleibt, und deine Versicherung deckt dich vielleicht nicht."
+        }
+      ]
+    }
+  ]
 }

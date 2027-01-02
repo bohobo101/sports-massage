@@ -109,7 +109,7 @@ export const MODULE_12_LESSONS: Lesson[] = [
         paragraphs: [
           'The shoulder joint proper is the **glenohumeral joint**: the ball-shaped head of the humerus sitting in the glenoid cavity of the scapula. It’s a **ball-and-socket joint** and has the largest range of movement of any joint in the body.',
           'That freedom costs stability. The socket is shallow, deepened a little by a lip of fibrocartilage called the **glenoid labrum**. The main support comes from the muscles crossing the joint, not from bone or ligaments.',
-          'Most shoulder dislocations happen downwards (inferiorly). Two **bursae**, the subacromial and subscapular bursae, help prevent friction.',
+          'Most shoulder dislocations happen forwards (anteriorly). Two **bursae**, the subacromial and subscapular bursae, help prevent friction.',
         ],
         picture: 'A golf ball sitting on a tee. It can roll in any direction, which is brilliant for movement, but it would fall off in a breeze. The labrum is a little rubber ring round the tee, and the rotator cuff is a hand cupped round the ball holding it on.',
         memoryAid: { title: 'Golf ball on a tee', text: 'Big ball, small tee: lots of movement, little stability. Muscles, not bone, hold it on.' },
@@ -159,9 +159,9 @@ export const MODULE_12_LESSONS: Lesson[] = [
       {
         id: 'm12-q2-4',
         prompt: 'In which direction do most shoulder dislocations happen?',
-        options: ['Upwards', 'Downwards (inferiorly)', 'Backwards', 'They never dislocate'],
+        options: ['Upwards', 'Forwards (anteriorly)', 'Backwards', 'They never dislocate'],
         answer: 1,
-        explanation: 'Downwards (inferiorly), according to OpenStax. Upwards and backwards aren’t the usual direction, and “never” is wrong: the shoulder’s huge range of movement is exactly what makes it less stable.',
+        explanation: 'Forwards (anteriorly), in most cases (roughly 90 to 97 per cent, according to StatPearls). Upwards and backwards aren’t the usual direction, and “never” is wrong: the shoulder’s huge range of movement is exactly what makes it less stable.',
       },
       {
         id: 'm12-q2-5',

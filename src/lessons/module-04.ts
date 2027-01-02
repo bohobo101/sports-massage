@@ -81,7 +81,7 @@ export const MODULE_4_LESSONS: Lesson[] = [
         prompt: 'Smallest to largest, which order is right?',
         options: ['Sarcomere, myofibril, fibre, fascicle, muscle', 'Fibre, sarcomere, fascicle, myofibril, muscle', 'Myofibril, sarcomere, fascicle, fibre, muscle', 'Fascicle, fibre, myofibril, sarcomere, muscle'],
         answer: 0,
-        explanation: 'My FAmily FInally Made Sausages, read backwards: Sarcomere, Myofibril, Fibre, Fascicle, Muscle. The others muddle the order, often by putting the fascicle (a bundle of fibres) below the fibre.',
+        explanation: 'Unpick the rope and read it backwards: link (sarcomere), thread (myofibril), strand (fibre), bundle (fascicle), rope (muscle). The others muddle the order, often by putting the fascicle (a bundle of fibres) below the fibre.',
       },
       {
         id: 'm4-q1-3',

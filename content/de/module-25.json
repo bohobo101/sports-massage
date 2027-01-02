@@ -1,3 +1,268 @@
 {
-  "lessons": []
+  "lessons": [
+    {
+      "id": "m25-l1-impingement",
+      "title": "Schulter-Impingement und die Rotatorenmanschette",
+      "sections": [
+        {
+          "id": "m25-l1-what",
+          "heading": "Der Raum unter dem Akromion",
+          "paragraphs": [
+            "Die **Rotatorenmanschette** besteht aus vier Muskeln, die den Kopf des Oberarmknochens in der Schulterpfanne halten und ihm beim Bewegen helfen. Ihre Sehnen verlaufen unter dem **Akromion**, der knöchernen Spitze des Schulterblatts. Ein kleines, mit Flüssigkeit gefülltes Polster, die **Bursa**, liegt zwischen den Sehnen und dem Knochen.",
+            "Beim **Impingement** reibt oder verfängt sich eine Sehne in diesem Raum, wenn der Arm angehoben wird. Schmerz in der Mitte der Hebebewegung, oft mit etwa 60 bis 120 Grad angegeben, heißt **schmerzhafter Bogen**. Viele Fachleute sprechen heute vom **subakromialen Schmerz**, weil das Einklemmen vielleicht nicht die ganze Geschichte ist."
+          ],
+          "picture": "Ein Sandwich. Das Akromion ist die obere Brotscheibe, die Bursa die weiche Füllung und die Sehnen der Manschette die untere Scheibe.",
+          "memoryAid": {
+            "title": "Knochen, Bursa, Sehne",
+            "text": "Von oben nach unten: das Akromion, dann die Bursa, dann die Sehnen der Manschette."
+          },
+          "onTheCouch": "Bitte die Klientin, den Arm langsam anzuheben, und merk dir den Winkel, bei dem der Schmerz beginnt und bei dem er nachlässt. Halte ihn als Zahl fest, damit du Veränderungen später messen kannst.",
+          "simpler": "Die Sehnen der Rotatorenmanschette verlaufen unter der knöchernen Spitze des Schulterblatts, mit einem weichen Polster dazwischen. Ist eine Sehne gereizt, kann das Anheben des Arms wehtun, vor allem in der Mitte der Bewegung."
+        },
+        {
+          "id": "m25-l1-signs",
+          "heading": "Erkennen und wann verweisen",
+          "paragraphs": [
+            "Typische Zeichen sind Schmerz oben und außen an der Schulter, Schmerz beim Anheben des Arms, vor allem über Kopf, Schwäche im Arm und Schmerz, der nachts schlimmer sein kann. Die Widerstandstests in Modul 23 helfen dir, beide Seiten zu vergleichen.",
+            "Rate zur Hausärztin, zum Hausarzt oder zur Physiotherapie, wenn es nach ein paar Wochen nicht besser ist. Hol dringend Rat bei plötzlichem oder sehr starkem Schmerz, einem Arm, der sich nicht bewegen lässt, einer Formveränderung oder Schmerz nach einem Sturz. Plötzliche Schwäche nach einem Sturz kann ein Riss der Rotatorenmanschette sein."
+          ],
+          "picture": "Eine Schranktür, die jedes Mal schleift, wenn man sie weit öffnet. Sie ist nicht kaputt, aber man sollte nachsehen.",
+          "memoryAid": {
+            "title": "Über Kopf tut weh, nachts zieht es",
+            "text": "Schmerz beim Greifen nach oben und Schmerz, der nachts schlimmer sein kann."
+          },
+          "onTheCouch": "Ermutige die Klientin, die Schulter im angenehmen Bereich weiter zu bewegen und wiederholte Über-Kopf-Arbeit vorerst zu verringern. Jede Bewegung einzustellen, kann die Erholung verlangsamen.",
+          "simpler": "Beim Impingement tut es am meisten weh, wenn man über Kopf greift, und nachts kann es ziehen. Eine plötzliche Schwäche nach einem Sturz gehört zur Ärztin oder zum Arzt."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m25-q1-1",
+          "prompt": "Welcher Knochen liegt über den Sehnen der Rotatorenmanschette, wo sie gereizt werden können?",
+          "options": ["Das Akromion", "Die Elle", "Die Patella", "Das Brustbein"],
+          "answer": 0,
+          "explanation": "Die Sehnen verlaufen unter dem Akromion, der knöchernen Spitze des Schulterblatts. Die Elle liegt im Unterarm, die Patella ist die Kniescheibe und das Brustbein liegt vorn am Brustkorb."
+        },
+        {
+          "id": "m25-q1-2",
+          "prompt": "Eine Klientin hat nach einem Sturz plötzlich Schwäche in der Schulter. Was ist richtig?",
+          "options": ["Sanft massieren", "Zur ärztlichen Abklärung verweisen", "Den Arm über Kopf dehnen", "Ein Jahr warten"],
+          "answer": 1,
+          "explanation": "Plötzliche Schwäche nach einem Sturz kann einen Riss bedeuten, also verweise. Massage, Dehnen über Kopf und Abwarten bergen alle die Gefahr zu schaden."
+        },
+        {
+          "id": "m25-q1-3",
+          "prompt": "Welche Muskelgruppe ist die Rotatorenmanschette?",
+          "options": ["Vier Muskeln, die den Kopf des Oberarmknochens in der Pfanne halten", "Bizeps und Trizeps", "Die Wadenmuskeln", "Die Nackenstrecker"],
+          "answer": 0,
+          "explanation": "Die Rotatorenmanschette besteht aus vier Muskeln, die den Oberarmkopf in der Pfanne halten. Bizeps und Trizeps sind Armmuskeln außerhalb der Manschette, die anderen liegen anderswo."
+        },
+        {
+          "id": "m25-q1-4",
+          "prompt": "Wo liegt die Bursa?",
+          "options": ["Zwischen dem Akromion und den Sehnen der Manschette", "Im Ellenbogengelenk", "Nur unter dem Schulterblatt an den Rippen", "Innerhalb der Sehne"],
+          "answer": 0,
+          "explanation": "Die Bursa polstert die Sehnen gegen den Knochen darüber. Es liegt nahe, sie unter den Sehnen zu vermuten, doch ihre Aufgabe ist es, das Reiben am Akromion zu verhindern."
+        }
+      ]
+    },
+    {
+      "id": "m25-l2-frozen-shoulder",
+      "title": "Schultersteife: steif und langsam",
+      "sections": [
+        {
+          "id": "m25-l2-what",
+          "heading": "Was eine Schultersteife ist",
+          "paragraphs": [
+            "Die **Schultersteife** (Frozen Shoulder), auch adhäsive Kapsulitis, ist ein Zustand, bei dem sich die Kapsel um das Schultergelenk entzündet, verdickt und spannt. Die Schulter ist schmerzhaft und steif, und die Außendrehung des Arms ist meist am stärksten betroffen. Bei Menschen mit Diabetes kommt sie häufiger vor.",
+            "Oft wird sie in drei Stadien beschrieben: **Einfrieren** (der Schmerz nimmt zu), **eingefroren** (der Schmerz lässt nach, aber die Steifheit bleibt) und **Auftauen** (die Beweglichkeit kehrt langsam zurück). Die Stadien überlappen und sind sehr unterschiedlich. Es kann Monate oder Jahre dauern, und manche Menschen behalten etwas Steifheit."
+          ],
+          "picture": "Ein Teich im Winter. Er friert langsam zu, bleibt eine Weile fest und taut in seinem eigenen Tempo auf, egal was der Kalender sagt.",
+          "memoryAid": {
+            "title": "Einfrieren, gefroren, auftauen",
+            "text": "Der Schmerz nimmt zu, die Steifheit bleibt, die Bewegung kehrt zurück."
+          },
+          "onTheCouch": "Prüfe auf beiden Seiten die aktive und die passive Bewegung. Bei der Schultersteife sind beide eingeschränkt, weil die Kapsel selbst gespannt ist.",
+          "simpler": "Bei der Schultersteife wird die Hülle um das Gelenk dick und eng, deshalb ist die Schulter schmerzhaft und steif. Meist tut sie erst weh, wird dann steif und lockert sich dann langsam. Das kann Monate oder Jahre dauern."
+        },
+        {
+          "id": "m25-l2-care",
+          "heading": "Versorgung und was man vermeiden sollte",
+          "paragraphs": [
+            "Ziel ist sanfte Bewegung im angenehmen Bereich. Die Schulter ruhig zu halten, macht den Schmerz schlimmer, anstrengende Übungen können das aber auch. Im schmerzhaften Stadium wirkt einfache, schmerzfreie Bewegung vielleicht besser als intensive Behandlung.",
+            "Nachtschmerz ist bei der Schultersteife häufig, frag also nach dem Schlaf. Rate zur Hausärztin oder zum Hausarzt, wenn die Klientin keine Diagnose hat oder Schmerz und Steifheit nicht weggehen. Eine Schulter, die heiß, stark geschwollen oder in ihrer Form verändert ist, braucht dringend Rat."
+          ],
+          "picture": "Ein festsitzendes Glas öffnen. Sanfter, gleichmäßiger Druck hilft, Gewalt lässt den Deckel nur abrutschen.",
+          "memoryAid": {
+            "title": "Bewegen, nie erzwingen",
+            "text": "Stillhalten macht es schlimmer, Gewalt auch. Bleib in der angenehmen Mitte."
+          },
+          "onTheCouch": "Frag die Klientin, wie es ihr nach der letzten Sitzung ging, und passe Druck und Bewegungsumfang an, wenn der Schmerz am nächsten Tag schlimmer war.",
+          "simpler": "Halte eine Schultersteife sanft in Bewegung und erzwinge nie etwas. Nachtschmerz ist häufig. Eine heiße, stark geschwollene Schulter braucht dringend ärztlichen Rat."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m25-q2-1",
+          "prompt": "Was ist die wichtigste Veränderung bei der Schultersteife?",
+          "options": ["Die Kapsel um das Gelenk wird dick und eng", "Der Knochen bricht", "Die Haut wird blau", "Der Nerv ist durchtrennt"],
+          "answer": 0,
+          "explanation": "Die Gelenkkapsel verdickt sich und spannt. Knochenbruch, Hautfarbe und ein durchtrennter Nerv sind keine Merkmale der Schultersteife."
+        },
+        {
+          "id": "m25-q2-2",
+          "prompt": "Wie geht man im schmerzhaften Stadium am besten mit Bewegung um?",
+          "options": ["Sie durch die Steifheit erzwingen", "Sie sanft im angenehmen Bereich in Bewegung halten", "Sie in einer Schlinge ganz ruhig halten", "Schwere Gewichte nutzen"],
+          "answer": 1,
+          "explanation": "Sanfte, angenehme Bewegung ist am besten. Stillhalten macht den Schmerz schlimmer, und Erzwingen oder schwere Gewichte können ihn aufflammen lassen."
+        },
+        {
+          "id": "m25-q2-3",
+          "prompt": "Welches Merkmal ist bei der Schultersteife nicht üblich und braucht dringend Rat?",
+          "options": ["Schmerz in der Nacht", "Eine heiße, stark geschwollene Schulter", "Schwierigkeiten, den Arm nach außen zu drehen", "Langsame Fortschritte über Monate"],
+          "answer": 1,
+          "explanation": "Hitze und deutliche Schwellung passen nicht zum üblichen Muster. Nachtschmerz, Probleme bei der Außendrehung und langsame Fortschritte sind alle typisch."
+        },
+        {
+          "id": "m25-q2-4",
+          "prompt": "Bei welcher Erkrankung kommt die Schultersteife häufiger vor?",
+          "options": ["Diabetes", "Heuschnupfen", "Kurzsichtigkeit", "Tennisellenbogen"],
+          "answer": 0,
+          "explanation": "Die Schultersteife kommt bei Menschen mit Diabetes häufiger vor, auch wenn niemand sicher weiß, warum. Für die anderen ist in den Quellen dieser Lektion kein Zusammenhang bekannt."
+        }
+      ]
+    },
+    {
+      "id": "m25-l3-elbow",
+      "title": "Tennisellenbogen: die Außenseite des Ellenbogens",
+      "sections": [
+        {
+          "id": "m25-l3-what",
+          "heading": "Wo der Schmerz sitzt und warum",
+          "paragraphs": [
+            "Der **Tennisellenbogen**, auch laterale Epikondylitis, ist Schmerz an der Außenseite des Ellenbogens. Betroffen sind die Sehnen, die Handgelenk und Finger strecken und am knöchernen Höcker außen am Ellenbogen beginnen, dem **lateralen Epikondylus**. Am häufigsten betroffen ist die Sehne des Musculus extensor carpi radialis brevis.",
+            "Meist hängt er mit Überlastung zusammen. Greifen, Drehen und wiederholte Handgelenkbewegungen bei der Arbeit, an der Tastatur oder beim Sport können ihn auslösen, und manchmal gibt es keine klare Ursache."
+          ],
+          "picture": "Ein Seil, an einen Baum gebunden, an dem immer wieder gezogen wird. Der Knoten am Baum ist die Stelle, die gereizt wird.",
+          "memoryAid": {
+            "title": "Höcker außen, Handgelenk zurück",
+            "text": "Der Schmerz sitzt am äußeren Höcker des Ellenbogens, und dahinter steckt das Team der Handgelenkstrecker."
+          },
+          "onTheCouch": "Frag, wie die Klientin greift, hebt und tippt. Taste den Höcker außen am Ellenbogen und vergleiche ihn mit der anderen Seite.",
+          "simpler": "Der Tennisellenbogen ist Schmerz außen am Ellenbogen, dort, wo die Muskeln der Handrückenseite am Knochen ansetzen. Ursache ist wiederholtes Greifen und Heben, nicht nur Tennis."
+        },
+        {
+          "id": "m25-l3-treat",
+          "heading": "Belastung steuern, nicht nur schonen",
+          "paragraphs": [
+            "Der erste Schritt ist, die Tätigkeiten zu verringern, die es verschlimmern, und dann mit Übungen für Handgelenk und Unterarm Kraft aufzubauen. Eine Übersicht über 30 Studien ergab, dass Übungen mehr helfen als passive Behandlung, der Effekt aber klein ist. Massage wird manchmal zusätzlich zu den Übungen eingesetzt.",
+            "Rate zur Hausärztin oder zum Hausarzt, wenn es nach mindestens zwei Wochen Schonung und Selbstpflege noch wehtut. Verweise früher bei Taubheit, Kribbeln oder einem heißen, stark geschwollenen Ellenbogen, denn das passt nicht zu einem einfachen Tennisellenbogen."
+          ],
+          "picture": "Eine zu schwere Einkaufstasche. Trag eine Weile weniger und lege nach und nach wieder etwas dazu, wenn der Arm kräftiger wird.",
+          "memoryAid": {
+            "title": "Last steuern, langsam aufbauen",
+            "text": "Vorerst weniger Last, mit der Zeit mehr Kraft."
+          },
+          "onTheCouch": "Frag, was die Klientin täglich hebt, und schlage eine Änderung vor, die sie sofort umsetzen kann.",
+          "simpler": "Verringere, was wehtut, und baue dann langsam Kraft auf. Geh zur Hausärztin oder zum Hausarzt, wenn es nach zwei Wochen Selbstpflege nicht besser ist. Taubheit oder Kribbeln sollte früher abgeklärt werden."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m25-q3-1",
+          "prompt": "Wo spürt man den Schmerz beim Tennisellenbogen?",
+          "options": ["An der Innenseite des Ellenbogens", "An der Außenseite des Ellenbogens", "An der Rückseite des Oberarms", "In der Handfläche"],
+          "answer": 1,
+          "explanation": "Der Tennisellenbogen sitzt an der Außenseite des Ellenbogens. An der Innenseite sitzt eine andere Erkrankung, und Oberarmrückseite und Handfläche sind nicht die Stelle."
+        },
+        {
+          "id": "m25-q3-2",
+          "prompt": "Die Sehnen welcher Muskeln hängen mit dem Tennisellenbogen zusammen?",
+          "options": ["Die Handgelenkstrecker", "Die Wadenmuskeln", "Die Halsbeuger", "Das Zwerchfell"],
+          "answer": 0,
+          "explanation": "Die Handgelenkstrecker, die am äußeren Höcker des Oberarmknochens beginnen, hängen mit dem Tennisellenbogen zusammen. Wade, Hals und Zwerchfell sind nicht beteiligt."
+        },
+        {
+          "id": "m25-q3-3",
+          "prompt": "Was sagt die Forschung über Übungen beim Tennisellenbogen?",
+          "options": ["Sie heilen alle schnell", "Sie helfen mehr als passive Behandlung, aber der Effekt ist klein", "Sie machen es immer schlimmer", "Sie wirken nur bei Tennisspielenden"],
+          "answer": 1,
+          "explanation": "Eine Übersicht über 30 Studien fand einen kleinen Vorteil gegenüber passiver Behandlung. Schnelle Heilungen sind nicht realistisch, und die meisten Menschen mit Tennisellenbogen spielen kein Tennis."
+        },
+        {
+          "id": "m25-q3-4",
+          "prompt": "Welcher Test löst den Schmerz beim Tennisellenbogen am ehesten aus?",
+          "options": ["Das Handgelenk gegen Widerstand strecken", "Das Knie beugen", "Die Schultern hochziehen", "Den Kopf drehen"],
+          "answer": 0,
+          "explanation": "Das Strecken des Handgelenks gegen Widerstand belastet die Strecksehnen, die an der schmerzenden Stelle beginnen. Die anderen Bewegungen nutzen sie nicht."
+        }
+      ]
+    },
+    {
+      "id": "m25-l4-wrist-hand",
+      "title": "Karpaltunnel: Kribbeln in der Hand",
+      "sections": [
+        {
+          "id": "m25-l4-what",
+          "heading": "Was den Nervus medianus einengt",
+          "paragraphs": [
+            "Der **Karpaltunnel** ist ein enger Durchgang am Handgelenk, gebildet von den kleinen Handwurzelknochen und einem kräftigen Band auf der Handflächenseite. Durch ihn verlaufen der **Nervus medianus** und neun Sehnen, die Finger und Daumen beugen.",
+            "Beim **Karpaltunnelsyndrom** wird der Nerv in diesem Tunnel eingeengt. Das verursacht Kribbeln, Taubheit oder Schmerz in Daumen, Zeige- und Mittelfinger sowie auf der Daumenseite des Ringfingers. Nachts ist es oft schlimmer."
+          ],
+          "picture": "Ein voller Aufzug. Neun Sehnen und ein Nerv teilen sich wenig Platz, und wenn etwas anschwillt, wird der Nerv gequetscht.",
+          "memoryAid": {
+            "title": "Dreieinhalb Finger",
+            "text": "Daumen, Zeige-, Mittel- und halber Ringfinger. Der kleine Finger bleibt außen vor."
+          },
+          "onTheCouch": "Frag, welche Finger kribbeln und wann es am schlimmsten ist. Nächtliches Kribbeln, das die Klientin weckt, ist ein Hinweis, den du dir merken solltest.",
+          "simpler": "Der Nervus medianus läuft durch einen engen Tunnel am Handgelenk. Wird er eingeengt, können Daumen, Zeige- und Mittelfinger kribbeln oder taub werden, oft nachts."
+        },
+        {
+          "id": "m25-l4-care",
+          "heading": "Versorgung und Weiterverweisung",
+          "paragraphs": [
+            "Eine nachts getragene Handgelenkschiene ist ein üblicher erster Schritt. Sie hält das Handgelenk gerade, was den Nerv entlastet, und es kann bis zu sechs Wochen dauern, bis sie hilft. Auch weniger kräftiges Greifen, weniger Vibration und weniger wiederholtes Beugen des Handgelenks helfen.",
+            "Drücke nicht auf den Tunnel und wende dort keine Friktion an, denn Druck auf den Nerv kann die Beschwerden auslösen. Rate zur Hausärztin oder zum Hausarzt, wenn die Beschwerden zunehmen oder nicht weggehen. Dauerhafte Taubheit, ein schwacher Daumen oder ein Schwund des Muskels am Daumenballen sollten rasch abgeklärt werden."
+          ],
+          "picture": "Ein Trinkhalm. Knickt man ihn, kommt nichts durch. Bleibt er gerade, fließt das Getränk.",
+          "memoryAid": {
+            "title": "Gerades Handgelenk, guter Schlaf",
+            "text": "Ein nachts gerades Handgelenk entlastet den Nerv."
+          },
+          "onTheCouch": "Frag, wie die Klientin schläft. Viele Menschen schlafen mit gebeugten Handgelenken, was sie mit Kribbeln wecken kann.",
+          "simpler": "Eine Schiene, die das Handgelenk nachts gerade hält, ist ein guter erster Schritt. Drücke nicht auf die Vorderseite des Handgelenks. Geh zur Hausärztin oder zum Hausarzt, wenn es schlimmer wird oder der Daumen schwach ist."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m25-q4-1",
+          "prompt": "Welcher Nerv wird beim Karpaltunnelsyndrom eingeengt?",
+          "options": ["Nervus radialis", "Nervus medianus", "Nervus ischiadicus", "Nervus femoralis"],
+          "answer": 1,
+          "explanation": "Der Nervus medianus verläuft durch den Karpaltunnel. Nervus radialis, Nervus ischiadicus und Nervus femoralis liegen nicht im Tunnel am Handgelenk."
+        },
+        {
+          "id": "m25-q4-2",
+          "prompt": "Welcher Finger bleibt beim Karpaltunnelsyndrom meist verschont?",
+          "options": ["Der Daumen", "Der Zeigefinger", "Der Mittelfinger", "Der kleine Finger"],
+          "answer": 3,
+          "explanation": "Der Nervus medianus versorgt Daumen, Zeige- und Mittelfinger sowie den halben Ringfinger. Den kleinen Finger versorgt ein anderer Nerv, Kribbeln dort spricht also für eine andere Ursache."
+        },
+        {
+          "id": "m25-q4-3",
+          "prompt": "Warum solltest du nicht auf den Karpaltunnel drücken?",
+          "options": ["Er ist zu kalt", "Druck auf den Nerv kann die Beschwerden auslösen", "Er lässt das Handgelenk größer werden", "Die Knochen dort sind weich"],
+          "answer": 1,
+          "explanation": "Druck über dem Nervus medianus kann Kribbeln auslösen. Ärztinnen und Ärzte tun das kurz als Test, aber es ist keine Behandlung."
+        },
+        {
+          "id": "m25-q4-4",
+          "prompt": "Was bewirkt eine Nachtschiene beim Karpaltunnelsyndrom?",
+          "options": ["Sie hält das Handgelenk gerade", "Sie dehnt die Sehnen", "Sie wärmt die Hand", "Sie beugt das Handgelenk ganz"],
+          "answer": 0,
+          "explanation": "Ein gerades Handgelenk entlastet den Nerv. Ein gebeugtes bewirkt das Gegenteil, und die Schiene soll weder dehnen noch wärmen."
+        }
+      ]
+    }
+  ]
 }

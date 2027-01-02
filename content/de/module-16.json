@@ -14,7 +14,7 @@
           ],
           "picture": "Du stößt dir den Zeh am Bett. Innerhalb von Minuten ist er heiß, rot, pocht, ist aufgebläht, und du kannst ihn nicht richtig beugen.",
           "memoryAid": {
-            "title": "Die Prüfung des Zehs",
+            "title": "Der Zehentest",
             "text": "Heiß, rot, tut weh, geschwollen und funktioniert nicht richtig: Wärme, Rötung, Schmerz, Schwellung und Funktionsverlust. Wenn du das alles abhaken kannst, hast du eine Entzündung vor dir."
           },
           "onTheCouch": "Ist ein Bereich heiß, rot und geschwollen, ist er aktiv entzündet. Massiere nicht direkt darauf. Frag, was wann passiert ist, und arbeite an einer anderen Stelle oder verweise, wenn du unsicher bist.",
@@ -64,7 +64,7 @@
             "Juckreiz"
           ],
           "answer": 3,
-          "explanation": "Juckreiz steht nicht auf der Liste. Die Prüfung des Zehs lautet: Wärme, Rötung, Schmerz und Schwellung, wobei der Funktionsverlust manchmal als fünftes Zeichen hinzukommt."
+          "explanation": "Juckreiz steht nicht auf der Liste. Der Zehentest lautet: Wärme, Rötung, Schmerz und Schwellung, wobei der Funktionsverlust manchmal als fünftes Zeichen hinzukommt."
         },
         {
           "id": "m16-q1-2",

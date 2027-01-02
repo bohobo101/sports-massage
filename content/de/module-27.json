@@ -1,3 +1,268 @@
 {
-  "lessons": []
+  "lessons": [
+    {
+      "id": "m27-l1-trigger-points",
+      "title": "Triggerpunkt-Theorie: der Knoten, der wehtut",
+      "sections": [
+        {
+          "id": "m27-l1-what",
+          "heading": "Was ein Triggerpunkt ist",
+          "paragraphs": [
+            "Ein **Triggerpunkt** wird als kleine, sehr druckempfindliche Stelle in einem Hartspannstrang des Muskels beschrieben. Druck darauf kann dort wehtun und manchmal auch anderswo, was man **übertragenen Schmerz** nennt.",
+            "Die Druckempfindlichkeit ist echt, aber die Erklärung ist umstritten. Eine Übersichtsarbeit von 2015 hielt die Triggerpunkt-Theorie für widerlegt, auch wenn der Schmerz, den Menschen spüren, nicht widerlegt ist. Eine Übersicht über Tastuntersuchungen ergab außerdem, dass Untersuchende oft uneinig sind, wo die Punkte liegen."
+          ],
+          "picture": "Eine straffe Gitarrensaite mit einem Knoten. Zupft man den Knoten, schwingt die ganze Saite, und der Klang reicht weiter als der Knoten.",
+          "memoryAid": {
+            "title": "Empfindlicher Punkt, ferner Schmerz",
+            "text": "Ein Triggerpunkt ist dort empfindlich, wo man drückt, und kann anderswo schmerzen."
+          },
+          "onTheCouch": "Drücke sanft und frage dann, ob der Schmerz an Ort und Stelle bleibt oder ausstrahlt und ob es der Schmerz ist, wegen dessen die Klientin gekommen ist. Schreib auf, was sie sagt.",
+          "simpler": "Ein Triggerpunkt ist eine empfindliche Stelle in einem straffen Muskelstrang. Druck darauf kann dort und manchmal anderswo wehtun. Fachleute sind sich über die Ursache uneinig."
+        },
+        {
+          "id": "m27-l1-use",
+          "heading": "Die Idee sicher anwenden",
+          "paragraphs": [
+            "Die übliche Methode ist gleichmäßiger Druck, der bis zu einem für die Klientin erträglichen Maß gesteigert und gehalten wird, bis der Schmerz nachlässt. Eine Übersicht über 15 Studien ergab, dass dies Nackenschmerzen kurzfristig verringern kann. Über dauerhafte Ergebnisse lässt sich weniger sagen.",
+            "Übertragener Schmerz ist zu erwarten, also warne die Klientin. Hör auf, wenn der Schmerz stechend oder zu stark ist oder wenn Taubheit oder Kribbeln auftritt. Drücke nie über einem vermuteten Bruch oder Blutgerinnsel. Schmerz und Schwellung in einer Wade oder einem Oberschenkel brauchen dringend ärztlichen Rat, keine Massage."
+          ],
+          "picture": "Einen Dimmer drehen, nicht anknipsen. Langsam steigern, halten und das Licht nachlassen lassen.",
+          "memoryAid": {
+            "title": "Steigern, halten, nachlassen",
+            "text": "Steigere den Druck langsam, halte ihn und warte, bis der Schmerz nachlässt."
+          },
+          "onTheCouch": "Vereinbare vor dem Beginn ein Stoppwort oder Handzeichen, damit die Klientin dich jederzeit anhalten kann.",
+          "simpler": "Drücke langsam und halte, bis der Schmerz nachlässt. Er kann anderswo spürbar sein, also warne die Klientin. Hör auf, wenn er stechend oder zu stark ist oder wenn Taubheit oder Kribbeln auftritt."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m27-q1-1",
+          "prompt": "Was ist übertragener Schmerz?",
+          "options": ["Schmerz, den man an einer anderen Stelle spürt als dort, wo das Problem liegt", "Schmerz durch einen gebrochenen Knochen", "Schmerz, der nur eine Sekunde dauert", "Schmerz durch Kälte"],
+          "answer": 0,
+          "explanation": "Übertragenen Schmerz spürt man woanders als an seiner Quelle. Die anderen Antworten beschreiben etwas anderes."
+        },
+        {
+          "id": "m27-q1-2",
+          "prompt": "Wie solltest du die Triggerpunkt-Theorie einer Klientin beschreiben?",
+          "options": ["Als bewiesene Tatsache", "Als Idee, über die Fachleute noch uneinig sind, obwohl der Schmerz echt ist", "Als Beweis, dass der Schmerz eingebildet ist", "Als Diagnose"],
+          "answer": 1,
+          "explanation": "Der Schmerz ist echt, aber die Erklärung ist umstritten. Sie als bewiesen darzustellen, geht in die eine Richtung zu weit, den Schmerz eingebildet zu nennen, in die andere."
+        },
+        {
+          "id": "m27-q1-3",
+          "prompt": "Wann solltest du den Druck auf den Triggerpunkt beenden?",
+          "options": ["Wenn die Klientin langsam atmet", "Bei Taubheit, Kribbeln oder stechendem Schmerz", "Wenn in der Nähe ein dumpfes Ziehen zu spüren ist", "Wenn die Klientin eine Frage stellt"],
+          "answer": 1,
+          "explanation": "Taubheit, Kribbeln oder stechender Schmerz heißt aufhören. Ein dumpfes Ziehen in der Nähe kann normaler übertragener Schmerz sein, also warne die Klientin davor und prüfe, ob es erträglich ist."
+        },
+        {
+          "id": "m27-q1-4",
+          "prompt": "Eine Klientin hat pochenden Schmerz und eine Schwellung in einer Wade. Was tust du?",
+          "options": ["Fest auf die schmerzende Stelle drücken", "Nicht massieren und sie dringend zu ärztlichem Rat schicken", "Leichteren Druck anwenden", "Die Wade dehnen und nächste Woche nachsehen"],
+          "answer": 1,
+          "explanation": "Das können Zeichen eines Blutgerinnsels sein, das dringend ärztlichen Rat braucht. Keine Massage oder Dehnung ist sicher, bevor ein Gerinnsel ausgeschlossen wurde, so leicht sie auch sei."
+        }
+      ]
+    },
+    {
+      "id": "m27-l2-prt",
+      "title": "Positional-Release-Technik: die angenehme Position finden",
+      "sections": [
+        {
+          "id": "m27-l2-what",
+          "heading": "Den Körper in eine angenehme Lage bringen",
+          "paragraphs": [
+            "Die **Positional-Release-Technik (PRT)** ist eng verwandt mit **Strain-Counterstrain**, das der Osteopath Lawrence Jones 1955 entwickelte. Du suchst einen empfindlichen Punkt und bewegst den Körper dann passiv in eine entlastende Position, in der das Gewebe verkürzt ist und die Empfindlichkeit abnimmt.",
+            "Halte diese Position, beim Counterstrain oft etwa 90 Sekunden, führe die Klientin dann langsam in die Neutralstellung zurück und prüfe den Punkt erneut. Man nennt es eine indirekte Technik, weil du dich von der Spannung wegbewegst und nicht in sie hinein."
+          ],
+          "picture": "Eine verhedderte Halskette entwirren. Halte sie so, dass sich die Knoten lockern, und löse sie dann langsam.",
+          "memoryAid": {
+            "title": "Finden, falten, halten, zurück",
+            "text": "Finde den empfindlichen Punkt, falte den Körper darum, halte und geh langsam zurück."
+          },
+          "onTheCouch": "Bitte die Klientin, die Empfindlichkeit vorher und nachher zu bewerten. Eine Veränderung um ein paar Punkte auf einer einfachen Skala ist es wert, notiert zu werden.",
+          "simpler": "Finde eine empfindliche Stelle und bring die Klientin dann in eine Position, in der sie nicht mehr wehtut. Halte etwa anderthalb Minuten, führe sie langsam zurück und prüfe die Stelle erneut."
+        },
+        {
+          "id": "m27-l2-when",
+          "heading": "Was die Evidenz sagt und wann du aufhörst",
+          "paragraphs": [
+            "Eine Übersicht über fünf kleine Studien fand Evidenz von niedriger Qualität dafür, dass Counterstrain die Druckschmerzhaftigkeit eines Punktes verringern kann. Bei Kreuzschmerzen ist sehr unsicher, ob PRT zu anderen Behandlungen etwas hinzufügt, und es wurde nicht gezeigt, dass sie allein wirkt.",
+            "Sie ist sanft und passt daher vielleicht zu Klientinnen, die keinen festen Druck wollen. Hör auf, wenn die Position neuen Schmerz, Taubheit, Kribbeln oder Schwindel auslöst, und verweise zuerst, wenn dich etwas in der Vorgeschichte beunruhigt."
+          ],
+          "picture": "Ein Keil unter einem wackelnden Stuhl. Du findest die Stelle, an der er aufhört zu kippeln.",
+          "memoryAid": {
+            "title": "Finde die angenehme Stelle",
+            "text": "Die angenehme Stelle ist dort, wo sich die Empfindlichkeit legt."
+          },
+          "onTheCouch": "Bitte die Klientin, den empfindlichen Punkt vorher, währenddessen und nachher von zehn zu bewerten. Sag ehrlich, dass es manchen Menschen hilft und die Forschung noch dünn ist.",
+          "simpler": "Das ist eine sanfte Methode, die eine empfindliche Stelle vielleicht lindert, aber die Forschung ist schwach. Hör auf, wenn die Position neuen Schmerz, Taubheit, Kribbeln oder Schwindel auslöst."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m27-q2-1",
+          "prompt": "Welche Position suchst du beim Positional Release?",
+          "options": ["Die weiteste Dehnung", "Eine entlastende Position, in der die Empfindlichkeit abnimmt", "Eine Position, die am meisten wehtut", "Aufrechtes Stehen"],
+          "answer": 1,
+          "explanation": "Du verkürzt das Gewebe, bis die Empfindlichkeit abnimmt. Eine starke Dehnung bewirkt das Gegenteil, weil sie in die Spannung hineinbewegt."
+        },
+        {
+          "id": "m27-q2-2",
+          "prompt": "Wann solltest du ein Positional Release abbrechen?",
+          "options": ["Wenn die Empfindlichkeit nachlässt", "Wenn die Position neuen Schmerz, Taubheit oder Kribbeln auslöst", "Wenn die Klientin sich entspannt", "Wenn du sie zehn Sekunden gehalten hast"],
+          "answer": 1,
+          "explanation": "Neue Beschwerden heißen aufhören. Nachlassende Empfindlichkeit und eine entspannte Klientin sind genau das, was du willst, und zehn Sekunden sind kürzer als das übliche Halten."
+        },
+        {
+          "id": "m27-q2-3",
+          "prompt": "Was solltest du nach dem Halten der Position tun?",
+          "options": ["Die Klientin langsam zurückführen und den Punkt erneut prüfen", "Sie schnell zurückziehen", "So fest wie möglich auf den Punkt drücken", "Ohne Prüfen aufhören"],
+          "answer": 0,
+          "explanation": "Geh langsam in die Neutralstellung zurück und prüfe dann erneut, was sich verändert hat. Eine schnelle Rückkehr oder starker Druck könnte den Schmerz zurückbringen, und ohne Prüfung erfährst du nichts."
+        },
+        {
+          "id": "m27-q2-4",
+          "prompt": "Wie stark ist die Evidenz für das Positional Release?",
+          "options": ["Sehr stark", "Begrenzt, mit kleinen Studien von niedriger Qualität", "Es ist als nutzlos bewiesen", "Niemand hat es je untersucht"],
+          "answer": 1,
+          "explanation": "Übersichten fanden einen gewissen Nutzen bei der Druckschmerzhaftigkeit, aber die Studien waren klein und von niedriger Qualität. Das beweist weder, dass es wirkt, noch dass es nicht wirkt."
+        }
+      ]
+    },
+    {
+      "id": "m27-l3-transverse",
+      "title": "Transversale Friktionen: quer zu den Fasern arbeiten",
+      "sections": [
+        {
+          "id": "m27-l3-what",
+          "heading": "Was eine transversale Friktion ist",
+          "paragraphs": [
+            "Eine **transversale Friktion** ist eine kleine, tiefe Bewegung quer zum Faserverlauf, nicht längs. Sie wird mit James Cyriax verbunden und vor allem an Sehnen und Bändern eingesetzt. Dein Finger und die Haut der Klientin bewegen sich gemeinsam, du rutschst also nicht über die Haut.",
+            "Das traditionelle Ziel ist, **Adhäsionen** zu verhindern oder aufzulösen, also narbenartige Gewebestränge, die Schichten verkleben. Das ist nicht bewiesen. Eine Cochrane-Übersicht fand nur zwei kleine Studien mit 57 Personen und nicht genug Evidenz, um zu sagen, ob es hilft."
+          ],
+          "picture": "Eine Gitarrensaite spielen, indem man sie mit einer Fingerkuppe hin und her wiegt und nie daran entlanggleitet.",
+          "memoryAid": {
+            "title": "Quer, nicht längs",
+            "text": "Bewege dich quer zu den Fasern, Finger und Haut als Einheit."
+          },
+          "onTheCouch": "Bleib im Bereich dessen, was die Klientin aushält. Sag ihr, dass die Evidenz begrenzt ist, und vereinbart, woran ihr beide erkennt, ob es hilft.",
+          "simpler": "Eine transversale Friktion ist eine kleine, tiefe Bewegung quer zu den Fasern einer Sehne oder eines Bandes. Man hat sie genutzt, um Narbengewebe zu lockern, aber die Forschung hat nicht gezeigt, dass sie wirkt."
+        },
+        {
+          "id": "m27-l3-timing",
+          "heading": "Der richtige Zeitpunkt und wann man darauf verzichtet",
+          "paragraphs": [
+            "Lass eine frische Verletzung in Ruhe. Der NHS rät in den ersten ein bis zwei Tagen nach einer Verstauchung oder Zerrung von Massage ab, weil sie die Schwellung verstärken kann.",
+            "Wende keine Friktionen an über verletzter, infizierter oder erkrankter Haut, an entzündeten Gelenken wie bei rheumatoider Arthritis, bei Bursitis, Kalkablagerungen im Weichgewebe oder einem eingeklemmten Nerv wie beim Karpaltunnelsyndrom."
+          ],
+          "picture": "Ein Schild „Frisch gestrichen“ an einer Bank. Komm wieder, wenn es trocken ist, und setz dich nie auf die als kaputt markierte Stelle.",
+          "memoryAid": {
+            "title": "Haut, Gelenke, Schleimbeutel, Nerven",
+            "text": "Prüfe vor dem Beginn auf Hautprobleme, entzündete Gelenke, Bursitis und eingeklemmte Nerven."
+          },
+          "onTheCouch": "Frag, wie sich die Stelle nach der letzten Sitzung angefühlt hat und ob die Schwellung zurückgegangen ist.",
+          "simpler": "Massiere eine frische Verletzung in den ersten ein bis zwei Tagen nicht. Vermeide Friktionen auf kranker Haut, an entzündeten Gelenken, bei Bursitis oder einem eingeklemmten Nerv."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m27-q3-1",
+          "prompt": "In welche Richtung bewegt sich eine transversale Friktion?",
+          "options": ["Längs der Fasern", "Quer zu den Fasern", "Nur die Wirbelsäule auf und ab", "Im Kreis um das Gelenk"],
+          "answer": 1,
+          "explanation": "Transversal bedeutet quer. Längs der Fasern ist ein anderer Griff, und die Wirbelsäule entlang oder im Kreis ist nicht die Richtung."
+        },
+        {
+          "id": "m27-q3-2",
+          "prompt": "Was sind Adhäsionen?",
+          "options": ["Narbenartige Gewebestränge, die Schichten verkleben", "Verwachsene Knochen", "Zusätzliche Blutzellen", "Hautanhängsel"],
+          "answer": 0,
+          "explanation": "Adhäsionen sind Gewebestränge, die Schichten verkleben. Sie sind weder Knochen noch Blut noch Hautwucherungen."
+        },
+        {
+          "id": "m27-q3-3",
+          "prompt": "Wann solltest du transversale Friktionen vermeiden?",
+          "options": ["Bei einem lang bestehenden Sehnenproblem mit gesunder Haut", "Über einer Bursitis oder einem eingeklemmten Nerv", "Wenn die Klientin entspannt ist", "Wenn du die Grenzen der Evidenz erklärt hast"],
+          "answer": 1,
+          "explanation": "Bursitis und eingeklemmte Nerven sind beide Gründe, auf Friktionen zu verzichten. Bei lang bestehenden Sehnenproblemen wurden sie traditionell eingesetzt."
+        },
+        {
+          "id": "m27-q3-4",
+          "prompt": "Was sagte die Cochrane-Übersicht über tiefe transversale Friktion bei Sehnen?",
+          "options": ["Sie löst alle Adhäsionen auf", "Es gibt nicht genug Evidenz, um zu wissen, ob sie hilft", "Sie sollte Übungen ersetzen", "Sie wirkt bei allen"],
+          "answer": 1,
+          "explanation": "Es wurden nur zwei kleine Studien gefunden, die ehrliche Antwort ist also: Wir wissen es nicht. Die Behauptung, Adhäsionen würden aufgelöst, ist überliefert und nicht bewiesen."
+        }
+      ]
+    },
+    {
+      "id": "m27-l4-connective",
+      "title": "Bindegewebsmassage: Haken und Ziehen unter der Haut",
+      "sections": [
+        {
+          "id": "m27-l4-what",
+          "heading": "Das Gewebe unter der Haut einhaken und ziehen",
+          "paragraphs": [
+            "Die **Bindegewebsmassage (CTM, Connective Tissue Massage)** stammt aus Deutschland. Sie wirkt auf die Haut und das Gewebe direkt darunter. Die Therapeutin nutzt den gebeugten Mittelfinger, um das Gewebe einzuhaken und kurze und lange Zugstriche auszuführen.",
+            "In den Studien, die wir gelesen haben, saß die Klientin aufrecht, und die Behandlung begann an der Basis der Wirbelsäule, bevor sie den Rücken hinaufging. Die Idee ist, dass das Ziehen an dieser Schicht Reflexe auslöst, die Durchblutung und Schmerz beeinflussen, auch in anderen Körperteilen. Das bleibt eine Theorie."
+          ],
+          "picture": "Einen Finger unter den Rand eines Spannbettlakens haken und ziehen, sodass sich auf der anderen Bettseite eine Falte bewegt.",
+          "memoryAid": {
+            "title": "Haken, ziehen, unten beginnen",
+            "text": "Haken mit dem Mittelfinger, das Gewebe ziehen und an der Basis der Wirbelsäule beginnen."
+          },
+          "onTheCouch": "Das ist eine praktische Fertigkeit, lerne sie also mit deiner Lehrkraft, bevor du sie anwendest. Warne die Klientin, dass es sich wie Ziehen anfühlt und nicht wie eine gewöhnliche Massage.",
+          "simpler": "Die Bindegewebsmassage hakt mit gebeugtem Finger die Schicht direkt unter der Haut ein und zieht daran. Sie beginnt oft an der Basis der Wirbelsäule."
+        },
+        {
+          "id": "m27-l4-use",
+          "heading": "Was die Evidenz sagt und was man prüft",
+          "paragraphs": [
+            "Die Studien sind klein. In einer Studie zu lang anhaltenden Kreuzschmerzen halfen Bindegewebsmassage und klassische Massage etwa gleich viel. In einer Studie mit 40 Personen mit Migräne half die Bindegewebsmassage mehr gegen Nackenschmerz und Einschränkung, die manuelle Lymphdrainage mehr bei Schmerzlinderung und Wohlbefinden.",
+            "Prüfe zuerst die Haut auf Schnitte, Ausschläge, Infektionen oder alles, was du nicht erkennst. Behandle nicht über problematischer Haut oder wenn die Klientin Fieber oder einen vermuteten Bruch hat."
+          ],
+          "picture": "Zwei verschiedene Busse, die an derselben Haltestelle ankommen. Bei Rückenschmerzen schnitten Bindegewebsmassage und klassische Massage etwa gleich gut ab.",
+          "memoryAid": {
+            "title": "Zuerst die Haut prüfen",
+            "text": "Suche vor dem Beginn nach Schnitten, Ausschlägen und Veränderungen."
+          },
+          "onTheCouch": "Notiere die Hautfarbe vorher und nachher. Frag nach Erkrankungen und Medikamenten, die die Haut beeinflussen, und sprich bei Unsicherheit mit der Hausärztin oder dem Hausarzt.",
+          "simpler": "Kleine Studien deuten darauf hin, dass sie manchen Menschen etwa so gut hilft wie gewöhnliche Massage. Prüfe zuerst die Haut und behandle nicht über Schnitten, Ausschlägen oder Infektionen."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m27-q4-1",
+          "prompt": "Worauf wirkt die Bindegewebsmassage?",
+          "options": ["Auf die Haut und das Gewebe direkt darunter", "Auf die Knochen", "Nur auf die tiefsten Muskeln", "Nur auf die Gelenke"],
+          "answer": 0,
+          "explanation": "Sie wirkt auf die Haut und das Gewebe direkt darunter. Sie drückt nicht tief in den Muskel und bewegt weder Gelenke noch Knochen."
+        },
+        {
+          "id": "m27-q4-2",
+          "prompt": "Welcher Griff ist typisch für die Bindegewebsmassage?",
+          "options": ["Schnelles Hacken", "Haken und Ziehen mit gebeugtem Finger", "Lange gleitende Striche mit Öl", "Kneten mit beiden Händen"],
+          "answer": 1,
+          "explanation": "Der gebeugte Finger hakt das Gewebe ein und zieht. Hacken, Gleiten mit Öl und Kneten gehören alle zur klassischen Massage."
+        },
+        {
+          "id": "m27-q4-3",
+          "prompt": "Was solltest du zuerst prüfen?",
+          "options": ["Die Haut auf Schnitte, Ausschläge oder Infektionen", "Die Schuhgröße der Klientin", "Ihre Griffkraft", "Ihr Gleichgewicht"],
+          "answer": 0,
+          "explanation": "Die Striche ziehen direkt an der Haut, sie muss also gesund sein. Griffkraft und Gleichgewicht sind bei anderen Untersuchungen nützlich, sagen aber nicht, ob dies sicher ist."
+        },
+        {
+          "id": "m27-q4-4",
+          "prompt": "Wie schnitt die Bindegewebsmassage in einer Studie von 2023 bei lang anhaltenden Kreuzschmerzen im Vergleich zur klassischen Massage ab?",
+          "options": ["Sie war weit besser", "Beide waren ähnlich", "Sie verschlimmerte die Beschwerden", "Nur die klassische Massage half"],
+          "answer": 1,
+          "explanation": "Beide Gruppen besserten sich etwa gleich stark. Es war eine kleine Studie, also ein Anhaltspunkt und nicht das letzte Wort."
+        }
+      ]
+    }
+  ]
 }

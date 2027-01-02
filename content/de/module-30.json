@@ -1,3 +1,505 @@
 {
-  "lessons": []
+  "lessons": [
+    {
+      "id": "m30-l1-law-and-safety",
+      "title": "Gesundheit, Sicherheit und Lastenhandhabung",
+      "sections": [
+        {
+          "id": "m30-l1-coshh",
+          "heading": "Produkte, mit denen du dir schaden kannst",
+          "paragraphs": [
+            "Öle, Cremes, Reinigungssprays und Bleichmittel sind nach COSHH alle **gesundheitsgefährdende Stoffe**. Das Gesetz sagt, dass ein Arbeitgeber die Belastung damit **verhindern** oder, wo das nicht vernünftigerweise machbar ist, ausreichend **begrenzen** muss.",
+            "In der Praxis heißt das: Führe ein Verzeichnis der Produkte, die du verwendest, lagere sie sicher, trage bei Bedarf Handschuhe oder eine Schürze und sorge dafür, dass alle, die sie benutzen, geschult sind."
+          ],
+          "picture": "Eine Reinigerflasche mit Totenkopf ist ein Warnhinweis, keine Verzierung. Lies ihn, bevor du sie öffnest.",
+          "memoryAid": {
+            "title": "Erst verhindern, dann begrenzen",
+            "text": "Wenn du die Belastung verhindern kannst, tu es. Wenn nicht, begrenze sie."
+          },
+          "onTheCouch": "Prüfe das Etikett jedes Öls, jeder Creme und jedes Reinigers, bevor du sie benutzt, und führe eine Liste der Produkte in deinem Raum.",
+          "simpler": "Manche Produkte können dir schaden. Das Gesetz sagt: Verhindere, dass Menschen damit in Berührung kommen, und wenn das nicht geht, begrenze es. Lagere sie sicher und lies die Etiketten."
+        },
+        {
+          "id": "m30-l1-lifting",
+          "heading": "Heben, Bewegen und deine Liege",
+          "paragraphs": [
+            "Verletzungen durch Heben und Tragen sind in der Massagearbeit häufig. Das Gesetz sagt, dass ein Arbeitgeber riskante manuelle Lastenhandhabung **vermeiden** muss, soweit vernünftigerweise machbar. Lässt sie sich nicht vermeiden, muss die Aufgabe **bewertet** und das Risiko **verringert** werden, und die Bewertung ist zu überprüfen, wenn sich die Arbeit ändert.",
+            "Für dich heißt das: Nutze für schwere Ausrüstung einen Transportwagen, bewege die Liege mit dem richtigen Hilfsmittel oder mit Hilfe, und trage dein Material in mehreren Gängen, statt dich zu überladen."
+          ],
+          "picture": "Ein Transportwagen ist ein Helfer auf Rädern. Lass ihn die schwere Arbeit tun.",
+          "memoryAid": {
+            "title": "Vermeiden, bewerten, verringern",
+            "text": "Das riskante Heben vermeiden, den Rest bewerten, das Risiko verringern."
+          },
+          "onTheCouch": "Wenn du mobil oder bei einer Sportveranstaltung arbeitest, plane vor dem Losfahren, wie du dein Material trägst.",
+          "simpler": "Versuche, nichts Riskantes zu heben. Wenn du heben musst, prüfe das Risiko, mach es kleiner und nutze einen Wagen oder zwei Gänge."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m30-q1-1",
+          "prompt": "Was muss ein Arbeitgeber laut COSHH gegen die Belastung durch einen Gefahrstoff tun?",
+          "options": [
+            "Sie ignorieren, wenn das Produkt beliebt ist",
+            "Sie verhindern oder, wo das nicht vernünftigerweise machbar ist, ausreichend begrenzen",
+            "Nur der Klientin davon erzählen",
+            "Das Etikett entfernen"
+          ],
+          "answer": 1,
+          "explanation": "COSHH verlangt, dass die Belastung verhindert oder, wo das nicht vernünftigerweise machbar ist, ausreichend begrenzt wird."
+        },
+        {
+          "id": "m30-q1-2",
+          "prompt": "Welcher Schritt kommt nach den Manual Handling Operations Regulations zuerst?",
+          "options": [
+            "Schnell anheben",
+            "Gefährliche manuelle Lastenhandhabung vermeiden, soweit vernünftigerweise machbar",
+            "Eine größere Liege kaufen",
+            "Die Klientin bitten, sie zu tragen"
+          ],
+          "answer": 1,
+          "explanation": "Die erste Pflicht ist, gefährliche Lastenhandhabung zu vermeiden, soweit vernünftigerweise machbar. Erst dann bewertest und verringerst du das verbleibende Risiko."
+        },
+        {
+          "id": "m30-q1-3",
+          "prompt": "Wie trägst du eine schwere Ausrüstung am besten zu einer Sportveranstaltung?",
+          "options": [
+            "Alles auf einmal in einem Gang",
+            "Mit der richtigen Technik und in mehreren Gängen",
+            "Über den Boden schleifen",
+            "Eine fremde Person alles tragen lassen"
+          ],
+          "answer": 1,
+          "explanation": "Die Last auf mehrere Gänge zu verteilen und einen Wagen zu nutzen, senkt das Verletzungsrisiko."
+        },
+        {
+          "id": "m30-q1-4",
+          "prompt": "Was ist der Hauptzweck des HSE-Merkblatts zur Lastenhandhabung INDG143?",
+          "options": [
+            "Transportwagen zu verkaufen",
+            "Arbeitgebern zu helfen, ihre Pflichten nach den Manual Handling Operations Regulations zu erfüllen",
+            "Die Verordnung zu ersetzen",
+            "Liegenhöhen festzulegen"
+          ],
+          "answer": 1,
+          "explanation": "INDG143 richtet sich an Arbeitgeber und hilft ihnen, ihre Pflichten bei der Lastenhandhabung zu erfüllen. Es ersetzt die Verordnung nicht."
+        }
+      ]
+    },
+    {
+      "id": "m30-l2-safeguarding",
+      "title": "Schutzauftrag, Begleitpersonen und schutzbedürftige Erwachsene",
+      "sections": [
+        {
+          "id": "m30-l2-adults",
+          "heading": "Was tun, wenn du dich um eine erwachsene Person sorgst",
+          "paragraphs": [
+            "Wenn eine Kommunalbehörde Grund zu der Annahme hat, dass eine erwachsene Person mit Pflege- und Unterstützungsbedarf von Missbrauch oder Vernachlässigung bedroht ist und sich nicht selbst schützen kann, muss sie Nachforschungen anstellen oder veranlassen. **Missbrauch** schließt finanzielle Ausbeutung ein.",
+            "Deine Aufgabe ist nicht zu ermitteln. Schreibe auf, was du gesehen und gehört hast, und gib deine Sorge an die in deinem Betrieb für den Schutzauftrag zuständige Person oder an die Kommunalbehörde weiter."
+          ],
+          "picture": "Du bist der Rauchmelder, nicht die Feuerwehr. Schlag Alarm und lass die Menschen kommen, deren Aufgabe das ist.",
+          "memoryAid": {
+            "title": "Bemerken, notieren, melden",
+            "text": "Die Sorge bemerken, die Fakten notieren, die zuständige Schutzperson informieren."
+          },
+          "onTheCouch": "Wirkt eine Klientin verängstigt, hat sie Blutergüsse oder kann sie nicht für sich selbst sprechen: Hör auf, besprich es nicht vor anderen und folge deinem Schutzverfahren.",
+          "simpler": "Wenn du dich um eine erwachsene Person sorgst, schreibe auf, was du gesehen hast, und sag es der für den Schutzauftrag zuständigen Person oder der Kommune. Du ermittelst nicht."
+        },
+        {
+          "id": "m30-l2-chaperone",
+          "heading": "Begleitpersonen",
+          "paragraphs": [
+            "Das Arbeitsheft zum Kurs lehrt, dass du nicht allein mit einem Kind oder einer schutzbedürftigen erwachsenen Person arbeiten sollst und dass eine Begleitperson sowohl die Klientin als auch dich schützen kann. Das ist eine Kursvorgabe, und die öffentliche Quelle dafür muss noch geprüft werden, daher ist diese Lektion noch nicht als geprüft markiert."
+          ],
+          "picture": "Ein zweites Augenpaar im Raum, das auf euch beide achtet.",
+          "memoryAid": {
+            "title": "Nie allein",
+            "text": "Bei einem Kind oder einer schutzbedürftigen erwachsenen Person bleibt eine zweite Person im Raum."
+          },
+          "onTheCouch": "Bitte die Begleitperson, während der ganzen Sitzung im Raum zu bleiben und die Dokumentation zu unterschreiben.",
+          "simpler": "Bei Kindern oder schutzbedürftigen Erwachsenen bring eine Begleitperson dazu. Du solltest nicht allein mit ihnen sein."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m30-q2-1",
+          "prompt": "Wenn du dich um eine erwachsene Klientin sorgst, was ist deine erste Aufgabe?",
+          "options": [
+            "Selbst ermitteln",
+            "Aufschreiben, was du gesehen hast, und die zuständige Schutzperson oder die Kommune informieren",
+            "Darüber online posten",
+            "Es ignorieren, wenn die Klientin nichts sagt"
+          ],
+          "answer": 1,
+          "explanation": "Halte die Fakten fest und gib die Sorge weiter. Ermitteln ist nicht die Aufgabe einer Therapeutin oder eines Therapeuten."
+        },
+        {
+          "id": "m30-q2-2",
+          "prompt": "Wer muss laut dem Care Act 2014 nachforschen, wenn eine erwachsene Person von Missbrauch oder Vernachlässigung bedroht ist?",
+          "options": [
+            "Die Massagetherapeutin oder der Massagetherapeut",
+            "Die Kommunalbehörde",
+            "Die Familie der Klientin",
+            "Nur die Hausarztpraxis der Klientin"
+          ],
+          "answer": 1,
+          "explanation": "Abschnitt 42 überträgt die Nachforschungspflicht der Kommunalbehörde."
+        },
+        {
+          "id": "m30-q2-3",
+          "prompt": "Schließt „Missbrauch“ im Care Act finanzielle Ausbeutung ein?",
+          "options": [
+            "Nein, nur körperlichen Missbrauch",
+            "Ja",
+            "Nur bei Kindern",
+            "Nur, wenn die Klientin im Krankenhaus liegt"
+          ],
+          "answer": 1,
+          "explanation": "Das Gesetz sagt, dass Missbrauch finanzielle Ausbeutung einschließt."
+        },
+        {
+          "id": "m30-q2-4",
+          "prompt": "Was sagt das Arbeitsheft zum Kurs über die Arbeit mit einem Kind oder einer schutzbedürftigen erwachsenen Person?",
+          "options": [
+            "Allein arbeiten, damit sie entspannen",
+            "Nie allein arbeiten, eine Begleitperson dazuholen",
+            "Nur arbeiten, wenn ein Elternteil im Nebenraum ist",
+            "Die Anamnese auslassen"
+          ],
+          "answer": 1,
+          "explanation": "Das Arbeitsheft sagt: Arbeite nie ohne Begleitperson mit einem Kind oder einer schutzbedürftigen erwachsenen Person."
+        }
+      ]
+    },
+    {
+      "id": "m30-l3-records-and-complaints",
+      "title": "Klientenakten, Daten und Beschwerden",
+      "sections": [
+        {
+          "id": "m30-l3-data",
+          "heading": "Klientenakten rechtmäßig führen",
+          "paragraphs": [
+            "Klientenakten enthalten Gesundheitsdaten, und die sind sensibel. Die UK GDPR legt sechs Grundsätze fest, darunter, dass Daten fair und rechtmäßig verwendet, richtig gehalten, nicht länger als nötig aufbewahrt und sicher geschützt werden.",
+            "Praktisch heißt das: Bewahre Akten sicher auf, gib sie nicht ohne Einwilligung weiter und behalte nur, was du brauchst."
+          ],
+          "picture": "Eine Klientenakte ist ein abgeschlossenes Tagebuch, kein schwarzes Brett.",
+          "memoryAid": {
+            "title": "Sechs Grundsätze, eine verschlossene Schublade",
+            "text": "Rechtmäßig, fair, zweckgebunden, sparsam, richtig, befristet, sicher."
+          },
+          "onTheCouch": "Bitte die Klientin bei jedem Besuch, ihre Angaben zu bestätigen, und prüfe, ob sich nichts geändert hat.",
+          "simpler": "Halte Klientenakten sicher und vertraulich. Behalte nur, was du brauchst, halte es richtig und gib es nicht ohne Erlaubnis weiter."
+        },
+        {
+          "id": "m30-l3-complaints",
+          "heading": "Wenn sich eine Klientin beschwert",
+          "paragraphs": [
+            "Registrierte Therapeutinnen und Therapeuten erklären sich an den CNHC Code of Conduct, Ethics and Performance gebunden. Das Arbeitsheft zum Kurs rät, zuzuhören, ruhig zu bleiben und konstruktiv mit negativer Rückmeldung umzugehen.",
+            "Notiere die Beschwerde schriftlich und was du unternommen hast. Der vollständige Kodex regelt die Einzelheiten, und du solltest ihn lesen, bevor du eine förmliche Beschwerde bearbeitest."
+          ],
+          "picture": "Eine Beschwerde ist Rückmeldung in rauem Mantel.",
+          "memoryAid": {
+            "title": "Zuhören, notieren, antworten",
+            "text": "Ausreden lassen, aufschreiben, dann ruhig antworten."
+          },
+          "onTheCouch": "Danke der Klientin, dass sie es dir sagt, und schreibe dann in ihren eigenen Worten auf, was sie gesagt hat.",
+          "simpler": "Wenn sich jemand beschwert, höre zu, schreibe es auf und antworte ruhig. Einzelheiten stehen im Berufskodex."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m30-q3-1",
+          "prompt": "Welches davon ist ein Grundsatz der UK GDPR?",
+          "options": [
+            "Daten so lange aufbewahren, wie du willst",
+            "Daten werden richtig gehalten",
+            "Daten an alle weitergeben, die fragen",
+            "Akten an einem öffentlichen schwarzen Brett aufhängen"
+          ],
+          "answer": 1,
+          "explanation": "Richtigkeit ist einer der Grundsätze. Weitere sind Rechtmäßigkeit, Datenminimierung und Speicherbegrenzung."
+        },
+        {
+          "id": "m30-q3-2",
+          "prompt": "Was verlangt der CNHC-Kodex von Registrierten?",
+          "options": [
+            "Nichts, er ist nur eine Empfehlung",
+            "Dass sie sich an den Code of Conduct, Ethics and Performance gebunden erklären",
+            "Dass alle Massagen kostenlos sind",
+            "Dass sie nie Klientinnen zu Hause behandeln"
+          ],
+          "answer": 1,
+          "explanation": "Registrierte erklären sich an den Kodex gebunden, bevor sie ins Register aufgenommen werden."
+        },
+        {
+          "id": "m30-q3-3",
+          "prompt": "Was ist eine sinnvolle erste Reaktion auf eine Beschwerde einer Klientin?",
+          "options": [
+            "Widersprechen und streiten",
+            "Zuhören, ruhig bleiben und es aufschreiben",
+            "Die Klientin aus deinem Buch streichen",
+            "Die Beschwerde online stellen"
+          ],
+          "answer": 1,
+          "explanation": "Ruhig zuzuhören und die Beschwerde festzuhalten, ist die beste erste Reaktion."
+        }
+      ]
+    },
+    {
+      "id": "m30-l4-equipment",
+      "title": "Deine Ausrüstung und deine Produkte",
+      "sections": [
+        {
+          "id": "m30-l4-kit",
+          "heading": "Ausrüstung sicher halten",
+          "paragraphs": [
+            "Arbeitsmittel wie Massageliege, Transportwagen oder Elektrogerät müssen in gutem, funktionsfähigem Zustand gehalten und repariert werden. Die Provision and Use of Work Equipment Regulations sagen, dass die Wartung von Maschinen in einem Wartungsbuch dokumentiert werden muss.",
+            "Prüfe vor jeder Klientin, ob die Liege stabil steht und die Verstellungen funktionieren. Melde jeden Mangel und nimm defekte Ausrüstung außer Betrieb, bis sie repariert ist."
+          ],
+          "picture": "Eine Liege mit wackligem Bein ist ein Sturz, der nur darauf wartet. Repariere sie, bevor die Klientin kommt.",
+          "memoryAid": {
+            "title": "Prüfen, melden, reparieren",
+            "text": "Vor Gebrauch prüfen, Mängel melden, vor erneutem Gebrauch reparieren."
+          },
+          "onTheCouch": "Teste Höhe und Arretierung der Liege, bevor die Klientin sich darauflegt. Wenn sie rutscht, benutze sie nicht.",
+          "simpler": "Prüfe deine Ausrüstung vor jeder Klientin. Ist etwas kaputt, melde es und nimm es außer Betrieb, bis es repariert ist."
+        },
+        {
+          "id": "m30-l4-products",
+          "heading": "Gefährliche Produkte",
+          "paragraphs": [
+            "Reinigungsmittel und manche Massageprodukte können die Gesundheit gefährden. Die COSHH-Leitlinie der HSE behandelt für diese Produkte Gefährdungsbeurteilung, Schutzausrüstung, Sicherheitsdatenblätter und Schulung des Personals.",
+            "Führe eine Liste der verwendeten Produkte, lagere sie sicher und lies zu jedem das Sicherheitsdatenblatt."
+          ],
+          "picture": "Ein Flaschenetikett ist ein Warnschild, kein Designelement.",
+          "memoryAid": {
+            "title": "Bewerten, schützen, schulen",
+            "text": "Das Risiko bewerten, dich schützen und alle schulen, die das Produkt benutzen."
+          },
+          "onTheCouch": "Prüfe das Etikett jedes Reinigers und Massageprodukts und bewahre die Sicherheitsdatenblätter griffbereit auf.",
+          "simpler": "Manche Produkte können dir schaden. Mach eine Liste, prüfe zu jedem das Sicherheitsblatt, lagere sie sicher und trage Schutz, wo das Blatt es verlangt."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m30-q4-1",
+          "prompt": "Was solltest du mit einer Massageliege tun, die wackelt oder rutscht?",
+          "options": [
+            "Sie vorsichtig benutzen",
+            "Es melden und sie außer Betrieb nehmen, bis sie repariert ist",
+            "Ein Buch unter das Bein legen",
+            "Der Klientin sagen, sie solle sich festhalten"
+          ],
+          "answer": 1,
+          "explanation": "Defekte Ausrüstung muss außer Betrieb genommen und repariert werden. Sich damit zu behelfen, gefährdet die Klientin und dich."
+        },
+        {
+          "id": "m30-q4-2",
+          "prompt": "Was sagt die Verordnung über Wartungsnachweise für Maschinen?",
+          "options": [
+            "Sie sind nicht nötig",
+            "Sie müssen in einem Wartungsbuch auf dem aktuellen Stand geführt werden",
+            "Nur die Klientin bewahrt sie auf",
+            "Sie werden wöchentlich verbrannt"
+          ],
+          "answer": 1,
+          "explanation": "Die Wartung von Maschinen muss in einem Wartungsbuch dokumentiert werden, das aktuell gehalten wird."
+        },
+        {
+          "id": "m30-q4-3",
+          "prompt": "Welches Dokument enthält die Gesundheits- und Sicherheitsangaben zu einem Produkt?",
+          "options": [
+            "Der Kassenbon",
+            "Das Sicherheitsdatenblatt",
+            "Die Preisliste",
+            "Das Klientenformular"
+          ],
+          "answer": 1,
+          "explanation": "Das Sicherheitsdatenblatt enthält die Gesundheits- und Sicherheitsangaben zu einem Produkt."
+        },
+        {
+          "id": "m30-q4-4",
+          "prompt": "Was behandelt die COSHH-Leitlinie der HSE bei gefährlichen Produkten?",
+          "options": [
+            "Nur den Preis",
+            "Gefährdungsbeurteilung, Schutzausrüstung, Sicherheitsdatenblätter und Schulung",
+            "Nichts über Produkte",
+            "Nur die Farbe des Etiketts"
+          ],
+          "answer": 1,
+          "explanation": "Die COSHH-Leitlinie behandelt Gefährdungsbeurteilung, Schutz, Sicherheitsdatenblätter und Schulung."
+        }
+      ]
+    },
+    {
+      "id": "m30-l5-hygiene",
+      "title": "Hygiene: deine Hände und dein Material",
+      "sections": [
+        {
+          "id": "m30-l5-hands",
+          "heading": "Händewaschen",
+          "paragraphs": [
+            "Wasche die Hände mit Wasser und genug Seife, um alle Flächen zu bedecken, und reibe dann Handflächen, Handrücken, Fingerzwischenräume, Daumen und Fingerkuppen. Das schottische Handbuch zur Infektionsprävention sagt, dass die Waschschritte mindestens 15 Sekunden dauern sollen. Spüle ab, trockne mit einem Handtuch und drehe den Wasserhahn mit dem Ellbogen zu.",
+            "Wasche die Hände vor und nach jeder Klientin."
+          ],
+          "picture": "Ein 15-Sekunden-Lied im Kopf, während deine Hände die Arbeit tun.",
+          "memoryAid": {
+            "title": "Fünfzehn Sekunden, jede Hand",
+            "text": "Einseifen, alle Flächen schrubben, abspülen, trocknen, Hahn mit dem Ellbogen zu."
+          },
+          "onTheCouch": "Wasche dir die Hände, bevor du die Klientin berührst, und wieder, wenn du fertig bist, damit sie nie die Keime deiner letzten Klientin abbekommt.",
+          "simpler": "Wasche die Hände mindestens 15 Sekunden mit Seife, bedecke jede Fläche, spüle ab, trockne und drehe den Hahn mit dem Ellbogen zu. Mach das vor und nach jeder Klientin."
+        },
+        {
+          "id": "m30-l5-kit",
+          "heading": "Dein Material reinigen",
+          "paragraphs": [
+            "Die Lizenzauflagen der Kommunen für Massagebetriebe setzen den Mindeststandard. Nach den Bedingungen von Greenwich aus dem Jahr 2023 müssen Liegen zwischen Klientinnen mit einem geeigneten Desinfektionsmittel abgewischt, Handtücher gewechselt und die Liegenpapierrolle erneuert werden. Die Bedingungen von Richmond verlangen, dass Geräte nach Herstellerangaben gewartet und darüber Aufzeichnungen geführt werden und dass Tischsterilisatoren kalibriert werden. Diese Regeln gelten in diesen Bezirken, prüfe also die Auflagen deiner eigenen Kommune."
+          ],
+          "picture": "Ein sauberes Werkzeug ist ein Werkzeug, dem du trauen kannst. Waschen, dann trocknen.",
+          "memoryAid": {
+            "title": "Wischen, wechseln, dokumentieren",
+            "text": "Liege abwischen, Handtücher und Liegenpapier wechseln und die Aufzeichnungen führen."
+          },
+          "onTheCouch": "Reinige nach jeder Klientin die Liegefläche und die Lagerungsrolle und wasche die Handtücher zwischen den Klientinnen heiß.",
+          "simpler": "Wische die Liege zwischen Klientinnen ab, wechsle Handtücher und Liegenpapier und lass die Geräte warten. Deine Kommune hat vielleicht eigene Regeln, prüfe sie also."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m30-q5-1",
+          "prompt": "Wie lange sollen die Waschschritte beim Händewaschen laut dem schottischen Handbuch zur Infektionsprävention dauern?",
+          "options": [
+            "Zwei Sekunden",
+            "Mindestens 15 Sekunden",
+            "Genau eine Minute",
+            "Bis das Wasser kalt wird"
+          ],
+          "answer": 1,
+          "explanation": "Laut Handbuch sollen die Schritte 3 bis 8 mindestens 15 Sekunden dauern."
+        },
+        {
+          "id": "m30-q5-2",
+          "prompt": "Wie solltest du nach dem Händewaschen den Wasserhahn zudrehen?",
+          "options": [
+            "Mit den nassen Händen",
+            "Mit dem Ellbogen",
+            "Mit einem schmutzigen Handtuch",
+            "Ihn laufen lassen"
+          ],
+          "answer": 1,
+          "explanation": "Bei dieser Methode nutzt du den Ellbogen, damit die sauberen Hände den Hahn nicht berühren."
+        },
+        {
+          "id": "m30-q5-3",
+          "prompt": "Was muss laut den Lizenzbedingungen von Greenwich zwischen Klientinnen mit der Liege geschehen?",
+          "options": [
+            "Nichts",
+            "Sie muss mit einem geeigneten Desinfektionsmittel abgewischt werden",
+            "Sie muss mit Plastik abgedeckt werden",
+            "Sie muss in die Sonne gestellt werden"
+          ],
+          "answer": 1,
+          "explanation": "Die Bedingungen besagen, dass Liegen zwischen Klientinnen mit einem geeigneten Desinfektionsmittel abgewischt werden müssen."
+        },
+        {
+          "id": "m30-q5-4",
+          "prompt": "Wann musst du dir laut den Lizenzauflagen von Richmond die Hände waschen?",
+          "options": [
+            "Nur zu Tagesbeginn",
+            "Unmittelbar vor jeder Behandlung",
+            "Nur, wenn sie schmutzig aussehen",
+            "Nie, solange du Handschuhe trägst"
+          ],
+          "answer": 1,
+          "explanation": "Die Bedingungen von Richmond besagen, dass die Hände sauber zu halten und unmittelbar vor jeder Behandlung zu waschen sind."
+        }
+      ]
+    },
+    {
+      "id": "m30-l6-aftercare",
+      "title": "Nach der Massage: was Klientinnen spüren können",
+      "sections": [
+        {
+          "id": "m30-l6-after",
+          "heading": "Zu erwartende Nachwirkungen",
+          "paragraphs": [
+            "Die Seite von Healthdirect nennt Blutergüsse, Muskelkater und Müdigkeit als mögliche Nebenwirkungen der Sportmassage, abhängig von den verwendeten Techniken. Sie sagt, dass während einer Sitzung etwas Unbehagen möglich ist und Klientinnen Bescheid sagen sollen, wenn sie Schmerzen haben.",
+            "Sag der Klientin vor Beginn, was sie erwarten kann, damit die ersten Stunden keine Überraschung sind."
+          ],
+          "picture": "Ein gutes Training macht dich müde und etwas steif. Eine Massage kann dasselbe tun.",
+          "memoryAid": {
+            "title": "Bluterguss, Schmerz, Müdigkeit",
+            "text": "Die drei Dinge, die die meisten Klientinnen danach bemerken."
+          },
+          "onTheCouch": "Bevor sich die Klientin anzieht, sag ihr, welche Nachwirkungen sie erwarten kann und wann sie sich bei dir oder ihrer Ärztin oder ihrem Arzt melden soll.",
+          "simpler": "Nach einer Sportmassage kann eine Klientin blaue Flecken oder Muskelkater haben oder müde sein. Sag ihr das vorher. Die Lizenz von Greenwich verlangt, dass du nach jeder Behandlung Nachsorgehinweise gibst, auch was bei einer ungünstigen Reaktion zu tun ist, und sie möglichst schriftlich mitgibst."
+        },
+        {
+          "id": "m30-l6-refer",
+          "heading": "Wann Rat einholen",
+          "paragraphs": [
+            "Laut der Seite von Healthdirect solltest du zuerst mit einer Ärztin, einem Arzt oder einer Physiotherapeutin oder einem Physiotherapeuten sprechen, wenn du Sportmassage bei einer Erkrankung oder nach einer Verletzung nutzen willst. Sag deiner Therapeutin oder deinem Therapeuten von jeder Verletzung oder Erkrankung, damit die Behandlung angepasst werden kann."
+          ],
+          "picture": "Ein ärztlicher Zettel auf der Liege: erst abklären, dann behandeln.",
+          "memoryAid": {
+            "title": "Erst fragen, immer sagen",
+            "text": "Erst mit Ärztin, Arzt oder Physiotherapie abklären und Verletzungen immer der Therapeutin oder dem Therapeuten sagen."
+          },
+          "onTheCouch": "Hat eine Klientin eine Erkrankung oder Verletzung, von der du nichts wusstest, hör auf, erkläre es und schlage vor, vor dem Weitermachen mit ihrer Ärztin, ihrem Arzt oder der Physiotherapie zu sprechen.",
+          "simpler": "Hat eine Klientin eine Verletzung oder Erkrankung, sollte sie zuerst ärztlich oder physiotherapeutisch nachfragen. Sie sollte es auch der Therapeutin oder dem Therapeuten sagen."
+        }
+      ],
+      "questions": [
+        {
+          "id": "m30-q6-1",
+          "prompt": "Was davon ist als mögliche Nebenwirkung der Sportmassage aufgeführt?",
+          "options": [
+            "Blutergüsse",
+            "Dauerhafte Gewichtszunahme",
+            "Hörverlust",
+            "Besseres Sehen"
+          ],
+          "answer": 0,
+          "explanation": "Blutergüsse, Muskelkater und Müdigkeit sind als mögliche Nebenwirkungen aufgeführt."
+        },
+        {
+          "id": "m30-q6-2",
+          "prompt": "Was sollte eine Klientin mit einer Verletzung vor einer Sportmassage tun?",
+          "options": [
+            "Die längste Sitzung buchen",
+            "Zuerst mit einer Ärztin, einem Arzt oder der Physiotherapie sprechen",
+            "Die Anamnese auslassen",
+            "Eine Freundin fragen"
+          ],
+          "answer": 1,
+          "explanation": "Die Seite rät, zuerst mit ärztlichem oder physiotherapeutischem Fachpersonal zu sprechen, besonders nach einer Verletzung."
+        },
+        {
+          "id": "m30-q6-3",
+          "prompt": "Warum sollte die Therapeutin oder der Therapeut von einer Verletzung oder Erkrankung erfahren?",
+          "options": [
+            "Damit die Behandlung angepasst werden kann",
+            "Damit der Preis steigen kann",
+            "Damit die Klientin die Anamnese auslassen kann",
+            "Es macht keinen Unterschied"
+          ],
+          "answer": 0,
+          "explanation": "Wer davon weiß, kann die Behandlung anpassen und die Klientin schützen."
+        },
+        {
+          "id": "m30-q6-4",
+          "prompt": "Was solltest du tun, bevor sich die Klientin anzieht?",
+          "options": [
+            "Nichts",
+            "Erklären, welche Nachwirkungen zu erwarten sind",
+            "Sie doppelt abrechnen",
+            "Ihr sagen, sie solle ein Rennen laufen"
+          ],
+          "answer": 1,
+          "explanation": "Zu erklären, was zu erwarten ist, hilft der Klientin zu erkennen, ob ihre Empfindungen normal sind."
+        }
+      ]
+    }
+  ]
 }

@@ -23,7 +23,7 @@
 "Después explicas: qué propones, qué puede y qué no puede hacer, los efectos posteriores probables, el precio, cómo guardas los datos y cómo avisarte si la presión no es la adecuada.",
 "Empieza a observar en cuanto entra: cómo camina, se sienta y se quita el abrigo.",
 "En **cada** visita posterior pregunta: «¿Ha cambiado algo desde la última vez?»."
-], "picture": "La lista de comprobación de un piloto. Incluso después de mil vuelos la sigue leyendo en voz alta.", "memoryAid": {"title": "Porqué, quién, salud, dolor, vida, gustos", "text": "Seis apartados que caben en una página."}, "onTheCouch": "Escribe los seis apartados en una tarjeta y úsala hasta que ya no la necesites.", "simpler": "Pregunta por qué ha venido, por su salud, su dolor y su vida. Cuéntale lo que vas a hacer. Vuelve a preguntar en cada visita."}
+], "picture": "La lista de comprobación de un piloto. Incluso después de mil vuelos la sigue leyendo en voz alta.", "memoryAid": {"title": "Por qué, quién, salud, dolor, vida, gustos", "text": "Seis apartados que caben en una página."}, "onTheCouch": "Escribe los seis apartados en una tarjeta y úsala hasta que ya no la necesites.", "simpler": "Pregunta por qué ha venido, por su salud, su dolor y su vida. Cuéntale lo que vas a hacer. Vuelve a preguntar en cada visita."}
 ],
 "questions": [
 {"id": "m42-q1-1", "prompt": "¿Cuándo debe hacerse la consulta?", "options": ["Cuando ya esté boca abajo", "Antes de que la persona se desvista", "Después del masaje", "Solo si tiene mal aspecto"], "explanation": "La gente se siente menos expuesta con la ropa puesta, y puedes descubrir que hoy el masaje no es seguro."},

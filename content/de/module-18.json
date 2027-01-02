@@ -192,7 +192,7 @@
           "picture": "Ein Linienrichter hebt eine rote Flagge. Bei einer kleinen Flagge schaut sich der Schiedsrichter die Sache genauer an. Bei einer großen pfeift er und unterbricht das Spiel, auch wenn es die einzige Flagge ist.",
           "memoryAid": {
             "title": "Große Flaggen stoppen das Spiel",
-            "text": "Manche Zeichen stoppen das Spiel allein: taubes Sattelareal, neue Blasen- oder Darmveränderungen, Verdacht auf eine tiefe Venenthrombose. Rückenschmerzen mit früherem Krebs: erst zur Hausärztin oder zum Hausarzt, bevor du behandelst. Andere Zeichen: genauer nachfragen, und bei Unsicherheit verweisen."
+            "text": "Manche Zeichen stoppen das Spiel allein: Taubheit im Reithosenbereich, neue Blasen- oder Darmveränderungen, Verdacht auf eine tiefe Venenthrombose. Rückenschmerzen mit früherem Krebs: erst zur Hausärztin oder zum Hausarzt, bevor du behandelst. Andere Zeichen: genauer nachfragen, und bei Unsicherheit verweisen."
           },
           "onTheCouch": "Eine Klientin über 50 mit Rückenschmerzen, die erwähnt, dass sie ohne Grund abgenommen hat und früher an Krebs erkrankt war, muss vor deiner Behandlung zur Hausärztin oder zum Hausarzt. Du stellst keine Diagnose: Du bemerkst und verweist.",
           "simpler": "Warnzeichen sind Hinweise auf etwas Ernstes, etwa eine frühere Krebserkrankung, ungewollten Gewichtsverlust oder Fieber. Manche bedeuten schon allein: anhalten und verweisen. Bei anderen nachfragen und bei Unsicherheit verweisen."
@@ -201,17 +201,17 @@
           "id": "m18-l3-emergencies",
           "heading": "Zwei, die du niemals übersehen darfst",
           "paragraphs": [
-            "**Cauda-equina-Syndrom**: Das Nervenbündel am unteren Ende des Rückenmarks wird eingeklemmt. Warnzeichen sind Taubheit oder Kribbeln im Genital-, Gesäß- oder Innenschenkelbereich (**Sattelanästhesie**), Veränderungen der Blasen- oder Darmkontrolle sowie Schwäche oder Taubheit in beiden Beinen. Es ist ein Notfall: Schick die Klientin sofort in die Notaufnahme (A&E), weil Verzögerung dauerhafte Schäden verursachen kann.",
-            "**Tiefe Venenthrombose** (**TVT**): ein Blutgerinnsel in einer tiefen Vene, meist im Bein. Anzeichen sind pochender Schmerz, Schwellung und warme Haut in einem Bein, meist in der Wade oder im Oberschenkel. Der NHS sagt, einen dringenden Termin bei der Hausärztin oder dem Hausarzt zu vereinbaren oder die lokale Gesundheitsberatung anzurufen, und den lokalen Notruf anzurufen, wenn zusätzlich Atemnot oder Brustschmerzen auftreten, weil sich das Gerinnsel bis zur Lunge bewegt haben könnte.",
+            "**Cauda-equina-Syndrom**: Das Nervenbündel am unteren Ende des Rückenmarks wird eingeklemmt. Warnzeichen sind Taubheit oder Kribbeln im Genital-, Gesäß- oder Innenschenkelbereich (**Reithosenanästhesie**), Veränderungen der Blasen- oder Darmkontrolle sowie Schwäche oder Taubheit in beiden Beinen. Es ist ein Notfall: Schick die Klientin sofort in die Notaufnahme, weil Verzögerung dauerhafte Schäden verursachen kann.",
+            "**Tiefe Venenthrombose** (**TVT**): ein Blutgerinnsel in einer tiefen Vene, meist im Bein. Anzeichen sind pochender Schmerz, Schwellung und warme Haut in einem Bein, meist in der Wade oder im Oberschenkel. Der NHS sagt, einen dringenden Termin bei der Hausärztin oder dem Hausarzt zu vereinbaren oder den ärztlichen Bereitschaftsdienst anzurufen, und den örtlichen Notruf zu wählen, wenn zusätzlich Atemnot oder Brustschmerzen auftreten, weil sich das Gerinnsel bis zur Lunge bewegt haben könnte.",
             "Massiere nie ein Bein, bei dem du den Verdacht auf eine TVT hast."
           ],
           "picture": "Der Schwanz eines Pferdes (cauda equina heißt lateinisch Pferdeschwanz), um einen Sattel gewickelt. Und eine einzelne geschwollene, rote, heiße Wade, die wie eine Warnlampe leuchtet.",
           "memoryAid": {
             "title": "Sattel, Blase, Beine: sofort Notaufnahme. Heiße Wade: Finger weg",
-            "text": "Taubes Sattelareal, Blasen- oder Darmveränderungen oder schwache Beine: sofort in die Notaufnahme. Eine heiße, geschwollene, schmerzende Wade: nicht anfassen, dringend abklären lassen."
+            "text": "Taubheit im Reithosenbereich, Blasen- oder Darmveränderungen oder schwache Beine: sofort in die Notaufnahme. Eine heiße, geschwollene, schmerzende Wade: nicht anfassen, dringend abklären lassen."
           },
           "onTheCouch": "Wenn eine Klientin mit Rückenschmerzen Taubheit um das Gesäß oder Probleme beim Wasserlassen erwähnt, halte an und sag ihr, sie soll heute in die Notaufnahme. Ist eine Wade heiß, geschwollen und schmerzhaft, massiere sie nicht: Schick sie zu einer dringenden ärztlichen Beratung.",
-          "simpler": "Das Cauda-equina-Syndrom (taubes Sattelareal, Blasen- oder Darmveränderungen, schwache Beine) braucht sofort die Notaufnahme. Eine TVT (ein heißes, geschwollenes, schmerzendes Bein) braucht dringend Hilfe, und man massiert es nie."
+          "simpler": "Das Cauda-equina-Syndrom (Taubheit im Reithosenbereich, Blasen- oder Darmveränderungen, schwache Beine) braucht sofort die Notaufnahme. Eine TVT (ein heißes, geschwollenes, schmerzendes Bein) braucht dringend Hilfe, und man massiert es nie."
         }
       ],
       "questions": [
@@ -225,7 +225,7 @@
             "Nur Ärztinnen und Ärzte müssen sie kennen"
           ],
           "answer": 1,
-          "explanation": "Große Flaggen stoppen das Spiel: Ein taubes Sattelareal, neue Blasen- oder Darmveränderungen oder eine vermutete TVT reichen allein. Bei anderen nachfragen und bei Unsicherheit verweisen. Eine Flagge beweist keine Krankheit, und Massagetherapeutinnen und -therapeuten bemerken solche Zeichen oft als Erste, deshalb sind sie für dich wichtig."
+          "explanation": "Große Flaggen stoppen das Spiel: Taubheit im Reithosenbereich, neue Blasen- oder Darmveränderungen oder eine vermutete TVT reichen allein. Bei anderen nachfragen und bei Unsicherheit verweisen. Eine Flagge beweist keine Krankheit, und Massagetherapeutinnen und -therapeuten bemerken solche Zeichen oft als Erste, deshalb sind sie für dich wichtig."
         },
         {
           "id": "m18-q3-2",
@@ -256,12 +256,12 @@
           "prompt": "Eine Klientin mit vermuteter TVT wird zusätzlich atemlos und hat Brustschmerzen. Was rät der NHS?",
           "options": [
             "Einen Hausarzttermin für nächste Woche machen",
-            "den lokalen Notruf anrufen",
+            "Den örtlichen Notruf wählen",
             "Die Wade massieren, um das Gerinnsel zu lösen",
             "Sich ausruhen und abwarten"
           ],
           "answer": 1,
-          "explanation": "den lokalen Notruf anrufen: Das Gerinnsel könnte bis zur Lunge gewandert sein. Ein Termin nächste Woche ist viel zu langsam, Massage könnte alles verschlimmern, und Abwarten ist gefährlich."
+          "explanation": "Den örtlichen Notruf wählen: Das Gerinnsel könnte bis zur Lunge gewandert sein. Ein Termin nächste Woche ist viel zu langsam, Massage könnte alles verschlimmern, und Abwarten ist gefährlich."
         }
       ]
     }

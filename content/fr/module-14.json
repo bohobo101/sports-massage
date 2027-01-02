@@ -16,7 +16,7 @@
           "picture": "Un grand chef (le fémur) debout sur une table solide (le tibia). Une fine canne (la fibula) est appuyée contre l’extérieur de la table et ne prend presque aucun poids. Le chef porte une assiette ronde (la rotule) calée sur le devant de son tablier, les cordons (le tendon du quadriceps).",
           "memoryAid": {
             "title": "La fibula fabule",
-            "text": "La fibula ressemble à un véritable os de jambe mais fait la fine bouche : elle ne porte qu’une petite part de votre poids. Le tibia fait le vrai travail, à l’intérieur."
+            "text": "La fibula ressemble à un véritable os de jambe mais elle fabule : elle ne porte qu’une petite part de votre poids. Le tibia fait le vrai travail, à l’intérieur."
           },
           "onTheCouch": "Client allongé sur le dos, vous sentez la rotule bouger quand les muscles de la cuisse se détendent. La fine fibula est facile à sentir à sa tête, juste sous le côté externe du genou.",
           "simpler": "Le genou est l’endroit où le fémur (os de la cuisse) rencontre le tibia (os de la jambe), avec la rotule, à l’avant du genou à l’avant. La fibula est le fin os externe de la jambe et ne porte qu’une petite part du poids."
@@ -161,22 +161,22 @@
         },
         {
           "id": "m14-l2-straps",
-          "heading": "Deux muscles en sangle : le couturier et le droit interne",
+          "heading": "Deux muscles en sangle : le couturier et le gracile",
           "paragraphs": [
             "Le **couturier** (sartorius) est une longue bande qui part de l’EIAS (module 13) et traverse l’avant de la cuisse jusqu’au côté interne du haut du tibia. Il plie le genou et plie, éloigne et tourne la hanche vers l’extérieur : la position assise en tailleur.",
-            "Le **droit interne** (gracilis) est une fine sangle sur la face interne de la cuisse. Il rapproche la cuisse et aide à plier le genou."
+            "Le **gracile** (droit interne) est une fine sangle sur la face interne de la cuisse. Il rapproche la cuisse et aide à plier le genou."
           ],
           "picture": "Un tailleur assis en tailleur sur le sol, en train de coudre. Chaque élément de cette position, hanche fléchie, tournée vers l’extérieur, et genou plié, est le couturier en action.",
           "memoryAid": {
             "title": "Le muscle du tailleur",
-            "text": "Sartorius vient du latin sartor, tailleur. Les tailleurs d’autrefois cousaient assis en tailleur sur le sol, et le couturier est le muscle qui vous met dans cette posture. Le droit interne est fin et élancé, une sangle fine sur l’intérieur de la cuisse."
+            "text": "Sartorius vient du latin sartor, tailleur. Les tailleurs d’autrefois cousaient assis en tailleur sur le sol, et le couturier est le muscle qui vous met dans cette posture. Le gracile est fin et élancé, une sangle fine sur l’intérieur de la cuisse."
           },
           "movements": {
             "everyday": "Couturier : croiser la cheville sur le genou pour faire un lacet. Droit interne : serrer les genoux l’un contre l’autre.",
-            "yoga": "Le couturier aide à placer la jambe levée dans l’Arbre et à s’asseoir en Posture facile, en tailleur. Le droit interne s’allonge dans les flexions jambes écartées."
+            "yoga": "Le couturier aide à placer la jambe levée dans l’Arbre et à s’asseoir en Posture facile, en tailleur. Le gracile s’allonge dans les flexions jambes écartées."
           },
-          "onTheCouch": "Le couturier traverse la cuisse en diagonale, vos effleurages le long des quadriceps croisent donc ce muscle. Le droit interne se trouve avec les adducteurs : la face interne de la cuisse demande donc un consentement clair et un drapage adapté.",
-          "simpler": "Le couturier traverse l’avant de la cuisse et vous permet de vous asseoir en tailleur. Le droit interne est une fine sangle sur la face interne de la cuisse, qui rapproche les jambes et aide à plier le genou."
+          "onTheCouch": "Le couturier traverse la cuisse en diagonale, vos effleurages le long des quadriceps croisent donc ce muscle. Le gracile se trouve avec les adducteurs : la face interne de la cuisse demande donc un consentement clair et un drapage adapté.",
+          "simpler": "Le couturier traverse l’avant de la cuisse et vous permet de vous asseoir en tailleur. Le gracile est une fine sangle sur la face interne de la cuisse, qui rapproche les jambes et aide à plier le genou."
         }
       ],
       "questions": [
@@ -217,12 +217,12 @@
           "id": "m14-q2-4",
           "prompt": "Quel muscle vous permet de vous asseoir en tailleur ?",
           "options": [
-            "Le droit interne",
+            "Le gracile",
             "Le couturier",
             "Le demi-membraneux",
             "Le vaste médial"
           ],
-          "explanation": "Le couturier : il plie la hanche et le genou et tourne la hanche vers l’extérieur. Le droit interne rapproche les jambes, le demi-membraneux est un ischio-jambier, et le vaste médial redresse le genou."
+          "explanation": "Le couturier : il plie la hanche et le genou et tourne la hanche vers l’extérieur. Le gracile rapproche les jambes, le demi-membraneux est un ischio-jambier, et le vaste médial redresse le genou."
         }
       ]
     },
@@ -236,16 +236,16 @@
           "paragraphs": [
             "Chaque membre inférieur compte 30 os, comme le membre supérieur.",
             "Les bosses de chaque côté de la cheville sont la **malléole médiale** (extrémité du tibia) et la **malléole latérale** (extrémité de la fibula).",
-            "Le pied compte 7 **tarses**, 5 **métatarsiens** et 14 phalanges. Le **talus** reçoit le poids du corps depuis le tibia, et le **calcanéus** est l’os du talon.",
+            "Le pied compte 7 **os du tarse**, 5 **métatarsiens** et 14 phalanges. Le **talus** reçoit le poids du corps depuis le tibia, et le **calcanéus** est l’os du talon.",
             "Trois voûtes, les voûtes longitudinales médiale et latérale et la voûte transverse, aident à absorber les chocs quand on se tient debout et qu’on bouge."
           ],
           "picture": "Deux serre-livres (les malléoles) qui tiennent un bloc (le talus) entre eux, pour qu’il puisse basculer vers l’avant et l’arrière mais ne glisse pas sur le côté.",
           "memoryAid": {
             "title": "Sept dans le pied, huit dans le poignet",
-            "text": "Tarses 7, carpiens 8. Les métatarsiens (5) et les phalanges (14) correspondent exactement à la main. Comptez 30 os dans la jambe, 30 dans le bras."
+            "text": "Os du tarse : 7, os du carpe : 8. Les métatarsiens (5) et les phalanges (14) correspondent exactement à la main. Comptez 30 os dans la jambe, 30 dans le bras."
           },
           "onTheCouch": "Les malléoles sont des repères faciles de chaque côté de la cheville. Travaillez autour d’elles avec douceur plutôt que d’appuyer sur l’os.",
-          "simpler": "Les bosses de la cheville sont les extrémités du tibia (à l’intérieur) et de la fibula (à l’extérieur). Le pied compte 7 tarses, 5 métatarsiens et 14 os d’orteils. Le talus reçoit le poids de la jambe, et le calcanéus est le talon."
+          "simpler": "Les bosses de la cheville sont les extrémités du tibia (à l’intérieur) et de la fibula (à l’extérieur). Le pied compte 7 os du tarse, 5 métatarsiens et 14 os d’orteils. Le talus reçoit le poids de la jambe, et le calcanéus est le talon."
         },
         {
           "id": "m14-l3-joints",
@@ -258,8 +258,8 @@
           ],
           "picture": "Vous descendez d’un trottoir et votre cheville se tord, la plante tournée vers l’intérieur. Tout l’étirement se porte sur l’extérieur de la cheville, et la première corde qui casse est celle de devant, le LTFA.",
           "memoryAid": {
-            "title": "LTFA : Lâche Toujours En Premier",
-            "text": "Dans la cheville tordue classique (inversion), le Ligament Talo-Fibulaire Antérieur est celui qui Lâche Toujours En Premier."
+            "title": "LTFA : Lâche Toujours, Fréquemment Abîmé",
+            "text": "Dans la cheville tordue classique (inversion), le Ligament Talo-Fibulaire Antérieur est celui qui lâche presque toujours en premier."
           },
           "onTheCouch": "Interrogez chaque client sportif sur ses anciennes entorses de cheville. Une cheville récemment foulée et gonflée a d’abord besoin de temps et d’un avis médical. Plus tard, le massage des muscles du mollet et des fibulaires peut aider dans le cadre de la récupération.",
           "simpler": "L’articulation de la cheville est une charnière qui permet de relever et d’abaisser le pied. Tourner la plante vers l’intérieur et vers l’extérieur se produit juste en dessous. La torsion vers l’intérieur est l’entorse la plus courante, et le LTFA, à l’extérieur, est le ligament le plus souvent touché."
@@ -306,7 +306,7 @@
             "Le ligament croisé antérieur",
             "Le ligament patellaire"
           ],
-          "explanation": "Le LTFA : Lâche Toujours En Premier lors d’une entorse en inversion. Le ligament deltoïde est du côté interne et résiste à l’éversion, l’inverse. Le LCA et le ligament patellaire sont au genou."
+          "explanation": "Le LTFA : il lâche toujours en premier lors d’une entorse en inversion. Le ligament deltoïde est du côté interne et résiste à l’éversion, l’inverse. Le LCA et le ligament patellaire sont au genou."
         },
         {
           "id": "m14-q3-3",
