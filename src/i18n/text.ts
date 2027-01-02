@@ -2,6 +2,9 @@
 // Anatomy lessons and module content are translated per module (content/<lang>/), not here.
 export const DICTS: Record<'fr' | 'es' | 'de', Record<string, string>> = {
   fr: {
+    "Watch out": "Attention", "Test yourself": "Testez-vous", "Show the answer": "Voir la réponse", "All common mix-ups": "Toutes les confusions fréquentes",
+    "Common mix-ups": "Confusions fréquentes", "The things people muddle most often in anatomy and massage.": "Ce que l’on confond le plus souvent en anatomie et en massage.",
+    "Go to the lesson": "Aller à la leçon",
     "Home": "Accueil",
     "Lessons": "Leçons",
     "Practise": "S’entraîner",
@@ -171,6 +174,9 @@ export const DICTS: Record<'fr' | 'es' | 'de', Record<string, string>> = {
     "Original explanation": "Explication d’origine",
   },
   es: {
+    "Watch out": "Cuidado", "Test yourself": "Ponte a prueba", "Show the answer": "Ver la respuesta", "All common mix-ups": "Todos los errores frecuentes",
+    "Common mix-ups": "Errores frecuentes", "The things people muddle most often in anatomy and massage.": "Lo que más se confunde en anatomía y masaje.",
+    "Go to the lesson": "Ir a la lección",
     "Home": "Inicio",
     "Lessons": "Lecciones",
     "Practise": "Practicar",
@@ -340,6 +346,9 @@ export const DICTS: Record<'fr' | 'es' | 'de', Record<string, string>> = {
     "Original explanation": "Explicación original",
   },
   de: {
+    "Watch out": "Aufgepasst", "Test yourself": "Teste dich", "Show the answer": "Antwort zeigen", "All common mix-ups": "Alle häufigen Verwechslungen",
+    "Common mix-ups": "Häufige Verwechslungen", "The things people muddle most often in anatomy and massage.": "Was in Anatomie und Massage am häufigsten verwechselt wird.",
+    "Go to the lesson": "Zur Lektion",
     "Home": "Start",
     "Lessons": "Lektionen",
     "Practise": "Üben",
