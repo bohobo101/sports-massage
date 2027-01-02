@@ -13,6 +13,7 @@ const { MNEMONICS } = await vite.ssrLoadModule('/src/anatomy/mnemonics.ts');
 const { MODULE_TITLES } = await vite.ssrLoadModule('/src/i18n/modules.ts');
 const data = {};
 for (const lang of Object.keys(TAGS)) data[lang] = await loadLessonData(lang);
+const { GOTCHAS } = await vite.ssrLoadModule('/src/lessons/gotchas.ts');
 await vite.close();
 
 const english = new Map(data.en.LESSONS.map((l) => [l.id, l]));
@@ -60,6 +61,7 @@ ${tools}${about.body}`;
 
 const englishOnly = [
   { path: '/mnemonics', title: `Anatomy memory aids: ${app}`, description: 'Memory aids for the hard anatomy lists on a sports massage course, each with its sources.', body: `<h1>Anatomy memory aids</h1>${MNEMONICS.map((m) => `<h2>${esc(m.title)}</h2><p><strong>${esc(m.hook)}</strong></p><ul>${m.unpack.map((u) => `<li>${esc(u)}</li>`).join('')}</ul>${m.note ? `<p>${esc(m.note)}</p>` : ''}<p>Sources: ${m.sources.map((x) => `<a href="${esc(x.url)}">${esc(x.title)}</a>`).join(', ')}</p>`).join('')}<p><a href="/lessons">All lessons</a></p>` },
+  { path: '/mix-ups', title: `Common anatomy mix-ups: ${app}`, description: 'The things sports massage students most often muddle, each with a quick self-test.', body: `<h1>Common mix-ups</h1>${GOTCHAS.map((g) => `<h2>${esc(g.title)}</h2><p>${esc(g.text)}</p>`).join('')}<p><a href="/lessons">All lessons</a></p>` },
   { path: '/muscle-cards', title: `Muscle flash cards: ${app}`, description: 'Free muscle flash cards for sports massage students, brought back just before you would forget them.', body: `<h1>Muscle flash cards</h1><p>Practise muscles with short mixed sets of cards.</p><p><a href="/mnemonics">Memory aids</a></p><p><a href="/lessons">All lessons</a></p>` },
 ];
 
