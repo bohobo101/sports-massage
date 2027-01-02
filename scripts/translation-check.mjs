@@ -29,7 +29,7 @@ function screenStrings() {
   const found = new Map();
   for (const file of screenFiles) {
     const src = readFileSync(join(root, file), 'utf8');
-    for (const m of src.matchAll(/\bt\(\s*(['"])((?:\\.|(?!\1).)*)\1\s*\)/g)) {
+    for (const m of src.matchAll(/\bt\(\s*(['"])((?:\\.|(?!\1).)*)\1\s*[,)]/g)) {
       const text = m[2].replace(/\\(.)/g, '$1');
       if (!found.has(file)) found.set(file, new Set());
       found.get(file).add(text);

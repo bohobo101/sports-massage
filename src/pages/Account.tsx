@@ -1,3 +1,4 @@
+import { useT } from '../i18n';
 import { STANDARD } from '../../lib/standard';
 import { useEffect, useId, useRef, useState, type FormEvent } from 'react';
 import DeleteAccount from '../../components/DeleteAccount';
@@ -10,25 +11,27 @@ import { explainError } from '../errors';
 import { navigate } from '../router';
 
 export default function Account() {
+  const t = useT();
   const { ready, user } = useAuth();
-  if (!ready) return <><h1>Your account</h1><p role="status">Checking whether you’re signed in, please wait</p></>;
+  if (!ready) return <><h1>{t('Your account')}</h1><p role="status">{t('Checking whether you’re signed in, please wait')}</p></>;
   return user ? <SignedIn /> : <SignIn />;
 }
 
 function SignedIn() {
+  const t = useT();
   const { user, api } = useAuth();
   return (
     <>
-      <h1>Your account</h1>
-      <p>You’re signed in as <strong>{user!.email ?? user!.name ?? 'a guest'}</strong></p>
-      <p>Your progress is saved to your account, so you can use it on any device.</p>
-      <button type="button" className="kit-btn" onClick={() => void api.signOut()}>Sign out</button>
-      {user!.owner && <p><a href="/superusers">Manage superusers</a></p>}
+      <h1>{t('Your account')}</h1>
+      <p>{t('You’re signed in as')} <strong>{user!.email ?? user!.name ?? 'a guest'}</strong></p>
+      <p>{t('Your progress is saved to your account, so you can use it on any device.')}</p>
+      <button type="button" className="kit-btn" onClick={() => void api.signOut()}>{t('Sign out')}</button>
+      {user!.owner && <p><a href="/superusers">{t('Manage superusers')}</a></p>}
 
       <SupportSection photoSrc={becks} className="kit-card" />
 
-      <h2>Delete your account</h2>
-      <p>This deletes your account and everything saved to it.</p>
+      <h2>{t('Delete your account')}</h2>
+      <p>{t('This deletes your account and everything saved to it.')}</p>
       <DeleteAccount showHeading={false} needsPassword={user!.method === 'password'}
         onDelete={async (pw) => { await api.deleteAccount(pw); navigate('/?deleted=1'); }} />
     </>
@@ -38,6 +41,7 @@ function SignedIn() {
 type Mode = 'sign-in' | 'create';
 
 function SignIn() {
+  const t = useT();
   const { api, configured } = useAuth();
   const id = useId();
   const form = useRef<HTMLFormElement>(null);
@@ -107,8 +111,8 @@ function SignIn() {
     <>
       <h1>{mode === 'create' ? 'Create an account' : 'Sign in'}</h1>
       <p>{STANDARD.savePrompt.accountLine}</p>
-      {!configured && <p className="kit-warning">Sign-in isn’t set up yet, so these buttons won’t work for now.</p>}
-      {linkNeedsEmail && <p className="kit-warning">To finish signing in, enter the email address the link was sent to, then choose ‘Email me a sign-in link’.</p>}
+      {!configured && <p className="kit-warning">{t('Sign-in isn’t set up yet, so these buttons won’t work for now.')}</p>}
+      {linkNeedsEmail && <p className="kit-warning">{t('To finish signing in, enter the email address the link was sent to, then choose ‘Email me a sign-in link’.')}</p>}
       {error && !error.field && <p className="kit-error" role="alert">{error.text}</p>}
 
       <button type="button" className="kit-btn kit-google-btn" onClick={() => void run(() => api.signInGoogle(), 'Opening Google, please wait')}>
@@ -116,10 +120,10 @@ function SignIn() {
         Continue with Google
       </button>
 
-      <h2>Or use your email address</h2>
+      <h2>{t('Or use your email address')}</h2>
       <form ref={form} onSubmit={submit} noValidate>
         <div className="kit-field">
-          <label htmlFor={`${id}-email`}>Email address</label>
+          <label htmlFor={`${id}-email`}>{t('Email address')}</label>
           {emailError && <p className="kit-error" id={`${id}-email-error`} role="alert">{emailError}</p>}
           <input id={`${id}-email`} name="email" type="email" autoComplete={mode === 'create' ? 'email' : 'username'}
             autoCapitalize="off" autoCorrect="off" spellCheck={false} value={email} onChange={(e) => setEmail(e.target.value)}
@@ -132,16 +136,16 @@ function SignIn() {
       </form>
 
       <p className="kit-row">
-        {mode === 'sign-in' && <button type="button" className="kit-link-btn" onClick={forgotten}>I’ve forgotten my password</button>}
+        {mode === 'sign-in' && <button type="button" className="kit-link-btn" onClick={forgotten}>{t('I’ve forgotten my password')}</button>}
         <button type="button" className="kit-link-btn" onClick={() => { setMode(mode === 'create' ? 'sign-in' : 'create'); setError(null); setStatus(''); }}>
           {mode === 'create' ? 'I already have an account' : 'I’m new here, create an account'}
         </button>
       </p>
 
       <details className="kit-details" open={linkNeedsEmail || undefined}>
-        <summary><span className="kit-disclosure-text">Sign in without a password</span></summary>
-        <p>We’ll email you a link. Open it on this device to sign in.</p>
-        <button type="button" className="kit-btn" onClick={sendLink}>Email me a sign-in link</button>
+        <summary><span className="kit-disclosure-text">{t('Sign in without a password')}</span></summary>
+        <p>{t('We’ll email you a link. Open it on this device to sign in.')}</p>
+        <button type="button" className="kit-btn" onClick={sendLink}>{t('Email me a sign-in link')}</button>
       </details>
 
       <p role="status" className="kit-status">{status}</p>

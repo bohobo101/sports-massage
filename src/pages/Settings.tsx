@@ -11,6 +11,7 @@ import { useT, LanguageChoice } from '../i18n';
 
 /** Saves a progress PDF to this device. Nothing is sent anywhere; the learner shares the file with their teacher. */
 function ProgressReport() {
+  const t = useT();
   const { quizzes } = useLearning();
   const [message, setMessage] = useState('');
   const download = async () => {
@@ -29,9 +30,9 @@ function ProgressReport() {
   };
   return (
     <section className="kit-card" aria-labelledby="progress-h">
-      <h2 id="progress-h">Progress report</h2>
-      <p>Download a plain PDF listing each lesson, whether you have passed its check, and your score. Share it with your teacher.</p>
-      <button type="button" className="vote-btn" onClick={download}>Download progress PDF</button>
+      <h2 id="progress-h">{t('Progress report')}</h2>
+      <p>{t('Download a plain PDF listing each lesson, whether you have passed its check, and your score. Share it with your teacher.')}</p>
+      <button type="button" className="vote-btn" onClick={download}>{t('Download progress PDF')}</button>
       <p role="status" className="kit-hint">{message}</p>
     </section>
   );
@@ -58,20 +59,20 @@ export default function Settings() {
   const { user } = useAuth();
   return (
     <>
-      <h1>Settings</h1>
+      <h1>{t('Settings')}</h1>
       <div className="card"><LanguageChoice legend={t('Language')} name="lang" /></div>
-      <p className="lead">Make the app easier to read and use. Changes save on this device straight away</p>
+      <p className="lead">{t('Make the app easier to read and use. Changes save on this device straight away')}</p>
 
       {user?.teacher && (
         <section className="kit-card" aria-labelledby="teacher-h">
-          <h2 id="teacher-h">Teacher</h2>
+          <h2 id="teacher-h">{t('Teacher')}</h2>
           <Switch id="set-teacher-mode" setting="teacherMode" label="View in teacher mode"
             hint="Shows the purple Teacher feedback button on every page. Turn it off to see the app as a learner does" />
         </section>
       )}
 
       <section className="kit-card" aria-labelledby="read-h">
-        <h2 id="read-h">Reading</h2>
+        <h2 id="read-h">{t('Reading')}</h2>
         <Switch id="set-dyslexia" setting="dyslexia" label="Dyslexia-friendly text"
           hint="Uses the Atkinson Hyperlegible font and wider spacing between letters and words" />
         <Switch id="set-read-aloud" setting="readAloud" label="Read muscle facts aloud"
@@ -79,10 +80,10 @@ export default function Settings() {
       </section>
 
       <section className="kit-card" aria-labelledby="diagram-h">
-        <h2 id="diagram-h">Diagrams</h2>
-        <p>Highlighted muscles always get stripes or dots as well as colour, so you can spot them with any kind of colour vision.</p>
-        <p>Muscles that cross two joints are always marked as biarticular, with the nickname attention-seeker to help you remember them. These are often strained, so they matter in sports massage.</p>
-        <p>Every muscle in a diagram has a name that screen readers announce, such as ‘Left biceps brachii, anterior view’.</p>
+        <h2 id="diagram-h">{t('Diagrams')}</h2>
+        <p>{t('Highlighted muscles always get stripes or dots as well as colour, so you can spot them with any kind of colour vision.')}</p>
+        <p>{t('Muscles that cross two joints are always marked as biarticular, with the nickname attention-seeker to help you remember them. These are often strained, so they matter in sports massage.')}</p>
+        <p>{t('Every muscle in a diagram has a name that screen readers announce, such as ‘Left biceps brachii, anterior view’.')}</p>
       </section>
 
       <ProgressReport />
@@ -90,8 +91,8 @@ export default function Settings() {
       <PrintChooser />
 
       <section aria-labelledby="preview-h">
-        <h2 id="preview-h">Preview</h2>
-        <p>A simplified diagram so you can try your settings. It isn’t drawn to scale</p>
+        <h2 id="preview-h">{t('Preview')}</h2>
+        <p>{t('A simplified diagram so you can try your settings. It isn’t drawn to scale')}</p>
         <BodyMap />
       </section>
     </>

@@ -1,3 +1,4 @@
+import { useT } from '../i18n';
 import { useEffect, useState } from 'react';
 import FeedbackForm from '../../components/FeedbackForm';
 import OfflineNotice from '../../components/OfflineNotice';
@@ -18,11 +19,12 @@ function useOnline() {
 }
 
 export default function Feedback() {
+  const t = useT();
   const { user, api } = useAuth();
   const online = useOnline();
   return (
     <>
-      <h1>Send feedback</h1>
+      <h1>{t('Send feedback')}</h1>
       {online
         ? <FeedbackForm uid={user?.uid} send={(d) => api.sendFeedback(d)} signInHref="/account" contactEmail={CONTACT_EMAIL || undefined} />
         : <OfflineNotice onRetry={() => window.location.reload()} />}

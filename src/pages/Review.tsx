@@ -1,3 +1,4 @@
+import { useT } from '../i18n';
 import { useState, type FormEvent } from 'react';
 import { questionById, useLessonData } from '../lessons';
 import type { Lesson } from '../lessons/types';
@@ -7,6 +8,7 @@ import { dueQuestionIds } from '../lessons/review';
 import { readLearning, recordReview } from '../lessons/store';
 
 function ReviewItem({ id, lessons }: { id: string; lessons: Lesson[] }) {
+  const t = useT();
   // Answers are shuffled once, when the question first appears
   const [found] = useState(() => {
     const f = questionById(id, lessons);
@@ -39,7 +41,7 @@ function ReviewItem({ id, lessons }: { id: string; lessons: Lesson[] }) {
             </label>
           ))}
         </fieldset>
-        {checked === null && <button type="submit" className="vote-btn">Check this answer</button>}
+        {checked === null && <button type="submit" className="vote-btn">{t('Check this answer')}</button>}
       </form>
       {checked !== null && (
         <div role="status">
@@ -54,25 +56,27 @@ function ReviewItem({ id, lessons }: { id: string; lessons: Lesson[] }) {
 }
 
 export default function Review() {
+  const t = useT();
   const data = useLessonData();
   return data ? <ReviewView lessons={data.LESSONS} /> : <LessonsLoading />;
 }
 
 function ReviewView({ lessons }: { lessons: Lesson[] }) {
+  const t = useT();
   // Fixed when the page opens, so an answered question stays on screen until the learner leaves.
   const [ids] = useState(() => dueQuestionIds(readLearning().cards, Date.now()));
   return (
     <>
-      <h1>Questions to revisit</h1>
-      <p className="lead">These are the questions you missed, and the ones due for another look. Wrong answers come back until you get them right.</p>
+      <h1>{t('Questions to revisit')}</h1>
+      <p className="lead">{t('These are the questions you missed, and the ones due for another look. Wrong answers come back until you get them right.')}</p>
       {ids.length === 0 ? (
-        <p className="kit-card">Nothing to revisit right now. You can carry on with the next lesson.</p>
+        <p className="kit-card">{t('Nothing to revisit right now. You can carry on with the next lesson.')}</p>
       ) : (
         <ol className="review-list">
           {ids.map((id) => <ReviewItem key={id} id={id} lessons={lessons} />)}
         </ol>
       )}
-      <p><a href="/lessons">Back to lessons</a></p>
+      <p><a href="/lessons">{t('Back to lessons')}</a></p>
     </>
   );
 }
