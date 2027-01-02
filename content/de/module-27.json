@@ -60,7 +60,7 @@
         {
           "id": "m27-q1-4",
           "prompt": "Eine Klientin hat pochenden Schmerz und eine Schwellung in einer Wade. Was tust du?",
-          "options": ["Fest auf die wunde Stelle drücken", "Nicht massieren und sie dringend zu ärztlichem Rat schicken", "Leichteren Druck anwenden", "Die Wade dehnen und nächste Woche nachsehen"],
+          "options": ["Fest auf die schmerzende Stelle drücken", "Nicht massieren und sie dringend zu ärztlichem Rat schicken", "Leichteren Druck anwenden", "Die Wade dehnen und nächste Woche nachsehen"],
           "answer": 1,
           "explanation": "Das können Zeichen eines Blutgerinnsels sein, das dringend ärztlichen Rat braucht. Keine Massage oder Dehnung ist sicher, bevor ein Gerinnsel ausgeschlossen wurde, so leicht sie auch sei."
         }
@@ -83,7 +83,7 @@
             "text": "Finde den empfindlichen Punkt, falte den Körper darum, halte und geh langsam zurück."
           },
           "onTheCouch": "Bitte die Klientin, die Empfindlichkeit vorher und nachher zu bewerten. Eine Veränderung um ein paar Punkte auf einer einfachen Skala ist es wert, notiert zu werden.",
-          "simpler": "Finde eine wunde Stelle und bring die Klientin dann in eine Position, in der sie nicht mehr wehtut. Halte etwa anderthalb Minuten, führe sie langsam zurück und prüfe die Stelle erneut."
+          "simpler": "Finde eine empfindliche Stelle und bring die Klientin dann in eine Position, in der sie nicht mehr wehtut. Halte etwa anderthalb Minuten, führe sie langsam zurück und prüfe die Stelle erneut."
         },
         {
           "id": "m27-l2-when",
@@ -97,8 +97,8 @@
             "title": "Finde die angenehme Stelle",
             "text": "Die angenehme Stelle ist dort, wo sich die Empfindlichkeit legt."
           },
-          "onTheCouch": "Bitte die Klientin, den empfindlichen Punkt vorher, währenddessen und nachher auf einer Skala von null bis zehn zu bewerten. Sag ehrlich, dass es manchen Menschen hilft und die Forschung noch dünn ist.",
-          "simpler": "Das ist eine sanfte Methode, die eine wunde Stelle vielleicht lindert, aber die Forschung ist schwach. Hör auf, wenn die Position neuen Schmerz, Taubheit, Kribbeln oder Schwindel auslöst."
+          "onTheCouch": "Bitte die Klientin, den empfindlichen Punkt vorher, währenddessen und nachher von zehn zu bewerten. Sag ehrlich, dass es manchen Menschen hilft und die Forschung noch dünn ist.",
+          "simpler": "Das ist eine sanfte Methode, die eine empfindliche Stelle vielleicht lindert, aber die Forschung ist schwach. Hör auf, wenn die Position neuen Schmerz, Taubheit, Kribbeln oder Schwindel auslöst."
         }
       ],
       "questions": [

@@ -276,15 +276,15 @@
             "Jo, 45, läuft leidenschaftlich gern. Vor drei Tagen kam Jo von einem 9-stündigen Flug zurück. Jetzt tut die linke Wade weh und pocht, sie sieht etwas geschwollen und dunkler aus als die rechte und fühlt sich warm an. Jo hält es für einen Krampf und bittet dich, ihn „wegzureiben“.",
             "Zuerst die Geschichte (Modul 18). Frag nach dem Flug, Operationen, Medikamenten und der Atmung. Jo nimmt die kombinierte Antibabypille. Der NHS nennt Reisen von über 4 Stunden mit Flugzeug, Auto oder Bahn sowie die kombinierte Pille als Faktoren, die das Risiko einer **TVT** erhöhen.",
             "Vergleiche mit dem, was du weißt. Muskelkater (DOMS) folgt auf hartes oder ungewohntes Training, besonders auf Bergablaufen (Modul 17), und Jo ist seit vor der Reise nicht gelaufen. Jos Schmerz sitzt in einem Bein, mit Schwellung, Wärme und dunklerer Haut, das sind die TVT-Zeichen des NHS.",
-            "Plan: keine Massage an diesem Bein (Modul 21.2). Erkläre ruhig, warum, und rate Jo, um einen dringenden Termin in der Hausarztpraxis zu bitten oder die örtliche Gesundheitsberatung ohne Notfall zu kontaktieren. Wird Jo kurzatmig oder bekommt Brustschmerzen, heißt das: den örtlichen Notruf wählen, weil das Gerinnsel die Lunge erreicht haben könnte. Schreib auf, was du gesehen und geraten hast."
+            "Plan: keine Massage an diesem Bein (Modul 21.2). Erkläre ruhig, warum, und rate Jo, um einen dringenden Termin in der Hausarztpraxis zu bitten oder den ärztlichen Bereitschaftsdienst anzurufen. Wird Jo kurzatmig oder bekommt Brustschmerzen, heißt das: den örtlichen Notruf wählen, weil das Gerinnsel die Lunge erreicht haben könnte. Schreib auf, was du gesehen und geraten hast."
           ],
           "picture": "Jos Koffer steht noch an der Tür, mit einem Anhänger „9 Stunden“, und eine rote, geschwollene, glühende Wade neben einer normalen.",
           "memoryAid": {
             "title": "Lange Reise, eine heiße Wade, Finger weg",
-            "text": "Eine einzelne heiße Wade nach einer langen Reise ist ein Stoppschild, kein Knoten. Die örtliche Gesundheitsberatung ohne Notfall oder die Hausarztpraxis anrufen, und bei Atemproblemen den örtlichen Notruf wählen."
+            "text": "Eine einzelne heiße Wade nach einer langen Reise ist ein Stoppschild, kein Knoten. Den ärztlichen Bereitschaftsdienst oder die Hausarztpraxis anrufen und bei Atemproblemen den örtlichen Notruf wählen."
           },
           "onTheCouch": "Auch wenn eine Klientin sicher ist, dass es ein Krampf ist, kannst du sagen: „Ich arbeite heute nicht an diesem Bein, weil diese Anzeichen erst ärztlich abgeklärt werden müssen. Lieber auf Nummer sicher gehen, und wir sehen uns, sobald du untersucht wurdest.“",
-          "simpler": "Eine geschwollene, warme, pochende Wade nach einem Langstreckenflug könnte ein Gerinnsel sein. Massiere sie nicht. Schick die Klientin zu einem dringenden Termin in die Hausarztpraxis oder zur örtlichen Gesundheitsberatung ohne Notfall, und bei Atemnot oder Brustschmerzen den örtlichen Notruf wählen."
+          "simpler": "Eine geschwollene, warme, pochende Wade nach einem Langstreckenflug könnte ein Gerinnsel sein. Massiere sie nicht. Schick die Klientin zu einem dringenden Termin in die Hausarztpraxis oder zum ärztlichen Bereitschaftsdienst. Bei Atemnot oder Brustschmerzen den örtlichen Notruf wählen."
         },
         {
           "id": "m21-l4-shoulder",
@@ -309,7 +309,7 @@
           "id": "m21-q4-1",
           "prompt": "Jo hat drei Tage nach einem 9-stündigen Flug eine warme, geschwollene, pochende Wade. Was tust du?",
           "options": [
-            "Das Bein nicht massieren und zu einem dringenden Termin in der Hausarztpraxis oder zur örtlichen Gesundheitsberatung ohne Notfall raten",
+            "Das Bein nicht massieren und zu einem dringenden Termin in der Hausarztpraxis oder beim ärztlichen Bereitschaftsdienst raten",
             "Sanft massieren, um den Krampf zu lösen",
             "Mit tiefer Friktion den Knoten auflösen",
             "Abwarten, wie es sich nächste Woche anfühlt"
@@ -327,7 +327,7 @@
             "Wenn die Beine nach einem harten Bergablauf schmerzen"
           ],
           "answer": 1,
-          "explanation": "Der NHS sagt: Bei TVT-Beschwerden mit Atemnot oder Brustschmerzen den Notruf wählen, weil das Gerinnsel die Lunge erreicht haben kann. Eine schmerzende Wade allein ist ein dringender Fall für die Hausarztpraxis oder die örtliche Gesundheitsberatung ohne Notfall, Beinschmerzen nach einem harten Bergablauf passen zu Muskelkater, und eine Krankschreibung ist kein Notfall."
+          "explanation": "Der NHS sagt: Bei TVT-Beschwerden mit Atemnot oder Brustschmerzen den Notruf wählen, weil das Gerinnsel die Lunge erreicht haben kann. Eine schmerzende Wade allein ist ein dringender Fall für die Hausarztpraxis oder den ärztlichen Bereitschaftsdienst, Beinschmerzen nach einem harten Bergablauf passen zu Muskelkater, und eine Krankschreibung ist kein Notfall."
         },
         {
           "id": "m21-q4-3",

@@ -132,8 +132,8 @@
             "title": "Mild und abklingend: gut. Stark oder zunehmend: anrufen",
             "text": "Der Test für jede Nachwirkung."
           },
-          "onTheCouch": "Sag: „Vielleicht hast du morgen leichten Muskelkater oder bist müde. Wenn etwas schlimmer wird oder dich beunruhigt, ruf mich an oder die örtliche Gesundheitsberatung ohne Notfall oder die Hausarztpraxis.“",
-          "simpler": "Müde zu sein oder leichten Muskelkater zu haben ist häufig und geht vorbei. Zunehmende Schmerzen sind kein gutes Zeichen. Lass es abklären."
+          "onTheCouch": "Sag: „Vielleicht hast du morgen etwas Muskelkater oder bist müde. Wenn etwas schlimmer wird oder dich beunruhigt, ruf mich, die Hausarztpraxis oder den ärztlichen Bereitschaftsdienst an.“",
+          "simpler": "Müdigkeit oder etwas Muskelkater ist häufig und geht vorbei. Zunehmende Schmerzen sind kein gutes Zeichen. Lass es abklären."
         }
       ],
       "questions": [
